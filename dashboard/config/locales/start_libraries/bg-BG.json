@@ -1,0 +1,79 @@
+{
+  "bg-BG": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Преглед на Данни",
+            "dataViewButton_25": "Преглед на Данни",
+            "noun1": "гора",
+            "noun11": "молив",
+            "noun17": "рицар",
+            "noun21": "замък",
+            "noun25": "пустиня",
+            "noun26": "книги",
+            "noun27": "телескоп",
+            "noun28": "свещ",
+            "noun29": "робот",
+            "noun30": "книга",
+            "noun32": "стикер",
+            "noun33": "градина",
+            "noun37": "океан",
+            "noun4": "четка за зъби",
+            "noun43": "кактус",
+            "noun45": "камък",
+            "noun46": "Ананас",
+            "noun47": "бисквитка",
+            "noun48": "долина",
+            "noun5": "лисица",
+            "noun50": "чадър",
+            "noun52": "дракон",
+            "noun60": "остров",
+            "noun63": "клавиатура",
+            "noun64": "пират",
+            "noun66": "чайник",
+            "noun67": "слънчеви очила",
+            "noun68": "река",
+            "noun69": "отвара",
+            "noun7": "шпатула",
+            "noun71": "балон",
+            "noun8": "сандвич",
+            "noun9": "пещера",
+            "probabilityContinueButton_24": "Напред"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Назад"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Храна",
+            "PEOPLE": "Хора",
+            "allButtonText": "Всичи"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Храна",
+            "PEOPLE": "Хора",
+            "allButtonText": "Всичи"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Начално състояние"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Преглед на Данни",
+            "dataViewButton_25": "Преглед на Данни",
+            "probabilityContinueButton_24": "Напред"
+          }
+        }
+      }
+    }
+  }
+}

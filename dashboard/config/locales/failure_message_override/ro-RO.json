@@ -1,0 +1,11 @@
+{
+  "ro-RO": {
+    "data": {
+      "failure_message_override": {
+        "MC HOC 2016 Level 2-2": "„Folosește comenzile \"mergi înainte\" și \"întoarce\" pentru a face puiul să se miște.",
+        "MC HOC 2016 Level 4": "Dacă puii se mișcă toți în aceeași direcție, folosește comanda \"întoarce aleatoriu\" pentru a face puii să se întoarcă aleatoriu la stânga sau la dreapta.",
+        "MC HOC 2016 Village Test": "Trebuie să-l faci pe Iron Goler să urmărească și să ataci zombii pentru a câștiga."
+      }
+    }
+  }
+}

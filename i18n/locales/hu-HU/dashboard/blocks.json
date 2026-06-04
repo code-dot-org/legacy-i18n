@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "új {ANIMATION_NAME} szereplő {LOCATION} helyen"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "nagyon kicsi",
+        "0.75": "kicsi",
+        "1.00": "közepes",
+        "2.00": "nagy",
+        "3.00": ""
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "nagyon kicsi",
+        "0.75": "kicsi",
+        "1.00": "közepes",
+        "2.00": "nagy",
+        "3.00": ""
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": ""
+  },
+  "Dancelab_alternateMoves": {
+    "text": "{GROUP} váltakozik {N} ütemenként \n{MOVE1} és {MOVE2} között",
+    "options": {
+      "GROUP": {
+        "sprites": "összes",
+        "\"ALIEN\"": "földönkívüliek",
+        "\"BEAR\"": "összes medve",
+        "\"CAT\"": "összes macska",
+        "\"DOG\"": "összes kutya",
+        "\"DUCK\"": "összes kacsa",
+        "\"FROG\"": "összes béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "összes ananász",
+        "\"ROBOT\"": "összes robot",
+        "\"SHARK\"": "összes cápa",
+        "\"SLOTH\"": "lajhárok",
+        "\"UNICORN\"": "egyszarvúk"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Csípőkörzés",
+        "MOVES.ClapHigh": "Taps fent",
+        "MOVES.Dab": "dab",
+        "MOVES.DoubleJam": "kétszer lenn",
+        "MOVES.Drop": "Spárga",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Csillag",
+        "MOVES.ThisOrThat": "Ez vagy az",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Egyik sem"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Csípőkörzés",
+        "MOVES.ClapHigh": "Taps fent",
+        "MOVES.Dab": "dab",
+        "MOVES.DoubleJam": "kétszer lenn",
+        "MOVES.Drop": "Spárga",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Csillag",
+        "MOVES.ThisOrThat": "Ez vagy az",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Egyik sem"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "{TIMESTAMP} {UNIT} után",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "ütem",
+        "\"seconds\"": "másodperc"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "ütem",
+        "\"seconds\"": "másodperc"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "változtatás: {COLOR} {METHOD}, ennyivel: {AMOUNT}",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "színárnyalat",
+        "\"saturation\"": "telítettség",
+        "\"brightness\"": "fényerő"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "{GROUP} csináld {MOVE} {DIR} örökké",
+    "options": {
+      "GROUP": {
+        "sprites": "összes",
+        "\"ALIEN\"": "földönkívüliek",
+        "\"BEAR\"": "összes medve",
+        "\"CAT\"": "összes macska",
+        "\"DOG\"": "összes kutya",
+        "\"DUCK\"": "összes kacsa",
+        "\"FROG\"": "összes béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "összes ananász",
+        "\"ROBOT\"": "összes robot",
+        "\"SHARK\"": "összes cápa",
+        "\"SLOTH\"": "lajhárok",
+        "\"UNICORN\"": "egyszarvúk"
+      },
+      "MOVE": {
+        "\"next\"": "(Következő)",
+        "\"prev\"": "(Előző)",
+        "\"rand\"": "(Véletlen)",
+        "MOVES.Roll": "Csípőkörzés",
+        "MOVES.ClapHigh": "Taps fent",
+        "MOVES.Dab": "dab",
+        "MOVES.DoubleJam": "kétszer lenn",
+        "MOVES.Drop": "Spárga",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Csillag",
+        "MOVES.ThisOrThat": "Ez vagy az",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Egyik sem"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "{GROUP} csináld {MOVE} {DIR} örökké",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "összes macska",
+        "\"SLOTH\"": "lajhárok"
+      },
+      "MOVE": {
+        "MOVES.Roll": "Csípőkörzés",
+        "MOVES.ClapHigh": "Taps fent",
+        "MOVES.Dab": "dab",
+        "MOVES.DoubleJam": "kétszer lenn",
+        "MOVES.Drop": "Spárga",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Csillag",
+        "MOVES.ThisOrThat": "Ez vagy az",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Egyik sem",
+        "\"next\"": "(Következő)",
+        "\"prev\"": "(Előző)",
+        "\"rand\"": "(Véletlen)"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "{SPRITE} csináld {MOVE} {DIR} örökké",
+    "options": {
+      "MOVE": {
+        "\"next\"": "(Következő)",
+        "\"prev\"": "(Előző)",
+        "\"rand\"": "(Véletlen)",
+        "MOVES.Roll": "Csípőkörzés",
+        "MOVES.ClapHigh": "Taps fent",
+        "MOVES.Dab": "dab",
+        "MOVES.DoubleJam": "kétszer lenn",
+        "MOVES.Drop": "Spárga",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Csillag",
+        "MOVES.ThisOrThat": "Ez vagy az",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Egyik sem"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "módosítás: {SPRITE} {PROPERTY} ennyivel: {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"width\"": "szélesség",
+        "\"height\"": "magasság",
+        "\"rotation\"": "forgás",
+        "\"x\"": "vízszintes helyzet",
+        "\"y\"": "függőleges helyzet"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "{GROUP} {PROPERTY} változtatása {VAL} értékkel",
+    "options": {
+      "GROUP": {
+        "sprites": "összes",
+        "\"ALIEN\"": "földönkívüliek",
+        "\"BEAR\"": "összes medve",
+        "\"CAT\"": "összes macska",
+        "\"DOG\"": "összes kutya",
+        "\"DUCK\"": "összes kacsa",
+        "\"FROG\"": "összes béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "összes ananász",
+        "\"ROBOT\"": "összes robot",
+        "\"SHARK\"": "összes cápa",
+        "\"SLOTH\"": "lajhárok",
+        "\"UNICORN\"": "egyszarvúk"
+      },
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"width\"": "szélesség",
+        "\"height\"": "magasság",
+        "\"rotation\"": "forgás",
+        "\"x\"": "vízszintes helyzet",
+        "\"y\"": "függőleges helyzet"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "{GROUP} csináld {MOVE} {DIR} egyszer",
+    "options": {
+      "GROUP": {
+        "sprites": "összes",
+        "\"ALIEN\"": "földönkívüliek",
+        "\"BEAR\"": "összes medve",
+        "\"CAT\"": "összes macska",
+        "\"DOG\"": "összes kutya",
+        "\"DUCK\"": "összes kacsa",
+        "\"FROG\"": "összes béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "összes ananász",
+        "\"ROBOT\"": "összes robot",
+        "\"SHARK\"": "összes cápa",
+        "\"SLOTH\"": "lajhárok",
+        "\"UNICORN\"": "egyszarvúk"
+      },
+      "MOVE": {
+        "\"rand\"": "(Véletlen)",
+        "MOVES.XBend": "Hajlít",
+        "MOVES.Roll": "Csípőkörzés",
+        "MOVES.XClapSide": "Tapsol",
+        "MOVES.ClapHigh": "Taps fent",
+        "MOVES.Dab": "dab",
+        "MOVES.XFever": "Diszkó",
+        "MOVES.DoubleJam": "kétszer lenn",
+        "MOVES.Drop": "Spárga",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.XHeadHips": "Fej + csípő",
+        "MOVES.XHop": "Hopp",
+        "MOVES.XHighKick": "Rúg",
+        "MOVES.XKnee": "Térd",
+        "MOVES.XKneel": "Térdel",
+        "MOVES.XOle": "Olé",
+        "MOVES.XArmsSide": "Nyújt",
+        "MOVES.XSlide": "Csúszik",
+        "MOVES.Kick": "Csillag",
+        "MOVES.XArmsUp": "Kinyújt",
+        "MOVES.ThisOrThat": "Ez vagy az",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Egyik sem"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "{SPRITE} csináld {MOVE} {DIR} egyszer",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "(Véletlen)",
+        "MOVES.XBend": "Hajlít",
+        "MOVES.Roll": "Csípőkörzés",
+        "MOVES.XClapSide": "Tapsol",
+        "MOVES.ClapHigh": "Taps fent",
+        "MOVES.Dab": "dab",
+        "MOVES.XFever": "Diszkó",
+        "MOVES.DoubleJam": "kétszer lenn",
+        "MOVES.Drop": "Spárga",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.XHeadHips": "Fej + csípő",
+        "MOVES.XHop": "Hopp",
+        "MOVES.XHighKick": "Rúg",
+        "MOVES.XKnee": "Térd",
+        "MOVES.XKneel": "Térdel",
+        "MOVES.XOle": "Olé",
+        "MOVES.XArmsSide": "Nyújt",
+        "MOVES.XSlide": "Csúszik",
+        "MOVES.Kick": "Csillag",
+        "MOVES.XArmsUp": "Kinyújt",
+        "MOVES.ThisOrThat": "Ez vagy az",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Egyik sem"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "ismételd meg minden {N} {UNIT} után ",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "ütem",
+        "\"seconds\"": "másodperc"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "beolvasás: {RANGE}",
+    "options": {
+      "RANGE": {
+        "\"low\"": "basszus",
+        "\"mid\"": "közepes",
+        "\"high\"": "magas"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "{UNIT} eltelt",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "ütem",
+        "\"seconds\"": "másodperc"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "ha {SPRITE} csinálja {DANCE}\n{DO1} {DO2}",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "Taps fent",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Dab": "dab",
+        "MOVES.DoubleJam": "kétszer lenn",
+        "MOVES.Drop": "Spárga",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Roll": "Csípőkörzés",
+        "MOVES.Kick": "Csillag",
+        "MOVES.ThisOrThat": "Ez vagy az",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Egyik sem"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "{SPRITE} ugrás: {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "fent",
+        "{x: 200, y: 300}": "lent",
+        "{x: 100, y: 200}": "balra",
+        "{x: 300, y: 200}": "jobbra",
+        "{x: 200, y: 200}": "közép",
+        "{x: 100, y: 100}": "balra fent",
+        "{x: 300, y: 100}": "jobbra fent",
+        "{x: 100, y: 300}": "balra lent",
+        "{x: 300, y: 300}": "jobbra lent",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "véletlen"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "{GROUP} ugorjon ide: {LOCATION}",
+    "options": {
+      "GROUP": {
+        "sprites": "összes",
+        "\"ALIEN\"": "földönkívüliek",
+        "\"BEAR\"": "összes medve",
+        "\"CAT\"": "összes macska",
+        "\"DOG\"": "összes kutya",
+        "\"DUCK\"": "összes kacsa",
+        "\"FROG\"": "összes béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "összes ananász",
+        "\"ROBOT\"": "összes robot",
+        "\"SHARK\"": "összes cápa",
+        "\"SLOTH\"": "lajhárok",
+        "\"UNICORN\"": "egyszarvúk"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "fent",
+        "{x: 200, y: 300}": "lent",
+        "{x: 100, y: 200}": "balra",
+        "{x: 300, y: 200}": "jobbra",
+        "{x: 200, y: 200}": "közép",
+        "{x: 100, y: 100}": "balra fent",
+        "{x: 300, y: 100}": "jobbra fent",
+        "{x: 100, y: 300}": "balra lent",
+        "{x: 300, y: 300}": "jobbra lent",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "véletlen"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "{GROUP} elrendezése így: {FORMAT}",
+    "options": {
+      "GROUP": {
+        "sprites": "összes",
+        "\"ALIEN\"": "földönkívüliek",
+        "\"BEAR\"": "összes medve",
+        "\"CAT\"": "összes macska",
+        "\"DOG\"": "összes kutya",
+        "\"DUCK\"": "összes kacsa",
+        "\"FROG\"": "összes béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "összes ananász",
+        "\"ROBOT\"": "összes robot",
+        "\"SHARK\"": "összes cápa",
+        "\"SLOTH\"": "lajhárok",
+        "\"UNICORN\"": "egyszarvúk"
+      },
+      "FORMAT": {
+        "\"border\"": "határ",
+        "\"inner\"": "belső négyzet",
+        "\"diamond\"": "gyémánt",
+        "\"circle\"": "kör",
+        "\"grid\"": "rács",
+        "\"top\"": "felső sor",
+        "\"row\"": "sor",
+        "\"bottom\"": "alsó sor",
+        "\"left\"": "bal oszlop",
+        "\"column\"": "oszlop",
+        "\"right\"": "jobb oszlop",
+        "\"x\"": "keresztezés",
+        "\"plus\"": "plusz",
+        "\"spiral\"": "spirál",
+        "\"infinity\"": "",
+        "\"random\"": "véletlen"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "készíts új {COSTUME} itt: {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "idegen",
+        "\"BEAR\"": "medve",
+        "\"CAT\"": "macska",
+        "\"DOG\"": "kutya",
+        "\"DUCK\"": "kacsa",
+        "\"FROG\"": "béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "ananász",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "cápa",
+        "\"SLOTH\"": "lajhár",
+        "\"UNICORN\"": "egyszarvú"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "fent",
+        "{x: 200, y: 300}": "lent",
+        "{x: 100, y: 200}": "balra",
+        "{x: 300, y: 200}": "jobbra",
+        "{x: 200, y: 200}": "közép",
+        "{x: 100, y: 100}": "balra fent",
+        "{x: 300, y: 100}": "jobbra fent",
+        "{x: 100, y: 300}": "balra lent",
+        "{x: 300, y: 300}": "jobbra lent",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "véletlen"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "új {COSTUME} készítése\n{NAME} néven itt: {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "idegen",
+        "\"BEAR\"": "medve",
+        "\"CAT\"": "macska",
+        "\"DOG\"": "kutya",
+        "\"DUCK\"": "kacsa",
+        "\"FROG\"": "béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "ananász",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "cápa",
+        "\"SLOTH\"": "lajhár",
+        "\"UNICORN\"": "egyszarvú"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "fent",
+        "{x: 200, y: 300}": "lent",
+        "{x: 100, y: 200}": "balra",
+        "{x: 300, y: 200}": "jobbra",
+        "{x: 200, y: 200}": "közép",
+        "{x: 100, y: 100}": "balra fent",
+        "{x: 300, y: 100}": "jobbra fent",
+        "{x: 100, y: 300}": "balra lent",
+        "{x: 300, y: 300}": "jobbra lent",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "véletlen"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "készíts {N} új {COSTUME} elemet\n{LAYOUT} elrendezésben",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "földönkívüliek",
+        "\"BEAR\"": "összes medve",
+        "\"CAT\"": "összes macska",
+        "\"DOG\"": "összes kutya",
+        "\"DUCK\"": "összes kacsa",
+        "\"FROG\"": "összes béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "összes ananász",
+        "\"ROBOT\"": "összes robot",
+        "\"SHARK\"": "összes cápa",
+        "\"SLOTH\"": "lajhárok",
+        "\"UNICORN\"": "egyszarvúk"
+      },
+      "LAYOUT": {
+        "\"border\"": "határ",
+        "\"inner\"": "belső négyzet",
+        "\"diamond\"": "gyémánt",
+        "\"circle\"": "kör",
+        "\"grid\"": "rács",
+        "\"top\"": "felső sor",
+        "\"row\"": "sor",
+        "\"bottom\"": "alsó sor",
+        "\"left\"": "bal oszlop",
+        "\"column\"": "oszlop",
+        "\"right\"": "jobb oszlop",
+        "\"x\"": "keresztezés",
+        "\"plus\"": "plusz",
+        "\"spiral\"": "spirál",
+        "\"infinity\"": "",
+        "\"random\"": "véletlen"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": "{COLOR1} és {COLOR2} keverése"
+  },
+  "Dancelab_randomColor": {
+    "text": "véletlen szín"
+  },
+  "Dancelab_setBackground": {
+    "text": "háttérszín beállítása: {COLOR}"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "háttéreffekt beállítása {EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Egyik sem",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "(Véletlen)",
+        "\"circles\"": "Alagút",
+        "\"color_cycle\"": "Színek",
+        "\"diamonds\"": "Gyémántok",
+        "\"disco_ball\"": "Diszkógömb",
+        "\"fireworks\"": "Tűzijáték",
+        "\"swirl\"": "Hipno",
+        "\"kaleidoscope\"": "Kaleidoszkóp",
+        "\"lasers\"": "Lézer táncparkett",
+        "\"splatter\"": "Festékfröccsenés",
+        "\"rainbow\"": "Szivárvány",
+        "\"snowflakes\"": "Hó",
+        "\"text\"": "Dalcím",
+        "\"galaxy\"": "Világűr",
+        "\"sparkles\"": "Ragyogás",
+        "\"spiral\"": "Spirál",
+        "\"disco\"": "Négyzetek",
+        "\"stars\"": "Csillagok"
+      },
+      "PALETTE": {
+        "\"rave\"": "Fekete-fehér",
+        "\"cool\"": "Kékek",
+        "\"electronic\"": "Elektronikus",
+        "\"iceCream\"": "Fagyi",
+        "\"default\"": "Világos",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Trópusi",
+        "\"vintage\"": "Régi",
+        "\"warm\"": "Vörösek"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "\"Háttéreffektus beállítása\n{PALETTE} {EFFECT}\"",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Egyik sem",
+        "\"rand\"": "(Véletlen)",
+        "\"circles\"": "Alagút",
+        "\"quads\"": "Sokszögek",
+        "\"color_cycle\"": "Színek",
+        "\"diamonds\"": "Gyémántok",
+        "\"disco_ball\"": "Diszkógömb",
+        "\"fireworks\"": "Tűzijáték",
+        "\"flowers\"": "Virágok",
+        "\"growing_stars\"": "Növekvő csillagok",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hipno",
+        "\"kaleidoscope\"": "Kaleidoszkóp",
+        "\"lasers\"": "Lézer táncparkett",
+        "\"splatter\"": "Festékfröccsenés",
+        "\"rainbow\"": "Szivárvány",
+        "\"ripples_random\"": "Véletlenszerű lüktetés",
+        "\"ripples\"": "Lüktetés",
+        "\"snowflakes\"": "Hó",
+        "\"text\"": "Dalcím",
+        "\"squiggles\"": "Kígyóvonalak",
+        "\"galaxy\"": "Világűr",
+        "\"sparkles\"": "Ragyogás",
+        "\"spiral\"": "Spirál",
+        "\"disco\"": "Négyzetek",
+        "\"stars\"": "Csillagok",
+        "\"music_wave\"": "Hullámok"
+      },
+      "PALETTE": {
+        "\"rave\"": "Fekete-fehér",
+        "\"cool\"": "Kékek",
+        "\"electronic\"": "Elektronikus",
+        "\"iceCream\"": "Fagyi",
+        "\"default\"": "Világos",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Trópusi",
+        "\"vintage\"": "Régi",
+        "\"warm\"": "Vörösek"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "\"Háttéreffektus beállítása\n{PALETTE} {EFFECT}\"",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Egyik sem",
+        "\"rand\"": "(Véletlen)",
+        "\"quads\"": "Sokszögek",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "Alagút",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "Színek",
+        "\"diamonds\"": "Gyémántok",
+        "\"disco_ball\"": "Diszkógömb",
+        "\"fireworks\"": "Tűzijáték",
+        "\"flowers\"": "Virágok",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "Növekvő csillagok",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hipno",
+        "\"kaleidoscope\"": "Kaleidoszkóp",
+        "\"lasers\"": "Lézer táncparkett",
+        "\"splatter\"": "Festékfröccsenés",
+        "\"rainbow\"": "Szivárvány",
+        "\"ripples_random\"": "Véletlenszerű lüktetés",
+        "\"ripples\"": "Lüktetés",
+        "\"snowflakes\"": "Hó",
+        "\"text\"": "Dalcím",
+        "\"galaxy\"": "Világűr",
+        "\"sparkles\"": "Ragyogás",
+        "\"spiral\"": "Spirál",
+        "\"disco\"": "Négyzetek",
+        "\"squiggles\"": "Kígyóvonalak",
+        "\"starburst\"": "Csillagrobbanás",
+        "\"stars\"": "Csillagok",
+        "\"music_wave\"": "Hullámok"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "Fekete-fehér",
+        "\"cool\"": "Kékek",
+        "\"electronic\"": "Elektronikus",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "Fagyi",
+        "\"default\"": "Világos",
+        "\"neon\"": "Neon",
+        "\"ocean\"": "Óceán",
+        "\"rainbow\"": "Szivárvány",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "Trópusi",
+        "\"twinkling\"": "",
+        "\"vintage\"": "Régi",
+        "\"warm\"": "Vörösek",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "{SPRITE} táncolási sebességének módosítása: {SPEED}",
+    "options": {
+      "SPEED": {
+        "4": "nagyon gyors",
+        "2": "gyors",
+        "1": "normál",
+        "0.5": "lassú",
+        "0.25": "nagyon lassú"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "állítsd {GROUP} tánc sebessége {SPEED}",
+    "options": {
+      "GROUP": {
+        "sprites": "összes",
+        "\"ALIEN\"": "földönkívüliek",
+        "\"BEAR\"": "összes medve",
+        "\"CAT\"": "összes macska",
+        "\"DOG\"": "összes kutya",
+        "\"DUCK\"": "összes kacsa",
+        "\"FROG\"": "összes béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "összes ananász",
+        "\"ROBOT\"": "összes robot",
+        "\"SHARK\"": "összes cápa",
+        "\"SLOTH\"": "lajhárok",
+        "\"UNICORN\"": "egyszarvúk"
+      },
+      "SPEED": {
+        "4": "nagyon gyors",
+        "2": "gyors",
+        "1": "normál",
+        "0.5": "lassú",
+        "0.25": "nagyon lassú"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "előtéreffekt beállítása: {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Egyik sem",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "(Véletlen)",
+        "\"bubbles\"": "Buborékok",
+        "\"confetti\"": "Konfetti",
+        "\"hearts_red\"": "Szívek",
+        "\"music_notes\"": "Hangjegyek",
+        "\"pineapples\"": "Ananászok",
+        "\"pizzas\"": "Pizzák",
+        "\"smiling_poop\"": "Kaki",
+        "\"rain\"": "Eső",
+        "\"floating_rainbows\"": "Szivárvány",
+        "\"smile_face\"": "Mosolyok",
+        "\"spotlight\"": "Reflektorfény",
+        "\"color_lights\"": "Színpadi fények",
+        "\"raining_tacos\"": "Taco"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "előtéreffekt beállítása: {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Egyik sem",
+        "\"rand\"": "(Véletlen)",
+        "\"bubbles\"": "Buborékok",
+        "\"hearts_colorful\"": "Színes szívek",
+        "\"confetti\"": "Konfetti",
+        "\"emojis\"": "Emojik",
+        "\"hearts_red\"": "Szívek",
+        "\"music_notes\"": "Hangjegyek",
+        "\"paint_drip\"": "Festékcseppek",
+        "\"pineapples\"": "Ananászok",
+        "\"pizzas\"": "Pizzák",
+        "\"smiling_poop\"": "Kaki",
+        "\"rain\"": "Eső",
+        "\"floating_rainbows\"": "Szivárvány",
+        "\"smile_face\"": "Mosolyok",
+        "\"spotlight\"": "Reflektorfény",
+        "\"color_lights\"": "Színpadi fények",
+        "\"exploding_stars\"": "Csillagrobbanás",
+        "\"raining_tacos\"": "Taco"
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "Csípőkörzés",
+        "\"clap_high\"": "Taps fent",
+        "\"dab\"": "dab",
+        "\"double_jam\"": "kétszer lenn",
+        "\"drop\"": "Spárga",
+        "\"floss\"": "Floss",
+        "\"fresh\"": "Fresh",
+        "\"clown\"": "Gangnam",
+        "\"kick\"": "Csillag",
+        "\"this_or_that\"": "Ez vagy az",
+        "\"thriller\"": "",
+        "\"rest\"": "Egyik sem"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "{SPRITE} {PROPERTY} tulajdonságának beállítása: {VAL} ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"width\"": "szélesség",
+        "\"height\"": "magasság",
+        "\"rotation\"": "forgás",
+        "\"x\"": "vízszintes helyzet",
+        "\"y\"": "függőleges helyzet"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "{GROUP} {PROPERTY} tulajdonságának beállítása: {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "összes",
+        "\"ALIEN\"": "földönkívüliek",
+        "\"BEAR\"": "összes medve",
+        "\"CAT\"": "összes macska",
+        "\"DOG\"": "összes kutya",
+        "\"DUCK\"": "összes kacsa",
+        "\"FROG\"": "összes béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "összes ananász",
+        "\"ROBOT\"": "összes robot",
+        "\"SHARK\"": "összes cápa",
+        "\"SLOTH\"": "lajhárok",
+        "\"UNICORN\"": "egyszarvúk"
+      },
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"width\"": "szélesség",
+        "\"height\"": "magasság",
+        "\"rotation\"": "forgás",
+        "\"x\"": "vízszintes helyzet",
+        "\"y\"": "függőleges helyzet",
+        "\"tint\"": "árnyalat"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "{SPRITE} {PROPERTY} legyen véletlenszerű",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"width\"": "szélesség",
+        "\"height\"": "magasság",
+        "\"rotation\"": "forgás",
+        "\"x\"": "vízszintes helyzet",
+        "\"y\"": "függőleges helyzet",
+        "\"tint\"": "árnyalat"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "{GROUP} {PROPERTY} véletlenszerűsítése",
+    "options": {
+      "GROUP": {
+        "sprites": "összes",
+        "\"ALIEN\"": "földönkívüliek",
+        "\"BEAR\"": "összes medve",
+        "\"CAT\"": "összes macska",
+        "\"DOG\"": "összes kutya",
+        "\"DUCK\"": "összes kacsa",
+        "\"FROG\"": "összes béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "összes ananász",
+        "\"ROBOT\"": "összes robot",
+        "\"SHARK\"": "összes cápa",
+        "\"SLOTH\"": "lajhárok",
+        "\"UNICORN\"": "egyszarvúk"
+      },
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"width\"": "szélesség",
+        "\"height\"": "magasság",
+        "\"rotation\"": "forgás",
+        "\"x\"": "vízszintes helyzet",
+        "\"y\"": "függőleges helyzet",
+        "\"tint\"": "árnyalat"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "{SPRITE} árnyalatának beállítása: {VAL}"
+  },
+  "Dancelab_setTintEach": {
+    "text": "állítsd {THIS} árnyalat: {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "összes",
+        "\"ALIEN\"": "földönkívüliek",
+        "\"BEAR\"": "összes medve",
+        "\"CAT\"": "összes macska",
+        "\"DOG\"": "összes kutya",
+        "\"DUCK\"": "összes kacsa",
+        "\"FROG\"": "összes béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "összes ananász",
+        "\"ROBOT\"": "összes robot",
+        "\"SHARK\"": "összes cápa",
+        "\"SLOTH\"": "lajhárok",
+        "\"UNICORN\"": "egyszarvúk"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "állítsd {THIS} árnyalat: {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "összes",
+        "\"ALIEN\"": "földönkívüliek",
+        "\"BEAR\"": "összes medve",
+        "\"CAT\"": "összes macska",
+        "\"DOG\"": "összes kutya",
+        "\"DUCK\"": "összes kacsa",
+        "\"FROG\"": "összes béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "összes ananász",
+        "\"ROBOT\"": "összes robot",
+        "\"SHARK\"": "összes cápa",
+        "\"SLOTH\"": "lajhárok",
+        "\"UNICORN\"": "egyszarvúk"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "{SPRITE} árnyalatának beállítása: {VAL}"
+  },
+  "Dancelab_setVisible": {
+    "text": "{SPRITE} beállítása láthatónak: {VISIBILITY}",
+    "options": {
+      "VISIBILITY": {
+        "true": "látható",
+        "false": "láthatatlan"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "{THIS} láthatóságának beállítása: {VISIBILITY}",
+    "options": {
+      "THIS": {
+        "sprites": "összes",
+        "\"ALIEN\"": "földönkívüliek",
+        "\"BEAR\"": "összes medve",
+        "\"CAT\"": "összes macska",
+        "\"DOG\"": "összes kutya",
+        "\"DUCK\"": "összes kacsa",
+        "\"FROG\"": "összes béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "összes ananász",
+        "\"ROBOT\"": "összes robot",
+        "\"SHARK\"": "összes cápa",
+        "\"SLOTH\"": "lajhárok",
+        "\"UNICORN\"": "egyszarvúk"
+      },
+      "VISIBILITY": {
+        "true": "látható",
+        "false": "láthatatlan"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "{SPRITE} {PROPERTY} tulajdonságot kezdi {RANGE} után",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"width\"": "szélesség",
+        "\"height\"": "magasság",
+        "\"rotation\"": "forgás",
+        "\"x\"": "vízszintes helyzet",
+        "\"y\"": "függőleges helyzet",
+        "\"tint\"": "árnyalat"
+      },
+      "RANGE": {
+        "\"bass\"": "basszus",
+        "\"mid\"": "közepes",
+        "\"treble\"": "magas"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "{GROUP} elkezdi ezt: {PROPERTY} a {RANGE} alapján",
+    "options": {
+      "GROUP": {
+        "sprites": "összes",
+        "\"ALIEN\"": "földönkívüliek",
+        "\"BEAR\"": "összes medve",
+        "\"CAT\"": "összes macska",
+        "\"DOG\"": "összes kutya",
+        "\"DUCK\"": "összes kacsa",
+        "\"FROG\"": "összes béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "összes ananász",
+        "\"ROBOT\"": "összes robot",
+        "\"SHARK\"": "összes cápa",
+        "\"SLOTH\"": "lajhárok",
+        "\"UNICORN\"": "egyszarvúk"
+      },
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"width\"": "szélesség",
+        "\"height\"": "magasság",
+        "\"rotation\"": "forgás",
+        "\"x\"": "vízszintes helyzet",
+        "\"y\"": "függőleges helyzet",
+        "\"tint\"": "árnyalat"
+      },
+      "RANGE": {
+        "\"bass\"": "basszus",
+        "\"mid\"": "közepes",
+        "\"treble\"": "magas"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "{SPRITE} {PROPERTY} tulajdonságot befejezi {RANGE} után",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"width\"": "szélesség",
+        "\"height\"": "magasság",
+        "\"rotation\"": "forgás",
+        "\"x\"": "vízszintes helyzet",
+        "\"y\"": "függőleges helyzet",
+        "\"direction\"": "mozgás iránya",
+        "\"tint\"": "árnyalat"
+      },
+      "RANGE": {
+        "\"bass\"": "basszus",
+        "\"mid\"": "közepes",
+        "\"treble\"": "magas"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "{GROUP} leállítja ezt: {PROPERTY} {RANGE} alapján",
+    "options": {
+      "GROUP": {
+        "sprites": "összes",
+        "\"ALIEN\"": "földönkívüliek",
+        "\"BEAR\"": "összes medve",
+        "\"CAT\"": "összes macska",
+        "\"DOG\"": "összes kutya",
+        "\"DUCK\"": "összes kacsa",
+        "\"FROG\"": "összes béka",
+        "\"MOOSE\"": "összes jávorszarvas",
+        "\"PINEAPPLE\"": "összes ananász",
+        "\"ROBOT\"": "összes robot",
+        "\"SHARK\"": "összes cápa",
+        "\"SLOTH\"": "lajhárok",
+        "\"UNICORN\"": "egyszarvúk"
+      },
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"width\"": "szélesség",
+        "\"height\"": "magasság",
+        "\"rotation\"": "forgás",
+        "\"x\"": "vízszintes helyzet",
+        "\"y\"": "függőleges helyzet",
+        "\"direction\"": "mozgás iránya",
+        "\"tint\"": "árnyalat"
+      },
+      "RANGE": {
+        "\"bass\"": "basszus",
+        "\"mid\"": "közepes",
+        "\"treble\"": "magas"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "{STRING} fordítása",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "Hullámok",
+        "\"ripples\"": "Lüktetés",
+        "\"ripples_random\"": "Véletlenszerű lüktetés",
+        "\"quads\"": "Sokszögek",
+        "\"flowers\"": "Virágok",
+        "\"popsicles\"": "Nyalókák",
+        "\"squiggles\"": "Kígyóvonalak",
+        "\"growing_stars\"": "Növekvő csillagok",
+        "\"emojis\"": "Emojik",
+        "\"hearts_colorful\"": "Szívek",
+        "\"paint_drio\"": "Festékcseppek",
+        "\"exploding_stars\"": "Csillagrobbanás",
+        "\"row_top\"": "felső sor",
+        "\"row_bottom\"": "alsó sor",
+        "\"column_left\"": "bal oszlop",
+        "\"column_right\"": "jobb oszlop",
+        "\"diamond\"": "gyémánt",
+        "\"mural\"": "Falfestmény",
+        "\"safari\"": "Szafari",
+        "\"network\"": "Hálózat",
+        "\"highway\"": "Autópálya",
+        "\"stream\"": "Áramlás",
+        "\"tile\"": "Csempe",
+        "\"shadow\"": "Árnyék",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "{KEY} lenyomásakor",
+    "options": {
+      "KEY": {
+        "\"up\"": "fel",
+        "\"left\"": "balra",
+        "\"down\"": "le",
+        "\"right\"": "jobbra",
+        "\"space\"": "világűr",
+        "\"enter\"": "enter",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "p",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "{RANGE} csúcsértékekor",
+    "options": {
+      "RANGE": {
+        "0": "basszus",
+        "1": "közepes",
+        "2": "magas"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "beállítás"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "beállítás"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "",
+        "\"hammer\"": "",
+        "\"peas\"": ""
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "Mikroszkóp rendelkezik a következővel: {INPUT1}",
+    "options": {
+      "INPUT1": {
+        "1": "citromlé",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "készítsen {EFFECT} effektet",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Buborékok",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "szívek",
+        "\"emojis\"": "Boldog emojik",
+        "\"rain\"": "esős",
+        "\"starburst\"": "Csillagrobbanás",
+        "\"glass\"": "Üvegtörés",
+        "\"twinkling\"": "Csillogás"
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "citromlé",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "nagy",
+        "\"small\"": "kicsi"
+      },
+      "COLOR": {
+        "\"blue\"": "kék",
+        "\"red\"": "piros"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": "{VAR1} kommunikál [SPRITE1COSTUME] Sprite-tal"
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": "készíts {NUM} új {ANIMATION_NAME} spite-ot {BEHAVIOR} viselkedéssel"
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": "ábrázolj {NUM} új {ANIMATION_NAME} sprite-ot [BEHAVIOR][2] viselkedéssel"
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": "{SPRITE} mondja: {TEXT1}"
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "alacsony",
+        "-0.5": "közepes",
+        "-1": "magas"
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "játszd le a {SOUND} hangot",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "fújolás",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "buborék",
+        "'sound://category_collect/clicky_crunch.mp3'": "ropogás",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "hárfa",
+        "'sound://category_digital/jump_7.mp3'": "Ugorj",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "varázsige",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "pukkanás",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "csillagpor",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "hangütés",
+        "'sound://category_collect/trill_stings.mp3'": "trillázás",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "csillogás"
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "kicsi",
+        "13": "közepes",
+        "17": "nagy"
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "játékos",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "játékos",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "játékos",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "szereplő {SPRITE} elkezd {BEHAVIOR}"
+  },
+  "gamelab_addTarget": {
+    "text": "{SPRITE} célba vesz {TARGET}",
+    "options": {
+      "OPT": {
+        "\"follow\"": "követés",
+        "\"avoid\"": "elkerülés"
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "{N} {UNIT} közelében",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "másodperc",
+        "\"frames\"": "keretek"
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": "célok elkülése"
+  },
+  "gamelab_beginCollectingData": {
+    "text": "adatgyűjtés {BREAK} helyről {VALUE} értékben {LABEL} címen"
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": "{SPRITE} lepattan innen: {TARGET}"
+  },
+  "gamelab_changePropBy": {
+    "text": "módosítás: {SPRITE} {PROPERTY} ennyivel: {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"rotation\"": "forgás",
+        "\"x\"": "x pozíció",
+        "\"y\"": "y-pozíció",
+        "\"direction\"": "mozgás iránya",
+        "\"speed\"": "sebesség"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION} {SPRITE1} érinti {SPRITE2} szereplőt",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "amikor",
+        "\"while\"": "amíg"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "amikor {SPRITE} szereplőre klikkel"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "forgatás jobbra",
+        "new Behavior(spinning_left, [])": "forgatás balra",
+        "new Behavior(fluttering, [])": "csapkodva",
+        "new Behavior(jittering, [])": "remegés",
+        "new Behavior(wobbling, [])": "kalimpálva",
+        "new Behavior(wandering, [])": "kóborlás",
+        "new Behavior(patrolling, [])": "járőrözés",
+        "new Behavior(moving_west_and_looping, [])": "nyugat felé menni és ismételgetni",
+        "new Behavior(moving_east_and_looping, [])": "kelet felé menni és ismételgetni",
+        "new Behavior(moving_north_and_looping, [])": "mozgatás északra és hurkokban",
+        "new Behavior(moving_south_and_looping, [])": "mozgatás délre és hurkokban "
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "megjegyzés: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": "{SPRITE} szereplő száma"
+  },
+  "gamelab_createNewSprite": {
+    "text": "készíts új szereplőt\n neve {NAME} \n ruhája {COSTUME} \n helye {LOCATION}"
+  },
+  "gamelab_destroy": {
+    "text": "távolítsd el {THIS}"
+  },
+  "gamelab_draggable": {
+    "text": "vonszolható"
+  },
+  "gamelab_drawLine": {
+    "text": "vonal húzása {COLOR}  {LOC1}  {LOC2}"
+  },
+  "gamelab_edgesDisplace": {
+    "text": "szélek megakadályozzák {SPRITE} mozgását"
+  },
+  "gamelab_everyInterval": {
+    "text": "ismételd meg minden {N} {UNIT} után ",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "másodperc",
+        "\"frames\"": "keretek"
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": "célpontok követése"
+  },
+  "gamelab_getAllSprites": {
+    "text": "minden szereplő"
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"rotation\"": "forgás",
+        "\"x\"": "x pozíció",
+        "\"y\"": "y-pozíció",
+        "\"direction\"": "mozgás iránya",
+        "\"tint\"": "árnyalat",
+        "\"speed\"": "sebesség"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "{CHOICE} szereplő",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "ez",
+        "\"other\"": "egyéb"
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "{UNIT} időben",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "másodperc",
+        "\"frames\"": "keretek"
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": "{SPRITE}[0] siklik ide {LOCATION}"
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "címoldal elrejtése"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": "ha {NUM} ={VAL}\n{STATEMENT}"
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": "{SPRITE} ruhája {COSTUME}"
+  },
+  "gamelab_isKeyPressed": {
+    "text": "{KEY} gomb lenyomva",
+    "options": {
+      "KEY": {
+        "\"up\"": "fel",
+        "\"down\"": "le",
+        "\"left\"": "balra",
+        "\"right\"": "jobbra",
+        "\"space\"": "világűr",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "p",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} megérinti a szélét"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": "{SPRITE} megérinti {TARGET} célpontot"
+  },
+  "gamelab_jumpTo": {
+    "text": "{SPRITE} ugrás: {LOCATION}"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} {KEY} lenyomva",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "amikor",
+        "\"while\"": "amíg"
+      },
+      "KEY": {
+        "\"up\"": "fel",
+        "\"down\"": "le",
+        "\"left\"": "balra",
+        "\"right\"": "jobbra",
+        "\"space\"": "világűr",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "p",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "{GROUP} elrendezése így: {FORMAT}",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "határ",
+        "\"circle\"": "kör",
+        "\"grid\"": "rács",
+        "\"top\"": "felső sor",
+        "\"row\"": "sor",
+        "\"bottom\"": "alsó sor",
+        "\"left\"": "bal oszlop",
+        "\"column\"": "oszlop",
+        "\"right\"": "jobb oszlop"
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": "hely x: {X} y: {Y}"
+  },
+  "gamelab_locationModifier": {
+    "text": "{DISTANCE} képpont {DIRECTION} / {LOCATION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Észak",
+        "\"East\"": "Kelet",
+        "\"South\"": "Dél",
+        "\"West\"": "Nyugat"
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "egér helye"
+  },
+  "gamelab_locationOf": {
+    "text": "{SPRITE} helye"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "{EFFECT} effekt lérehozása a(z) {NUM} {ANIMATION_NAME} sprite-okkal",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "robbanás",
+        "\"pop\"": "pukkanás",
+        "\"rain\"": "esős",
+        "\"spiral\"": "spirál"
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "új {ANIMATION_NAME} szereplő {LOCATION} helyen"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "határ",
+        "\"circle\"": "kör",
+        "\"grid\"": "rács",
+        "\"top\"": "felső sor",
+        "\"row\"": "sor",
+        "\"bottom\"": "alsó sor",
+        "\"left\"": "bal oszlop",
+        "\"column\"": "oszlop",
+        "\"right\"": "jobb oszlop"
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": "csinálj {NUM} új {ANIMATION_NAME} szereplőt"
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "{ANIMATION_NAME} lövedék létrehozása {LOCATION} helyről {SPEED} sebességgel {DIRECTION} hely irányába",
+    "options": {
+      "DIRECTION": {
+        "270": "fel",
+        "90": "le",
+        "180": "balra",
+        "0": "jobbra"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "[NUM] új sprite készítése {SIZE} méretben és {COSTUME} öltözetben",
+    "options": {
+      "SIZE": {
+        "100": "nagy",
+        "50": "közepes",
+        "30": "kicsi"
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "{SPRITE} fordul {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "jobbra",
+        "\"left\"": "balra"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "egér helye"
+  },
+  "gamelab_moveBackward": {
+    "text": "vidd {SPRITE} sprite-ot {DISTANCE} képponttal vissza"
+  },
+  "gamelab_moveForward": {
+    "text": "{SPRITE} lépj {DISTANCE} képpontot előre"
+  },
+  "gamelab_moveInDirection": {
+    "text": "{SPRITE} lépj {DISTANCE} képpontot {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Észak",
+        "\"East\"": "Kelet",
+        "\"South\"": "Dél",
+        "\"West\"": "Nyugat"
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": "{SPRITE} menj {DISTANCE} képpontot {TARGET} felé"
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": "fel-le mászkálni"
+  },
+  "gamelab_playSound": {
+    "text": "játszd le a {SOUND} hangot"
+  },
+  "gamelab_playSoundOptions": {
+    "text": "játszd le a {SOUND} hangot",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "akcentus",
+        "'sound://category_digital/boing_2.mp3'": "fújolás",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "pukkanás",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "csillogás",
+        "'sound://category_app/app_button_1.mp3'": "gomb",
+        "'sound://category_collect/clicky_crunch.mp3'": "ropogás",
+        "'sound://category_swish/quick_swing.mp3'": "hintázás",
+        "'sound://category_nature/summer_night_loop.mp3'": "nyári éj",
+        "'sound://category_background/ocean_waves.mp3'": "tenger hullámzása",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "tengerparti  hullámok",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "buborék",
+        "'sound://category_animals/bear.mp3'": "medve",
+        "'sound://category_animals/cat.mp3'": "macska",
+        "'sound://category_animals/cow.mp3'": "tehén",
+        "'sound://category_animals/pig.mp3'": "malac",
+        "'sound://category_animals/sheep.mp3'": "juh",
+        "'sound://category_animals/goat.mp3'": "kecske",
+        "'sound://category_animals/chicken.mp3'": "csirke",
+        "'sound://category_animals/rooster.mp3'": "kakas",
+        "'sound://category_animals/elephant.mp3'": "Elefánt",
+        "'sound://category_animals/dolphin.mp3'": "delfin",
+        "'sound://category_nature/thunderstorm_1.mp3'": "vihar",
+        "'sound://category_animals/chick.mp3'": "csaj",
+        "'sound://category_animals/dog.mp3'": "kutya",
+        "'sound://category_animals/tiger.mp3'": "tigris",
+        "'sound://category_collect/trill_stings.mp3'": "trillázás",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "hárfa",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "kopogás",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "hangütés",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "robotszerű átmenet",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "csillagpor",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "földönkívüli űrhajó",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "varázsige",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "kiválasztás",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "furcsa basszus",
+        "'sound://category_digital/jump_7.mp3'": "Ugorj"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "játszd le a {SOUND} hangot",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "kürt",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "taps",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "kántálás",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "éljenzés",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "rúgás",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "két sípszó",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": "síp"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "játszd le a {SOUND} hangot",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "fekete lyuk",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "Bullet klaszter",
+        "'sound://category_space/Carina_SFX.mp3'": "Carina csillagkép",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "Cassiopeia",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "Rák-köd",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "",
+        "'sound://category_space/Launch_SFX.mp3'": "kilövés",
+        "'sound://category_space/Lift_Off.mp3'": "felszállás",
+        "'sound://category_space/Pillars_SFX.mp3'": "Teremtés Oszlopai",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "Déli Gyűrűs-köd",
+        "'sound://category_space/Supernova_SFX.mp3'": "szupernova",
+        "'sound://category_space/Tycho_SFX.mp3'": "Tycho",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "mozgatás a nyílbillentyűkkel",
+        "new Behavior(driving_with_arrow_keys, [])": "irányítás nyilakkal",
+        "draggable()": "vonszolható"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "{SPRITE} fordulj {DIRECTION} felé",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Észak",
+        "\"East\"": "Kelet",
+        "\"South\"": "Dél",
+        "\"West\"": "Nyugat"
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "írd ki ezt: {TEXT}"
+  },
+  "gamelab_randColor": {
+    "text": "véletlen szín"
+  },
+  "gamelab_randomColor": {
+    "text": "véletlen szín"
+  },
+  "gamelab_randomLocation": {
+    "text": "véletlen hely"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "{SPRITE} mindent abbahagy"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "sprite {SPRITE} abbahagyja {BEHAVIOR}"
+  },
+  "gamelab_removeTint": {
+    "text": "{THIS} színének eltávolítása"
+  },
+  "gamelab_repeatForever": {
+    "text": "ismételd végtelenszer"
+  },
+  "gamelab_resetTimer": {
+    "text": ""
+  },
+  "gamelab_setAnimation": {
+    "text": "cseréld {THIS} jelmezét erre: {ANIMATION}"
+  },
+  "gamelab_setBackground": {
+    "text": "háttérszín beállítása: {COLOR}"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "háttér beállítása {IMG}",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "barlang",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "város",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "összefüggő fű",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "bíróság",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "sivatag",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "sivatagi út",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "földterület",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "hullámzó fű",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "ház elülső része",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "galaxis",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "rács",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "konyha",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "nappali",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "rét\n",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "kilátás parkra",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "fenyőfák",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "szivárvány",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "sci-fi",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "focipálya",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "szakasz",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "csillagok",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "metró",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "napfény és szivárvány",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "napsütéses záporok",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "teniszpálya",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "facsoport",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "metró",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "vízalatti",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "téli",
+        "undefined": "Semennyit"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "háttér beállítása {IMG}"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "új sprite készítése szokásosról {SIZE} méretben",
+    "options": {
+      "SIZE": {
+        "100": "nagy",
+        "75": "közepes",
+        "50": "kicsi",
+        "25": "nagyon kicsi"
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "készítsen {EFFECT} effektet",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Buborékok",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "szívek",
+        "\"emojis\"": "Boldog emojik",
+        "\"rain\"": "esős",
+        "\"starburst\"": "Csillagrobbanás",
+        "\"glass\"": "Üvegtörés",
+        "\"twinkling\"": "Csillogás"
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": "felhasználó megadja {QUESTION} kérdésre a {VAR} változót"
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": ""
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": "felhasználó megadja {QUESTION} kérdésre a {VAR} változót a {A}{B}{C} lehetőségek közül"
+  },
+  "gamelab_setProp": {
+    "text": "{SPRITE} {PROPERTY} tulajdonságának beállítása: {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"rotation\"": "forgás",
+        "\"x\"": "x pozíció",
+        "\"y\"": "y-pozíció",
+        "\"direction\"": "mozgás iránya",
+        "\"speed\"": "sebesség"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "{SPRITE} {PROPERTY} tulajdonságának beállítása: {SIZE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méret"
+      },
+      "SIZE": {
+        "100": "nagy",
+        "75": "közepes",
+        "50": "kicsi",
+        "25": "nagyon kicsi"
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "{SPRITE} {PROPERTY} beállítása erre: {N}%",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"width\"": "szélesség",
+        "\"height\"": "magasság"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "1": "",
+        "3": "lassú",
+        "5": "normál",
+        "7": "gyors",
+        "9": ""
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "{THIS} színének megváltoztatása erre: {COLOR}"
+  },
+  "gamelab_setupScoreboard": {
+    "text": "döntetlen eredmény \n[SPRITE1COSTUME]pont{VAR1}{SPRITE2COSTUME}pont{VAR2}cél{SPRITE3COSTUME}"
+  },
+  "gamelab_setupSim": {
+    "text": "telepítő-szimuláció\n{SPRITE1N}{SPRITE1COSTUME}Sebesség{SPRITE1SPEED}\n{SPRITE2N}{SPRITE2COSTUME}Sebesség{SPRITE2SPEED}\nGyűjtése\n{SPRITE3N}{SPRITE3COSTUME}"
+  },
+  "gamelab_showTitleScreen": {
+    "text": "mutasd címoldalt {BREAK} cím {TITLE} leírás {SUBTITLE}"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION} {SPRITE} kattintás",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "amikor",
+        "\"while\"": "amíg"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": "{SPRITE} mondja {SPEECH}"
+  },
+  "gamelab_spriteSayTime": {
+    "text": "{SPRITE}mondja{TEXT1}{NUM}másodpercig"
+  },
+  "gamelab_spriteThink": {
+    "text": "{SPRITE} gondolkozik {SPEECH} beszédről"
+  },
+  "gamelab_spriteThinkTime": {
+    "text": "{SPRITE} gondolkozik {TEXT1} szövegről {NUM} másodpercig"
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "{SPRITE} gondolkodik {THOUGHT} gondolaton",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "Hmm...",
+        "\"Time to make friends with the sheep.\"": "Ideje barátkozni a birkákkal.",
+        "\"She'll never recognize me now.\"": "Soha nem fog fölismerni.",
+        "\"This costume keeps me warm.\"": "Ez az öltözék melegen tart.",
+        "\"I am actually a wolf.\"": "Valójában farkas vagyok."
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "{SPRITE} gondolkodik {THOUGHT} gondolaton",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "Hmm...",
+        "\"I'm feeling sleepy.\"": "Álmos vagyok.",
+        "\"No one could ever beat me.\"": "Senki sem tud engem legyőzni.",
+        "\"I've done this race before.\"": "Ezen a versenyen már korábban is részt vettem.",
+        "\"My feet are bigger than Turtle's feet.\"": "Az én lábam nagyobb, mint Teknősé."
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "{SPRITE} gondolkodik {THOUGHT} gondolaton",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "Hmm...",
+        "\"I'm so hungry.\"": "Olyan éhes vagyok.",
+        "\"I'm a visitor in this town.\"": "Látogató vagyok ebben a városban.",
+        "\"If we share, we'll all have something to eat. \"": "Ha megosztjuk, mindannyiunknak lesz mit ennünk.",
+        "\"I'll trick everyone into giving me their food.\"": "Mindenkit átverek, hogy nekem adják az ételüket."
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": "[SPRITE] kezdi elkerülni a(z) {TARGET} célt"
+  },
+  "gamelab_startFollowing": {
+    "text": "[SPRITE] kezdi követni a(z) {TARGET} célt"
+  },
+  "gamelab_startGliding": {
+    "text": "{SPRITE} kezd siklani"
+  },
+  "gamelab_stopAvoiding": {
+    "text": "{SPRITE} abbahagyja más sprite-ok elkerülését"
+  },
+  "gamelab_stopCollectingData": {
+    "text": "adatgyűjtés befejezése"
+  },
+  "gamelab_stopFollowing": {
+    "text": "{SPRITE} abbahagyja más sprite-ok követését"
+  },
+  "gamelab_stopGliding": {
+    "text": "{SPRITE} befejezi a siklást"
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": "bukdácsoló"
+  },
+  "gamelab_turn": {
+    "text": "{SPRITE} fordul {DIRECTION} {N} fokot",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "jobbra",
+        "\"left\"": "balra"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": "{BREAK} képernyőn mutatni {TITLE} címet {COLOR} színnel"
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": "Amikor minden prompt meg van válaszolva"
+  },
+  "gamelab_whenDownArrow": {
+    "text": "le nyíl megnyomásakor"
+  },
+  "gamelab_whenKey": {
+    "text": "{KEY} lenyomásakor",
+    "options": {
+      "KEY": {
+        "\"up\"": "fel",
+        "\"down\"": "le",
+        "\"left\"": "balra",
+        "\"right\"": "jobbra",
+        "\"space\"": "világűr",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "bal nyíl megnyomásakor"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": "ha {VAR} a válasz"
+  },
+  "gamelab_whenRightArrow": {
+    "text": "jobb nyíl megnyomásakor"
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": "ha {SPRITE} elkészül"
+  },
+  "gamelab_whenTouching": {
+    "text": "amikor {SPRITE1} érinti {SPRITE2}"
+  },
+  "gamelab_whenUpArrow": {
+    "text": "fel nyíl megnyomásakor"
+  },
+  "gamelab_whileDownArrow": {
+    "text": "le nyíl nyomásakor"
+  },
+  "gamelab_whileKey": {
+    "text": "míg {KEY} megnyomva",
+    "options": {
+      "KEY": {
+        "\"up\"": "fel",
+        "\"down\"": "le",
+        "\"left\"": "balra",
+        "\"right\"": "jobbra",
+        "\"space\"": "világűr",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "míg bal nyíl nyomva"
+  },
+  "gamelab_whileRightArrow": {
+    "text": "míg jobb nyíl nyomva"
+  },
+  "gamelab_whileTouching": {
+    "text": "míg {SPRITE1} érinti {SPRITE2}"
+  },
+  "gamelab_whileUpArrow": {
+    "text": "míg fel nyíl nyomva"
+  },
+  "gamelab_withPercentChance": {
+    "text": "ha {NUM}% esélyes\n{STATEMENT}"
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": "{STATEMENT}[1] esélye {NUM}",
+    "options": {
+      "NUM": {
+        "90": "nagyon magas",
+        "75": "magas",
+        "50": "50/50",
+        "25": "alacsony",
+        "10": "nagyon alacsony"
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": "{SPRITE} x koordinátája"
+  },
+  "gamelab_yLocationOf": {
+    "text": "{SPRITE} y koordinátája"
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "{GROUP} váltakozik {N} ütemenként \n{MOVE1} és {MOVE2} között",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Csípőkörzés",
+        "MOVES.ClapHigh": "Taps fent",
+        "MOVES.Dab": "dab",
+        "MOVES.DoubleJam": "kétszer lenn",
+        "MOVES.Drop": "Spárga",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Csillag",
+        "MOVES.ThisOrThat": "Ez vagy az",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Egyik sem"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Csípőkörzés",
+        "MOVES.ClapHigh": "Taps fent",
+        "MOVES.Dab": "dab",
+        "MOVES.DoubleJam": "kétszer lenn",
+        "MOVES.Drop": "Spárga",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Csillag",
+        "MOVES.ThisOrThat": "Ez vagy az",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Egyik sem"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "(Következő)",
+        "\"prev\"": "(Előző)",
+        "\"rand\"": "(Véletlen)",
+        "MOVES.Roll": "Csípőkörzés",
+        "MOVES.ClapHigh": "Taps fent",
+        "MOVES.Dab": "dab",
+        "MOVES.DoubleJam": "kétszer lenn",
+        "MOVES.Drop": "Spárga",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Csillag",
+        "MOVES.ThisOrThat": "Ez vagy az",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Egyik sem"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "{GROUP} {PROPERTY} változtatása {VAL} értékkel",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"width\"": "szélesség",
+        "\"height\"": "magasság",
+        "\"rotation\"": "forgás",
+        "\"x\"": "vízszintes helyzet",
+        "\"y\"": "függőleges helyzet"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "közép",
+        "{x: 200, y: 100}": "fent",
+        "{x: 200, y: 300}": "lent",
+        "{x: 100, y: 200}": "balra",
+        "{x: 300, y: 200}": "jobbra",
+        "{x: 100, y: 100}": "balra fent",
+        "{x: 300, y: 100}": "jobbra fent",
+        "{x: 100, y: 300}": "balra lent",
+        "{x: 300, y: 300}": "jobbra lent",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "véletlen"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "készíts {N} új {COSTUME} elemet\n{LAYOUT} elrendezésben",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "határ",
+        "\"inner\"": "belső négyzet",
+        "\"diamond\"": "gyémánt",
+        "\"circle\"": "kör",
+        "\"grid\"": "rács",
+        "\"top\"": "felső sor",
+        "\"row\"": "sor",
+        "\"bottom\"": "alsó sor",
+        "\"left\"": "bal oszlop",
+        "\"column\"": "oszlop",
+        "\"right\"": "jobb oszlop",
+        "\"x\"": "keresztezés",
+        "\"plus\"": "plusz",
+        "\"spiral\"": "spirál",
+        "\"infinity\"": "",
+        "\"random\"": "véletlen"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "\"Háttéreffektus beállítása\n{PALETTE} {EFFECT}\"",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Egyik sem",
+        "\"rand\"": "(Véletlen)",
+        "\"quads\"": "Sokszögek",
+        "\"disco_ball\"": "Diszkógömb",
+        "\"fireworks\"": "Tűzijáték",
+        "\"growing_stars\"": "Növekvő csillagok",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hipno",
+        "\"kaleidoscope\"": "Kaleidoszkóp",
+        "\"lasers\"": "Lézer táncparkett",
+        "\"splatter\"": "Festékfröccsenés",
+        "\"snowflakes\"": "Hó",
+        "\"squiggles\"": "Kígyóvonalak",
+        "\"galaxy\"": "Világűr",
+        "\"sparkles\"": "Ragyogás",
+        "\"spiral\"": "Spirál",
+        "\"stars\"": "Csillagok"
+      },
+      "PALETTE": {
+        "\"rave\"": "Fekete-fehér",
+        "\"cool\"": "Kékek",
+        "\"electronic\"": "Elektronikus",
+        "\"iceCream\"": "Fagyi",
+        "\"default\"": "Világos",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Trópusi",
+        "\"vintage\"": "Régi",
+        "\"warm\"": "Vörösek"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "{GROUP} {PROPERTY} tulajdonságának beállítása: {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"width\"": "szélesség",
+        "\"height\"": "magasság",
+        "\"rotation\"": "forgás",
+        "\"x\"": "vízszintes helyzet",
+        "\"y\"": "függőleges helyzet",
+        "\"tint\"": "árnyalat"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "{GROUP} {PROPERTY} véletlenszerűsítése",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"width\"": "szélesség",
+        "\"height\"": "magasság",
+        "\"rotation\"": "forgás",
+        "\"x\"": "vízszintes helyzet",
+        "\"y\"": "függőleges helyzet",
+        "\"tint\"": "árnyalat"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "szereplő {SPRITE} elkezd {BEHAVIOR}"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"rotation\"": "forgás",
+        "\"x\"": "x pozíció",
+        "\"y\"": "y-pozíció",
+        "\"direction\"": "mozgás iránya"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "fent",
+        "{x: 200, y: 300}": "lent",
+        "{x: 100, y: 200}": "balra",
+        "{x: 300, y: 200}": "jobbra",
+        "{x: 200, y: 200}": "közép",
+        "{x: 100, y: 100}": "balra fent",
+        "{x: 300, y: 100}": "jobbra fent",
+        "{x: 100, y: 300}": "balra lent",
+        "{x: 300, y: 300}": "jobbra lent",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"rotation\"": "forgás",
+        "\"x\"": "x pozíció",
+        "\"y\"": "y-pozíció",
+        "\"direction\"": "mozgás iránya"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": "{SPRITE} jelenleg {BEHAVIOR}"
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "véletlen szín"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "sprite {SPRITE} abbahagyja {BEHAVIOR}"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "város",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "összefüggő fű",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "sivatagi út",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "földterület",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "hullámzó fű",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "ház elülső része",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "konyha",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "nappali",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "rét\n",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "kilátás parkra",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "fenyőfák",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "focipálya",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "szakasz",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "metró",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "napfény és szivárvány",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "napsütéses záporok",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "teniszpálya",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "facsoport",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "metró"
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méret",
+        "\"rotation\"": "forgás",
+        "\"x\"": "x pozíció",
+        "\"y\"": "y-pozíció",
+        "\"direction\"": "mozgás iránya"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "jobbra",
+        "\"left\"": "balra"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "",
+        "\"below\"": "az alábbiakban"
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "új {COSTUME} sprite itt: {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "fent",
+        "{x: 200, y: 300}": "lent",
+        "{x: 100, y: 200}": "balra",
+        "{x: 300, y: 200}": "jobbra",
+        "{x: 200, y: 200}": "közép",
+        "{x: 100, y: 100}": "balra fent",
+        "{x: 300, y: 100}": "jobbra fent",
+        "{x: 100, y: 300}": "balra lent",
+        "{x: 300, y: 300}": "jobbra lent",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "amikor {SPRITE} szereplőre klikkel"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "{KEY} lenyomásakor",
+    "options": {
+      "KEY": {
+        "\"up\"": "felfelé nyíl",
+        "\"down\"": "lefelé nyíl",
+        "\"left\"": "balra nyíl",
+        "\"right\"": "jobbra nyíl",
+        "\"space\"": "",
+        "\"w\"": "Ny",
+        "\"a\"": "A",
+        "\"s\"": "D",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "felfelé nyíl",
+        "\"down\"": "lefelé nyíl",
+        "\"left\"": "balra nyíl",
+        "\"right\"": "jobbra nyíl",
+        "\"space\"": "",
+        "\"w\"": "Ny",
+        "\"a\"": "A",
+        "\"s\"": "D",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": "egérgomb megnyomásakor"
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "felfelé nyíl",
+        "\"down\"": "lefelé nyíl",
+        "\"left\"": "balra nyíl",
+        "\"right\"": "jobbra nyíl",
+        "\"space\"": ""
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "Mikroszkóp rendelkezik a következővel: {INPUT1}",
+    "options": {
+      "INPUT1": {
+        "1": "citromlé",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "citromlé",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "szilárd",
+        "new Behavior(liquid, [])": "folyékony",
+        "new Behavior(wandering, [])": "gáznemű"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "Tegyél {COSTUME} kosztümöt a(z) {BEHAVIOR} viselkedésre",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "szilárd részecske ",
+        "\"liquid\"": "folyékony részecske",
+        "\"gas\"": "gáznemű részecske"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "szilárd részecske ",
+        "\"liquid\"": "folyékony részecske",
+        "\"gas\"": "gáznemű részecske"
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "",
+        "\"beaded\"": "",
+        "\"brick\"": "tégla",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "tűz",
+        "\"flowers\"": "virágok",
+        "\"gilded\"": "",
+        "\"hearts\"": "szívek",
+        "\"iceCream\"": "Fagyi",
+        "\"leaves\"": "levelek",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "szivárvány",
+        "\"stars\"": "csillagok",
+        "\"swirls\"": "",
+        "\"waves\"": "hullámok",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": "sor hozzáadása {LINE}"
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": "Szöveg animálása"
+  },
+  "Poetry_destroy": {
+    "text": "eltávolítás {ANIMATION_NAME}"
+  },
+  "Poetry_glideTo": {
+    "text": "{SPRITE}[0] siklik ide {LOCATION}"
+  },
+  "Poetry_hideText": {
+    "text": "szöveg elrejtése"
+  },
+  "Poetry_makeBurst": {
+    "text": "{EFFECT} effekt lérehozása a(z) {NUM} {ANIMATION_NAME} sprite-okkal",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "robbanás",
+        "\"pop\"": "pukkanás",
+        "\"rain\"": "esős",
+        "\"spiral\"": "spirál"
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "új {ANIMATION_NAME} szereplő {LOCATION} helyen"
+  },
+  "Poetry_makeNumSprites": {
+    "text": "csinálj {NUM} új {ANIMATION_NAME} szereplőt"
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "Nyugodt",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "tábortűz",
+        "\"sound://category_nature/rain_loop.mp3\"": "Szitálás",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "erdő",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "Kísérteties",
+        "\"sound://category_background/inside_plane.mp3\"": "Zümmögés",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "Küldetés",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "éjszaka",
+        "\"sound://category_background/ocean_waves.mp3\"": "óceán",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "esőerdő",
+        "\"sound://category_background/repitition.mp3\"": "Lovaglás",
+        "\"sound://category_background/wavering_wind.mp3\"": "alvó",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "lassú",
+        "\"sound://category_background/waterfall.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "játszd le a {SOUND} hangot",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "csengő",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "fújolás",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "buborék",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "Csevegés",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "Leereszt",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "Sikertelen",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "Csapkod",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "Ugorj",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "fény",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "Puff",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "Beolvasás",
+        "\"sound://category_background/typewriter.mp3\"": "Írógép",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "Élénk",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "Nyerés",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "Örvény",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": "Szélcsengettyű"
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": "szerző megadása {AUTHOR}"
+  },
+  "Poetry_setBackground": {
+    "text": "háttérszín beállítása: {COLOR}"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "háttér beállítása {EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "Virágzó",
+        "\"bubbles\"": "Buborékok",
+        "\"clouds\"": "felhős",
+        "\"confetti\"": "Konfetti",
+        "\"darkCircles\"": "Elhalványulás",
+        "\"fadeColors\"": "Fagyott",
+        "\"hearts\"": "szívek",
+        "\"space\"": "Világűr",
+        "\"rain\"": "esős",
+        "\"ripples\"": "Lüktetés",
+        "\"colors\"": "Színek",
+        "\"stars\"": "Csillagok",
+        "\"squiggles\"": "Kígyóvonalak"
+      },
+      "PALETTE": {
+        "\"autumn\"": "Ősz",
+        "\"sunrise\"": "Hajnal",
+        "\"sunset\"": "Alkonyat",
+        "\"grayscale\"": "Szürkék",
+        "\"ocean\"": "óceán",
+        "\"rainbow\"": "szivárvány",
+        "\"roses\"": "Rózsák",
+        "\"sky\"": "Égbolt",
+        "\"spring\"": "rugó",
+        "\"summer\"": "Nyár",
+        "\"winter\"": "téli"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "háttér beállítása {IMG}"
+  },
+  "Poetry_setFont": {
+    "text": "betűtípus beállítása {FONT}",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "Arial",
+        "\"Arial Black\"": "Arial Black",
+        "\"Courier\"": "Courier",
+        "\"Cursive\"": "Kézírás",
+        "\"Impact\"": "Impact",
+        "\"Georgia\"": "Georgia",
+        "\"Times\"": "Times"
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": "szöveg színének beállítása {FILL}"
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "készítsen {EFFECT} effektet",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Buborékok",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "szívek",
+        "\"emojis\"": "Boldog emojik",
+        "\"rain\"": "esős",
+        "\"starburst\"": "Csillagrobbanás",
+        "\"glass\"": "Üvegtörés",
+        "\"twinkling\"": "Csillogás"
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": "{SPRITE} beállítása {VAL} méretre"
+  },
+  "Poetry_setTextEffect": {
+    "text": "{EFFECT} szövegeffekt beállítása",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "elhalványulás",
+        "\"flyLeft\"": "repülés balról",
+        "\"flyRight\"": "repülés jobbról",
+        "\"flyTop\"": "repülés felülről",
+        "\"flyBottom\"": "repülés alulról",
+        "\"typewriter\"": "Írógép"
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": "cím beállítása {TITLE}"
+  },
+  "Poetry_startBehavior": {
+    "text": "{ANIMATION_NAME} sprite elkezdki a {BEHAVIOR} viselkedést",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "csapkodva",
+        "\"growing\"": "növekedés",
+        "\"jittering\"": "remegés",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "zsugorodás",
+        "\"spinning_left\"": "forgatás balra",
+        "\"spinning_right\"": "forgatás jobbra",
+        "\"swimming_left_and_right\"": "úszás",
+        "\"wandering\"": "kóborlás",
+        "\"wobbling\"": "kalimpálva"
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "sprite {ANIMATION_NAME} abbahagyja a {BEHAVIOR} viselkedést",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "csapkodva",
+        "\"growing\"": "növekedés",
+        "\"jittering\"": "remegés",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "zsugorodás",
+        "\"spinning_left\"": "forgatás balra",
+        "\"spinning_right\"": "forgatás jobbra",
+        "\"swimming_left_and_right\"": "úszás",
+        "\"wandering\"": "kóborlás",
+        "\"wobbling\"": "kalimpálva",
+        "\"all\"": "--összes viselkedés--"
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "amikor a vonal ezt mutatja {N}",
+    "options": {
+      "N": {
+        "0": "",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "forgatás jobbra",
+        "new Behavior(spinning_left, [])": "forgatás balra",
+        "new Behavior(fluttering, [])": "csapkodva",
+        "new Behavior(jittering, [])": "remegés",
+        "new Behavior(wobbling, [])": "kalimpálva",
+        "new Behavior(wandering, [])": "kóborlás",
+        "new Behavior(patrolling, [])": "járőrözés"
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "{SPRITE} mondja {SPEECH}",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "A csőröm hegyes és erős, hogy megtaláljam a rovarokat a fa kéregében.",
+        "\"I have a beak like a scoop to catch fish.\"": "Olyan a csőröm, mint egy kanál, így tudok halakat fogni."
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": "bináris {BIN} rajzolása"
+  },
+  "binary_drawBinScreen": {
+    "text": "húz képernyő\n{B1}\n{B2}\n{B3}\n{B4}\n{B5}\n{B6}\n{B7}\n{B8}"
+  },
+  "binary_drawDec": {
+    "text": "decimális {DEC} rajzolása"
+  },
+  "binary_drawPixelHere": {
+    "text": "állítsd képpontot {VAL}",
+    "options": {
+      "VAL": {
+        "1": "be",
+        "0": "ki",
+        "\"toggle\"": "váltás"
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": "felhívni a karakterlánc {STR}"
+  },
+  "binary_goTo": {
+    "text": "ugorj ide: {LOC}"
+  },
+  "binary_goToHome": {
+    "text": "ugorj bal fentre"
+  },
+  "binary_gridSize": {
+    "text": "rácsméret beállítása {SIZE}"
+  },
+  "binary_move": {
+    "text": "menj {DIR}",
+    "options": {
+      "DIR": {
+        "\"up\"": "fel",
+        "\"down\"": "le",
+        "\"left\"": "balra",
+        "\"right\"": "jobbra"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "{KEY} lenyomásakor",
+    "options": {
+      "KEY": {
+        "\"up\"": "fel",
+        "\"down\"": "le",
+        "\"left\"": "balra",
+        "\"right\"": "jobbra",
+        "\"space\"": "világűr",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "ha az út {DIR}\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "eléje",
+        "'right'": "jobbra",
+        "'left'": "balra"
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "ha ezen áll: {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "kék korall",
+        "'redCoralBlock'": "vörös korall",
+        "'sand'": "homok",
+        "'wool_blue'": "mély víz",
+        "'planksOak'": "tölgyfa deszka",
+        "'seaLantern'": "vízi lámpa"
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "ha ezen áll: {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'sand'": "homok",
+        "'darkPrismarine'": "sötét prizmarin",
+        "'seaLantern'": "vízi lámpa"
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "előrelépni"
+  },
+  "craft_placeBlock": {
+    "text": "rakj le {blockType}",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "tölgyfa",
+        "\"strippedDarkOak\"": "sötét tölgyfa",
+        "\"stoneBricks\"": "kőtéglák",
+        "\"mossyStoneBricks\"": "mohás kőtéglák",
+        "\"crackedStoneBricks\"": "törött kőtéglák",
+        "\"chiseledStoneBricks\"": "díszes téglák kőből",
+        "\"blueCoralBlock\"": "kék korall blokk",
+        "\"pinkCoralBlock\"": "rózsaszín koráll blokk",
+        "\"magentaCoralBlock\"": "bíbor korall blokk",
+        "\"redCoralBlock\"": "vörös korall blokk",
+        "\"yellowCoralBlock\"": "sárga korall blokk",
+        "\"blueDeadCoralBlock\"": "halványkék korall blokk",
+        "\"pinkDeadCoralBlock\"": "halványrózsaszín korall blokk",
+        "\"magentaDeadCoralBlock\"": "halványbordó korall blokk",
+        "\"readDeadCoralBlock\"": "halványvörös korall blokk",
+        "\"yellowDeadCoralBlock\"": "halványsárga korall blokk",
+        "\"prismarine\"": "prizmarin",
+        "\"darkPrismarine\"": "sötét prizmarin",
+        "\"seaLantern\"": "vízi lámpa",
+        "\"packedIce\"": "csomagolt jég",
+        "\"blueIce\"": "kék jég",
+        "\"blackConcrete\"": "fekete beton",
+        "\"seaGrass\"": "tengeri fű",
+        "\"kelp\"": "hínár",
+        "\"polishedGranite\"": "polírozott gránit"
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "prizmarint lerakni"
+  },
+  "craft_placeTorch": {
+    "text": "fáklya elhelyezése"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "ismételd, amíg a fal elkészül\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "ismételd a célig\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "létrehoz {ENTITY}",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "tőkehal",
+        "\"dolphin\"": "delfin",
+        "\"salmon\"": "lazac",
+        "\"seaTurtle\"": "tengeri teknős",
+        "\"squid\"": "tintahal",
+        "\"tropicalFish\"": "trópusi hal"
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "fordul {DIR}",
+    "options": {
+      "DIR": {
+        "right": "jobbra ↻",
+        "left": "balra ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": ""
+  },
+  "ecosystems_eat": {
+    "text": ""
+  },
+  "ecosystems_goldilocks": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "",
+        "\"just right\"": "",
+        "\"too little\"": ""
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "",
+        "{x1:0, x2:400, y1:150, y2:250}": "",
+        "{x1:0, x2:400, y1:0, y2:200}": ""
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": "írd ki ezt: {TEXT}"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "készítsen {EFFECT} effektet",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Buborékok",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "szívek",
+        "\"rain\"": "esős",
+        "\"starburst\"": "Csillagrobbanás",
+        "\"twinkling\"": "Csillogás"
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": "{HEADING} címsor beállítása"
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": "{SUBHEADING} alcím beállítása"
+  },
+  "transformers_playSoundOptions": {
+    "text": "játszd le a {SOUND} hangot",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": ""
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "kicsi",
+        "0.75": "közepes",
+        "1.00": "nagy",
+        "2.00": "",
+        "0": "véletlen"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "kicsi",
+        "0.75": "közepes",
+        "1.00": "nagy",
+        "2.00": "",
+        "0": "véletlen"
+      }
+    }
+  }
+}

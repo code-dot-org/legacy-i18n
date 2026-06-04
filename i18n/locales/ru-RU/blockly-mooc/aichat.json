@@ -1,0 +1,20 @@
+{
+  "addCustomizationButtonText": "Добавить",
+  "addCustomizationCompletionText": "Добавлено",
+  "aria_flag": "флаг",
+  "aria_startOver": "Начать с начала",
+  "continue": "Продолжить",
+  "editModeButtonText": "Редактировать",
+  "modelCard_descriptionHeader": "Описание",
+  "modelComparisonCompletionButton": "Готово",
+  "modelCustomization_updateButtonText": "Обновить",
+  "modelCustomizationTab_setupText": "Настроить",
+  "modelCustomizationTab_modelPublishText": "Опубликовать",
+  "modelCustomizationSaveButtonText": "Сохранить",
+  "remove": "Удалить",
+  "saveChangesSucessAlert": "Сохранено",
+  "technicalInfoHeader_overview": "Краткий обзор",
+  "technicalInfoHeader_trainingData": "Обучающие данные",
+  "upload": "Загрузить",
+  "waitingForChatResponse": "Жду ответа..."
+}

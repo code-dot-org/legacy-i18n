@@ -1,0 +1,20 @@
+{
+  "pl-PL": {
+    "data": {
+      "marketing_announcements": {
+        "banners": {
+          "curriculum-launch-2024": {
+            "body": "Odkryj nasze najnowsze jednostki i materiały szkoleniowe, aby zainspirować przyszłych innowatorów technologicznych.",
+            "buttonText": "Zobacz, co nowego",
+            "title": "Odkryj nowy i zaktualizowany program nauczania!"
+          },
+          "superhero": {
+            "body": "Dołącz do naszego wysoce wspierającego programu rozwoju zawodowego dla nauczycieli.",
+            "buttonText": "Dowiedz się więcej",
+            "title": "Pomóż swoim uczniom stać się superbohaterami!"
+          }
+        }
+      }
+    }
+  }
+}

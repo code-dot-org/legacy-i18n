@@ -1,0 +1,1693 @@
+---
+fil:
+  data:
+    course:
+      name:
+        20-hour:
+          description_short: Ang 20-hour na kursong ito ay lumakip sa kaibuturan ng
+            computer science at mga konsepto sa pag-program sa mga kursong 2-4.
+          description_student: Ang kursong ito ay binubuo ng 20 oras upang ipakilala
+            ang buod ng computer science at mga konsepto ng programming. Ang kursong
+            ito ay ginawa para magamit sa loob ng silid-paaralan  ng mga baitang ng
+            K-8, at para na rin sa lahat ng edad.
+          description_teacher: Ang kursong ito ay binubuo ng 20 oras upang ipakilala
+            ang buod ng computer science at mga konsepto ng programming. Ang kursong
+            ito ay ginawa para magamit sa loob ng silid-paaralan  ng mga baitang ng
+            K-8, at para na rin sa lahat ng edad.
+          title: Pinabilis na Panimulang Kurso sa CS na Kurso
+        ai-ethics-2021:
+          title: Ang aming Kodigo ng Etika sa AI.
+        ai-temp:
+          title: Paano Gumagana ang AI
+        aiml-2021:
+          title: AI at Machine Learning na Module
+        aiml-2022:
+          description_short: Matuto tungkol sa Artificial Intelligence at Machine
+            Learning
+          title: AI at Machine Learning na Module
+        algebra:
+          description_short: Alamin ang Functional na Pag-Programa sa pamamagitan
+            ng Algebra.
+          description_student: Alamin ang Functional na Pag-Programa sa pamamagitan
+            ng Algebra.
+          description_teacher: Alamin ang Functional na Pag-Programa sa pamamagitan
+            ng Algebra.
+          title: Computer Science sa Algebra
+        algebraa:
+          description_short: Alamin ang Functional na Pag-Programa sa pamamagitan
+            ng Algebra
+          description_student: Alamin ang Functional na Pag-Programa sa pamamagitan
+            ng Algebra
+          description_teacher: Alamin ang Functional na Pag-Programa sa pamamagitan
+            ng Algebra
+        algebrab:
+          description_short: Alamin ang Functional na Pag-Programa sa pamamagitan
+            ng Algebra
+          description_student: Alamin ang Functional na Pag-Programa sa pamamagitan
+            ng Algebra
+          description_teacher: Alamin ang Functional na Pag-Programa sa pamamagitan
+            ng Algebra
+        allthesurveys:
+          description_short: Lugar para i-stage at subukan ang mga surbey ng Code.org
+          title: Lahat ng mga surbey
+        applab-1hour:
+          description_student: Ang workshop na ito ay dinisenyo para magbigay sa mga
+            estudyante ng pangunahing introduksiyon sa App Lab sa 1 oras. Ang mga
+            estudyante ay dapat makakapasok mula sa iba't ibang mga pinaggalingan
+            sa Computer Science at magsayang maglikha ng isang bagay.
+          description_teacher: Ang workshop na ito ay dinisenyo para magbigay sa mga
+            estudyante ng pangunahing introduksiyon sa App Lab sa 1 oras. Ang mga
+            estudyante ay dapat makakapasok mula sa iba't ibang mga pinaggalingan
+            sa Computer Science at magsayang maglikha ng isang bagay.
+          title: App Lab 1 Oras na Workshop
+        applab-2hour:
+          description_student: Ang workshop na ito ay dinisenyo para magbigay sa mga
+            estudyante ng pangunahing introduksyon sa App Lab sa loob ng 2 oras. Ang
+            mga estudyante ay dapat makakapasok mula sa iba't ibang mga pinanggalingan
+            sa Computer Science at masayang maglikha ng isang bagay.
+          description_teacher: Ang workshop na ito ay dinisenyo para magbigay sa mga
+            estudyante ng pangunahing introduksyon sa App Lab sa loob ng 2 oras. Ang
+            mga estudyante ay dapat makakapasok mula sa iba't ibang mga pinanggalingan
+            sa Computer Science at masayang maglikha ng isang bagay.
+          title: App Lab 2 Oras na Workshop
+        applab-intro:
+          description_short: Lumikha ng iyong sariling app sa JavaScript gamit ang
+            alinman sa pag-program na nakabase sa mga bloke o teksto. Kung nakagawa
+            ka na ng ilang pag-program gamit ang mga bloke pahusayin pa ang iyong
+            kakayahan.
+          description_student: Lumikha ng iyong sariling app sa JavaScript gamit ang
+            alinman sa pag-program na nakabase sa mga bloke o teksto. Kung nakagawa
+            ka na ng ilang pag-program gamit ang mga bloke pahusayin pa ang iyong
+            kakayahan.
+          description_teacher: Lumikha ng iyong sariling app sa JavaScript gamit ang
+            alinman sa pag-program na nakabase sa mga bloke o teksto. Kung nakagawa
+            ka na ng ilang pag-program gamit ang mga bloke pahusayin pa ang iyong
+            kakayahan.
+          title: Panimula sa App Lab
+        applab-intro-staging:
+          title: Pambungad sa Staging ng App Lab
+        aquatic:
+          title: 'Minecraft: Paglalakbay sa Aquatic'
+        artist:
+          description_short: Gumuhit ng magagandang larawan at mga disenyo gamit ang
+            Artist!
+          description_student: Gumuhit ng magagandang larawan at mga disenyo gamit
+            ang Artist!
+          description_teacher: Gumuhit ng magagandang larawan at mga disenyo gamit
+            ang Artist!
+          title: Artista
+        aws-demo:
+          title: AWS na Demo
+        basketball:
+          description_short: Gumawa ng isang basketbol na laro
+          description_student: Gumawa ng isang basketbol na laro
+          description_teacher: Gumawa ng isang basketbol na laro
+          title: Gumawa ng isang basketbol na laro
+        colehoc2017:
+          title: 'Hoc 17 - Cole '
+        contagion-pilot:
+          description_short: 'Gumamit ng Sprite Lab upang iprograma ang isang simulasyon
+            mula sa isang lumitaw na virus. '
+          description_student: 'Gumamit ng Sprite Lab upang iprograma ang isang simulasyon
+            mula sa isang lumitaw na virus. '
+          description_teacher: 'Gumamit ng Sprite Lab upang iprograma ang isang simulasyon
+            mula sa isang lumitaw na virus. '
+        counting-csc-2021:
+          title: Nagbibilang kasama si Laurel
+        course1:
+          description_short: Magumpisa sa Course 1 para sa mga nagsisimula palang.
+          description_student: Magsimula sa Kursong 1 para sa mga baguhang magbasa.
+            Ang mga estudyante ay lilikha ng kanilang mga programa sa kompyuter na
+            makakatulong sa kanila na matutong makipagtulungan sa iba, magkaroon ng
+            kakayahan sa paglutas ng problema, at magpumillit sa gitna ng mahihirap
+            na mga gawain. Sa bandang huli ng kursong ito, ang mga estudyante ay lilikha
+            ng kanilang sariling custom na laro o kuwento na maaari nilang ibahagi.
+            Inirerekomenda para sa mga nasa baitang na K-1.
+          description_teacher: Magsimula sa Kursong 1 para sa mga baguhang magbasa.
+            Ang mga estudyante ay lilikha ng kanilang mga programa sa kompyuter na
+            makakatulong sa kanila na matutong makipagtulungan sa iba, magkaroon ng
+            kakayahan sa paglutas ng problema, at magpumillit sa gitna ng mahihirap
+            na mga gawain. Sa bandang huli ng kursong ito, ang mga estudyante ay lilikha
+            ng kanilang sariling custom na laro o kuwento na maaari nilang ibahagi.
+            Inirerekomenda para sa mga nasa baitang na K-1.
+          title: Kurso 1
+        course2:
+          description_short: Panimula sa compute science para sa mga estudyante na
+            marunong magbasa.
+          description_student: Magsimula sa Kursong 2 para sa mga estudyante na marunong
+            magbasa at walang paunang karanasan sa pag-program. Sa kursong ito, ang
+            mga estudyante ay lilikha ng mga program para lumutas ng mga problema
+            at makagawa ng mga inter-aktib na mga laro o mga kuwento na maaari nilang
+            ibahagi. Inirerekoment para sa gradong 2-5.
+          description_teacher: Magsimula sa Kursong 2 para sa mga estudyante na marunong
+            magbasa at walang paunang karanasan sa pag-program. Sa kursong ito, ang
+            mga estudyante ay lilikha ng mga program para lumutas ng mga problema
+            at makagawa ng mga inter-aktib na mga laro o mga kuwento na maaari nilang
+            ibahagi. Inirerekoment para sa gradong 2-5.
+          title: Kursong 2
+        course3:
+          description_short: Sumulong sa mas malalim pa sa pag-program habang bumubuo
+            ng mga laro at mga inter-aktib na mga kuwento. Ito ay isang paraan para
+            masubaybayan ang Kursong 2.
+          description_student: Ang kursong 3 ay dinesenyo para sa mga estudyante na
+            nakakuha na ng Kursong 2. Ang mga estudyante ay susulong sa mas malalim
+            na mga paksa sa pag-program na pinakilala sa mga nakaraang mga kurso para
+            makalikha ng mga makunat na mga solusyon para sa mas kumplikadong mga
+            problema. Sa bandang huli ng kursong ito, ang mga estudyante ay lilikha
+            ng mga inter-aktib na mga kuwento at mga laro na maaari nilang ibahagi
+            sa kahit na sino. Inirerekomenda sa mga nasa gradong 4-5.
+          description_teacher: Ang kursong 3 ay dinesenyo para sa mga estudyante na
+            nakakuha na ng Kursong 2. Ang mga estudyante ay susulong sa mas malalim
+            na mga paksa sa pag-program na pinakilala sa mga nakaraang mga kurso para
+            makalikha ng mga makunat na mga solusyon para sa mas kumplikadong mga
+            problema. Sa bandang huli ng kursong ito, ang mga estudyante ay lilikha
+            ng mga inter-aktib na mga kuwento at mga laro na maaari nilang ibahagi
+            sa kahit na sino. Inirerekomenda sa mga nasa gradong 4-5.
+          title: Kursong 3
+        course4:
+          description_short: Bumuo ng mas kumplikadong mga programa gamit ang mga
+            konsepto gaya ng mga loop at mga functions na may mga parameter. Ito ay
+            isang follow-up ng Kursong 3.
+          description_student: Ang Kursong 4 ay dinisenyo para sa mga estudyante na
+            nakakuha na ng Kursong 2 at 3. Ang mga estudyante ay matututo kung paano
+            harapin ang mga palaisipan na may pataas na kasalimuutan habang sila ay
+            natutong pagsamahin ang iilang mga konsepto habang naglulutas ng bawat
+            hamon. Sa oras na matapos na ang Kursong ito, ang mga estudyante ay lilikha
+            ng mga programa na magpapakita sa kanilang mga kakayahan, kalakip na ang
+            mga loop at mga function na may mga parameter. Inirerekomenda para sa
+            mga nasa gradong 4-8.
+          description_teacher: Ang Kursong 4 ay dinisenyo para sa mga estudyante na
+            nakakuha na ng Kursong 2 at 3. Ang mga estudyante ay matututo kung paano
+            harapin ang mga palaisipan na may pataas na kasalimuutan habang sila ay
+            natutong pagsamahin ang iilang mga konsepto habang naglulutas ng bawat
+            hamon. Sa oras na matapos na ang Kursong ito, ang mga estudyante ay lilikha
+            ng mga programa na magpapakita sa kanilang mga kakayahan, kalakip na ang
+            mga loop at mga function na may mga parameter. Inirerekomenda para sa
+            mga nasa gradong 4-8.
+          title: Kursong 4
+        course4pre:
+          description_short: Isang maikling pagpapakita ng mga konsepto para sa mga
+            estudyante na hindi pa nakakuha ng Kursong 2 at 3.
+          description_student: Isang maikling pagpapakita ng mga konsepto para sa
+            mga estudyante na hindi pa nakakuha ng Kursong 2 at 3.
+          description_teacher: Isang maikling pagpapakita ng mga konsepto para sa
+            mga estudyante na hindi pa nakakuha ng Kursong 2 at 3.
+          title: Paghahanda sa Kursong 4
+        coursea-2017:
+          description_short: Isang panimula sa computer science para sa mga hindi
+            pa marunong magbasa.
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          title: Kursong A
+        coursea-2018:
+          description_short: Isang panimula sa computer science para sa mga hindi
+            pa marunong magbasa.
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          title: Kursong A (2018)
+        coursea-2019:
+          description_short: Isang panimula sa computer science para sa mga hindi
+            pa marunong magbasa.
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          title: Kursong A (2019)
+        coursea-2020:
+          description_short: Isang panimula sa computer science para sa mga hindi
+            pa marunong magbasa.
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          title: Kursong A (2020)
+        coursea-2021:
+          description_short: Isang panimula sa computer science para sa mga hindi
+            pa marunong magbasa.
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Nag-aalok ang kurso a ng kurikulum sa agham ng computer
+            para sa mga nagsisimula na mambabasa, kabilang ang mga mag-aaral sa Kindergarten.
+            Matututo ang mga mag-aaral na mag-program gamit ang mga utos tulad ng
+            mga loop at mga kaganapan. Ang mga aralin na itinampok sa kursong ito
+            ay nagtuturo din sa mga mag-aaral na makahulugan na makipagtulungan sa
+            iba, siyasatin ang iba ' t ibang mga diskarte sa paglutas ng problema,
+            magpatuloy sa harap ng mga mapaghamong gawain, at alamin ang tungkol sa
+            kaligtasan sa internet.
+          title: Kursong A (2021)
+        coursea-2022:
+          description_short: Isang panimula sa computer science para sa mga hindi
+            pa marunong magbasa.
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Nag-aalok ang kurso a ng kurikulum sa agham ng computer
+            para sa mga nagsisimula na mambabasa, kabilang ang mga mag-aaral sa Kindergarten.
+            Matututo ang mga mag-aaral na mag-program gamit ang mga utos tulad ng
+            mga loop at mga kaganapan. Ang mga aralin na itinampok sa kursong ito
+            ay nagtuturo din sa mga mag-aaral na makahulugan na makipagtulungan sa
+            iba, siyasatin ang iba ' t ibang mga diskarte sa paglutas ng problema,
+            magpatuloy sa harap ng mga mapaghamong gawain, at alamin ang tungkol sa
+            kaligtasan sa internet.
+        coursea-2023:
+          description_short: Isang panimula sa computer science para sa mga hindi
+            pa marunong magbasa.
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Nag-aalok ang kurso a ng kurikulum sa agham ng computer
+            para sa mga nagsisimula na mambabasa, kabilang ang mga mag-aaral sa Kindergarten.
+            Matututo ang mga mag-aaral na mag-program gamit ang mga utos tulad ng
+            mga loop at mga kaganapan. Ang mga aralin na itinampok sa kursong ito
+            ay nagtuturo din sa mga mag-aaral na makahulugan na makipagtulungan sa
+            iba, siyasatin ang iba ' t ibang mga diskarte sa paglutas ng problema,
+            magpatuloy sa harap ng mga mapaghamong gawain, at alamin ang tungkol sa
+            kaligtasan sa internet.
+        coursea-2024:
+          description_short: Isang panimula sa computer science para sa mga hindi
+            pa marunong magbasa.
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+        coursea-2025:
+          title: Kursong A
+        coursea-draft:
+          description_short: Isang panimula sa computer science para sa mga bagong
+            mambabasa.
+          title: 'Mga Batayan sa CS: Kurso A'
+        courseb-2017:
+          description_short: Isang panimula sa computer science para sa mga hindi
+            marunong magbasa. (Katulad ng Kursong A, ngunit may mas maraming pagkakaiba
+            para sa mga nakakatandang mga estudyante.)
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          title: Kursong B
+        courseb-2018:
+          description_short: Isang panimula sa computer science para sa mga pre-reader.
+            Katulad ng kurso A, ngunit may idinagdag na lalim ng konsepto.
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          title: Kursong B (2018)
+        courseb-2019:
+          description_short: Isang panimula sa computer science para sa mga pre-reader.
+            Katulad ng kurso A, ngunit may idinagdag na lalim ng konsepto.
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          title: Kursong B (2019)
+        courseb-2020:
+          description_short: Isang panimula sa computer science para sa mga pre-reader.
+            Katulad ng kurso A, ngunit may idinagdag na lalim ng konsepto.
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          title: Kursong B (2020)
+        courseb-2021:
+          description_short: Isang panimula sa computer science para sa mga pre-reader.
+            Katulad ng kurso A, ngunit may idinagdag na lalim ng konsepto.
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Binuo namin ang kurso B na nasa isip ang mga unang
+            baitang. Habang ang mga konsepto sa Kurso b ay katumbas ng mga nasa kurso
+            a, natututo ang mga mag-aaral ng mas sopistikadong mga aktibidad na hindi
+            naka-plug at nagtatrabaho sa pamamagitan ng mas maraming iba ' t ibang
+            mga puzzle. Matututuhan ng mga mag-aaral ang mga pangunahing kaalaman
+            sa programming, mga diskarte sa pakikipagtulungan, pagsisiyasat at mga
+            kritikal na kasanayan sa pag-iisip, pagtitiyaga sa harap ng kahirapan,
+            at kaligtasan sa internet. Sa pagtatapos ng kursong ito, ang mga mag-aaral
+            ay lumilikha ng mga laro sa kapaligiran ng programming ng Play Lab.
+          title: Kursong B (2021)
+        courseb-2022:
+          description_short: Isang panimula sa computer science para sa mga pre-reader.
+            Katulad ng kurso A, ngunit may idinagdag na lalim ng konsepto.
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Binuo namin ang kurso B na nasa isip ang mga unang
+            baitang. Habang ang mga konsepto sa Kurso b ay katumbas ng mga nasa kurso
+            a, natututo ang mga mag-aaral ng mas sopistikadong mga aktibidad na hindi
+            naka-plug at nagtatrabaho sa pamamagitan ng mas maraming iba ' t ibang
+            mga puzzle. Matututuhan ng mga mag-aaral ang mga pangunahing kaalaman
+            sa programming, mga diskarte sa pakikipagtulungan, pagsisiyasat at mga
+            kritikal na kasanayan sa pag-iisip, pagtitiyaga sa harap ng kahirapan,
+            at kaligtasan sa internet. Sa pagtatapos ng kursong ito, ang mga mag-aaral
+            ay lumilikha ng mga laro sa kapaligiran ng programming ng Play Lab.
+        courseb-2023:
+          description_short: Isang panimula sa computer science para sa mga pre-reader.
+            Katulad ng kurso A, ngunit may idinagdag na lalim ng konsepto.
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Binuo namin ang kurso B na nasa isip ang mga unang
+            baitang. Habang ang mga konsepto sa Kurso b ay katumbas ng mga nasa kurso
+            a, natututo ang mga mag-aaral ng mas sopistikadong mga aktibidad na hindi
+            naka-plug at nagtatrabaho sa pamamagitan ng mas maraming iba ' t ibang
+            mga puzzle. Matututuhan ng mga mag-aaral ang mga pangunahing kaalaman
+            sa programming, mga diskarte sa pakikipagtulungan, pagsisiyasat at mga
+            kritikal na kasanayan sa pag-iisip, pagtitiyaga sa harap ng kahirapan,
+            at kaligtasan sa internet. Sa pagtatapos ng kursong ito, ang mga mag-aaral
+            ay lumilikha ng mga laro sa kapaligiran ng programming ng Play Lab.
+        courseb-2024:
+          description_short: Isang panimula sa computer science para sa mga pre-reader.
+            Katulad ng kurso A, ngunit may idinagdag na lalim ng konsepto.
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+        courseb-2025:
+          title: Kursong B
+        courseb-draft:
+          description_short: Isang panimula sa computer science para sa mga bagong
+            mambabasa.
+          title: 'Mga Batayan sa CS: Kurso B'
+        coursec-2017:
+          description_short: Alamin ang mga pangunahing alituntunin ng computer science
+            at lumikha ng iyong sariling sining, mga kuwento, at mga laro.
+          description_student: Lumikha ng mga programa gamit ang pagsunod-sunod, mga
+            loops, at mga pangyayari. Isalin ang iyong mga inisyal sa binary, siyasatin
+            ang iba't ibang mga pamamaraan sa paglutas ng problema, at matuto kung
+            paano tutugon sa cyberbullying. Sa dulo ng kurso, lilikha ng sarili mong
+            laro o istorya na maaari mong ibahagi!
+          description_teacher: Lumikha ng mga programa gamit ang pagsunod-sunod, mga
+            loops, at mga pangyayari. Isalin ang iyong mga inisyal sa binary, siyasatin
+            ang iba't ibang mga pamamaraan sa paglutas ng problema, at matuto kung
+            paano tutugon sa cyberbullying. Sa dulo ng kurso, lilikha ng sarili mong
+            laro o istorya na maaari mong ibahagi!
+          title: Kursong C
+        coursec-2018:
+          description_short: Alamin ang mga pangunahing alituntunin ng computer science
+            at lumikha ng iyong sariling sining, mga kuwento, at mga laro.
+          description_student: Lumikha ng mga programa gamit ang pagsunod-sunod, mga
+            loops, at mga pangyayari. Isalin ang iyong mga inisyal sa binary, siyasatin
+            ang iba't ibang mga pamamaraan sa paglutas ng problema, at matuto kung
+            paano tutugon sa cyberbullying. Sa dulo ng kurso, lilikha ng sarili mong
+            laro o istorya na maaari mong ibahagi!
+          description_teacher: Lumikha ng mga programa gamit ang pagsunod-sunod, mga
+            loops, at mga pangyayari. Isalin ang iyong mga inisyal sa binary, siyasatin
+            ang iba't ibang mga pamamaraan sa paglutas ng problema, at matuto kung
+            paano tutugon sa cyberbullying. Sa dulo ng kurso, lilikha ng sarili mong
+            laro o istorya na maaari mong ibahagi!
+          title: Kursong C (2018)
+        coursec-2019:
+          description_short: Alamin ang mga pangunahing alituntunin ng computer science
+            at lumikha ng iyong sariling sining, mga kuwento, at mga laro.
+          description_student: Lumikha ng mga programa gamit ang pagsunod-sunod, mga
+            loops, at mga pangyayari. Isalin ang iyong mga inisyal sa binary, siyasatin
+            ang iba't ibang mga pamamaraan sa paglutas ng problema, at matuto kung
+            paano tutugon sa cyberbullying. Sa dulo ng kurso, lilikha ng sarili mong
+            laro o istorya na maaari mong ibahagi!
+          description_teacher: Lumikha ng mga programa gamit ang pagsunod-sunod, mga
+            loops, at mga pangyayari. Isalin ang iyong mga inisyal sa binary, siyasatin
+            ang iba't ibang mga pamamaraan sa paglutas ng problema, at matuto kung
+            paano tutugon sa cyberbullying. Sa dulo ng kurso, lilikha ng sarili mong
+            laro o istorya na maaari mong ibahagi!
+          title: Kursong C (2019)
+        coursec-2020:
+          description_short: Alamin ang mga pangunahing alituntunin ng computer science
+            at lumikha ng iyong sariling sining, mga kuwento, at mga laro.
+          description_student: Lumikha ng mga programa gamit ang pagsunod-sunod, mga
+            loops, at mga pangyayari. Isalin ang iyong mga inisyal sa binary, siyasatin
+            ang iba't ibang mga pamamaraan sa paglutas ng problema, at matuto kung
+            paano tutugon sa cyberbullying. Sa dulo ng kurso, lilikha ng sarili mong
+            laro o istorya na maaari mong ibahagi!
+          description_teacher: Lumikha ng mga programa gamit ang pagsunod-sunod, mga
+            loops, at mga pangyayari. Isalin ang iyong mga inisyal sa binary, siyasatin
+            ang iba't ibang mga pamamaraan sa paglutas ng problema, at matuto kung
+            paano tutugon sa cyberbullying. Sa dulo ng kurso, lilikha ng sarili mong
+            laro o istorya na maaari mong ibahagi!
+          title: Kursong C (2020)
+        coursec-2021:
+          description_short: Alamin ang mga pangunahing alituntunin ng computer science
+            at lumikha ng iyong sariling sining, mga kuwento, at mga laro.
+          description_student: Lumikha ng mga programa gamit ang pagsunod-sunod, mga
+            loops, at mga pangyayari. Isalin ang iyong mga inisyal sa binary, siyasatin
+            ang iba't ibang mga pamamaraan sa paglutas ng problema, at matuto kung
+            paano tutugon sa cyberbullying. Sa dulo ng kurso, lilikha ng sarili mong
+            laro o istorya na maaari mong ibahagi!
+          description_teacher: Bumuo kami ng kurso C para sa mga mag-aaral sa ikalawang
+            baitang. Ang mga mag-aaral ay lilikha ng mga programa na may pagkakasunud-sunod,
+            mga loop, at mga kaganapan. Susuriin nila ang mga diskarte sa paglutas
+            ng problema at bubuo ng mga diskarte para sa pagbuo ng mga positibong
+            komunidad kapwa online at offline. Sa pagtatapos ng kurso, ang mga mag-aaral
+            ay lilikha ng mga interactive na laro na maaari nilang ibahagi.
+          title: Kursong C (2021)
+        coursec-2022:
+          description_short: Alamin ang mga pangunahing alituntunin ng computer science
+            at lumikha ng iyong sariling sining, mga kuwento, at mga laro.
+          description_student: Lumikha ng mga programa gamit ang pagsunod-sunod, mga
+            loops, at mga pangyayari. Isalin ang iyong mga inisyal sa binary, siyasatin
+            ang iba't ibang mga pamamaraan sa paglutas ng problema, at matuto kung
+            paano tutugon sa cyberbullying. Sa dulo ng kurso, lilikha ng sarili mong
+            laro o istorya na maaari mong ibahagi!
+          description_teacher: Bumuo kami ng kurso C para sa mga mag-aaral sa ikalawang
+            baitang. Ang mga mag-aaral ay lilikha ng mga programa na may pagkakasunud-sunod,
+            mga loop, at mga kaganapan. Susuriin nila ang mga diskarte sa paglutas
+            ng problema at bubuo ng mga diskarte para sa pagbuo ng mga positibong
+            komunidad kapwa online at offline. Sa pagtatapos ng kurso, ang mga mag-aaral
+            ay lilikha ng mga interactive na laro na maaari nilang ibahagi.
+        coursec-2023:
+          description_short: Alamin ang mga pangunahing alituntunin ng computer science
+            at lumikha ng iyong sariling sining, mga kuwento, at mga laro.
+          description_student: Lumikha ng mga programa gamit ang pagsunod-sunod, mga
+            loops, at mga pangyayari. Isalin ang iyong mga inisyal sa binary, siyasatin
+            ang iba't ibang mga pamamaraan sa paglutas ng problema, at matuto kung
+            paano tutugon sa cyberbullying. Sa dulo ng kurso, lilikha ng sarili mong
+            laro o istorya na maaari mong ibahagi!
+          description_teacher: Bumuo kami ng kurso C para sa mga mag-aaral sa ikalawang
+            baitang. Ang mga mag-aaral ay lilikha ng mga programa na may pagkakasunud-sunod,
+            mga loop, at mga kaganapan. Susuriin nila ang mga diskarte sa paglutas
+            ng problema at bubuo ng mga diskarte para sa pagbuo ng mga positibong
+            komunidad kapwa online at offline. Sa pagtatapos ng kurso, ang mga mag-aaral
+            ay lilikha ng mga interactive na laro na maaari nilang ibahagi.
+        coursec-2024:
+          description_short: Alamin ang mga pangunahing alituntunin ng computer science
+            at lumikha ng iyong sariling sining, mga kuwento, at mga laro.
+          description_student: Lumikha ng mga programa gamit ang pagsunod-sunod, mga
+            loops, at mga pangyayari. Isalin ang iyong mga inisyal sa binary, siyasatin
+            ang iba't ibang mga pamamaraan sa paglutas ng problema, at matuto kung
+            paano tutugon sa cyberbullying. Sa dulo ng kurso, lilikha ng sarili mong
+            laro o istorya na maaari mong ibahagi!
+        coursec-2025:
+          title: Kursong C
+        coursec-draft:
+          description_short: Alamin ang mga pangunahing alituntunin ng computer science
+            at lumikha ng iyong sariling sining, mga kuwento, at mga laro.
+          title: 'Mga Batayan sa CS: Kurso C'
+        coursed-2017:
+          description_short: Mabilis na dinaanan ang mga konsepto mula sa Kursong
+            C, pagkatapos ay pupunta pa tayo sa mga algoritmo, mga naka-nest na mga
+            loop, mga kondisyonal, at iba pa.
+          title: Kursong D
+        coursed-2018:
+          title: Bagong Kursong D na Iskript
+        coursed-2019:
+          description_student: Nabuo ng mga mag-aaral ang kanilang pag-unawa sa mga
+            loop, kondisyon, at mga event. Higit pa sa coding, natututo ang mga mag-aaral
+            tungkol sa digital citizenship.
+          description_teacher: Nabuo ng mga mag-aaral ang kanilang pag-unawa sa mga
+            loop, kondisyon, at mga event. Higit pa sa coding, natututo ang mga mag-aaral
+            tungkol sa digital citizenship.
+          title: Kursong D (2019)
+        coursed-2020:
+          description_student: Nabuo ng mga mag-aaral ang kanilang pag-unawa sa mga
+            loop, kondisyon, at mga event. Higit pa sa coding, natututo ang mga mag-aaral
+            tungkol sa digital citizenship.
+          description_teacher: Nabuo ng mga mag-aaral ang kanilang pag-unawa sa mga
+            loop, kondisyon, at mga event. Higit pa sa coding, natututo ang mga mag-aaral
+            tungkol sa digital citizenship.
+          title: Kursong D (2020)
+        coursed-2021:
+          description_student: Alamin ang tungkol sa mga loop, kondisyon, at mga kaganapan.
+            Higit pa sa coding, alamin ang tungkol sa digital citizenship.
+          description_teacher: 'Lumikha kami ng courseD para sa mga mag-aaral sa ikatlong
+            baitang.  Ang kurso ay nagsisimula sa isang pagsusuri ng mga konsepto
+            na matatagpuan sa mga naunang kurso, kabilang ang mga loop at mga kaganapan.
+            Pagkaraan, bubuo ng mga mag-aaral ang kanilang pag-unawa sa mga algorithm,
+            nested loops, habang ang mga loop, conditionals, at marami pa. '
+        coursed-2022:
+          description_student: Alamin ang tungkol sa mga loop, kondisyon, at mga kaganapan.
+            Higit pa sa coding, alamin ang tungkol sa digital citizenship.
+          description_teacher: 'Lumikha kami ng courseD para sa mga mag-aaral sa ikatlong
+            baitang.  Ang kurso ay nagsisimula sa isang pagsusuri ng mga konsepto
+            na matatagpuan sa mga naunang kurso, kabilang ang mga loop at mga kaganapan.
+            Pagkaraan, bubuo ng mga mag-aaral ang kanilang pag-unawa sa mga algorithm,
+            nested loops, habang ang mga loop, conditionals, at marami pa. '
+        coursed-2023:
+          description_student: Alamin ang tungkol sa mga loop, kondisyon, at mga kaganapan.
+            Higit pa sa coding, alamin ang tungkol sa digital citizenship.
+          description_teacher: 'Lumikha kami ng courseD para sa mga mag-aaral sa ikatlong
+            baitang.  Ang kurso ay nagsisimula sa isang pagsusuri ng mga konsepto
+            na matatagpuan sa mga naunang kurso, kabilang ang mga loop at mga kaganapan.
+            Pagkaraan, bubuo ng mga mag-aaral ang kanilang pag-unawa sa mga algorithm,
+            nested loops, habang ang mga loop, conditionals, at marami pa. '
+        coursed-2024:
+          description_student: Alamin ang tungkol sa mga loop, kondisyon, at mga kaganapan.
+            Higit pa sa coding, alamin ang tungkol sa digital citizenship.
+        coursed-2025:
+          title: Kursong D
+        coursed-draft:
+          description_short: Alamin ang mga pangunahing alituntunin ng computer science
+            at lumikha ng iyong sariling sining, mga kuwento, at mga laro.
+          title: 'Mga Pundamental sa CS: Kursong D'
+        coursed-ramp:
+          title: 'Mga Pundamental sa CS: Kursong D'
+        coursee-2017:
+          description_short: Madaling dumaan sa mga konsepto sa Kursong C & D at pagkatapos
+            ay pumunta pa sa mga function.
+          description_student: Magsimulang mag-code gamit ang mga algoritmo, mga loop,
+            mga kondisyonal, at mga pangyayari at pagkatapos ay pupunta ka sa mga
+            function. Sa ikalawang bahagi ng kursong ito, magdisenyo at maglikha ng
+            capstone na proyekto na maaari mong ibahagi sa iyong mga kaibigan at pamilya.
+          description_teacher: Magsimulang mag-code gamit ang mga algoritmo, mga loop,
+            mga kondisyonal, at mga pangyayari at pagkatapos ay pupunta ka sa mga
+            function. Sa ikalawang bahagi ng kursong ito, magdisenyo at maglikha ng
+            capstone na proyekto na maaari mong ibahagi sa iyong mga kaibigan at pamilya.
+          title: Kursong E
+        coursee-2018:
+          description_student: Magsimulang mag-code gamit ang mga algoritmo, mga loop,
+            mga kondisyonal, at mga pangyayari at pagkatapos ay pupunta ka sa mga
+            function. Sa ikalawang bahagi ng kursong ito, magdisenyo at maglikha ng
+            capstone na proyekto na maaari mong ibahagi sa iyong mga kaibigan at pamilya.
+          description_teacher: Magsimulang mag-code gamit ang mga algoritmo, mga loop,
+            mga kondisyonal, at mga pangyayari at pagkatapos ay pupunta ka sa mga
+            function. Sa ikalawang bahagi ng kursong ito, magdisenyo at maglikha ng
+            capstone na proyekto na maaari mong ibahagi sa iyong mga kaibigan at pamilya.
+          title: Kursong E (2018)
+        coursee-2019:
+          description_student: Magsimulang mag-code gamit ang mga algoritmo, mga loop,
+            mga kondisyonal, at mga pangyayari at pagkatapos ay pupunta ka sa mga
+            function. Sa ikalawang bahagi ng kursong ito, magdisenyo at maglikha ng
+            capstone na proyekto na maaari mong ibahagi sa iyong mga kaibigan at pamilya.
+          description_teacher: Magsimulang mag-code gamit ang mga algoritmo, mga loop,
+            mga kondisyonal, at mga pangyayari at pagkatapos ay pupunta ka sa mga
+            function. Sa ikalawang bahagi ng kursong ito, magdisenyo at maglikha ng
+            capstone na proyekto na maaari mong ibahagi sa iyong mga kaibigan at pamilya.
+          title: Kursong E (2019)
+        coursee-2020:
+          description_student: Magsimulang mag-code gamit ang mga algoritmo, mga loop,
+            mga kondisyonal, at mga pangyayari at pagkatapos ay pupunta ka sa mga
+            function. Sa ikalawang bahagi ng kursong ito, magdisenyo at maglikha ng
+            capstone na proyekto na maaari mong ibahagi sa iyong mga kaibigan at pamilya.
+          description_teacher: Magsimulang mag-code gamit ang mga algoritmo, mga loop,
+            mga kondisyonal, at mga pangyayari at pagkatapos ay pupunta ka sa mga
+            function. Sa ikalawang bahagi ng kursong ito, magdisenyo at maglikha ng
+            capstone na proyekto na maaari mong ibahagi sa iyong mga kaibigan at pamilya.
+          title: Kursong E (2020)
+        coursee-2021:
+          description_short: Alamin ang mga pangunahing kaalaman ng mga sprite, nested
+            loop, at function.
+          description_student: Simulan ang pag-coding sa mga algorithm, kaganapan,
+            loop, kondisyon, at pag-andar! Sa pagtatapos ng kursong ito, magdisenyo
+            at lumikha ng isang laro o pagguhit na maaari mong ibahagi sa iyong mga
+            kaibigan at pamilya.
+          description_teacher: Lumikha kami ng kurso E para sa mga mag-aaral sa ika-apat
+            na baitang. Ang kurso ay nagsisimula sa isang pagpapakilala sa Sprite
+            Lab programming tool. Matututuhan ng mga mag-aaral na gumawa ng masaya,
+            interactive na mga proyekto na nagpapatibay sa kung ano ang matututunan
+            nila tungkol sa kaligtasan sa online. Kasunod ng mga araling ito, ang
+            mga mag-aaral ay makikibahagi sa mas kumplikadong pag-coding. Malalaman
+            ng mga mag-aaral ang tungkol sa nested loops, function, at conditionals.
+            Sa pagtatapos ng kurso, pagsamahin ng mga mag-aaral ang mga konseptong
+            ito upang malutas ang mga mapaghamong puzzle. Ang kurso ay nagtatapos
+            sa isang bukas na proyekto kung saan ang mga mag-aaral ay lumilikha ng
+            isang laro o pagguhit.
+          title: Kursong E (2021)
+        coursee-2022:
+          description_short: Alamin ang mga pangunahing kaalaman ng mga sprite, nested
+            loop, at function.
+          description_student: Simulan ang pag-coding sa mga algorithm, kaganapan,
+            loop, kondisyon, at pag-andar! Sa pagtatapos ng kursong ito, magdisenyo
+            at lumikha ng isang laro o pagguhit na maaari mong ibahagi sa iyong mga
+            kaibigan at pamilya.
+          description_teacher: Lumikha kami ng kurso E para sa mga mag-aaral sa ika-apat
+            na baitang. Ang kurso ay nagsisimula sa isang pagpapakilala sa Sprite
+            Lab programming tool. Matututuhan ng mga mag-aaral na gumawa ng masaya,
+            interactive na mga proyekto na nagpapatibay sa kung ano ang matututunan
+            nila tungkol sa kaligtasan sa online. Kasunod ng mga araling ito, ang
+            mga mag-aaral ay makikibahagi sa mas kumplikadong pag-coding. Malalaman
+            ng mga mag-aaral ang tungkol sa nested loops, function, at conditionals.
+            Sa pagtatapos ng kurso, pagsamahin ng mga mag-aaral ang mga konseptong
+            ito upang malutas ang mga mapaghamong puzzle. Ang kurso ay nagtatapos
+            sa isang bukas na proyekto kung saan ang mga mag-aaral ay lumilikha ng
+            isang laro o pagguhit.
+        coursee-2023:
+          description_short: Alamin ang mga pangunahing kaalaman ng mga sprite, nested
+            loop, at function.
+          description_student: Simulan ang pag-coding sa mga algorithm, kaganapan,
+            loop, kondisyon, at pag-andar! Sa pagtatapos ng kursong ito, magdisenyo
+            at lumikha ng isang laro o pagguhit na maaari mong ibahagi sa iyong mga
+            kaibigan at pamilya.
+          description_teacher: Lumikha kami ng kurso E para sa mga mag-aaral sa ika-apat
+            na baitang. Ang kurso ay nagsisimula sa isang pagpapakilala sa Sprite
+            Lab programming tool. Matututuhan ng mga mag-aaral na gumawa ng masaya,
+            interactive na mga proyekto na nagpapatibay sa kung ano ang matututunan
+            nila tungkol sa kaligtasan sa online. Kasunod ng mga araling ito, ang
+            mga mag-aaral ay makikibahagi sa mas kumplikadong pag-coding. Malalaman
+            ng mga mag-aaral ang tungkol sa nested loops, function, at conditionals.
+            Sa pagtatapos ng kurso, pagsamahin ng mga mag-aaral ang mga konseptong
+            ito upang malutas ang mga mapaghamong puzzle. Ang kurso ay nagtatapos
+            sa isang bukas na proyekto kung saan ang mga mag-aaral ay lumilikha ng
+            isang laro o pagguhit.
+        coursee-2024:
+          description_short: Alamin ang mga pangunahing kaalaman ng mga sprite, nested
+            loop, at function.
+          description_student: Simulan ang pag-coding sa mga algorithm, kaganapan,
+            loop, kondisyon, at pag-andar! Sa pagtatapos ng kursong ito, magdisenyo
+            at lumikha ng isang laro o pagguhit na maaari mong ibahagi sa iyong mga
+            kaibigan at pamilya.
+        coursee-2025:
+          title: Kursong E
+        coursee-draft:
+          description_short: Alamin ang mga pangunahing alituntunin ng computer science
+            at lumikha ng iyong sariling sining, mga kuwento, at mga laro.
+          title: 'Mga Batayan sa CS: Kurso E'
+        coursee-ramp:
+          title: coursee-ramp
+        coursef-2017:
+          description_short: Alamin ang lahat ng mga konsepto sa mga Pangunahing Kaalaman
+            sa Computer Science at maglikha ng iyong sariling sining, kuwento o laro.
+          description_student: Matutong gumami sa iba't ibang uri ng mga loop, mga
+            event, mga function, at mga kondisyonal. Siyasatin ang iba't ibang mga
+            pamamaraan sa paglutas ng mga problema at talakayain ang mga epekto ng
+            computing at internet sa lipunan. Sa ikalawang bahagi ng kursong ito,
+            magdisenyo at maglikha ng isang capstone na proyekto na maaari mong ibahagi
+            sa mga kaibigan at pamilya.
+          description_teacher: Matutong gumami sa iba't ibang uri ng mga loop, mga
+            event, mga function, at mga kondisyonal. Siyasatin ang iba't ibang mga
+            pamamaraan sa paglutas ng mga problema at talakayain ang mga epekto ng
+            computing at internet sa lipunan. Sa ikalawang bahagi ng kursong ito,
+            magdisenyo at maglikha ng isang capstone na proyekto na maaari mong ibahagi
+            sa mga kaibigan at pamilya.
+          title: Kursong F
+        coursef-2018:
+          description_short: Alamin ang lahat ng mga konsepto sa mga Pangunahing Kaalaman
+            sa Computer Science at maglikha ng iyong sariling sining, kuwento o laro.
+          description_student: Matutong gumami sa iba't ibang uri ng mga loop, mga
+            event, mga function, at mga kondisyonal. Siyasatin ang iba't ibang mga
+            pamamaraan sa paglutas ng mga problema at talakayain ang mga epekto ng
+            computing at internet sa lipunan. Sa ikalawang bahagi ng kursong ito,
+            magdisenyo at maglikha ng isang capstone na proyekto na maaari mong ibahagi
+            sa mga kaibigan at pamilya.
+          description_teacher: Matutong gumami sa iba't ibang uri ng mga loop, mga
+            event, mga function, at mga kondisyonal. Siyasatin ang iba't ibang mga
+            pamamaraan sa paglutas ng mga problema at talakayain ang mga epekto ng
+            computing at internet sa lipunan. Sa ikalawang bahagi ng kursong ito,
+            magdisenyo at maglikha ng isang capstone na proyekto na maaari mong ibahagi
+            sa mga kaibigan at pamilya.
+          title: Kursong F (2018)
+        coursef-2019:
+          description_short: Alamin ang lahat ng mga konsepto sa mga Pangunahing Kaalaman
+            sa Computer Science at maglikha ng iyong sariling sining, kuwento o laro.
+          description_student: Matutong gumami sa iba't ibang uri ng mga loop, mga
+            event, mga function, at mga kondisyonal. Siyasatin ang iba't ibang mga
+            pamamaraan sa paglutas ng mga problema at talakayain ang mga epekto ng
+            computing at internet sa lipunan. Sa ikalawang bahagi ng kursong ito,
+            magdisenyo at maglikha ng isang capstone na proyekto na maaari mong ibahagi
+            sa mga kaibigan at pamilya.
+          description_teacher: Matutong gumami sa iba't ibang uri ng mga loop, mga
+            event, mga function, at mga kondisyonal. Siyasatin ang iba't ibang mga
+            pamamaraan sa paglutas ng mga problema at talakayain ang mga epekto ng
+            computing at internet sa lipunan. Sa ikalawang bahagi ng kursong ito,
+            magdisenyo at maglikha ng isang capstone na proyekto na maaari mong ibahagi
+            sa mga kaibigan at pamilya.
+          title: Kursong F (2019)
+        coursef-2020:
+          description_short: Alamin ang lahat ng mga konsepto sa mga Pangunahing Kaalaman
+            sa Computer Science at maglikha ng iyong sariling sining, kuwento o laro.
+          description_student: Matutong gumami sa iba't ibang uri ng mga loop, mga
+            event, mga function, at mga kondisyonal. Siyasatin ang iba't ibang mga
+            pamamaraan sa paglutas ng mga problema at talakayain ang mga epekto ng
+            computing at internet sa lipunan. Sa ikalawang bahagi ng kursong ito,
+            magdisenyo at maglikha ng isang capstone na proyekto na maaari mong ibahagi
+            sa mga kaibigan at pamilya.
+          description_teacher: Matutong gumami sa iba't ibang uri ng mga loop, mga
+            event, mga function, at mga kondisyonal. Siyasatin ang iba't ibang mga
+            pamamaraan sa paglutas ng mga problema at talakayain ang mga epekto ng
+            computing at internet sa lipunan. Sa ikalawang bahagi ng kursong ito,
+            magdisenyo at maglikha ng isang capstone na proyekto na maaari mong ibahagi
+            sa mga kaibigan at pamilya.
+          title: Kursong F (2020)
+        coursef-2021:
+          description_short: Alamin ang lahat ng mga konsepto sa mga Pangunahing Kaalaman
+            sa Computer Science at maglikha ng iyong sariling sining, kuwento o laro.
+          description_student: Alamin na mag-code sa mga sprite, variable, at mga
+            loop at talakayin ang mga epekto sa lipunan ng computing at internet.
+            Sa pagtatapos ng kursong ito, magdisenyo at lumikha ng isang proyekto
+            na maaari mong ibahagi sa mga kaibigan at pamilya.
+          description_teacher: Lumikha kami ng kurso F para sa mga mag-aaral sa ikalimang
+            baitang. Nagsisimula ang kurso sa pamamagitan ng pagtingin sa kung paano
+            gumawa ng mga pagpipilian ang mga gumagamit sa mga app na ginagamit nila.
+            Pagkatapos ay natututo ang mga mag-aaral na gumawa ng iba ' t ibang mga
+            Sprite Lab app na nag-aalok din ng mga pagpipilian para sa gumagamit.
+            Sa mga susunod na aralin sa kurso, matututunan ng mga mag-aaral ang mas
+            advanced na mga konsepto, kabilang ang mga variable at "para sa" mga loop.
+            Ang mga mag-aaral ay binibigyan ng higit na awtonomiya at higit pang mga
+            pagpipilian sa buong kursong ito. Sa pagtatapos ng kurso, ang mga mag-aaral
+            ay lumikha ng mga interactive na proyekto at likhang sining upang ibahagi
+            sa kanilang mga kaibigan at pamilya.
+          title: Kursong F (2021)
+        coursef-2022:
+          description_short: Alamin ang lahat ng mga konsepto sa mga Pangunahing Kaalaman
+            sa Computer Science at maglikha ng iyong sariling sining, kuwento o laro.
+          description_teacher: Lumikha kami ng kurso F para sa mga mag-aaral sa ikalimang
+            baitang. Nagsisimula ang kurso sa pamamagitan ng pagtingin sa kung paano
+            gumawa ng mga pagpipilian ang mga gumagamit sa mga app na ginagamit nila.
+            Pagkatapos ay natututo ang mga mag-aaral na gumawa ng iba ' t ibang mga
+            Sprite Lab app na nag-aalok din ng mga pagpipilian para sa gumagamit.
+            Sa mga susunod na aralin sa kurso, malalaman ng mga mag-aaral ang tungkol
+            sa mga variable sa iba ' t ibang mga konteksto. Ang mga mag-aaral ay binibigyan
+            ng higit na awtonomiya at higit pang mga pagpipilian sa buong kursong
+            ito. Sa pagtatapos ng kurso, ang mga mag-aaral ay lumikha ng mga interactive
+            na proyekto upang ibahagi sa kanilang mga kaibigan at pamilya.
+        coursef-2022-pilot:
+          description_short: Alamin ang lahat ng mga konsepto sa mga Pangunahing Kaalaman
+            sa Computer Science at maglikha ng iyong sariling sining, kuwento o laro.
+        coursef-2023:
+          description_short: Alamin ang lahat ng mga konsepto sa mga Pangunahing Kaalaman
+            sa Computer Science at maglikha ng iyong sariling sining, kuwento o laro.
+          description_teacher: Lumikha kami ng kurso F para sa mga mag-aaral sa ikalimang
+            baitang. Nagsisimula ang kurso sa pamamagitan ng pagtingin sa kung paano
+            gumawa ng mga pagpipilian ang mga gumagamit sa mga app na ginagamit nila.
+            Pagkatapos ay natututo ang mga mag-aaral na gumawa ng iba ' t ibang mga
+            Sprite Lab app na nag-aalok din ng mga pagpipilian para sa gumagamit.
+            Sa mga susunod na aralin sa kurso, malalaman ng mga mag-aaral ang tungkol
+            sa mga variable sa iba ' t ibang mga konteksto. Ang mga mag-aaral ay binibigyan
+            ng higit na awtonomiya at higit pang mga pagpipilian sa buong kursong
+            ito. Sa pagtatapos ng kurso, ang mga mag-aaral ay lumikha ng mga interactive
+            na proyekto upang ibahagi sa kanilang mga kaibigan at pamilya.
+        coursef-2024:
+          description_short: Alamin ang lahat ng mga konsepto sa mga Pangunahing Kaalaman
+            sa Computer Science at maglikha ng iyong sariling sining, kuwento o laro.
+        coursef-2025:
+          title: Kursong F
+        coursef-draft:
+          description_short: Alamin ang mga pangunahing alituntunin ng computer science
+            at lumikha ng iyong sariling sining, mga kuwento, at mga laro.
+          title: 'Mga Batayan sa CS: Kurso F'
+        craft17:
+          title: Craft17 Pag-unlad na Iskript
+        csa-self-paced-pl:
+          description_teacher: Idinisenyo ang modyul na ito upang i-orient ka sa mga
+            tool na iyong gagamitin upang suportahan ang pag-aaral ng mag-aaral habang
+            nagtuturo ng CSA.
+          title: Paggamit sa Code.org para sa CSA na Mga Pilot na Guro
+        csa-u8-dev:
+          title: Pagpapaunlad ng Yunit 8 ng CSA
+        csa5-exemplars:
+          title: Yunit 5 - Pagbibigay ng Organisasyon ng Mga Bagay [Mga Halimbawa]
+        csd-2017:
+          assignment_family_title: Mga Natuklasan sa Computer Science
+        csd-2018:
+          assignment_family_title: Mga Natuklasan sa Computer Science
+        csd-2023:
+          title: Mga Natuklasan sa Computer Science
+        csd1-old:
+          description_short: 2016/2017 Draft ng CSD Yunit 1
+          description_student: Ito ang orihinal na draft ng CSD Yunit 1, orihinal
+            na nailathala noong taglagas ng 2016. Ang bersyong ito ay pinaliktan ng
+            nang mas bagong yunit sa studio.code.org/s/csd1-2019 at mananatiling magagamit
+            lang hanggang sa ika-1 ng Hulyo, 2017.
+          description_teacher: Ito ang orihinal na draft ng CSD Yunit 1, orihinal
+            na nailathala noong taglagas ng 2016. Ang bersyong ito ay pinaliktan ng
+            nang mas bagong yunit sa studio.code.org/s/csd1-2019 at mananatiling magagamit
+            lang hanggang sa ika-1 ng Hulyo, 2017.
+          title: CSD Yunit 1 (LUMA NA)
+        csd2-old:
+          description_short: Pagbuo ng Web
+          title: CSD Yunit 2 (LUMA NA)
+        csd2-virtual:
+          description_short: Matutong bumuo ng iyong sariling we site sa Web Lab.
+        csd3-1819draft:
+          description_short: " Matutong mag-program ng mga animasyon, inter-aktib
+            na sining, at mga laro sa Game Lab."
+        csd3-old:
+          description_short: 2016/2017 Draft ng CSD Yunit 3
+          description_student: Ito ay ang orihinal na draft ng CSD Yunit 3, na inilabas
+            noong taglagas ng 2016. Maliban nalang kung mayroon kang mga estudyante
+            na kasalukuyang gumagamit sa kursong ito, dapat mong gamitin sa halip
+            ang mas bagong bersyon ng unit na ito sa studio.code.org/s/csd3-2019 -
+            ang orihinal na draft na ito ay mananatiling magagamit lang hanggang sa
+            ika-1 ng Hulyo, 2017.
+          description_teacher: Ito ay ang orihinal na draft ng CSD Yunit 3, na inilabas
+            noong taglagas ng 2016. Maliban nalang kung mayroon kang mga estudyante
+            na kasalukuyang gumagamit sa kursong ito, dapat mong gamitin sa halip
+            ang mas bagong bersyon ng unit na ito sa studio.code.org/s/csd3-2019 -
+            ang orihinal na draft na ito ay mananatiling magagamit lang hanggang sa
+            ika-1 ng Hulyo, 2017.
+          title: CSD Yunit 3 (LUMA NA)
+        csd3-virtual:
+          description_short: " Matutong mag-program ng mga animasyon, inter-aktib
+            na sining, at mga laro sa Game Lab."
+          title: Sariling Bilis na Introduksiyon sa Game Lab
+        csd4-draft:
+          title: CSD Yunit 4 Mga Rebisyon na Draft
+        csd4-old:
+          description_short: 2016/17 na Beta bersyon ng CSD Yunit 4
+          title: "(LUMA NA) CSD Yunit 4 - Ang Proseso ng Pag-Disenyo"
+        csd4-preview-2021:
+          description_student: Ang Yunit 4 ay nagpapakilala sa mas pinalawak na epekto
+            ng pag-compute sa lipunan. Sa pamamagitan ng isang serye ng mga pag-disenyo
+            na mga hamon, matutunan mo kung paano mas maintindihan pa ang pangangailangan
+            ng iba habang gumagawa ng solusyon sa isang problema. Ang pangalawang
+            bahagi ng yunit ay binubuo ng isang pagliwan na koponan na proyekto, kung
+            saan ang mga koponan ay magkakaroon ng pagkakataon na tukuyin ang pangangailangan
+            na pinagmamalasakitan nila, gagawa ng prototype na solusyon pareho sa
+            papel at sa App Lab, at magsubok sa mga solusyon gamit ang tunay na mga
+            gumagamit para makakuha ng feedback at mapahusay pa ang iterasyon.
+          description_teacher: Ang Yunit 4 ay nagpapakilala sa mas pinalawak na epekto
+            ng pag-compute sa lipunan. Sa pamamagitan ng isang serye ng mga pag-disenyo
+            na mga hamon, matutunan mo kung paano mas maintindihan pa ang pangangailangan
+            ng iba habang gumagawa ng solusyon sa isang problema. Ang pangalawang
+            bahagi ng yunit ay binubuo ng isang pagliwan na koponan na proyekto, kung
+            saan ang mga koponan ay magkakaroon ng pagkakataon na tukuyin ang pangangailangan
+            na pinagmamalasakitan nila, gagawa ng prototype na solusyon pareho sa
+            papel at sa App Lab, at magsubok sa mga solusyon gamit ang tunay na mga
+            gumagamit para makakuha ng feedback at mapahusay pa ang iterasyon.
+        csd5-draft:
+          title: Draft ng CSD5
+        csd5-old:
+          description_short: Matututo kung paano ang mga tao gumamit ng mga kompyuter
+            para malutas ang mga problem sa mga datos.
+          description_student: Ang Yunit 5 ay tungkol sa kahalagahan ng mga datos
+            sa paglutas ng mga problema at nagpapakita kung paano ang mga kompyuter
+            nakakatulong sa prosesong ito. Ang unang kabanata ay tutuklas sa iba't
+            ibang mga sistema na ginagamit para magrepresenta ng impormasyon sa isang
+            kompyuter at ang mga hamon at mga kapalit nang paggamit ng mga ito. Sa
+            pangalawang kabanata, matutunan mo kung paano ang mga koleksyon ng mga
+            datos ay ginagamit para maglutas ng mga problema, at kung paano ang mga
+            kompyuter nakakatulong para i-automate ang prosesong ito. Ang kabanata
+            ay nagtatapos sa pamamagitan ng pagbigay diin sa kung paano ang proseso
+            ng paglutas ng mga problema sa datos ay maaaring gamitin sa bahagi na
+            iyong napili.
+          description_teacher: Ang Yunit 5 ay tungkol sa kahalagahan ng mga datos
+            sa paglutas ng mga problema at nagpapakita kung paano ang mga kompyuter
+            nakakatulong sa prosesong ito. Ang unang kabanata ay tutuklas sa iba't
+            ibang mga sistema na ginagamit para magrepresenta ng impormasyon sa isang
+            kompyuter at ang mga hamon at mga kapalit nang paggamit ng mga ito. Sa
+            pangalawang kabanata, matutunan mo kung paano ang mga koleksyon ng mga
+            datos ay ginagamit para maglutas ng mga problema, at kung paano ang mga
+            kompyuter nakakatulong para i-automate ang prosesong ito. Ang kabanata
+            ay nagtatapos sa pamamagitan ng pagbigay diin sa kung paano ang proseso
+            ng paglutas ng mga problema sa datos ay maaaring gamitin sa bahagi na
+            iyong napili.
+          title: CSD Yunit 5 - Mga Datos at Lipunan
+        csd5-preview-2021:
+          description_short: Matututo kung paano ang mga tao gumamit ng mga kompyuter
+            para malutas ang mga problem sa mga datos.
+          description_student: Ang Yunit 5 ay tungkol sa kahalagahan ng mga datos
+            sa paglutas ng mga problema at nagpapakita kung paano ang mga kompyuter
+            maaaring makatulong sa prosesong ito. Ang unang kabanata ay sumasaklaw
+            sa iba't ibang mga sistema na ginamit para mag-representa ng mga impormasyon
+            sa kompyuter at ang mga hamon at kasukli na paggamit ng mga ito. Sa pangalawang
+            kabanata, matutunan mo kung paano ang mga koleksyon ng mga datos ginagamit
+            para maglutas ng mga problema, at kung paano ang mga kompyuter nakakatulong
+            sa pag-automate ng mga hakbang sa prosesong ito. Ang kabanata ay magtatapos
+            sa pagbigay pansin kung paano ang proseso sa paglutas ng mga problema
+            sa mga datos ay maaaring gamitin sa mga bahagi na napili mo.
+          description_teacher: Ang Yunit 5 ay tungkol sa kahalagahan ng mga datos
+            sa paglutas ng mga problema at nagpapakita kung paano ang mga kompyuter
+            maaaring makatulong sa prosesong ito. Ang unang kabanata ay sumasaklaw
+            sa iba't ibang mga sistema na ginamit para mag-representa ng mga impormasyon
+            sa kompyuter at ang mga hamon at kasukli na paggamit ng mga ito. Sa pangalawang
+            kabanata, matutunan mo kung paano ang mga koleksyon ng mga datos ginagamit
+            para maglutas ng mga problema, at kung paano ang mga kompyuter nakakatulong
+            sa pag-automate ng mga hakbang sa prosesong ito. Ang kabanata ay magtatapos
+            sa pagbigay pansin kung paano ang proseso sa paglutas ng mga problema
+            sa mga datos ay maaaring gamitin sa mga bahagi na napili mo.
+        csd6-2023:
+          description_short: Matutong mag-program sa mga pisikal na mga kagamitan.
+        csd6-draft:
+          title: CSD Yunit 6 Mga Rebisyon na Draft
+        csd6-old:
+          title: "(LUMA NA) CSD Yunit 6 - Pisikal na Pag-Compute"
+        csdu6-playground:
+          description_short: CSD U6 Playground. Tingnan ang Dan Schneider para sa
+            mga tanong
+          description_student: CSD U6 Playground. Tingnan ang Dan Schneider para sa
+            mga tanong
+          title: CSD Unit 6 Playground
+        csp-2017:
+          assignment_family_title: AP® na mga Prinsipyo ng Computer Science
+        csp-2018:
+          assignment_family_title: AP® na mga Prinsipyo ng Computer Science
+        csp-2025:
+          title: AP® na mga Prinsipyo ng Computer Science
+        csp-ap:
+          description_short: Ang mga aralin ay naggagabay sa mga estudyante na maghanda
+            at makompleto ang pagsusulit sa AP at mga Performance Tasks.
+          description_student: Ang mga aralin ay naggagabay sa mga estudyante na maghanda
+            at makompleto ang pagsusulit sa AP at mga Performance Tasks.
+          description_teacher: Ang mga aralin ay naggagabay sa mga estudyante na maghanda
+            at makompleto ang pagsusulit sa AP at mga Performance Tasks.
+          title: Pagsusulit sa CSP AP at Performance Tasks
+        csp3-recovery:
+          title: 'CSP3 sa ilalim ng dagat na pag-recover sa nagawa ng estudyante '
+        csp3-research-mxghyt:
+          title: CSP Yunit 3 - Panimula sa Pag-program (subgoals)
+        csp3-staging:
+          description_short: Pansamantalang staging na lugar para sa Oct. na mga pagbabago
+            sa csp3
+          title: CSP 3 Mga Inimungkahing mga Pagbabago sa Pansalamantalang Staging
+            na Lugar
+        csp5-virtual:
+          title: Programming na Batay sa Kaganapan sa App Lab
+        cspexam1-mwu7ildym9:
+          description_short: Ang maraming pagpipilian na pagtatasa ay lumakip sa mga
+            katanungan sa lahat nang 7 malalaking mga ideya sa computer science. Ito
+            ay ang unang parte ng isang dalawang parteng 50 na mga katanungan na pagsusulit.
+        cspexam2-akwgah1ac5:
+          description_short: Ang maraming pagpipilian na pagtatasa ay lumakip sa mga
+            katanungan sa lahat nang 7 malalaking mga ideya sa computer science. Ito
+            ay ang pangalawang parte ng isang dalawang parteng 50 na mga katanungan
+            na pagsusulit.
+        cspunit4draft:
+          description_short: Data
+        cspunit6:
+          description_short: Matutong mangolekta at gumamit ng mga datos sa mga app
+            sa App Lab.
+        dance:
+          description_short: Itinatampok sina Katy Perry, Madonna, J. Balvin, Sia,
+            Keith Urban, Ciara, at dagdag pa na 25!
+          title: Dance Party (2018)
+        dance-2019:
+          description_short: I-code ang Dance Party para ibahagi sa mga kaibigan mo.
+            Itinatampok sina Beyoncé, Harry Styles, Lizzo, Lil Nas X, Selena Gomez,
+            musika mula sa "Encanto" ng Disney, at higit pa!
+          title: Dance Party
+        dance-extras:
+          description_student: Lumampas sa unang oras na may pinahabang ideya sa proyekto.
+          description_teacher: Lumampas sa unang oras na may pinahabang ideya sa proyekto.
+          title: Patuloy Na Sumayaw (2018)
+        dance-extras-2019:
+          description_student: Lumampas sa unang oras na may pinahabang ideya sa proyekto.
+          description_teacher: Lumampas sa unang oras na may pinahabang ideya sa proyekto.
+          title: Magpatuloy sa Pagsasayaw
+        dance-extras-gallery:
+          description_student: Lumampas sa unang oras na may pinahabang ideya sa proyekto.
+          description_teacher: Lumampas sa unang oras na may pinahabang ideya sa proyekto.
+          title: Magpatuloy sa Pagsasayaw
+        dance-unplugged:
+          title: Dance Party na Hindi Naka-plug
+        data-society-2023:
+          description_short: Matututo kung paano ang mga tao gumamit ng mga kompyuter
+            para malutas ang mga problem sa mga datos.
+          description_student: Ang Yunit 5 ay tungkol sa kahalagahan ng mga datos
+            sa paglutas ng mga problema at nagpapakita kung paano ang mga kompyuter
+            maaaring makatulong sa prosesong ito. Ang unang kabanata ay sumasaklaw
+            sa iba't ibang mga sistema na ginamit para mag-representa ng mga impormasyon
+            sa kompyuter at ang mga hamon at kasukli na paggamit ng mga ito. Sa pangalawang
+            kabanata, matutunan mo kung paano ang mga koleksyon ng mga datos ginagamit
+            para maglutas ng mga problema, at kung paano ang mga kompyuter nakakatulong
+            sa pag-automate ng mga hakbang sa prosesong ito. Ang kabanata ay magtatapos
+            sa pagbigay pansin kung paano ang proseso sa paglutas ng mga problema
+            sa mga datos ay maaaring gamitin sa mga bahagi na napili mo.
+        data-society-2024:
+          description_short: Matututo kung paano ang mga tao gumamit ng mga kompyuter
+            para malutas ang mga problem sa mga datos.
+          description_student: Ang Yunit 5 ay tungkol sa kahalagahan ng mga datos
+            sa paglutas ng mga problema at nagpapakita kung paano ang mga kompyuter
+            maaaring makatulong sa prosesong ito. Ang unang kabanata ay sumasaklaw
+            sa iba't ibang mga sistema na ginamit para mag-representa ng mga impormasyon
+            sa kompyuter at ang mga hamon at kasukli na paggamit ng mga ito. Sa pangalawang
+            kabanata, matutunan mo kung paano ang mga koleksyon ng mga datos ginagamit
+            para maglutas ng mga problema, at kung paano ang mga kompyuter nakakatulong
+            sa pag-automate ng mga hakbang sa prosesong ito. Ang kabanata ay magtatapos
+            sa pagbigay pansin kung paano ang proseso sa paglutas ng mga problema
+            sa mga datos ay maaaring gamitin sa mga bahagi na napili mo.
+        data-society-2025:
+          description_short: Matututo kung paano ang mga tao gumamit ng mga kompyuter
+            para malutas ang mga problem sa mga datos.
+          description_student: Ang Yunit 5 ay tungkol sa kahalagahan ng mga datos
+            sa paglutas ng mga problema at nagpapakita kung paano ang mga kompyuter
+            maaaring makatulong sa prosesong ito. Ang unang kabanata ay sumasaklaw
+            sa iba't ibang mga sistema na ginamit para mag-representa ng mga impormasyon
+            sa kompyuter at ang mga hamon at kasukli na paggamit ng mga ito. Sa pangalawang
+            kabanata, matutunan mo kung paano ang mga koleksyon ng mga datos ginagamit
+            para maglutas ng mga problema, at kung paano ang mga kompyuter nakakatulong
+            sa pag-automate ng mga hakbang sa prosesong ito. Ang kabanata ay magtatapos
+            sa pagbigay pansin kung paano ang proseso sa paglutas ng mga problema
+            sa mga datos ay maaaring gamitin sa mga bahagi na napili mo.
+        design-process-2023:
+          description_student: Ang Yunit 4 ay nagpapakilala sa mas pinalawak na epekto
+            ng pag-compute sa lipunan. Sa pamamagitan ng isang serye ng mga pag-disenyo
+            na mga hamon, matutunan mo kung paano mas maintindihan pa ang pangangailangan
+            ng iba habang gumagawa ng solusyon sa isang problema. Ang pangalawang
+            bahagi ng yunit ay binubuo ng isang pagliwan na koponan na proyekto, kung
+            saan ang mga koponan ay magkakaroon ng pagkakataon na tukuyin ang pangangailangan
+            na pinagmamalasakitan nila, gagawa ng prototype na solusyon pareho sa
+            papel at sa App Lab, at magsubok sa mga solusyon gamit ang tunay na mga
+            gumagamit para makakuha ng feedback at mapahusay pa ang iterasyon.
+        design-process-2024:
+          description_student: Ang Yunit 4 ay nagpapakilala sa mas pinalawak na epekto
+            ng pag-compute sa lipunan. Sa pamamagitan ng isang serye ng mga pag-disenyo
+            na mga hamon, matutunan mo kung paano mas maintindihan pa ang pangangailangan
+            ng iba habang gumagawa ng solusyon sa isang problema. Ang pangalawang
+            bahagi ng yunit ay binubuo ng isang pagliwan na koponan na proyekto, kung
+            saan ang mga koponan ay magkakaroon ng pagkakataon na tukuyin ang pangangailangan
+            na pinagmamalasakitan nila, gagawa ng prototype na solusyon pareho sa
+            papel at sa App Lab, at magsubok sa mga solusyon gamit ang tunay na mga
+            gumagamit para makakuha ng feedback at mapahusay pa ang iterasyon.
+        design-process-2025:
+          description_teacher: Ang Yunit 4 ay nagpapakilala sa mas pinalawak na epekto
+            ng pag-compute sa lipunan. Sa pamamagitan ng isang serye ng mga pag-disenyo
+            na mga hamon, matutunan mo kung paano mas maintindihan pa ang pangangailangan
+            ng iba habang gumagawa ng solusyon sa isang problema. Ang pangalawang
+            bahagi ng yunit ay binubuo ng isang pagliwan na koponan na proyekto, kung
+            saan ang mga koponan ay magkakaroon ng pagkakataon na tukuyin ang pangangailangan
+            na pinagmamalasakitan nila, gagawa ng prototype na solusyon pareho sa
+            papel at sa App Lab, at magsubok sa mga solusyon gamit ang tunay na mga
+            gumagamit para makakuha ng feedback at mapahusay pa ang iterasyon.
+        devices-2022:
+          title: Paglikha ng mga App gamit ang Mga Device (Circuit Playground)
+        e-f-ramp:
+          title: Kursong E & F na Rampa
+        events:
+          description_short: Mga event
+          description_student: Mga event
+          description_teacher: Mga event
+          title: Mga event
+        explore-data-1-2021:
+          title: Pagsasalarawan ng Data
+        express-2017:
+          description_short: 'Isang introduksyon sa computer science: pinagsama ang
+            pinakamahusay na kurikulum sa mababang paaralan para sa nakakatandang
+            mga estudyante.'
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          title: Mabilis na Kurso
+        express-2018:
+          description_short: 'Isang introduksyon sa computer science: pinagsama ang
+            pinakamahusay na kurikulum sa mababang paaralan para sa nakakatandang
+            mga estudyante.'
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          title: Mabilis na Kurso
+        express-2019:
+          description_short: 'Isang introduksyon sa computer science: pinagsama ang
+            pinakamahusay na kurikulum sa mababang paaralan para sa nakakatandang
+            mga estudyante.'
+          description_student: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+          description_teacher: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+          title: Pinabilis na Kurso (2019)
+        express-2020:
+          description_short: 'Isang introduksyon sa computer science: pinagsama ang
+            pinakamahusay na kurikulum sa mababang paaralan para sa nakakatandang
+            mga estudyante.'
+          description_student: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+          description_teacher: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+          title: Pinabilis na Kurso (2020)
+        express-2021:
+          description_short: 'Isang introduksyon sa computer science: pinagsama ang
+            pinakamahusay na kurikulum sa mababang paaralan para sa nakakatandang
+            mga estudyante.'
+          description_student: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+          description_teacher: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+          title: Express Kurso (2021)
+        express-2022:
+          description_short: 'Isang introduksyon sa computer science: pinagsama ang
+            pinakamahusay na kurikulum sa mababang paaralan para sa nakakatandang
+            mga estudyante.'
+          description_student: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+          description_teacher: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+        express-2023:
+          description_short: 'Isang introduksyon sa computer science: pinagsama ang
+            pinakamahusay na kurikulum sa mababang paaralan para sa nakakatandang
+            mga estudyante.'
+          description_student: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+          description_teacher: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+        express-2024:
+          description_short: 'Isang introduksyon sa computer science: pinagsama ang
+            pinakamahusay na kurikulum sa mababang paaralan para sa nakakatandang
+            mga estudyante.'
+          description_student: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+          description_teacher: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+        flappy:
+          description_short: Magsulat ng sarili mong Flappy na laro!
+          description_student: Gusto mong magsulat ng sarili mong laro sa loob ng
+            hindi hihigit sa 10 minuto? Subukan ang aming Flappy Code na tutorial!
+          description_teacher: Gusto mong magsulat ng sarili mong laro sa loob ng
+            hindi hihigit sa 10 minuto? Subukan ang aming Flappy Code na tutorial!
+          title: Flappy Code
+        flappy-impact-study:
+          title: Flappy Code na may Survey
+        fmscsd3preview:
+          title: CSD - Pagguhit sa Game Lab
+        frequency-analysis:
+          description_short: Gamitin ang Frequency Analysis na Widget para suriin
+            ang kadalas ng mga letra sa isang teksto kung ihambing sa inaasang kadalasan.
+            Alamin ang Shift at Panghalili na mga Ciphers.
+        frozen:
+          description_short: Gamitin natin ang code para samahan sina Anna at Elsa
+            sa kanilang pagtuklas sa mahika at kagandahan ng yelo.
+          description_student: Gumamit tayo ng code para samahan sina Anna at Elsa
+            sa kanilang pagtuklas sa mahika at kagandahan ng yelo. Ikaw ay lilikha
+            ng mga niyebe at mga paterno habang ikaw ay nag-iceskate at gumawa ng
+            isang kahanga-hangang lugar sa taglamig na maaari mong ibahagi sa iyong
+            mga kaibigan!
+          description_teacher: Gumamit tayo ng code para samahan sina Anna at Elsa
+            sa kanilang pagtuklas sa mahika at kagandahan ng yelo. Ikaw ay lilikha
+            ng mga niyebe at mga paterno habang ikaw ay nag-iceskate at gumawa ng
+            isang kahanga-hangang lugar sa taglamig na maaari mong ibahagi sa iyong
+            mga kaibigan!
+          title: Mag-code kasama sina Anna at Elsa
+        gamelab:
+          title: Game Lab
+        grade5:
+          title: Baitang 5
+        gumball:
+          description_short: Maglikha ng kuwento o gumawa ng laro gamit ang Gumball
+            na Play Lab!
+          description_student: Maglikha ng kuwento o gumawa ng laro gamit ang Gumball
+            na Play Lab!
+          description_teacher: Maglikha ng kuwento o gumawa ng laro gamit ang Gumball
+            na Play Lab!
+          title: Gumball na Play Lab
+        hello-world-animals-2021:
+          title: 'Hello World: Mga Hayop'
+        hello-world-batman:
+          title: Hello World
+        hello-world-csc:
+          title: Hello World
+        hello-world-retro-2021:
+          title: 'Hello World: Retro'
+        hello-world-soccer-2022:
+          title: 'Hello World: Putbol'
+        hello-world-space-2022:
+          title: 'Hello World: Puwang'
+        hero:
+          description_short: Ang minecraft ay nagbabalik na may mga bagong gawain
+            para sa Oras ng Code!
+          description_student: Ang Minecraft ay nagbabalik para sa Oras ng Code na
+            may mga bagong gawain! Maglakbay sa Minecraft sa pamamagitan ng code.
+          description_teacher: Ang Minecraft ay nagbabalik para sa Oras ng Code na
+            may mga bagong gawain! Maglakbay sa Minecraft sa pamamagitan ng code.
+          title: 'Minecraft: Ang Paglalakbay ng Bayani'
+        hoc-impact-study:
+          description_short: Subukan ang mga pangunahing kaalaman sa computer science
+            gamit ang napakaraming nakaka-aliw na mga karakter!
+          title: Classic Maze na may Survey
+        hour-of-code:
+          description_short: Subukan ang mga pangunahing kaalaman sa computer science
+            gamit ang napakaraming nakaka-aliw na mga karakter!
+          description_student: Subukan ang mga panguhahing kaalaman sa computer science
+            gamit ang mga karakter mula sa Angry Birds at Plants vs. Zombies!
+          description_teacher: Subukan ang mga panguhahing kaalaman sa computer science
+            gamit ang mga karakter mula sa Angry Birds at Plants vs. Zombies!
+          title: Hour of Code 2013
+        hourofcode:
+          description_short: Subukan ang mga pangunahing kaalaman sa computer science
+            gamit ang napakaraming nakaka-aliw na mga karakter!
+          description_student: Subukan ang mga pangunahing kaalaman ng computer science
+            gamit ang mga karakter mula sa Angry Birds, Plants vs. Zombies, at Scrat
+            mula sa Ice Age!
+          description_teacher: Subukan ang mga pangunahing kaalaman ng computer science
+            gamit ang mga karakter mula sa Angry Birds, Plants vs. Zombies, at Scrat
+            mula sa Ice Age!
+          title: Klasiko na Maze
+        how-ai-works-2023:
+          title: Paano Gumagana ang AI
+        iceage:
+          description_short: Maglikha ng kuwento o gumawa ng laro gamit ang Ice Age
+            na Play Lab!
+          description_student: Maglikha ng kuwento o gumawa ng laro gamit ang Ice
+            Age na Play Lab!
+          description_teacher: Maglikha ng kuwento o gumawa ng laro gamit ang Ice
+            Age na Play Lab!
+          title: Ice Age na Play Lab
+        infinity:
+          description_short: Gamitin ang Play Lab para lumikha ng mga kuwento o laro
+            na pinagbibidahan ng mga karakter sa Disney Infinity.
+          description_student: Gamitin ang Play Lab para lumikha ng mga kuwento o
+            laro na pinagbibidahan ng mga karakter sa Disney Infinity.
+          description_teacher: Gamitin ang Play Lab para lumikha ng mga kuwento o
+            laro na pinagbibidahan ng mga karakter sa Disney Infinity.
+          title: Disney Infinity na Play Lab
+        jigsaw:
+          description_short: Subukan ang aming mga tutoryal sa jigsaw.
+          description_student: Subukan ang aming mga tutoryal sa jigsaw.
+          description_teacher: Subukan ang aming mga tutoryal sa jigsaw.
+          title: Jigsaw
+        k1hoc2017:
+          title: K-1 Oras ng Code 2017
+        mc:
+          description_short: Tuklasin ang mundo ng Minecraft sa pamamagitan ng code
+          description_student: Gamitin ang mga bloke ng code para madala sina Steve
+            o Alex sa isang pakikipagsapalaran sa mundo ng Minecraft na ito.
+          description_teacher: Gamitin ang mga bloke ng code para madala sina Steve
+            o Alex sa isang pakikipagsapalaran sa mundo ng Minecraft na ito.
+          title: Tagapaglakbay sa Minecraft
+        mike-test:
+          title: Mga Batayan ng Computer Science
+        minecraft:
+          description_short: Mag-program ng mga hayop at iba pang nilalang sa mga
+            Minecraft sa iyong sariling bersyon ng Minecraft.
+          description_student: Mag-program ng mga hayop at iba pang nilalang sa mga
+            Minecraft sa iyong sariling bersyon ng Minecraft.
+          description_teacher: Mag-program ng mga hayop at iba pang nilalang sa mga
+            Minecraft sa iyong sariling bersyon ng Minecraft.
+          title: Designer ng Minecraft
+        music-extras-2024:
+          title: Ituloy ang Jamming
+        music-intro-2024:
+          description_short: Isang introduksiyon sa Music Lab.
+        music-intro-elementary-2024:
+          description_short: Isang introduksiyon sa Music Lab para sa mga mag-aaral
+            sa elementarya.
+          description_teacher: Patuloy pang ginagawa.
+          title: Music Lab - Elementarya
+        music-jam-2024:
+          title: 'Music Lab: Jam Session'
+        music-onboard:
+          title: Pasimula ng Music Lab
+        music-tutorial-2024:
+          description_short: Sa kapana-panabik na araling ito, ginagamit ng mga mag-aaral
+            ang Music Lab upang mapaunlad ang kasanayan sa coding, magsulat ng mga
+            kanta, at ikonekta ang teknolohiya sa pagkamalikhain.
+          description_student: Sa kapana-panabik na araling ito, ginagamit ng mga
+            mag-aaral ang Music Lab upang mapaunlad ang kasanayan sa coding, magsulat
+            ng mga kanta, at ikonekta ang teknolohiya sa pagkamalikhain.
+          description_teacher: Sa kapana-panabik at interaktibong araling ito, papasok
+            ang mga mag-aaral sa mundo ng paglikha ng musika sa pamamagitan ng coding.
+            Gamit ang Music Lab, isang block-based integrated development environment
+            (IDE), matutuklasan ng mga nag-aaral ang kapangyarihan ng programming
+            upang makagawa ng sarili nilang natatanging tunog, gumawa ng mga kanta,
+            at magpatugtog ng live na musika. Sa pagtatapos ng araling ito, hindi
+            lang nakabuo ang mga mag-aaral ng mga pangunahing kasanayan sa coding
+            kundi pati na rin ang pagpapahalaga sa ugnayang interdisiplinaryo sa pagitan
+            ng musika at teknolohiya. Ang lahat ng kasanayang matutunan nila sa tutorial
+            na ito ay maghahanda sa kanila para magtagumpay kapag nakarating na sila
+            sa [Music Lab project](https://studio.code.org/projects/music/new), isang
+            bukas na espasyo sa mga mag-aaral na lumikha ng kahit anong kanta na nais
+            nila!
+          title: Tutorial ng Music Lab
+        netsim:
+          title: Simulator ng Internet
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: Alamin ang lahat ng mga konsepto sa mga Pangunahing Kaalaman
+            sa Computer Science at maglikha ng iyong sariling sining, kuwento o laro.
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: Alamin ang lahat ng mga konsepto sa mga Pangunahing Kaalaman
+            sa Computer Science at maglikha ng iyong sariling sining, kuwento o laro.
+          description_teacher: Lumikha kami ng kurso F para sa mga mag-aaral sa ikalimang
+            baitang. Nagsisimula ang kurso sa pamamagitan ng pagtingin sa kung paano
+            gumawa ng mga pagpipilian ang mga gumagamit sa mga app na ginagamit nila.
+            Pagkatapos ay natututo ang mga mag-aaral na gumawa ng iba ' t ibang mga
+            Sprite Lab app na nag-aalok din ng mga pagpipilian para sa gumagamit.
+            Sa mga susunod na aralin sa kurso, malalaman ng mga mag-aaral ang tungkol
+            sa mga variable sa iba ' t ibang mga konteksto. Ang mga mag-aaral ay binibigyan
+            ng higit na awtonomiya at higit pang mga pagpipilian sa buong kursong
+            ito. Sa pagtatapos ng kurso, ang mga mag-aaral ay lumikha ng mga interactive
+            na proyekto upang ibahagi sa kanilang mga kaibigan at pamilya.
+        nevada-standards-aligned-first-grade-2023:
+          description_short: Isang panimula sa computer science para sa mga pre-reader.
+            Katulad ng kurso A, ngunit may idinagdag na lalim ng konsepto.
+        nevada-standards-aligned-fourth-grade-2023:
+          description_short: Alamin ang mga pangunahing kaalaman ng mga sprite, nested
+            loop, at function.
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: Isang panimula sa computer science para sa mga hindi
+            pa marunong magbasa.
+        new-d:
+          title: Bagong Kursong D na Iskript
+        new-e:
+          title: Bagong Iskript para sa E
+        new-express:
+          title: Bagong Mabilis na Iskript
+        new-f:
+          title: Bagong Iskript para sa F
+        new-stages-sept-2017:
+          title: Bagong mga Yugto para sa 9/17
+        novice-view:
+          description_short: NA
+          description_student: NA
+          description_teacher: NA
+          title: tingnan ang mga sagot ng mga baguhan
+        oceans:
+          title: AI para sa mga Karagatan
+        outbreak:
+          description_short: 'Gumamit ng Sprite Lab upang iprograma ang isang simulasyon
+            mula sa isang lumitaw na virus. '
+          description_student: 'Gumamit ng Sprite Lab upang iprograma ang isang simulasyon
+            mula sa isang lumitaw na virus. '
+          description_teacher: 'Gumamit ng Sprite Lab upang iprograma ang isang simulasyon
+            mula sa isang lumitaw na virus. '
+          title: Simulator ng Pagsiklab
+        outbreak-csc:
+          title: Pagsiklab
+        outbreak-module:
+          title: Pagsiklab
+        pixelation:
+          title: Pixelation
+        playlab:
+          description_short: Lumikha ng kuwento o gumawa ng laro sa Play Lab!
+          description_student: Lumikha ng kuwento o gumawa ng laro sa Play Lab!
+          description_teacher: Lumikha ng kuwento o gumawa ng laro sa Play Lab!
+          title: Play Lab
+        poem-art-2021:
+          title: Sining ng Tula
+        poetry-2021:
+          title: Coding gamit ang Tula
+        poetry-2023:
+          title: Coding gamit ang Tula
+        poetry-hoc:
+          description_short: Oras ng Aktibidad ng Code - V2
+          title: Tula HoC
+        poetry-hoc3:
+          title: Panulaan HoC v3
+        pre-express-2017:
+          description_short: 'Isang introduksyon sa computer science para sa mga hindi
+            marunong magbasa: pinagsama ang pinakamahusay sa aming kindergarten at
+            unang baitang na mga kurso.'
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          title: Hindi Marunong Magbasa Express
+        pre-express-2018:
+          description_short: 'Isang introduksyon sa computer science para sa mga hindi
+            marunong magbasa: pinagsama ang pinakamahusay sa aming kindergarten at
+            unang baitang na mga kurso.'
+          description_student: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+          description_teacher: Alamin ang mga pangunahing alituntunin sa computer
+            science at kaligtasan sa internet. Sa pagtatapos ng kurso, maglikha ng
+            iyong sariling laro o istorya na maaari mong ibahagi.
+        pre-express-2019:
+          description_short: 'Isang introduksyon sa computer science para sa mga hindi
+            marunong magbasa: pinagsama ang pinakamahusay sa aming kindergarten at
+            unang baitang na mga kurso.'
+          description_student: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+          description_teacher: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+        pre-express-2020:
+          description_short: 'Isang introduksyon sa computer science para sa mga hindi
+            marunong magbasa: pinagsama ang pinakamahusay sa aming kindergarten at
+            unang baitang na mga kurso.'
+          description_student: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+          description_teacher: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+        pre-express-2021:
+          description_short: 'Isang introduksyon sa computer science para sa mga hindi
+            marunong magbasa: pinagsama ang pinakamahusay sa aming kindergarten at
+            unang baitang na mga kurso.'
+          description_student: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+          description_teacher: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+          title: Express kurso para sa mga pre-reader (2021)
+        pre-express-2022:
+          description_short: 'Isang introduksyon sa computer science para sa mga hindi
+            marunong magbasa: pinagsama ang pinakamahusay sa aming kindergarten at
+            unang baitang na mga kurso.'
+          description_student: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+          description_teacher: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+        pre-express-2023:
+          description_short: 'Isang introduksyon sa computer science para sa mga hindi
+            marunong magbasa: pinagsama ang pinakamahusay sa aming kindergarten at
+            unang baitang na mga kurso.'
+          description_student: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+          description_teacher: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+        pre-express-2024:
+          description_short: 'Isang introduksyon sa computer science para sa mga hindi
+            marunong magbasa: pinagsama ang pinakamahusay sa aming kindergarten at
+            unang baitang na mga kurso.'
+          description_student: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+          description_teacher: Alamin ang agham ng computer sa pamamagitan ng pagsubok
+            sa mga aralin sa ibaba sa iyong sariling bilis! Alamin na lumikha ng mga
+            programa sa computer, bumuo ng mga kasanayan sa paglutas ng problema,
+            at magtrabaho sa mga nakakatuwang hamon! Gumawa ng mga laro at malikhaing
+            proyekto upang ibahagi sa mga kaibigan, pamilya, at guro.
+        public-key-cryptography:
+          title: Publikong Key na mga Widget sa Cryptography
+        pwc:
+          description_student: Sa PwC, kami ay naniniwala na lahat ng mga estudyante
+            ay may potensyal na maging mga lider sa hinaharap at maging isang pwersa
+            ng mga manggagawa na naimpluwensyahan ng teknolohiya. Ang Access Your
+            Potential ay ang aming pangako para makatulong na ipalapit ang puwang
+            sa oportunidad sa pamamagitan ng pagbibigay ng kakayahan sa mga nakababata,
+            lalo na ang mga iyon na nasa mahirap na mga komunidad, kasama ang pinansiyal,
+            teknolohiya at pagpili ng mga kakayahan na kailangan nila para mabago
+            ang landas ng kanilang mga buhay. Bilang bahagi ng aming tapat na pangako,
+            kami ay sabik na ilunsad ang aming Access Your Potential na teknolohiya
+            para sa gitnang paaralan at kurikulum ng mga propesyon.
+          description_teacher: Sa PwC, kami ay naniniwala na lahat ng mga estudyante
+            ay may potensyal na maging mga lider sa hinaharap at maging isang pwersa
+            ng mga manggagawa na naimpluwensyahan ng teknolohiya. Ang Access Your
+            Potential ay ang aming pangako para makatulong na ipalapit ang puwang
+            sa oportunidad sa pamamagitan ng pagbibigay ng kakayahan sa mga nakababata,
+            lalo na ang mga iyon na nasa mahirap na mga komunidad, kasama ang pinansiyal,
+            teknolohiya at pagpili ng mga kakayahan na kailangan nila para mabago
+            ang landas ng kanilang mga buhay. Bilang bahagi ng aming tapat na pangako,
+            kami ay sabik na ilunsad ang aming Access Your Potential na teknolohiya
+            para sa gitnang paaralan at kurikulum ng mga propesyon.
+          title: Ang Access ng mga Pwc sa Iyong Potensyal na Kurikulum
+        self-paced-pl-csd5-2021:
+          description_student: "Ang module ng propesyonal na pag-aaral na ito ay idinisenyo
+            upang tulungan kang maghanda na magturo ng AI at Machine Learning na yunit
+            ng Code.org.\n\n**Sa module ng propesyonal na pag-aaral na ito, ikaw ay:**\n\n-
+            \  Kumuha ng panimula sa artificial intelligence at machine learning.\n-
+            \  Sanayin ang machine learning model gamit ang AI Lab.\n-   Makipag-ugnayan
+            sa mga machine learning app. \n-   Isaalang-alang ang mga epekto ng AI
+            at machine learning sa totoong mundo.\n-   Tuklasin ang mga proyekto sa
+            pagtatapos ng kabanata.\n\n**Iminungkahing Oras:** 120 minuto"
+          description_teacher: |-
+            Ang module ng propesyonal na pag-aaral na ito ay idinisenyo upang tulungan kang maghanda na magturo ng AI at Machine Learning unit ng Code.org.
+
+            **Sa module ng propesyonal na pag-aaral na ito, ikaw ay:**
+
+            -   Kumuha ng panimula sa artificial intelligence at machine learning.
+            -   Magsanay ng mga pangunahing konsepto na kasama sa yunit.
+            -   Makipag-ugnayan sa AI Lab at App Lab.
+            -   Tuklasin ang mga proyekto sa pagtatapos ng kabanata.
+            -   Gumawa ng plano sa pagpapatupad ng yunit sa mga mag-aaral mo.
+
+            **Iminungkahing Oras:** 120 minuto
+          title: Pagtuturo ng AI at machine learning
+        self-paced-pl-csd5-2022:
+          description_student: |-
+            Ang module ng propesyonal na pag-aaral na ito ay idinisenyo upang tulungan kang maghanda na magturo ng AI at Machine Learning unit ng Code.org.
+
+            **Sa module ng propesyonal na pag-aaral na ito, ikaw ay:**
+
+            -   Kumuha ng panimula sa artificial intelligence at machine learning.
+            -   Magsanay ng mga pangunahing konsepto na kasama sa yunit.
+            -   Makipag-ugnayan sa AI Lab at App Lab.
+            -   Tuklasin ang mga proyekto sa pagtatapos ng kabanata.
+            -   Gumawa ng plano sa pagpapatupad ng yunit sa mga mag-aaral mo.
+
+            **Iminungkahing Oras:** 120 minuto
+          description_teacher: |-
+            Ang module ng propesyonal na pag-aaral na ito ay idinisenyo upang tulungan kang maghanda na magturo ng AI at Machine Learning unit ng Code.org.
+
+            **Sa module ng propesyonal na pag-aaral na ito, ikaw ay:**
+
+            -   Kumuha ng panimula sa artificial intelligence at machine learning.
+            -   Magsanay ng mga pangunahing konsepto na kasama sa yunit.
+            -   Makipag-ugnayan sa AI Lab at App Lab.
+            -   Tuklasin ang mga proyekto sa pagtatapos ng kabanata.
+            -   Gumawa ng plano sa pagpapatupad ng yunit sa mga mag-aaral mo.
+
+            **Iminungkahing Oras:** 120 minuto
+        self-paced-pl-csd6-2021:
+          description_teacher: "Ang module ng propesyonal na pag-aaral na ito ay idinisenyo
+            upang tulungan kang maghanda na magturo ng AI at Machine Learning na yunit
+            ng Code.org.\n\n**Sa module ng propesyonal na pag-aaral na ito, ikaw ay:**\n\n-
+            \  Kumuha ng panimula sa artificial intelligence at machine learning.\n-
+            \  Sanayin ang machine learning model gamit ang AI Lab.\n-   Makipag-ugnayan
+            sa mga machine learning app. \n-   Isaalang-alang ang mga epekto ng AI
+            at machine learning sa totoong mundo.\n-   Tuklasin ang mga proyekto sa
+            pagtatapos ng kabanata.\n\n**Iminungkahing Oras:** 120 minuto"
+        soccer:
+          description_short: Gumawa ng soccer game
+          description_teacher: Gumawa ng soccer game
+          title: I-code ang sarili mong laro ng soccer
+        sports:
+          description_short: Maghalo at magtugma sa iba't ibang palakasan
+          description_student: Maghalo at magtugma sa iba't ibang palakasan
+          description_teacher: Maghalo at magtugma sa iba't ibang palakasan
+          title: Mag-code ng sarili mong laro sa palakasan
+        starwars:
+          description_short: Matutong mag-program ng mga droids, at lumikha ng sarili
+            mong Star Wars na laro sa isang malayong malayo na kalawakan.
+          description_student: Matutong mag-program ng mga droids, at lumikha ng sarili
+            mong Star Wars na laro sa isang malayong malayo na kalawakan.
+          description_teacher: Matutong mag-program ng mga droids, at lumikha ng sarili
+            mong Star Wars na laro sa isang malayong malayo na kalawakan.
+          title: 'Star Wars: Paglikha ng Galaksiya Gamit ang Code (Javascript)'
+        starwarsblocks:
+          description_short: Matutong mag-program ng mga droids, at lumikha ng sarili
+            mong Star Wars na laro sa isang malayong malayo na kalawakan.
+          description_student: Matutong mag-program ng mga droids, at lumikha ng sarili
+            mong Star Wars na laro sa isang malayong malayo na kalawakan.
+          description_teacher: Matutong mag-program ng mga droids, at lumikha ng sarili
+            mong Star Wars na laro sa isang malayong malayo na kalawakan.
+          title: 'Star Wars: Paglikha ng Galaksiya Gamit ang Code (Blockly)'
+        step:
+          description_short: Hakbang na Tutoryal
+          description_student: Hakbang na Tutoryal
+          description_teacher: Hakbang na Tutoryal
+          title: Hakbang
+        subgoal-labels-opt-in:
+          title: Subgoals Mga Label Opt-In na Pag-aaral
+        tess-testing-problem-solving-2023:
+          title: Paglutas ng Problema
+        testing:
+          description_short: Pagsubok
+          description_student: Pagsubok
+          description_teacher: Pagsubok
+          title: Pagsubok
+        text-compression:
+          title: Compression ng Text
+        valentine:
+          description_short: Magsaya sa paglikha ng valentines
+          title: Espesyal sa Valentines
+        vigenere:
+          description_short: Gamitin ang Vigenere Cipher na widget para tuklasin ang
+            pag-encrypt at pag-decrypt ng mga mensahe gamit ang Vigenere Cipher.
+          description_student: Gamitin ang Vigenere Cipher na widget para tuklasin
+            ang pag-encrypt at pag-decrypt ng mga mensahe gamit ang Vigenere Cipher.
+          description_teacher: Gamitin ang Vigenere Cipher na widget para tuklasin
+            ang pag-encrypt at pag-decrypt ng mga mensahe gamit ang Vigenere Cipher.
+        virustest:
+          description_short: 'Gumamit ng Sprite Lab upang gumawa ng isang simulasyon
+            mula sa isang lumitaw na virus. '
+          title: Ginagaya ang isang Pagsiklab
+        workshop-maker:
+          description_short: Antas ng pag-unlad kaakibat ng isang personal na Maker
+            Toolkit na Workshop
+          description_student: Ang antas ng pag-unlad na ito ay inilaan para isama
+            sa personal na Maker Toolkit na Workshop. Ito ay hindi inilaan para ituro
+            ang kagamitan o CS na mga konsepto, sa halip para sumuporta lang sa isang
+            tagapangasiwa ng workshop para sa pagpapakilala sa mga dadalo sa lawak
+            ng App Lab at ng Maker Toolkit.
+          description_teacher: Ang antas ng pag-unlad na ito ay inilaan para isama
+            sa personal na Maker Toolkit na Workshop. Ito ay hindi inilaan para ituro
+            ang kagamitan o CS na mga konsepto, sa halip para sumuporta lang sa isang
+            tagapangasiwa ng workshop para sa pagpapakilala sa mga dadalo sa lawak
+            ng App Lab at ng Maker Toolkit.
+          title: Maker Toolkit na Workshop
+    resources:
+      curriculum/csd/2017:
+        name: Kurikulum
+      curriculum/csd/2018:
+        name: Kurikulum
+      curriculum/csd/2019:
+        name: Kurikulum
+      curriculum/csd/2020:
+        name: Kurikulum
+      getting_started_with_csd/csd/2021:
+        name: Pagsisimula sa CSD
+      teacher_forum/csd/2019:
+        name: Pagtitipon ng Guro
+      teacher_forum/csd/2020:
+        name: Pagtitipon ng Guro
+      teacher_forum_6/csd/2017:
+        name: Pagtitipon ng Guro
+      teacher_forum_6/csd/2018:
+        name: Pagtitipon ng Guro

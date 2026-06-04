@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "déan sprid nua {ANIMATION_NAME} {LOCATION}"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "tamall",
+        "2.00": "",
+        "3.00": ""
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "tamall",
+        "2.00": "",
+        "3.00": ""
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": ""
+  },
+  "Dancelab_alternateMoves": {
+    "text": "malartaíodh gach {GROUP} idir {MOVE1} \nagus {MOVE2} gach {N} tomhas",
+    "options": {
+      "GROUP": {
+        "sprites": "uile",
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Tonn Choirp",
+        "MOVES.ClapHigh": "Bualadh Bos Ard",
+        "MOVES.Dab": "Daba",
+        "MOVES.DoubleJam": "Dúbailt Síos",
+        "MOVES.Drop": "Titim",
+        "MOVES.Floss": "Flas",
+        "MOVES.Fresh": "Úr",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Réalta",
+        "MOVES.ThisOrThat": "Seo nó Siúd",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Dada"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Tonn Choirp",
+        "MOVES.ClapHigh": "Bualadh Bos Ard",
+        "MOVES.Dab": "Daba",
+        "MOVES.DoubleJam": "Dúbailt Síos",
+        "MOVES.Drop": "Titim",
+        "MOVES.Floss": "Flas",
+        "MOVES.Fresh": "Úr",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Réalta",
+        "MOVES.ThisOrThat": "Seo nó Siúd",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Dada"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "tar éis {TIMESTAMP} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "tomhas",
+        "\"seconds\"": "soicind"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "tomhas",
+        "\"seconds\"": "soicind"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "méadaigh {METHOD} de gach {COLOR}: {AMOUNT}",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "lí",
+        "\"saturation\"": "sáithiú",
+        "\"brightness\"": "gile"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "déanadh gach {GROUP} {MOVE} {DIR} go brách",
+    "options": {
+      "GROUP": {
+        "sprites": "uile",
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      },
+      "MOVE": {
+        "\"next\"": "(Ar Aghaidh)",
+        "\"prev\"": "(Siar)",
+        "\"rand\"": "(Randamach)",
+        "MOVES.Roll": "Tonn Choirp",
+        "MOVES.ClapHigh": "Bualadh Bos Ard",
+        "MOVES.Dab": "Daba",
+        "MOVES.DoubleJam": "Dúbailt Síos",
+        "MOVES.Drop": "Titim",
+        "MOVES.Floss": "Flas",
+        "MOVES.Fresh": "Úr",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Réalta",
+        "MOVES.ThisOrThat": "Seo nó Siúd",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Dada"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "déanadh gach {GROUP} {MOVE} {DIR} go brách",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "cat",
+        "\"SLOTH\"": "spadán"
+      },
+      "MOVE": {
+        "MOVES.Roll": "Tonn Choirp",
+        "MOVES.ClapHigh": "Bualadh Bos Ard",
+        "MOVES.Dab": "Daba",
+        "MOVES.DoubleJam": "Dúbailt Síos",
+        "MOVES.Drop": "Titim",
+        "MOVES.Floss": "Flas",
+        "MOVES.Fresh": "Úr",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Réalta",
+        "MOVES.ThisOrThat": "Seo nó Siúd",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Dada",
+        "\"next\"": "(Ar Aghaidh)",
+        "\"prev\"": "(Siar)",
+        "\"rand\"": "(Randamach)"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "déanadh {SPRITE} {MOVE} {DIR} go brách",
+    "options": {
+      "MOVE": {
+        "\"next\"": "(Ar Aghaidh)",
+        "\"prev\"": "(Siar)",
+        "\"rand\"": "(Randamach)",
+        "MOVES.Roll": "Tonn Choirp",
+        "MOVES.ClapHigh": "Bualadh Bos Ard",
+        "MOVES.Dab": "Daba",
+        "MOVES.DoubleJam": "Dúbailt Síos",
+        "MOVES.Drop": "Titim",
+        "MOVES.Floss": "Flas",
+        "MOVES.Fresh": "Úr",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Réalta",
+        "MOVES.ThisOrThat": "Seo nó Siúd",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Dada"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "méadaigh {PROPERTY} de gach {SPRITE}: {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"width\"": "leithead",
+        "\"height\"": "airde",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad cothrománach",
+        "\"y\"": "ionad ingearach"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "méadaigh {PROPERTY} de gach {GROUP}: {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "uile",
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      },
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"width\"": "leithead",
+        "\"height\"": "airde",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad cothrománach",
+        "\"y\"": "ionad ingearach"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "déanadh gach {GROUP} {MOVE} {DIR} uair amháin",
+    "options": {
+      "GROUP": {
+        "sprites": "uile",
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      },
+      "MOVE": {
+        "\"rand\"": "(Randamach)",
+        "MOVES.XBend": "Cromadh",
+        "MOVES.Roll": "Tonn Choirp",
+        "MOVES.XClapSide": "Bualadh Bos",
+        "MOVES.ClapHigh": "Bualadh Bos Ard",
+        "MOVES.Dab": "Daba",
+        "MOVES.XFever": "Dioscó",
+        "MOVES.DoubleJam": "Dúbailt Síos",
+        "MOVES.Drop": "Titim",
+        "MOVES.Floss": "Flas",
+        "MOVES.Fresh": "Úr",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.XHeadHips": "Ceann ⁊ Cromáin",
+        "MOVES.XHop": "Léim",
+        "MOVES.XHighKick": "Cic",
+        "MOVES.XKnee": "Glúin",
+        "MOVES.XKneel": "Feacadh",
+        "MOVES.XOle": "Olé",
+        "MOVES.XArmsSide": "Sroicheadh",
+        "MOVES.XSlide": "Sleamhnú",
+        "MOVES.Kick": "Réalta",
+        "MOVES.XArmsUp": "Síneadh",
+        "MOVES.ThisOrThat": "Seo nó Siúd",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Dada"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "déanadh {SPRITE} {MOVE} {DIR} uair amháin",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "(Randamach)",
+        "MOVES.XBend": "Cromadh",
+        "MOVES.Roll": "Tonn Choirp",
+        "MOVES.XClapSide": "Bualadh Bos",
+        "MOVES.ClapHigh": "Bualadh Bos Ard",
+        "MOVES.Dab": "Daba",
+        "MOVES.XFever": "Dioscó",
+        "MOVES.DoubleJam": "Dúbailt Síos",
+        "MOVES.Drop": "Titim",
+        "MOVES.Floss": "Flas",
+        "MOVES.Fresh": "Úr",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.XHeadHips": "Ceann ⁊ Cromáin",
+        "MOVES.XHop": "Léim",
+        "MOVES.XHighKick": "Cic",
+        "MOVES.XKnee": "Glúin",
+        "MOVES.XKneel": "Feacadh",
+        "MOVES.XOle": "Olé",
+        "MOVES.XArmsSide": "Sroicheadh",
+        "MOVES.XSlide": "Sleamhnú",
+        "MOVES.Kick": "Réalta",
+        "MOVES.XArmsUp": "Síneadh",
+        "MOVES.ThisOrThat": "Seo nó Siúd",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Dada"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "athdhéan gach {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "tomhas",
+        "\"seconds\"": "soicind"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "faigh {RANGE}",
+    "options": {
+      "RANGE": {
+        "\"low\"": "dord",
+        "\"mid\"": "meán-raon",
+        "\"high\"": "tribil"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "an t-am reatha i {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "tomhas",
+        "\"seconds\"": "soicind"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "má tá {SPRITE} ag déanamh {DANCE}\n{DO1} {DO2}",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "Bualadh Bos Ard",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Dab": "Daba",
+        "MOVES.DoubleJam": "Dúbailt Síos",
+        "MOVES.Drop": "Titim",
+        "MOVES.Floss": "Flas",
+        "MOVES.Fresh": "Úr",
+        "MOVES.Roll": "Tonn Choirp",
+        "MOVES.Kick": "Réalta",
+        "MOVES.ThisOrThat": "Seo nó Siúd",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Dada"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "cuir {SPRITE} {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "ag an mbarr",
+        "{x: 200, y: 300}": "ag an mbun",
+        "{x: 100, y: 200}": "ar chlé",
+        "{x: 300, y: 200}": "ar dheis",
+        "{x: 200, y: 200}": "sa lár",
+        "{x: 100, y: 100}": "ag an mbarr ar chlé",
+        "{x: 300, y: 100}": "ag an mbarr ar dheis",
+        "{x: 100, y: 300}": "ag an mbun ar chlé",
+        "{x: 300, y: 300}": "ag an mbun ar dheis",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "randamach"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "cuir gach {GROUP} {LOCATION}",
+    "options": {
+      "GROUP": {
+        "sprites": "uile",
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "ag an mbarr",
+        "{x: 200, y: 300}": "ag an mbun",
+        "{x: 100, y: 200}": "ar chlé",
+        "{x: 300, y: 200}": "ar dheis",
+        "{x: 200, y: 200}": "sa lár",
+        "{x: 100, y: 100}": "ag an mbarr ar chlé",
+        "{x: 300, y: 100}": "ag an mbarr ar dheis",
+        "{x: 100, y: 300}": "ag an mbun ar chlé",
+        "{x: 300, y: 300}": "ag an mbun ar dheis",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "randamach"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "leag gach {GROUP} amach {FORMAT}",
+    "options": {
+      "GROUP": {
+        "sprites": "uile",
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      },
+      "FORMAT": {
+        "\"border\"": "ar an imeall",
+        "\"inner\"": "i gcearnóg",
+        "\"diamond\"": "ar chruth diamaint",
+        "\"circle\"": "i gciorcal",
+        "\"grid\"": "i ngreille",
+        "\"top\"": "ina líne ag an mbarr",
+        "\"row\"": "ina ró",
+        "\"bottom\"": "ina líne ag an mbun",
+        "\"left\"": "i gcolún ar chlé",
+        "\"column\"": "ina gcolún",
+        "\"right\"": "i gcolún ar dheis",
+        "\"x\"": "i bpatrún cliathach",
+        "\"plus\"": "ar chruth an phlus",
+        "\"spiral\"": "",
+        "\"infinity\"": "",
+        "\"random\"": "randamach"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "déan {COSTUME} nua {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "ag an mbarr",
+        "{x: 200, y: 300}": "ag an mbun",
+        "{x: 100, y: 200}": "ar chlé",
+        "{x: 300, y: 200}": "ar dheis",
+        "{x: 200, y: 200}": "sa lár",
+        "{x: 100, y: 100}": "ag an mbarr ar chlé",
+        "{x: 300, y: 100}": "ag an mbarr ar dheis",
+        "{x: 100, y: 300}": "ag an mbun ar chlé",
+        "{x: 300, y: 300}": "ag an mbun ar dheis",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "randamach"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "déan {COSTUME} nua\ndarb ainm {NAME} {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "ag an mbarr",
+        "{x: 200, y: 300}": "ag an mbun",
+        "{x: 100, y: 200}": "ar chlé",
+        "{x: 300, y: 200}": "ar dheis",
+        "{x: 200, y: 200}": "sa lár",
+        "{x: 100, y: 100}": "ag an mbarr ar chlé",
+        "{x: 300, y: 100}": "ag an mbarr ar dheis",
+        "{x: 100, y: 300}": "ag an mbun ar chlé",
+        "{x: 300, y: 300}": "ag an mbun ar dheis",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "randamach"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "déan {N} {COSTUME} nua {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      },
+      "LAYOUT": {
+        "\"border\"": "ar an imeall",
+        "\"inner\"": "i gcearnóg",
+        "\"diamond\"": "ar chruth diamaint",
+        "\"circle\"": "i gciorcal",
+        "\"grid\"": "i ngreille",
+        "\"top\"": "ina líne ag an mbarr",
+        "\"row\"": "ina ró",
+        "\"bottom\"": "ina líne ag an mbun",
+        "\"left\"": "i gcolún ar chlé",
+        "\"column\"": "ina gcolún",
+        "\"right\"": "i gcolún ar dheis",
+        "\"x\"": "i bpatrún cliathach",
+        "\"plus\"": "ar chruth an phlus",
+        "\"spiral\"": "",
+        "\"infinity\"": "",
+        "\"random\"": "randamach"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": "measc {COLOR1} agus {COLOR2}"
+  },
+  "Dancelab_randomColor": {
+    "text": "dath randamach"
+  },
+  "Dancelab_setBackground": {
+    "text": "socraigh dath an chúlra: {COLOR}"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "socraigh éifeacht an chúlra:\n{EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Dada",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "(Randamach)",
+        "\"circles\"": "Ciorcail",
+        "\"color_cycle\"": "Dathanna",
+        "\"diamonds\"": "Diamaint",
+        "\"disco_ball\"": "Liathróid Dioscó",
+        "\"fireworks\"": "Tinte ealaíne",
+        "\"swirl\"": "Hiopnó",
+        "\"kaleidoscope\"": "Cailéideascóp",
+        "\"lasers\"": "Urlár Damhsa Léasair",
+        "\"splatter\"": "Steall Péinte",
+        "\"rainbow\"": "Tuar ceatha",
+        "\"snowflakes\"": "Sneachta",
+        "\"text\"": "Ainmneacha Amhráin",
+        "\"galaxy\"": "An Spás",
+        "\"sparkles\"": "Drithlí",
+        "\"spiral\"": "Bís",
+        "\"disco\"": "Cearnóga",
+        "\"stars\"": "Réaltaí"
+      },
+      "PALETTE": {
+        "\"rave\"": "Dubh is Bán",
+        "\"cool\"": "Fionnuar",
+        "\"electronic\"": "Leictreonach",
+        "\"iceCream\"": "Uachtair Reoite",
+        "\"default\"": "Sorcha",
+        "\"neon\"": "Gléineach",
+        "\"tropical\"": "Trópaiceach",
+        "\"vintage\"": "Sean-Nóis",
+        "\"warm\"": "Teolaí"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "socraigh éifeacht an chúlra:\n{EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Dada",
+        "\"rand\"": "(Randamach)",
+        "\"circles\"": "Ciorcail",
+        "\"quads\"": "Uillinneacha",
+        "\"color_cycle\"": "Dathanna",
+        "\"diamonds\"": "Diamaint",
+        "\"disco_ball\"": "Liathróid Dioscó",
+        "\"fireworks\"": "Tinte ealaíne",
+        "\"flowers\"": "Bláthanna",
+        "\"growing_stars\"": "Réaltaí ag fás",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hiopnó",
+        "\"kaleidoscope\"": "Cailéideascóp",
+        "\"lasers\"": "Urlár Damhsa Léasair",
+        "\"splatter\"": "Steall Péinte",
+        "\"rainbow\"": "Tuar ceatha",
+        "\"ripples_random\"": "Tonnáin Randamacha",
+        "\"ripples\"": "Tonnáin",
+        "\"snowflakes\"": "Sneachta",
+        "\"text\"": "Ainmneacha Amhráin",
+        "\"squiggles\"": "Caisirníní",
+        "\"galaxy\"": "An Spás",
+        "\"sparkles\"": "Drithlí",
+        "\"spiral\"": "Bís",
+        "\"disco\"": "Cearnóga",
+        "\"stars\"": "Réaltaí",
+        "\"music_wave\"": "Tonnta"
+      },
+      "PALETTE": {
+        "\"rave\"": "Dubh is Bán",
+        "\"cool\"": "Fionnuar",
+        "\"electronic\"": "Leictreonach",
+        "\"iceCream\"": "Uachtair Reoite",
+        "\"default\"": "Sorcha",
+        "\"neon\"": "Gléineach",
+        "\"tropical\"": "Trópaiceach",
+        "\"vintage\"": "Sean-Nóis",
+        "\"warm\"": "Teolaí"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "socraigh éifeacht an chúlra:\n{EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Dada",
+        "\"rand\"": "(Randamach)",
+        "\"quads\"": "Uillinneacha",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "Ciorcail",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "Dathanna",
+        "\"diamonds\"": "Diamaint",
+        "\"disco_ball\"": "Liathróid Dioscó",
+        "\"fireworks\"": "Tinte ealaíne",
+        "\"flowers\"": "Bláthanna",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "Réaltaí ag fás",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hiopnó",
+        "\"kaleidoscope\"": "Cailéideascóp",
+        "\"lasers\"": "Urlár Damhsa Léasair",
+        "\"splatter\"": "Steall Péinte",
+        "\"rainbow\"": "Tuar ceatha",
+        "\"ripples_random\"": "Tonnáin Randamacha",
+        "\"ripples\"": "Tonnáin",
+        "\"snowflakes\"": "Sneachta",
+        "\"text\"": "Ainmneacha Amhráin",
+        "\"galaxy\"": "An Spás",
+        "\"sparkles\"": "Drithlí",
+        "\"spiral\"": "Bís",
+        "\"disco\"": "Cearnóga",
+        "\"squiggles\"": "Caisirníní",
+        "\"starburst\"": "Pléascadh Réaltaí",
+        "\"stars\"": "Réaltaí",
+        "\"music_wave\"": "Tonnta"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "Dubh is Bán",
+        "\"cool\"": "Fionnuar",
+        "\"electronic\"": "Leictreonach",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "Uachtair Reoite",
+        "\"default\"": "Sorcha",
+        "\"neon\"": "Gléineach",
+        "\"ocean\"": "",
+        "\"rainbow\"": "Tuar ceatha",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "Trópaiceach",
+        "\"twinkling\"": "",
+        "\"vintage\"": "Sean-Nóis",
+        "\"warm\"": "Teolaí",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "socraigh luas an damhsa do {SPRITE}: {SPEED}",
+    "options": {
+      "SPEED": {
+        "4": "an-sciobtha",
+        "2": "sciobtha",
+        "1": "gnáthmhód",
+        "0.5": "mall",
+        "0.25": "an-mhall"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "socraigh luas an damhsa do gach {GROUP}: {SPEED}",
+    "options": {
+      "GROUP": {
+        "sprites": "uile",
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      },
+      "SPEED": {
+        "4": "an-sciobtha",
+        "2": "sciobtha",
+        "1": "gnáthmhód",
+        "0.5": "mall",
+        "0.25": "an-mhall"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "socraigh éifeacht an tulra: {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Dada",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "(Randamach)",
+        "\"bubbles\"": "Boilgeoga",
+        "\"confetti\"": "Coinfití",
+        "\"hearts_red\"": "Croíthe",
+        "\"music_notes\"": "Nótaí Ceoil",
+        "\"pineapples\"": "Anainn",
+        "\"pizzas\"": "Píotsaí",
+        "\"smiling_poop\"": "Cac",
+        "\"rain\"": "Báisteach",
+        "\"floating_rainbows\"": "Tuartha Ceatha",
+        "\"smile_face\"": "Gáirí",
+        "\"spotlight\"": "Spotsolas",
+        "\"color_lights\"": "Soilse Stáitse",
+        "\"raining_tacos\"": "Tacónna"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "socraigh éifeacht an tulra: {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Dada",
+        "\"rand\"": "(Randamach)",
+        "\"bubbles\"": "Boilgeoga",
+        "\"hearts_colorful\"": "Croíthe Daite",
+        "\"confetti\"": "Coinfití",
+        "\"emojis\"": "Emoji",
+        "\"hearts_red\"": "Croíthe",
+        "\"music_notes\"": "Nótaí Ceoil",
+        "\"paint_drip\"": "Sileadh Péinte",
+        "\"pineapples\"": "Anainn",
+        "\"pizzas\"": "Píotsaí",
+        "\"smiling_poop\"": "Cac",
+        "\"rain\"": "Báisteach",
+        "\"floating_rainbows\"": "Tuartha Ceatha",
+        "\"smile_face\"": "Gáirí",
+        "\"spotlight\"": "Spotsolas",
+        "\"color_lights\"": "Soilse Stáitse",
+        "\"exploding_stars\"": "Pléascadh Réaltaí",
+        "\"raining_tacos\"": "Tacónna"
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "Tonn Choirp",
+        "\"clap_high\"": "Bualadh Bos Ard",
+        "\"dab\"": "Daba",
+        "\"double_jam\"": "Dúbailt Síos",
+        "\"drop\"": "Titim",
+        "\"floss\"": "Flas",
+        "\"fresh\"": "Úr",
+        "\"clown\"": "Gangnam",
+        "\"kick\"": "Réalta",
+        "\"this_or_that\"": "Seo nó Siúd",
+        "\"thriller\"": "",
+        "\"rest\"": "Dada"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "socraigh {PROPERTY} do {SPRITE}: {VAL} ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"width\"": "leithead",
+        "\"height\"": "airde",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad cothrománach",
+        "\"y\"": "ionad ingearach"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "socraigh {PROPERTY} do gach {GROUP}: {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "uile",
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      },
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"width\"": "leithead",
+        "\"height\"": "airde",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad cothrománach",
+        "\"y\"": "ionad ingearach",
+        "\"tint\"": "imir"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "socraigh {PROPERTY} {SPRITE} go randamach",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"width\"": "leithead",
+        "\"height\"": "airde",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad cothrománach",
+        "\"y\"": "ionad ingearach",
+        "\"tint\"": "imir"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "socraigh {PROPERTY} do gach {GROUP} go randamach",
+    "options": {
+      "GROUP": {
+        "sprites": "uile",
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      },
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"width\"": "leithead",
+        "\"height\"": "airde",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad cothrománach",
+        "\"y\"": "ionad ingearach",
+        "\"tint\"": "imir"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "socraigh imir ar {SPRITE}: {VAL}"
+  },
+  "Dancelab_setTintEach": {
+    "text": "socraigh imir ar gach {THIS}: {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "uile",
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "socraigh imir ar gach {THIS}: {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "uile",
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "socraigh imir ar {SPRITE}: {VAL}"
+  },
+  "Dancelab_setVisible": {
+    "text": "socraigh infheictheacht {SPRITE}: {VISIBILITY}",
+    "options": {
+      "VISIBILITY": {
+        "true": "infheicthe",
+        "false": "dofheicthe"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "socraigh infheictheacht {THIS}: {VISIBILITY}",
+    "options": {
+      "THIS": {
+        "sprites": "uile",
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      },
+      "VISIBILITY": {
+        "true": "infheicthe",
+        "false": "dofheicthe"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "athraigh {PROPERTY} {SPRITE} ag leanúint {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"width\"": "leithead",
+        "\"height\"": "airde",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad cothrománach",
+        "\"y\"": "ionad ingearach",
+        "\"tint\"": "imir"
+      },
+      "RANGE": {
+        "\"bass\"": "dord",
+        "\"mid\"": "meán-raon",
+        "\"treble\"": "tribil"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "athraigh {PROPERTY} de gach {GROUP} ag leanúint {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "uile",
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      },
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"width\"": "leithead",
+        "\"height\"": "airde",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad cothrománach",
+        "\"y\"": "ionad ingearach",
+        "\"tint\"": "imir"
+      },
+      "RANGE": {
+        "\"bass\"": "dord",
+        "\"mid\"": "meán-raon",
+        "\"treble\"": "tribil"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "stop ag athrú {PROPERTY} {SPRITE} ag leanúint {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"width\"": "leithead",
+        "\"height\"": "airde",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad cothrománach",
+        "\"y\"": "ionad ingearach",
+        "\"direction\"": "treo gluaiseachta",
+        "\"tint\"": "imir"
+      },
+      "RANGE": {
+        "\"bass\"": "dord",
+        "\"mid\"": "meán-raon",
+        "\"treble\"": "tribil"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "stop ag athrú {PROPERTY} de gach {GROUP} ag leanúint {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "uile",
+        "\"ALIEN\"": "eachtrán",
+        "\"BEAR\"": "béar",
+        "\"CAT\"": "cat",
+        "\"DOG\"": "madra",
+        "\"DUCK\"": "lacha",
+        "\"FROG\"": "frog",
+        "\"MOOSE\"": "mús",
+        "\"PINEAPPLE\"": "anann",
+        "\"ROBOT\"": "róbat",
+        "\"SHARK\"": "siorc",
+        "\"SLOTH\"": "spadán",
+        "\"UNICORN\"": "aonbheannach"
+      },
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"width\"": "leithead",
+        "\"height\"": "airde",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad cothrománach",
+        "\"y\"": "ionad ingearach",
+        "\"direction\"": "treo gluaiseachta",
+        "\"tint\"": "imir"
+      },
+      "RANGE": {
+        "\"bass\"": "dord",
+        "\"mid\"": "meán-raon",
+        "\"treble\"": "tribil"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "aistrigh {STRING}",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "Tonnta",
+        "\"ripples\"": "Tonnáin",
+        "\"ripples_random\"": "Tonnáin Randamacha",
+        "\"quads\"": "Uillinneacha",
+        "\"flowers\"": "Bláthanna",
+        "\"popsicles\"": "Líreacáin reoite",
+        "\"squiggles\"": "Caisirníní",
+        "\"growing_stars\"": "Réaltaí ag fás",
+        "\"emojis\"": "Emoji",
+        "\"hearts_colorful\"": "Croíthe",
+        "\"paint_drio\"": "Sileadh Péinte",
+        "\"exploding_stars\"": "Pléascadh Réaltaí",
+        "\"row_top\"": "ina líne ag an mbarr",
+        "\"row_bottom\"": "ina líne ag an mbun",
+        "\"column_left\"": "i gcolún ar chlé",
+        "\"column_right\"": "i gcolún ar dheis",
+        "\"diamond\"": "ar chruth diamaint",
+        "\"mural\"": "Múrphictiúr",
+        "\"safari\"": "Safáraí",
+        "\"network\"": "Líonra",
+        "\"highway\"": "Mórbhealach",
+        "\"stream\"": "Sruthán",
+        "\"tile\"": "Tíl",
+        "\"shadow\"": "Scáth",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "nuair a bhrúitear {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "suas",
+        "\"left\"": "ar chlé",
+        "\"down\"": "síos",
+        "\"right\"": "ar dheis",
+        "\"space\"": "spás",
+        "\"enter\"": "enter",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "nuair a shroicheann an {RANGE} buaic",
+    "options": {
+      "RANGE": {
+        "0": "dord",
+        "1": "meán-raon",
+        "2": "tribil"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "socrú"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "socrú"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "socraigh {SONG} ",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "",
+        "\"hammer\"": "",
+        "\"peas\"": ""
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Boilgeoga",
+        "\"confetti\"": "Coinfití",
+        "\"hearts\"": "croíthe",
+        "\"emojis\"": "",
+        "\"rain\"": "báisteach",
+        "\"starburst\"": "Pléascadh Réaltaí",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "",
+        "\"small\"": ""
+      },
+      "COLOR": {
+        "\"blue\"": "gorm",
+        "\"red\"": "dearg"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": ""
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": ""
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": ""
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": ""
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "",
+        "-0.5": "tamall",
+        "-1": ""
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "",
+        "'sound://category_collect/clicky_crunch.mp3'": "cnagadh",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "",
+        "'sound://category_digital/jump_7.mp3'": "léim",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": ""
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "",
+        "13": "tamall",
+        "17": ""
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "imreoir",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "imreoir",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "imreoir",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "nuair a thosaíonn {SPRITE} {BEHAVIOR}"
+  },
+  "gamelab_addTarget": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"follow\"": "",
+        "\"avoid\"": ""
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "soicind",
+        "\"frames\"": ""
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": ""
+  },
+  "gamelab_beginCollectingData": {
+    "text": ""
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": ""
+  },
+  "gamelab_changePropBy": {
+    "text": "méadaigh {PROPERTY} de gach {SPRITE}: {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad x",
+        "\"y\"": "ionad y",
+        "\"direction\"": "treo gluaiseachta",
+        "\"speed\"": "luas"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION} {SPRITE1} i dteagmháil le {SPRITE2}",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "nuair atá",
+        "\"while\"": "chomh fada is atá"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "nuair a chliceáiltear {SPRITE}"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "casadh ar deiseal",
+        "new Behavior(spinning_left, [])": "",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "crith",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "fánaíocht",
+        "new Behavior(patrolling, [])": "patrólú",
+        "new Behavior(moving_west_and_looping, [])": "",
+        "new Behavior(moving_east_and_looping, [])": "",
+        "new Behavior(moving_north_and_looping, [])": "",
+        "new Behavior(moving_south_and_looping, [])": ""
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "nóta trachta: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": ""
+  },
+  "gamelab_createNewSprite": {
+    "text": "déan sprid nua \n darb ainm {NAME} \n le culaith {COSTUME} \n {LOCATION}"
+  },
+  "gamelab_destroy": {
+    "text": "bain {THIS}"
+  },
+  "gamelab_draggable": {
+    "text": ""
+  },
+  "gamelab_drawLine": {
+    "text": ""
+  },
+  "gamelab_edgesDisplace": {
+    "text": "cuir cosc ar {SPRITE} bogadh ar an imeall"
+  },
+  "gamelab_everyInterval": {
+    "text": "athdhéan gach {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "soicind",
+        "\"frames\"": ""
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": ""
+  },
+  "gamelab_getAllSprites": {
+    "text": ""
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad x",
+        "\"y\"": "ionad y",
+        "\"direction\"": "treo gluaiseachta",
+        "\"tint\"": "imir",
+        "\"speed\"": "luas"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "é seo",
+        "\"other\"": ""
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "soicind",
+        "\"frames\"": ""
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": ""
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "cuir an scáileán teidil i bhfolach"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": ""
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": ""
+  },
+  "gamelab_isKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "suas",
+        "\"down\"": "síos",
+        "\"left\"": "ar chlé",
+        "\"right\"": "ar dheis",
+        "\"space\"": "spás",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} ar imeall an scáileáin"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": ""
+  },
+  "gamelab_jumpTo": {
+    "text": "cuir {SPRITE} {LOCATION}"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} {KEY} brúite",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "nuair atá",
+        "\"while\"": "chomh fada is atá"
+      },
+      "KEY": {
+        "\"up\"": "suas",
+        "\"down\"": "síos",
+        "\"left\"": "ar chlé",
+        "\"right\"": "ar dheis",
+        "\"space\"": "spás",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "leag gach {GROUP} amach {FORMAT}",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "ar an imeall",
+        "\"circle\"": "i gciorcal",
+        "\"grid\"": "i ngreille",
+        "\"top\"": "ina líne ag an mbarr",
+        "\"row\"": "ina ró",
+        "\"bottom\"": "ina líne ag an mbun",
+        "\"left\"": "i gcolún ar chlé",
+        "\"column\"": "ina gcolún",
+        "\"right\"": "i gcolún ar dheis"
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": "ionad x: {X} y: {Y}"
+  },
+  "gamelab_locationModifier": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "",
+        "\"East\"": "",
+        "\"South\"": "",
+        "\"West\"": ""
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "suíomh na luiche"
+  },
+  "gamelab_locationOf": {
+    "text": "suíomh {SPRITE}"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "",
+        "\"pop\"": "",
+        "\"rain\"": "báisteach",
+        "\"spiral\"": ""
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "déan sprid nua {ANIMATION_NAME} {LOCATION}"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "ar an imeall",
+        "\"circle\"": "i gciorcal",
+        "\"grid\"": "i ngreille",
+        "\"top\"": "ina líne ag an mbarr",
+        "\"row\"": "ina ró",
+        "\"bottom\"": "ina líne ag an mbun",
+        "\"left\"": "i gcolún ar chlé",
+        "\"column\"": "ina gcolún",
+        "\"right\"": "i gcolún ar dheis"
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": ""
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "270": "suas",
+        "90": "síos",
+        "180": "ar chlé",
+        "0": "ar dheis"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "",
+        "50": "tamall",
+        "30": ""
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "aghaidh {SPRITE} {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "ar dheis",
+        "\"left\"": "ar chlé"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "suíomh na luiche"
+  },
+  "gamelab_moveBackward": {
+    "text": ""
+  },
+  "gamelab_moveForward": {
+    "text": "bog {SPRITE} {DISTANCE} picteilín ar aghaidh"
+  },
+  "gamelab_moveInDirection": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "",
+        "\"East\"": "",
+        "\"South\"": "",
+        "\"West\"": ""
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": ""
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": "patrólú suas anuas"
+  },
+  "gamelab_playSound": {
+    "text": ""
+  },
+  "gamelab_playSoundOptions": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "",
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "",
+        "'sound://category_app/app_button_1.mp3'": "",
+        "'sound://category_collect/clicky_crunch.mp3'": "cnagadh",
+        "'sound://category_swish/quick_swing.mp3'": "",
+        "'sound://category_nature/summer_night_loop.mp3'": "",
+        "'sound://category_background/ocean_waves.mp3'": "",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "",
+        "'sound://category_animals/bear.mp3'": "béar",
+        "'sound://category_animals/cat.mp3'": "cat",
+        "'sound://category_animals/cow.mp3'": "bó",
+        "'sound://category_animals/pig.mp3'": "",
+        "'sound://category_animals/sheep.mp3'": "caora",
+        "'sound://category_animals/goat.mp3'": "",
+        "'sound://category_animals/chicken.mp3'": "sicín",
+        "'sound://category_animals/rooster.mp3'": "",
+        "'sound://category_animals/elephant.mp3'": "",
+        "'sound://category_animals/dolphin.mp3'": "deilf",
+        "'sound://category_nature/thunderstorm_1.mp3'": "",
+        "'sound://category_animals/chick.mp3'": "",
+        "'sound://category_animals/dog.mp3'": "madra",
+        "'sound://category_animals/tiger.mp3'": "",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "",
+        "'sound://category_digital/jump_7.mp3'": "léim"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "",
+        "'sound://category_space/Carina_SFX.mp3'": "",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "",
+        "'sound://category_space/Launch_SFX.mp3'": "",
+        "'sound://category_space/Lift_Off.mp3'": "",
+        "'sound://category_space/Pillars_SFX.mp3'": "",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "",
+        "'sound://category_space/Supernova_SFX.mp3'": "",
+        "'sound://category_space/Tycho_SFX.mp3'": "",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "",
+        "new Behavior(driving_with_arrow_keys, [])": "",
+        "draggable()": ""
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "",
+        "\"East\"": "",
+        "\"South\"": "",
+        "\"West\"": ""
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "priontáil {TEXT}"
+  },
+  "gamelab_randColor": {
+    "text": "dath randamach"
+  },
+  "gamelab_randomColor": {
+    "text": "dath randamach"
+  },
+  "gamelab_randomLocation": {
+    "text": "in áit randamach"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "stopann {SPRITE} go hiomlán"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "nuair a stopann {SPRITE} {BEHAVIOR}"
+  },
+  "gamelab_removeTint": {
+    "text": "bain an dath de {THIS}"
+  },
+  "gamelab_repeatForever": {
+    "text": "go deo na ndeor"
+  },
+  "gamelab_resetTimer": {
+    "text": ""
+  },
+  "gamelab_setAnimation": {
+    "text": "athraigh culaith {THIS} go {ANIMATION}"
+  },
+  "gamelab_setBackground": {
+    "text": "socraigh dath an chúlra: {COLOR}"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "socraigh an cúlra: {IMG}",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "pluais",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "cathair",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "cúirt",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "fásach",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "réaltra",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "i ngreille",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "tuar ceatha",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "ficsean eolaíochta",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "réaltaí",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "faoi uisce",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "geimhreadh",
+        "undefined": "gan chúlra"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "socraigh an cúlra: {IMG}"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "",
+        "75": "tamall",
+        "50": "",
+        "25": ""
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Boilgeoga",
+        "\"confetti\"": "Coinfití",
+        "\"hearts\"": "croíthe",
+        "\"emojis\"": "",
+        "\"rain\"": "báisteach",
+        "\"starburst\"": "Pléascadh Réaltaí",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": ""
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": ""
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": ""
+  },
+  "gamelab_setProp": {
+    "text": "socraigh {PROPERTY} do {SPRITE}: {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad x",
+        "\"y\"": "ionad y",
+        "\"direction\"": "treo gluaiseachta",
+        "\"speed\"": "luas"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "socraigh {PROPERTY} do {SPRITE}: {SIZE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méid"
+      },
+      "SIZE": {
+        "100": "",
+        "75": "tamall",
+        "50": "",
+        "25": ""
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "socraigh {PROPERTY} do {SPRITE}: {N}%",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"width\"": "leithead",
+        "\"height\"": "airde"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "1": "",
+        "3": "mall",
+        "5": "gnáthmhód",
+        "7": "sciobtha",
+        "9": ""
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "athraigh dath {THIS} go {COLOR}"
+  },
+  "gamelab_setupScoreboard": {
+    "text": ""
+  },
+  "gamelab_setupSim": {
+    "text": ""
+  },
+  "gamelab_showTitleScreen": {
+    "text": "taispeáin scáileán an teidil {BREAK} teideal {TITLE} téacs {SUBTITLE}"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION} {SPRITE} cliceáilte",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "nuair atá",
+        "\"while\"": "chomh fada is atá"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": ""
+  },
+  "gamelab_spriteSayTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink": {
+    "text": ""
+  },
+  "gamelab_spriteThinkTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"Time to make friends with the sheep.\"": "",
+        "\"She'll never recognize me now.\"": "",
+        "\"This costume keeps me warm.\"": "",
+        "\"I am actually a wolf.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm feeling sleepy.\"": "",
+        "\"No one could ever beat me.\"": "",
+        "\"I've done this race before.\"": "",
+        "\"My feet are bigger than Turtle's feet.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm so hungry.\"": "",
+        "\"I'm a visitor in this town.\"": "",
+        "\"If we share, we'll all have something to eat. \"": "",
+        "\"I'll trick everyone into giving me their food.\"": ""
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": ""
+  },
+  "gamelab_startFollowing": {
+    "text": ""
+  },
+  "gamelab_startGliding": {
+    "text": ""
+  },
+  "gamelab_stopAvoiding": {
+    "text": ""
+  },
+  "gamelab_stopCollectingData": {
+    "text": ""
+  },
+  "gamelab_stopFollowing": {
+    "text": ""
+  },
+  "gamelab_stopGliding": {
+    "text": ""
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": "rothlam"
+  },
+  "gamelab_turn": {
+    "text": "cas {SPRITE} {DIRECTION} {N} céim",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "ar dheis",
+        "\"left\"": "ar chlé"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": "taispeáin scáileán an teidil {BREAK} teideal {TITLE} dath {COLOR}"
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": ""
+  },
+  "gamelab_whenDownArrow": {
+    "text": "nuair a bhrúitear an tsaighead síos"
+  },
+  "gamelab_whenKey": {
+    "text": "nuair a bhrúitear {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "suas",
+        "\"down\"": "síos",
+        "\"left\"": "ar chlé",
+        "\"right\"": "ar dheis",
+        "\"space\"": "spás",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "nuair a bhrúitear an tsaighead chlé"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": ""
+  },
+  "gamelab_whenRightArrow": {
+    "text": "nuair a bhrúitear an tsaighead dheas"
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": ""
+  },
+  "gamelab_whenTouching": {
+    "text": "nuair a theagmhaíonn {SPRITE1} le {SPRITE2}"
+  },
+  "gamelab_whenUpArrow": {
+    "text": "nuair a bhrúitear an tsaighead suas"
+  },
+  "gamelab_whileDownArrow": {
+    "text": "agus an tsaighead síos brúite"
+  },
+  "gamelab_whileKey": {
+    "text": "agus {KEY} brúite",
+    "options": {
+      "KEY": {
+        "\"up\"": "suas",
+        "\"down\"": "síos",
+        "\"left\"": "ar chlé",
+        "\"right\"": "ar dheis",
+        "\"space\"": "spás",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "agus an tsaighead chlé brúite"
+  },
+  "gamelab_whileRightArrow": {
+    "text": "agus an tsaighead dheas brúite"
+  },
+  "gamelab_whileTouching": {
+    "text": ""
+  },
+  "gamelab_whileUpArrow": {
+    "text": "agus an tsaighead suas brúite"
+  },
+  "gamelab_withPercentChance": {
+    "text": ""
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": "",
+    "options": {
+      "NUM": {
+        "90": "",
+        "75": "",
+        "50": "",
+        "25": "",
+        "10": ""
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": "comhordanáid x de {SPRITE}"
+  },
+  "gamelab_yLocationOf": {
+    "text": "comhordanáid y de {SPRITE}"
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "malartaíodh gach {GROUP} idir {MOVE1} \nagus {MOVE2} gach {N} tomhas",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Tonn Choirp",
+        "MOVES.ClapHigh": "Bualadh Bos Ard",
+        "MOVES.Dab": "Daba",
+        "MOVES.DoubleJam": "Dúbailt Síos",
+        "MOVES.Drop": "Titim",
+        "MOVES.Floss": "Flas",
+        "MOVES.Fresh": "Úr",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Réalta",
+        "MOVES.ThisOrThat": "Seo nó Siúd",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Dada"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Tonn Choirp",
+        "MOVES.ClapHigh": "Bualadh Bos Ard",
+        "MOVES.Dab": "Daba",
+        "MOVES.DoubleJam": "Dúbailt Síos",
+        "MOVES.Drop": "Titim",
+        "MOVES.Floss": "Flas",
+        "MOVES.Fresh": "Úr",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Réalta",
+        "MOVES.ThisOrThat": "Seo nó Siúd",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Dada"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "(Ar Aghaidh)",
+        "\"prev\"": "(Siar)",
+        "\"rand\"": "(Randamach)",
+        "MOVES.Roll": "Tonn Choirp",
+        "MOVES.ClapHigh": "Bualadh Bos Ard",
+        "MOVES.Dab": "Daba",
+        "MOVES.DoubleJam": "Dúbailt Síos",
+        "MOVES.Drop": "Titim",
+        "MOVES.Floss": "Flas",
+        "MOVES.Fresh": "Úr",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Réalta",
+        "MOVES.ThisOrThat": "Seo nó Siúd",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Dada"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "méadaigh {PROPERTY} de gach {GROUP}: {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"width\"": "leithead",
+        "\"height\"": "airde",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad cothrománach",
+        "\"y\"": "ionad ingearach"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "sa lár",
+        "{x: 200, y: 100}": "ag an mbarr",
+        "{x: 200, y: 300}": "ag an mbun",
+        "{x: 100, y: 200}": "ar chlé",
+        "{x: 300, y: 200}": "ar dheis",
+        "{x: 100, y: 100}": "ag an mbarr ar chlé",
+        "{x: 300, y: 100}": "ag an mbarr ar dheis",
+        "{x: 100, y: 300}": "ag an mbun ar chlé",
+        "{x: 300, y: 300}": "ag an mbun ar dheis",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "randamach"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "déan {N} {COSTUME} nua {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "ar an imeall",
+        "\"inner\"": "i gcearnóg",
+        "\"diamond\"": "ar chruth diamaint",
+        "\"circle\"": "i gciorcal",
+        "\"grid\"": "i ngreille",
+        "\"top\"": "ina líne ag an mbarr",
+        "\"row\"": "ina ró",
+        "\"bottom\"": "ina líne ag an mbun",
+        "\"left\"": "i gcolún ar chlé",
+        "\"column\"": "ina gcolún",
+        "\"right\"": "i gcolún ar dheis",
+        "\"x\"": "i bpatrún cliathach",
+        "\"plus\"": "ar chruth an phlus",
+        "\"spiral\"": "",
+        "\"infinity\"": "",
+        "\"random\"": "randamach"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "socraigh éifeacht an chúlra:\n{EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Dada",
+        "\"rand\"": "(Randamach)",
+        "\"quads\"": "Uillinneacha",
+        "\"disco_ball\"": "Liathróid Dioscó",
+        "\"fireworks\"": "Tinte ealaíne",
+        "\"growing_stars\"": "Réaltaí ag fás",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hiopnó",
+        "\"kaleidoscope\"": "Cailéideascóp",
+        "\"lasers\"": "Urlár Damhsa Léasair",
+        "\"splatter\"": "Steall Péinte",
+        "\"snowflakes\"": "Sneachta",
+        "\"squiggles\"": "Caisirníní",
+        "\"galaxy\"": "An Spás",
+        "\"sparkles\"": "Drithlí",
+        "\"spiral\"": "Bís",
+        "\"stars\"": "Réaltaí"
+      },
+      "PALETTE": {
+        "\"rave\"": "Dubh is Bán",
+        "\"cool\"": "Fionnuar",
+        "\"electronic\"": "Leictreonach",
+        "\"iceCream\"": "Uachtair Reoite",
+        "\"default\"": "Sorcha",
+        "\"neon\"": "Gléineach",
+        "\"tropical\"": "Trópaiceach",
+        "\"vintage\"": "Sean-Nóis",
+        "\"warm\"": "Teolaí"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "socraigh {PROPERTY} do gach {GROUP}: {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"width\"": "leithead",
+        "\"height\"": "airde",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad cothrománach",
+        "\"y\"": "ionad ingearach",
+        "\"tint\"": "imir"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "socraigh {PROPERTY} do gach {GROUP} go randamach",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"width\"": "leithead",
+        "\"height\"": "airde",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad cothrománach",
+        "\"y\"": "ionad ingearach",
+        "\"tint\"": "imir"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "nuair a thosaíonn {SPRITE} {BEHAVIOR}"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad x",
+        "\"y\"": "ionad y",
+        "\"direction\"": "treo gluaiseachta"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "ag an mbarr",
+        "{x: 200, y: 300}": "ag an mbun",
+        "{x: 100, y: 200}": "ar chlé",
+        "{x: 300, y: 200}": "ar dheis",
+        "{x: 200, y: 200}": "sa lár",
+        "{x: 100, y: 100}": "ag an mbarr ar chlé",
+        "{x: 300, y: 100}": "ag an mbarr ar dheis",
+        "{x: 100, y: 300}": "ag an mbun ar chlé",
+        "{x: 300, y: 300}": "ag an mbun ar dheis",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "Randamach"
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad x",
+        "\"y\"": "ionad y",
+        "\"direction\"": "treo gluaiseachta"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": ""
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "dath randamach"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "nuair a stopann {SPRITE} {BEHAVIOR}"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "cathair",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": ""
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "méid",
+        "\"rotation\"": "rothlú",
+        "\"x\"": "ionad x",
+        "\"y\"": "ionad y",
+        "\"direction\"": "treo gluaiseachta"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "ar dheis",
+        "\"left\"": "ar chlé"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "",
+        "\"below\"": ""
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "{COSTUME} nua {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "ag an mbarr",
+        "{x: 200, y: 300}": "ag an mbun",
+        "{x: 100, y: 200}": "ar chlé",
+        "{x: 300, y: 200}": "ar dheis",
+        "{x: 200, y: 200}": "sa lár",
+        "{x: 100, y: 100}": "ag an mbarr ar chlé",
+        "{x: 300, y: 100}": "ag an mbarr ar dheis",
+        "{x: 100, y: 300}": "ag an mbun ar chlé",
+        "{x: 300, y: 300}": "ag an mbun ar dheis",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "Randamach"
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "nuair a chliceáiltear {SPRITE}"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "nuair a bhrúitear {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "an tsaighead suas brúite",
+        "\"down\"": "an tsaighead síos brúite",
+        "\"left\"": "an tsaighead chlé brúite",
+        "\"right\"": "an tsaighead dheas brúite",
+        "\"space\"": "",
+        "\"w\"": "I",
+        "\"a\"": "A",
+        "\"s\"": "D",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "an tsaighead suas brúite",
+        "\"down\"": "an tsaighead síos brúite",
+        "\"left\"": "an tsaighead chlé brúite",
+        "\"right\"": "an tsaighead dheas brúite",
+        "\"space\"": "",
+        "\"w\"": "I",
+        "\"a\"": "A",
+        "\"s\"": "D",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": ""
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "an tsaighead suas brúite",
+        "\"down\"": "an tsaighead síos brúite",
+        "\"left\"": "an tsaighead chlé brúite",
+        "\"right\"": "an tsaighead dheas brúite",
+        "\"space\"": ""
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "",
+        "new Behavior(liquid, [])": "",
+        "new Behavior(wandering, [])": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "",
+        "\"liquid\"": "",
+        "\"gas\"": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "",
+        "\"liquid\"": "",
+        "\"gas\"": ""
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "",
+        "\"beaded\"": "",
+        "\"brick\"": "",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "",
+        "\"flowers\"": "",
+        "\"gilded\"": "",
+        "\"hearts\"": "croíthe",
+        "\"iceCream\"": "Uachtair Reoite",
+        "\"leaves\"": "",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "tuar ceatha",
+        "\"stars\"": "réaltaí",
+        "\"swirls\"": "",
+        "\"waves\"": "",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": ""
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": ""
+  },
+  "Poetry_destroy": {
+    "text": ""
+  },
+  "Poetry_glideTo": {
+    "text": ""
+  },
+  "Poetry_hideText": {
+    "text": ""
+  },
+  "Poetry_makeBurst": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "",
+        "\"pop\"": "",
+        "\"rain\"": "báisteach",
+        "\"spiral\"": ""
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "déan sprid nua {ANIMATION_NAME} {LOCATION}"
+  },
+  "Poetry_makeNumSprites": {
+    "text": ""
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "",
+        "\"sound://category_nature/rain_loop.mp3\"": "",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "",
+        "\"sound://category_background/inside_plane.mp3\"": "",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "oíche",
+        "\"sound://category_background/ocean_waves.mp3\"": "",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "",
+        "\"sound://category_background/repitition.mp3\"": "",
+        "\"sound://category_background/wavering_wind.mp3\"": "",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "mall",
+        "\"sound://category_background/waterfall.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "léim",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "",
+        "\"sound://category_background/typewriter.mp3\"": "",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": ""
+  },
+  "Poetry_setBackground": {
+    "text": "socraigh dath an chúlra: {COLOR}"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "",
+        "\"bubbles\"": "Boilgeoga",
+        "\"clouds\"": "scamallach",
+        "\"confetti\"": "Coinfití",
+        "\"darkCircles\"": "",
+        "\"fadeColors\"": "",
+        "\"hearts\"": "croíthe",
+        "\"space\"": "An Spás",
+        "\"rain\"": "báisteach",
+        "\"ripples\"": "Tonnáin",
+        "\"colors\"": "Dathanna",
+        "\"stars\"": "Réaltaí",
+        "\"squiggles\"": "Caisirníní"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"grayscale\"": "",
+        "\"ocean\"": "",
+        "\"rainbow\"": "tuar ceatha",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"winter\"": "geimhreadh"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "socraigh an cúlra: {IMG}"
+  },
+  "Poetry_setFont": {
+    "text": "",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "",
+        "\"Arial Black\"": "",
+        "\"Courier\"": "",
+        "\"Cursive\"": "",
+        "\"Impact\"": "",
+        "\"Georgia\"": "",
+        "\"Times\"": ""
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": ""
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Boilgeoga",
+        "\"confetti\"": "Coinfití",
+        "\"hearts\"": "croíthe",
+        "\"emojis\"": "",
+        "\"rain\"": "báisteach",
+        "\"starburst\"": "Pléascadh Réaltaí",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": ""
+  },
+  "Poetry_setTextEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "",
+        "\"flyLeft\"": "",
+        "\"flyRight\"": "",
+        "\"flyTop\"": "",
+        "\"flyBottom\"": "",
+        "\"typewriter\"": ""
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": ""
+  },
+  "Poetry_startBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "fás",
+        "\"jittering\"": "crith",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "crapadh",
+        "\"spinning_left\"": "",
+        "\"spinning_right\"": "casadh ar deiseal",
+        "\"swimming_left_and_right\"": "",
+        "\"wandering\"": "fánaíocht",
+        "\"wobbling\"": ""
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "fás",
+        "\"jittering\"": "crith",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "crapadh",
+        "\"spinning_left\"": "",
+        "\"spinning_right\"": "casadh ar deiseal",
+        "\"swimming_left_and_right\"": "",
+        "\"wandering\"": "fánaíocht",
+        "\"wobbling\"": "",
+        "\"all\"": ""
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "",
+    "options": {
+      "N": {
+        "0": "",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "casadh ar deiseal",
+        "new Behavior(spinning_left, [])": "",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "crith",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "fánaíocht",
+        "new Behavior(patrolling, [])": "patrólú"
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": ""
+  },
+  "binary_drawBinScreen": {
+    "text": ""
+  },
+  "binary_drawDec": {
+    "text": ""
+  },
+  "binary_drawPixelHere": {
+    "text": "",
+    "options": {
+      "VAL": {
+        "1": "ann",
+        "0": "as",
+        "\"toggle\"": "scoránaigh"
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": ""
+  },
+  "binary_goTo": {
+    "text": ""
+  },
+  "binary_goToHome": {
+    "text": "léim go dtí an barr ar chlé"
+  },
+  "binary_gridSize": {
+    "text": ""
+  },
+  "binary_move": {
+    "text": "",
+    "options": {
+      "DIR": {
+        "\"up\"": "suas",
+        "\"down\"": "síos",
+        "\"left\"": "ar chlé",
+        "\"right\"": "ar dheis"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "nuair a bhrúitear {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "suas",
+        "\"down\"": "síos",
+        "\"left\"": "ar chlé",
+        "\"right\"": "ar dheis",
+        "\"space\"": "spás",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "má tá cosán {DIR}\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "ar aghaidh",
+        "'right'": "ar dheis",
+        "'left'": "ar chlé"
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "má tá tú ar {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "coiréal gorm",
+        "'redCoralBlock'": "coiréal dearg",
+        "'sand'": "gaineamh",
+        "'wool_blue'": "uisce domhain",
+        "'planksOak'": "plainc dharach",
+        "'seaLantern'": "laindéar farraige"
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "má tá tú ar {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'sand'": "gaineamh",
+        "'darkPrismarine'": "priosmuiríneach dubh",
+        "'seaLantern'": "laindéar farraige"
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "téigh ar aghaidh"
+  },
+  "craft_placeBlock": {
+    "text": "cuir {blockType}",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "dair scafa",
+        "\"strippedDarkOak\"": "dair scafa dhorcha",
+        "\"stoneBricks\"": "brící cloiche",
+        "\"mossyStoneBricks\"": "brící cloiche caonaigh",
+        "\"crackedStoneBricks\"": "brící cloiche gágacha",
+        "\"chiseledStoneBricks\"": "brící cloiche maisiúla",
+        "\"blueCoralBlock\"": "bloc coiréil ghoirm",
+        "\"pinkCoralBlock\"": "bloc coiréil bhándeirg",
+        "\"magentaCoralBlock\"": "bloc coiréil mhaigeanta",
+        "\"redCoralBlock\"": "bloc coiréil dheirg",
+        "\"yellowCoralBlock\"": "bloc coiréil bhuí",
+        "\"blueDeadCoralBlock\"": "bloc coiréil ghoirm mhairbh",
+        "\"pinkDeadCoralBlock\"": "bloc coiréil bhándeirg mhairbh",
+        "\"magentaDeadCoralBlock\"": "bloc coiréil mhaigeanta mhairbh",
+        "\"readDeadCoralBlock\"": "bloc coiréil dheirg mhairbh",
+        "\"yellowDeadCoralBlock\"": "bloc coiréil bhuí mhairbh",
+        "\"prismarine\"": "priosmuiríneach",
+        "\"darkPrismarine\"": "priosmuiríneach dubh",
+        "\"seaLantern\"": "laindéar farraige",
+        "\"packedIce\"": "oighear cruaite",
+        "\"blueIce\"": "oighear gorm",
+        "\"blackConcrete\"": "coincréit dhubh",
+        "\"seaGrass\"": "féar mara",
+        "\"kelp\"": "ceilp",
+        "\"polishedGranite\"": "eibhear snasta"
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "cuir priosmuiríneach"
+  },
+  "craft_placeTorch": {
+    "text": "cuir tóirse"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "go dtí go mbeidh an seoladán déanta\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "athdhéan go dtí an sprioc\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "cruthaigh {ENTITY} nua",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "trosc",
+        "\"dolphin\"": "deilf",
+        "\"salmon\"": "bradán",
+        "\"seaTurtle\"": "turtar mara",
+        "\"squid\"": "máthair shúigh",
+        "\"tropicalFish\"": "iasc trópaiceach"
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "cas {DIR}",
+    "options": {
+      "DIR": {
+        "right": "ar deiseal ↻",
+        "left": "ar tuathal ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": ""
+  },
+  "ecosystems_eat": {
+    "text": ""
+  },
+  "ecosystems_goldilocks": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "",
+        "\"just right\"": "",
+        "\"too little\"": ""
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "",
+        "{x1:0, x2:400, y1:150, y2:250}": "",
+        "{x1:0, x2:400, y1:0, y2:200}": ""
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": "priontáil {TEXT}"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Boilgeoga",
+        "\"confetti\"": "Coinfití",
+        "\"hearts\"": "croíthe",
+        "\"rain\"": "báisteach",
+        "\"starburst\"": "Pléascadh Réaltaí",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": ""
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": ""
+  },
+  "transformers_playSoundOptions": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": ""
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "tamall",
+        "1.00": "",
+        "2.00": "",
+        "0": "randamach"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "tamall",
+        "1.00": "",
+        "2.00": "",
+        "0": "randamach"
+      }
+    }
+  }
+}

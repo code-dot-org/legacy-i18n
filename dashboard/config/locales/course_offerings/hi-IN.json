@@ -1,0 +1,242 @@
+{
+  "hi-IN": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "CS कोर्स का त्वरित परिचय"
+        },
+        "ai-ethics": {
+          "display_name": "हमारी AI आचार संहिता"
+        },
+        "aiml": {
+          "display_name": "एआई (AI) और मशीन लर्निंग"
+        },
+        "algebra": {
+          "display_name": "बीजगणित में कंप्यूटर साइंस"
+        },
+        "algebrab": {
+          "display_name": "बीजगणित में कंप्यूटर साइंस: कोर्स B"
+        },
+        "allthethingscourse": {
+          "display_name": "allthethingscourse"
+        },
+        "andrea-test": {
+          "display_name": "एंड्रिया-परीक्षण"
+        },
+        "applab-intro": {
+          "display_name": "ऐप लैब का परिचय"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: समुद्री यात्रा जलचर"
+        },
+        "artist": {
+          "display_name": "कलाकार"
+        },
+        "course1": {
+          "display_name": "कोर्स 1"
+        },
+        "course2": {
+          "display_name": "कोर्स 2"
+        },
+        "course3": {
+          "display_name": "कोर्स 3"
+        },
+        "course4": {
+          "display_name": "कोर्स 4"
+        },
+        "coursea": {
+          "display_name": "CS बुनियादी बातें: पाठ्यक्रम A"
+        },
+        "courseb": {
+          "display_name": "CS बुनियादी बातें: पाठ्यक्रम B"
+        },
+        "coursec": {
+          "display_name": "CS बुनियादी बातें: पाठ्यक्रम C"
+        },
+        "coursed": {
+          "display_name": "CS बुनियादी बातें: पाठ्यक्रम D"
+        },
+        "coursee": {
+          "display_name": "CS बुनियादी बातें: पाठ्यक्रम E"
+        },
+        "coursee-ramp": {
+          "display_name": "कोर्स e - रैम्प"
+        },
+        "coursef": {
+          "display_name": "CS बुनियादी बातें: पाठ्यक्रम F"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "CSA पायलट शिक्षकों के लिए Code.org पर नेविगेट करना"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-नमूना"
+        },
+        "csd": {
+          "display_name": "कंप्यूटर साइंस के अन्वेषण"
+        },
+        "csd-post-survey": {
+          "display_name": "CSD छात्रों का कोर्स के बाद का सर्वेक्षण ('18-'19)"
+        },
+        "csd3-virtual": {
+          "description": "एनिमेशन, इंटरैक्टिव आर्ट और गेम प्रोग्राम करते समय हमारे गेम लैब वातावरण में इस परिचय में अपनी गति से आगे बढ़ें।",
+          "display_name": "गेम लैब का स्व-चालित परिचय"
+        },
+        "csp": {
+          "display_name": "कंप्यूटर साइंस के सिद्धांत "
+        },
+        "csp-mid-survey": {
+          "display_name": "CSP छात्रों का वर्ष के बीच का सर्वेक्षण"
+        },
+        "csp3-virtual": {
+          "description": "ऐप लैब में जावास्क्रिप्ट के साथ समृद्ध, इंटरैक्टिव ऐप बनाने की क्षमता को अनलॉक करें!"
+        },
+        "csp5-virtual": {
+          "display_name": "ऐप लैब में इवेंट-संचालित प्रोग्रामिंग"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "साइबरसिक्योरिटी और वैश्विक प्रभाव"
+        },
+        "dance": {
+          "display_name": "डांस पार्टी (2018)"
+        },
+        "dance-ai": {
+          "display_name": "डांस पार्टी: AI संस्करण"
+        },
+        "dance-extras": {
+          "display_name": "नाचते रहो (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "डांस पार्टी अनप्लगड"
+        },
+        "deepdive-debugging": {
+          "display_name": "शिक्षकों के लिए डीबगिंग पाठ"
+        },
+        "design-process": {
+          "display_name": "डिज़ाइन प्रक्रिया"
+        },
+        "devices": {
+          "display_name": "डिवाइस के साथ ऐप्स बनाना (सर्किट प्लेग्राउंड)"
+        },
+        "facilitator-onboarding": {
+          "display_name": "फैसिलिटेटर ऑनबोर्डिंग"
+        },
+        "fit2019-apprentice": {
+          "display_name": "गर्मी की वर्कशॉप 2019 के लिए नए विचारविमर्श"
+        },
+        "flappy": {
+          "display_name": "फ्लैपी कोड"
+        },
+        "frozen": {
+          "display_name": "ऐना और एल्सा के साथ कूटलेखन"
+        },
+        "gumball": {
+          "display_name": "गम्बॉल प्ले लैब"
+        },
+        "halloween": {
+          "display_name": "हैलोवीन"
+        },
+        "hello-world-animals": {
+          "display_name": "हेल्लो वर्ल्ड: जानवर"
+        },
+        "hello-world-retro": {
+          "display_name": "हैलो वर्ल्ड: रेट्रो"
+        },
+        "hello-world-soccer": {
+          "display_name": "हेलो वर्ल्ड: सॉकर"
+        },
+        "hello-world-space": {
+          "display_name": "हेलो वर्ल्ड: स्पेस"
+        },
+        "hero": {
+          "display_name": "Minecraft: हीरो का सफर"
+        },
+        "hourofcode": {
+          "description": "एंग्री बर्ड्स, पौधे बनाम ज़ोम्बीज और हिमयुग के स्क्रैट के पात्रों के साथ कंप्यूटर साइंस के मूल सिद्धांत आजमाएं!",
+          "display_name": "क्लासिक मेज़ (Classic Maze)"
+        },
+        "how-ai-works": {
+          "display_name": "AI कैसे काम करता है"
+        },
+        "iceage": {
+          "display_name": "हिमयुग प्ले लैब"
+        },
+        "infinity": {
+          "display_name": "डिज़्नी इनफिनिटी प्ले लैब"
+        },
+        "jigsaw": {
+          "display_name": "पहेली"
+        },
+        "mc": {
+          "display_name": "Minecraft एडवेंचरर"
+        },
+        "minecraft": {
+          "display_name": "Minecraft डिज़ाइनर"
+        },
+        "music-jam": {
+          "display_name": "Music Lab: जैम सेशन"
+        },
+        "music-tutorial-2024": {
+          "description": "इस आकर्षक सबक में, छात्र Music Lab का उपयोग करके कोडिंग कौशल विकसित करते हैं, गीत बनाते हैं, और प्रौद्योगिकी को रचनात्मकता के साथ जोड़ते हैं।",
+          "display_name": "Music Lab ट्यूटोरियल"
+        },
+        "oceans": {
+          "display_name": "समुद्रों के लिए AI"
+        },
+        "outbreak": {
+          "display_name": "आउटब्रेक सिम्युलेटर"
+        },
+        "outbreak-csc": {
+          "display_name": "प्रकोप"
+        },
+        "pixelation": {
+          "display_name": "पिक्सेलेशन"
+        },
+        "playlab": {
+          "display_name": "प्ले लैब"
+        },
+        "poem-art": {
+          "display_name": "कविता आर्ट"
+        },
+        "poetry": {
+          "display_name": "कविताओं के साथ कोडिंग"
+        },
+        "poetry-hoc3": {
+          "display_name": "काव्य -hoc3"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "वेब डेवलपमेंट सिखाना"
+        },
+        "soccer": {
+          "display_name": "फ़ुटबॉल"
+        },
+        "sports": {
+          "display_name": "अपनी खुद की स्पोर्ट्स गेम को कोड करें"
+        },
+        "starwars": {
+          "display_name": "Star Wars: कोड से तारा समूह बनाना (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "स्टार वार्स: कोड के साथ एक गैलेक्सी का निर्माण (ब्लॉकली)"
+        },
+        "step": {
+          "display_name": "चरण"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "वेब डेवलपमेंट सिखाना"
+        },
+        "text-compression": {
+          "display_name": "टेक्स्ट कम्प्रेशन"
+        },
+        "valentine": {
+          "display_name": "वेलेंटाइन"
+        },
+        "web-development": {
+          "display_name": "वेब डेवलपमेंट"
+        }
+      }
+    }
+  }
+}

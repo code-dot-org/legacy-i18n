@@ -1,0 +1,90 @@
+{
+  "az-AZ": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Məlumatlara bax",
+            "dataViewButton_25": "Məlumatlara bax",
+            "noun1": "meşə",
+            "noun11": "karandaş",
+            "noun17": "cəngavər",
+            "noun21": "qala",
+            "noun25": "səhra",
+            "noun26": "kitablar",
+            "noun27": "teleskop",
+            "noun28": "şam",
+            "noun29": "robot",
+            "noun30": "kitab",
+            "noun32": "etiket",
+            "noun33": "bağ",
+            "noun37": "okean",
+            "noun4": "diş fırçası",
+            "noun43": "kaktus",
+            "noun45": "daş",
+            "noun46": "ananas",
+            "noun47": "peçenye",
+            "noun48": "dərə",
+            "noun5": "tülkü",
+            "noun50": "çətir",
+            "noun52": "əjdaha",
+            "noun60": "Ada",
+            "noun63": "klaviatura",
+            "noun64": "quldur",
+            "noun66": "çaynik",
+            "noun67": "günəş eynəyi",
+            "noun68": "çay",
+            "noun69": "iksir, zəhərli içki",
+            "noun7": "spatula",
+            "noun71": "köpük",
+            "noun8": "sendviç",
+            "noun9": "Mağara",
+            "probabilityContinueButton_24": "Davam et"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Geri  ",
+            "saveName_17": "Saxla!",
+            "startButton_12": "Yaradın!"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "ACTIVITIES": "Fəaliyyətlər",
+            "CLOTHING": "Geyim",
+            "FOOD": "\nYemək",
+            "MEDIA": "Media",
+            "PEOPLE": "İnsanlar ",
+            "allButtonText": "Hamısı",
+            "backButton2_7": "⬅️Yeni şəxsi seçın "
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "ACTIVITIES": "Fəaliyyətlər",
+            "CLOTHING": "Geyim",
+            "FOOD": "\nYemək",
+            "MEDIA": "Media",
+            "PEOPLE": "İnsanlar ",
+            "allButtonText": "Hamısı",
+            "backButton2_7": "⬅️Yeni şəxsi seçın "
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "button2_7": "Məhsul",
+            "resetBtn_8": "Yenidən başla"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Məlumatlara bax",
+            "dataViewButton_25": "Məlumatlara bax",
+            "probabilityContinueButton_24": "Davam et"
+          }
+        }
+      }
+    }
+  }
+}

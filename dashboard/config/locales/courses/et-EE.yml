@@ -1,0 +1,262 @@
+---
+et:
+  data:
+    course:
+      name:
+        20-hour:
+          description_short: See 20-tunnine kursus hõlmab peamise arvutiteaduse ja
+            programmeerimise kontseptsiooni kursustel 2-4.
+          description_student: See 20-tunnine kursus käsitleb peamisi arvutiteaduse
+            ja programmeerimise kontseptsioone kursustel 2-4. Kursus on mõeldud kasutamiseks
+            vanuses 10-18 aastat. Tutvu kursustega 2-4 põhjalikuma kogemuse saamiseks!
+          description_teacher: See 20-tunnine kursus käsitleb peamisi arvutiteaduse
+            ja programmeerimise kontseptsioone kursustel 2-4. Kursus on mõeldud kasutamiseks
+            vanuses 10-18 aastat. Tutvu kursustega 2-4 põhjalikuma kogemuse saamiseks!
+          title: Kiire sissejuhatus CS kursusele
+        algebra:
+          title: Arvutiteadus algebras
+        aquatic:
+          description_short: Kasuta loomingulisust ja probleemi lahendamise oskuseid,
+            et uurida ja ehitada veealuseid maailmu koodi abil!
+          title: 'Minecraft: Voyage Aquatic'
+        artist:
+          description_short: Joonista lahedaid pilte ja kujundusi Kunstnikuga!
+          description_student: Joonista lahedaid pilte ja kujundusi Kunstnikuga!
+          description_teacher: Joonista lahedaid pilte ja kujundusi Kunstnikuga!
+          title: Kunstnik
+        basketball:
+          description_short: Vali meeskond ja tee korvpallimäng
+          description_student: Vali meeskond ja tee korvpallimäng
+          description_teacher: Vali meeskond ja tee korvpallimäng
+          title: Vali meeskond ja tee korvpallimäng
+        course1:
+          description_short: Sissejuhatus arvutiteadusesse õpilastega, kes on just
+            õppisid lugema.
+          description_student: Kui oled aeglane lugeja, siis alusta 1. kursusega.
+            Õpilased loovad arvutiprogramme, mis aitavad neil õppida teistega koostööd
+            tegema, arendada probleemi lahendamise oskust ning vastupidavust raskete
+            ülesannete lahendamisel. Selle kursuse lõpuks loovad õpilased päris oma
+            mängu või loo, mida nad saavad jagada. Soovitatav 5-8-aastastele.
+          description_teacher: Kui oled aeglane lugeja, siis alusta 1. kursusega.
+            Õpilased loovad arvutiprogramme, mis aitavad neil õppida teistega koostööd
+            tegema, arendada probleemi lahendamise oskust ning vastupidavust raskete
+            ülesannete lahendamisel. Selle kursuse lõpuks loovad õpilased päris oma
+            mängu või loo, mida nad saavad jagada. Soovitatav 5-8-aastastele.
+          title: Kursus 1
+        course2:
+          description_short: Sissejuhatus arvutiteadusesse õpilastega, kes oskavad
+            lugeda.
+          description_student: Kui oskad lugeda ja sul ei ole eelnevad programmeerimise
+            kogemust, siis alusta kursus 2-ga. Selles kursuses õpilased moodustavad
+            programme probleemide lahendamiseks ja arendavad interaktiivseid mänge
+            või lugusid, mida nad saavad jagada. Soovitav 2. klassist kuni 5. klassini.
+          description_teacher: Kui oskad lugeda ja sul ei ole eelnevad programmeerimise
+            kogemust, siis alusta kursus 2-ga. Selles kursuses õpilased moodustavad
+            programme probleemide lahendamiseks ja arendavad interaktiivseid mänge
+            või lugusid, mida nad saavad jagada. Soovitav 2. klassist kuni 5. klassini.
+          title: Kursus 2
+        course3:
+          description_short: Kaevuma sügavamale programmeerises ehitades mänge ja
+            interaktiivseid lugusid. See on järg Kursusele 2.
+          description_student: Kursus 3 on loodud õpilastele, kes on läbinud kursuse
+            2. Õpilane läheb sügavamale programmeerimise teemadesse, mida eelmises
+            kursuses tutvustati, ning loovad paindlike lahendusi veelgi keerulisematele
+            probleemidele. Kursuse lõpuks loovad õpilased interaktiivseid lugusid
+            ja mänge, mida nad saavad kõigiga jagada. Soovitatav 4.-5. klassile.
+          description_teacher: Kursus 3 on loodud õpilastele, kes on läbinud kursuse
+            2. Õpilane läheb sügavamale programmeerimise teemadesse, mida eelmises
+            kursuses tutvustati, ning loovad paindlike lahendusi veelgi keerulisematele
+            probleemidele. Kursuse lõpuks loovad õpilased interaktiivseid lugusid
+            ja mänge, mida nad saavad kõigiga jagada. Soovitatav 4.-5. klassile.
+          title: Kursus 3
+        course4:
+          description_short: Ehita keerulisemaid programme koos trüklite ja parameetritega
+            ja parameetritega funktsioonid. See on järg Kursus 3le.
+          description_student: 4.  kursus on mõeldud õpilastele, kes on läbinud kursused
+            2 ja 3. Õpilased õpivad, kuidas lahendada järjest keerulisemaid probleeme
+            ning nad õpivad iga ülesande lahendamisel, kuidas kombineerida mitut erinevat
+            kontseptsiooni. Kursuse lõppedes loovad õpilased programme, mis lubavad
+            neil demonstreerida mitmekülgseid oskusi, mille hulka kuuluvad oskus kasutada
+            tsükleid ja parameetritega funktsioone. Soovitatav 4.-6. klassidele.
+          description_teacher: 4.  kursus on mõeldud õpilastele, kes on läbinud kursused
+            2 ja 3. Õpilased õpivad, kuidas lahendada järjest keerulisemaid probleeme
+            ning nad õpivad iga ülesande lahendamisel, kuidas kombineerida mitut erinevat
+            kontseptsiooni. Kursuse lõppedes loovad õpilased programme, mis lubavad
+            neil demonstreerida mitmekülgseid oskusi, mille hulka kuuluvad oskus kasutada
+            tsükleid ja parameetritega funktsioone. Soovitatav 4.-6. klassidele.
+          title: Kursus 4
+        course4pre:
+          description_short: Väike kokkuvõte Kursuse 2 ja 3 põhimõtetest, õpilastele
+            kes pole neid võtnud veel.
+          description_student: Väike kokkuvõte Kursuse 2 ja 3 põhimõtetest, õpilastele
+            kes pole neid võtnud veel.
+          description_teacher: Väike kokkuvõte Kursuse 2 ja 3 põhimõtetest, õpilastele
+            kes pole neid võtnud veel.
+          title: Kursuse 4 Ettevalmistus
+        csp-2017:
+          assignment_family_title: Arvutiteaduse põhiprintsiibid
+        csp-2018:
+          assignment_family_title: Arvutiteaduse põhiprintsiibid
+        csp-2025:
+          title: Arvutiteaduse põhiprintsiibid
+        cspunit4draft:
+          description_short: Andmed
+        dance-2019:
+          title: Tantsuõhtu
+        dance-extras:
+          description_student: Mine põhjalikumate projjektiideedega esimesest tunnist
+            edasi.
+          description_teacher: Mine põhjalikumate projjektiideedega esimesest tunnist
+            edasi.
+        dance-extras-2019:
+          description_student: Mine põhjalikumate projjektiideedega esimesest tunnist
+            edasi.
+          description_teacher: Mine põhjalikumate projjektiideedega esimesest tunnist
+            edasi.
+          title: Tantsi edasi
+        dance-extras-gallery:
+          description_student: Mine põhjalikumate projjektiideedega esimesest tunnist
+            edasi.
+          description_teacher: Mine põhjalikumate projjektiideedega esimesest tunnist
+            edasi.
+          title: Tantsi edasi
+        dance-unplugged:
+          title: Unplugged Tantsuõhtu
+        edit-code:
+          description_short: Muuda koodi
+          description_student: Muuda koodi
+          description_teacher: Muuda koodi
+          title: Muuda koodi
+        events:
+          description_short: Sündmused
+          description_student: Sündmused
+          description_teacher: Sündmused
+          title: Sündmused
+        flappy:
+          description_short: Loo oma Flappy mäng!
+          description_student: Tahad kirjutada oma enda mängu vähem kui 10 minutiga?
+            Proovi meie Flappy Code õpetusvideot!
+          description_teacher: Tahad kirjutada oma enda mängu vähem kui 10 minutiga?
+            Proovi meie Flappy Code õpetusvideot!
+          title: Flappy kood
+        frozen:
+          description_short: Programmeerigem, et ühineda Anna ja Elsaga samal ajal,
+            kui nad avastavad jää võlu ja ilu.
+          description_student: Kasutame koodi, et liituda Anna ja Elsa'ga seiklusega
+            avastada jää maagilisust ja iludust. Sa moodustad lumehelbeid ja taustasid
+            uisutamise ajal ning moodustad talvekuningriigi, mida saad jagada kõigi
+            oma sõpradega!
+          description_teacher: Kasutame koodi, et liituda Anna ja Elsa'ga seiklusega
+            avastada jää maagilisust ja iludust. Sa moodustad lumehelbeid ja taustasid
+            uisutamise ajal ning moodustad talvekuningriigi, mida saad jagada kõigi
+            oma sõpradega!
+          title: Kirjuta koodi Anna ja Elsa'ga
+        gamelab:
+          title: Game Lab
+        gumball:
+          description_short: Loo lugu või mäng Gumballi Play Labiga!
+          description_student: Loo lugu või mäng Gumballi Play Labiga!
+          description_teacher: Loo lugu või mäng Gumballi Play Labiga!
+          title: Gumballi Play Lab
+        hero:
+          description_short: Minecraft on tagasi uhiuue tegevusega KoodiTunniks!
+          description_student: Minecraft on tagasi KoodiTunniks uhiuue tegevusega!
+            Teekond läbi Minecrafti koos koodiga.
+          description_teacher: Minecraft on tagasi KoodiTunniks uhiuue tegevusega!
+            Teekond läbi Minecrafti koos koodiga.
+          title: 'Minecraft: Kangelase teekond'
+        hoc-impact-study:
+          description_short: Proovi programmeerimise põhitõdesid paljude lõbusate
+            tegelastega!
+        hour-of-code:
+          description_short: Proovi programmeerimise põhitõdesid paljude lõbusate
+            tegelastega!
+          description_student: Proovi arvutiteadust Angry Birds and Plants vs Zombies
+            tegelastega!
+          description_teacher: Proovi arvutiteadust Angry Birds and Plants vs Zombies
+            tegelastega!
+          title: KoodiTund 2013
+        hourofcode:
+          description_short: Proovi programmeerimise põhitõdesid paljude lõbusate
+            tegelastega!
+          description_student: Proovi programmeerimise põhitõdesid Angry Birds, Plants
+            vs. Zombies tegelaste ja Scratiga Jää-ajast!
+          description_teacher: Proovi programmeerimise põhitõdesid Angry Birds, Plants
+            vs. Zombies tegelaste ja Scratiga Jää-ajast!
+          title: Klassikaline labürint
+        iceage:
+          description_short: Loo lugu või mäng Jääaja Play Labiga!
+          description_student: Loo lugu või mäng Jääaja Play Labiga!
+          description_teacher: Loo lugu või mäng Jääaja Play Labiga!
+          title: Jääaja Play Lab
+        infinity:
+          description_short: Kasuta Play Labi, et luua lugu või mäng, kus peaosa mängivad
+            Disney Infinity tegelased.
+          description_student: Kasuta Play Labi, et luua lugu või mäng, kus peaosa
+            mängivad Disney Infinity tegelased.
+          description_teacher: Kasuta Play Labi, et luua lugu või mäng, kus peaosa
+            mängivad Disney Infinity tegelased.
+          title: Disney Infinity Play Lab
+        jigsaw:
+          description_short: Proovi meie pusle juhendajat
+          description_student: Proovi meie pusle juhendajat
+          description_teacher: Proovi meie pusle juhendajat
+          title: Pusle
+        mc:
+          description_short: Uuri Minecrafti maailma koodi kaudu.
+          description_student: Kasuta koodi plokke, et viia Steve või Alex seiklusele
+            läbi selle Minecrafti maailma.
+          description_teacher: Kasuta koodi plokke, et viia Steve või Alex seiklusele
+            läbi selle Minecrafti maailma.
+          title: Minecraft Seikleja
+        mike-test:
+          title: Arvutiteaduse alused
+        minecraft:
+          description_short: Programmeeri loomi ja teisi Minecrafti tegelasi omaenda
+            Minecrafti versioonis.
+          description_student: Programmeeri loomi ja teisi Minecrafti tegelasi omaenda
+            Minecrafti versioonis.
+          description_teacher: Programmeeri loomi ja teisi Minecrafti tegelasi omaenda
+            Minecrafti versioonis.
+          title: Minecraft Kujundaja
+        netsim:
+          title: Interneti simulaator
+        playlab:
+          description_short: Loo lugu või mäng "Play Lab"iga!
+          description_student: Loo lugu või mäng "Play Lab"iga!
+          description_teacher: Loo lugu või mäng "Play Lab"iga!
+          title: Play Lab
+        sports:
+          description_short: Sega omavahel ja sobita kokku erinevaid spordialasid
+          description_student: Sega omavahel ja sobita kokku erinevaid spordialasid
+          description_teacher: Sega omavahel ja sobita kokku erinevaid spordialasid
+          title: Tee oma spordimäng
+        starwars:
+          description_short: Õpi programmeerima roboteid ja loo oma Star Wars’i mäng
+            kauges, kauges galaktikas.
+          description_student: Õpi programmeerima roboteid ja loo oma Star Wars’i
+            mäng kauges, kauges galaktikas.
+          description_teacher: Õpi programmeerima roboteid ja loo oma Star Wars’i
+            mäng kauges, kauges galaktikas.
+          title: 'Star Wars: galaktika loomine koodiga – (JavaScript)'
+        starwarsblocks:
+          description_short: Õpi programmeerima roboteid ja loo oma Star Wars’i mäng
+            kauges, kauges galaktikas.
+          description_student: Õpi programmeerima roboteid ja loo oma Star Wars’i
+            mäng kauges, kauges galaktikas.
+          description_teacher: Õpi programmeerima roboteid ja loo oma Star Wars’i
+            mäng kauges, kauges galaktikas.
+        step:
+          description_short: Samm-sammult juhendi
+          description_student: Samm-sammult juhendi
+          description_teacher: Samm-sammult juhendi
+          title: samm
+    resources:
+      curriculum/csd/2017:
+        name: Õppekava
+      curriculum/csd/2018:
+        name: Õppekava
+      curriculum/csd/2019:
+        name: Õppekava
+      curriculum/csd/2020:
+        name: Õppekava

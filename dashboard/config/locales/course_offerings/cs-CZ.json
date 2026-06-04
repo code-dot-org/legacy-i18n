@@ -1,0 +1,400 @@
+{
+  "cs-CZ": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Zrychlený úvodní kurz informatiky"
+        },
+        "2021drafting": {
+          "display_name": "Plánovací skript pro CI a CSF 2021"
+        },
+        "ai-classroom-test": {
+          "display_name": "AI-učebna-test"
+        },
+        "ai-ethics": {
+          "display_name": "Náš etický kodex umělé inteligence"
+        },
+        "ai-temp": {
+          "display_name": "AI-temp"
+        },
+        "ai-unit-pilot": {
+          "display_name": "pilotní pilotní"
+        },
+        "aiml": {
+          "display_name": "AI a strojové učení"
+        },
+        "algebra": {
+          "display_name": "Informatika v algebře"
+        },
+        "algebraa": {
+          "display_name": "Informatika v algebře: Kurz A"
+        },
+        "algebrab": {
+          "display_name": "Informatika v algebře: Kurz B"
+        },
+        "alltheblocklythings": {
+          "display_name": "alltheblocklythings"
+        },
+        "alltheselfpacedplthings": {
+          "display_name": "Všechny věci s vlastním tempem PL"
+        },
+        "allthesurveys": {
+          "display_name": "allthesurveys"
+        },
+        "allthevalidation": {
+          "display_name": "vševalidace"
+        },
+        "andrea-test": {
+          "display_name": "andrea-test"
+        },
+        "angelina-playground": {
+          "display_name": "angelina-hřiště"
+        },
+        "applab-intro": {
+          "display_name": "Úvod do App Lab"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Vodní plavba"
+        },
+        "artist": {
+          "display_name": "Umělec"
+        },
+        "code-break": {
+          "display_name": "Přerušení kódu"
+        },
+        "code-break-younger": {
+          "display_name": "Přerušení kódu pro mladší studenty"
+        },
+        "contagion-guided-practice": {
+          "display_name": "Praxe řízená nákazou [Pouze učitel]"
+        },
+        "course1": {
+          "display_name": "Kurz 1"
+        },
+        "course2": {
+          "display_name": "Kurz 2"
+        },
+        "course3": {
+          "display_name": "Kurz 3"
+        },
+        "course4": {
+          "display_name": "Kurz 4"
+        },
+        "coursea": {
+          "display_name": "Základy CS: Kurz A"
+        },
+        "courseb": {
+          "display_name": "Základy ČS: Kurz B"
+        },
+        "coursec": {
+          "display_name": "Základy CS: Kurz C"
+        },
+        "coursed": {
+          "display_name": "Základy ČS: Kurz D"
+        },
+        "coursee": {
+          "display_name": "Základy CS: Kurz E"
+        },
+        "coursee-ramp": {
+          "display_name": "coursee-ramp"
+        },
+        "coursef": {
+          "display_name": "CS Základy: Kurz F"
+        },
+        "coursef-2022-pilot": {
+          "display_name": "coursef-2022-pilot"
+        },
+        "csa-backpack-2022": {
+          "display_name": "csa-batoh-2022"
+        },
+        "csa-preview": {
+          "display_name": "csa-náhled"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "Co nabízí Code.org pro učitele pilotního projektu CSA"
+        },
+        "csa-u6-dev": {
+          "display_name": "csa-u6-dev"
+        },
+        "csa-u7-dev": {
+          "display_name": "csa-u7-dev"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa1-exemplars": {
+          "display_name": "csa1-exempláře"
+        },
+        "csa2-exemplars": {
+          "display_name": "csa2-exempláře"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csa6-exemplars": {
+          "display_name": "csa6-exempláře"
+        },
+        "csa7-exemplars": {
+          "display_name": "csa7-exempláře"
+        },
+        "csa8-exemplars": {
+          "display_name": "csa8-exempláře"
+        },
+        "csc-pilot-fa2022-ecosystem": {
+          "display_name": "csc-pilot-fa2022-ekosystém"
+        },
+        "csc-pilot-fa2022-particles": {
+          "display_name": "csc-pilot-fa2022-částice"
+        },
+        "csc-pilot-fa2022-timecapsule": {
+          "display_name": "csc-pilot-fa2022-timecapsule"
+        },
+        "csd": {
+          "display_name": "Objevování informatiky"
+        },
+        "csd-post-survey": {
+          "display_name": "Studentský průzkum CSD po kurzu (18 - 19)"
+        },
+        "csd3-virtual": {
+          "display_name": "Vlastní tempo Úvod do herní laboratoře"
+        },
+        "csd4-preview-2021": {
+          "display_name": "CSD jednotka 4 - proces návrhu ('21-'22 Beta Preview)"
+        },
+        "csd5-preview-2021": {
+          "display_name": "Centrální jednotka 5 — Data a společnost („21-'22 Beta Preview)"
+        },
+        "csd6-pilot": {
+          "display_name": "Pilot fyzické výpočetní techniky (2022)"
+        },
+        "csf-2021-pilot": {
+          "display_name": "Základy CS 2021 Pilot"
+        },
+        "csp": {
+          "display_name": "Principy informatiky"
+        },
+        "csp-mid-survey": {
+          "display_name": "Studentský průzkum CSP v polovině roku"
+        },
+        "csp-playground": {
+          "display_name": "csp-hřiště"
+        },
+        "csp3-virtual": {
+          "display_name": "Vlastní tempo Úvod do programování želv v App Lab"
+        },
+        "csp5-virtual": {
+          "display_name": "Programování řízené událostmi v App Lab"
+        },
+        "curriculum-sandbox-levels": {
+          "display_name": "úrovně kurikula-pískoviště"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "Kybernetická bezpečnost a globální dopady"
+        },
+        "dance": {
+          "display_name": "Taneční večírek (2018)"
+        },
+        "dance-extras": {
+          "display_name": "Tančete dále (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Taneční večírek bez připojení"
+        },
+        "deepdive-debugging": {
+          "display_name": "Lekce ladění pro pedagogy"
+        },
+        "design-process": {
+          "display_name": "Proces návrhu"
+        },
+        "devices": {
+          "display_name": "Vytváření aplikací se zařízeními (Circuit Playground)"
+        },
+        "edit-code": {
+          "display_name": "Upravit kód"
+        },
+        "emmas-playground": {
+          "display_name": "emmas-hřiště"
+        },
+        "fancygeometry-pilot": {
+          "display_name": "fantaziegeometrie pilot"
+        },
+        "fit2019-apprentice": {
+          "display_name": "Učeňské úvahy pro letní workshop 2019"
+        },
+        "flappy": {
+          "display_name": "Flappy"
+        },
+        "frozen": {
+          "display_name": "Kóduj s Annou a Elsou"
+        },
+        "gumball": {
+          "display_name": "Gumball Play Lab"
+        },
+        "halloween": {
+          "display_name": "halloween"
+        },
+        "hello-world-animals": {
+          "display_name": "Hello World: Zvířata"
+        },
+        "hello-world-csc": {
+          "display_name": "hello-world-csc"
+        },
+        "hello-world-emoji": {
+          "display_name": "Hello World: Emoji"
+        },
+        "hello-world-food": {
+          "display_name": "Hello World: Jídlo"
+        },
+        "hello-world-retro": {
+          "display_name": "Hello World: Retro"
+        },
+        "hello-world-soccer": {
+          "display_name": "Hello World: Fotbal"
+        },
+        "hello-world-space": {
+          "display_name": "Hello World: Prostora"
+        },
+        "hero": {
+          "display_name": "Minecraft: Cesta hrdiny"
+        },
+        "hoc-encryption": {
+          "display_name": "Hodina kódu: Jednoduché šifrování"
+        },
+        "hourofcode": {
+          "description": "Vyzkoušejte základy informatiky s postavičkami z Angy Birds, Plants vs. Zombies a Scratem z Doby ledové!",
+          "display_name": "Klasické bludiště"
+        },
+        "how-ai-works": {
+          "display_name": "Jak funguje umělá inteligence"
+        },
+        "iceage": {
+          "display_name": "Doba ledová Play Lab"
+        },
+        "infinity": {
+          "display_name": "Disney Infinity Play Lab"
+        },
+        "jess-test-script": {
+          "display_name": "jess-testovací skript"
+        },
+        "jigsaw": {
+          "display_name": "Skládačka"
+        },
+        "kaitie-test-script": {
+          "display_name": "kaitie-test-script"
+        },
+        "kodea-pd-2021": {
+          "display_name": "CSF Online PD - Kodea"
+        },
+        "mc": {
+          "display_name": "Minecraft Adventurer"
+        },
+        "minecraft": {
+          "display_name": "Minecraft Designer"
+        },
+        "ml-playground": {
+          "display_name": "ml-hřiště"
+        },
+        "music-tutorial-2024": {
+          "description": "V této poutavé lekci studenti používají Music Lab k rozvoji dovedností kódování, skládání písní a propojení technologie s kreativitou.",
+          "display_name": "Průvodce Music Labem"
+        },
+        "oceans": {
+          "display_name": "AI pomáhá oceánům"
+        },
+        "outbreak": {
+          "display_name": "Simulátor epidemie"
+        },
+        "outbreak-csc": {
+          "display_name": "Epidemie"
+        },
+        "outbreak-module": {
+          "display_name": "modul_epidemie"
+        },
+        "outbreakmodule": {
+          "display_name": "epidemický modul"
+        },
+        "pixelation": {
+          "display_name": "Pixelace"
+        },
+        "pl-playground": {
+          "display_name": "pl-hřiště"
+        },
+        "playlab": {
+          "display_name": "Play Lab"
+        },
+        "poem-art": {
+          "display_name": "Básnické umění"
+        },
+        "poembot": {
+          "display_name": "Poembot"
+        },
+        "poembot-springforum21": {
+          "display_name": "poembot-springforum21"
+        },
+        "poetry": {
+          "display_name": "Kódování s poezií"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "poster": {
+          "display_name": "plakát"
+        },
+        "poster-draft": {
+          "display_name": "návrh plakátu"
+        },
+        "rbo-reference": {
+          "display_name": "rbo-reference"
+        },
+        "self-paced-pl-csc": {
+          "display_name": "Výuka CS připojení"
+        },
+        "self-paced-pl-csd-unit1": {
+          "display_name": "Výuka řešení problémů a výpočetní technika"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "Výuka vývoje webu"
+        },
+        "self-paced-pl-csd-unit5": {
+          "display_name": "Výuka dat a společnost"
+        },
+        "soccer": {
+          "display_name": "fotbal"
+        },
+        "sports": {
+          "display_name": "Naprogramuj svoji vlastní sportovní hru"
+        },
+        "starwars": {
+          "display_name": "Hvězdné války: Budování galaxie pomocí kódu (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "Hvězdné války: Budování galaxie s kódem (blokádně)"
+        },
+        "step": {
+          "display_name": "krok"
+        },
+        "teaching-csd-unit1": {
+          "display_name": "Výuka řešení problémů a výpočetní technika"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "Výuka vývoje webu"
+        },
+        "teaching-csd-unit5": {
+          "display_name": "Výuka dat a společnost"
+        },
+        "testtess": {
+          "display_name": "testtess"
+        },
+        "text-compression": {
+          "display_name": "Komprese textu"
+        },
+        "valentine": {
+          "display_name": "valentýnka"
+        },
+        "web-development": {
+          "display_name": "Vývoj webových aplikací"
+        }
+      }
+    }
+  }
+}

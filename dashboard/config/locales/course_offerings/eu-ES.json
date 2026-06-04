@@ -1,0 +1,66 @@
+{
+  "eu-ES": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "CS kurtsora sarrera azkarra"
+        },
+        "algebra": {
+          "display_name": "Informatika Aljebran"
+        },
+        "artist": {
+          "display_name": "Artista"
+        },
+        "course1": {
+          "display_name": "1. Kurtsoa"
+        },
+        "course2": {
+          "display_name": "2. Kurtsoa"
+        },
+        "course3": {
+          "display_name": "3. Kurtsoa"
+        },
+        "course4": {
+          "display_name": "4. Kurtsoa"
+        },
+        "csp": {
+          "display_name": "AP® Informatikaren Oinarriak"
+        },
+        "edit-code": {
+          "display_name": "Editatu kodea"
+        },
+        "flappy": {
+          "display_name": "Flappy Code"
+        },
+        "frozen": {
+          "display_name": "Anna eta Elsarekin programatu"
+        },
+        "gumball": {
+          "display_name": "Gumball joko laborategia"
+        },
+        "hourofcode": {
+          "description": "Informatikaren oinarriak ikasi itzazu Angry Birds, Plants vs Zombies eta Ice Age-ko Scrat-ekin!",
+          "display_name": "Labirinto klasikoa"
+        },
+        "iceage": {
+          "display_name": "Ice Age joku laborategia"
+        },
+        "infinity": {
+          "display_name": "Disneyren Infinity Play Lab"
+        },
+        "jigsaw": {
+          "display_name": "Buruhaustea"
+        },
+        "playlab": {
+          "display_name": "Jolas Laborategia"
+        },
+        "soccer": {
+          "display_name": "futbola"
+        },
+        "step": {
+          "display_name": "pauso"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "addCustomizationButtonText": "Afegeix",
+  "addCustomizationCompletionText": "Afegit",
+  "aria_flag": "bandera",
+  "aria_startOver": "Tornar a començar",
+  "continue": "Continuar",
+  "editModeButtonText": "Edita",
+  "modelCard_descriptionHeader": "Descripció",
+  "modelComparisonCompletionButton": "Acabar",
+  "modelCustomizationSaveButtonText": "Desa",
+  "modelCustomizationTab_modelPublishText": "Publicar",
+  "modelCustomizationTab_setupText": "Configuració",
+  "modelCustomization_updateButtonText": "Actualitza",
+  "remove": "Esborra",
+  "saveChangesSucessAlert": "Desat",
+  "technicalInfoHeader_overview": "Resum",
+  "technicalInfoHeader_trainingData": "Dades de formació",
+  "waitingForChatResponse": "Esperant una resposta..."
+}

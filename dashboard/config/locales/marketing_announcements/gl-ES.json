@@ -1,0 +1,13 @@
+{
+  "gl-ES": {
+    "data": {
+      "marketing_announcements": {
+        "banners": {
+          "superhero": {
+            "buttonText": "Aprende máis"
+          }
+        }
+      }
+    }
+  }
+}

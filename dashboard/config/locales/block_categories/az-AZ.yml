@@ -1,0 +1,39 @@
+---
+az:
+  data:
+    block_categories:
+      Actions: Əmrlər
+      Advanced: Qabaqcıl
+      Behaviors: Rəftar
+      'Behaviors ': Davranışlar
+      Brushes: Fırçalar
+      Category: Bölüm
+      Color: Rəng
+      Comment: Rəy
+      Comments: Rəylər
+      Conditionals: Şərti ifadələr
+      Dancers: Balerinalar
+      Default: Əvvəlki
+      Effects: Effektlər
+      Events: Hadisələr
+      Functions: Funksiyalar
+      'Functions ': Funksiyalar
+      Game/Score: Oyun/Xal
+      Games/Score: Oyunlar/Xal
+      Groups: Qruplar
+      Input: Verilən (Giriş)
+      Location: Yer
+      Locations: Yerlər
+      Logic: Məntiq
+      Loops: Dövrlər
+      Math: Riyaziyyat
+      Numbers: Rəqəmlər
+      Picker: Seçici
+      Prebuilt: Əvvəlcədən qurulmuş
+      Properties: Xassələri
+      Sprites: Spraytlar
+      Text: mətn
+      Variables: Dəyişənlər
+      'Variables ': Dəyişənlər
+      'Variables  ': Dəyişənlər
+      World: Kainat

@@ -1,0 +1,15 @@
+---
+en-GB:
+  data:
+    course:
+      name:
+        course1:
+          title: Course 1
+        course2:
+          title: Course 2
+        course3:
+          title: Course 3
+        course4:
+          title: Course 4
+        step:
+          title: Step

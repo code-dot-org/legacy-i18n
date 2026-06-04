@@ -1,0 +1,178 @@
+{
+  "pt-PT": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Introdução acelerada para o curso de CC"
+        },
+        "algebra": {
+          "display_name": "Ciência da computação em álgebra"
+        },
+        "algebrab": {
+          "display_name": "Ciência da computação em álgebra"
+        },
+        "allthethingscourse": {
+          "display_name": "cursodetodasascoisas"
+        },
+        "andrea-test": {
+          "display_name": "andrea-teste"
+        },
+        "applab-intro": {
+          "display_name": "Introdução Laboratório de Aplicativos"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Viagem Aquática"
+        },
+        "artist": {
+          "display_name": "Artista"
+        },
+        "course1": {
+          "display_name": "Curso 1"
+        },
+        "course2": {
+          "display_name": "Curso 2"
+        },
+        "course3": {
+          "display_name": "Curso 3"
+        },
+        "course4": {
+          "display_name": "Curso 4"
+        },
+        "coursea": {
+          "display_name": "Fundamentos de Ciência da Computação: Curso A"
+        },
+        "coursee-ramp": {
+          "display_name": "percurso"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "Navegação pelo Code.org para professores-piloto do CSA"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csd": {
+          "display_name": "Descobertas da Ciência de Computação"
+        },
+        "csd-post-survey": {
+          "display_name": "CSD pesquisa pós-curso de estudantes ('18'19)"
+        },
+        "csp": {
+          "display_name": "Princípios da Ciência de Computação"
+        },
+        "csp-mid-survey": {
+          "display_name": "CSP Pesquisa semestral de estudantes"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "Cibersegurança e Impactos Globais"
+        },
+        "dance": {
+          "display_name": "Festa dançante"
+        },
+        "dance-extras": {
+          "display_name": "Continue Dançando (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Festa de dança desconectada"
+        },
+        "deepdive-debugging": {
+          "display_name": "Lições de depuração para educadores"
+        },
+        "design-process": {
+          "display_name": "O processo de design"
+        },
+        "edit-code": {
+          "display_name": "Edite o código"
+        },
+        "fit2019-apprentice": {
+          "display_name": "Workshop de Reflexões para Aprendizes de Verão 2019"
+        },
+        "flappy": {
+          "display_name": "Flappy Bird"
+        },
+        "frozen": {
+          "display_name": "Programação com Anna e Elsa"
+        },
+        "gumball": {
+          "display_name": "Laboratório do Gumball"
+        },
+        "halloween": {
+          "display_name": "Halloween"
+        },
+        "hero": {
+          "display_name": "Minecraft: Jornada do Herói"
+        },
+        "hourofcode": {
+          "description": "Conheça os conceitos básicos da ciência da computação com os personagens do Angry Birds, Plants vs. Zombies e com o Scrat, da Era do Gelo!",
+          "display_name": "Labirinto clássico"
+        },
+        "iceage": {
+          "display_name": "Laboratório da Era do Gelo"
+        },
+        "infinity": {
+          "display_name": "Laboratório Infinito Disney"
+        },
+        "jigsaw": {
+          "display_name": "Quebra-cabeças"
+        },
+        "mc": {
+          "display_name": "Aventureiro de Minecraft"
+        },
+        "minecraft": {
+          "display_name": "Designer de Minecraft"
+        },
+        "music-jam": {
+          "display_name": "Music Lab: sessão de composição musical"
+        },
+        "music-tutorial-2024": {
+          "description": "Nesta envolvente lição, os alunos usam o Laboratório de Música para desenvolver habilidades de codificação, compor músicas e conectar tecnologia com criatividade.",
+          "display_name": "Tutorial do Laboratório de Música"
+        },
+        "oceans": {
+          "display_name": "IA para oceanos"
+        },
+        "outbreak": {
+          "display_name": "Simulador de Epidemia"
+        },
+        "outbreak-csc": {
+          "display_name": "Epidemia"
+        },
+        "pixelation": {
+          "display_name": "Pixelização"
+        },
+        "playlab": {
+          "display_name": "Laboratório"
+        },
+        "poem-art": {
+          "display_name": "Arte poética"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "Ensinar Programação Web"
+        },
+        "soccer": {
+          "display_name": "futebol"
+        },
+        "starwars": {
+          "display_name": "Star Wars: Construa uma galáxia com a programação (JavaScript)"
+        },
+        "step": {
+          "display_name": "passo"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "Ensinar Programação Web"
+        },
+        "text-compression": {
+          "display_name": "Compressão de texto"
+        },
+        "valentine": {
+          "display_name": "namorado"
+        }
+      }
+    }
+  }
+}

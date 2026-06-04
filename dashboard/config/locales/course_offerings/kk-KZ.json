@@ -1,0 +1,72 @@
+{
+  "kk-KZ": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Информатика Курсына жеделдетілген кіріспе"
+        },
+        "algebra": {
+          "display_name": "Алгебрадағы информатика"
+        },
+        "artist": {
+          "display_name": "Кейіпкер"
+        },
+        "course1": {
+          "display_name": "Курс 1"
+        },
+        "course2": {
+          "display_name": "Курс 2"
+        },
+        "course3": {
+          "display_name": "Курс 3"
+        },
+        "course4": {
+          "display_name": "Курс 4"
+        },
+        "csp": {
+          "display_name": "AP® Информатика қағидалары"
+        },
+        "edit-code": {
+          "display_name": "Кодты өзгерту"
+        },
+        "flappy": {
+          "display_name": "Қанат Қағу Коды"
+        },
+        "frozen": {
+          "display_name": "Анна және Эльзамен код жазыңыз"
+        },
+        "gumball": {
+          "display_name": "Gumball ойын лабораториясы"
+        },
+        "hourofcode": {
+          "description": "Ашулы Құстар, Өсімдіктер Зомбилерге Қарсы және Мұзды Дәуірдегі Скрат кейіпкерлерімен информатика негіздерін оқып көріңіз!",
+          "display_name": "Классикалық лабиринт"
+        },
+        "iceage": {
+          "display_name": "Mұзды дәуірі ойын лабораториясы"
+        },
+        "infinity": {
+          "display_name": "Диснейдің Шексіз Ойындар Лабораториясы"
+        },
+        "jigsaw": {
+          "display_name": "Бас қатырғыш"
+        },
+        "mc": {
+          "display_name": "Minecraft Adventurer"
+        },
+        "minecraft": {
+          "display_name": "Minecraft Дизайнері"
+        },
+        "playlab": {
+          "display_name": "Ойындар Лабораториясы"
+        },
+        "soccer": {
+          "display_name": "футбол"
+        },
+        "step": {
+          "display_name": "қадам"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "hy-AM": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "noun11": "մատիտ",
+            "noun17": "ասպետ",
+            "noun25": "անապատ",
+            "noun29": "ռոբոտ",
+            "noun30": "գիրք",
+            "noun4": "ատամի խոզանակ",
+            "noun45": "քար",
+            "noun52": "վիշապ",
+            "noun64": "ծովահեն",
+            "noun7": "մածկաթիակ",
+            "noun71": "պղպջակ",
+            "noun8": "sandwich",
+            "noun9": "քարանձավ",
+            "probabilityContinueButton_24": "Շարունակել"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Վերադառնալ"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "allButtonText": "All"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "allButtonText": "All"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Վերականգնել"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "probabilityContinueButton_24": "Շարունակել"
+          }
+        }
+      }
+    }
+  }
+}

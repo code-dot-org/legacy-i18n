@@ -1,0 +1,23 @@
+{
+  "blockly_blockPlaySoundAtMeasureTooltip": "taina le musika",
+  "blockly_blockPlaySoundTooltip": "taina le musika",
+  "blockly_blockRestTooltip": "malolo",
+  "blockly_blockWhenRun": "a faatamoe",
+  "blockly_blockWhenRunTooltip": "a faatamoe",
+  "blockly_controlsRepeatInputDo": "fai",
+  "blockly_controlsRepeatTitle": "toe fai faa%1",
+  "blockly_controlsRepeatTooltip": "Fai ni taimi se tele ni faamatalaga",
+  "blockly_toolboxCategoryEvents": "events",
+  "blockly_toolboxCategoryLogic": "Tulaga tatau",
+  "blockly_toolboxCategoryMath": "numera",
+  "blockly_toolboxCategoryVariables": "Fuainumera lasi ",
+  "continue": "Faaauau",
+  "effectsLabelsFilter": "Vaevaega",
+  "effectsLabelsMedium": "Feoloolo",
+  "feedback": "Manatu faaalia",
+  "panelHeaderInstructions": "Faatonuga",
+  "panelHeaderWorkspace": "Avanoa e galulue ai",
+  "select": "Filifili",
+  "share": "faailoa",
+  "startOver": "Toe Amata"
+}

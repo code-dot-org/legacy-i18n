@@ -1,0 +1,412 @@
+{
+  "zh-TW": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "計算機科學速成課程"
+        },
+        "2021drafting": {
+          "display_name": "CI 和 CSF 2021 的規劃腳本"
+        },
+        "ai-classroom-test": {
+          "display_name": "AI 教室測試"
+        },
+        "ai-ethics": {
+          "display_name": "我們的 AI 道德守則"
+        },
+        "ai-temp": {
+          "display_name": "艾溫度"
+        },
+        "ai-unit-pilot": {
+          "display_name": "人工智能單元試點"
+        },
+        "aiml": {
+          "display_name": "人工智慧與機器學習"
+        },
+        "algebra": {
+          "display_name": "代數裡的計算機科學"
+        },
+        "algebraa": {
+          "display_name": "代數裡的計算機科學：課程 A"
+        },
+        "algebrab": {
+          "display_name": "代數中的計算機科學：課程 B"
+        },
+        "alltheblocklythings": {
+          "display_name": "全封鎖的"
+        },
+        "alltheselfpacedplthings": {
+          "display_name": "所有自我進度 PL 的東西"
+        },
+        "allthesurveys": {
+          "display_name": "所有物流"
+        },
+        "allthethingscourse": {
+          "display_name": "所有項目課程"
+        },
+        "allthevalidation": {
+          "display_name": "無效驗證"
+        },
+        "andrea-test": {
+          "display_name": "andrea-test"
+        },
+        "angelina-playground": {
+          "display_name": "安吉利娜遊樂場"
+        },
+        "applab-intro": {
+          "display_name": "App Lab 入門"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: 水上巡航"
+        },
+        "artist": {
+          "display_name": "藝術家"
+        },
+        "code-break": {
+          "display_name": "Code Break"
+        },
+        "code-break-younger": {
+          "display_name": "低年級學生的 Code Break"
+        },
+        "computer-vision": {
+          "display_name": "計算機視覺"
+        },
+        "contagion-guided-practice": {
+          "display_name": "傳染指導練習 [只限教師]"
+        },
+        "course1": {
+          "display_name": "課程 1"
+        },
+        "course2": {
+          "display_name": "課程 2"
+        },
+        "course3": {
+          "display_name": "課程 3"
+        },
+        "course4": {
+          "display_name": "課程 4"
+        },
+        "coursea": {
+          "display_name": "CS 基本原理：課程 A"
+        },
+        "courseb": {
+          "display_name": "CS 基礎知識：B 課程"
+        },
+        "coursec": {
+          "display_name": "CS 基礎知識：C 課程"
+        },
+        "coursed": {
+          "display_name": "CS 基本原理：課程 D"
+        },
+        "coursee": {
+          "display_name": "CS 基本原理：課程 E"
+        },
+        "coursee-ramp": {
+          "display_name": "coursee-ramp"
+        },
+        "coursef": {
+          "display_name": "CS 基本原理：課程 F"
+        },
+        "coursef-2022-pilot": {
+          "display_name": "第二十二期飛行員課程"
+        },
+        "csa-backpack-2022": {
+          "display_name": "澳大利亞加拿大海民主教背包"
+        },
+        "csa-preview": {
+          "display_name": "CSA 預覽"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "CSA領航教師Code.org導航"
+        },
+        "csa-u6-dev": {
+          "display_name": "CSA-開發"
+        },
+        "csa-u7-dev": {
+          "display_name": "加拿大開發"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa1-exemplars": {
+          "display_name": "csa1-示例"
+        },
+        "csa2-exemplars": {
+          "display_name": "CSA2-示例"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csa6-exemplars": {
+          "display_name": "CS6-示例"
+        },
+        "csa7-exemplars": {
+          "display_name": "CSA7-示例"
+        },
+        "csa8-exemplars": {
+          "display_name": "CSA8-示例"
+        },
+        "csc-pilot-fa2022-ecosystem": {
+          "display_name": "CSC-飛行員-生態系統"
+        },
+        "csc-pilot-fa2022-particles": {
+          "display_name": "中国科学飞行员-微粒"
+        },
+        "csc-pilot-fa2022-timecapsule": {
+          "display_name": "中國科學-皮洛特-F2022-時間膠囊"
+        },
+        "csd": {
+          "display_name": "計算機科學探索"
+        },
+        "csd-post-survey": {
+          "display_name": "CSD 學生課後問卷調查 ('18-'19)"
+        },
+        "csd3-virtual": {
+          "display_name": "遊戲實驗室自我進度簡介"
+        },
+        "csd4-preview-2021": {
+          "display_name": "懲教署第四單元-設計過程（「21」22 年度測試預覽版）"
+        },
+        "csd5-preview-2021": {
+          "display_name": "懲教署第五單元-數據與社會（'21-'22 測試版預覽）"
+        },
+        "csd6-pilot": {
+          "display_name": "物理計算試驗（2022 年）"
+        },
+        "csf-2021-pilot": {
+          "display_name": "CS 基礎知識 2021 年試點"
+        },
+        "csp": {
+          "display_name": "計算機科學原理"
+        },
+        "csp-mid-survey": {
+          "display_name": "CSP 學生年中問卷調查"
+        },
+        "csp-playground": {
+          "display_name": "CSL-遊樂場"
+        },
+        "csp3-virtual": {
+          "display_name": "自我進度介紹海龜編程在應用實驗室"
+        },
+        "csp5-virtual": {
+          "display_name": "應用實驗室中的事件驅動編程"
+        },
+        "curriculum-sandbox-levels": {
+          "display_name": "課程沙箱級別"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "網路安全與全球影響"
+        },
+        "dance": {
+          "display_name": "舞蹈派對 2018"
+        },
+        "dance-ai": {
+          "display_name": "舞蹈派對：AI版"
+        },
+        "dance-extras": {
+          "display_name": "繼續跳舞 2018"
+        },
+        "dance-unplugged": {
+          "display_name": "舞蹈派對不插電活動"
+        },
+        "deepdive-debugging": {
+          "display_name": "供教師使用的除錯課堂"
+        },
+        "design-process": {
+          "display_name": "設計流程"
+        },
+        "devices": {
+          "display_name": "使用設備創建應用程序（電路遊樂場）"
+        },
+        "edit-code": {
+          "display_name": "編輯程式碼"
+        },
+        "emmas-playground": {
+          "display_name": "艾瑪斯遊樂場"
+        },
+        "fancygeometry-pilot": {
+          "display_name": "花式幾何試點"
+        },
+        "fit2019-apprentice": {
+          "display_name": "夏日工作坊 2019 學徒反思"
+        },
+        "flappy": {
+          "display_name": "像素鳥程式"
+        },
+        "frozen": {
+          "display_name": "與安娜與艾莎一同玩程式"
+        },
+        "gumball": {
+          "display_name": "陶阿甘的 Play Lab"
+        },
+        "halloween": {
+          "display_name": "萬聖節"
+        },
+        "hello-world-animals": {
+          "display_name": "你好世界：動物"
+        },
+        "hello-world-emoji": {
+          "display_name": "你好世界：表情符號"
+        },
+        "hello-world-food": {
+          "display_name": "你好世界：食物"
+        },
+        "hello-world-retro": {
+          "display_name": "你好世界：復古"
+        },
+        "hello-world-soccer": {
+          "display_name": "你好世界：足球"
+        },
+        "hello-world-space": {
+          "display_name": "你好世界：太空"
+        },
+        "hero": {
+          "display_name": "Minecraft：英雄之旅"
+        },
+        "hoc-encryption": {
+          "display_name": "一小時玩程式：簡單加密"
+        },
+        "hourofcode": {
+          "description": "和來自憤怒鳥、植物大戰殭屍、冰原歷險記的角色一起學習計算機科學的基礎知識！",
+          "display_name": "經典迷宮"
+        },
+        "how-ai-works": {
+          "display_name": "人工智慧是如何運作的"
+        },
+        "iceage": {
+          "display_name": "冰原歷險記 Play Lab"
+        },
+        "infinity": {
+          "display_name": "迪士尼無限 Play Lab"
+        },
+        "jess-test-script": {
+          "display_name": "傑西-測試腳本"
+        },
+        "jigsaw": {
+          "display_name": "拼圖"
+        },
+        "kaitie-test-script": {
+          "display_name": "凱蒂測試腳本"
+        },
+        "kodea-pd-2021": {
+          "display_name": "CSF 在線 PD-科迪亞"
+        },
+        "mc": {
+          "display_name": "Minecraft 探險家"
+        },
+        "minecraft": {
+          "display_name": "Minecraft 設計師"
+        },
+        "ml-playground": {
+          "display_name": "ml-playground"
+        },
+        "music-jam": {
+          "display_name": "Music Lab：即興音樂創作"
+        },
+        "music-tutorial-2024": {
+          "description": "在這個引人入勝的課程中，學生使用Music Lab來發展編碼技能，撰寫歌曲，並將技術與創造力聯繫起來。",
+          "display_name": "Music Lab教程"
+        },
+        "oceans": {
+          "display_name": "在海洋中使用的 AI"
+        },
+        "outbreak": {
+          "display_name": "疫情爆發模擬"
+        },
+        "outbreak-csc": {
+          "display_name": "疫情爆發"
+        },
+        "outbreak-module": {
+          "display_name": "疫情爆發-模組"
+        },
+        "outbreakmodule": {
+          "display_name": "疫情爆發模組"
+        },
+        "pixelation": {
+          "display_name": "像素化"
+        },
+        "pl-playground": {
+          "display_name": "PL-遊樂場"
+        },
+        "playlab": {
+          "display_name": "Play Lab"
+        },
+        "poem-art": {
+          "display_name": "詩歌藝術"
+        },
+        "poembot": {
+          "display_name": "波姆博特"
+        },
+        "poembot-springforum21": {
+          "display_name": "POT-彈簧 -21"
+        },
+        "poetry": {
+          "display_name": "用詩歌編碼"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "poster": {
+          "display_name": "海報"
+        },
+        "poster-draft": {
+          "display_name": "海報草案"
+        },
+        "rbo-reference": {
+          "display_name": "rbo-reference"
+        },
+        "self-paced-pl-csc": {
+          "display_name": "CS 連接教學"
+        },
+        "self-paced-pl-csd-unit1": {
+          "display_name": "問題解決與計算教學"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "Web開發教學"
+        },
+        "self-paced-pl-csd-unit5": {
+          "display_name": "數據教學與社會"
+        },
+        "soccer": {
+          "display_name": "足球"
+        },
+        "sports": {
+          "display_name": "編寫屬於你的運動遊戲程式"
+        },
+        "starwars": {
+          "display_name": "星際大戰：用程式建立一個銀河系（JavaScript）"
+        },
+        "starwarsblocks": {
+          "display_name": "星際大戰：用程式碼建立銀河系（Blockly）"
+        },
+        "step": {
+          "display_name": "點"
+        },
+        "teaching-csd-unit1": {
+          "display_name": "問題解決與計算教學"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "Web開發教學"
+        },
+        "teaching-csd-unit5": {
+          "display_name": "數據教學與社會"
+        },
+        "tesstest921": {
+          "display_name": "tesstest921"
+        },
+        "testtess": {
+          "display_name": "測試人"
+        },
+        "text-compression": {
+          "display_name": "文字壓縮"
+        },
+        "valentine": {
+          "display_name": "情人節"
+        },
+        "web-development": {
+          "display_name": "Web 開發"
+        }
+      }
+    }
+  }
+}

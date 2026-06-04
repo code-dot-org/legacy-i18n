@@ -1,0 +1,19 @@
+{
+  "addCustomizationButtonText": "சேர்",
+  "addCustomizationCompletionText": "சேர்க்கவும்",
+  "aria_flag": "கொடி",
+  "aria_startOver": "மீண்டும் ஆரம்பி",
+  "continue": "தொடர்க",
+  "editModeButtonText": "திருத்து",
+  "modelCard_descriptionHeader": "விளக்கம்",
+  "modelComparisonCompletionButton": "முடி",
+  "modelCustomization_updateButtonText": "புதுப்பிக்கவும்",
+  "modelCustomizationTab_modelPublishText": "வெளியிடவும்",
+  "modelCustomizationSaveButtonText": "சேமி",
+  "remove": "அகற்ற",
+  "saveChangesSucessAlert": "சேமித்தது",
+  "technicalInfoHeader_overview": "கண்ணோட்டம்",
+  "technicalInfoHeader_trainingData": "பயிற்சி தரவு",
+  "upload": "பதிவேற்றவும்",
+  "waitingForChatResponse": "ஒரு பதிலுக்காக காத்திருக்கிறது..."
+}

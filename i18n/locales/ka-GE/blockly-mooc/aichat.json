@@ -1,0 +1,18 @@
+{
+  "addCustomizationButtonText": "დამატება",
+  "addCustomizationCompletionText": "დამატებულია",
+  "aria_flag": "დროშა",
+  "aria_startOver": "ხელახლა დაწყება",
+  "continue": "გაგრძელება",
+  "editModeButtonText": "ჩასწორება",
+  "modelCard_descriptionHeader": "აღწერა",
+  "modelComparisonCompletionButton": "დასრულება",
+  "modelCustomization_updateButtonText": "განახლება",
+  "modelCustomizationTab_modelPublishText": "გამოქვეყნება",
+  "modelCustomizationSaveButtonText": "შენახვა",
+  "remove": "წაშლა",
+  "saveChangesSucessAlert": "შენახულია",
+  "technicalInfoHeader_overview": "მიმოხილვა",
+  "technicalInfoHeader_trainingData": "ტრენინგის მონაცემები",
+  "waitingForChatResponse": "ველოდები პასუხს..."
+}

@@ -1,0 +1,136 @@
+{
+  "he-IL": {
+    "data": {
+      "course_offerings": {
+        "algebra": {
+          "display_name": "מדעי המחשב באלגברה"
+        },
+        "aquatic": {
+          "display_name": "מיינקראפט: מסע ימי"
+        },
+        "artist": {
+          "display_name": "אומן"
+        },
+        "course1": {
+          "display_name": "מסלול 1"
+        },
+        "course2": {
+          "display_name": "מסלול 2"
+        },
+        "course3": {
+          "display_name": "מסלול 3"
+        },
+        "course4": {
+          "display_name": "מסלול 4"
+        },
+        "csd": {
+          "display_name": "תגליות במדעי המחשב"
+        },
+        "csp": {
+          "display_name": "עקרונות מדעי המחשב"
+        },
+        "dance": {
+          "display_name": "מסיבת ריקודים (2018)"
+        },
+        "dance-ai": {
+          "display_name": "מסיבת ריקודים: מהדורת AI"
+        },
+        "dance-extras": {
+          "display_name": "המשיכו לרקוד (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "מסיבת ריקודים ללא מחשב"
+        },
+        "edit-code": {
+          "display_name": "עריכת קוד"
+        },
+        "flappy": {
+          "display_name": "קוד מעופף"
+        },
+        "frozen": {
+          "display_name": "תכנתו עם אנה ואלזה"
+        },
+        "gumball": {
+          "display_name": "מעבדת הצעצועים עם גמבול"
+        },
+        "halloween": {
+          "display_name": "ליל כל הקדושים"
+        },
+        "hello-world-animals": {
+          "display_name": "שלום, עולם: חיות"
+        },
+        "hello-world-emoji": {
+          "display_name": "שלום, עולם: אמוג'י"
+        },
+        "hello-world-food": {
+          "display_name": "שלום, עולם: אוכל"
+        },
+        "hello-world-retro": {
+          "display_name": "שלום, עולם: רטרו"
+        },
+        "hello-world-space": {
+          "display_name": "שלום, עולם: שטח"
+        },
+        "hero": {
+          "display_name": "מיינקראפט: המסע של הירו"
+        },
+        "hourofcode": {
+          "description": "נסו את יסודות מדעי המחשב עם דמויות מאנגרי בירדס, צמחים נגד זומבים וסקראט מעידן הקרח!",
+          "display_name": "מבוך קלאסי"
+        },
+        "iceage": {
+          "display_name": "עידן הקרח Play Lab"
+        },
+        "infinity": {
+          "display_name": "מעבדת הצעצועים עם דיסני אינסוף"
+        },
+        "jigsaw": {
+          "display_name": "פאזל"
+        },
+        "mc": {
+          "display_name": "הרפתקן מיינקראפט"
+        },
+        "minecraft": {
+          "display_name": "מעצב מיינקראפט"
+        },
+        "music-jam": {
+          "display_name": "מעבדת המוזיקה: סשן אלתור"
+        },
+        "music-tutorial-2024": {
+          "description": "בשיעור מרתק זה, תלמידים ישתמשו במעבדת המוזיקה כדי לפתח כישורי קידוד, להלחין שירים ולחבר בין טכנולוגיה ליצירתיות.",
+          "display_name": "מדריך למעבדת המוזיקה"
+        },
+        "outbreak": {
+          "display_name": "לנצח את הקורונה"
+        },
+        "outbreak-csc": {
+          "display_name": "התפרצות"
+        },
+        "playlab": {
+          "display_name": "מעבדת הצעצועים"
+        },
+        "poem-art": {
+          "display_name": "אומנות השירה"
+        },
+        "poetry-hoc3": {
+          "display_name": "שירה - שעת הקוד 3"
+        },
+        "soccer": {
+          "display_name": "כדורגל"
+        },
+        "starwars": {
+          "display_name": "מלחמת הכוכבים: בונים גלקסיה באמצעות קוד (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "מלחמת הכוכבים: בונים גלקסיה באמצעות קוד (בלוקים)"
+        },
+        "step": {
+          "display_name": "צעד"
+        },
+        "valentine": {
+          "display_name": "ולנטיין"
+        }
+      }
+    }
+  }
+}

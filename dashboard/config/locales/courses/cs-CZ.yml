@@ -1,0 +1,2951 @@
+---
+cs:
+  data:
+    course:
+      name:
+        20-hour:
+          description_short: Tento 20 hodinový kurz zahrnuje základní pojmy informatiky
+            a programování z kurzů 2-4.
+          description_student: Tento 20-ti hodinový kurz pokrývá základní koncepty
+            informatiky a programování obsáhnuté v kurzích 2-4. Kurz je navrhnut pro
+            žáky staré 10 - 18 let. Pokud máš zájem o detailnejší kurz, vyzkoušej
+            kurzy 2-4!
+          description_teacher: Tento 20-ti hodinový kurz pokrývá základní koncepty
+            informatiky a programování obsáhnuté v kurzích 2-4. Kurz je navrhnut pro
+            žáky staré 10 - 18 let. Pokud máš zájem o detailnejší kurz, vyzkoušej
+            kurzy 2-4!
+          title: Zrychlený úvodní kurz informatiky
+        2021drafting:
+          description_short: Vnitřní
+          title: Plánovací skript pro CI a CSF 2021
+        2022drafting:
+          description_short: Vnitřní
+          title: Plánovací skript pro CSF 2022
+        ai-classroom-test:
+          description_short: Pojďme otestovat nástroje AI!
+          description_student: Pojďme otestovat nástroje AI!
+          description_teacher: Pojďme otestovat nástroje AI!
+          title: Test laboratoře AI ve třídě
+        ai-ethics-2021:
+          description_short: 'V malých skupinách studenti provádějí výzkum pomocí
+            článků a videí, které odhalují etické úskalí v oblasti umělé inteligence
+            (AI) podle svého výběru. '
+          description_student: 'Provádějte výzkum pomocí článků a videí, které odhalují
+            etické úskalí v oblasti umělé inteligence (AI) podle vašeho výběru. '
+          description_teacher: V malých skupinách studenti provádějí výzkum pomocí
+            článků a videí, které odhalují etické úskalí v oblasti umělé inteligence
+            (AI) podle svého výběru. Poté každá skupina vyvíjí alespoň jeden princip
+            orientovaný na řešení, který řeší jejich zvolenou oblast. Tyto principy
+            jsou pak sestaveny do celotřídního zdroje „Náš etický kodex AI“ (např.
+            prezentace snímků, dokument nebo webová stránka) pro tvůrce umělé inteligence
+            a zákonodárce všude.
+          title: Náš etický kodex umělé inteligence
+        ai-lab:
+          description_student: Použijte tyto úrovně k prozkoumání AI Lab a použití
+            v jiných lekcích nebo činnostech. Abyste mohli používat tyto nástroje,
+            budete muset vytvořit účet Code.org a přihlásit se.
+          title: Laboratoř AI
+        ai-temp:
+          title: Jak funguje umělá inteligence
+        ai-unit-pilot:
+          description_short: Pilot pro jednotku AI v CSD
+          title: Pilotní jednotka AI
+        aiml-2021:
+          description_student: |-
+            Tato jednotka je praktickým úvodem do vývoje modelu strojového učení s tabulkovými daty. Prozkoumáte, jak se počítače učí z dat při rozhodování, a poté vyvíjet projekty strojového učení kolem dat z reálného světa. Jednotka vyvrcholí návrhem aplikace strojového učení k vyřešení osobně relevantního problému.
+
+            \*\*Pro učitele: \*\* [Klikněte zde](https://studio.code.org/s/aiml-2021?viewAs=Teacher) zobrazíte plány lekcí a zdroje pro učitele pro tuto jednotku.
+          title: Modul umělé inteligence a strojového učení
+        aiml-2022:
+          description_short: Naučte se něco o umělé inteligenci a strojovém učení
+          description_student: |-
+            Tato jednotka je praktickým úvodem do vývoje modelu strojového učení s tabulkovými daty. Prozkoumáte, jak se počítače učí z dat při rozhodování, a poté vyvíjet projekty strojového učení kolem dat z reálného světa. Jednotka vyvrcholí návrhem aplikace strojového učení k vyřešení osobně relevantního problému.
+
+            \*\*Pro učitele: \*\* [Klikněte zde](https://studio.code.org/s/aiml-2022?viewAs=Instructor) zobrazíte plány lekcí a zdroje pro učitele pro tuto jednotku.
+          title: Modul umělé inteligence a strojového učení
+        aiml-2023:
+          description_student: Tato jednotka je praktickým úvodem do vývoje modelu
+            strojového učení s tabulkovými daty. Prozkoumáte, jak se počítače učí
+            z dat, aby se rozhodovali, a poté vytvořte své vlastní projekty strojového
+            učení kolem dat z reálného světa. Jednotka vyvrcholí návrhem vlastní aplikace
+            pro strojové učení, která vyřeší osobně relevantní problém.
+          title: AI a strojové učení ('23-'24)
+        aiml-2024:
+          description_student: Tato jednotka je praktickým úvodem do vývoje modelu
+            strojového učení s tabulkovými daty. Prozkoumáte, jak se počítače učí
+            z dat, aby se rozhodovali, a poté vytvořte své vlastní projekty strojového
+            učení kolem dat z reálného světa. Jednotka vyvrcholí návrhem vlastní aplikace
+            pro strojové učení, která vyřeší osobně relevantní problém.
+        aiml-2025:
+          description_student: Tato jednotka je praktickým úvodem do vývoje modelu
+            strojového učení s tabulkovými daty. Prozkoumáte, jak se počítače učí
+            z dat, aby se rozhodovali, a poté vytvořte své vlastní projekty strojového
+            učení kolem dat z reálného světa. Jednotka vyvrcholí návrhem vlastní aplikace
+            pro strojové učení, která vyřeší osobně relevantní problém.
+        algebra:
+          description_short: Naučte se funkční programování pomocí algebry.
+          description_student: Naučte se funkční programování pomocí algebry.
+          description_teacher: Naučte se funkční programování pomocí algebry.
+          title: Informatika v algebře
+        algebraa:
+          description_short: Naučte se funkcionální programování pomocí algebry
+          description_student: Naučte se funkcionální programování pomocí algebry
+          description_teacher: Naučte se funkcionální programování pomocí algebry
+          title: 'Informatika v algebře: Kurz A'
+        algebrab:
+          description_short: Naučte se funkcionální programování pomocí algebry
+          description_student: Naučte se funkcionální programování pomocí algebry
+          description_teacher: Naučte se funkcionální programování pomocí algebry
+          title: 'Informatika v algebře: Kurz B'
+        algebrademo:
+          description_short: Hrstka hádanek, které demonstrují prostředí a programovací
+            jazyk používaný v Code.org CS v algebře
+          description_student: Hrstka hádanek, které demonstrují prostředí a programovací
+            jazyk používaný v Code.org CS v algebře
+          description_teacher: Hrstka hádanek, které demonstrují prostředí a programovací
+            jazyk používaný v Code.org CS v algebře
+          title: Ukázka algebry
+        alltheblocklythings:
+          description_short: Výběr úrovní Blockly pro interní testování
+          title: Všechny blokádní věci!
+        allthemigratedthings:
+          description_student: Studentský přehled o jednotce.
+          description_teacher: Přehled učitele o jednotce.
+          title: Všechny migrované věci
+        alltheselfpacedplthings:
+          title: Všechny věci s vlastním tempem PL
+        allthesurveys:
+          description_short: Místo na fázi a testování průzkumů Code.org
+          title: Všechny průzkumy
+        allthevalidation:
+          description_teacher: Toto je místo pro vytváření úrovní pro dokumentaci
+            a testování testů Sprite Lab validace
+          title: Všechny ověření
+        angelina-playground:
+          title: Angelina místo dělat věci
+        applab-1hour:
+          description_student: Tento workshop je navržen tak, aby studentům poskytl
+            základní úvod do laboratoře aplikací v 1 hodina. Studenti by měli být
+            schopni přijít s různým zázemím v oblasti informatiky a bavit se při vytváření
+            něčeho.
+          description_teacher: Tento workshop je navržen tak, aby studentům poskytl
+            základní úvod do laboratoře aplikací v 1 hodina. Studenti by měli být
+            schopni přijít s různým zázemím v oblasti informatiky a bavit se při vytváření
+            něčeho.
+          title: App Lab 1 Hodinový workshop
+        applab-2hour:
+          description_student: Tento workshop je navržen tak, aby studentům poskytl
+            základní úvod do laboratoře aplikací v 2 hodin. Studenti by měli být schopni
+            přijít s různým zázemím v oblasti informatiky a bavit se při vytváření
+            něčeho.
+          description_teacher: Tento workshop je navržen tak, aby studentům poskytl
+            základní úvod do laboratoře aplikací v 2 hodin. Studenti by měli být schopni
+            přijít s různým zázemím v oblasti informatiky a bavit se při vytváření
+            něčeho.
+          title: App Lab 2 Hodinový workshop
+        applab-intro:
+          description_short: Vytvořte si vlastní aplikaci v JavaScriptu pomocí blokového
+            programování nebo textu. Pokud jste již provedli nějaké programování s
+            bloky, posuňte své dovednosti na další úroveň.
+          description_student: Vytvořte si vlastní aplikaci v JavaScriptu pomocí blokového
+            programování nebo textu. Pokud jste již provedli nějaké programování s
+            bloky, posuňte své dovednosti na další úroveň.
+          description_teacher: Vytvořte si vlastní aplikaci v JavaScriptu pomocí blokového
+            programování nebo textu. Pokud jste již provedli nějaké programování s
+            bloky, posuňte své dovednosti na další úroveň.
+          title: Úvod do App Lab
+        applab-intro-staging:
+          title: Úvod do aplikace Lab Staging
+        apps-for-good:
+          title: Aplikace pro dobro
+        aquatic:
+          description_short: Minecraft je zpět pro hodinu kódu se zcela novou aktivitou!
+          description_student: Minecraft je zpět se zbrusu novou aktivitou! Využijte
+            svou kreativitu a dovednosti při řešení problémů k prozkoumání a budování
+            podmořských světů pomocí kódu.
+          description_teacher: Minecraft je zpět se zbrusu novou aktivitou! Využijte
+            svou kreativitu a dovednosti při řešení problémů k prozkoumání a budování
+            podmořských světů pomocí kódu.
+          title: 'Minecraft: Vodní plavba'
+        artist:
+          description_short: Bakresli v pohodě obrázky a vzory s umělcem!
+          description_student: Bakresli v pohodě obrázky a vzory s umělcem!
+          description_teacher: Bakresli v pohodě obrázky a vzory s umělcem!
+          title: Umělec
+        artistexemplar:
+          description_short: Jak můžeme zajistit, aby úrovně umělců opravdu bzučel?
+          description_student: Tyto úrovně umělců srazí ponožky třetím srovnávačům
+          description_teacher: Tyto úrovně umělců srazí ponožky třetím srovnávačům
+          title: Umělec Exemplar
+        asunplugged:
+          description_short: Krátký odpojený kurz určený pro neformální učení
+          description_student: Afterschool Unplugged je navržen tak, aby učil výpočetní
+            myšlení a počítačové vědy nápady prostřednictvím offline her a řemesel.
+            Vytvořeno s ohledem na neformální učebny, tyto lekce jsou samy o sobě
+            fantastické, nebo v kombinaci s mimoškolou 1. Tento kurz se zaměřuje na
+            učení prostřednictvím zábavy. Doporučeno pro stupně K-8.
+          description_teacher: Afterschool Unplugged je navržen tak, aby učil výpočetní
+            myšlení a počítačové vědy nápady prostřednictvím offline her a řemesel.
+            Vytvořeno s ohledem na neformální učebny, tyto lekce jsou samy o sobě
+            fantastické, nebo v kombinaci s mimoškolou 1. Tento kurz se zaměřuje na
+            učení prostřednictvím zábavy. Doporučeno pro stupně K-8.
+          title: Mimoškolní odpojen
+        aws-demo:
+          title: Ukázka AWS
+        basketball:
+          description_short: Vyberte si svůj tým a vytvořte basketbalovou hru
+          description_student: Vyberte si svůj tým a vytvořte basketbalovou hru
+          description_teacher: Vyberte si svůj tým a vytvořte basketbalovou hru
+          title: Vyberte si svůj tým a vytvořte basketbalovou hru
+        blockchain-2023:
+          title: Jak funguje Blockchain
+        code-break:
+          description_student: 'Se zavřenými školami a desítkami milionů studentů
+            doma, Code.org zahajuje Code Break - živou týdenní interaktivní učebnu,
+            kde náš tým bude učit vaše děti doma, zatímco škola je zavřená, a týdenní
+            výzvu zapojit studenty všech schopností, dokonce i těch, kteří nemají
+            počítače. Více informací na Code.org/break. Věky 13+. '
+          description_teacher: 'Se zavřenými školami a desítkami milionů studentů
+            doma, Code.org zahajuje Code Break - živou týdenní interaktivní učebnu,
+            kde náš tým bude učit vaše děti doma, zatímco škola je zavřená, a týdenní
+            výzvu zapojit studenty všech schopností, dokonce i těch, kteří nemají
+            počítače. Více informací na Code.org/break. Věky 13+. '
+          title: Přerušení kódu
+        code-break-staging:
+          title: Přerušení kódu Staging
+        code-break-younger:
+          description_student: 'Se zavřenými školami a desítkami milionů studentů
+            doma, Code.org zahajuje Code Break - živou týdenní interaktivní učebnu,
+            kde náš tým bude učit vaše děti doma, zatímco škola je zavřená, a týdenní
+            výzvu zapojit studenty všech schopností, dokonce i těch, kteří nemají
+            počítače. Více informací na Code.org/break. Ve věku 6-12 let. '
+          description_teacher: 'Se zavřenými školami a desítkami milionů studentů
+            doma, Code.org zahajuje Code Break - živou týdenní interaktivní učebnu,
+            kde náš tým bude učit vaše děti doma, zatímco škola je zavřená, a týdenní
+            výzvu zapojit studenty všech schopností, dokonce i těch, kteří nemají
+            počítače. Více informací na Code.org/break. Ve věku 6-12 let. '
+          title: Přerušení kódu pro mladší studenty
+        code-break-younger-staging:
+          title: Code Break Mladší inscenace
+        codestudiopuzzlechallenge:
+          description_short: Vyzvěte se!
+          description_student: Vyzkoušejte tyto zábavné kódovací hádanky. Udělej to
+            nejlepší!
+          description_teacher: Vyzkoušejte tyto zábavné kódovací hádanky. Udělej to
+            nejlepší!
+          title: Kód Studio Puzzle Výzva
+        colehoc2017:
+          title: 'HoC 17 - Cole '
+        contagion-guided-practice:
+          description_short: Tyto úrovně mohou učitelé použít při předvádění CS a
+            vědeckých konceptů na úrovních Contagion Simulator
+          description_teacher: Tyto úrovně mohou učitelé použít při předvádění CS
+            a vědeckých konceptů na úrovních Contagion Simulator
+          title: Praxe řízená nákazou [Pouze učitel]
+        contagion-pilot:
+          description_short: Naprogramujte ve Sprite Lab simulaci epidemie viru.
+          description_student: Naprogramujte ve Sprite Lab simulaci epidemie viru.
+          description_teacher: Naprogramujte ve Sprite Lab simulaci epidemie viru.
+          title: 'Simulátor nákazy '
+        counting-csc-2021:
+          title: Počítání s Laurel
+        course-e-2018:
+          title: Kurz E 2018 (Zastaralý!)
+        course-f-2018:
+          title: Kurz F 2018 (Zastaralý)
+        course1:
+          description_short: Úvod do informatiky pro předškoláky.
+          description_student: Kurz 1 je navržen tak, aby umožnil čerstvým čtenářům
+            vytvářet počítačové programy, které jim pomohou se naučit spolupráci s
+            ostatními, rozvinout dovednosti potřebné k řešení problémů a překonávání
+            obtížných úkolů. Na konci tohoto kurzu studenti vytvoří jejich vlastní
+            hru nebo příběh, který mohou sdílet. Doporučeno pro první třídu základní
+            školy.
+          description_teacher: Kurz 1 je navržen tak, aby umožnil čerstvým čtenářům
+            vytvářet počítačové programy, které jim pomohou se naučit spolupráci s
+            ostatními, rozvinout dovednosti potřebné k řešení problémů a překonávání
+            obtížných úkolů. Na konci tohoto kurzu studenti vytvoří jejich vlastní
+            hru nebo příběh, který mohou sdílet. Doporučeno pro první třídu základní
+            školy.
+          title: Kurz 1
+        course2:
+          description_short: Úvod do informatiky pro studenty, kteří umí číst.
+          description_student: Kurz 2 je vhodný pro studenty, kteří umí číst a nemají
+            předchozí zkušenosti s programováním. V tomto kurzu studenti vytváří programy,
+            aby vyřešili problémy a vyvinuli interaktivní hry nebo příběhy, které
+            mohou sdílet. Doporučeno pro 2. - 5. třídu.
+          description_teacher: Kurz 2 je vhodný pro studenty, kteří umí číst a nemají
+            předchozí zkušenosti s programováním. V tomto kurzu studenti vytváří programy,
+            aby vyřešili problémy a vyvinuli interaktivní hry nebo příběhy, které
+            mohou sdílet. Doporučeno pro 2. - 5. třídu.
+          title: Kurz 2
+        course3:
+          description_short: Ponořte se ještě hlouběji do programování při vytváření
+            her a interaktivních příběhů. Tento kurz navazuje na Kurz 2.
+          description_student: Kurz 3 je určen pro studenty, kteří prošli kurzem 2.
+            Studenti se hlouběji ponoří do programovacích témat z předchozích kurzů
+            a budou hledat vhodná řešení složitějších problémů. Na konci tohoto kurzu
+            studenti vytvoří interaktivní příběhy a hry, které mohou s kýmkoli sdílet.
+            Vhodné pro 4.-5. ročník ZŠ.
+          description_teacher: Kurz 3 je určen pro studenty, kteří prošli kurzem 2.
+            Studenti se hlouběji ponoří do programovacích témat z předchozích kurzů
+            a budou hledat vhodná řešení složitějších problémů. Na konci tohoto kurzu
+            studenti vytvoří interaktivní příběhy a hry, které mohou s kýmkoli sdílet.
+            Vhodné pro 4.-5. ročník ZŠ.
+          title: Kurz 3
+        course4:
+          description_short: Vytvořte složitější programy s cykly a funkcemi s parametry.
+            Tento kurz navazuje na Kurz 3.
+          description_student: Kurz 4 je určen pro studenty, kteří se kurzy 2 a 3.
+            Studenti se naučí řešit hádanky s rostoucí složitosti, jak se učí jak
+            zkombinovat několik konceptů, při řešení každé výzvě. V době dokončení
+            tohoto kurzu studenti budou vytvářet programy, které jim předvést více
+            dovedností, včetně smyček a funkce s parametry. Doporučeno pro stupně
+            4-8.
+          description_teacher: Kurz 4 je určen pro studenty, kteří se kurzy 2 a 3.
+            Studenti se naučí řešit hádanky s rostoucí složitosti, jak se učí jak
+            zkombinovat několik konceptů, při řešení každé výzvě. V době dokončení
+            tohoto kurzu studenti budou vytvářet programy, které jim předvést více
+            dovedností, včetně smyček a funkce s parametry. Doporučeno pro stupně
+            4-8.
+          title: Kurz 4
+        course4pre:
+          description_short: Krátký rozjezd konceptů pro studenty, kteří nevzali kurz
+            2 a 3.
+          description_student: Krátký rozjezd konceptů pro studenty, kteří nevzali
+            kurz 2 a 3.
+          description_teacher: Krátký rozjezd konceptů pro studenty, kteří nevzali
+            kurz 2 a 3.
+          title: Kurz 4 předpoklady
+        coursea-2017:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          title: Kurz A
+        coursea-2018:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          title: Kurz A (2018)
+        coursea-2019:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          title: Kurz A (2019)
+        coursea-2020:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          title: Kurz A (2019)
+        coursea-2021:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: 'Kurz A nabízí osnovy informatiky pro začínající čtenáře,
+            včetně studentů mateřských škol. Studenti se naučí programovat pomocí
+            příkazů, jako jsou smyčky a události. Lekce uvedené v tomto kurzu také
+            učí studenty smysluplně spolupracovat s ostatními, zkoumat různé techniky
+            řešení problémů, přetrvávat tváří v tvář náročným úkolům, a dozvědět se
+            o bezpečnosti internetu. '
+          title: Kurz A (2021)
+        coursea-2022:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: 'Kurz A nabízí osnovy informatiky pro začínající čtenáře,
+            včetně studentů mateřských škol. Studenti se naučí programovat pomocí
+            příkazů, jako jsou smyčky a události. Lekce uvedené v tomto kurzu také
+            učí studenty smysluplně spolupracovat s ostatními, zkoumat různé techniky
+            řešení problémů, přetrvávat tváří v tvář náročným úkolům, a dozvědět se
+            o bezpečnosti internetu. '
+          title: Kurz A (2022)
+        coursea-2023:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: 'Kurz A nabízí osnovy informatiky pro začínající čtenáře,
+            včetně studentů mateřských škol. Studenti se naučí programovat pomocí
+            příkazů, jako jsou smyčky a události. Lekce uvedené v tomto kurzu také
+            učí studenty smysluplně spolupracovat s ostatními, zkoumat různé techniky
+            řešení problémů, přetrvávat tváří v tvář náročným úkolům, a dozvědět se
+            o bezpečnosti internetu. '
+          title: Kurz A (2022)
+        coursea-2024:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+        coursea-2025:
+          title: Kurz A
+        coursea-draft:
+          description_short: Úvod do počítačové vědy pro školáky, kteří se právě učí
+            číst.
+          description_student: "Kurz A je určen pro rané čtenáře. Studenti vytvoří
+            počítačové programy, které jim pomohou naučit se spolupracovat s ostatními,
+            rozvíjet dovednosti při řešení problémů, a přetrvávat prostřednictvím
+            obtížných úkolů. Na konci tohoto kurzu, studenti si vytvoří vlastní vlastní
+            hru nebo příběh, který mohou sdílet. \nDoporučeno pro třídu K."
+          description_teacher: "Kurz A je určen pro rané čtenáře. Studenti vytvoří
+            počítačové programy, které jim pomohou naučit se spolupracovat s ostatními,
+            rozvíjet dovednosti při řešení problémů, a přetrvávat prostřednictvím
+            obtížných úkolů. Na konci tohoto kurzu, studenti si vytvoří vlastní vlastní
+            hru nebo příběh, který mohou sdílet. \nDoporučeno pro třídu K."
+          title: 'Základy CS: Kurz A'
+        courseb-2017:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+            (Obdoba kurzu A, ale s větší rozmanitostí pro starší žactvo.)
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          title: Kurz B
+        courseb-2018:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+            Obdoba kurzu A, ale s větší hloubkou probíraných koncepcí.
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          title: Kurz B (2018)
+        courseb-2019:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+            Obdoba kurzu A, ale s větší hloubkou probíraných koncepcí.
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          title: Kurz B (2019)
+        courseb-2020:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+            Obdoba kurzu A, ale s větší hloubkou probíraných koncepcí.
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          title: Kurz B (2019)
+        courseb-2021:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+            Obdoba kurzu A, ale s větší hloubkou probíraných koncepcí.
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: Vyvinuli jsme kurz B s ohledem na první srovnávače.
+            Zatímco koncepty v kurzu B paralelní s těmi v kurzu A, studenti se učí
+            sofistikovanější odpojené aktivity a pracují prostřednictvím větší škály
+            hádanek. Studenti se naučí základy programování, techniky spolupráce,
+            dovednosti vyšetřování a kritického myšlení, vytrvalost tváří v tvář obtížnosti,
+            a bezpečnost internetu. Na konci tohoto kurzu studenti vytvoří hry v programovacím
+            prostředí Play Lab.
+          title: Kurz B (2021)
+        courseb-2022:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+            Obdoba kurzu A, ale s větší hloubkou probíraných koncepcí.
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: Vyvinuli jsme kurz B s ohledem na první srovnávače.
+            Zatímco koncepty v kurzu B paralelní s těmi v kurzu A, studenti se učí
+            sofistikovanější odpojené aktivity a pracují prostřednictvím větší škály
+            hádanek. Studenti se naučí základy programování, techniky spolupráce,
+            dovednosti vyšetřování a kritického myšlení, vytrvalost tváří v tvář obtížnosti,
+            a bezpečnost internetu. Na konci tohoto kurzu studenti vytvoří hry v programovacím
+            prostředí Play Lab.
+          title: Kurz B (2022)
+        courseb-2023:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+            Obdoba kurzu A, ale s větší hloubkou probíraných koncepcí.
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: Vyvinuli jsme kurz B s ohledem na první srovnávače.
+            Zatímco koncepty v kurzu B paralelní s těmi v kurzu A, studenti se učí
+            sofistikovanější odpojené aktivity a pracují prostřednictvím větší škály
+            hádanek. Studenti se naučí základy programování, techniky spolupráce,
+            dovednosti vyšetřování a kritického myšlení, vytrvalost tváří v tvář obtížnosti,
+            a bezpečnost internetu. Na konci tohoto kurzu studenti vytvoří hry v programovacím
+            prostředí Play Lab.
+          title: Kurz B (2022)
+        courseb-2024:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+            Obdoba kurzu A, ale s větší hloubkou probíraných koncepcí.
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+        courseb-2025:
+          title: Kurz B
+        courseb-draft:
+          description_short: Úvod do počítačové vědy pro školáky, kteří se právě učí
+            číst.
+          description_student: Kurz B je určen pro rané čtenáře. Studenti vytvoří
+            počítačové programy, které jim pomohou naučit se spolupracovat s ostatními,
+            rozvíjet dovednosti při řešení problémů, a přetrvávat prostřednictvím
+            obtížných úkolů. Na konci tohoto kurzu, studenti si vytvoří vlastní vlastní
+            hru nebo příběh, který mohou sdílet. Doporučeno pro 1. stupeň.
+          description_teacher: Kurz B je určen pro rané čtenáře. Studenti vytvoří
+            počítačové programy, které jim pomohou naučit se spolupracovat s ostatními,
+            rozvíjet dovednosti při řešení problémů, a přetrvávat prostřednictvím
+            obtížných úkolů. Na konci tohoto kurzu, studenti si vytvoří vlastní vlastní
+            hru nebo příběh, který mohou sdílet. Doporučeno pro 1. stupeň.
+          title: 'Základy ČS: Kurz B'
+        coursec-2017:
+          description_short: Naučte se základy počítačové vědy a tvořte své vlastní
+            umění, příběhy a hry.
+          description_student: Vytvářejte programy s posloupnostmi, cykly a událostmi.
+            Převeďte své iniciály na binární kód, vyšetřete různé techniky řešení
+            problémů a učte se reagovat na kybernetickou šikanu. Na konci tohoto kurzu
+            vytvoříte svou vlastní hru nebo příběh, které budete moci sdílet!
+          description_teacher: Vytvářejte programy s posloupnostmi, cykly a událostmi.
+            Převeďte své iniciály na binární kód, vyšetřete různé techniky řešení
+            problémů a učte se reagovat na kybernetickou šikanu. Na konci tohoto kurzu
+            vytvoříte svou vlastní hru nebo příběh, které budete moci sdílet!
+          title: Kurz C
+        coursec-2018:
+          description_short: Naučte se základy počítačové vědy a tvořte své vlastní
+            umění, příběhy a hry.
+          description_student: Vytvářejte programy s posloupnostmi, cykly a událostmi.
+            Převeďte své iniciály na binární kód, vyšetřete různé techniky řešení
+            problémů a učte se reagovat na kybernetickou šikanu. Na konci tohoto kurzu
+            vytvoříte svou vlastní hru nebo příběh, které budete moci sdílet!
+          description_teacher: Vytvářejte programy s posloupnostmi, cykly a událostmi.
+            Převeďte své iniciály na binární kód, vyšetřete různé techniky řešení
+            problémů a učte se reagovat na kybernetickou šikanu. Na konci tohoto kurzu
+            vytvoříte svou vlastní hru nebo příběh, které budete moci sdílet!
+          title: Kurz C (2018)
+        coursec-2019:
+          description_short: Naučte se základy počítačové vědy a tvořte své vlastní
+            umění, příběhy a hry.
+          description_student: Vytvářejte programy s posloupnostmi, cykly a událostmi.
+            Převeďte své iniciály na binární kód, vyšetřete různé techniky řešení
+            problémů a učte se reagovat na kybernetickou šikanu. Na konci tohoto kurzu
+            vytvoříte svou vlastní hru nebo příběh, které budete moci sdílet!
+          description_teacher: Vytvářejte programy s posloupnostmi, cykly a událostmi.
+            Převeďte své iniciály na binární kód, vyšetřete různé techniky řešení
+            problémů a učte se reagovat na kybernetickou šikanu. Na konci tohoto kurzu
+            vytvoříte svou vlastní hru nebo příběh, které budete moci sdílet!
+          title: Kurz C (2019)
+        coursec-2020:
+          description_short: Naučte se základy počítačové vědy a tvořte své vlastní
+            umění, příběhy a hry.
+          description_student: Vytvářejte programy s posloupnostmi, cykly a událostmi.
+            Převeďte své iniciály na binární kód, vyšetřete různé techniky řešení
+            problémů a učte se reagovat na kybernetickou šikanu. Na konci tohoto kurzu
+            vytvoříte svou vlastní hru nebo příběh, které budete moci sdílet!
+          description_teacher: Vytvářejte programy s posloupnostmi, cykly a událostmi.
+            Převeďte své iniciály na binární kód, vyšetřete různé techniky řešení
+            problémů a učte se reagovat na kybernetickou šikanu. Na konci tohoto kurzu
+            vytvoříte svou vlastní hru nebo příběh, které budete moci sdílet!
+          title: Kurz C (2019)
+        coursec-2021:
+          description_short: Naučte se základy počítačové vědy a tvořte své vlastní
+            umění, příběhy a hry.
+          description_student: Vytvářejte programy s posloupnostmi, cykly a událostmi.
+            Převeďte své iniciály na binární kód, vyšetřete různé techniky řešení
+            problémů a učte se reagovat na kybernetickou šikanu. Na konci tohoto kurzu
+            vytvoříte svou vlastní hru nebo příběh, které budete moci sdílet!
+          description_teacher: Vyvinuli jsme kurz C pro studenty ve druhém ročníku.
+            Studenti budou vytvářet programy se sekvenováním, smyčky, a události.
+            Budou zkoumat techniky řešení problémů a vyvinout strategie pro budování
+            pozitivních komunit online i offline. Na konci kurzu budou studenti vytvářet
+            interaktivní hry, které mohou sdílet.
+          title: Kurz C (2021)
+        coursec-2022:
+          description_short: Naučte se základy počítačové vědy a tvořte své vlastní
+            umění, příběhy a hry.
+          description_student: Vytvářejte programy s posloupnostmi, cykly a událostmi.
+            Převeďte své iniciály na binární kód, vyšetřete různé techniky řešení
+            problémů a učte se reagovat na kybernetickou šikanu. Na konci tohoto kurzu
+            vytvoříte svou vlastní hru nebo příběh, které budete moci sdílet!
+          description_teacher: Vyvinuli jsme kurz C pro studenty ve druhém ročníku.
+            Studenti budou vytvářet programy se sekvenováním, smyčky, a události.
+            Budou zkoumat techniky řešení problémů a vyvinout strategie pro budování
+            pozitivních komunit online i offline. Na konci kurzu budou studenti vytvářet
+            interaktivní hry, které mohou sdílet.
+          title: Předmět C (2022)
+        coursec-2023:
+          description_short: Naučte se základy počítačové vědy a tvořte své vlastní
+            umění, příběhy a hry.
+          description_student: Vytvářejte programy s posloupnostmi, cykly a událostmi.
+            Převeďte své iniciály na binární kód, vyšetřete různé techniky řešení
+            problémů a učte se reagovat na kybernetickou šikanu. Na konci tohoto kurzu
+            vytvoříte svou vlastní hru nebo příběh, které budete moci sdílet!
+          description_teacher: Vyvinuli jsme kurz C pro studenty ve druhém ročníku.
+            Studenti budou vytvářet programy se sekvenováním, smyčky, a události.
+            Budou zkoumat techniky řešení problémů a vyvinout strategie pro budování
+            pozitivních komunit online i offline. Na konci kurzu budou studenti vytvářet
+            interaktivní hry, které mohou sdílet.
+          title: Předmět C (2022)
+        coursec-2024:
+          description_short: Naučte se základy počítačové vědy a tvořte své vlastní
+            umění, příběhy a hry.
+          description_student: Vytvářejte programy s posloupnostmi, cykly a událostmi.
+            Převeďte své iniciály na binární kód, vyšetřete různé techniky řešení
+            problémů a učte se reagovat na kybernetickou šikanu. Na konci tohoto kurzu
+            vytvoříte svou vlastní hru nebo příběh, které budete moci sdílet!
+        coursec-2025:
+          title: Kurz C
+        coursec-draft:
+          description_short: Naučte se základy počítačové vědy a tvořte své vlastní
+            umění, příběhy a hry.
+          description_student: V tomto kurzu studenti vytvoří programy pro řešení
+            problémů a vývoj interaktivních her nebo příběhů, které mohou sdílet.
+            Doporučeno pro 2. stupeň.
+          description_teacher: V tomto kurzu studenti vytvoří programy pro řešení
+            problémů a vývoj interaktivních her nebo příběhů, které mohou sdílet.
+            Doporučeno pro 2. stupeň.
+          title: 'Základy CS: Kurz C'
+        coursed-2017:
+          description_short: Rychle zopakuje pojmy z Kurzu C, pak se posune dál s
+            algoritmy, vnořenými cykly, podmínkami a dalším.
+          description_student: Učte se nové programovací koncepce, jako například
+            algoritmy, vnořené cykly, cykly `while`, podmínky a události. Než vytvoříte
+            svou úplně první hru nebo příběh, které budete chtít sdílet, absolvujte
+            úvod do digitálního občanství.
+          description_teacher: Učte se nové programovací koncepce, jako například
+            algoritmy, vnořené cykly, cykly `while`, podmínky a události. Než vytvoříte
+            svou úplně první hru nebo příběh, které budete chtít sdílet, absolvujte
+            úvod do digitálního občanství.
+          title: Kurz D
+        coursed-2018:
+          description_short: Naučte se podmíněné příkazy a vytvořte vlastní umělecké
+            dílo, příběh nebo hru.
+          description_student: Studenti se naučí chápat vnořené cykly, while (dokud)
+            cykly, podmínky a události (events). Kromě programování se studenti naučí
+            o digitálním občanství.
+          description_teacher: Studenti se naučí chápat vnořené cykly, while (dokud)
+            cykly, podmínky a události (events). Kromě programování se studenti naučí
+            o digitálním občanství.
+          title: Kurz D (2018)
+        coursed-2019:
+          description_short: Naučte se něco o podmíněných příkazech. Vytvořte své
+            vlastní umění, hry a dokonce i taneční večírek.
+          description_student: Studenti se naučí chápat cykly, podmínky a události
+            (events). Kromě programování se studenti naučí o digitálním občanství.
+          description_teacher: Studenti se naučí chápat cykly, podmínky a události
+            (events). Kromě programování se studenti naučí o digitálním občanství.
+          title: Kurz D (2019)
+        coursed-2020:
+          description_short: Naučte se něco o podmíněných příkazech. Vytvořte své
+            vlastní umění, hry a dokonce i taneční večírek.
+          description_student: Studenti se naučí chápat cykly, podmínky a události
+            (events). Kromě programování se studenti naučí o digitálním občanství.
+          description_teacher: Studenti se naučí chápat cykly, podmínky a události
+            (events). Kromě programování se studenti naučí o digitálním občanství.
+          title: Kurz D (2019)
+        coursed-2021:
+          description_short: Naučte se něco o podmíněných příkazech. Vytvořte své
+            vlastní umění, hry a dokonce i taneční večírek.
+          description_student: Další informace o smyčkách, podmíněných událostech
+            a událostech. Kromě kódování, dozvědět se o digitálním občanství.
+          description_teacher: 'Vytvořili jsme kurz D pro studenty ve třetím ročníku.
+            Kurz začíná přehledem konceptů nalezených v dřívějších kurzech, včetně
+            smyček a událostí. Později, studenti budou rozvíjet své chápání algoritmů,
+            vnořené smyčky, zatímco smyčky, podmíněné, a více. '
+          title: Kurz D (2021)
+        coursed-2022:
+          description_short: Naučte se něco o podmíněných příkazech. Vytvořte své
+            vlastní umění, hry a dokonce i taneční večírek.
+          description_student: Další informace o smyčkách, podmíněných událostech
+            a událostech. Kromě kódování, dozvědět se o digitálním občanství.
+          description_teacher: 'Vytvořili jsme kurz D pro studenty ve třetím ročníku.
+            Kurz začíná přehledem konceptů nalezených v dřívějších kurzech, včetně
+            smyček a událostí. Později, studenti budou rozvíjet své chápání algoritmů,
+            vnořené smyčky, zatímco smyčky, podmíněné, a více. '
+          title: Kurz D (2021)
+        coursed-2023:
+          description_short: Naučte se něco o podmíněných příkazech. Vytvořte své
+            vlastní umění, hry a dokonce i taneční večírek.
+          description_student: Další informace o smyčkách, podmíněných událostech
+            a událostech. Kromě kódování, dozvědět se o digitálním občanství.
+          description_teacher: 'Vytvořili jsme kurz D pro studenty ve třetím ročníku.
+            Kurz začíná přehledem konceptů nalezených v dřívějších kurzech, včetně
+            smyček a událostí. Později, studenti budou rozvíjet své chápání algoritmů,
+            vnořené smyčky, zatímco smyčky, podmíněné, a více. '
+          title: Kurz D (2021)
+        coursed-2024:
+          description_short: Naučte se něco o podmíněných příkazech. Vytvořte své
+            vlastní umění, hry a dokonce i taneční večírek.
+          description_student: Další informace o smyčkách, podmíněných událostech
+            a událostech. Kromě kódování, dozvědět se o digitálním občanství.
+        coursed-2025:
+          title: Kurz D
+        coursed-draft:
+          description_short: Naučte se základy počítačové vědy a tvořte své vlastní
+            umění, příběhy a hry.
+          description_student: V tomto kurzu studenti vytvoří programy pro řešení
+            problémů a vývoj interaktivních her nebo příběhů, které mohou sdílet.
+            Doporučeno pro 3. ročník.
+          description_teacher: V tomto kurzu studenti vytvoří programy pro řešení
+            problémů a vývoj interaktivních her nebo příběhů, které mohou sdílet.
+            Doporučeno pro 3. ročník.
+          title: 'Základy ČS: Kurz D'
+        coursed-ramp:
+          title: 'Základy ČS: Kurz D'
+        coursee-2017:
+          description_short: Rychle zopakuje pojmy z Kurzu C a D a pak se posune dále
+            s funkcemi.
+          description_student: Začněte programovat s algoritmy, cykly, podmínkami
+            a událostmi a pak přejděte k funkcím. V druhé části tohoto kurzu navrhněte
+            a vytvořte završující projekt, který budete moci sdílet s přáteli a rodinou.
+          description_teacher: Začněte programovat s algoritmy, cykly, podmínkami
+            a událostmi a pak přejděte k funkcím. V druhé části tohoto kurzu navrhněte
+            a vytvořte završující projekt, který budete moci sdílet s přáteli a rodinou.
+          title: Kurz E
+        coursee-2018:
+          description_short: Podívejte se na koncepce v kurzech C a D a poté pokročte
+            dále k učení funkcí.
+          description_student: Začněte programovat s algoritmy, cykly, podmínkami
+            a událostmi a pak přejděte k funkcím. V druhé části tohoto kurzu navrhněte
+            a vytvořte završující projekt, který budete moci sdílet s přáteli a rodinou.
+          description_teacher: Začněte programovat s algoritmy, cykly, podmínkami
+            a událostmi a pak přejděte k funkcím. V druhé části tohoto kurzu navrhněte
+            a vytvořte završující projekt, který budete moci sdílet s přáteli a rodinou.
+          title: Kurz E (2018)
+        coursee-2019:
+          description_short: Podívejte se na koncepce v kurzech C a D a poté pokročte
+            dále k učení funkcí.
+          description_student: Začněte programovat s algoritmy, cykly, podmínkami
+            a událostmi a pak přejděte k funkcím. V druhé části tohoto kurzu navrhněte
+            a vytvořte završující projekt, který budete moci sdílet s přáteli a rodinou.
+          description_teacher: Začněte programovat s algoritmy, cykly, podmínkami
+            a událostmi a pak přejděte k funkcím. V druhé části tohoto kurzu navrhněte
+            a vytvořte završující projekt, který budete moci sdílet s přáteli a rodinou.
+          title: Kurz E (2019)
+        coursee-2020:
+          description_short: Podívejte se na koncepce v kurzech C a D a poté pokročte
+            dále k učení funkcí.
+          description_student: Začněte programovat s algoritmy, cykly, podmínkami
+            a událostmi a pak přejděte k funkcím. V druhé části tohoto kurzu navrhněte
+            a vytvořte završující projekt, který budete moci sdílet s přáteli a rodinou.
+          description_teacher: Začněte programovat s algoritmy, cykly, podmínkami
+            a událostmi a pak přejděte k funkcím. V druhé části tohoto kurzu navrhněte
+            a vytvořte završující projekt, který budete moci sdílet s přáteli a rodinou.
+          title: Kurz E (2019)
+        coursee-2021:
+          description_short: Naučte se základy skřítků, vnořených smyček a funkcí.
+          description_student: Začněte kódovat pomocí algoritmů, událostí, smyček,
+            podmíněných a funkcí! Na konci tohoto kurzu navrhněte a vytvořte hru nebo
+            kresbu, kterou můžete sdílet se svými přáteli a rodinou.
+          description_teacher: Vytvořili jsme kurz E pro studenty ve čtvrtém ročníku.
+            Kurz začíná úvodem do programovacího nástroje Sprite Lab. Studenti se
+            naučí dělat si legraci, interaktivní projekty, které posilují to, co se
+            dozví o online bezpečnosti. Po těchto lekcích, studenti se zapojí do složitějšího
+            kódování. Studenti se seznámí s vnořenými smyčkami, funkcemi a podmíněnými
+            funkcemi. Na konci kurzu budou studenti kombinovat tyto koncepty k řešení
+            náročných hádanek. Kurz je zakončen otevřeným projektem, kde studenti
+            vytvoří hru nebo kresbu.
+          title: Kurz E (2021)
+        coursee-2022:
+          description_short: Naučte se základy skřítků, vnořených smyček a funkcí.
+          description_student: Začněte kódovat pomocí algoritmů, událostí, smyček,
+            podmíněných a funkcí! Na konci tohoto kurzu navrhněte a vytvořte hru nebo
+            kresbu, kterou můžete sdílet se svými přáteli a rodinou.
+          description_teacher: Vytvořili jsme kurz E pro studenty ve čtvrtém ročníku.
+            Kurz začíná úvodem do programovacího nástroje Sprite Lab. Studenti se
+            naučí dělat si legraci, interaktivní projekty, které posilují to, co se
+            dozví o online bezpečnosti. Po těchto lekcích, studenti se zapojí do složitějšího
+            kódování. Studenti se seznámí s vnořenými smyčkami, funkcemi a podmíněnými
+            funkcemi. Na konci kurzu budou studenti kombinovat tyto koncepty k řešení
+            náročných hádanek. Kurz je zakončen otevřeným projektem, kde studenti
+            vytvoří hru nebo kresbu.
+          title: Předmět E (2022)
+        coursee-2023:
+          description_short: Naučte se základy skřítků, vnořených smyček a funkcí.
+          description_student: Začněte kódovat pomocí algoritmů, událostí, smyček,
+            podmíněných a funkcí! Na konci tohoto kurzu navrhněte a vytvořte hru nebo
+            kresbu, kterou můžete sdílet se svými přáteli a rodinou.
+          description_teacher: Vytvořili jsme kurz E pro studenty ve čtvrtém ročníku.
+            Kurz začíná úvodem do programovacího nástroje Sprite Lab. Studenti se
+            naučí dělat si legraci, interaktivní projekty, které posilují to, co se
+            dozví o online bezpečnosti. Po těchto lekcích, studenti se zapojí do složitějšího
+            kódování. Studenti se seznámí s vnořenými smyčkami, funkcemi a podmíněnými
+            funkcemi. Na konci kurzu budou studenti kombinovat tyto koncepty k řešení
+            náročných hádanek. Kurz je zakončen otevřeným projektem, kde studenti
+            vytvoří hru nebo kresbu.
+          title: Předmět E (2022)
+        coursee-2024:
+          description_short: Naučte se základy skřítků, vnořených smyček a funkcí.
+          description_student: Začněte kódovat pomocí algoritmů, událostí, smyček,
+            podmíněných a funkcí! Na konci tohoto kurzu navrhněte a vytvořte hru nebo
+            kresbu, kterou můžete sdílet se svými přáteli a rodinou.
+        coursee-2025:
+          title: Kurz E
+        coursee-draft:
+          description_short: Naučte se základy počítačové vědy a tvořte své vlastní
+            umění, příběhy a hry.
+          description_student: V tomto kurzu studenti vytvoří programy pro řešení
+            problémů a vývoj interaktivních her nebo příběhů, které mohou sdílet.
+            Kurz vyvrcholí vícedenním projektem. Doporučeno pro 4. ročník.
+          description_teacher: V tomto kurzu studenti vytvoří programy pro řešení
+            problémů a vývoj interaktivních her nebo příběhů, které mohou sdílet.
+            Kurz vyvrcholí vícedenním projektem. Doporučeno pro 4. ročník.
+          title: 'Základy CS: Kurz E'
+        coursee-ramp:
+          title: coursee-ramp
+        coursef-2017:
+          description_short: Naučte se všechny koncepce v základech počítačových věd
+            a vytvořte si vlastní umělecké dílo, příběh nebo hru.
+          description_student: Naučte se požívat různé druhy cyklů, událostí, funkcí
+            a podmínek. Řešte různé techniky řešení problémů a diskutujte o vlivu
+            počítačových věd a internetu na společnost. V druhé části tohoto kurzu
+            navrhněte a vytvořte završující projekt, který budete moci sdílet s přáteli
+            a rodinou.
+          description_teacher: Naučte se požívat různé druhy cyklů, událostí, funkcí
+            a podmínek. Řešte různé techniky řešení problémů a diskutujte o vlivu
+            počítačových věd a internetu na společnost. V druhé části tohoto kurzu
+            navrhněte a vytvořte završující projekt, který budete moci sdílet s přáteli
+            a rodinou.
+          title: Kurz F
+        coursef-2018:
+          description_short: Naučte se všechny koncepce v základech počítačových věd
+            a vytvořte si vlastní umělecké dílo, příběh nebo hru.
+          description_student: Naučte se požívat různé druhy cyklů, událostí, funkcí
+            a podmínek. Řešte různé techniky řešení problémů a diskutujte o vlivu
+            počítačových věd a internetu na společnost. V druhé části tohoto kurzu
+            navrhněte a vytvořte završující projekt, který budete moci sdílet s přáteli
+            a rodinou.
+          description_teacher: Naučte se požívat různé druhy cyklů, událostí, funkcí
+            a podmínek. Řešte různé techniky řešení problémů a diskutujte o vlivu
+            počítačových věd a internetu na společnost. V druhé části tohoto kurzu
+            navrhněte a vytvořte završující projekt, který budete moci sdílet s přáteli
+            a rodinou.
+          title: Kurz F (2018)
+        coursef-2019:
+          description_short: Naučte se všechny koncepce v základech počítačových věd
+            a vytvořte si vlastní umělecké dílo, příběh nebo hru.
+          description_student: Naučte se požívat různé druhy cyklů, událostí, funkcí
+            a podmínek. Řešte různé techniky řešení problémů a diskutujte o vlivu
+            počítačových věd a internetu na společnost. V druhé části tohoto kurzu
+            navrhněte a vytvořte završující projekt, který budete moci sdílet s přáteli
+            a rodinou.
+          description_teacher: Naučte se požívat různé druhy cyklů, událostí, funkcí
+            a podmínek. Řešte různé techniky řešení problémů a diskutujte o vlivu
+            počítačových věd a internetu na společnost. V druhé části tohoto kurzu
+            navrhněte a vytvořte završující projekt, který budete moci sdílet s přáteli
+            a rodinou.
+          title: Kurz F (2019)
+        coursef-2020:
+          description_short: Naučte se všechny koncepce v základech počítačových věd
+            a vytvořte si vlastní umělecké dílo, příběh nebo hru.
+          description_student: Naučte se požívat různé druhy cyklů, událostí, funkcí
+            a podmínek. Řešte různé techniky řešení problémů a diskutujte o vlivu
+            počítačových věd a internetu na společnost. V druhé části tohoto kurzu
+            navrhněte a vytvořte završující projekt, který budete moci sdílet s přáteli
+            a rodinou.
+          description_teacher: Naučte se požívat různé druhy cyklů, událostí, funkcí
+            a podmínek. Řešte různé techniky řešení problémů a diskutujte o vlivu
+            počítačových věd a internetu na společnost. V druhé části tohoto kurzu
+            navrhněte a vytvořte završující projekt, který budete moci sdílet s přáteli
+            a rodinou.
+          title: Kurz F (2019)
+        coursef-2021:
+          description_short: Naučte se všechny koncepce v základech počítačových věd
+            a vytvořte si vlastní umělecké dílo, příběh nebo hru.
+          description_student: Naučte se kódovat pomocí skřítků, proměnné, a smyčky
+            a diskutovat o společenských dopadech výpočetní techniky a internetu.
+            Na konci tohoto kurzu navrhněte a vytvořte projekt, který můžete sdílet
+            s přáteli a rodinou.
+          description_teacher: Vytvořili jsme kurz F pro studenty v páté třídě. Kurz
+            začíná tím, že se podíváme na to, jak se uživatelé rozhodují v aplikacích,
+            které používají. Studenti se pak naučí vytvářet různé aplikace Sprite
+            Lab, které také nabízejí možnosti pro uživatele. V pozdějších hodinách
+            kurzu se studenti seznámí s pokročilejšími koncepty, včetně proměnných
+            a „for“ smyček. Studenti mají v průběhu tohoto kurzu větší samostatnost
+            a více možností. Na konci kurzu, studenti vytvoří interaktivní projekty
+            a umělecká díla, o kterou se budou moci podělit se svými přáteli a rodinou.
+          title: Kurz F (2021)
+        coursef-2022:
+          description_short: Naučte se všechny koncepce v základech počítačových věd
+            a vytvořte si vlastní umělecké dílo, příběh nebo hru.
+          description_student: Naučte se kódovat pomocí skřítků a proměnných, a diskutovat
+            o společenských dopadech výpočetní techniky a internetu. Na konci tohoto
+            kurzu navrhněte a vytvořte projekt, který můžete sdílet s přáteli a rodinou.
+          description_teacher: Vytvořili jsme kurz F pro studenty v páté třídě. Kurz
+            začíná tím, že se podíváme na to, jak se uživatelé rozhodují v aplikacích,
+            které používají. Studenti se pak naučí vytvářet různé aplikace Sprite
+            Lab, které také nabízejí možnosti pro uživatele. V pozdějších hodinách
+            kurzu se studenti seznámí s proměnnými v různých kontextech. Studenti
+            mají v průběhu tohoto kurzu větší samostatnost a více možností. Na konci
+            kurzu budou studenti vytvářet interaktivní projekty, které budou sdílet
+            se svými přáteli a rodinou.
+          title: Předmět F (2022)
+        coursef-2022-pilot:
+          description_short: Naučte se všechny koncepce v základech počítačových věd
+            a vytvořte si vlastní umělecké dílo, příběh nebo hru.
+          description_student: Naučte se kódovat pomocí skřítků a proměnných, a diskutovat
+            o společenských dopadech výpočetní techniky a internetu. Na konci tohoto
+            kurzu navrhněte a vytvořte projekt, který můžete sdílet s přáteli a rodinou.
+          description_teacher: |-
+            Vytvořili jsme kurz F pro studenty v páté třídě. Kurz začíná tím, že se podíváme na to, jak se uživatelé rozhodují v aplikacích, které používají. Studenti se pak naučí vytvářet různé aplikace Sprite Lab, které také nabízejí možnosti pro uživatele. V pozdějších hodinách kurzu se studenti seznámí s proměnnými v různých kontextech. Studenti mají v průběhu tohoto kurzu větší samostatnost a více možností. Na konci kurzu budou studenti vytvářet interaktivní projekty, které budou sdílet se svými přáteli a rodinou.
+
+            ## Jaro 2022 Otevřený náhled
+
+            Tato nová verze kurzu F obsahuje tři nové lekce a potřebujeme vaši zpětnou vazbu! Nové lekce jsou:
+
+            -   Lekce 9 - Spousta skřítků - [dát zpětnou vazbu](https://docs.google.com/forms/d/e/1FAIpQLSdgGilUP1l2i7Cie_kojOBjq_UMVDA8O1NFX4hLt4Ts4IMvnQ/viewform)
+            -   Lekce 10 - Počítání s proměnnými - [poskytnout zpětnou vazbu](https://docs.google.com/forms/d/e/1FAIpQLSeuqnSbdJEgUY9paU2HNLN0RymYogBIRYrAtttTg826QXjK0w/viewform)
+            -   Lekce 11 - Mini-projekt: Sběratelská hra - [poskytnout zpětnou vazbu](https://docs.google.com/forms/d/e/1FAIpQLSe5IU4p57sowVOUuJyk_1Nv_R8XwELRwto75zPdre50aYy9DA/viewform)
+
+            Vezměte prosím na vědomí, že tyto nové lekce se mohou od nynějška do července 2022 změnit. Vážíme si jakékoli zpětné vazby. Kurzy A-E základů CS (2022) budou zahájena v červenci 2022.
+
+            Přidali jsme také kompletní snímek balíček pokrývající všechny lekce v kurzu F. Vítáme vaše [feedback](https://docs.google.com/forms/d/e/1FAIpQLScDJ_UUYW1fw36uCiupsB96F8O8zoiSuppGQ7YrQfVn0ma_5w/viewform) na lekci snímky stejně!
+          title: Předmět F (2022)
+        coursef-2023:
+          description_short: Naučte se všechny koncepce v základech počítačových věd
+            a vytvořte si vlastní umělecké dílo, příběh nebo hru.
+          description_student: Naučte se kódovat pomocí skřítků a proměnných, a diskutovat
+            o společenských dopadech výpočetní techniky a internetu. Na konci tohoto
+            kurzu navrhněte a vytvořte projekt, který můžete sdílet s přáteli a rodinou.
+          description_teacher: Vytvořili jsme kurz F pro studenty v páté třídě. Kurz
+            začíná tím, že se podíváme na to, jak se uživatelé rozhodují v aplikacích,
+            které používají. Studenti se pak naučí vytvářet různé aplikace Sprite
+            Lab, které také nabízejí možnosti pro uživatele. V pozdějších hodinách
+            kurzu se studenti seznámí s proměnnými v různých kontextech. Studenti
+            mají v průběhu tohoto kurzu větší samostatnost a více možností. Na konci
+            kurzu budou studenti vytvářet interaktivní projekty, které budou sdílet
+            se svými přáteli a rodinou.
+        coursef-2024:
+          description_short: Naučte se všechny koncepce v základech počítačových věd
+            a vytvořte si vlastní umělecké dílo, příběh nebo hru.
+          description_student: Naučte se kódovat pomocí skřítků a proměnných, a diskutovat
+            o společenských dopadech výpočetní techniky a internetu. Na konci tohoto
+            kurzu navrhněte a vytvořte projekt, který můžete sdílet s přáteli a rodinou.
+        coursef-2025:
+          title: Kurz F
+        coursef-draft:
+          description_short: Naučte se základy počítačové vědy a tvořte své vlastní
+            umění, příběhy a hry.
+          description_student: V tomto kurzu studenti vytvoří programy pro řešení
+            problémů a vývoj interaktivních her nebo příběhů, které mohou sdílet.
+            Kurz vyvrcholí vícedenním projektem. Doporučeno pro 5. ročník.
+          description_teacher: V tomto kurzu studenti vytvoří programy pro řešení
+            problémů a vývoj interaktivních her nebo příběhů, které mohou sdílet.
+            Kurz vyvrcholí vícedenním projektem. Doporučeno pro 5. ročník.
+          title: 'CS Základy: Kurz F'
+        craft17:
+          title: Craft17 vývojový skript
+        craft18:
+          title: craft18 testovací skript
+        cs4all-invasive-species:
+          description_short: 'Jedná se o výzkumný grant financovaný NSF pro CS4all '
+          title: 'Invazivní druhy '
+        csa-backpack-2022:
+          description_teacher: Verze tříd, které studenti mají ve svém batohu\*\*
+            po celou dobu kurzu.
+          title: Verze batohu CSA ['22-'23]
+        csa-consumer-review-lab:
+          description_teacher: |-
+            Consumer Review Lab poskytuje studentům příležitost pracovat na větším úkolu zahrnujícím více tříd na začátku kurzu, než nutně vědí, jak psát své vlastní třídy. Zaměřením na volací metody a pomocí řídicích struktur výběru a iterace, studenti budou mít praxi, která přímo souvisí s typem volných odpovědí **Methods and Control Structures**, který uvidí při zkoušce na konci roku. Protože studenti často bojují s metodami ve třídě „String“, tato laboratoř se konkrétně zaměřuje na volání těchto metod a vytváření strun zajímavým a poutavým způsobem.
+
+            ### Real-World Connection
+
+            Všichni pravidelně používáme recenze, abychom nám pomohli určit, který film vidět, kterou videohru hrát, nebo dokonce který pár sluchátek koupit. Jak snadné je ale předstírat recenzi? Pravdou je, že je to neuvěřitelně jednoduché a falešné recenze mohou mít významný dopad na produkty, které jsou zakoupeny nebo spotřebovány, včetně filmů, které lidé sledují, a restaurací, kde se rozhodnou jíst. Pokud spotřebitelé věděli, že recenze, kterou četli a používali, aby založili rozhodnutí, pocházela z počítačového programu a ne z člověka, je méně pravděpodobné, že tomu uvěří.
+
+            Jakou motivaci mají lidé k vytváření těchto falešných recenzí nebo komentářů a co je třeba udělat, aby se tomu zabránilo, pokud vůbec? Pokud lze technologii použít k vytvoření a zveřejňování pozitivních recenzí vlastních produktů společnosti nebo negativních recenzí konkurence, jaké jsou to etické důsledky?
+
+            Vytváření falešných recenzí má etické důsledky a je důležité zdůraznit, že ačkoli studenti procházejí procesem, aby viděli jeden způsob, jak je lze generovat, v žádném případě to neobhajuje tento typ chování. Je to podobné hackerům „bílého klobouku“, kteří potřebují porozumět stejným nástrojům a procesům zločineckých hackerů, aby mohli vykonávat svou práci. Diskutujte se studenty o etických obavách a o tom, jak je porozumění tomuto procesu důležité pro prevenci nežádoucího chování online.
+        csa-data-lab:
+          description_student: Data jsou hodnoty. Hodnoty samy o sobě nejsou znalosti,
+            znalosti jsou to, co získáte ze studia dat. Tato laboratoř je navržena
+            tak, aby vás povzbudila k získání znalostí o tématu, které vás zajímá,
+            prozkoumáním souboru volně dostupných dat z webu. Abyste získali znalosti
+            z dat v této laboratoři, položíte otázku, vyhledejte soubor dat na toto
+            téma, a poté zpracovat tato data, abyste určili odpověď na vaši otázku.
+          description_teacher: |-
+            Studenti jsou motivováni, pokud se cítí spojeni s materiálem, který studují. Jedním ze způsobů, jak učinit obsah informatiky relevantní, smysluplné, relatable, a vzrušující je začlenit datové sady v reálném světě do praktických programovacích úkolů.
+
+            Data jsou hodnoty. Hodnoty samy o sobě nejsou znalosti, znalosti jsou to, co získáte ze studia dat. Tato laboratoř je navržena tak, aby povzbudila studenty k získávání znalostí o tématu, které je zajímá, zkoumáním souboru volně dostupných dat z webu. Za účelem získání znalostí z dat v této laboratoři, studenti položí otázku, vyhledat soubor dat na toto téma, a poté tato data zpracovat, aby určili odpověď na jejich otázku.
+
+            ### Real-World Connection
+
+            Přístup k datům a zpracování dat je důležitou součástí mnoha průmyslových odvětví. Ať už jde o určení nejlepšího přidělení zdrojů nebo rozhodování o tom, jaký nový produkt vytvořit, analýza dat je nezbytnou součástí těchto konverzací. Naštěstí jsou k dispozici nástroje, které pomáhají číst a zpracovávat data, a tato laboratoř představí studentům jeden takový nástroj a požádá je, aby využili existující data z reálného světa k zodpovězení otázky jejich vlastního zájmu.
+        csa-labs-2022:
+          title: AP CSA College Board Labs
+        csa-magpie-lab:
+          description_student: |-
+            Od Elizy v šedesátých letech po Siri a Watsona dnes myšlenka mluvit s počítači v přirozeném jazyce fascinovala lidi. Počítačové programy stále více umožňují lidem komunikovat s nimi zadáním anglických vět. Oblast informatiky, která řeší, jak mohou počítače rozumět lidskému jazyku, se nazývá zpracování přirozeného jazyka (NLP).
+
+            NLP je pole, které se pokouší, aby počítače rozuměly přirozenému (tj. Lidskému) jazyku. V této oblasti je mnoho zajímavých průlomů.
+
+            Pro tuto laboratoř, prozkoumáte některé základy NLP. Když to prozkoumáte, budete pracovat s různými metodami třídy „String“ a cvičit pomocí příkazu `if`. Budete sledovat metodu, jak najít slova ve vstupu uživatele.
+          description_teacher: |-
+            Od Elizy v šedesátých letech po Siri a Watsona dnes myšlenka mluvit s počítači v přirozeném jazyce fascinovala lidi. (A ano, mezi Eliza a Siri proběhla více než jedna konverzace - hledejte „chatbot Eliza Siri“.) Zatímco zpracování přirozeného jazyka (NLP) je komplikované pole, je poměrně snadné vytvořit jednoduchý program pro reakci na anglické věty.
+
+            \*\*Předpoklady
+
+            Před provedením této laboratoře by studenti měli být schopni:
+
+            -   vyhledat webové stránky pomocí webového prohlížeče
+            -   spouštět a upravovat programy Java, které používají třídy
+            -   trasovací kód
+            -   číst API pro standardní knihovny Java a místní kód
+        csa-pl-standalone-code-2022:
+          description_teacher: Účastníci workshopu budou moci vidět ukázkové projekty
+            a kód během PL ze sousedství, konzole, a divadlo.
+          title: CSA Professional Learning Kódování Projekty
+        csa-preview:
+          title: Náhled osnov a nástrojů ČSA
+        csa-self-paced-pl:
+          description_teacher: "V tomhle modulu získáte přehled o nástrojích, kterými
+            můžete podpořit výuku CSA. \n\n**Co se naučíte:**\n\n-   Prozkoumáte web
+            Code.org a nástroje pro učitele.\n-   Najdete a naučíte se používat plány
+            lekcí a materiály pro učitele. \n\n**Doporučená doba trvání:** 1 hodina"
+          title: Co nabízí Code.org pro učitele pilotního projektu CSA
+        csa-u6-dev:
+          title: Rozvoj jednotky ČSA 6
+        csa-u7-dev:
+          title: Rozvoj jednotky 7 ČSA
+        csa-u8-dev:
+          title: CSA Lekce 8 Vývoj
+        csa-videos:
+          title: Videa ČSA
+        csa1-exemplars:
+          title: Jednotka 1 - Objektově orientované programování [Exemplars]
+        csa2-2022-exemplars:
+          title: Jednotka 2 - Struktura třídy a design [Exemplars]
+        csa2-exemplars:
+          title: Jednotka 2 - Uveďte stav objektů [Exemplars]
+        csa5-exemplars:
+          title: Lekce 5 – Uspořádání objektů [Exemplars]
+        csa8-exemplars:
+          title: Jednotka 8 - Dát život objektů [Exemplars]
+        csc-bookcover:
+          title: CSC Bookcover
+        csc-function-machines-pilot:
+          title: Funkční stroje Pilot Module
+        csc-pilot-2022-starquilts:
+          title: Modul Star Quilts
+        csc-pilot-fa2022-ecosystem:
+          title: Ekosystémy (podzim 2022 Pilot)
+        csc-pilot-fa2022-particles:
+          title: 'Částice '
+        csc-pilot-fa2022-timecapsule:
+          title: Časové kapsle (podzim 2022 Pilot)
+        csc-playground:
+          title: CSC hřiště
+        csc-starquilts-2022:
+          title: Modul Star Quilts
+        csd-2017:
+          assignment_family_title: Objevování informatiky
+          description_short: Úvodní počítačový kurz, který zapálí studenty k vytvoření
+            jedinečných počinů.
+          description_student: Objevování informatiky je úvodním kurzem do informatiky,
+            v němž se studenti seznamují s informatikou jako prostředkem k tvořivosti,
+            komunikaci, řešení problémů a zábavě.
+          description_teacher: Objevování informatiky je úvodním kurzem do informatiky,
+            v němž se studenti seznamují s informatikou jako prostředkem k tvořivosti,
+            komunikaci, řešení problémů a zábavě.
+          title: Objevování informatiky (2017-2018)
+          version_title: 2017-2018
+        csd-2018:
+          assignment_family_title: Objevování informatiky
+          description_short: Úvodní počítačový kurz, který zapálí studenty k vytvoření
+            jedinečných počinů.
+          description_student: Objevování informatiky je úvodním kurzem do informatiky,
+            v němž se studenti seznamují s informatikou jako prostředkem k tvořivosti,
+            komunikaci, řešení problémů a zábavě.
+          description_teacher: Objevování informatiky je úvodním kurzem do informatiky,
+            v němž se studenti seznamují s informatikou jako prostředkem k tvořivosti,
+            komunikaci, řešení problémů a zábavě.
+          title: Objevování informatiky (2018-2019)
+          version_title: 2018-2019
+        csd-2019:
+          description_short: Úvodní počítačový kurz, který zapálí studenty k vytvoření
+            jedinečných počinů.
+          description_student: Objevování informatiky je úvodním kurzem do informatiky,
+            v němž se studenti seznamují s informatikou jako prostředkem k tvořivosti,
+            komunikaci, řešení problémů a zábavě.
+          description_teacher: Objevování informatiky je úvodním kurzem do informatiky,
+            v němž se studenti seznamují s informatikou jako prostředkem k tvořivosti,
+            komunikaci, řešení problémů a zábavě.
+          title: Objevování informatiky (2019-2020)
+          version_title: 2019-2020
+        csd-2020:
+          description_short: Úvodní počítačový kurz, který zapálí studenty k vytvoření
+            jedinečných počinů.
+          description_student: Objevování informatiky je úvodním kurzem do informatiky,
+            v němž se studenti seznamují s informatikou jako prostředkem k tvořivosti,
+            komunikaci, řešení problémů a zábavě.
+          description_teacher: Objevování informatiky je úvodním kurzem do informatiky,
+            v němž se studenti seznamují s informatikou jako prostředkem k tvořivosti,
+            komunikaci, řešení problémů a zábavě.
+        csd-2023:
+          title: Objevování informatiky
+        csd-bugs:
+          title: Příklad chyb pro učitele CSD
+        csd-pilot:
+          description_student: Objevování informatiky je úvodním kurzem do informatiky,
+            v němž se studenti seznamují s informatikou jako prostředkem k tvořivosti,
+            komunikaci, řešení problémů a zábavě.
+          title: Pilotní kurz CSD
+        csd-playground:
+          description_short: Na uvádění aktualizací lekcí nebo úrovní mezi verzemi
+            životopisu
+          description_teacher: Na uvádění aktualizací lekcí nebo úrovní mezi verzemi
+            životopisu
+          title: Hřiště CSD
+        csd-post-survey:
+          description_short: CSD Student Post-Course Survey
+          description_student: Vítejte v průzkumu Code.org CS Discoveries Post-Course
+            Survey. Tento průzkum trvá asi 15 minut k dokončení. Vaše odpovědi jsou
+            soukromé a anonymní - váš učitel může vidět anonymní souhrnné výsledky
+            pro celou třídu. Výsledky jsou životně důležité pro vašeho učitele a pro
+            Code.org k udržení a zlepšení kurzu. Děkujeme za váš čas a ohleduplnost.
+          description_teacher: Vítejte v průzkumu Code.org CS Discoveries Post-Course
+            Survey. Tento průzkum trvá asi 15 minut k dokončení. Vaše odpovědi jsou
+            soukromé a anonymní - váš učitel může vidět anonymní souhrnné výsledky
+            pro celou třídu. Výsledky jsou životně důležité pro vašeho učitele a pro
+            Code.org k udržení a zlepšení kurzu. Děkujeme za váš čas a ohleduplnost.
+          title: Studentský průzkum CSD po kurzu (18 - 19)
+        csd-sample-online:
+          title: Ukázka online aktivit pro kurz Objevujeme informatiku
+        csd-test-saving-state:
+          title: Ukázka online aktivit
+        csd-tests:
+          title: Postprojektové testy pro CSD
+        csd-videos:
+          description_short: Všechna videa v CS Discoveries
+          description_student: Všechna videa v CS Discoveries
+          description_teacher: Všechna videa v CS Discoveries
+          title: Videa CSD
+        csd-web-dev-beta-2024:
+          description_student: " V této jednotce, naučíte se, jak vytvořit a sdílet
+            obsah na svých vlastních webových stránkách. Poté, co se rozhodnete, jaký
+            obsah chcete sdílet se světem, se naučíte, jak strukturovat a stylovat
+            své stránky pomocí HTML a CSS. Procvičíte si také cenné programovací dovednosti,
+            jako je ladění, pomocí zdrojů a týmová práce.  "
+        csd1-old:
+          description_short: 2016/2017 Návrh jednotky 1 centrálního depozitáře
+          description_student: Jedná se o původní návrh jednotky 1 centrálního depozitáře,
+            který byl původně zveřejněn na podzim roku 2016. Tato verze byla nahrazena
+            aktualizovanou jednotkou na studio.code.org/s/csd1-2019 a zůstane k dispozici
+            pouze do 1. července 2017.
+          description_teacher: Jedná se o původní návrh jednotky 1 centrálního depozitáře,
+            který byl původně zveřejněn na podzim roku 2016. Tato verze byla nahrazena
+            aktualizovanou jednotkou na studio.code.org/s/csd1-2019 a zůstane k dispozici
+            pouze do 1. července 2017.
+          title: Jednotka 1 centrálního depozitáře (ZASTARALÉ)
+        csd2-old:
+          description_short: Vývoj webových aplikací
+          title: Jednotka 2 centrálních depozitářů (ZASTARALÁ)
+        csd2-projects-temp:
+          description_student: Dočasné místo pro pořádání nových mini-projektů pro
+            CSD Web Development
+          description_teacher: Dočasné místo pro pořádání nových mini-projektů pro
+            CSD Web Development
+          title: Webové projekty CSD - TEMP
+        csd2-virtual:
+          description_short: Naučte se vytvářet vlastní webové stránky ve Web Lab.
+          description_student: Naučíte se, jak vytvořit a sdílet obsah na svých vlastních
+            webových stránkách. Poté, co se rozhodnete, jaký obsah chcete sdílet se
+            světem, se naučíte, jak strukturovat a stylovat své stránky pomocí HTML
+            a CSS. Procvičíte si také cenné programovací dovednosti, jako je ladění
+            a komentování. Na konci jednotky, budete mít osobní web, který můžete
+            publikovat na internetu.
+          description_teacher: Naučíte se, jak vytvořit a sdílet obsah na svých vlastních
+            webových stránkách. Poté, co se rozhodnete, jaký obsah chcete sdílet se
+            světem, se naučíte, jak strukturovat a stylovat své stránky pomocí HTML
+            a CSS. Procvičíte si také cenné programovací dovednosti, jako je ladění
+            a komentování. Na konci jednotky, budete mít osobní web, který můžete
+            publikovat na internetu.
+          title: Vlastní tempo Úvod do webové laboratoře
+        csd3-1819draft:
+          description_short: " Naučte se programovat animace, interaktivní umění,
+            a hry v Game Lab."
+          description_student: " V jednotce 3, budete stavět na své zkušenosti s kódováním
+            při programování animací, interaktivní umění, a hry v Game Lab. Jednotka
+            začíná jednoduchými tvary a vytváří sofistikovanější hry založené na sprite,
+            pomocí stejných programovacích konceptů a procesu návrhu, který počítačoví
+            vědci používají denně. V závěrečném projektu vytvoříte osobní interaktivní
+            program."
+          description_teacher: " V jednotce 3, budete stavět na své zkušenosti s kódováním
+            při programování animací, interaktivní umění, a hry v Game Lab. Jednotka
+            začíná jednoduchými tvary a vytváří sofistikovanější hry založené na sprite,
+            pomocí stejných programovacích konceptů a procesu návrhu, který počítačoví
+            vědci používají denně. V závěrečném projektu vytvoříte osobní interaktivní
+            program."
+          title: CSD Kapitola 3 - Animace and hry
+        csd3-old:
+          description_short: 2016/2017 Návrh oddělení 3 centrálního depozitáře
+          description_student: Jedná se o původní návrh jednotky 3 centrálního depozitáře,
+            který byl vydán na podzim roku 2016. Pokud nemáte studenty, kteří právě
+            tento kurz používají, měli byste místo toho použít aktualizovanou verzi
+            této jednotky na studio.code.org/s/csd3-2019 - tento původní návrh zůstane
+            k dispozici do 1. července 2017.
+          description_teacher: Jedná se o původní návrh jednotky 3 centrálního depozitáře,
+            který byl vydán na podzim roku 2016. Pokud nemáte studenty, kteří právě
+            tento kurz používají, měli byste místo toho použít aktualizovanou verzi
+            této jednotky na studio.code.org/s/csd3-2019 - tento původní návrh zůstane
+            k dispozici do 1. července 2017.
+          title: Jednotka 3 centrálního depozitáře (ZASTARALÁ)
+        csd3-virtual:
+          description_short: " Naučte se programovat animace, interaktivní umění,
+            a hry v Game Lab."
+          description_student: Budete programovat animace, interaktivní umění, a hry
+            v Game Lab. Začněte jednoduchými tvary a vytvořte sofistikovanější animace
+            a hry založené na sprite, pomocí stejných programovacích konceptů a procesu
+            návrhu, který počítačoví vědci používají denně. V závěrečném projektu
+            vytvoříte osobní interaktivní program.
+          description_teacher: Budete programovat animace, interaktivní umění, a hry
+            v Game Lab. Začněte jednoduchými tvary a vytvořte sofistikovanější animace
+            a hry založené na sprite, pomocí stejných programovacích konceptů a procesu
+            návrhu, který počítačoví vědci používají denně. V závěrečném projektu
+            vytvoříte osobní interaktivní program.
+          title: Vlastní tempo Úvod do herní laboratoře
+        csd4-draft:
+          title: Návrh revizí jednotky CSD 4
+        csd4-old:
+          description_short: 2016/17 Beta verze jednotky ČSD 4
+          title: "(ZASTARALÉ) Jednotka 4 CSD — Proces návrhu"
+        csd4-preview-2021:
+          description_short: "  Naučte se, jak navrhnout program, který vyhovuje potřebám
+            vašich uživatelů."
+          description_student: Jednotka 4 představuje širší sociální dopady výpočetní
+            techniky. Prostřednictvím řady návrhových výzev, naučíte se, jak lépe
+            porozumět potřebám ostatních a zároveň vyvíjet řešení problému. Druhá
+            polovina jednotky se skládá z iterativního týmového projektu, během kterého
+            mají týmy příležitost identifikovat potřebu, na které jim záleží, prototypová
+            řešení jak na papíře, tak v App Lab, a testovací řešení se skutečnými
+            uživateli, abyste získali zpětnou vazbu a podpořili další iteraci.
+          description_teacher: Jednotka 4 představuje širší sociální dopady výpočetní
+            techniky. Prostřednictvím řady návrhových výzev, naučíte se, jak lépe
+            porozumět potřebám ostatních a zároveň vyvíjet řešení problému. Druhá
+            polovina jednotky se skládá z iterativního týmového projektu, během kterého
+            mají týmy příležitost identifikovat potřebu, na které jim záleží, prototypová
+            řešení jak na papíře, tak v App Lab, a testovací řešení se skutečnými
+            uživateli, abyste získali zpětnou vazbu a podpořili další iteraci.
+          title: CSD jednotka 4 - proces návrhu ('21-'22 Beta Preview)
+        csd5-draft:
+          title: Návrh SBOP5
+        csd5-old:
+          description_short: Zjistěte, jak lidé používají počítače k řešení problémů
+            s daty.
+          description_student: Jednotka 5 je o důležitosti dat při řešení problémů
+            a zdůrazňuje, jak mohou počítače v tomto procesu pomoci. První kapitola
+            zkoumá různé systémy používané k reprezentaci informací v počítači a výzvy
+            a kompromisy, které představuje jejich používání. Ve druhé kapitole se
+            dozvíte, jak se sbírky dat používají k řešení problémů a jak počítače
+            pomáhají automatizovat kroky tohoto procesu. Kapitola je zakončena zvážením
+            toho, jak lze proces řešení datových problémů aplikovat na oblast, kterou
+            si vyberete.
+          description_teacher: Jednotka 5 je o důležitosti dat při řešení problémů
+            a zdůrazňuje, jak mohou počítače v tomto procesu pomoci. První kapitola
+            zkoumá různé systémy používané k reprezentaci informací v počítači a výzvy
+            a kompromisy, které představuje jejich používání. Ve druhé kapitole se
+            dozvíte, jak se sbírky dat používají k řešení problémů a jak počítače
+            pomáhají automatizovat kroky tohoto procesu. Kapitola je zakončena zvážením
+            toho, jak lze proces řešení datových problémů aplikovat na oblast, kterou
+            si vyberete.
+          title: Centrální oddělení 5 - Data a společnost
+        csd5-preview-2021:
+          description_short: Zjistěte, jak lidé používají počítače k řešení problémů
+            s daty.
+          description_student: Jednotka 5 je o důležitosti dat při řešení problémů
+            a zdůrazňuje, jak mohou počítače v tomto procesu pomoci. První kapitola
+            zkoumá různé systémy používané k reprezentaci informací v počítači a výzvy
+            a kompromisy, které představuje jejich používání. Ve druhé kapitole se
+            dozvíte, jak se sbírky dat používají k řešení problémů a jak počítače
+            pomáhají automatizovat kroky tohoto procesu. Kapitola je zakončena zvážením
+            toho, jak lze proces řešení datových problémů aplikovat na oblast, kterou
+            si vyberete.
+          description_teacher: Jednotka 5 je o důležitosti dat při řešení problémů
+            a zdůrazňuje, jak mohou počítače v tomto procesu pomoci. První kapitola
+            zkoumá různé systémy používané k reprezentaci informací v počítači a výzvy
+            a kompromisy, které představuje jejich používání. Ve druhé kapitole se
+            dozvíte, jak se sbírky dat používají k řešení problémů a jak počítače
+            pomáhají automatizovat kroky tohoto procesu. Kapitola je zakončena zvážením
+            toho, jak lze proces řešení datových problémů aplikovat na oblast, kterou
+            si vyberete.
+          title: Centrální jednotka 5 — Data a společnost („21-'22 Beta Preview)
+        csd6-2023:
+          description_short: Naučte se programovat s fyzickými zařízeními.
+          title: "(Možnost A) Vytváření aplikací se zařízeními - Circuit Playground
+            ('23-'24)"
+        csd6-draft:
+          title: Návrh revizí jednotky CSD 6
+        csd6-old:
+          title: "(ZASTARALÉ) CSD jednotka 6 - Fyzické výpočty"
+        csd6-pilot-2022:
+          title: Pilot fyzické výpočetní techniky (2022)
+        csd6-projects:
+          description_teacher: Toto jsou nové projekty pro jednotku CS Discoveries
+            Physical Computing. Tato jednotka existuje, aby pomohla hrát testování
+            nových funkcí MicroBit na platformě Code.org
+          title: CSD Unit 6 Projekty
+        csdu6-playground:
+          description_short: Objevujeme informatiku L6 Playground. S otázkami se obracejte
+            na Dana Schneidera.
+          description_student: Objevujeme informatiku L6 Playground. S otázkami se
+            obracejte na Dana Schneidera.
+          title: Objevujeme informatiku Lekce 6 Playground
+        csf-2021-pilot:
+          description_short: Seznamte se s událostmi, proměnnými a podmíněnými podmínkami
+            a vytvořte si vlastní animace, hry a simulace.
+          description_student: "Naučte se používat události programováním ve Sprite
+            Lab. Prozkoumejte různé konstrukční techniky a diskutujte o společenských
+            dopadech výpočetní techniky. \n\n**Pilot 2021**: Děkujeme, že jste vyzkoušeli
+            tyto nové lekce. Vážíme si jakékoli zpětné vazby. Tento pilotní kurz bude
+            k dispozici pouze do června 2021."
+          description_teacher: "Naučte se používat události programováním ve Sprite
+            Lab. Prozkoumejte různé konstrukční techniky a diskutujte o společenských
+            dopadech výpočetní techniky. \n\n**Pilot 2021**: Děkujeme, že jste vyzkoušeli
+            tyto nové lekce. Vážíme si jakékoli zpětné vazby. Tento pilotní kurz bude
+            k dispozici pouze do června 2021."
+          title: Základy CS 2021 Pilot
+        csf-2022-pilot:
+          description_short: 'Dozvíte se o skřítcích a proměnných programováním ve
+            Sprite Lab. '
+          description_student: "Dozvíte se o skřítcích a proměnných programováním
+            ve Sprite Lab. \n\n**Pilot 2022**: Děkujeme, že jste vyzkoušeli tyto nové
+            lekce. Vážíme si jakékoli zpětné vazby. Tento pilotní kurz bude k dispozici
+            pouze do června 2022."
+          title: Kurz F 2022 Pilot
+        csf-secret-sample:
+          description_short: Tohle je tajemství... pššššš.
+          description_student: Test nové pedagogické filozofie
+          description_teacher: Test nové pedagogické filozofie
+          title: Tajný vzorek
+        csf-secret-sample-story:
+          description_short: Tohle je tajemství... pšššš.
+          description_student: Test nové pedagogické filozofie s průvodním dějem
+          description_teacher: Test nové pedagogické filozofie s průvodním dějem
+          title: Tajný vzorek s příběhem
+        csf2harvey:
+          description_student: Speciální bubliny právě pro naši třídu!
+          description_teacher: Speciální bubliny právě pro naši třídu!
+          title: Třída pana Harveye
+        csl-vn:
+          description_short: Khoa học máy tính cbản cho học sinh Việt Nam
+          description_student: 'Khoa Học Máy Tính (Computer Science) là môn học cbản
+            ca thi đại kinh tế svà đưc đưa vào dạy đại trà ttiu học M, Kanada, Anh,
+            Nhễt và các nưc phát trin khác. Khoá học này nhm gii thiệu Khoa Học Máy
+            Tính cbản đến vi học sinh Việt Nam. Chương trình đưc xây dng trc tiếp
+            tchương trình hiện hành cho học sinh tiu học mvà cô đọng cho phù hp vi
+            học sinh Việt Nam. '
+          description_teacher: 'Khoa Học Máy Tính (Computer Science) là môn học cbản
+            ca thi đại kinh tế svà đưc đưa vào dạy đại trà ttiu học M, Kanada, Anh,
+            Nhễt và các nưc phát trin khác. Khoá học này nhm gii thiệu Khoa Học Máy
+            Tính cbản đến vi học sinh Việt Nam. Chương trình đưc xây dng trc tiếp
+            tchương trình hiện hành cho học sinh tiu học mvà cô đọng cho phù hp vi
+            học sinh Việt Nam. '
+          title: Počítačová gramotnost pro Vietnam
+        csp-2017:
+          assignment_family_title: Principy informatiky
+          description_short: Naučte se základní principy informatiky.
+          title: Principy informatiky (2017-2018)
+          version_title: 2017-2018
+        csp-2018:
+          assignment_family_title: Principy informatiky
+          description_short: Naučte se základní principy informatiky.
+          title: Principy informatiky (2018-2019)
+          version_title: 2018-2019
+        csp-2019:
+          description_short: Naučte se základní principy informatiky.
+          title: Principy informatiky (2019-2020)
+          version_title: 2019-2020
+        csp-2020:
+          description_short: Naučte se základní principy informatiky.
+        csp-2021:
+          description_short: Naučte se základní principy informatiky.
+        csp-2022:
+          description_short: Naučte se základní principy informatiky.
+        csp-2023:
+          description_short: Naučte se základní principy informatiky.
+        csp-2024:
+          description_short: Naučte se základní principy informatiky.
+        csp-2025:
+          description_short: Naučte se základní principy informatiky.
+          title: Principy informatiky
+        csp-ap:
+          description_short: Lekce vedou studenty k přípravě a dokončení zkoušky AP
+            a výkonnostních úkolů.
+          description_student: Lekce vedou studenty k přípravě a dokončení zkoušky
+            AP a výkonnostních úkolů.
+          description_teacher: Lekce vedou studenty k přípravě a dokončení zkoušky
+            AP a výkonnostních úkolů.
+          title: CSP AP zkouška a výkonnostní úkoly
+        csp-bingo-2023:
+          title: CSP Slovník BINGO
+        csp-exam:
+          description_short: CS Principy AP zkouška Prep
+          description_student: 'Tato stránka obsahuje kopie všech otázek s výběrem
+            odpovědí, které se objevily v jednotkách 1-5 v kurzu. Studenti možná budou
+            chtít procvičit zkoušku s výběrem odpovědí opětovným provedením těchto
+            malých testů.  '
+          description_teacher: 'Tato stránka obsahuje kopie všech otázek s výběrem
+            odpovědí, které se objevily v jednotkách 1-5 v kurzu. Studenti možná budou
+            chtít procvičit zkoušku s výběrem odpovědí opětovným provedením těchto
+            malých testů.  '
+          title: CS Principy AP zkouška Prep
+        csp-mid-survey:
+          description_short: Studentský průzkum CSP v polovině roku
+          description_student: Vítejte v Code.org CS Principles Mid-Year Survey. Tento
+            průzkum trvá asi 15 minut k dokončení. Vaše odpovědi jsou soukromé a anonymní
+            - váš učitel může vidět anonymní souhrnné výsledky pro celou třídu. Výsledky
+            jsou životně důležité pro vašeho učitele a pro Code.org k udržení a zlepšení
+            kurzu. Děkujeme za váš čas a ohleduplnost.
+          description_teacher: Vítejte v Code.org CS Principles Mid-Year Survey. Tento
+            průzkum trvá asi 15 minut k dokončení. Vaše odpovědi jsou soukromé a anonymní
+            - váš učitel může vidět anonymní souhrnné výsledky pro celou třídu. Výsledky
+            jsou životně důležité pro vašeho učitele a pro Code.org k udržení a zlepšení
+            kurzu. Děkujeme za váš čas a ohleduplnost.
+          title: Studentský průzkum CSP v polovině roku
+        csp-online-test:
+          description_short: Toto je ukázkový kurz pro testování csp online pd
+          description_student: Toto je testovací prostor pro online pd. Zápis do tohoto
+            kurzu nic nedělá.
+          description_teacher: Toto je testovací prostor pro online pd. Zápis do tohoto
+            kurzu nic nedělá.
+          title: testovací prostor pro online podporu csp
+        csp-playground:
+          description_short: Na uvádění aktualizací lekcí nebo úrovní mezi verzemi
+            životopisu
+          title: CSP hřiště
+        csp-pre-survey:
+          title: Principy CS Předběžný průzkum
+        csp3-recovery:
+          title: 'CSP3 pod mořem studentské práce zotavení '
+        csp3-research-mxghyt:
+          description_short: Naučte se základy programování v JavaScriptu pomocí návrhového
+            přístupu shora dolů pomocí klasického kreslení želvy.
+          description_student: Tato jednotka představuje základní koncepty počítačového
+            programování, které odemkne schopnost zbohatnout, interaktivní aplikace.
+            Tento kurz používá JavaScript jako programovací jazyk, a App Lab jako
+            programovací prostředí pro vytváření aplikací, ale koncepty získané v
+            těchto lekcích pokrývají všechny programovací jazyky a nástroje.
+          description_teacher: Tato jednotka představuje základní koncepty počítačového
+            programování, které odemkne schopnost zbohatnout, interaktivní aplikace.
+            Tento kurz používá JavaScript jako programovací jazyk, a App Lab jako
+            programovací prostředí pro vytváření aplikací, ale koncepty získané v
+            těchto lekcích pokrývají všechny programovací jazyky a nástroje.
+          title: CSP Unit 3 - Úvod do programování (dílčí cíle)
+        csp3-staging:
+          description_short: Dočasná pracovní půda pro říjn. změny na csp3
+          description_student: Jedná se o repliku živých úrovní v/s/csp3-2017 s přidanými
+            novými a upravenými fázemi. NEUPRAVUJTE ŽIVÉ ÚROVNĚ.
+          description_teacher: Jedná se o repliku živých úrovní v/s/csp3-2017 s přidanými
+            novými a upravenými fázemi. NEUPRAVUJTE ŽIVÉ ÚROVNĚ.
+          title: CSP 3 Navrhované změny Dočasná pracovní půda
+        csp3-virtual:
+          description_short: Naučte se základy programování v JavaScriptu pomocí návrhového
+            přístupu shora dolů pomocí klasického kreslení želvy.
+          description_student: Tato jednotka představuje základní koncepty počítačového
+            programování, které odemkne schopnost zbohatnout, interaktivní aplikace.
+            Tento kurz používá JavaScript jako programovací jazyk, a App Lab jako
+            programovací prostředí pro vytváření aplikací, ale koncepty získané v
+            těchto lekcích pokrývají všechny programovací jazyky a nástroje.
+          description_teacher: Tato jednotka představuje základní koncepty počítačového
+            programování, které odemkne schopnost zbohatnout, interaktivní aplikace.
+            Tento kurz používá JavaScript jako programovací jazyk, a App Lab jako
+            programovací prostředí pro vytváření aplikací, ale koncepty získané v
+            těchto lekcích pokrývají všechny programovací jazyky a nástroje.
+          title: Vlastní tempo Úvod do programování želv v App Lab
+        csp5-virtual:
+          description_short: Naučte se základní koncepty počítačového programování
+            v JavaScriptu zbohatnutím, interaktivní aplikace.
+          description_student: Tento samoobslužný modul představuje základní koncepty
+            počítačového programování, což odemkne schopnost zbohatnout, interaktivní
+            aplikace. Tato jednotka používá JavaScript jako programovací jazyk, a
+            App Lab jako programovací prostředí pro vytváření aplikací, ale koncepty
+            získané v těchto lekcích pokrývají všechny programovací jazyky a nástroje.
+          description_teacher: Tento samoobslužný modul představuje základní koncepty
+            počítačového programování, což odemkne schopnost zbohatnout, interaktivní
+            aplikace. Tato jednotka používá JavaScript jako programovací jazyk, a
+            App Lab jako programovací prostředí pro vytváření aplikací, ale koncepty
+            získané v těchto lekcích pokrývají všechny programovací jazyky a nástroje.
+          title: Programování řízené událostmi v App Lab
+        csp5-virtual-part2:
+          description_short: Naučte se základní koncepty počítačového programování
+            v JavaScriptu zbohatnutím, interaktivní aplikace.
+          description_student: Tato jednotka představuje základní koncepty počítačového
+            programování, které odemknou schopnost zbohatnout, interaktivní aplikace.
+            Tento uni používá JavaScript jako programovací jazyk, a App Lab jako programovací
+            prostředí pro vytváření aplikací, ale koncepty získané v těchto lekcích
+            pokrývají všechny programovací jazyky a nástroje.
+          description_teacher: Tato jednotka představuje základní koncepty počítačového
+            programování, které odemknou schopnost zbohatnout, interaktivní aplikace.
+            Tento uni používá JavaScript jako programovací jazyk, a App Lab jako programovací
+            prostředí pro vytváření aplikací, ale koncepty získané v těchto lekcích
+            pokrývají všechny programovací jazyky a nástroje.
+          title: Vlastní tempo Úvod do App Lab
+        csp6:
+          description_short: Lekce vedou studenty k přípravě a dokončení úkolů výkonu
+            AP.
+          description_student: Tato jednotka pokrývá přípravu a dokončení úkolů Vytvoření
+            a prozkoumání výkonu.
+          description_teacher: Tato jednotka pokrývá přípravu a dokončení úkolů Vytvoření
+            a prozkoumání výkonu.
+          title: Jednotka CSP 6 — Úkoly výkonu AP
+        cspassessment:
+          description_short: Toto hodnocení bylo zastaralé a jeho odstranění je naplánováno
+            na léto 2017.
+          description_student: 'Toto hodnocení bylo zastaralé a jeho odstranění je
+            naplánováno na léto 2017. Studenti mohou absolvovat test a vidět své vlastní
+            výsledky, ale učitel nebude schopen vidět výsledky pro studenty v sekci.
+            Použijte prosím oficiální praktickou zkoušku CSP od College Board. [Toto
+            hodnocení s výběrem možností 55 otázek zahrnuje otázky napříč 7 velkými
+            myšlenkami informatiky: Kreativita, Abstrakce, Data, Algoritmy, Programování,
+            Internet a Globální dopad.]'
+          description_teacher: 'Toto hodnocení bylo zastaralé a jeho odstranění je
+            naplánováno na léto 2017. Studenti mohou absolvovat test a vidět své vlastní
+            výsledky, ale učitel nebude schopen vidět výsledky pro studenty v sekci.
+            Použijte prosím oficiální praktickou zkoušku CSP od College Board. [Toto
+            hodnocení s výběrem možností 55 otázek zahrnuje otázky napříč 7 velkými
+            myšlenkami informatiky: Kreativita, Abstrakce, Data, Algoritmy, Programování,
+            Internet a Globální dopad.]'
+          title: "[Deprecated] CS Principy vyvrcholení hodnocení"
+        cspexam1-mwu7ildym9:
+          description_short: Toto hodnocení s výběrem odpovědí zahrnuje otázky napříč
+            7 velké myšlenky počítačové vědy. Je součástí 1 ze dvou částí 50 otázka
+            zkouška.
+          description_student: 'Tento 25 otázka s výběrem odpovědí zahrnuje otázky
+            napříč 7 velké myšlenky informatiky: Tvořivost, Abstrakce, Data, Algoritmy,
+            Programování, Internet, a globální dopad.'
+          description_teacher: 'Tento 25 otázka s výběrem odpovědí zahrnuje otázky
+            napříč 7 velké myšlenky informatiky: Tvořivost, Abstrakce, Data, Algoritmy,
+            Programování, Internet, a globální dopad.'
+          title: Principy CS vrcholící hodnocení - část 1
+        cspexam2-akwgah1ac5:
+          description_short: Toto hodnocení s výběrem odpovědí zahrnuje otázky napříč
+            7 velké myšlenky počítačové vědy. Je to část 2 ze dvou částí 50 otázka
+            zkouška.
+          description_student: 'Tento 25 otázka s výběrem odpovědí zahrnuje otázky
+            napříč 7 velké myšlenky informatiky: Tvořivost, Abstrakce, Data, Algoritmy,
+            Programování, Internet, a globální dopad. Je to část 2 dvoudílné 50 otázka
+            zkouška'
+          description_teacher: 'Tento 25 otázka s výběrem odpovědí zahrnuje otázky
+            napříč 7 velké myšlenky informatiky: Tvořivost, Abstrakce, Data, Algoritmy,
+            Programování, Internet, a globální dopad. Je to část 2 dvoudílné 50 otázka
+            zkouška'
+          title: Principy CS vrcholící hodnocení - část 2
+        csplessonsamples:
+          description_short: Ukázky lekcí pro CSP
+          description_student: Ukázky lekcí pro CSP
+          description_teacher: Ukázky lekcí pro CSP
+          title: Vzorky lekce CSP
+        cspoptional:
+          description_short: Volitelné
+          description_student: Volitelné lekce a obsah napříč všemi jednotkami CS
+            Principles jsou uvedeny zde
+          description_teacher: Volitelné lekce a obsah napříč všemi jednotkami CS
+            Principles jsou uvedeny zde
+          title: Principy CS Volitelné lekce
+        cspunit1:
+          description_short: Tato jednotka je pilotní verze a již není podporována
+            ani aktualizována. Nové jednotky najdete na code.org/educate/csp.
+          description_student: Tato jednotka zkoumá technické výzvy a otázky, které
+            vyplývají z potřeby reprezentovat digitální informace v počítačích a přenášet
+            je mezi lidmi a výpočetními zařízeními. Tato jednotka je pilotní verze
+            a již není podporována ani aktualizována. Nové jednotky najdete na code.org/educate/csp.
+          description_teacher: Tato jednotka zkoumá technické výzvy a otázky, které
+            vyplývají z potřeby reprezentovat digitální informace v počítačích a přenášet
+            je mezi lidmi a výpočetními zařízeními. Tato jednotka je pilotní verze
+            a již není podporována ani aktualizována. Nové jednotky najdete na code.org/educate/csp.
+          title: "(starý) CS Principles Unit 1 - Digitální informace"
+        cspunit1-support:
+          description_student: Toto je test Professional Learning Course
+          description_teacher: Toto je test Professional Learning Course
+          title: Online podpora pro CSP Unit 1
+        cspunit1-support-test:
+          description_student: Online podpora pro CSP Unit 1
+          description_teacher: Online podpora pro CSP Unit 1
+          title: Podpora učitelů CSP Unit 1
+        cspunit2:
+          description_short: Tato jednotka je pilotní verze a již není podporována
+            ani aktualizována. Nové jednotky najdete na code.org/educate/csp.
+          description_student: V této jednotce, studenti rozšiřují své porozumění
+            internetu a jeho fungování tím, že staví z konceptů naučených při odesílání
+            bitů v jednotce 1. Tato jednotka je pilotní verze a již není podporována
+            ani aktualizována. Nové jednotky najdete na code.org/educate/csp.
+          description_teacher: V této jednotce, studenti rozšiřují své porozumění
+            internetu a jeho fungování tím, že staví z konceptů naučených při odesílání
+            bitů v jednotce 1. Tato jednotka je pilotní verze a již není podporována
+            ani aktualizována. Nové jednotky najdete na code.org/educate/csp.
+          title: "(starý) CS Principles Unit 2 - Internet"
+        cspunit3:
+          description_short: Tato jednotka je pilotní verze a již není podporována
+            ani aktualizována. Nové jednotky najdete na code.org/educate/csp.
+          description_student: Tato jednotka představuje základní koncepty počítačového
+            programování, které odemkne schopnost zbohatnout, interaktivní aplikace.
+            Tento kurz používá JavaScript jako programovací jazyk, a App Lab jako
+            programovací prostředí pro vytváření aplikací, ale koncepty získané v
+            těchto lekcích pokrývají všechny programovací jazyky a nástroje.
+          description_teacher: Tato jednotka představuje základní koncepty počítačového
+            programování, které odemkne schopnost zbohatnout, interaktivní aplikace.
+            Tento kurz používá JavaScript jako programovací jazyk, a App Lab jako
+            programovací prostředí pro vytváření aplikací, ale koncepty získané v
+            těchto lekcích pokrývají všechny programovací jazyky a nástroje.
+          title: "(starý) CS Principy Unit 3 - Programování"
+        cspunit3temp:
+          description_short: Tato jednotka je pilotní verze a již není podporována
+            ani aktualizována. Nové jednotky najdete na code.org/educate/csp.
+          description_student: Tato jednotka představuje základní koncepty počítačového
+            programování, které odemkne schopnost zbohatnout, interaktivní aplikace.
+            Tento kurz používá JavaScript jako programovací jazyk, a App Lab jako
+            programovací prostředí pro vytváření aplikací, ale koncepty získané v
+            těchto lekcích pokrývají všechny programovací jazyky a nástroje.
+          description_teacher: Tato jednotka představuje základní koncepty počítačového
+            programování, které odemkne schopnost zbohatnout, interaktivní aplikace.
+            Tento kurz používá JavaScript jako programovací jazyk, a App Lab jako
+            programovací prostředí pro vytváření aplikací, ale koncepty získané v
+            těchto lekcích pokrývají všechny programovací jazyky a nástroje.
+          title: "(starý) CS Principy Unit 3 - Programování"
+        cspunit4:
+          description_short: Tato jednotka je pilotní verze a již není podporována
+            ani aktualizována. Nové jednotky najdete na code.org/educate/csp.
+          description_student: Schopnost digitálně manipulovat s daty, vizualizovat
+            to, a identifikovat vzorce, trendy a možné významy jsou důležité praktické
+            dovednosti, které počítačoví vědci dělají každý den. Svět bohatý na data,
+            ve kterém žijeme, také přináší mnoho složitých otázek týkajících se veřejné
+            politiky, zákon, etika a společenský dopad. Pochopení toho, odkud data
+            pocházejí, intuice o tom, co by se z nich dalo naučit nebo extrahovat,
+            a schopnost používat výpočetní nástroje k manipulaci s daty a komunikaci
+            o nich jsou primární dovednosti řešené v jednotce.
+          description_teacher: Schopnost digitálně manipulovat s daty, vizualizovat
+            to, a identifikovat vzorce, trendy a možné významy jsou důležité praktické
+            dovednosti, které počítačoví vědci dělají každý den. Svět bohatý na data,
+            ve kterém žijeme, také přináší mnoho složitých otázek týkajících se veřejné
+            politiky, zákon, etika a společenský dopad. Pochopení toho, odkud data
+            pocházejí, intuice o tom, co by se z nich dalo naučit nebo extrahovat,
+            a schopnost používat výpočetní nástroje k manipulaci s daty a komunikaci
+            o nich jsou primární dovednosti řešené v jednotce.
+          title: "(starý) CS Principles Unit 4 - Data"
+        cspunit4draft:
+          description_short: Data
+          description_student: |-
+            Shromažďovat, analyzovat, a extrahovat znalosti z dat pomocí programování a
+            vytváření aplikací. Zpracujte data importovaná z jiných zdrojů a také vytáhněte
+            data z živých datových rozhraní API.
+          description_teacher: |-
+            Shromažďovat, analyzovat, a extrahovat znalosti z dat pomocí programování a
+            vytváření aplikací. Zpracujte data importovaná z jiných zdrojů a také vytáhněte
+            data z živých datových rozhraní API.
+          title: CS Principles Unit 4 - Data
+        cspunit5:
+          description_short: Tato jednotka je pilotní verze a již není podporována
+            ani aktualizována. Nové jednotky najdete na code.org/educate/csp.
+          description_student: Tato jednotka pokrývá přípravu a dokončení úkolů Prozkoumat
+            a vytvářet výkonnostní úkoly.
+          description_teacher: Tato jednotka pokrývá přípravu a dokončení úkolů Prozkoumat
+            a vytvářet výkonnostní úkoly.
+          title: "(starý) CS Principy Unit 5 - Úkoly výkonu"
+        cspunit6:
+          description_short: Naučte se shromažďovat a používat data v aplikacích App
+            Lab.
+          description_student: App Lab má řadu nástrojů, které vám umožňují shromažďovat
+            a používat data ve vašich aplikacích. Následující materiál poskytuje přehled
+            o tom, jak tyto nástroje fungují, vzorkování příkladů projektů, které
+            lze pomocí těchto nástrojů vytvořit, a prostor, ve kterém lze sestavit
+            a odeslat finální projekt.
+          description_teacher: App Lab má řadu nástrojů, které vám umožňují shromažďovat
+            a používat data ve vašich aplikacích. Následující materiál poskytuje přehled
+            o tom, jak tyto nástroje fungují, vzorkování příkladů projektů, které
+            lze pomocí těchto nástrojů vytvořit, a prostor, ve kterém lze sestavit
+            a odeslat finální projekt.
+          title: CSP Post-AP Material - Databáze a využití dat ve vašich aplikacích
+        cspunit6draft:
+          description_short: Datové aplikace
+          description_student: App Lab má řadu nástrojů, které vám umožňují shromažďovat
+            a používat data ve vašich aplikacích. Následující materiál poskytuje přehled
+            o tom, jak tyto nástroje fungují, a uzavírá se vzorkem příkladů projektů,
+            které lze pomocí těchto nástrojů vytvořit.
+          description_teacher: App Lab má řadu nástrojů, které vám umožňují shromažďovat
+            a používat data ve vašich aplikacích. Následující materiál poskytuje přehled
+            o tom, jak tyto nástroje fungují, a uzavírá se vzorkem příkladů projektů,
+            které lze pomocí těchto nástrojů vytvořit.
+          title: CSP Post-AP Material - Databáze a využití dat ve vašich aplikacích
+        curriculum-sandbox-levels:
+          description_short: 'Úrovně, které jsou propojeny přímo v plánech lekcí,
+            ale nezobrazují se v jiných skriptech. '
+          title: Úrovně pískoviště osnov
+        cybersecurity-and-global-impacts-2025:
+          title: Kybernetická bezpečnost a globální dopady
+        dance:
+          description_short: S Katy Perry, Madonnou, J. Balvinem, Siou, Keithem Urbanem,
+            Ciarou a 25 dalšími!
+          description_student: Vytvoř si svůj vlastní taneční večírek a sdílej ho
+            s kamarády!
+          description_teacher: Vytvoř si svůj vlastní taneční večírek a sdílej ho
+            s kamarády!
+          title: Taneční večírek (2018)
+        dance-2019:
+          description_short: Naprogramujte si taneční párty ke sdílení se svými přáteli.
+            K vidění a slyšení bude Beyoncé, Harry Styles, Lizzo, Lil Nas X, Selena
+            Gomez, hudba z Disneyho „Encanto,“ a další!
+          description_student: Vytvoř si svůj vlastní taneční večírek a sdílej ho
+            s kamarády!
+          description_teacher: Vytvoř si svůj vlastní taneční večírek a sdílej ho
+            s kamarády!
+          title: Taneční večírek
+        dance-draft:
+          title: NEPOUŽÍVEJTE
+        dance-extras:
+          description_short: Překročte Hodinu Kódu s touto navazující aktivitou do
+            výukového programu Code.org Dance Party.
+          description_student: Pokračuj i po první hodině kódu rozšířením nápadů ve
+            svém projektu.
+          description_teacher: Pokračuj i po první hodině kódu rozšířením nápadů ve
+            svém projektu.
+          title: Tančete dále (2018)
+        dance-extras-2019:
+          description_short: Překročte Hodinu Kódu s touto navazující aktivitou do
+            výukového programu Code.org Dance Party.
+          description_student: Pokračuj i po první hodině kódu rozšířením nápadů ve
+            svém projektu.
+          description_teacher: Pokračuj i po první hodině kódu rozšířením nápadů ve
+            svém projektu.
+          title: Nepřestávej tančit
+        dance-extras-gallery:
+          description_short: Překročte Hodinu Kódu s touto navazující aktivitou do
+            výukového programu Code.org Dance Party.
+          description_student: Pokračuj i po první hodině kódu rozšířením nápadů ve
+            svém projektu.
+          description_teacher: Pokračuj i po první hodině kódu rozšířením nápadů ve
+            svém projektu.
+          title: Nepřestávej tančit
+        dance-low:
+          description_short: Nakóduj vlastní taneční party, kterou můžeš sdílet s
+            přáteli! (Tato verze je pro pomalá připojení)
+          title: Taneční večírek (špatné připojení)
+        dance-unplugged:
+          description_short: 'Studenti všech věkových skupin získají úvodní zkušenost
+            s kódováním a informatikou v trezoru, podpůrné prostředí a naučit se přemýšlet
+            o ovládání akcí pomocí událostí. '
+          description_student: Naučte se přemýšlet o ovládání akcí pomocí událostí.
+            Události jsou široce používány v programování a měly by být snadno rozpoznatelné
+            po této lekci.
+          description_teacher: Studenti se naučí, že události jsou užitečným způsobem,
+            jak ovládat, kdy k akci dojde, a lze je dokonce použít k synchronizaci
+            více věcí. Při programování můžete pomocí událostí reagovat na uživatele,
+            který jej ovládá (například stisknutím tlačítek nebo kliknutí myší). Události
+            mohou učinit váš program zajímavějším a interaktivnějším.
+          title: Taneční večírek bez připojení
+        data-society-2023:
+          description_short: Zjistěte, jak lidé používají počítače k řešení problémů
+            s daty.
+          description_student: Tato jednotka je o důležitosti dat při řešení problémů
+            a zdůrazňuje, jak mohou počítače v tomto procesu pomoci. První kapitola
+            zkoumá různé systémy používané k reprezentaci informací v počítači a výzvy
+            a kompromisy, které představuje jejich používání. Ve druhé kapitole se
+            dozvíte, jak se sbírky dat používají k řešení problémů a jak počítače
+            pomáhají automatizovat kroky tohoto procesu. Kapitola je zakončena zvážením
+            toho, jak lze proces řešení datových problémů aplikovat na oblast, kterou
+            si vyberete.
+          title: Data a společnost („23-'24)
+        data-society-2024:
+          description_short: Zjistěte, jak lidé používají počítače k řešení problémů
+            s daty.
+          description_student: Tato jednotka je o důležitosti dat při řešení problémů
+            a zdůrazňuje, jak mohou počítače v tomto procesu pomoci. První kapitola
+            zkoumá různé systémy používané k reprezentaci informací v počítači a výzvy
+            a kompromisy, které představuje jejich používání. Ve druhé kapitole se
+            dozvíte, jak se sbírky dat používají k řešení problémů a jak počítače
+            pomáhají automatizovat kroky tohoto procesu. Kapitola je zakončena zvážením
+            toho, jak lze proces řešení datových problémů aplikovat na oblast, kterou
+            si vyberete.
+        data-society-2025:
+          description_short: Zjistěte, jak lidé používají počítače k řešení problémů
+            s daty.
+          description_student: Tato jednotka je o důležitosti dat při řešení problémů
+            a zdůrazňuje, jak mohou počítače v tomto procesu pomoci. První kapitola
+            zkoumá různé systémy používané k reprezentaci informací v počítači a výzvy
+            a kompromisy, které představuje jejich používání. Ve druhé kapitole se
+            dozvíte, jak se sbírky dat používají k řešení problémů a jak počítače
+            pomáhají automatizovat kroky tohoto procesu. Kapitola je zakončena zvážením
+            toho, jak lze proces řešení datových problémů aplikovat na oblast, kterou
+            si vyberete.
+        deepdive-debugging:
+          title: Lekce ladění pro pedagogy
+        denny-science:
+          title: Detektor zemětřesení
+        denny-science-8:
+          title: Detektor kolizí
+        design-process-2023:
+          description_student: Tato jednotka představuje širší sociální dopady výpočetní
+            techniky. Prostřednictvím řady návrhových výzev, naučíte se, jak lépe
+            porozumět potřebám ostatních a zároveň vyvíjet řešení problému. Druhá
+            polovina jednotky se skládá z iterativního týmového projektu, během kterého
+            mají týmy příležitost identifikovat potřebu, na které jim záleží, prototypová
+            řešení jak na papíře, tak v App Lab, a testovací řešení se skutečnými
+            uživateli, abyste získali zpětnou vazbu a podpořili další iteraci.
+          title: Proces návrhu („23-'24)
+        design-process-2024:
+          description_student: Tato jednotka představuje širší sociální dopady výpočetní
+            techniky. Prostřednictvím řady návrhových výzev, naučíte se, jak lépe
+            porozumět potřebám ostatních a zároveň vyvíjet řešení problému. Druhá
+            polovina jednotky se skládá z iterativního týmového projektu, během kterého
+            mají týmy příležitost identifikovat potřebu, na které jim záleží, prototypová
+            řešení jak na papíře, tak v App Lab, a testovací řešení se skutečnými
+            uživateli, abyste získali zpětnou vazbu a podpořili další iteraci.
+        design-process-2025:
+          description_teacher: Tato jednotka představuje širší sociální dopady výpočetní
+            techniky. Prostřednictvím řady návrhových výzev, naučíte se, jak lépe
+            porozumět potřebám ostatních a zároveň vyvíjet řešení problému. Druhá
+            polovina jednotky se skládá z iterativního týmového projektu, během kterého
+            mají týmy příležitost identifikovat potřebu, na které jim záleží, prototypová
+            řešení jak na papíře, tak v App Lab, a testovací řešení se skutečnými
+            uživateli, abyste získali zpětnou vazbu a podpořili další iteraci.
+        devices-2022:
+          description_student: Tato jednotka zkoumá roli hardwarových platforem ve
+            výpočetní technice a to, jak různé senzory mohou poskytovat efektivnější
+            vstup a výstup než tradiční klávesnice, myš, a monitor. Pomocí App Lab
+            a Adafruit's Circuit Playground, budete vyvíjet programy, které využívají
+            stejné hardwarové vstupy a výstupy, jaké vidíte v inteligentních zařízeních,
+            při pohledu na to, jak jednoduchý hrubý prototyp může vést k hotovému
+            produktu. Jednotka končí konstrukční výzvou použít Circuit Playground
+            jako základ pro inovaci vašeho vlastního designu.
+          title: Vytváření aplikací se zařízeními (Circuit Playground)
+        devices-2023:
+          description_student: Tato jednotka zkoumá roli hardwarových platforem ve
+            výpočetní technice a to, jak různé senzory mohou poskytovat efektivnější
+            vstup a výstup než tradiční klávesnice, myš, a monitor. Pomocí App Lab
+            a Adafruit's Circuit Playground, budete vyvíjet programy, které využívají
+            stejné hardwarové vstupy a výstupy, jaké vidíte v inteligentních zařízeních,
+            při pohledu na to, jak jednoduchý hrubý prototyp může vést k hotovému
+            produktu. Jednotka končí konstrukční výzvou použít Circuit Playground
+            jako základ pro inovaci vašeho vlastního designu.
+          title: Vytváření aplikací se zařízeními - Circuit Playground ('23-'24)
+        devices-2024:
+          description_student: Tato jednotka zkoumá roli hardwarových platforem ve
+            výpočetní technice a to, jak různé senzory mohou poskytovat efektivnější
+            vstup a výstup než tradiční klávesnice, myš, a monitor. Pomocí App Lab
+            a Adafruit's Circuit Playground, budete vyvíjet programy, které využívají
+            stejné hardwarové vstupy a výstupy, jaké vidíte v inteligentních zařízeních,
+            při pohledu na to, jak jednoduchý hrubý prototyp může vést k hotovému
+            produktu. Jednotka končí konstrukční výzvou použít Circuit Playground
+            jako základ pro inovaci vašeho vlastního designu.
+        devices-2025:
+          description_student: Tato jednotka zkoumá roli hardwarových platforem ve
+            výpočetní technice a to, jak různé senzory mohou poskytovat efektivnější
+            vstup a výstup než tradiční klávesnice, myš, a monitor. Pomocí App Lab
+            a Adafruit's Circuit Playground, budete vyvíjet programy, které využívají
+            stejné hardwarové vstupy a výstupy, jaké vidíte v inteligentních zařízeních,
+            při pohledu na to, jak jednoduchý hrubý prototyp může vést k hotovému
+            produktu. Jednotka končí konstrukční výzvou použít Circuit Playground
+            jako základ pro inovaci vašeho vlastního designu.
+        dlp-core-2023:
+          description_teacher: "# Vítejte v kurzu 2023 Ceeper Learning: Core Foundations"
+          title: 2023 Základní základy hlubšího učení
+        dlp-csd-mod4-2022:
+          title: 2022 CS Discoveries Deeper Learning Module 4 pro Workshop 4
+        dlp-csp-mod4-2022:
+          title: 2022 CS Principy Deeper Learning Module 4 pro Workshop 4
+        drafting:
+          title: Aktualizace konceptů CSP 2023-24
+        duino:
+          description_student: Testování některých nástrojů pro výuku s Arduinos
+          description_teacher: Testování některých nástrojů pro výuku s Arduinos
+          title: Experimentování s Arduino věci
+        e-f-ramp:
+          title: Kurz E & F rampa
+        edit-code:
+          description_short: Upravit kód
+          description_student: Upravit kód
+          description_teacher: Upravit kód
+          title: Upravit kód
+        events:
+          description_short: Události
+          description_student: Události
+          description_teacher: Události
+          title: Události
+        explore-data-1-2021:
+          title: Vizualizace dat
+        express-2017:
+          description_short: 'Úvod do počítačové vědy: kombinuje to nejlepší z našich
+            osnov pro starší ročníky základní školy.'
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          title: Rychlý kurz
+        express-2018:
+          description_short: 'Úvod do počítačové vědy: kombinuje to nejlepší z našich
+            osnov pro starší ročníky základní školy.'
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          title: Rychlý kurz
+        express-2019:
+          description_short: 'Úvod do počítačové vědy: kombinuje to nejlepší z našich
+            osnov pro starší ročníky základní školy.'
+          description_student: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          description_teacher: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          title: Rychlý kurz (2019)
+        express-2020:
+          description_short: 'Úvod do počítačové vědy: kombinuje to nejlepší z našich
+            osnov pro starší ročníky základní školy.'
+          description_student: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          description_teacher: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          title: Rychlý kurz (2020)
+        express-2021:
+          description_short: 'Úvod do počítačové vědy: kombinuje to nejlepší z našich
+            osnov pro starší ročníky základní školy.'
+          description_student: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          description_teacher: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          title: Rychlý kurz (2021)
+        express-2022:
+          description_short: 'Úvod do počítačové vědy: kombinuje to nejlepší z našich
+            osnov pro starší ročníky základní školy.'
+          description_student: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          description_teacher: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          title: Rychlý kurz (2021)
+        express-2023:
+          description_short: 'Úvod do počítačové vědy: kombinuje to nejlepší z našich
+            osnov pro starší ročníky základní školy.'
+          description_student: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          description_teacher: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          title: Rychlý kurz (2021)
+        express-2024:
+          description_short: 'Úvod do počítačové vědy: kombinuje to nejlepší z našich
+            osnov pro starší ročníky základní školy.'
+          description_student: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          description_teacher: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+        express-2025:
+          title: Expresní
+        fancygeometry-pilot:
+          description_short: " V tomto modulu, studenti prozkoumají různé geometrické
+            tvary zkoumáním vztahů mezi úhly, strany, a délky. Budou také porovnávat
+            různé nabídky použití různých nástrojů k dokončení uměleckého úkolu."
+          description_teacher: "**Přehled**\nNástroj Umělec je obzvláště explorativní
+            a kreativní platforma pro vytváření a rozkládání složitých geometrických
+            vzorů. Matematické standardy čtvrtého ročníku se zaměřují na rozvoj znalostí
+            studentů v geometrii, povzbuzování studentů k objevování vztahů mezi úhly,
+            strany, a délky různých tvarů. S umělcem, učitelé mohou pomoci oživit
+            tyto geometrické vztahy. "
+          title: Efektní geometrie
+        fit2019-apprentice-course:
+          description_short: 'Materiály pro reflexi učňů pro zprostředkovatele školení
+            2019 '
+          description_student: Toto je soubor učňovských úvah pro facilitátory Code.org
+            v tréninku během jejich pětidenního letního workshopu. Tady, najdete reflexní
+            výzvy pro každý den vašeho osobního 5denního letního workshopu. Tyto otázky
+            budou základem práce, kterou děláme na Workshopu Facilitator Training
+            Workshop
+          description_teacher: Toto je soubor učňovských úvah pro facilitátory Code.org
+            v tréninku během jejich pětidenního letního workshopu. Tady, najdete reflexní
+            výzvy pro každý den vašeho osobního 5denního letního workshopu. Tyto otázky
+            budou základem práce, kterou děláme na Workshopu Facilitator Training
+            Workshop
+          title: Učeňské úvahy pro letní workshop 2019
+        flappy:
+          description_short: Napiš si vlastní tenkou hru za méně než 10 minut!
+          description_student: Chcete napsat vlastní hru za méně než 10 minut? Vyzkoušejte
+            náš návod na hru Flappy Bird!
+          description_teacher: Chcete napsat vlastní hru za méně než 10 minut? Vyzkoušejte
+            náš návod na hru Flappy Bird!
+          title: Flappy
+        flappy-impact-study:
+          description_short: 'Napište si vlastní hru Flappy za méně než 10 minut! '
+          description_student: Chcete napsat svou vlastní hru za méně než 10 minut?
+            Vyzkoušejte náš výukový program Flappy Code! Tato verze obsahuje průzkumy
+            před a po příspěvcích, které nám pomáhají pokračovat ve zlepšování Hodiny
+            kódu. Požádejte svou třídu, aby přeskočila k průzkumu po 10 minut před
+            koncem třídy.
+          description_teacher: Chcete napsat svou vlastní hru za méně než 10 minut?
+            Vyzkoušejte náš výukový program Flappy Code! Tato verze obsahuje průzkumy
+            před a po příspěvcích, které nám pomáhají pokračovat ve zlepšování Hodiny
+            kódu. Požádejte svou třídu, aby přeskočila k průzkumu po 10 minut před
+            koncem třídy.
+          title: Flappy kód s průzkumem
+        fmscsd3preview:
+          title: CSD - Kreslení v herní laboratoři
+        frequency-analysis:
+          description_short: Pomocí widgetu Frequency Analysis Widget můžete analyzovat
+            frekvence písmen v textu ve srovnání s očekávanými frekvencemi. Crack
+            Shift a Substitution šifry.
+          description_student: Pomocí widgetu Frequency Analysis Widget můžete analyzovat
+            frekvence písmen ve vstupním textu ve srovnání s očekávanými frekvencemi
+            pro standardní angličtinu. Toto srovnání použijte k prozkoumání praskajících
+            šifry Shift a Substitution.
+          description_teacher: Pomocí widgetu Frequency Analysis Widget můžete analyzovat
+            frekvence písmen ve vstupním textu ve srovnání s očekávanými frekvencemi
+            pro standardní angličtinu. Toto srovnání použijte k prozkoumání praskajících
+            šifry Shift a Substitution.
+          title: Widget pro frekvenční analýzu
+        frozen:
+          description_short: Připojme se pomocí kódu k Anně a Else, které zkoumají
+            kouzlo a krásu ledu.
+          description_student: Pojďme spojit Anna a Elsu, jak ony prozkoumávají pomocí
+            kódu kouzlo a krásu ledu. Sněhové vločky a vzory se vytváří při bruslení
+            a udělají zimní říši divů, kterou pak můžete sdílet se svými přáteli!
+          description_teacher: Pojďme spojit Anna a Elsu, jak ony prozkoumávají pomocí
+            kódu kouzlo a krásu ledu. Sněhové vločky a vzory se vytváří při bruslení
+            a udělají zimní říši divů, kterou pak můžete sdílet se svými přáteli!
+          title: Kóduj s Annou a Elsou
+        frozen-2018:
+          title: Nový skript Frozen
+        frozen-2018-test:
+          title: Nový skript Frozen
+        frozen-2018-test-b:
+          title: Nový skript Frozen
+        gamelab:
+          description_student: Výukové programy zaměřené na učitele pro vývoj v Game
+            Lab. Tyto výukové programy přesahují koncepty obsažené v CSD.
+          description_teacher: Výukové programy zaměřené na učitele pro vývoj v Game
+            Lab. Tyto výukové programy přesahují koncepty obsažené v CSD.
+          title: Game Lab
+        gamelab-hackathon:
+          description_short: Gamelab Hackathon
+          description_student: Místo, kde můžete vyzkoušet věci v Game Lab
+          description_teacher: Místo, kde můžete vyzkoušet věci v Game Lab
+          title: Gamelab Hackathon
+        glj-behavior-test:
+          title: Game Laboratoř Jr. Test - chování
+        grade5:
+          description_short: Plánovací skript pro CSF 2.0
+          description_student: Plánovací skript pro CSF 2.0
+          description_teacher: Plánovací skript pro CSF 2.0
+          title: Známky 5
+        gumball:
+          description_short: Vytvoř si příběh nebo hru s Gumball Play Labem!
+          description_student: Vytvoř si příběh nebo hru s Gumball Play Labem!
+          description_teacher: Vytvoř si příběh nebo hru s Gumball Play Labem!
+          title: Gumball Play Lab
+        haikubot-pilot:
+          description_short: 'V tomto modulu, studenti vytvoří generátor básní haiku
+            ve stylu Mad Libs pomocí toho, co vědí o prvcích poezie, dikce, a kódování
+            proměnnými. '
+          description_student: Použijte Sprite Lab k výrobě robota Haiku!
+          description_teacher: "\\*\\*Přehled: \\*\\* \nV tomto modulu, studenti vytvoří
+            Poem Bot, který recituje různé verze básně haiku, kterou píší. První,
+            studenti budou studovat strukturu a prvky básně haiku společným čtením
+            básní, rozložení haiku básně do jejích částí, a psaní haiku. Pak, studenti
+            se naučí, jak mohou počítače přijímat vstup uživatele a uložit jej do
+            své paměti a postaví básňového robota. Jakmile postaví svůj Poem Bot,
+            otestují své programy se svými spolužáky a dokončí projekt sdílením svých
+            uživatelsky generovaných básní v kruhu poezie."
+          title: Báseň Bot (Pilot)
+        hello-world-animals-2021:
+          title: 'Hello World: Zvířata'
+        hello-world-batman:
+          title: Ahoj, světe
+        hello-world-csc:
+          title: Ahoj, světe
+        hello-world-draft:
+          title: Ahoj, Svět!
+        hello-world-emoji-2021:
+          title: 'Hello World: Emoji'
+        hello-world-food-2021:
+          title: 'Hello World: Jídlo'
+        hello-world-retro-2021:
+          title: 'Hello World: Retro'
+        hello-world-soccer-2022:
+          title: 'Hello World: Fotbal'
+        hello-world-space-2022:
+          title: 'Hello World: Prostora'
+        hero:
+          description_short: Minecraft je zpět se zbrusu novou aktivitou pro Hodinu
+            kódu!
+          description_student: Minecraft je zpět v Hodině kódu se zcela novou aktivitou!
+            Procestuj Minecraft s kódem.
+          description_teacher: Minecraft je zpět v Hodině kódu se zcela novou aktivitou!
+            Procestuj Minecraft s kódem.
+          title: 'Minecraft: Cesta hrdiny'
+        hoc-encryption:
+          description_short: V této lekci jsou studenti seznámeni s potřebou šifrování
+            a jednoduchých technik pro lámání (nebo praskání) tajných zpráv.
+          description_student: V této lekci jsou studenti seznámeni s potřebou šifrování
+            a jednoduchých technik pro lámání (nebo praskání) tajných zpráv.
+          description_teacher: V této lekci jsou studenti seznámeni s potřebou šifrování
+            a jednoduchých technik pro lámání (nebo praskání) tajných zpráv.
+          title: 'Hodina kódu: Jednoduché šifrování'
+        hoc-impact-study:
+          description_short: Zkuste základy informatiky s mnoha zábavnými postavami!
+          description_student: Vyzkoušejte základy počítačové vědy s postavami z Angry
+            Birds and Plants vs Zombies! Tato verze obsahuje průzkumy před a po příspěvcích,
+            které nám pomáhají pokračovat ve zlepšování Hodiny kódu. Požádejte svou
+            třídu, aby přeskočila k průzkumu po 10 minut před koncem třídy.
+          description_teacher: Vyzkoušejte základy počítačové vědy s postavami z Angry
+            Birds and Plants vs Zombies! Tato verze obsahuje průzkumy před a po příspěvcích,
+            které nám pomáhají pokračovat ve zlepšování Hodiny kódu. Požádejte svou
+            třídu, aby přeskočila k průzkumu po 10 minut před koncem třídy.
+          title: Klasické bludiště s průzkumem
+        hour-of-code:
+          description_short: Zkuste základy informatiky s mnoha zábavnými postavami!
+          description_student: Zkus základy informatiky s postavičkami z Angry birds
+            a Plants vs. Zombies!
+          description_teacher: Zkus základy informatiky s postavičkami z Angry birds
+            a Plants vs. Zombies!
+          title: Hodina kódu 2013
+        hourofcode:
+          description_short: Zkuste základy informatiky s mnoha zábavnými postavami!
+          description_student: Vyzkoušejte základy informatiky s postavičkami z Angy
+            Birds, Plants vs. Zombies a Scratem z Doby ledové!
+          description_teacher: Vyzkoušejte základy informatiky s postavičkami z Angy
+            Birds, Plants vs. Zombies a Scratem z Doby ledové!
+          title: Klasické bludiště
+        how-ai-works-2023:
+          title: Jak funguje umělá inteligence
+        iceage:
+          description_short: Vytvoř příběh nebo udělej hru s ledovou Play Labem!
+          description_student: Vytvoř příběh nebo udělej hru s ledovou Play Labem!
+          description_teacher: Vytvoř příběh nebo udělej hru s ledovou Play Labem!
+          title: Doba ledová Play Lab
+        infinity:
+          description_short: Použij Play Lab k vytvoření příběhu nebo hry s Disney
+            Infinity postavami.
+          description_student: Použij Play Lab k vytvoření příběhu nebo hry s Disney
+            Infinity postavami.
+          description_teacher: Použij Play Lab k vytvoření příběhu nebo hry s Disney
+            Infinity postavami.
+          title: Disney Infinity Play Lab
+        interactive-games-animations-2023:
+          description_student: " V této jednotce, budete stavět na své zkušenosti
+            s kódováním při programování animací, interaktivní umění, a hry v Game
+            Lab. Jednotka začíná jednoduchými tvary a vytváří sofistikovanější hry
+            založené na sprite, pomocí stejných programovacích konceptů a procesu
+            návrhu, který počítačoví vědci používají denně. V závěrečném projektu
+            vytvoříte osobní interaktivní program."
+          title: Interaktivní animace a hry ('23-'24)
+        interactive-games-animations-2024:
+          description_student: " V této jednotce, budete stavět na své zkušenosti
+            s kódováním při programování animací, interaktivní umění, a hry v Game
+            Lab. Jednotka začíná jednoduchými tvary a vytváří sofistikovanější hry
+            založené na sprite, pomocí stejných programovacích konceptů a procesu
+            návrhu, který počítačoví vědci používají denně. V závěrečném projektu
+            vytvoříte osobní interaktivní program."
+        interactive-games-animations-2025:
+          description_student: " V této jednotce, budete stavět na své zkušenosti
+            s kódováním při programování animací, interaktivní umění, a hry v Game
+            Lab. Jednotka začíná jednoduchými tvary a vytváří sofistikovanější hry
+            založené na sprite, pomocí stejných programovacích konceptů a procesu
+            návrhu, který počítačoví vědci používají denně. V závěrečném projektu
+            vytvoříte osobní interaktivní program."
+        jess-test-script:
+          title: Jessův scénář
+        jigsaw:
+          description_short: Vyzkoušej náš kurz na skládačky
+          description_student: Vyzkoušej náš kurz na skládačky
+          description_teacher: Vyzkoušej náš kurz na skládačky
+          title: Skládačka
+        k1hoc2017:
+          title: K-1 Hodina kódu 2017
+        k5-onlinepd:
+          description_short: Naučte se, jak učit informatiku pomocí Code.org je Computer
+            Science Fundamentals s tímto zdarma, self-chodil on-line kurz.
+          description_student: Naučte se, jak učit informatiku pomocí Code.org je
+            Computer Science Fundamentals s tímto zdarma, self-chodil on-line kurz.
+          description_teacher: Naučte se, jak učit informatiku pomocí Code.org je
+            Computer Science Fundamentals s tímto zdarma, self-chodil on-line kurz.
+          title: Učitelství Základy informatiky (2017)
+        k5-onlinepd-2019:
+          description_short: Naučte se, jak učit informatiku pomocí Code.org je Computer
+            Science Fundamentals s tímto zdarma, self-chodil on-line kurz.
+          description_student: Naučte se, jak učit informatiku pomocí Code.org je
+            Computer Science Fundamentals s tímto zdarma, self-chodil on-line kurz!
+          description_teacher: Naučte se, jak učit informatiku pomocí Code.org je
+            Computer Science Fundamentals s tímto zdarma, self-chodil on-line kurz!
+          title: Výuka základů informatiky (2019)
+        k5-onlinepd-2020:
+          description_short: Naučte se, jak učit informatiku pomocí Code.org je Computer
+            Science Fundamentals s tímto zdarma, self-chodil on-line kurz.
+          description_student: Naučte se, jak učit informatiku pomocí Code.org je
+            Computer Science Fundamentals s tímto zdarma, self-chodil on-line kurz!
+          description_teacher: Naučte se, jak učit informatiku pomocí Code.org je
+            Computer Science Fundamentals s tímto zdarma, self-chodil on-line kurz!
+          title: Výuka základů informatiky (2020)
+        k5-onlinepd-2021:
+          description_short: 'Vítejte na Code.org je zdarma self-chodil on-line pedagog
+            kurz pro Začínáme s Computer Science Fundamentals! '
+          description_student: 'Vítejte na Code.org je zdarma online vzdělávací kurz
+            pro CS Fundamentals! '
+          description_teacher: 'Vítejte na Code.org je zdarma self-chodil on-line
+            pedagog kurz pro Začínáme s Computer Science Fundamentals! '
+          title: Výuka základů informatiky ('21-'22)
+        k5-onlinepd-2022:
+          description_short: 'Vítejte na Code.org je zdarma self-chodil on-line pedagog
+            kurz pro Začínáme s Computer Science Fundamentals! '
+          description_student: 'Vítejte na Code.org je zdarma online vzdělávací kurz
+            pro CS Fundamentals! '
+          description_teacher: 'Vítejte na Code.org je zdarma self-chodil on-line
+            pedagog kurz pro Začínáme s Computer Science Fundamentals! '
+          title: Výuka základů informatiky ('22-'23)
+        k5-onlinepd-2023:
+          description_short: 'Vítejte na Code.org je zdarma self-chodil on-line pedagog
+            kurz pro Začínáme s Computer Science Fundamentals! '
+          description_student: 'Vítejte na Code.org je zdarma online vzdělávací kurz
+            pro CS Fundamentals! '
+          description_teacher: 'Vítejte na Code.org je zdarma self-chodil on-line
+            pedagog kurz pro Začínáme s Computer Science Fundamentals! '
+        k5-onlinepd-2024:
+          description_short: 'Vítejte na Code.org je zdarma self-chodil on-line pedagog
+            kurz pro Začínáme s Computer Science Fundamentals! '
+          description_student: 'Vítejte na Code.org je zdarma online vzdělávací kurz
+            pro CS Fundamentals! '
+          description_teacher: 'Vítejte na Code.org je zdarma self-chodil on-line
+            pedagog kurz pro Začínáme s Computer Science Fundamentals! '
+          title: Výuka základů informatiky ('23-'24)
+        k5concepts:
+          title: Koncepty K5
+        katies-playground:
+          title: Katie je místo dělat věci
+        kodea-pd-2021:
+          description_short: Naučte se, jak učit informatiku pomocí Code.org je Computer
+            Science Fundamentals s tímto zdarma, self-chodil on-line kurz.
+          description_student: Naučte se, jak učit informatiku pomocí Code.org je
+            Computer Science Fundamentals s tímto zdarma, self-chodil on-line kurz.
+          description_teacher: Naučte se, jak učit informatiku pomocí Code.org je
+            Computer Science Fundamentals s tímto zdarma, self-chodil on-line kurz.
+          title: CSF Online PD - Kodea
+        mc:
+          description_short: Prozkoumej svět Minecraftu pomocí kódu
+          description_student: Vezmi pomocí kódu Steva nebo Alex za dobrodružstvím
+            po světě Minecraft.
+          description_teacher: Vezmi pomocí kódu Steva nebo Alex za dobrodružstvím
+            po světě Minecraft.
+          title: Minecraft Adventurer
+        microbit-2022:
+          title: Vytváření aplikací se zařízeními (micro:bit)
+        microbit-2023:
+          description_student: Tato jednotka zkoumá roli hardwarových platforem ve
+            výpočetní technice a to, jak různé senzory mohou poskytovat efektivnější
+            vstup a výstup než tradiční klávesnice, myš, a monitor. Pomocí aplikace
+            App Lab a BBC micro:bit, budete vyvíjet programy, které využívají stejné
+            hardwarové vstupy a výstupy, jaké vidíte v chytrých zařízeních, při pohledu
+            na to, jak jednoduchý hrubý prototyp může vést k hotovému produktu. Jednotka
+            končí konstrukční výzvou použít mikro:bit jako základ pro inovaci vašeho
+            vlastního designu.
+          title: Vytváření aplikací se zařízeními (micro:bit) ('23-'24)
+        microbit-2024:
+          description_student: Tato jednotka zkoumá roli hardwarových platforem ve
+            výpočetní technice a to, jak různé senzory mohou poskytovat efektivnější
+            vstup a výstup než tradiční klávesnice, myš, a monitor. Pomocí aplikace
+            App Lab a BBC micro:bit, budete vyvíjet programy, které využívají stejné
+            hardwarové vstupy a výstupy, jaké vidíte v chytrých zařízeních, při pohledu
+            na to, jak jednoduchý hrubý prototyp může vést k hotovému produktu. Jednotka
+            končí konstrukční výzvou použít mikro:bit jako základ pro inovaci vašeho
+            vlastního designu.
+        microbit-2025:
+          description_student: Tato jednotka zkoumá roli hardwarových platforem ve
+            výpočetní technice a to, jak různé senzory mohou poskytovat efektivnější
+            vstup a výstup než tradiční klávesnice, myš, a monitor. Pomocí aplikace
+            App Lab a BBC micro:bit, budete vyvíjet programy, které využívají stejné
+            hardwarové vstupy a výstupy, jaké vidíte v chytrých zařízeních, při pohledu
+            na to, jak jednoduchý hrubý prototyp může vést k hotovému produktu. Jednotka
+            končí konstrukční výzvou použít mikro:bit jako základ pro inovaci vašeho
+            vlastního designu.
+        mike-test:
+          title: Základy informatiky
+        minecraft:
+          description_short: Naprogramuj zvířata a další postavy, vytvoř si svojí
+            vlastní verzi Minecraftu.
+          description_student: Naprogramuj zvířata a další postavy, vytvoř si svojí
+            vlastní verzi Minecraftu.
+          description_teacher: Naprogramuj zvířata a další postavy, vytvoř si svojí
+            vlastní verzi Minecraftu.
+          title: Minecraft Designer
+        ml-playground:
+          description_short: Jednotka ML/AI
+          description_student: Brainstorm/ Hřiště pro vývoj jednotek ML/AI pro CSD.
+            Pro budoucí otázky týkající se toho, zeptejte se Dana Schneidera.
+          description_teacher: Brainstorm/ Hřiště pro vývoj jednotek ML/AI pro CSD.
+            Pro budoucí otázky týkající se toho, zeptejte se Dana Schneidera.
+          title: Jednotka ML/AI - CSD
+        music-intro-2024:
+          description_short: Úvod do Music Labu.
+        music-intro-elementary-2024:
+          description_short: Úvod do Music Labu pro základoškolský studenty.
+          description_teacher: Rozpracováno.
+          title: Music Lab - Základní
+        music-onboard:
+          title: Úvod do Music Labu
+        music-tutorial-2024:
+          description_short: V této poutavé lekci studenti používají Music Lab k rozvoji
+            dovedností kódování, skládání písní a propojení technologie s kreativitou.
+          description_student: V této poutavé lekci studenti používají Music Lab k
+            rozvoji dovedností kódování, skládání písní a propojení technologie s
+            kreativitou.
+          description_teacher: V této poutavé a interaktivní lekci se studenti ponoří
+            do světa hudební tvorby prostřednictvím kódování. Pomocí Music Lab, blokového
+            integrovaného vývojového prostředí (IDE), studenti objeví sílu programování
+            pro vytváření vlastních jedinečných zvuků, skládání písní a hraní živé
+            hudby. Na konci této lekce budou studenti nejen rozvíjet základní dovednosti
+            kódování, ale také ocenit interdisciplinární spojení mezi hudbou a technologií.
+            Všechny dovednosti, které se naučí v tomto tutoriálu, je připraví na úspěch,
+            když se dostanou do projektu [Music Lab projekt](https://studio.code.org/projects/music/new),
+            což je otevřený prostor pro studenty, aby vytvořili jakoukoli skladbu,
+            kterou chtějí!
+          title: Průvodce Music Labem
+        netsim:
+          description_short: Zjistěte, jak funguje internet.
+          description_student: Zjistěte, jak funguje internet.
+          description_teacher: Zjistěte, jak funguje internet.
+          title: Simulátor Internetu
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: Naučte se všechny koncepce v základech počítačových věd
+            a vytvořte si vlastní umělecké dílo, příběh nebo hru.
+          description_teacher: Vytvořili jsme kurz F pro studenty v páté třídě. Kurz
+            začíná tím, že se podíváme na to, jak se uživatelé rozhodují v aplikacích,
+            které používají. Studenti se pak naučí vytvářet různé aplikace Sprite
+            Lab, které také nabízejí možnosti pro uživatele. V pozdějších hodinách
+            kurzu se studenti seznámí s proměnnými v různých kontextech. Studenti
+            mají v průběhu tohoto kurzu větší samostatnost a více možností. Na konci
+            kurzu budou studenti vytvářet interaktivní projekty, které budou sdílet
+            se svými přáteli a rodinou.
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: Naučte se všechny koncepce v základech počítačových věd
+            a vytvořte si vlastní umělecké dílo, příběh nebo hru.
+          description_student: Naučte se kódovat pomocí skřítků a proměnných, a diskutovat
+            o společenských dopadech výpočetní techniky a internetu. Na konci tohoto
+            kurzu navrhněte a vytvořte projekt, který můžete sdílet s přáteli a rodinou.
+          description_teacher: Vytvořili jsme kurz F pro studenty v páté třídě. Kurz
+            začíná tím, že se podíváme na to, jak se uživatelé rozhodují v aplikacích,
+            které používají. Studenti se pak naučí vytvářet různé aplikace Sprite
+            Lab, které také nabízejí možnosti pro uživatele. V pozdějších hodinách
+            kurzu se studenti seznámí s proměnnými v různých kontextech. Studenti
+            mají v průběhu tohoto kurzu větší samostatnost a více možností. Na konci
+            kurzu budou studenti vytvářet interaktivní projekty, které budou sdílet
+            se svými přáteli a rodinou.
+        nevada-standards-aligned-first-grade-2023:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+            Obdoba kurzu A, ale s větší hloubkou probíraných koncepcí.
+          description_teacher: Vyvinuli jsme kurz B s ohledem na první srovnávače.
+            Zatímco koncepty v kurzu B paralelní s těmi v kurzu A, studenti se učí
+            sofistikovanější odpojené aktivity a pracují prostřednictvím větší škály
+            hádanek. Studenti se naučí základy programování, techniky spolupráce,
+            dovednosti vyšetřování a kritického myšlení, vytrvalost tváří v tvář obtížnosti,
+            a bezpečnost internetu. Na konci tohoto kurzu studenti vytvoří hry v programovacím
+            prostředí Play Lab.
+        nevada-standards-aligned-fourth-grade-2023:
+          description_short: Naučte se základy skřítků, vnořených smyček a funkcí.
+          description_teacher: Vytvořili jsme kurz E pro studenty ve čtvrtém ročníku.
+            Kurz začíná úvodem do programovacího nástroje Sprite Lab. Studenti se
+            naučí dělat si legraci, interaktivní projekty, které posilují to, co se
+            dozví o online bezpečnosti. Po těchto lekcích, studenti se zapojí do složitějšího
+            kódování. Studenti se seznámí s vnořenými smyčkami, funkcemi a podmíněnými
+            funkcemi. Na konci kurzu budou studenti kombinovat tyto koncepty k řešení
+            náročných hádanek. Kurz je zakončen otevřeným projektem, kde studenti
+            vytvoří hru nebo kresbu.
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: Úvod do počítačové vědy pro ty, kdo ještě neumí číst.
+          description_teacher: Kurz A nabízí osnovy informatiky pro začínající čtenáře,
+            včetně studentů mateřských škol. Studenti se naučí programovat pomocí
+            příkazů, jako jsou smyčky a události. Lekce uvedené v tomto kurzu také
+            učí studenty smysluplně spolupracovat s ostatními, zkoumat různé techniky
+            řešení problémů, přetrvávat tváří v tvář náročným úkolům, a dozvědět se
+            o bezpečnosti internetu.
+        nevada-standards-aligned-second-grade-2023:
+          description_teacher: Vyvinuli jsme kurz C pro studenty ve druhém ročníku.
+            Studenti budou vytvářet programy se sekvenováním, smyčky, a události.
+            Budou zkoumat techniky řešení problémů a vyvinout strategie pro budování
+            pozitivních komunit online i offline. Na konci kurzu budou studenti vytvářet
+            interaktivní hry, které mohou sdílet.
+        nevada-standards-aligned-third-grade-2023:
+          description_short: Naučte se něco o podmíněných příkazech. Vytvořte své
+            vlastní umění, hry a dokonce i taneční večírek.
+          description_teacher: Vytvořili jsme kurz D pro studenty ve třetím ročníku.
+            Kurz začíná přehledem konceptů nalezených v dřívějších kurzech, včetně
+            smyček a událostí. Později, studenti budou rozvíjet své chápání algoritmů,
+            vnořené smyčky, zatímco smyčky, podmíněné, a více.
+        new-d:
+          title: Nový skript kurzu D
+        new-e:
+          title: Nový skript pro E
+        new-express:
+          title: Nový expresní skript
+        new-f:
+          title: Nový skript pro F
+        new-stages-sept-2017:
+          title: Nové etapy pro 9/17
+        novice-view:
+          description_short: NA
+          description_student: NA
+          description_teacher: NA
+          title: zobrazit odpovědi začínajícího
+        oceans:
+          description_short: Zjistěte, jak lze umělou inteligenci a strojové učení
+            použít k řešení světových problémů.
+          description_student: Zjistěte, jak lze umělou inteligenci a strojové učení
+            použít k řešení světových problémů.
+          description_teacher: Zjistěte, jak lze umělou inteligenci a strojové učení
+            použít k řešení světových problémů.
+          title: AI pomáhá oceánům
+        odometer:
+          description_short: Pomocí widgetu počítadla kilometrů můžete ovládat počítadla
+            kilometrů s různými číselnými základnami.
+          description_student: Pomocí widgetu počítadla kilometrů můžete ovládat počítadla
+            kilometrů s různými číselnými základnami. Binární, Desetinné a šestnáctkové
+            jsou nejběžnější číselné systémy vidět v informatice.
+          description_teacher: Pomocí widgetu počítadla kilometrů můžete ovládat počítadla
+            kilometrů s různými číselnými základnami. Binární, Desetinné a šestnáctkové
+            jsou nejběžnější číselné systémy vidět v informatice.
+          title: Widget počítadla kilometrů
+        outbreak:
+          description_short: Naprogramujte ve Sprite Lab simulaci epidemie viru.
+          description_student: Naprogramujte ve Sprite Lab simulaci epidemie viru.
+          description_teacher: Naprogramujte ve Sprite Lab simulaci epidemie viru.
+          title: Simulátor epidemie
+        outbreak-csc:
+          title: Epidemie
+        outbreak-module:
+          title: Epidemie
+        outbreakmodule:
+          title: Modul_epidemie_V2
+        peru-2019:
+          title: Hora del Código Perú 2019
+        physcomp-temp:
+          description_student: Tato jednotka zkoumá roli hardwarových platforem ve
+            výpočetní technice a to, jak různé senzory mohou poskytovat efektivnější
+            vstup a výstup než tradiční klávesnice, myš, a monitor. Pomocí App Lab
+            a Adafruit's Circuit Playground, budete vyvíjet programy, které využívají
+            stejné hardwarové vstupy a výstupy, jaké vidíte v inteligentních zařízeních,
+            při pohledu na to, jak jednoduchý hrubý prototyp může vést k hotovému
+            produktu. Jednotka končí konstrukční výzvou použít Circuit Playground
+            jako základ pro inovaci vašeho vlastního designu.
+        pixelation:
+          description_short: Vytvářejte obrázky pomocí bitů a bajtů.
+          description_student: Vytvářejte obrázky pomocí bitů a bajtů.
+          description_teacher: Vytvářejte obrázky pomocí bitů a bajtů.
+          title: Pixelace
+        pl-csd-bugs:
+          description_short: Ladění v herní laboratoři - seminář akademického roku
+            1
+          title: CSD Workshop 1 Chyby
+        pl-playground:
+          title: PL Dětské hřiště
+        playlab:
+          description_short: Vytvoř příběh nebo udělej hru s Play Lab!
+          description_student: Vytvoř příběh nebo udělej hru s Play Lab!
+          description_teacher: Vytvoř příběh nebo udělej hru s Play Lab!
+          title: Play Lab
+        pluralsight:
+          title: Získejte přístup k Pluralsight One
+        poem-art-2021:
+          title: Básnické umění
+        poembot:
+          title: Poembot
+        poembot-springforum21:
+          title: Báseň Bot pro jarní fórum 2021
+        poemmaker-2023:
+          title: Tvůrce básní
+        poetry-2021:
+          title: Kódování s poezií
+        poetry-2023:
+          title: Kódování s poezií
+        poetry-hoc:
+          description_short: 'Aktivita projektu Hodina kódu – V2 '
+          title: Hodina kódu – Poezie
+        poetry-hoc3:
+          title: Hodina kódu – Poezie V3
+        poster:
+          description_short: "(Potřebujete změnit název) Interaktivní plakát projekt
+            ve formátu „O mně“ pro HoC - V1 "
+          title: 'V1\_Interaktivní plakát: Sebevyjádření'
+        poster-draft:
+          description_student: "(Potřebujete změnit název) Interaktivní plakát projekt
+            ve formátu „O mně“ pro HoC - V1 "
+        pre-express-2017:
+          description_short: 'Úvod do počítačové vědy pro předškoláky: kombinuje naše
+            nejlepší kurzy pro mateřskou školu a pro první třídu.'
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          title: Předem čtečka Express
+        pre-express-2018:
+          description_short: 'Úvod do počítačové vědy pro předškoláky: kombinuje naše
+            nejlepší kurzy pro mateřskou školu a pro první třídu.'
+          description_student: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          description_teacher: Učte se základy počítačových věd a internetové bezpečnosti.
+            Na konci tohoto kurzu vytvoříte svou vlastní hru nebo příběh, které budete
+            moci sdílet.
+          title: Rychlokurz pro předškoláky (2018)
+        pre-express-2019:
+          description_short: 'Úvod do počítačové vědy pro předškoláky: kombinuje naše
+            nejlepší kurzy pro mateřskou školu a pro první třídu.'
+          description_student: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          description_teacher: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          title: Rychlokurz pro předškoláky (2019)
+        pre-express-2020:
+          description_short: 'Úvod do počítačové vědy pro předškoláky: kombinuje naše
+            nejlepší kurzy pro mateřskou školu a pro první třídu.'
+          description_student: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          description_teacher: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          title: Rychlokurz pro předškoláky (2020)
+        pre-express-2021:
+          description_short: 'Úvod do počítačové vědy pro předškoláky: kombinuje naše
+            nejlepší kurzy pro mateřskou školu a pro první třídu.'
+          description_student: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          description_teacher: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          title: Pre-reader Express (2021)
+        pre-express-2022:
+          description_short: 'Úvod do počítačové vědy pro předškoláky: kombinuje naše
+            nejlepší kurzy pro mateřskou školu a pro první třídu.'
+          description_student: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          description_teacher: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+        pre-express-2023:
+          description_short: 'Úvod do počítačové vědy pro předškoláky: kombinuje naše
+            nejlepší kurzy pro mateřskou školu a pro první třídu.'
+          description_student: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          description_teacher: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          title: Expresní čtečka (2023)
+        pre-express-2024:
+          description_short: 'Úvod do počítačové vědy pro předškoláky: kombinuje naše
+            nejlepší kurzy pro mateřskou školu a pro první třídu.'
+          description_student: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+          description_teacher: Učte se počítačovou vědu tak, že vyzkoušíte níže uvedené
+            lekce vlastním tempem! Učte se vytvářet počítačové programy, rozvíjet
+            schopnosti řešení problémů a pracovat na zábavných výzvách! Dělejte hry
+            a kreativní projekty ke sdílení s přáteli, rodinou a učiteli.
+        problem-solving-computing-2023:
+          description_student: Řešení problémů a výpočetní technika je vysoce interaktivní
+            a kolaborativní úvod do oblasti informatiky, jak je koncipováno v širším
+            úsilí o řešení problémů. Procvičíte si pomocí procesu řešení problémů
+            k řešení řady hádanek, výzvy, a scénáře skutečného světa. Dále se dozvíte,
+            jak počítače vstupují, výstupní, ukládají a zpracovávají informace, které
+            lidem pomáhají řešit problémy. Jednotka končí projektem, ve kterém navrhujete
+            aplikaci, která pomáhá vyřešit problém podle vašeho výběru.
+          title: Řešení problémů a výpočetní technika ('23-'24)
+        problem-solving-computing-2024:
+          description_student: Řešení problémů a výpočetní technika je vysoce interaktivní
+            a kolaborativní úvod do oblasti informatiky, jak je koncipováno v širším
+            úsilí o řešení problémů. Procvičíte si pomocí procesu řešení problémů
+            k řešení řady hádanek, výzvy, a scénáře skutečného světa. Dále se dozvíte,
+            jak počítače vstupují, výstupní, ukládají a zpracovávají informace, které
+            lidem pomáhají řešit problémy. Jednotka končí projektem, ve kterém navrhujete
+            aplikaci, která pomáhá vyřešit problém podle vašeho výběru.
+        problem-solving-computing-2025:
+          description_student: Řešení problémů a výpočetní technika je vysoce interaktivní
+            a kolaborativní úvod do oblasti informatiky, jak je koncipováno v širším
+            úsilí o řešení problémů. Procvičíte si pomocí procesu řešení problémů
+            k řešení řady hádanek, výzvy, a scénáře skutečného světa. Dále se dozvíte,
+            jak počítače vstupují, výstupní, ukládají a zpracovávají informace, které
+            lidem pomáhají řešit problémy. Jednotka končí projektem, ve kterém navrhujete
+            aplikaci, která pomáhá vyřešit problém podle vašeho výběru.
+        public-key-cryptography:
+          title: Veřejné klíčové kryptografické widgety
+        pwc:
+          description_student: V PwC, věříme, že všichni studenti mají potenciál být
+            zítřejší vůdci a technicky řízenou pracovní silou. Přístup k vašemu potenciálu
+            je náš závazek pomoci odstranit mezeru příležitostí vybavením mladých
+            lidí, zejména ze znevýhodněných komunit, s finančními, technologickými
+            a kariérními dovednostmi, které potřebují ke změně trajektorie svého života.
+            Jako součást našeho závazku, jsme rádi, že můžeme zahájit náš program
+            Access Your Potential střední školy a kariérní osnovy.
+          description_teacher: V PwC, věříme, že všichni studenti mají potenciál být
+            zítřejší vůdci a technicky řízenou pracovní silou. Přístup k vašemu potenciálu
+            je náš závazek pomoci odstranit mezeru příležitostí vybavením mladých
+            lidí, zejména ze znevýhodněných komunit, s finančními, technologickými
+            a kariérními dovednostmi, které potřebují ke změně trajektorie svého života.
+            Jako součást našeho závazku, jsme rádi, že můžeme zahájit náš program
+            Access Your Potential střední školy a kariérní osnovy.
+          title: PwC má přístup k vašim potenciálním osnovám
+        rbo-reference:
+          description_short: rbo-reference
+          description_student: rbo-reference
+          description_teacher: rbo-reference
+          title: rbo-reference
+        removed19:
+          title: Odstraněno z CSF pro rok 2019
+        sb-chardev-v1:
+          title: Vývoj postav Story Board
+        sconyers:
+          title: Traceyho hřiště
+        seesaw-adaptations:
+          title: Houpačka - Zvířecí adaptace
+        self-paced-pl-csc-2023:
+          description_student: "Tento profesionální výukový modul je navržen tak,
+            aby vám pomohl připravit se na výuku Code.org CS Connections. \n\nZískejte
+            přehled CS Connections.\n\nNastavte plán implementace modulu CS Connections.\n\nProcvičte
+            si klíčové pojmy obsažené v hodinách.\n\n-   Náhled funkcí a zdrojů.\n\nZvažte
+            strategie pro vytvoření pozitivních zkušeností s učením CS.\n\n\\*\\*Doporučený
+            čas: \\*\\* 75 minut"
+          description_teacher: "## **Tento online modul s vlastním tempem je určen
+            pouze pro facilitátory.**\n\nTento profesionální výukový modul je navržen
+            tak, aby vám pomohl připravit se na výuku CS Connections Code.org. \n\n-
+            \  Získejte přehled CS připojení.\n\n-   Nastavte plán implementace modulu
+            CS Connections.\n\n-   Procvičte si klíčové pojmy obsažené v hodinách.\n\n-
+            \  Náhled funkce a zdroje.\n\n-   Zvažte strategie pro vytvoření pozitivních
+            zkušeností s učením CS.\n\n\\*\\*Doporučený čas: \\*\\* 75 minut"
+          title: Výuka CS připojení pouze pro facilitátory
+        self-paced-pl-csd-unit1-2023:
+          title: Výuka řešení problémů a výpočetní technika
+        self-paced-pl-csd-unit1-2024:
+          title: Výuka řešení problémů a výpočetní technika
+        self-paced-pl-csd-unit1-2025:
+          title: Výuka řešení problémů a výpočetní technika
+        self-paced-pl-csd-unit2-2023:
+          title: Výuka vývoje webu
+        self-paced-pl-csd-unit2-2024:
+          title: Výuka vývoje webu
+        self-paced-pl-csd-unit2-2025:
+          title: Výuka vývoje webu
+        self-paced-pl-csd-unit5-2023:
+          title: Výuka dat a společnost
+        self-paced-pl-csd-unit5-2024:
+          title: Výuka dat a společnost
+        self-paced-pl-csd-unit5-2025:
+          title: Výuka dat a společnost
+        self-paced-pl-csd5-2021:
+          description_student: "Tento profesionální výukový modul je navržen tak,
+            aby vám pomohl připravit se na výuku jednotky AI a strojového učení Code.org.
+            \ \n\n\\*\\*V tomto modulu profesionálního učení budete: \\*\\*\n\n-   Získejte
+            úvod do umělé inteligence a strojového učení. \n-   Trénujte model strojového
+            učení pomocí AI Lab.\n-   Zapojte se do aplikací strojového učení. \n-
+            \  Zvažte důsledky umělé inteligence a strojového učení v reálném světě.
+            \n-   Prozkoumejte závěr kapitoly projektů.\n\n\\*\\*Doporučený čas: \\*\\*
+            120 minut"
+          description_teacher: "Tento profesionální výukový modul je navržen tak,
+            aby vám pomohl připravit se na výuku jednotky AI a strojového učení Code.org.
+            \ \n\n\\*\\*V tomto modulu profesionálního učení budete: \\*\\*\n\n-   Získejte
+            úvod do umělé inteligence a strojového učení. \n-   Praxe klíčové pojmy
+            obsažené v jednotce.\n-   Zapojte se do AI Lab a App Lab.\n-   Prozkoumejte
+            závěr kapitoly projektů. \n-   Vytvořte plán pro implementaci jednotky
+            se svými studenty.\n\n\\*\\*Doporučený čas: \\*\\* 120 minut"
+          title: Výuka umělé inteligence a strojového učení
+        self-paced-pl-csd5-2022:
+          description_student: "Tento profesionální výukový modul je navržen tak,
+            aby vám pomohl připravit se na výuku jednotky AI a strojového učení Code.org.
+            \ \n\n\\*\\*V tomto modulu profesionálního učení budete: \\*\\*\n\n-   Získejte
+            úvod do umělé inteligence a strojového učení. \n-   Praxe klíčové pojmy
+            obsažené v jednotce.\n-   Zapojte se do AI Lab a App Lab.\n-   Prozkoumejte
+            závěr kapitoly projektů. \n-   Vytvořte plán pro implementaci jednotky
+            se svými studenty.\n\n\\*\\*Doporučený čas: \\*\\* 120 minut"
+          description_teacher: "Tento profesionální výukový modul je navržen tak,
+            aby vám pomohl připravit se na výuku jednotky AI a strojového učení Code.org.
+            \ \n\n\\*\\*V tomto modulu profesionálního učení budete: \\*\\*\n\n-   Získejte
+            úvod do umělé inteligence a strojového učení. \n-   Praxe klíčové pojmy
+            obsažené v jednotce.\n-   Zapojte se do AI Lab a App Lab.\n-   Prozkoumejte
+            závěr kapitoly projektů. \n-   Vytvořte plán pro implementaci jednotky
+            se svými studenty.\n\n\\*\\*Doporučený čas: \\*\\* 120 minut"
+        self-paced-pl-csd6-2021:
+          description_teacher: "Tento profesionální výukový modul je navržen tak,
+            aby vám pomohl připravit se na výuku jednotky AI a strojového učení Code.org.
+            \ \n\n\\*\\*V tomto modulu profesionálního učení budete: \\*\\*\n\n-   Získejte
+            úvod do umělé inteligence a strojového učení. \n-   Trénujte model strojového
+            učení pomocí AI Lab.\n-   Zapojte se do aplikací strojového učení. \n-
+            \  Zvažte důsledky umělé inteligence a strojového učení v reálném světě.
+            \n-   Prozkoumejte závěr kapitoly projektů.\n\n\\*\\*Doporučený čas: \\*\\*
+            120 minut"
+          title: 'Výuka umělé inteligence a strojového učení '
+        self-paced-pl-k5-2025:
+          description_short: 'Vítejte na Code.org je zdarma self-chodil on-line pedagog
+            kurz pro Začínáme s Computer Science Fundamentals! '
+          description_student: 'Vítejte na Code.org je zdarma online vzdělávací kurz
+            pro CS Fundamentals! '
+        soccer:
+          description_short: Udělat fotbalovou hru
+          description_teacher: Udělat fotbalovou hru
+          title: Naprogramujte svou vlastní fotbalovou hru
+        special-fun:
+          description_short: Něco zvláštního pro ty, kteří vědí, že existuje. Tyto
+            hádanky nemusí být dlouhé, takže si je užívejte, dokud můžete!
+          title: Speciální zábava
+        specialseries:
+          description_short: Něco zvláštního pro ty, kteří vědí, že existuje. Tyto
+            hádanky nemusí být dlouhé, takže si je užívejte, dokud můžete!
+          description_student: Něco zvláštního pro ty, kteří vědí, že existuje. Tyto
+            hádanky nemusí být dlouhé, takže si je užívejte, dokud můžete!
+          description_teacher: Něco zvláštního pro ty, kteří vědí, že existuje. Tyto
+            hádanky nemusí být dlouhé, takže si je užívejte, dokud můžete!
+          title: Speciální úrovně
+        spelling-bee-2021:
+          title: pravopis, s, včela
+        sports:
+          description_short: Mix a zápas napříč sporty
+          description_student: Mix a zápas napříč sporty
+          description_teacher: Mix a zápas napříč sporty
+          title: Naprogramuj svoji vlastní sportovní hru
+        spritelab:
+          description_short: Jedná se o pilotní kurz pro nový nástroj Sprite Lab Code.org
+            pro kurzy E a F
+          description_student: Jedná se o pilotní kurz pro nový nástroj Sprite Lab
+            Code.org pro kurzy E a F
+          description_teacher: Jedná se o pilotní kurz pro nový nástroj Sprite Lab
+            Code.org pro kurzy E a F
+          title: Úvod do Sprite Lab (PILOT)
+        spritelab-ee:
+          title: Úvod do Sprite Lab (EE)
+        spritelab-simple:
+          description_short: Jedná se o pilotní kurz pro nový nástroj Sprite Lab Code.org
+            pro kurzy E a F
+          description_student: Jedná se o pilotní kurz pro nový nástroj Sprite Lab
+            Code.org pro kurzy E a F
+          description_teacher: Jedná se o pilotní kurz pro nový nástroj Sprite Lab
+            Code.org pro kurzy E a F
+          title: Úvod do Sprite Lab (EE)
+        starwars:
+          description_short: Nauč se programovat droidy a vytvoř si vlastní hru Star
+            Wars ve vzdálené galaxii.
+          description_student: Nauč se programovat droidy a vytvoř si vlastní hru
+            Star Wars ve vzdálené galaxii.
+          description_teacher: Nauč se programovat droidy a vytvoř si vlastní hru
+            Star Wars ve vzdálené galaxii.
+          title: 'Hvězdné války: Budování galaxie pomocí kódu (JavaScript)'
+        starwarsblocks:
+          description_short: Nauč se programovat droidy a vytvoř si vlastní hru Star
+            Wars ve vzdálené galaxii.
+          description_student: Nauč se programovat droidy a vytvoř si vlastní hru
+            Star Wars ve vzdálené galaxii.
+          description_teacher: Nauč se programovat droidy a vytvoř si vlastní hru
+            Star Wars ve vzdálené galaxii.
+          title: 'Hvězdné války: Budování galaxie s kódem (blokádně)'
+        step:
+          description_short: Krokový výukový kurz
+          description_student: Krokový výukový kurz
+          description_teacher: Krokový výukový kurz
+          title: Krok
+        subgoal-labels-opt-in:
+          title: Subgoal Labels Study Opt-in
+        teachercon:
+          description_short: Použijeme to během TeacherCon k poskytování podpor a
+            materiálů pro relace
+          description_student: Použijeme to během TeacherCon k poskytování podpor
+            a materiálů pro relace
+          description_teacher: Použijeme to během TeacherCon k poskytování podpor
+            a materiálů pro relace
+          title: TeacherCon Podporuje
+        teaching-csd-unit1-2025:
+          title: Výuka řešení problémů a výpočetní technika
+        teaching-csd-unit2-2025:
+          title: Výuka vývoje webu
+        teaching-csd-unit3-2025:
+          description_student: "Tento profesionální výukový modul je určen k tomu,
+            aby Vám pomohl připravit se na výuku jednotky Interaktivní animace a hry
+            Code.org. \n\n**V tomto profesionálním výukovém modulu budete:**\n\n-
+            \  Absolvovat úvod do Interaktivních animací a her.\n-   Praktikovat klíčové
+            koncepce obsažené v jednotce.\n-   Zapojovat se do Laboratoře her.\n-
+            \  Zkoumat projekty na koncích kapitol.\n\n**Navrhovaná doba:** 120 minut"
+          description_teacher: "Tento profesionální výukový modul je určen k tomu,
+            aby Vám pomohl připravit se na výuku jednotky Interaktivní animace a hry
+            Code.org. \n\n**V tomto profesionálním výukovém modulu budete:**\n\n-
+            \  Absolvovat úvod do Interaktivních animací a her.\n-   Praktikovat klíčové
+            koncepce obsažené v jednotce.\n-   Zapojovat se do Laboratoře her.\n-
+            \  Zkoumat projekty na koncích kapitol.\n\n**Navrhovaná doba:** 120 minut"
+          title: Příprava na výuku interaktivních animací a her
+        teaching-csd-unit5-2025:
+          title: Výuka dat a společnost
+        teaching-csf-2025:
+          description_student: 'Vítejte na Code.org je zdarma online vzdělávací kurz
+            pro CS Fundamentals! '
+          description_teacher: 'Vítejte na Code.org je zdarma online vzdělávací kurz
+            pro CS Fundamentals! '
+        tess-testing-problem-solving-2023:
+          title: Řešení problémů
+        test-teaching-ap-cs-unit-1:
+          title: Testovací CPS PD
+        test-wednesday:
+          description_short: Test Wednesay
+          description_student: Testovací středa
+          description_teacher: Testovací středa
+          title: Testovací středa
+        testing:
+          description_short: Testování
+          description_student: Testování
+          description_teacher: Testování
+          title: Testování
+        text-compression:
+          description_short: Komprimujte text identifikací opakovaných vzorů.
+          description_student: Komprimujte text identifikací opakovaných vzorů.
+          description_teacher: Komprimujte text identifikací opakovaných vzorů.
+          title: Komprese textu
+        textbook:
+          title: Stránky učebnic CSF
+        time4csdemo:
+          description_short: Tento modul se zaměřuje na vědecké a sociální studijní
+            standardy 4. ročníku. Ve vědě, vidí životní standardy, které zahrnují
+            stanoviště, ekosystémy, původní druhy, a invazivní druhy. V sociálních
+            studiích, studenti uvažují o pobočkách floridské vlády a o tom, jak mohou
+            každodenní občané ovlivnit místní a státní politiku.
+          description_student: Tento modul se zaměřuje na vědecké a sociální studijní
+            standardy 4. ročníku. Ve vědě, vidí životní standardy, které zahrnují
+            stanoviště, ekosystémy, původní druhy, a invazivní druhy. V sociálních
+            studiích, studenti uvažují o pobočkách floridské vlády a o tom, jak mohou
+            každodenní občané ovlivnit místní a státní politiku.
+          description_teacher: Tento modul se zaměřuje na vědecké a sociální studijní
+            standardy 4. ročníku. Ve vědě, vidí životní standardy, které zahrnují
+            stanoviště, ekosystémy, původní druhy, a invazivní druhy. V sociálních
+            studiích, studenti uvažují o pobočkách floridské vlády a o tom, jak mohou
+            každodenní občané ovlivnit místní a státní politiku.
+          title: Time4cs Florida je rozmanitost
+        tutorial-video---code-studio-puzzle-challenge:
+          description_short: Vyzvěte se!
+          description_student: Vyzkoušejte tyto zábavné kódovací hádanky. Udělej to
+            nejlepší!
+          description_teacher: Vyzkoušejte tyto zábavné kódovací hádanky. Udělej to
+            nejlepší!
+          title: Výukový program - Code Studio Puzzle Challenge
+        valentine:
+          description_short: Bavte se vytváření valentinky
+          title: Valentýnský speciál
+        vigenere:
+          description_short: Pomocí Vigenere Cipher Widget prozkoumat šifrování a
+            dešifrování zpráv pomocí Vigenere Cipher.
+          description_student: Pomocí Vigenere Cipher Widget prozkoumat šifrování
+            a dešifrování zpráv pomocí Vigenere Cipher.
+          description_teacher: Pomocí Vigenere Cipher Widget prozkoumat šifrování
+            a dešifrování zpráv pomocí Vigenere Cipher.
+          title: Šifra Widget
+        virustest:
+          description_short: 'Vytvořte ve Sprite Labu simulaci šíření viru. '
+          title: Simulování epidemie
+        vpl-csa-2022:
+          title: CSA Virtuální profesionální učení
+        vpl-csa-2023:
+          title: CSA Virtuální profesionální učení
+        vpl-csa-2024:
+          title: CSA Virtuální profesionální učení
+        vpl-csd-2020:
+          title: CS Discoveries Virtuální profesionální učení 2020 - 21
+        vpl-csd-2021:
+          title: CS Discoveries Virtuální profesionální učení 2021 - 22
+        vpl-csd-2022:
+          title: CS Discoveries Virtuální profesionální učení 2022 - 23
+        vpl-csp-2020:
+          title: CS Principy Virtuální profesionální učení
+        vpl-csp-2021:
+          title: CS Principy Virtuální profesionální učení 21 - 22
+        vpl-csp-2022:
+          title: CS Principy Virtuální profesionální učení 22 - 23
+        web-development-2023:
+          description_student: " V této jednotce, naučíte se, jak vytvořit a sdílet
+            obsah na svých vlastních webových stránkách. Poté, co se rozhodnete, jaký
+            obsah chcete sdílet se světem, se naučíte, jak strukturovat a stylovat
+            své stránky pomocí HTML a CSS. Procvičíte si také cenné programovací dovednosti,
+            jako je ladění, pomocí zdrojů a týmová práce.  "
+          title: Vývoj webových aplikací ('23-'24)
+        workshop-gamelab:
+          description_short: Postup úrovně doprovázející osobní herní laboratoř Workshop
+          description_student: Účelem této úrovně je doprovázet osobní workshop Game
+            Lab Workshop. To není určeno k výuce konceptů nástroje nebo CS, ale spíše
+            podporovat facilitátora workshopu při seznámení účastníků do šíře Game
+            Lab.
+          description_teacher: Účelem této úrovně je doprovázet osobní workshop Game
+            Lab Workshop. To není určeno k výuce konceptů nástroje nebo CS, ale spíše
+            podporovat facilitátora workshopu při seznámení účastníků do šíře Game
+            Lab.
+          title: Workshop Game Lab
+        workshop-maker:
+          description_short: Postup úrovně doprovázející osobní dílnu Maker Toolkit
+          description_student: Účelem této úrovně je doprovázet osobní dílnu Maker
+            Toolkit Workshop. To není určeno k výuce konceptů nástroje nebo CS, ale
+            spíše podporovat facilitátora workshopu při seznámení účastníků do šíře
+            App Lab a Maker Toolkit.
+          description_teacher: Účelem této úrovně je doprovázet osobní dílnu Maker
+            Toolkit Workshop. To není určeno k výuce konceptů nástroje nebo CS, ale
+            spíše podporovat facilitátora workshopu při seznámení účastníků do šíře
+            App Lab a Maker Toolkit.
+          title: Workshop Maker Toolkit
+    resources:
+      curriculum/csd/2017:
+        name: Obsah kurzu
+      curriculum/csd/2018:
+        name: Obsah kurzu
+      curriculum/csd/2019:
+        name: Obsah kurzu
+      curriculum/csd/2020:
+        name: Obsah kurzu
+      getting_started_with_csd/csd/2021:
+        name: Začínáme s CSD
+      teacher_forum/csd/2019:
+        name: Fórum učitelů
+      teacher_forum/csd/2020:
+        name: Fórum učitelů
+      teacher_forum_6/csd/2017:
+        name: Fórum učitelů
+      teacher_forum_6/csd/2018:
+        name: Fórum učitelů

@@ -1,0 +1,77 @@
+{
+  "kn-IN": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "ಡೇಟಾ ವೀಕ್ಷಿಸಿ",
+            "dataViewButton_25": "ಡೇಟಾ ವೀಕ್ಷಿಸಿ",
+            "noun1": "ಅರಣ್ಯ",
+            "noun11": "ಪೆನ್ಸಿಲ್",
+            "noun17": "ನೈಟ್",
+            "noun21": "ಕ್ಯಾಸಲ್",
+            "noun25": "ಮರುಭೂಮಿ",
+            "noun26": "ಪುಸ್ತಕಗಳು",
+            "noun27": "ಟೆಲಿಸ್ಕೋಪ್",
+            "noun28": "ಕ್ಯಾಂಡಲ್",
+            "noun29": "ರೋಬೋಟ್",
+            "noun30": "ಪುಸ್ತಕ",
+            "noun32": "ಸ್ಟಿಕ್ಕರ್",
+            "noun33": "ಉದ್ಯಾನ",
+            "noun37": "ಸಮುದ್ರ",
+            "noun4": "ಟೂತ್‌ಬ್ರಷ್",
+            "noun43": "ಕ್ಯಾಕ್ಟಸ್",
+            "noun45": "ಕಲ್ಲು",
+            "noun46": "ಪೈನಾಪಲ್",
+            "noun47": "ಕುಕೀ",
+            "noun48": "ವ್ಯಾಲಿ",
+            "noun5": "ತೋಳ",
+            "noun50": "ಛತ್ರಿ",
+            "noun52": "ಡ್ರ್ಯಾಗನ್",
+            "noun60": "ದ್ವೀಪ",
+            "noun63": "ಕೀಬೋರ್ಡ್‌",
+            "noun64": "ಪೈರೇಟ್",
+            "noun66": "ಟೀಪಾಟ್",
+            "noun67": "ಸನ್‌ಗ್ಲಾಸ್‌ಗಳು",
+            "noun68": "ನದಿ",
+            "noun69": "ಪೋಶನ್",
+            "noun7": "ಸೌಟು",
+            "noun71": "ಬಬಲ್",
+            "noun8": "ಸ್ಯಾಂಡ್‌ವಿಚ್",
+            "noun9": "ಗುಹೆ",
+            "probabilityContinueButton_24": "ಮುಂದುವರೆಯಿರಿ"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "ಹಿಂದೆ"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "ಆಹಾರ",
+            "PEOPLE": "ಜನರು"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "ಆಹಾರ",
+            "PEOPLE": "ಜನರು"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "ಮರುಹೊಂದಿಸಿ"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "ಡೇಟಾ ವೀಕ್ಷಿಸಿ",
+            "dataViewButton_25": "ಡೇಟಾ ವೀಕ್ಷಿಸಿ",
+            "probabilityContinueButton_24": "ಮುಂದುವರೆಯಿರಿ"
+          }
+        }
+      }
+    }
+  }
+}

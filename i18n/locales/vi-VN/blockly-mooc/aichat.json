@@ -1,0 +1,22 @@
+{
+  "addCustomizationButtonText": "Thêm",
+  "addCustomizationCompletionText": "Đã thêm",
+  "aichatWorkspaceHeader": "Trò chuyện AI",
+  "aria_flag": "cờ",
+  "aria_startOver": "Bắt đầu lại",
+  "continue": "Tiếp tục",
+  "editModeButtonText": "Sửa",
+  "modelCard_descriptionHeader": "Mô tả",
+  "modelComparisonCompletionButton": "Hoàn Thành",
+  "modelCustomization_updateButtonText": "Cập nhật",
+  "modelCustomizationTab_modelPublishText": "Xuất bản",
+  "modelCustomizationSaveButtonText": "Lưu",
+  "remove": "Loại bỏ",
+  "saveChangesSucessAlert": "Đã lưu",
+  "startOverAichatModelCustomizations": "Điều này sẽ đặt lại cấp độ này về trạng thái ban đầu và loại bỏ bất kỳ tùy chỉnh mô hình hoặc thông tin thẻ mô hình nào bạn đã thêm hoặc thay đổi.",
+  "technicalInfoHeader_overview": "Tổng quan",
+  "technicalInfoHeader_trainingData": "Dữ liệu đào tạo",
+  "upload": "Tải lên",
+  "waitingForChatResponse": "Đang chờ phản hồi...",
+  "whatIsPersonalInformation": "Những gì được coi là thông tin cá nhân?"
+}

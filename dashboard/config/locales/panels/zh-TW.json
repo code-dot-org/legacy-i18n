@@ -1,0 +1,82 @@
+{
+  "zh-TW": {
+    "data": {
+      "panels": {
+        "music-jam-panels-ai": {
+          "music_ai_panels_aibeatblock-2590f59d-fc81-460c-8499-036f2a1f5b60": "首先，請自行新增四個節拍。",
+          "music_ai_panels_aibeatblock-6678c7d9-3f09-4960-9113-548c9cfb156e": "嘗試使用 AI 自製節拍。",
+          "music_ai_panels_aibeatblock-dbb9516c-1147-4f1e-951a-4ef7e00c129f": "AI 將依據你一開始的內容生成更多節拍。",
+          "music_ai_panels_aibeatblock_1-c7b18f33-4cd4-40e8-8904-42ec59b8c427": "運作方式為何？\n\nAI 已接受過大量不同鼓節奏的訓練，有助預測接下來的鼓聲。",
+          "music_ai_panels_function-973d8506-2906-4bdf-96c6-e08d64b1e677": "你可以使用 AI (人工智慧) 來生成新的節拍！"
+        },
+        "music-jam-panels-ai-temperature": {
+          "music_ai_panels_aibeatblock-d2ba442b-68e2-47f1-abd5-15c49f5d243c": "高熱度會讓 AI 生成更多令人意想不到的聲音。",
+          "music_ai_panels_aibeatblock_temperature_1-10253ec1-46f6-4286-a421-f54b336a2489": "嘗試不同的熱度，看看會發生什麼事！",
+          "music_ai_panels_aibeatblock_temperature_1-217131e9-522c-4f14-8fd4-0873ac2c1c75": "你可以改變 AI 熱度，讓預測更為大膽。",
+          "music_ai_panels_aibeatblock_temperature_3-4a5ea7cb-f73e-4ee8-9cf0-7c6681166f71": "低熱度會讓 AI 維持與起始時相近的內容。"
+        },
+        "music-jam-panels-functions": {
+          "music_ai_panels_function_2-4c0067c6-4389-4f22-9bb1-9e80df2d3cf6": "若要使用函數，請從「當運行時」區塊調用。",
+          "music_ai_panels_function_2-c8877cb4-6e4a-4df6-8f35-d07d428a37ed": "接下來，你會看到**函式**，也就是有特定目的的編碼。 \n\n請注意，這段編碼與「當運行時」是分開的。"
+        },
+        "music-jam-panels-outro": {
+          "music_ai_panels_function-973d8506-2906-4bdf-96c6-e08d64b1e677": "哇！你剛剛在編碼中使用了函式。 \n你簡直就像專業程式設計師！",
+          "music_ai_panels_function-f164a0ad-f4a0-4fb7-a4a4-a0269980b587": "念大學時，我學的是電腦科學，還參加了編碼比賽。",
+          "music_ai_panels_function_orlando_1-3f60bf55-4eee-4e42-ac18-3250154cb9ad": "並大大提升了我的創作效率！",
+          "music_ai_panels_function_orlando_1-6aa299b0-1069-49c8-817f-b450316e3ce7": "如果你繼續編碼，有一天也可以創造出觸及百萬人的音樂！",
+          "music_ai_panels_function_orlando_1-f035b103-9b30-4dfa-a757-f2a2c37c61bc": "現在，我的編碼可用來創作音樂，並分享給全球成千上百萬的聽眾。",
+          "music_ai_panels_function_orlando_3-2ab47291-490a-409a-87e7-22b140c0a9f3": "我十幾歲的時候很喜歡聽音樂。",
+          "music_ai_panels_function_orlando_3-37c593a7-2cf3-44e3-9b22-f8a2de64646f": "函式讓我使用小的編碼區塊來構建出大型專案，",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "身為軟體工程師，我也經常使用函式。"
+        },
+        "music-jam-panels-playtogether": {
+          "music_ai_panels_playtogether_1-91e352ba-fc4d-4157-96c8-ed0141f3387d": "現在我研究音樂聽眾，為了瞭解他們的喜好。",
+          "music_ai_panels_playtogether_1-c6032955-4743-4312-b604-df28a462dd77": "我用這些知識和想像力，激發有創意的解決方案。",
+          "music_ai_panels_playtogether_3-3f141e1d-8f98-458f-ab5e-d64387c3b87e": "在大學時，我研讀歷史是為了瞭解人。",
+          "music_ai_panels_playtogether_3-b01a9362-2f56-4898-b3d6-983fe3eb598b": "我與程式設計師合作，打造很酷的產品。我是產品經理。",
+          "music_ai_panels_playtogether_3-fa7e7e9c-4ae6-45a7-8248-bef386648cff": "做得很好！你剛剛寫了第一行的編碼。",
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "接下來，你可以發揮創意，嘗試各種聲音組合。"
+        },
+        "music_lab_intro_panels_start2": {
+          "musiclab_intro_panels_start_v2-415ec56a-f841-421b-adff-b680e8d4ca35": "#### ✨ 歡迎來到Music Lab ✨\n\n準備用程式碼創作音樂！",
+          "musiclab_intro_panels_start_v2-623c36d1-b475-414b-8e2f-da7d27012391": "### 更改聲音\n\n點擊聲音模組以訪問聲音庫。 \n\n選擇您喜歡的任何聲音！",
+          "musiclab_intro_panels_start_v2-d2e2064a-8f39-452f-81f5-aab175d5a165": "#### 使用教程\n\n<p style=\"color: black;\"><span style=\"color: #009EB0;\">→</span> 1. 閱讀說明。</p>\n\n<p style=\"color: black;\"><span style=\"color: #ED6060;\">→</span> 2. 將模組拖曳至工作區。</p>\n\n<p style=\"color: black;\"><span style=\"color: #FFA400;\">→</span> 3. 按▶運行開始您的歌曲。</p>\n\n<p style=\"color: black;\"><span style=\"color: #9660BF;\">→</span>  4. 按繼續進入下一個級別。</p>"
+        },
+        "musiclab_intro_panels_end_2": {
+          "musiclab_intro_panels_end-70b08fdd-abbf-42bb-bdc9-d406bb513faf": "#### 現在換你了！\n\n工具箱中可以看到更多全新內容，包括：\n\n-   節拍創作區塊\n-   混響和濾鏡等音效\n-   合成器區塊\n-   隨機播放區塊\n\n我們開始吧！"
+        },
+        "musiclab_intro_panels_function": {
+          "musiclab_intro_panels_function-e62e1783-6e0c-4dfb-9300-5dd081a80614": "您可以通過使用具有匹配名稱的模組來「調用」新函式，如下所示。"
+        },
+        "musiclab_intro_panels_function_2": {
+          "musiclab_intro_panels_function-b2da9c67-9c99-42b2-9c72-c2e576663899": "Music Lab中的一個炫酷功能是，您可以使用一組模組並將它們放入自己的模組中。在編碼中，這稱為製作_函式_。",
+          "musiclab_intro_panels_function-e62e1783-6e0c-4dfb-9300-5dd081a80614": "您可以通過使用具有匹配名稱的模組來「調用」新函式，如下所示。"
+        },
+        "musiclab_intro_panels_start_2": {
+          "musiclab_intro_panels_start-421d64b2-c4db-42cb-ac1f-de66a4d22fa7": "#### 歡迎來到Music Lab！\n\nMusic Lab可讓您使用代碼組合樂曲、重新組合樂曲甚至表演音樂。如果您對代碼甚至音樂不了解多，請不用擔心！您只需要一點時間和一些好奇心就能開始製作自己的創作。"
+        },
+        "musiclab_tutorial_panels_function": {
+          "musiclab_intro_panels_function_pdx-952b5575-5487-40c6-8a7e-4e37339d81d3": "### 使用你的新函式！\n\n現在，你可以隨時使用你的新函式，方法是選擇帶函式名稱的模組。\n\n當你按運行時，這個新模組將**調用**你的函式。",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "### 函式\n\n創建一個**函式**，以在調用時播放特定的代碼塊。 \n\n**首先** 使用你喜歡的聲音構建函式。"
+        },
+        "musiclab_tutorial_panels_notes": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### 創作你自己的旋律！\n\n使用**播放音符**模組來創作自己的旋律。",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "### 創作你自己的節拍！\n\n使用**播放鼓**模組來創作自己的節拍。\n\n享受樂趣！"
+        },
+        "musiclab_tutorial_panels_playtogether": {
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "### 一起播放\n\n同時播放聲音！將兩個或更多聲音拖曳到**一起播放**模組中。"
+        },
+        "musiclab_tutorial_panels_repeat": {
+          "musiclab_intro_panels_playtogether_pdx-a0d88b4a-e9a8-4641-8ec9-3ce98e7a1cc4": "### 重複一個聲音\n\n選擇一個聲音，並使用重複模組設定播放次數。"
+        },
+        "musiclab_tutorial_panels_trigger": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### 演奏現場音樂！\n\n你可以使用觸發器來演奏現場音樂。\n\n首先，使用你想播放的聲音編寫**觸發器**模組的程式碼。",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "然後，在播放歌曲時**觸發**你的新聲音。"
+        },
+        "usiclab_tutorial_panels_end": {
+          "musiclab_intro_panels_end_pdx-88ca8817-6cb7-4c5b-a08a-69fc2267eb0b": "#### 🎶準備好表演了嗎？🎶\n\n你已經學會了基礎知識，現在你可以製作自己的歌曲了！\n\n查看工具箱中的所有新聲音和自訂内容。\n\n點擊“繼續”開始。"
+        }
+      }
+    }
+  }
+}

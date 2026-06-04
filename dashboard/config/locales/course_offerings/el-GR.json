@@ -1,0 +1,144 @@
+{
+  "el-GR": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Ταχεία εισαγωγή στο μάθημα Επιστήμης Υπολογιστών"
+        },
+        "ai-ethics": {
+          "display_name": "Ο Κώδικας Δεοντολογίας Τεχνητής Νοημοσύνης μας"
+        },
+        "aiml": {
+          "display_name": "ΤΝ και Μηχανική Μάθηση"
+        },
+        "algebra": {
+          "display_name": "Η Επιστήμη των υπολογιστών στην Άλγεβρα"
+        },
+        "allthethingscourse": {
+          "display_name": "Allthethingscourse"
+        },
+        "applab-intro": {
+          "display_name": "Εισαγωγή στο App Lab"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Υδάτινο Ταξίδι"
+        },
+        "artist": {
+          "display_name": "Καλλιτέχνης"
+        },
+        "course1": {
+          "display_name": "Μάθημα 1"
+        },
+        "course2": {
+          "display_name": "Μάθημα 2"
+        },
+        "course3": {
+          "display_name": "Μάθημα 3"
+        },
+        "course4": {
+          "display_name": "Μάθημα 4"
+        },
+        "csd": {
+          "display_name": "Ανακαλύψεις στην επιστήμη υπολογιστών"
+        },
+        "csp": {
+          "display_name": "Αρχές επιστήμης υπολογιστών"
+        },
+        "dance-unplugged": {
+          "display_name": "Πάρτι Χορού χωρίς υπολογιστή"
+        },
+        "design-process": {
+          "display_name": "Η Διαδικασία Σχεδίασης"
+        },
+        "edit-code": {
+          "display_name": "Επεξεργασία κώδικα"
+        },
+        "flappy": {
+          "display_name": "Flappy κώδικα"
+        },
+        "frozen": {
+          "display_name": "Γράψτε Κώδικα με την Άννα και την Έλσα"
+        },
+        "gumball": {
+          "display_name": "Play Lab Τσιχλόμπαλα"
+        },
+        "halloween": {
+          "display_name": "Απόκριες"
+        },
+        "hello-world-retro": {
+          "display_name": "Γεια σου Κόσμε: Ρετρό"
+        },
+        "hello-world-soccer": {
+          "display_name": "Γεια σας κόσμο: Ποδόσφαιρο"
+        },
+        "hello-world-space": {
+          "display_name": "Γεια σας κόσμο: Διάστημα"
+        },
+        "hero": {
+          "display_name": "Ναρκαλιευτής: Το Ταξίδι του Ήρωα"
+        },
+        "hourofcode": {
+          "description": "Δοκιμάστε τα βασικά της επιστήμης της πληροφορικής με χαρακτήρες από τα Angry Birds, τα Plants vs. Zombies και τον Scrat από την Εποχή των Παγετών!",
+          "display_name": "Κλασικός λαβύρινθος"
+        },
+        "how-ai-works": {
+          "display_name": "Πώς λειτουργεί η Τεχνητή Νοημοσύνη"
+        },
+        "iceage": {
+          "display_name": "Play Lab Εποχής των Παγετώνων"
+        },
+        "infinity": {
+          "display_name": "Disney Εργαστήριο Άπειρου Παιχνιδιού"
+        },
+        "jigsaw": {
+          "display_name": "Παζλ"
+        },
+        "mc": {
+          "display_name": "Ζήστε μια περιπέτεια στο Minecraft"
+        },
+        "minecraft": {
+          "display_name": "Σχεδιαστής Minecraft"
+        },
+        "oceans": {
+          "display_name": "ΤΝ για τους Ωκεανούς"
+        },
+        "outbreak": {
+          "display_name": "Προσομοιωτής Επιδημικής Έξαρσης"
+        },
+        "outbreak-csc": {
+          "display_name": "Έξαρση"
+        },
+        "playlab": {
+          "display_name": "Εργαστήριο Παιχνιδιού"
+        },
+        "poem-art": {
+          "display_name": "Τέχνη της Ποίησης"
+        },
+        "poetry": {
+          "display_name": "Κωδικοποίηση με ποίηση"
+        },
+        "soccer": {
+          "display_name": "ποδόσφαιρο"
+        },
+        "sports": {
+          "display_name": "Δημιούργησε το Δικό σου Αθλητικό Παιχνίδι με Κώδικα"
+        },
+        "starwars": {
+          "display_name": "Πόλεμος των Άστρων: Κατασκευάζοντας έναν Γαλαξία με Κώδικα (JavaScript)"
+        },
+        "step": {
+          "display_name": "βήμα"
+        },
+        "text-compression": {
+          "display_name": "Συμπίεση κειμένου"
+        },
+        "valentine": {
+          "display_name": "Βαλεντίνος"
+        },
+        "web-development": {
+          "display_name": "Ανάπτυξη διαδικτύου"
+        }
+      }
+    }
+  }
+}

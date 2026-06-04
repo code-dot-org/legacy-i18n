@@ -1,0 +1,23 @@
+{
+  "areYouSure": "დარწმუნებული ხართ?",
+  "consoleHeader": "კონსოლი",
+  "delete": "წაშლა",
+  "deleteFile": "წაშლა",
+  "deleteFolder": "წაშლა",
+  "downloadFile": "გადმოწერა",
+  "error": "შეცდომა",
+  "fontSizeMedium": "საშუალო",
+  "forTeachersOnlyHeader": "მხოლოდ მასწავლებლებისთვის",
+  "instructionsHeader": "ინსტრუქციები",
+  "makeStarter": "ჩადება შემქმნელის ფაილი",
+  "makeSupport": "ჩადება მხარდაჭერა ფაილი",
+  "makeValidation": "ჩადება დადასტურება ფაილი",
+  "newFile": "ახალი ფაილი",
+  "preview": "გადახედვა",
+  "renameFile": "სახელის შეცვლა",
+  "renameFolder": "სახელის შეცვლა",
+  "replace": "ჩანაცვლება",
+  "run": "გაშვება",
+  "saveToBackpackTitle": "შეინახეთ ზურგჩანთაში",
+  "stop": "შეჩერება"
+}

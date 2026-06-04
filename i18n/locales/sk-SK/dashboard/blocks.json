@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "vytvor nový sprajt {ANIMATION_NAME} na {LOCATION}"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "veľmi malé",
+        "0.75": "Malé",
+        "1.00": "stredný",
+        "2.00": "Veľké",
+        "3.00": ""
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "nastav veľkosť {SPRITE} na {SIZE}",
+    "options": {
+      "SIZE": {
+        "0.50": "veľmi malé",
+        "0.75": "Malé",
+        "1.00": "stredný",
+        "2.00": "Veľké",
+        "3.00": ""
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": ""
+  },
+  "Dancelab_alternateMoves": {
+    "text": "{GROUP} striedať každé {N} takty\nmedzi {MOVE1} a {MOVE2}",
+    "options": {
+      "GROUP": {
+        "sprites": "všetky",
+        "\"ALIEN\"": "mimozemšťania",
+        "\"BEAR\"": "medvedi",
+        "\"CAT\"": "mačiek",
+        "\"DOG\"": "psov",
+        "\"DUCK\"": "kačky",
+        "\"FROG\"": "žaby",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananásy",
+        "\"ROBOT\"": "roboti",
+        "\"SHARK\"": "žraloci",
+        "\"SLOTH\"": "leňochodi",
+        "\"UNICORN\"": "jednorožci"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Body Roll",
+        "MOVES.ClapHigh": "Vysoký Tlesk",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Double Down",
+        "MOVES.Drop": "Špagát",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Star",
+        "MOVES.ThisOrThat": "This or That",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Žiadne"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Body Roll",
+        "MOVES.ClapHigh": "Vysoký Tlesk",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Double Down",
+        "MOVES.Drop": "Špagát",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Star",
+        "MOVES.ThisOrThat": "This or That",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Žiadne"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "po {TIMESTAMP} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "takty",
+        "\"seconds\"": "sekundy"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "takty",
+        "\"seconds\"": "sekundy"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "zmeň {COLOR} {METHOD} o {AMOUNT}",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "odtieň",
+        "\"saturation\"": "sýtosť",
+        "\"brightness\"": "jas"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "{GROUP} robte {MOVE} \n{DIR} donekonečna",
+    "options": {
+      "GROUP": {
+        "sprites": "všetky",
+        "\"ALIEN\"": "mimozemšťania",
+        "\"BEAR\"": "medvedi",
+        "\"CAT\"": "mačiek",
+        "\"DOG\"": "psov",
+        "\"DUCK\"": "kačky",
+        "\"FROG\"": "žaby",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananásy",
+        "\"ROBOT\"": "roboti",
+        "\"SHARK\"": "žraloci",
+        "\"SLOTH\"": "leňochodi",
+        "\"UNICORN\"": "jednorožci"
+      },
+      "MOVE": {
+        "\"next\"": "(Ďalší)",
+        "\"prev\"": "(Predchádzajúci)",
+        "\"rand\"": "(Náhodný)",
+        "MOVES.Roll": "Body Roll",
+        "MOVES.ClapHigh": "Vysoký Tlesk",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Double Down",
+        "MOVES.Drop": "Špagát",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Star",
+        "MOVES.ThisOrThat": "This or That",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Žiadne"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "{GROUP} robte {MOVE} \n{DIR} donekonečna",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "mačiek",
+        "\"SLOTH\"": "leňochodi"
+      },
+      "MOVE": {
+        "MOVES.Roll": "Body Roll",
+        "MOVES.ClapHigh": "Vysoký Tlesk",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Double Down",
+        "MOVES.Drop": "Špagát",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Star",
+        "MOVES.ThisOrThat": "This or That",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Žiadne",
+        "\"next\"": "(Ďalší)",
+        "\"prev\"": "(Predchádzajúci)",
+        "\"rand\"": "(Náhodný)"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "{SPRITE} rob {MOVE} \n{DIR} donekonečna",
+    "options": {
+      "MOVE": {
+        "\"next\"": "(Ďalší)",
+        "\"prev\"": "(Predchádzajúci)",
+        "\"rand\"": "(Náhodný)",
+        "MOVES.Roll": "Body Roll",
+        "MOVES.ClapHigh": "Vysoký Tlesk",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Double Down",
+        "MOVES.Drop": "Špagát",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Star",
+        "MOVES.ThisOrThat": "This or That",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Žiadne"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "zmeň {PROPERTY} {SPRITE} o {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"width\"": "šírka",
+        "\"height\"": "výška",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "horizontálna pozícia",
+        "\"y\"": "vertikálna pozícia"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "zmeň {PROPERTY} pre {GROUP} o {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "všetky",
+        "\"ALIEN\"": "mimozemšťania",
+        "\"BEAR\"": "medvedi",
+        "\"CAT\"": "mačiek",
+        "\"DOG\"": "psov",
+        "\"DUCK\"": "kačky",
+        "\"FROG\"": "žaby",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananásy",
+        "\"ROBOT\"": "roboti",
+        "\"SHARK\"": "žraloci",
+        "\"SLOTH\"": "leňochodi",
+        "\"UNICORN\"": "jednorožci"
+      },
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"width\"": "šírka",
+        "\"height\"": "výška",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "horizontálna pozícia",
+        "\"y\"": "vertikálna pozícia"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "{GROUP} urobte {MOVE} \n{DIR} jeden krát",
+    "options": {
+      "GROUP": {
+        "sprites": "všetky",
+        "\"ALIEN\"": "mimozemšťania",
+        "\"BEAR\"": "medvedi",
+        "\"CAT\"": "mačiek",
+        "\"DOG\"": "psov",
+        "\"DUCK\"": "kačky",
+        "\"FROG\"": "žaby",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananásy",
+        "\"ROBOT\"": "roboti",
+        "\"SHARK\"": "žraloci",
+        "\"SLOTH\"": "leňochodi",
+        "\"UNICORN\"": "jednorožci"
+      },
+      "MOVE": {
+        "\"rand\"": "(Náhodný)",
+        "MOVES.XBend": "Bend",
+        "MOVES.Roll": "Body Roll",
+        "MOVES.XClapSide": "Tlesk",
+        "MOVES.ClapHigh": "Vysoký Tlesk",
+        "MOVES.Dab": "Dab",
+        "MOVES.XFever": "Disco",
+        "MOVES.DoubleJam": "Double Down",
+        "MOVES.Drop": "Špagát",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.XHeadHips": "Hlava + Boky",
+        "MOVES.XHop": "Hop",
+        "MOVES.XHighKick": "Kick",
+        "MOVES.XKnee": "Knee",
+        "MOVES.XKneel": "Kneel",
+        "MOVES.XOle": "Ole",
+        "MOVES.XArmsSide": "Reach",
+        "MOVES.XSlide": "Slide",
+        "MOVES.Kick": "Star",
+        "MOVES.XArmsUp": "Stretch",
+        "MOVES.ThisOrThat": "This or That",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Žiadne"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "{SPRITE} urob {MOVE} \n{DIR} jeden krát",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "(Náhodný)",
+        "MOVES.XBend": "Bend",
+        "MOVES.Roll": "Body Roll",
+        "MOVES.XClapSide": "Tlesk",
+        "MOVES.ClapHigh": "Vysoký Tlesk",
+        "MOVES.Dab": "Dab",
+        "MOVES.XFever": "Disco",
+        "MOVES.DoubleJam": "Double Down",
+        "MOVES.Drop": "Špagát",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.XHeadHips": "Hlava + Boky",
+        "MOVES.XHop": "Hop",
+        "MOVES.XHighKick": "Kick",
+        "MOVES.XKnee": "Knee",
+        "MOVES.XKneel": "Kneel",
+        "MOVES.XOle": "Ole",
+        "MOVES.XArmsSide": "Reach",
+        "MOVES.XSlide": "Slide",
+        "MOVES.Kick": "Star",
+        "MOVES.XArmsUp": "Stretch",
+        "MOVES.ThisOrThat": "This or That",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Žiadne"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "opakuj každé {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "takty",
+        "\"seconds\"": "sekundy"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "získaj {RANGE}",
+    "options": {
+      "RANGE": {
+        "\"low\"": "basy",
+        "\"mid\"": "stredy",
+        "\"high\"": "výšky"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "aktuálny čas v {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "takty",
+        "\"seconds\"": "sekundy"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "ak {SPRITE} robí {DANCE}\n{DO1} {DO2}",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "Vysoký Tlesk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Double Down",
+        "MOVES.Drop": "Špagát",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Roll": "Body Roll",
+        "MOVES.Kick": "Star",
+        "MOVES.ThisOrThat": "This or That",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Žiadne"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "{SPRITE} skoč {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "hore",
+        "{x: 200, y: 300}": "dole",
+        "{x: 100, y: 200}": "vľavo",
+        "{x: 300, y: 200}": "vpravo",
+        "{x: 200, y: 200}": "v strede",
+        "{x: 100, y: 100}": "vľavo hore",
+        "{x: 300, y: 100}": "vpravo hore",
+        "{x: 100, y: 300}": "vľavo dole",
+        "{x: 300, y: 300}": "vpravo dole",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "náhodný"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "skočiť {GROUP} na {LOCATION}",
+    "options": {
+      "GROUP": {
+        "sprites": "všetky",
+        "\"ALIEN\"": "mimozemšťania",
+        "\"BEAR\"": "medvedi",
+        "\"CAT\"": "mačiek",
+        "\"DOG\"": "psov",
+        "\"DUCK\"": "kačky",
+        "\"FROG\"": "žaby",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananásy",
+        "\"ROBOT\"": "roboti",
+        "\"SHARK\"": "žraloci",
+        "\"SLOTH\"": "leňochodi",
+        "\"UNICORN\"": "jednorožci"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "hore",
+        "{x: 200, y: 300}": "dole",
+        "{x: 100, y: 200}": "vľavo",
+        "{x: 300, y: 200}": "vpravo",
+        "{x: 200, y: 200}": "v strede",
+        "{x: 100, y: 100}": "vľavo hore",
+        "{x: 300, y: 100}": "vpravo hore",
+        "{x: 100, y: 300}": "vľavo dole",
+        "{x: 300, y: 300}": "vpravo dole",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "náhodný"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "rozmiestni {GROUP} ako {FORMAT}",
+    "options": {
+      "GROUP": {
+        "sprites": "všetky",
+        "\"ALIEN\"": "mimozemšťania",
+        "\"BEAR\"": "medvedi",
+        "\"CAT\"": "mačiek",
+        "\"DOG\"": "psov",
+        "\"DUCK\"": "kačky",
+        "\"FROG\"": "žaby",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananásy",
+        "\"ROBOT\"": "roboti",
+        "\"SHARK\"": "žraloci",
+        "\"SLOTH\"": "leňochodi",
+        "\"UNICORN\"": "jednorožci"
+      },
+      "FORMAT": {
+        "\"border\"": "okraj",
+        "\"inner\"": "vnútorný štvorec",
+        "\"diamond\"": "diamant",
+        "\"circle\"": "kruh",
+        "\"grid\"": "mriežka",
+        "\"top\"": "horný riadok",
+        "\"row\"": "riadok",
+        "\"bottom\"": "spodný riadok",
+        "\"left\"": "ľavý stĺpec",
+        "\"column\"": "stĺpec",
+        "\"right\"": "pravý stĺpec",
+        "\"x\"": "krížom-krážom",
+        "\"plus\"": "plus",
+        "\"spiral\"": "špirála",
+        "\"infinity\"": "",
+        "\"random\"": "náhodný"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "vytvoriť nový {COSTUME} na {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "mimozemšťan",
+        "\"BEAR\"": "medveď",
+        "\"CAT\"": "mačka",
+        "\"DOG\"": "pes",
+        "\"DUCK\"": "kačica",
+        "\"FROG\"": "Žaba",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananás",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "žralok",
+        "\"SLOTH\"": "leňochod",
+        "\"UNICORN\"": "jednorožec"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "hore",
+        "{x: 200, y: 300}": "dole",
+        "{x: 100, y: 200}": "vľavo",
+        "{x: 300, y: 200}": "vpravo",
+        "{x: 200, y: 200}": "v strede",
+        "{x: 100, y: 100}": "vľavo hore",
+        "{x: 300, y: 100}": "vpravo hore",
+        "{x: 100, y: 300}": "vľavo dole",
+        "{x: 300, y: 300}": "vpravo dole",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "náhodný"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "vytvor {COSTUME} s menom {NAME} s umiestnením {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "mimozemšťan",
+        "\"BEAR\"": "medveď",
+        "\"CAT\"": "mačka",
+        "\"DOG\"": "pes",
+        "\"DUCK\"": "kačica",
+        "\"FROG\"": "Žaba",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananás",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "žralok",
+        "\"SLOTH\"": "leňochod",
+        "\"UNICORN\"": "jednorožec"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "hore",
+        "{x: 200, y: 300}": "dole",
+        "{x: 100, y: 200}": "vľavo",
+        "{x: 300, y: 200}": "vpravo",
+        "{x: 200, y: 200}": "v strede",
+        "{x: 100, y: 100}": "vľavo hore",
+        "{x: 300, y: 100}": "vpravo hore",
+        "{x: 100, y: 300}": "vľavo dole",
+        "{x: 300, y: 300}": "vpravo dole",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "náhodný"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "vytvor {N} nových {COSTUME} \ns usporiadaním {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "mimozemšťania",
+        "\"BEAR\"": "medvedi",
+        "\"CAT\"": "mačiek",
+        "\"DOG\"": "psov",
+        "\"DUCK\"": "kačky",
+        "\"FROG\"": "žaby",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananásy",
+        "\"ROBOT\"": "roboti",
+        "\"SHARK\"": "žraloci",
+        "\"SLOTH\"": "leňochodi",
+        "\"UNICORN\"": "jednorožci"
+      },
+      "LAYOUT": {
+        "\"border\"": "okraj",
+        "\"inner\"": "vnútorný štvorec",
+        "\"diamond\"": "diamant",
+        "\"circle\"": "kruh",
+        "\"grid\"": "mriežka",
+        "\"top\"": "horný riadok",
+        "\"row\"": "riadok",
+        "\"bottom\"": "spodný riadok",
+        "\"left\"": "ľavý stĺpec",
+        "\"column\"": "stĺpec",
+        "\"right\"": "pravý stĺpec",
+        "\"x\"": "krížom-krážom",
+        "\"plus\"": "plus",
+        "\"spiral\"": "špirála",
+        "\"infinity\"": "",
+        "\"random\"": "náhodný"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": "zmiešaj {COLOR1} a {COLOR2}"
+  },
+  "Dancelab_randomColor": {
+    "text": "náhodná farba"
+  },
+  "Dancelab_setBackground": {
+    "text": "nastav farbu pozadia {COLOR}"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "nastav efekt pozadia {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Žiadne",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "(Náhodný)",
+        "\"circles\"": "Kruhy",
+        "\"color_cycle\"": "Farby",
+        "\"diamonds\"": "Diamanty",
+        "\"disco_ball\"": "Disco guľa",
+        "\"fireworks\"": "Ohňostroj",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kaleidoskop",
+        "\"lasers\"": "Laserový tanečný parket",
+        "\"splatter\"": "Fŕkanie farby",
+        "\"rainbow\"": "Dúha",
+        "\"snowflakes\"": "Sneh",
+        "\"text\"": "Názvy pesničiek",
+        "\"galaxy\"": "Vesmír",
+        "\"sparkles\"": "Trblietky",
+        "\"spiral\"": "Špirála",
+        "\"disco\"": "Štvorce",
+        "\"stars\"": "Hviezdy"
+      },
+      "PALETTE": {
+        "\"rave\"": "Čierna a biela",
+        "\"cool\"": "Chladný",
+        "\"electronic\"": "Elektro",
+        "\"iceCream\"": "Zmrzlina",
+        "\"default\"": "Svetlý",
+        "\"neon\"": "Neón",
+        "\"tropical\"": "Trópy",
+        "\"vintage\"": "Vintage",
+        "\"warm\"": "Teplý"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "nastav efekt pozadia\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Žiadne",
+        "\"rand\"": "(Náhodný)",
+        "\"circles\"": "Kruhy",
+        "\"quads\"": "Uhly",
+        "\"color_cycle\"": "Farby",
+        "\"diamonds\"": "Diamanty",
+        "\"disco_ball\"": "Disco guľa",
+        "\"fireworks\"": "Ohňostroj",
+        "\"flowers\"": "Kvety",
+        "\"growing_stars\"": "Rastúce hviezdy",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kaleidoskop",
+        "\"lasers\"": "Laserový tanečný parket",
+        "\"splatter\"": "Fŕkanie farby",
+        "\"rainbow\"": "Dúha",
+        "\"ripples_random\"": "Náhodné vlnky",
+        "\"ripples\"": "Vlnky",
+        "\"snowflakes\"": "Sneh",
+        "\"text\"": "Názvy pesničiek",
+        "\"squiggles\"": "Haky - baky",
+        "\"galaxy\"": "Vesmír",
+        "\"sparkles\"": "Trblietky",
+        "\"spiral\"": "Špirála",
+        "\"disco\"": "Štvorce",
+        "\"stars\"": "Hviezdy",
+        "\"music_wave\"": "Vlny"
+      },
+      "PALETTE": {
+        "\"rave\"": "Čierna a biela",
+        "\"cool\"": "Chladný",
+        "\"electronic\"": "Elektro",
+        "\"iceCream\"": "Zmrzlina",
+        "\"default\"": "Svetlý",
+        "\"neon\"": "Neón",
+        "\"tropical\"": "Trópy",
+        "\"vintage\"": "Vintage",
+        "\"warm\"": "Teplý"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "nastav efekt pozadia\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Žiadne",
+        "\"rand\"": "(Náhodný)",
+        "\"quads\"": "Uhly",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "Kruhy",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "Farby",
+        "\"diamonds\"": "Diamanty",
+        "\"disco_ball\"": "Disco guľa",
+        "\"fireworks\"": "Ohňostroj",
+        "\"flowers\"": "Kvety",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "Rastúce hviezdy",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kaleidoskop",
+        "\"lasers\"": "Laserový tanečný parket",
+        "\"splatter\"": "Fŕkanie farby",
+        "\"rainbow\"": "Dúha",
+        "\"ripples_random\"": "Náhodné vlnky",
+        "\"ripples\"": "Vlnky",
+        "\"snowflakes\"": "Sneh",
+        "\"text\"": "Názvy pesničiek",
+        "\"galaxy\"": "Vesmír",
+        "\"sparkles\"": "Trblietky",
+        "\"spiral\"": "Špirála",
+        "\"disco\"": "Štvorce",
+        "\"squiggles\"": "Haky - baky",
+        "\"starburst\"": "Žiara",
+        "\"stars\"": "Hviezdy",
+        "\"music_wave\"": "Vlny"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "Čierna a biela",
+        "\"cool\"": "Chladný",
+        "\"electronic\"": "Elektro",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "Zmrzlina",
+        "\"default\"": "Svetlý",
+        "\"neon\"": "Neón",
+        "\"ocean\"": "Oceán",
+        "\"rainbow\"": "Dúha",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "Trópy",
+        "\"twinkling\"": "",
+        "\"vintage\"": "Vintage",
+        "\"warm\"": "Teplý",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "nastav {SPRITE} rýchlosť tanca na {SPEED}",
+    "options": {
+      "SPEED": {
+        "4": "veľmi rýchlo",
+        "2": "rýchlo",
+        "1": "normálny",
+        "0.5": "pomaly",
+        "0.25": "veľmi pomaly"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "nastav {GROUP} rýchlosť tanca na {SPEED}",
+    "options": {
+      "GROUP": {
+        "sprites": "všetky",
+        "\"ALIEN\"": "mimozemšťania",
+        "\"BEAR\"": "medvedi",
+        "\"CAT\"": "mačiek",
+        "\"DOG\"": "psov",
+        "\"DUCK\"": "kačky",
+        "\"FROG\"": "žaby",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananásy",
+        "\"ROBOT\"": "roboti",
+        "\"SHARK\"": "žraloci",
+        "\"SLOTH\"": "leňochodi",
+        "\"UNICORN\"": "jednorožci"
+      },
+      "SPEED": {
+        "4": "veľmi rýchlo",
+        "2": "rýchlo",
+        "1": "normálny",
+        "0.5": "pomaly",
+        "0.25": "veľmi pomaly"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "nastav efekt popredia {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Žiadne",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "(Náhodný)",
+        "\"bubbles\"": "Bubliny",
+        "\"confetti\"": "Konfety",
+        "\"hearts_red\"": "Srdiečka",
+        "\"music_notes\"": "Noty",
+        "\"pineapples\"": "Ananásov",
+        "\"pizzas\"": "Pizza",
+        "\"smiling_poop\"": "Hovienka",
+        "\"rain\"": "Dážď",
+        "\"floating_rainbows\"": "Dúhy",
+        "\"smile_face\"": "Smajlíci",
+        "\"spotlight\"": "Reflektor",
+        "\"color_lights\"": "Javiskové svetlá",
+        "\"raining_tacos\"": "Tacos"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "nastav efekt popredia {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Žiadne",
+        "\"rand\"": "(Náhodný)",
+        "\"bubbles\"": "Bubliny",
+        "\"hearts_colorful\"": "Farebné srdcia",
+        "\"confetti\"": "Konfety",
+        "\"emojis\"": "Emotikony",
+        "\"hearts_red\"": "Srdiečka",
+        "\"music_notes\"": "Noty",
+        "\"paint_drip\"": "Kvapkanie farby",
+        "\"pineapples\"": "Ananásov",
+        "\"pizzas\"": "Pizza",
+        "\"smiling_poop\"": "Hovienka",
+        "\"rain\"": "Dážď",
+        "\"floating_rainbows\"": "Dúhy",
+        "\"smile_face\"": "Smajlíci",
+        "\"spotlight\"": "Reflektor",
+        "\"color_lights\"": "Javiskové svetlá",
+        "\"exploding_stars\"": "Žiara",
+        "\"raining_tacos\"": "Tacos"
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "Body Roll",
+        "\"clap_high\"": "Vysoký Tlesk",
+        "\"dab\"": "Dab",
+        "\"double_jam\"": "Double Down",
+        "\"drop\"": "Špagát",
+        "\"floss\"": "Floss",
+        "\"fresh\"": "Fresh",
+        "\"clown\"": "Gangnam",
+        "\"kick\"": "Star",
+        "\"this_or_that\"": "This or That",
+        "\"thriller\"": "",
+        "\"rest\"": "Žiadne"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "nastav {SPRITE} {PROPERTY} na {VAL} ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"width\"": "šírka",
+        "\"height\"": "výška",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "horizontálna pozícia",
+        "\"y\"": "vertikálna pozícia"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "nastav {GROUP} {PROPERTY} na {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "všetky",
+        "\"ALIEN\"": "mimozemšťania",
+        "\"BEAR\"": "medvedi",
+        "\"CAT\"": "mačiek",
+        "\"DOG\"": "psov",
+        "\"DUCK\"": "kačky",
+        "\"FROG\"": "žaby",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananásy",
+        "\"ROBOT\"": "roboti",
+        "\"SHARK\"": "žraloci",
+        "\"SLOTH\"": "leňochodi",
+        "\"UNICORN\"": "jednorožci"
+      },
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"width\"": "šírka",
+        "\"height\"": "výška",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "horizontálna pozícia",
+        "\"y\"": "vertikálna pozícia",
+        "\"tint\"": "sfarbenie"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "nastav náhodne {SPRITE} {PROPERTY}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"width\"": "šírka",
+        "\"height\"": "výška",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "horizontálna pozícia",
+        "\"y\"": "vertikálna pozícia",
+        "\"tint\"": "sfarbenie"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "nastav náhodne {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "sprites": "všetky",
+        "\"ALIEN\"": "mimozemšťania",
+        "\"BEAR\"": "medvedi",
+        "\"CAT\"": "mačiek",
+        "\"DOG\"": "psov",
+        "\"DUCK\"": "kačky",
+        "\"FROG\"": "žaby",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananásy",
+        "\"ROBOT\"": "roboti",
+        "\"SHARK\"": "žraloci",
+        "\"SLOTH\"": "leňochodi",
+        "\"UNICORN\"": "jednorožci"
+      },
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"width\"": "šírka",
+        "\"height\"": "výška",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "horizontálna pozícia",
+        "\"y\"": "vertikálna pozícia",
+        "\"tint\"": "sfarbenie"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "nastav {SPRITE} sfarbenie na {VAL}"
+  },
+  "Dancelab_setTintEach": {
+    "text": "nastav {THIS} sfarbenie na {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "všetky",
+        "\"ALIEN\"": "mimozemšťania",
+        "\"BEAR\"": "medvedi",
+        "\"CAT\"": "mačiek",
+        "\"DOG\"": "psov",
+        "\"DUCK\"": "kačky",
+        "\"FROG\"": "žaby",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananásy",
+        "\"ROBOT\"": "roboti",
+        "\"SHARK\"": "žraloci",
+        "\"SLOTH\"": "leňochodi",
+        "\"UNICORN\"": "jednorožci"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "nastav {THIS} sfarbenie na {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "všetky",
+        "\"ALIEN\"": "mimozemšťania",
+        "\"BEAR\"": "medvedi",
+        "\"CAT\"": "mačiek",
+        "\"DOG\"": "psov",
+        "\"DUCK\"": "kačky",
+        "\"FROG\"": "žaby",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananásy",
+        "\"ROBOT\"": "roboti",
+        "\"SHARK\"": "žraloci",
+        "\"SLOTH\"": "leňochodi",
+        "\"UNICORN\"": "jednorožci"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "nastav {SPRITE} sfarbenie na {VAL}"
+  },
+  "Dancelab_setVisible": {
+    "text": "nastav {SPRITE} viditeľnosť na {VISIBILITY}",
+    "options": {
+      "VISIBILITY": {
+        "true": "viditeľný",
+        "false": "neviditeľný"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "nastav {THIS} viditeľnosť na {VISIBILITY}",
+    "options": {
+      "THIS": {
+        "sprites": "všetky",
+        "\"ALIEN\"": "mimozemšťania",
+        "\"BEAR\"": "medvedi",
+        "\"CAT\"": "mačiek",
+        "\"DOG\"": "psov",
+        "\"DUCK\"": "kačky",
+        "\"FROG\"": "žaby",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananásy",
+        "\"ROBOT\"": "roboti",
+        "\"SHARK\"": "žraloci",
+        "\"SLOTH\"": "leňochodi",
+        "\"UNICORN\"": "jednorožci"
+      },
+      "VISIBILITY": {
+        "true": "viditeľný",
+        "false": "neviditeľný"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "{SPRITE} začne {PROPERTY} nasledovať {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"width\"": "šírka",
+        "\"height\"": "výška",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "horizontálna pozícia",
+        "\"y\"": "vertikálna pozícia",
+        "\"tint\"": "sfarbenie"
+      },
+      "RANGE": {
+        "\"bass\"": "basy",
+        "\"mid\"": "stredy",
+        "\"treble\"": "výšky"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "{GROUP} začať {PROPERTY} nasledovať {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "všetky",
+        "\"ALIEN\"": "mimozemšťania",
+        "\"BEAR\"": "medvedi",
+        "\"CAT\"": "mačiek",
+        "\"DOG\"": "psov",
+        "\"DUCK\"": "kačky",
+        "\"FROG\"": "žaby",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananásy",
+        "\"ROBOT\"": "roboti",
+        "\"SHARK\"": "žraloci",
+        "\"SLOTH\"": "leňochodi",
+        "\"UNICORN\"": "jednorožci"
+      },
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"width\"": "šírka",
+        "\"height\"": "výška",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "horizontálna pozícia",
+        "\"y\"": "vertikálna pozícia",
+        "\"tint\"": "sfarbenie"
+      },
+      "RANGE": {
+        "\"bass\"": "basy",
+        "\"mid\"": "stredy",
+        "\"treble\"": "výšky"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "{SPRITE} prestane {PROPERTY} nasledovať {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"width\"": "šírka",
+        "\"height\"": "výška",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "horizontálna pozícia",
+        "\"y\"": "vertikálna pozícia",
+        "\"direction\"": "smer pohybu",
+        "\"tint\"": "sfarbenie"
+      },
+      "RANGE": {
+        "\"bass\"": "basy",
+        "\"mid\"": "stredy",
+        "\"treble\"": "výšky"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "{GROUP} prestať {PROPERTY} nasledovať {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "všetky",
+        "\"ALIEN\"": "mimozemšťania",
+        "\"BEAR\"": "medvedi",
+        "\"CAT\"": "mačiek",
+        "\"DOG\"": "psov",
+        "\"DUCK\"": "kačky",
+        "\"FROG\"": "žaby",
+        "\"MOOSE\"": "los",
+        "\"PINEAPPLE\"": "ananásy",
+        "\"ROBOT\"": "roboti",
+        "\"SHARK\"": "žraloci",
+        "\"SLOTH\"": "leňochodi",
+        "\"UNICORN\"": "jednorožci"
+      },
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"width\"": "šírka",
+        "\"height\"": "výška",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "horizontálna pozícia",
+        "\"y\"": "vertikálna pozícia",
+        "\"direction\"": "smer pohybu",
+        "\"tint\"": "sfarbenie"
+      },
+      "RANGE": {
+        "\"bass\"": "basy",
+        "\"mid\"": "stredy",
+        "\"treble\"": "výšky"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "preložiť {STRING}",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "Vlny",
+        "\"ripples\"": "Vlnky",
+        "\"ripples_random\"": "Náhodné vlnky",
+        "\"quads\"": "Uhly",
+        "\"flowers\"": "Kvety",
+        "\"popsicles\"": "Lízatká",
+        "\"squiggles\"": "Haky - baky",
+        "\"growing_stars\"": "Rastúce hviezdy",
+        "\"emojis\"": "Emotikony",
+        "\"hearts_colorful\"": "Srdiečka",
+        "\"paint_drio\"": "Kvapkanie farby",
+        "\"exploding_stars\"": "Žiara",
+        "\"row_top\"": "horný riadok",
+        "\"row_bottom\"": "spodný riadok",
+        "\"column_left\"": "ľavý stĺpec",
+        "\"column_right\"": "pravý stĺpec",
+        "\"diamond\"": "diamant",
+        "\"mural\"": "Maľba",
+        "\"safari\"": "Safari",
+        "\"network\"": "Sieť",
+        "\"highway\"": "Dialnica",
+        "\"stream\"": "Prúd",
+        "\"tile\"": "Dlaždica",
+        "\"shadow\"": "Tieň",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "pri stlačení {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "hore",
+        "\"left\"": "vľavo",
+        "\"down\"": "dole",
+        "\"right\"": "vpravo",
+        "\"space\"": "vesmír",
+        "\"enter\"": "enter",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "keď {RANGE} vrcholia",
+    "options": {
+      "RANGE": {
+        "0": "basy",
+        "1": "stredy",
+        "2": "výšky"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "nastavenie"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "nastavenie"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "Macklemore - Can't Hold Us",
+        "\"hammer\"": "MC Hammer - U Can't Touch This",
+        "\"peas\"": "The Black Eyed Peas - I Got a Feeling"
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "Mikroskop má {INPUT1}",
+    "options": {
+      "INPUT1": {
+        "1": "citrónová šťava",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "vykonaj efekt {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Bubliny",
+        "\"confetti\"": "Konfety",
+        "\"hearts\"": "srdcia",
+        "\"emojis\"": "Veselé emodži",
+        "\"rain\"": "dážď",
+        "\"starburst\"": "Žiara",
+        "\"glass\"": "Rozbíjanie skla",
+        "\"twinkling\"": "Blikanie"
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "citrónová šťava",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "Veľké",
+        "\"small\"": "Malé"
+      },
+      "COLOR": {
+        "\"blue\"": "modrá",
+        "\"red\"": "červená"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": "Komunikovať {VAR1} s {SPRITE1COSTUME}"
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": "vytvoriť {NUM} nové {ANIMATION_NAME} postavičky  {BEHAVIOR}"
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": "predstaviť {NUM} nové {ANIMATION_NAME} postavičky [BEHAVIOR][2]"
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": "{SPRITE} povedz {TEXT1}"
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "nízke",
+        "-0.5": "stredný",
+        "-1": "vysoké"
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "playSound {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "odrazenie",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "bublina",
+        "'sound://category_collect/clicky_crunch.mp3'": "chrúmať",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "harfa",
+        "'sound://category_digital/jump_7.mp3'": "skoč",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "magické kúzlo",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "pop",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "hviezdny prach",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "tónový hit",
+        "'sound://category_collect/trill_stings.mp3'": "pospevovať",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "trblietanie"
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "Malé",
+        "13": "stredný",
+        "17": "veľký"
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "hráč",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "hráč",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "hráč",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "sprajt {SPRITE} začne {BEHAVIOR}"
+  },
+  "gamelab_addTarget": {
+    "text": "{SPRITE} dosiahne cieľ {TARGET}",
+    "options": {
+      "OPT": {
+        "\"follow\"": "Sleduj",
+        "\"avoid\"": "Vyhni sa"
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "po {N} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "sekundy",
+        "\"frames\"": "snímky"
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": "vyhýbanie sa cieľom"
+  },
+  "gamelab_beginCollectingData": {
+    "text": "pozbieraj {BREAK} hodnotu údajov {VALUE} so štítkom {LABEL}"
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": "{SPRITE} sa odrazí od {TARGET}"
+  },
+  "gamelab_changePropBy": {
+    "text": "zmeň {PROPERTY} {SPRITE} o {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "pozícia x",
+        "\"y\"": "pozícia y",
+        "\"direction\"": "smer pohybu",
+        "\"speed\"": "rýchlosť"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION} sa {SPRITE1} dotýka {SPRITE2}",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "keď",
+        "\"while\"": "pokiaľ"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "po kliknutí na {SPRITE}"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "točiť sa vpravo",
+        "new Behavior(spinning_left, [])": "točiť sa vľavo",
+        "new Behavior(fluttering, [])": "poskakovať",
+        "new Behavior(jittering, [])": "meniť veľkosť",
+        "new Behavior(wobbling, [])": "kolísať sa",
+        "new Behavior(wandering, [])": "túlať sa",
+        "new Behavior(patrolling, [])": "hliadkovať",
+        "new Behavior(moving_west_and_looping, [])": "posúvať sa na západ (s návratom)",
+        "new Behavior(moving_east_and_looping, [])": "posúvať sa na východ (s návratom)",
+        "new Behavior(moving_north_and_looping, [])": "posúvať sa na sever (s návratom)",
+        "new Behavior(moving_south_and_looping, [])": "posúvať sa na juh (s návratom)"
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "komentár: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": "počet {SPRITE}"
+  },
+  "gamelab_createNewSprite": {
+    "text": "vytvor nový sprajt\ns názvom {NAME}\ns kostýmom {COSTUME}\nna {LOCATION}"
+  },
+  "gamelab_destroy": {
+    "text": "odstráň {THIS}"
+  },
+  "gamelab_draggable": {
+    "text": "dať sa posúvať myšou"
+  },
+  "gamelab_drawLine": {
+    "text": "nakresli čiaru {COLOR}  {LOC1}  {LOC2}"
+  },
+  "gamelab_edgesDisplace": {
+    "text": "okraje zablokujú pohyb {SPRITE}"
+  },
+  "gamelab_everyInterval": {
+    "text": "opakuj každé {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "sekundy",
+        "\"frames\"": "snímky"
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": "nasledujúce ciele"
+  },
+  "gamelab_getAllSprites": {
+    "text": "všetky sprajty"
+  },
+  "gamelab_getCostume": {
+    "text": "postavy s kostýmom {SPRITE}"
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "pozícia x",
+        "\"y\"": "pozícia y",
+        "\"direction\"": "smer pohybu",
+        "\"tint\"": "sfarbenie",
+        "\"speed\"": "rýchlosť"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "{CHOICE} sprajt",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "tento",
+        "\"other\"": "iné"
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "čas v {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "sekundy",
+        "\"frames\"": "snímky"
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": "{SPRITE} kĺzať sa do {LOCATION}"
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "schovaj úvodnú obrazovku"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": "ak {NUM} ={VAL}\n{STATEMENT}"
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": "{SPRITE} má kostým {COSTUME}"
+  },
+  "gamelab_isKeyPressed": {
+    "text": "stlačíš {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "hore",
+        "\"down\"": "dole",
+        "\"left\"": "vľavo",
+        "\"right\"": "vpravo",
+        "\"space\"": "vesmír",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} sa dotýka okrajov"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": "{SPRITE} sa dotýka{TARGET} "
+  },
+  "gamelab_jumpTo": {
+    "text": "{SPRITE} skoč {LOCATION}"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} stlačíš {KEY}",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "keď",
+        "\"while\"": "pokiaľ"
+      },
+      "KEY": {
+        "\"up\"": "hore",
+        "\"down\"": "dole",
+        "\"left\"": "vľavo",
+        "\"right\"": "vpravo",
+        "\"space\"": "vesmír",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "rozmiestni {GROUP} ako {FORMAT}",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "okraj",
+        "\"circle\"": "kruh",
+        "\"grid\"": "mriežka",
+        "\"top\"": "horný riadok",
+        "\"row\"": "riadok",
+        "\"bottom\"": "spodný riadok",
+        "\"left\"": "ľavý stĺpec",
+        "\"column\"": "stĺpec",
+        "\"right\"": "pravý stĺpec"
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": "poloha x: {X} y: {Y}"
+  },
+  "gamelab_locationModifier": {
+    "text": "{DISTANCE} pixelov {DIRECTION} od {LOCATION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "sever",
+        "\"East\"": "východ",
+        "\"South\"": "juh",
+        "\"West\"": "západ"
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "poloha myši"
+  },
+  "gamelab_locationOf": {
+    "text": "poloha {SPRITE}"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "vytvor efekt {EFFECT} s {NUM} {ANIMATION_NAME}",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "výbuch",
+        "\"pop\"": "pop",
+        "\"rain\"": "dážď",
+        "\"spiral\"": "špirála"
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "vytvor nový sprajt {ANIMATION_NAME} na {LOCATION}"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "okraj",
+        "\"circle\"": "kruh",
+        "\"grid\"": "mriežka",
+        "\"top\"": "horný riadok",
+        "\"row\"": "riadok",
+        "\"bottom\"": "spodný riadok",
+        "\"left\"": "ľavý stĺpec",
+        "\"column\"": "stĺpec",
+        "\"right\"": "pravý stĺpec"
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": "vytvor nové sprajty {ANIMATION_NAME} v počte {NUM}"
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": "vytvor {NUM} nových {ANIMATION_NAME} postáv pri {LOCATION}"
+  },
+  "gamelab_makeProjectile": {
+    "text": "vytvoriť projektil\n{ANIMATION_NAME} z {LOCATION} s rýchlosťou {SPEED}v smere{DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "270": "hore",
+        "90": "dole",
+        "180": "vľavo",
+        "0": "vpravo"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "vytvor {NUM} nových {SIZE} {COSTUME} postáv",
+    "options": {
+      "SIZE": {
+        "100": "Veľké",
+        "50": "stredný",
+        "30": "Malé"
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "{SPRITE} smeruje {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "vpravo",
+        "\"left\"": "vľavo"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "poloha myši"
+  },
+  "gamelab_moveBackward": {
+    "text": "posuň {SPRITE} o {DISTANCE} pixelov dozadu"
+  },
+  "gamelab_moveForward": {
+    "text": "posuň {SPRITE} o {DISTANCE} pixelov dopredu"
+  },
+  "gamelab_moveInDirection": {
+    "text": "pohni {SPRITE} o {DISTANCE} pixelov na {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "sever",
+        "\"East\"": "východ",
+        "\"South\"": "juh",
+        "\"West\"": "západ"
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": "posuň {SPRITE} o {DISTANCE} pixelov smerom k {TARGET}"
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": "hliadkovať hore-dole"
+  },
+  "gamelab_playSound": {
+    "text": "playSound {SOUND}"
+  },
+  "gamelab_playSoundOptions": {
+    "text": "playSound {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "zvýraznenie",
+        "'sound://category_digital/boing_2.mp3'": "odrazenie",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "pop",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "trblietanie",
+        "'sound://category_app/app_button_1.mp3'": "tlačidlo",
+        "'sound://category_collect/clicky_crunch.mp3'": "chrúmať",
+        "'sound://category_swish/quick_swing.mp3'": "hojdanie",
+        "'sound://category_nature/summer_night_loop.mp3'": "letná noc",
+        "'sound://category_background/ocean_waves.mp3'": "oceánske vlny",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "plážové vlny",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "bublina",
+        "'sound://category_animals/bear.mp3'": "medveď",
+        "'sound://category_animals/cat.mp3'": "mačka",
+        "'sound://category_animals/cow.mp3'": "krava",
+        "'sound://category_animals/pig.mp3'": "prasa",
+        "'sound://category_animals/sheep.mp3'": "ovca",
+        "'sound://category_animals/goat.mp3'": "koza",
+        "'sound://category_animals/chicken.mp3'": "kurča",
+        "'sound://category_animals/rooster.mp3'": "kohút",
+        "'sound://category_animals/elephant.mp3'": "slon",
+        "'sound://category_animals/dolphin.mp3'": "delfín",
+        "'sound://category_nature/thunderstorm_1.mp3'": "búrka",
+        "'sound://category_animals/chick.mp3'": "kura",
+        "'sound://category_animals/dog.mp3'": "pes",
+        "'sound://category_animals/tiger.mp3'": "tiger",
+        "'sound://category_collect/trill_stings.mp3'": "pospevovať",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "harfa",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "ťukať",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "tónový hit",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "robotický prechod",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "hviezdny prach",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "mimozemská loď",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "magické kúzlo",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "vybrať",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "svojrázna basa",
+        "'sound://category_digital/jump_7.mp3'": "skoč"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "playSound {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "siréna",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "potlesk",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "skandovať",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "fandiť",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "kopať",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "dve zapískania",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": "píšťalka"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "playSound {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "čierna diera",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "guľový klaster",
+        "'sound://category_space/Carina_SFX.mp3'": "člnok",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "cassiopeia",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "krabia hmlovina",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "",
+        "'sound://category_space/Launch_SFX.mp3'": "spustiť",
+        "'sound://category_space/Lift_Off.mp3'": "zdvihnúť",
+        "'sound://category_space/Pillars_SFX.mp3'": "piliere",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "južný prstenec",
+        "'sound://category_space/Supernova_SFX.mp3'": "supernova",
+        "'sound://category_space/Tycho_SFX.mp3'": "tycho",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "posúvať sa pomocou kláves so šípkami",
+        "new Behavior(driving_with_arrow_keys, [])": "ovládať pomocou šípok",
+        "draggable()": "dať sa posúvať myšou"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "bod {SPRITE} {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "sever",
+        "\"East\"": "východ",
+        "\"South\"": "juh",
+        "\"West\"": "západ"
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "zobraz {TEXT}"
+  },
+  "gamelab_randColor": {
+    "text": "náhodná farba"
+  },
+  "gamelab_randomColor": {
+    "text": "náhodná farba"
+  },
+  "gamelab_randomLocation": {
+    "text": "náhodná poloha"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "{SPRITE} zastaví všetko"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "sprajt {SPRITE} zastaví {BEHAVIOR}"
+  },
+  "gamelab_removeTint": {
+    "text": "odstráň farbu z {THIS}"
+  },
+  "gamelab_repeatForever": {
+    "text": "opakuj donekonečna"
+  },
+  "gamelab_resetTimer": {
+    "text": "vynuluj časomieru"
+  },
+  "gamelab_setAnimation": {
+    "text": "zmeň kostým {THIS} na {ANIMATION}"
+  },
+  "gamelab_setBackground": {
+    "text": "nastav farbu pozadia {COLOR}"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "nastav pozadie na {IMG}",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "jaskyňa",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "mesto",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "súvislá tráva",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "ihrisko",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "púšť",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "púštna cesta",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "farmárska pôda",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "plávajúca tráva",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "predok domu",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "galaxia",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "mriežka",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "kuchyňa",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "obývačka",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "lúka",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "výhľad na park",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "borovice",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "dúha",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "sci-fi",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "futbalové ihrisko",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "úroveň",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "hviezdy",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "metro",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "slnko a dúha",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "slnečné prehánky",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "tenisové ihrisko",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "stromový ostrov",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "podzemný",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "pod vodou",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "zima",
+        "undefined": "žiadne"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "nastav pozadie na {IMG}"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "nastav veľkost novej postavy na {SIZE}",
+    "options": {
+      "SIZE": {
+        "100": "Veľké",
+        "75": "stredný",
+        "50": "Malé",
+        "25": "veľmi malé"
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "vykonaj efekt {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Bubliny",
+        "\"confetti\"": "Konfety",
+        "\"hearts\"": "srdcia",
+        "\"emojis\"": "Veselé emodži",
+        "\"rain\"": "dážď",
+        "\"starburst\"": "Žiara",
+        "\"glass\"": "Rozbíjanie skla",
+        "\"twinkling\"": "Blikanie"
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": "vyzvi užívateľa {QUESTION} a vlož do premennej {VAR}"
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": "vyzvi užívateľa {QUESTION} a vlož do premennej {VAR} s možnosťami {A}{B}"
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": "vyzvi užívateľa {QUESTION} pre premennú {VAR} s možnosťami {A}{B}{C}"
+  },
+  "gamelab_setProp": {
+    "text": "nastav {PROPERTY} {SPRITE} na {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "pozícia x",
+        "\"y\"": "pozícia y",
+        "\"direction\"": "smer pohybu",
+        "\"speed\"": "rýchlosť"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "nastav {SPRITE} {PROPERTY} na {SIZE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "veľkosť"
+      },
+      "SIZE": {
+        "100": "Veľké",
+        "75": "stredný",
+        "50": "Malé",
+        "25": "veľmi malé"
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "nastav {SPRITE} {PROPERTY} na {N}%",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"width\"": "šírka",
+        "\"height\"": "výška"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "nastav rýchlosť {SPRITE} na {SIZE}",
+    "options": {
+      "SIZE": {
+        "1": "",
+        "3": "pomaly",
+        "5": "normálny",
+        "7": "rýchlo",
+        "9": ""
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "zmeň farbu {THIS} na {COLOR}"
+  },
+  "gamelab_setupScoreboard": {
+    "text": "nakresli bodovú tabuľu\n{SPRITE1COSTUME}body{VAR1}{SPRITE2COSTUME}body{VAR2}cieľ{SPRITE3COSTUME}"
+  },
+  "gamelab_setupSim": {
+    "text": "nastav simuláciu s \n{SPRITE1N}{SPRITE1COSTUME}rýchlosť{SPRITE1SPEED}\n{SPRITE2N}{SPRITE2COSTUME}rýchlosť{SPRITE2SPEED}\nzbieranie\n{SPRITE3N}{SPRITE3COSTUME}"
+  },
+  "gamelab_showTitleScreen": {
+    "text": "zobraz úvodnú obrazovku {BREAK} s názvom {TITLE} a textom {SUBTITLE}"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION} klikneš na {SPRITE} ",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "keď",
+        "\"while\"": "pokiaľ"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": "{SPRITE} povedz {SPEECH}"
+  },
+  "gamelab_spriteSayTime": {
+    "text": "{SPRITE}povedz{TEXT1}počas{NUM}sekúnd"
+  },
+  "gamelab_spriteThink": {
+    "text": "{SPRITE} pomyslí si {SPEECH}"
+  },
+  "gamelab_spriteThinkTime": {
+    "text": "{SPRITE}pomyslí si {TEXT1}počas{NUM}sekúnd"
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "{SPRITE} pomyslí si {THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"Time to make friends with the sheep.\"": "",
+        "\"She'll never recognize me now.\"": "",
+        "\"This costume keeps me warm.\"": "",
+        "\"I am actually a wolf.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "{SPRITE} pomyslí si {THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm feeling sleepy.\"": "",
+        "\"No one could ever beat me.\"": "",
+        "\"I've done this race before.\"": "",
+        "\"My feet are bigger than Turtle's feet.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "{SPRITE} pomyslí si {THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm so hungry.\"": "",
+        "\"I'm a visitor in this town.\"": "",
+        "\"If we share, we'll all have something to eat. \"": "",
+        "\"I'll trick everyone into giving me their food.\"": ""
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": "{SPRITE} začne sa vyhýbať {TARGET}"
+  },
+  "gamelab_startFollowing": {
+    "text": "{SPRITE} začne nasledovať {TARGET}"
+  },
+  "gamelab_startGliding": {
+    "text": "{SPRITE} začne sa kĺzať"
+  },
+  "gamelab_stopAvoiding": {
+    "text": "{SPRITE} prestane sa vyhýbať ostatným postavám"
+  },
+  "gamelab_stopCollectingData": {
+    "text": "prestaň zbierať údaje"
+  },
+  "gamelab_stopFollowing": {
+    "text": "{SPRITE} prestane nasledovať ostatné postavy"
+  },
+  "gamelab_stopGliding": {
+    "text": "{SPRITE} prestane sa kĺzať"
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "sprajt {SPRITE} {TOGGLE} {BEHAVIOR}",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": "kotúľanie"
+  },
+  "gamelab_turn": {
+    "text": "otoč {SPRITE} {DIRECTION} o {N} stupňov",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "vpravo",
+        "\"left\"": "vľavo"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": "zobraz titulnú obrazovku {BREAK} názov {TITLE} farba {COLOR}"
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": "keď sú všetky otázky zodpovedané"
+  },
+  "gamelab_whenDownArrow": {
+    "text": "pri stlačení šípky dole"
+  },
+  "gamelab_whenKey": {
+    "text": "pri stlačení {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "hore",
+        "\"down\"": "dole",
+        "\"left\"": "vľavo",
+        "\"right\"": "vpravo",
+        "\"space\"": "vesmír",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "pri stlačení šípky vľavo"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": "keď premenná {VAR} zodpovedaná"
+  },
+  "gamelab_whenRightArrow": {
+    "text": "pri stlačení šípky vpravo"
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": "keď vytvorený sprajt {SPRITE}"
+  },
+  "gamelab_whenTouching": {
+    "text": "keď sa {SPRITE1} dotkne {SPRITE2}"
+  },
+  "gamelab_whenUpArrow": {
+    "text": "pri stlačení šípky hore"
+  },
+  "gamelab_whileDownArrow": {
+    "text": "pri stlačení šípky dole"
+  },
+  "gamelab_whileKey": {
+    "text": "pri stlačení {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "hore",
+        "\"down\"": "dole",
+        "\"left\"": "vľavo",
+        "\"right\"": "vpravo",
+        "\"space\"": "vesmír",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "pri stlačení šípky vľavo"
+  },
+  "gamelab_whileRightArrow": {
+    "text": "pri stlačení šípky vpravo"
+  },
+  "gamelab_whileTouching": {
+    "text": "keď sa {SPRITE1} dotkne {SPRITE2}"
+  },
+  "gamelab_whileUpArrow": {
+    "text": "pri stlačení šípky hore"
+  },
+  "gamelab_withPercentChance": {
+    "text": "ak {NUM}% šanca\n{STATEMENT}"
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": " {NUM} šanca\n {STATEMENT}",
+    "options": {
+      "NUM": {
+        "90": "veľmi vysoké",
+        "75": "vysoké",
+        "50": "50/50",
+        "25": "nízke",
+        "10": "veľmi nízke"
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": "x súradnica {SPRITE}"
+  },
+  "gamelab_yLocationOf": {
+    "text": "y súradnica {SPRITE}"
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "{GROUP} striedať každé {N} takty\nmedzi {MOVE1} a {MOVE2}",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Body Roll",
+        "MOVES.ClapHigh": "Vysoký Tlesk",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Double Down",
+        "MOVES.Drop": "Špagát",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Star",
+        "MOVES.ThisOrThat": "This or That",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Žiadne"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Body Roll",
+        "MOVES.ClapHigh": "Vysoký Tlesk",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Double Down",
+        "MOVES.Drop": "Špagát",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Star",
+        "MOVES.ThisOrThat": "This or That",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Žiadne"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "(Ďalší)",
+        "\"prev\"": "(Predchádzajúci)",
+        "\"rand\"": "(Náhodný)",
+        "MOVES.Roll": "Body Roll",
+        "MOVES.ClapHigh": "Vysoký Tlesk",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Double Down",
+        "MOVES.Drop": "Špagát",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Fresh",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Star",
+        "MOVES.ThisOrThat": "This or That",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Žiadne"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "zmeň {PROPERTY} pre {GROUP} o {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"width\"": "šírka",
+        "\"height\"": "výška",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "horizontálna pozícia",
+        "\"y\"": "vertikálna pozícia"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "v strede",
+        "{x: 200, y: 100}": "hore",
+        "{x: 200, y: 300}": "dole",
+        "{x: 100, y: 200}": "vľavo",
+        "{x: 300, y: 200}": "vpravo",
+        "{x: 100, y: 100}": "vľavo hore",
+        "{x: 300, y: 100}": "vpravo hore",
+        "{x: 100, y: 300}": "vľavo dole",
+        "{x: 300, y: 300}": "vpravo dole",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "náhodný"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "vytvor {N} nových {COSTUME} \ns usporiadaním {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "okraj",
+        "\"inner\"": "vnútorný štvorec",
+        "\"diamond\"": "diamant",
+        "\"circle\"": "kruh",
+        "\"grid\"": "mriežka",
+        "\"top\"": "horný riadok",
+        "\"row\"": "riadok",
+        "\"bottom\"": "spodný riadok",
+        "\"left\"": "ľavý stĺpec",
+        "\"column\"": "stĺpec",
+        "\"right\"": "pravý stĺpec",
+        "\"x\"": "krížom-krážom",
+        "\"plus\"": "plus",
+        "\"spiral\"": "špirála",
+        "\"infinity\"": "",
+        "\"random\"": "náhodný"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "nastav efekt pozadia\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Žiadne",
+        "\"rand\"": "(Náhodný)",
+        "\"quads\"": "Uhly",
+        "\"disco_ball\"": "Disco guľa",
+        "\"fireworks\"": "Ohňostroj",
+        "\"growing_stars\"": "Rastúce hviezdy",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kaleidoskop",
+        "\"lasers\"": "Laserový tanečný parket",
+        "\"splatter\"": "Fŕkanie farby",
+        "\"snowflakes\"": "Sneh",
+        "\"squiggles\"": "Haky - baky",
+        "\"galaxy\"": "Vesmír",
+        "\"sparkles\"": "Trblietky",
+        "\"spiral\"": "Špirála",
+        "\"stars\"": "Hviezdy"
+      },
+      "PALETTE": {
+        "\"rave\"": "Čierna a biela",
+        "\"cool\"": "Chladný",
+        "\"electronic\"": "Elektro",
+        "\"iceCream\"": "Zmrzlina",
+        "\"default\"": "Svetlý",
+        "\"neon\"": "Neón",
+        "\"tropical\"": "Trópy",
+        "\"vintage\"": "Vintage",
+        "\"warm\"": "Teplý"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "nastav {GROUP} {PROPERTY} na {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"width\"": "šírka",
+        "\"height\"": "výška",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "horizontálna pozícia",
+        "\"y\"": "vertikálna pozícia",
+        "\"tint\"": "sfarbenie"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "nastav náhodne {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"width\"": "šírka",
+        "\"height\"": "výška",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "horizontálna pozícia",
+        "\"y\"": "vertikálna pozícia",
+        "\"tint\"": "sfarbenie"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "sprajt {SPRITE} začne {BEHAVIOR}"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "pozícia x",
+        "\"y\"": "pozícia y",
+        "\"direction\"": "smer pohybu"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "hore",
+        "{x: 200, y: 300}": "dole",
+        "{x: 100, y: 200}": "vľavo",
+        "{x: 300, y: 200}": "vpravo",
+        "{x: 200, y: 200}": "v strede",
+        "{x: 100, y: 100}": "vľavo hore",
+        "{x: 300, y: 100}": "vpravo hore",
+        "{x: 100, y: 300}": "vľavo dole",
+        "{x: 300, y: 300}": "vpravo dole",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "pozícia x",
+        "\"y\"": "pozícia y",
+        "\"direction\"": "smer pohybu"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": "{SPRITE} práve {BEHAVIOR}"
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "náhodná farba"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "sprajt {SPRITE} zastaví {BEHAVIOR}"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "mesto",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "súvislá tráva",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "púštna cesta",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "farmárska pôda",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "plávajúca tráva",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "predok domu",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "kuchyňa",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "obývačka",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "lúka",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "výhľad na park",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "borovice",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "futbalové ihrisko",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "úroveň",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "metro",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "slnko a dúha",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "slnečné prehánky",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "tenisové ihrisko",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "stromový ostrov",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "podzemný"
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "veľkosť",
+        "\"rotation\"": "otočenie",
+        "\"x\"": "pozícia x",
+        "\"y\"": "pozícia y",
+        "\"direction\"": "smer pohybu"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "vpravo",
+        "\"left\"": "vľavo"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "",
+        "\"below\"": ""
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "nový sprajt {COSTUME} na {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "hore",
+        "{x: 200, y: 300}": "dole",
+        "{x: 100, y: 200}": "vľavo",
+        "{x: 300, y: 200}": "vpravo",
+        "{x: 200, y: 200}": "v strede",
+        "{x: 100, y: 100}": "vľavo hore",
+        "{x: 300, y: 100}": "vpravo hore",
+        "{x: 100, y: 300}": "vľavo dole",
+        "{x: 300, y: 300}": "vpravo dole",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "po kliknutí na {SPRITE}"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "pri stlačení {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "šípka hore",
+        "\"down\"": "šípka dole",
+        "\"left\"": "šípka vľavo",
+        "\"right\"": "šípka vpravo",
+        "\"space\"": "",
+        "\"w\"": "Z",
+        "\"a\"": "A",
+        "\"s\"": "J",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "šípka hore",
+        "\"down\"": "šípka dole",
+        "\"left\"": "šípka vľavo",
+        "\"right\"": "šípka vpravo",
+        "\"space\"": "",
+        "\"w\"": "Z",
+        "\"a\"": "A",
+        "\"s\"": "J",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": "po kliknutí myšou"
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "šípka hore",
+        "\"down\"": "šípka dole",
+        "\"left\"": "šípka vľavo",
+        "\"right\"": "šípka vpravo",
+        "\"space\"": ""
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "Mikroskop má {INPUT1}",
+    "options": {
+      "INPUT1": {
+        "1": "citrónová šťava",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "citrónová šťava",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "plný",
+        "new Behavior(liquid, [])": "kvapalina",
+        "new Behavior(wandering, [])": "plyn"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "Nastaviť {COSTUME} na {BEHAVIOR} správanie",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "tuhá častica ",
+        "\"liquid\"": "kvapalná častica",
+        "\"gas\"": "plynná častica"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "tuhá častica ",
+        "\"liquid\"": "kvapalná častica",
+        "\"gas\"": "plynná častica"
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "",
+        "\"beaded\"": "",
+        "\"brick\"": "tehla",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "oheň",
+        "\"flowers\"": "kvety",
+        "\"gilded\"": "",
+        "\"hearts\"": "srdcia",
+        "\"iceCream\"": "Zmrzlina",
+        "\"leaves\"": "listy",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "dúha",
+        "\"stars\"": "hviezdy",
+        "\"swirls\"": "",
+        "\"waves\"": "vlny",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": "pridať riadok {LINE}"
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": "animácia textu"
+  },
+  "Poetry_destroy": {
+    "text": "odstráň {ANIMATION_NAME}"
+  },
+  "Poetry_glideTo": {
+    "text": "{SPRITE} kĺzať sa do {LOCATION}"
+  },
+  "Poetry_hideText": {
+    "text": "skryť text"
+  },
+  "Poetry_makeBurst": {
+    "text": "vytvor efekt {EFFECT} s {NUM} {ANIMATION_NAME}",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "výbuch",
+        "\"pop\"": "pop",
+        "\"rain\"": "dážď",
+        "\"spiral\"": "špirála"
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "vytvor nový sprajt {ANIMATION_NAME} na {LOCATION}"
+  },
+  "Poetry_makeNumSprites": {
+    "text": "vytvor nové sprajty {ANIMATION_NAME} v počte {NUM}"
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "Calm",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "táborák",
+        "\"sound://category_nature/rain_loop.mp3\"": "Drizzle",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "les",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "Haunted",
+        "\"sound://category_background/inside_plane.mp3\"": "Hum",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "Mission",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "noc",
+        "\"sound://category_background/ocean_waves.mp3\"": "oceán",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "dažďový les",
+        "\"sound://category_background/repitition.mp3\"": "Riding",
+        "\"sound://category_background/wavering_wind.mp3\"": "ospalý",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "pomaly",
+        "\"sound://category_background/waterfall.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "playSound {SOUND}",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "zvonček",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "odrazenie",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "bublina",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "Chatter",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "Deflate",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "Fail",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "Flutter",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "skoč",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "svetlo",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "Poof",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "Scan",
+        "\"sound://category_background/typewriter.mp3\"": "Písací stroj",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "Vibrant",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "Win",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "Whirl",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": "Wind Chimes"
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": "nastav autora {AUTHOR}"
+  },
+  "Poetry_setBackground": {
+    "text": "nastav farbu pozadia {COLOR}"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "nastav pozadie na {EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "Zakvitnuté",
+        "\"bubbles\"": "Bubliny",
+        "\"clouds\"": "oblačno",
+        "\"confetti\"": "Konfety",
+        "\"darkCircles\"": "Blednutie",
+        "\"fadeColors\"": "Zamrznuté",
+        "\"hearts\"": "srdcia",
+        "\"space\"": "Vesmír",
+        "\"rain\"": "dážď",
+        "\"ripples\"": "Vlnky",
+        "\"colors\"": "Farby",
+        "\"stars\"": "Hviezdy",
+        "\"squiggles\"": "Haky - baky"
+      },
+      "PALETTE": {
+        "\"autumn\"": "Jeseň",
+        "\"sunrise\"": "Svitanie",
+        "\"sunset\"": "Súmrak",
+        "\"grayscale\"": "Odtiene šedej",
+        "\"ocean\"": "oceán",
+        "\"rainbow\"": "dúha",
+        "\"roses\"": "Ruže",
+        "\"sky\"": "Obloha",
+        "\"spring\"": "pružina",
+        "\"summer\"": "Leto",
+        "\"winter\"": "zima"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "nastav pozadie na {IMG}"
+  },
+  "Poetry_setFont": {
+    "text": "nastav písmo {FONT}",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "Arial",
+        "\"Arial Black\"": "Arial Black",
+        "\"Courier\"": "Courier",
+        "\"Cursive\"": "Ručné písmo",
+        "\"Impact\"": "Impact",
+        "\"Georgia\"": "Georgia",
+        "\"Times\"": "Times"
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": "nastav farbu textu {FILL}"
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "vykonaj efekt {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Bubliny",
+        "\"confetti\"": "Konfety",
+        "\"hearts\"": "srdcia",
+        "\"emojis\"": "Veselé emodži",
+        "\"rain\"": "dážď",
+        "\"starburst\"": "Žiara",
+        "\"glass\"": "Rozbíjanie skla",
+        "\"twinkling\"": "Blikanie"
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": "nastav veľkosť {SPRITE} na {VAL}"
+  },
+  "Poetry_setTextEffect": {
+    "text": "nastav efekt textu {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "zblednúť",
+        "\"flyLeft\"": "prelet zľava",
+        "\"flyRight\"": "prelet sprava",
+        "\"flyTop\"": "prelet zhora",
+        "\"flyBottom\"": "prelet zdola",
+        "\"typewriter\"": "Písací stroj"
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": "nastav názov {TITLE}"
+  },
+  "Poetry_startBehavior": {
+    "text": "postavička {ANIMATION_NAME} začína {BEHAVIOR} ",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "poskakovať",
+        "\"growing\"": "rásť",
+        "\"jittering\"": "meniť veľkosť",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "zmenšovať sa",
+        "\"spinning_left\"": "točiť sa vľavo",
+        "\"spinning_right\"": "točiť sa vpravo",
+        "\"swimming_left_and_right\"": "plávanie",
+        "\"wandering\"": "túlať sa",
+        "\"wobbling\"": "kolísať sa"
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "postavička {ANIMATION_NAME} prestáva {BEHAVIOR} ",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "poskakovať",
+        "\"growing\"": "rásť",
+        "\"jittering\"": "meniť veľkosť",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "zmenšovať sa",
+        "\"spinning_left\"": "točiť sa vľavo",
+        "\"spinning_right\"": "točiť sa vpravo",
+        "\"swimming_left_and_right\"": "plávanie",
+        "\"wandering\"": "túlať sa",
+        "\"wobbling\"": "kolísať sa",
+        "\"all\"": "--všetky správania--"
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "keď sa zobrazí riadok {N}",
+    "options": {
+      "N": {
+        "0": "???",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "točiť sa vpravo",
+        "new Behavior(spinning_left, [])": "točiť sa vľavo",
+        "new Behavior(fluttering, [])": "poskakovať",
+        "new Behavior(jittering, [])": "meniť veľkosť",
+        "new Behavior(wobbling, [])": "kolísať sa",
+        "new Behavior(wandering, [])": "túlať sa",
+        "new Behavior(patrolling, [])": "hliadkovať"
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "{SPRITE} povie {SPEECH}",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "sprajt {SPRITE} {TOGGLE} {BEHAVIOR}",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": "kresliť dvojmo {BIN}"
+  },
+  "binary_drawBinScreen": {
+    "text": "kresliť obrazovku\n{B1}\n{B2}\n{B3}\n{B4}\n{B5}\n{B6}\n{B7}\n{B8}"
+  },
+  "binary_drawDec": {
+    "text": "kresliť desatinné {DEC}"
+  },
+  "binary_drawPixelHere": {
+    "text": "nastav pixely {VAL}",
+    "options": {
+      "VAL": {
+        "1": "zapnuté",
+        "0": "vypnuté",
+        "\"toggle\"": "prepnúť"
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": "kresliť reťazec {STR}"
+  },
+  "binary_goTo": {
+    "text": "skočiť na {LOC}"
+  },
+  "binary_goToHome": {
+    "text": "skočiť vľavo hore"
+  },
+  "binary_gridSize": {
+    "text": "nastav veľkosť mriežky {SIZE}"
+  },
+  "binary_move": {
+    "text": "pohnúť {DIR}",
+    "options": {
+      "DIR": {
+        "\"up\"": "hore",
+        "\"down\"": "dole",
+        "\"left\"": "vľavo",
+        "\"right\"": "vpravo"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "pri stlačení {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "hore",
+        "\"down\"": "dole",
+        "\"left\"": "vľavo",
+        "\"right\"": "vpravo",
+        "\"space\"": "vesmír",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "ak cesta {DIR}\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "vpredu",
+        "'right'": "vpravo",
+        "'left'": "vľavo"
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "ak stojíš na {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "modrý koral",
+        "'redCoralBlock'": "červený koral",
+        "'sand'": "piesok",
+        "'wool_blue'": "hlboká voda",
+        "'planksOak'": "dubové dosky",
+        "'seaLantern'": "morský lampáš"
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "ak stojíš na {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'sand'": "piesok",
+        "'darkPrismarine'": "tmavý prismarín",
+        "'seaLantern'": "morský lampáš"
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "posuň sa dopredu"
+  },
+  "craft_placeBlock": {
+    "text": "polož {blockType}",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "odkôrený dub",
+        "\"strippedDarkOak\"": "odkôrený tmavý dub",
+        "\"stoneBricks\"": "kamenné tehly",
+        "\"mossyStoneBricks\"": "machové kamenné tehly",
+        "\"crackedStoneBricks\"": "prasknuté kamenné tehly",
+        "\"chiseledStoneBricks\"": "dekoratívne kamenné tehly",
+        "\"blueCoralBlock\"": "modrý koralový blok",
+        "\"pinkCoralBlock\"": "ružový koralový blok",
+        "\"magentaCoralBlock\"": "fialový koralový blok",
+        "\"redCoralBlock\"": "červený koralový blok",
+        "\"yellowCoralBlock\"": "žltý koralový blok",
+        "\"blueDeadCoralBlock\"": "modrý mŕtvy koralový blok",
+        "\"pinkDeadCoralBlock\"": "ružový mŕtvy koralový blok",
+        "\"magentaDeadCoralBlock\"": "fialový mŕtvy koralový blok",
+        "\"readDeadCoralBlock\"": "červený mŕtvy koralový blok",
+        "\"yellowDeadCoralBlock\"": "žltý mŕtvy koralový blok",
+        "\"prismarine\"": "prismarín",
+        "\"darkPrismarine\"": "tmavý prismarín",
+        "\"seaLantern\"": "morský lampáš",
+        "\"packedIce\"": "balený ľad",
+        "\"blueIce\"": "modrý ľad",
+        "\"blackConcrete\"": "čierny betón",
+        "\"seaGrass\"": "morská tráva",
+        "\"kelp\"": "chaluha",
+        "\"polishedGranite\"": "leštená žula"
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "umiestni prismarín"
+  },
+  "craft_placeTorch": {
+    "text": "umiestni fakľu"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "opakuj až kým nedokončíš kanál\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "opakuj až do cieľa\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "vytvor {ENTITY}",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "treska",
+        "\"dolphin\"": "delfín",
+        "\"salmon\"": "losos",
+        "\"seaTurtle\"": "morská korytnačka",
+        "\"squid\"": "kalmar",
+        "\"tropicalFish\"": "tropická ryba"
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "otoč sa {DIR}",
+    "options": {
+      "DIR": {
+        "right": "vpravo ↻",
+        "left": "vľavo ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": "chyť {THIS}"
+  },
+  "ecosystems_eat": {
+    "text": "zjedz {THIS}"
+  },
+  "ecosystems_goldilocks": {
+    "text": "ak {CONDITION}{SPRITE}\n{STATEMENT}",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "príliš veľa",
+        "\"just right\"": "akurát",
+        "\"too little\"": "príliš málo"
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "vytvor {NUM} nových {ANIMATION_NAME} postáv umiestnených {RANGE}",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "Hore",
+        "{x1:0, x2:400, y1:150, y2:250}": "Stred",
+        "{x1:0, x2:400, y1:0, y2:200}": "Dole"
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": "zobraz {TEXT}"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "vykonaj efekt {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Bubliny",
+        "\"confetti\"": "Konfety",
+        "\"hearts\"": "srdcia",
+        "\"rain\"": "dážď",
+        "\"starburst\"": "Žiara",
+        "\"twinkling\"": "Blikanie"
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": "nastaviť nadpis {HEADING}"
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": "nastaviť podnadpis {SUBHEADING}"
+  },
+  "transformers_playSoundOptions": {
+    "text": "playSound {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "Skreslené bicie",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": "Náraz"
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "Malé",
+        "0.75": "stredný",
+        "1.00": "Veľké",
+        "2.00": "",
+        "0": "náhodný"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "nastav veľkosť {SPRITE} na {SIZE}",
+    "options": {
+      "SIZE": {
+        "0.50": "Malé",
+        "0.75": "stredný",
+        "1.00": "Veľké",
+        "2.00": "",
+        "0": "náhodný"
+      }
+    }
+  }
+}

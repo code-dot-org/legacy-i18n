@@ -1,0 +1,20 @@
+{
+  "addCustomizationButtonText": "Додати",
+  "addCustomizationCompletionText": "Додано",
+  "aria_flag": "прапор",
+  "aria_startOver": "Почніть спочатку",
+  "continue": "Продовжити",
+  "editModeButtonText": "Редагувати",
+  "modelCard_descriptionHeader": "Опис",
+  "modelCard_intendedUseHeader": "Очікуване використання",
+  "modelCard_limitationsHeaader": "Обмеження та застереження",
+  "modelComparisonCompletionButton": "Кінець",
+  "modelCustomization_updateButtonText": "Оновити",
+  "modelCustomizationTab_modelPublishText": "Опублікувати",
+  "modelCustomizationSaveButtonText": "Зберегти",
+  "remove": "Видалити",
+  "saveChangesSucessAlert": "Збережено",
+  "technicalInfoHeader_overview": "Огляд",
+  "waitingForChatResponse": "Чекаємо відповіді...",
+  "whatIsPersonalInformation": "Що вважається персональною інформацією?"
+}

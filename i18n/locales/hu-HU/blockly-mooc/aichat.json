@@ -1,0 +1,18 @@
+{
+  "addCustomizationButtonText": "Hozzáad",
+  "addCustomizationCompletionText": "Hozzáadva",
+  "aria_flag": "zászló",
+  "aria_startOver": "Újrakezdés",
+  "continue": "Tovább",
+  "editModeButtonText": "Szerkeszt",
+  "modelCard_descriptionHeader": "Leírás",
+  "modelComparisonCompletionButton": "Kész",
+  "modelCustomization_updateButtonText": "Frissíteni",
+  "modelCustomizationTab_modelPublishText": "Közzétesz",
+  "modelCustomizationSaveButtonText": "Mentés",
+  "remove": "Eltávolítás",
+  "saveChangesSucessAlert": "Elmentve a galériába!",
+  "technicalInfoHeader_overview": "Összefoglaló",
+  "upload": "Feltöltés",
+  "whatIsPersonalInformation": "Mi tekinthető személyes adatnak?"
+}

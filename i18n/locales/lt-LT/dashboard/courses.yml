@@ -1,0 +1,160 @@
+---
+lt:
+  data:
+    course:
+      name:
+        step:
+          title: Žingsnis
+          description_short: Žingsnio pamoka
+          description_student: Žingsnio pamoka
+          description_teacher: Žingsnio pamoka
+        course4pre:
+          title: 4 kursas - Prielaidos
+          description_short: Trumpas įvadas moksleiviams, kurie nebandė 2 ir 3 kursų.
+          description_student: Trumpas įvadas moksleiviams, kurie nebandė 2 ir 3 kursų.
+          description_teacher: Trumpas įvadas moksleiviams, kurie nebandė 2 ir 3 kursų.
+        algebra:
+          title: Informatika algebroje
+          description_short: Išmokite programuoti funkcijas panaudojant algebrą.
+          description_student: Išmokite programuoti funkcijas panaudojant algebrą.
+          description_teacher: Išmokite programuoti funkcijas panaudojant algebrą.
+        tutorial-video---code-studio-puzzle-challenge:
+          title: Pamoka – Kodavimo studijos galvosūkiai
+          description_short: Iššūkis tau!
+          description_student: Išbandyk šiuos smagius kodavimo galvosūkius. Sėkmės!
+          description_teacher: Išbandyk šiuos smagius kodavimo galvosūkius. Sėkmės!
+        algebraa:
+          description_short: Išmokite programuoti funkcijas panaudojant algebrą
+          description_student: Išmokite programuoti funkcijas panaudojant algebrą
+          description_teacher: Išmokite programuoti funkcijas panaudojant algebrą
+        algebrab:
+          description_short: Išmokite programuoti funkcijas panaudojant algebrą
+          description_student: Išmokite programuoti funkcijas panaudojant algebrą
+          description_teacher: Išmokite programuoti funkcijas panaudojant algebrą
+        hoc-impact-study:
+          description_short: Išmėginkite programavimo pradmenis su daug smagių personažų!
+        edit-code:
+          title: Redaguoti kodą
+          description_short: Redaguoti kodą
+          description_student: Redaguoti kodą
+          description_teacher: Redaguoti kodą
+        gamelab:
+          title: Žaidimų laboratorija
+        codestudiopuzzlechallenge:
+          title: Kodavimo studijos galvosūkiai
+          description_short: Iššūkis tau!
+          description_student: Išbandyk šiuos smagius kodavimo galvosūkius. Sėkmės!
+          description_teacher: Išbandyk šiuos smagius kodavimo galvosūkius. Sėkmės!
+        netsim:
+          title: Interneto simuliatorius
+        events:
+          title: Įvykiai
+          description_short: Įvykiai
+          description_student: Įvykiai
+          description_teacher: Įvykiai
+        jigsaw:
+          title: Dėlionės
+          description_short: Išbandykite Dėlionės pamokėlę.
+          description_student: Išbandykite Dėlionės pamokėlę.
+          description_teacher: Išbandykite Dėlionės pamokėlę.
+        pixelation:
+          title: Pikseliavimas
+        playlab:
+          title: Laboratorija
+          description_short: Sukurk istoriją arba žaidimą!
+          description_student: Sukurk istoriją arba žaidimą!
+          description_teacher: Sukurk istoriją arba žaidimą!
+        hour-of-code:
+          title: Programavimo valanda 2013
+          description_short: Išmėginkite programavimo pradmenis su daug smagių personažų!
+          description_student: Išmėginkite programavimo pradmenis su personažais iš Angry Birds ir Plants vs. Zombies!
+          description_teacher: Išmėginkite programavimo pradmenis su personažais iš Angry Birds ir Plants vs. Zombies!
+        iceage:
+          title: Ledynmečio laboratorija
+          description_short: Sukurk istoriją arba žaidimą su Ledynmečio laboratorija!
+          description_student: Sukurk istoriją arba žaidimą su Ledynmečio laboratorija!
+          description_teacher: Sukurk istoriją arba žaidimą su Ledynmečio laboratorija!
+        gumball:
+          title: Gumball laboratorija
+          description_short: Sukurk istoriją arba žaidimą su Gumball laboratorija!
+          description_student: Sukurk istoriją arba žaidimą su Gumball laboratorija!
+          description_teacher: Sukurk istoriją arba žaidimą su Gumball laboratorija!
+        infinity:
+          title: Disnėjaus Infinity laboratorija
+          description_short: Sukurk istoriją ar žaidimą su Žaidimų laboratorija, kurioje bus Disnėjaus Infinity personažai.
+          description_student: Sukurk istoriją ar žaidimą su Žaidimų laboratorija, kurioje bus Disnėjaus Infinity personažai.
+          description_teacher: Sukurk istoriją ar žaidimą su Žaidimų laboratorija, kurioje bus Disnėjaus Infinity personažai.
+        starwars:
+          title: 'Žvaigždžių karai: Programuojame galaktiką (JavaScript kalba)'
+          description_short: Išmok programuoti robotus ir sukurk savo Žvaigždžių Karų žaidimą tolimoje galaktikoje.
+          description_student: Išmok programuoti robotus ir sukurk savo Žvaigždžių Karų žaidimą tolimoje galaktikoje.
+          description_teacher: Išmok programuoti robotus ir sukurk savo Žvaigždžių Karų žaidimą tolimoje galaktikoje.
+        sports:
+          title: Sportas
+          description_short: Sukurk savo sportą
+          description_student: Sukurk savo sportą
+          description_teacher: Sukurk savo sportą
+        basketball:
+          title: Sukurk kreipšinio žaidimą
+          description_short: Sukurk kreipšinio žaidimą
+          description_student: Sukurk kreipšinio žaidimą
+          description_teacher: Sukurk kreipšinio žaidimą
+        artist:
+          title: Menininkas
+          description_short: Nupiešk šaunius piešinius ir ornamentus su menininku!
+          description_student: Nupiešk šaunius piešinius ir ornamentus su menininku!
+          description_teacher: Nupiešk šaunius piešinius ir ornamentus su menininku!
+        starwarsblocks:
+          description_short: Išmok programuoti robotus ir sukurk savo Žvaigždžių Karų žaidimą tolimoje galaktikoje.
+          description_student: Išmok programuoti robotus ir sukurk savo Žvaigždžių Karų žaidimą tolimoje galaktikoje.
+          description_teacher: Išmok programuoti robotus ir sukurk savo Žvaigždžių Karų žaidimą tolimoje galaktikoje.
+        minecraft:
+          description_short: Programuok gyvūnus ir kitus Minecraft kūrinius savo asmeninėje Minecraft versijoje.
+          description_student: Programuok gyvūnus ir kitus Minecraft kūrinius savo asmeninėje Minecraft versijoje.
+          description_teacher: Programuok gyvūnus ir kitus Minecraft kūrinius savo asmeninėje Minecraft versijoje.
+        frozen:
+          title: Programuokite kartu su Ana ir Elze
+          description_short: Naudokime komandas, kad Ana ir Elzė kartu išbandytų ledo grožį ir magiją.
+          description_student: Naudokime komandas, kad Ana ir Elzė kartu išbandytų ledo grožį ir magiją. Čiuožinėdami pačiūžomis, piešime snaigių raštus. Savo kūriniais galėsite pasidalinti su draugais!
+          description_teacher: Naudokime komandas, kad Ana ir Elzė kartu išbandytų ledo grožį ir magiją. Čiuožinėdami pačiūžomis, piešime snaigių raštus. Savo kūriniais galėsite pasidalinti su draugais!
+        aquatic:
+          title: 'Minecraft: Kelionės vandeniu'
+        course4:
+          title: Kursas 4
+          description_short: Mokiniai turėtų pradėti 4 kursą tik užbaigę 2 ir 3 kursus.
+          description_student: 4 kursas yra skirtas mokiniams, kurie įveikė 2 ir 3 kursus. Mokiniai mokysis spręsti sudėtingesnius galvosūkius, pritaikyti keletą idėjų sprendžiant kiekvieną uždavinį. Iki kol kursas bus baigtas, mokiniai kurs programas, kurios leis jiems pademonstruoti keletą įgūdžių, įskaitant ciklus, ir funkcijas su parametrais. Rekomenduojama 4-8 klasių mokiniams.
+          description_teacher: 4 kursas yra skirtas mokiniams, kurie įveikė 2 ir 3 kursus. Mokiniai mokysis spręsti sudėtingesnius galvosūkius, pritaikyti keletą idėjų sprendžiant kiekvieną uždavinį. Iki kol kursas bus baigtas, mokiniai kurs programas, kurios leis jiems pademonstruoti keletą įgūdžių, įskaitant ciklus, ir funkcijas su parametrais. Rekomenduojama 4-8 klasių mokiniams.
+        flappy:
+          title: Flappy Kodas
+          description_short: Parašyk savo nuosavą Flappy žaidimą per mažiau, nei 10 minučių!
+          description_student: Ar nori parašyti savo žaidimą per mažiau nei 10 minučių? Išmėgink Flappy Code pamokėles!
+          description_teacher: Ar nori parašyti savo žaidimą per mažiau nei 10 minučių? Išmėgink Flappy Code pamokėles!
+        mc:
+          description_short: Tyrinėk Minecraft pasaulį koduodamas.
+          description_student: Panaudokite kodo blokelius aprašant Stivo ir Alekso nuotykius šiame Minecraft pasaulyje
+          description_teacher: Panaudokite kodo blokelius aprašant Stivo ir Alekso nuotykius šiame Minecraft pasaulyje
+        course3:
+          title: Kursas 3
+          description_short: 3 kursas yra antrojo kurso tęsinys.
+          description_student: 3 kursas yra skirtas mokiniams, kurie įveikė 2 kursą. Mokiniai pasiners giliau į programavimo temas, pristatytas praėjusiuose kursuose, ir sudarys lankstesnius sprendimus sudėtingesnėms problemoms. Iki kol kursas bus baigtas, mokiniai kurs interaktyvias istorijas ir žaidimus, kuriuos galės pasidalinti su visais. Rekomenduojama 4-5 klasių mokiniams.
+          description_teacher: 3 kursas yra skirtas mokiniams, kurie įveikė 2 kursą. Mokiniai pasiners giliau į programavimo temas, pristatytas praėjusiuose kursuose, ir sudarys lankstesnius sprendimus sudėtingesnėms problemoms. Iki kol kursas bus baigtas, mokiniai kurs interaktyvias istorijas ir žaidimus, kuriuos galės pasidalinti su visais. Rekomenduojama 4-5 klasių mokiniams.
+        course2:
+          title: Kursas 2
+          description_short: 2 kursas yra skirtas mokiniams, kurie jau moka skaityti.
+          description_student: Kursas 2 yra skirtas tiems, kas jau išmoko skaityti, bet anksčiau niekada neprogramavo. Jo metu, mokiniai spręs programavimo galvosūkius, kurs  interaktyvius žaidimus ar istorijas. Rekomenduojama 2-5 klasėms.
+          description_teacher: Kursas 2 yra skirtas tiems, kas jau išmoko skaityti, bet anksčiau niekada neprogramavo. Jo metu, mokiniai spręs programavimo galvosūkius, kurs  interaktyvius žaidimus ar istorijas. Rekomenduojama 2-5 klasėms.
+        course1:
+          title: Kursas 1
+          description_short: Pradėti 1-ą kursą, skirtą pradedantiems skaityti.
+          description_student: Kursas 1 yra skirtas dar tik pradedatiems skaityti.  Čia jie lavins sprendimo, bendradarbiavimo įgūdžius bei kantrybę :). Mokiniai ne tik spręs užduotis, bet ir sukurs savo istoriją ar žaidimą, kuriuo galės pasidalinti su kitais.
+          description_teacher: Kursas 1 yra skirtas dar tik pradedatiems skaityti.  Čia jie lavins sprendimo, bendradarbiavimo įgūdžius bei kantrybę :). Mokiniai ne tik spręs užduotis, bet ir sukurs savo istoriją ar žaidimą, kuriuo galės pasidalinti su kitais.
+        20-hour:
+          title: 20-ties valandų įvadiniai kursai
+          description_short: Šis 20-ties valandų kursas apima 2-4 kursų pagrindines informatikos ir programavimo idėjas.
+          description_student: Šis 20-ties valandų informatikos kursas supažindina su programavimo pagrindais. Jis yra skirtas naudoti pamokose nuo 5 klasės, bet smagu mokytis esant bet kurioje amžiaus grupėje.
+          description_teacher: Šis 20-ties valandų informatikos kursas supažindina su programavimo pagrindais. Jis yra skirtas naudoti pamokose nuo 5 klasės, bet smagu mokytis esant bet kurioje amžiaus grupėje.
+        hourofcode:
+          title: Klasikinis labirintas
+          description_short: Išmėginkite programavimo pradmenis su daug smagių personažų!
+          description_student: Išmėginkite programavimo pradmenis kartu su personažais iš Angry Birds, Plants vs. Zombies ir vovere iš Ledynmečio!
+          description_teacher: Išmėginkite programavimo pradmenis kartu su personažais iš Angry Birds, Plants vs. Zombies ir vovere iš Ledynmečio!

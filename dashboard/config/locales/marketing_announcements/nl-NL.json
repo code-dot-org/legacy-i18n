@@ -1,0 +1,13 @@
+{
+  "nl-NL": {
+    "data": {
+      "marketing_announcements": {
+        "banners": {
+          "superhero": {
+            "buttonText": "Leer meer"
+          }
+        }
+      }
+    }
+  }
+}

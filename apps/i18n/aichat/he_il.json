@@ -1,0 +1,18 @@
+{
+  "addCustomizationButtonText": "הוסף/י",
+  "addCustomizationCompletionText": "התווסף",
+  "aria_flag": "דגל",
+  "aria_startOver": "להתחיל מחדש",
+  "continue": "המשיכו לשלב הבא",
+  "editModeButtonText": "ערוך",
+  "modelCard_descriptionHeader": "תיאור",
+  "modelComparisonCompletionButton": "סיים",
+  "modelCustomizationSaveButtonText": "שמור",
+  "modelCustomizationTab_modelPublishText": "פרסם",
+  "modelCustomization_updateButtonText": "עדכון",
+  "remove": "הסר",
+  "saveChangesSucessAlert": "נשמר",
+  "technicalInfoHeader_overview": "סקירה",
+  "upload": "העלאה",
+  "waitingForChatResponse": "מחכה לתגובה..."
+}

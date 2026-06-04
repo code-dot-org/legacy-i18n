@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "membuat baru {ANIMATION_NAME} bidadari {LOCATION}"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "lebih kecil",
+        "0.75": "kecil",
+        "1.00": "sederhana",
+        "2.00": "besar",
+        "3.00": ""
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "lebih kecil",
+        "0.75": "kecil",
+        "1.00": "sederhana",
+        "2.00": "besar",
+        "3.00": ""
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": ""
+  },
+  "Dancelab_alternateMoves": {
+    "text": "{GROUP} berselang-seli setiap {N} corak berirama \nantara {MOVE1} dan {MOVE2}",
+    "options": {
+      "GROUP": {
+        "sprites": "semua",
+        "\"ALIEN\"": "semua makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloths",
+        "\"UNICORN\"": "unikorn"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Gerakan Gulung Badan",
+        "MOVES.ClapHigh": "Gerakan Tepukan Tinggi",
+        "MOVES.Dab": "Gerakan Dab",
+        "MOVES.DoubleJam": "Gerakan Turun Dua Kali",
+        "MOVES.Drop": "Gerakan Jatuh",
+        "MOVES.Floss": "Gerakan Flos",
+        "MOVES.Fresh": "Gerakan Segar",
+        "MOVES.Clown": "Gerakan Gangnam",
+        "MOVES.Kick": "Gerakan Bintang",
+        "MOVES.ThisOrThat": "Gerakan Ini atau Itu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Tiada"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Gerakan Gulung Badan",
+        "MOVES.ClapHigh": "Gerakan Tepukan Tinggi",
+        "MOVES.Dab": "Gerakan Dab",
+        "MOVES.DoubleJam": "Gerakan Turun Dua Kali",
+        "MOVES.Drop": "Gerakan Jatuh",
+        "MOVES.Floss": "Gerakan Flos",
+        "MOVES.Fresh": "Gerakan Segar",
+        "MOVES.Clown": "Gerakan Gangnam",
+        "MOVES.Kick": "Gerakan Bintang",
+        "MOVES.ThisOrThat": "Gerakan Ini atau Itu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Tiada"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "selepas {TIMESTAMP} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "corak berirama",
+        "\"seconds\"": "saat"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "corak berirama",
+        "\"seconds\"": "saat"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "tukar {COLOR} {METHOD} dengan {AMOUNT}",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "rona",
+        "\"saturation\"": "ketepuan",
+        "\"brightness\"": "kecerahan"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "{GROUP} lakukan {MOVE} {DIR} selamanya",
+    "options": {
+      "GROUP": {
+        "sprites": "semua",
+        "\"ALIEN\"": "semua makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloths",
+        "\"UNICORN\"": "unikorn"
+      },
+      "MOVE": {
+        "\"next\"": "(Seterusnya)",
+        "\"prev\"": "(Terdahulu)",
+        "\"rand\"": "(Rawak)",
+        "MOVES.Roll": "Gerakan Gulung Badan",
+        "MOVES.ClapHigh": "Gerakan Tepukan Tinggi",
+        "MOVES.Dab": "Gerakan Dab",
+        "MOVES.DoubleJam": "Gerakan Turun Dua Kali",
+        "MOVES.Drop": "Gerakan Jatuh",
+        "MOVES.Floss": "Gerakan Flos",
+        "MOVES.Fresh": "Gerakan Segar",
+        "MOVES.Clown": "Gerakan Gangnam",
+        "MOVES.Kick": "Gerakan Bintang",
+        "MOVES.ThisOrThat": "Gerakan Ini atau Itu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Tiada"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "{GROUP} lakukan {MOVE} {DIR} selamanya",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "kucing",
+        "\"SLOTH\"": "sloths"
+      },
+      "MOVE": {
+        "MOVES.Roll": "Gerakan Gulung Badan",
+        "MOVES.ClapHigh": "Gerakan Tepukan Tinggi",
+        "MOVES.Dab": "Gerakan Dab",
+        "MOVES.DoubleJam": "Gerakan Turun Dua Kali",
+        "MOVES.Drop": "Gerakan Jatuh",
+        "MOVES.Floss": "Gerakan Flos",
+        "MOVES.Fresh": "Gerakan Segar",
+        "MOVES.Clown": "Gerakan Gangnam",
+        "MOVES.Kick": "Gerakan Bintang",
+        "MOVES.ThisOrThat": "Gerakan Ini atau Itu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Tiada",
+        "\"next\"": "(Seterusnya)",
+        "\"prev\"": "(Terdahulu)",
+        "\"rand\"": "(Rawak)"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "{SPRITE} lakukan {MOVE} {DIR} selamanya",
+    "options": {
+      "MOVE": {
+        "\"next\"": "(Seterusnya)",
+        "\"prev\"": "(Terdahulu)",
+        "\"rand\"": "(Rawak)",
+        "MOVES.Roll": "Gerakan Gulung Badan",
+        "MOVES.ClapHigh": "Gerakan Tepukan Tinggi",
+        "MOVES.Dab": "Gerakan Dab",
+        "MOVES.DoubleJam": "Gerakan Turun Dua Kali",
+        "MOVES.Drop": "Gerakan Jatuh",
+        "MOVES.Floss": "Gerakan Flos",
+        "MOVES.Fresh": "Gerakan Segar",
+        "MOVES.Clown": "Gerakan Gangnam",
+        "MOVES.Kick": "Gerakan Bintang",
+        "MOVES.ThisOrThat": "Gerakan Ini atau Itu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Tiada"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "tukar {SPRITE} {PROPERTY} dengan {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"width\"": "lebar",
+        "\"height\"": "ketinggian",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan mendatar",
+        "\"y\"": "kedudukan menegak"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "tukar {GROUP} {PROPERTY} dengan {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "semua",
+        "\"ALIEN\"": "semua makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloths",
+        "\"UNICORN\"": "unikorn"
+      },
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"width\"": "lebar",
+        "\"height\"": "ketinggian",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan mendatar",
+        "\"y\"": "kedudukan menegak"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "{GROUP} lakukan {MOVE} {DIR} sekali",
+    "options": {
+      "GROUP": {
+        "sprites": "semua",
+        "\"ALIEN\"": "semua makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloths",
+        "\"UNICORN\"": "unikorn"
+      },
+      "MOVE": {
+        "\"rand\"": "(Rawak)",
+        "MOVES.XBend": "Bengkok",
+        "MOVES.Roll": "Gerakan Gulung Badan",
+        "MOVES.XClapSide": "Tepuk",
+        "MOVES.ClapHigh": "Gerakan Tepukan Tinggi",
+        "MOVES.Dab": "Gerakan Dab",
+        "MOVES.XFever": "Disko",
+        "MOVES.DoubleJam": "Gerakan Turun Dua Kali",
+        "MOVES.Drop": "Gerakan Jatuh",
+        "MOVES.Floss": "Gerakan Flos",
+        "MOVES.Fresh": "Gerakan Segar",
+        "MOVES.Clown": "Gerakan Gangnam",
+        "MOVES.XHeadHips": "Kepala + Pinggang",
+        "MOVES.XHop": "Lompat",
+        "MOVES.XHighKick": "Sepak",
+        "MOVES.XKnee": "Lutut",
+        "MOVES.XKneel": "Melutut",
+        "MOVES.XOle": "Ole",
+        "MOVES.XArmsSide": "Capai",
+        "MOVES.XSlide": "Menggelongsor",
+        "MOVES.Kick": "Gerakan Bintang",
+        "MOVES.XArmsUp": "Meregang",
+        "MOVES.ThisOrThat": "Gerakan Ini atau Itu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Tiada"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "{SPRITE} lakukan {MOVE} {DIR} sekali",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "(Rawak)",
+        "MOVES.XBend": "Bengkok",
+        "MOVES.Roll": "Gerakan Gulung Badan",
+        "MOVES.XClapSide": "Tepuk",
+        "MOVES.ClapHigh": "Gerakan Tepukan Tinggi",
+        "MOVES.Dab": "Gerakan Dab",
+        "MOVES.XFever": "Disko",
+        "MOVES.DoubleJam": "Gerakan Turun Dua Kali",
+        "MOVES.Drop": "Gerakan Jatuh",
+        "MOVES.Floss": "Gerakan Flos",
+        "MOVES.Fresh": "Gerakan Segar",
+        "MOVES.Clown": "Gerakan Gangnam",
+        "MOVES.XHeadHips": "Kepala + Pinggang",
+        "MOVES.XHop": "Lompat",
+        "MOVES.XHighKick": "Sepak",
+        "MOVES.XKnee": "Lutut",
+        "MOVES.XKneel": "Melutut",
+        "MOVES.XOle": "Ole",
+        "MOVES.XArmsSide": "Capai",
+        "MOVES.XSlide": "Menggelongsor",
+        "MOVES.Kick": "Gerakan Bintang",
+        "MOVES.XArmsUp": "Meregang",
+        "MOVES.ThisOrThat": "Gerakan Ini atau Itu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Tiada"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "ulangi setiap {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "corak berirama",
+        "\"seconds\"": "saat"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "dapatkan {RANGE}",
+    "options": {
+      "RANGE": {
+        "\"low\"": "bes",
+        "\"mid\"": "julat tengah",
+        "\"high\"": "trebel"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "waktu semasa dalam {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "corak berirama",
+        "\"seconds\"": "saat"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "jika {SPRITE} sedang lakukan {DANCE}\n{DO1} {DO2}",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "Gerakan Tepukan Tinggi",
+        "MOVES.Clown": "Gerakan Gangnam",
+        "MOVES.Dab": "Gerakan Dab",
+        "MOVES.DoubleJam": "Gerakan Turun Dua Kali",
+        "MOVES.Drop": "Gerakan Jatuh",
+        "MOVES.Floss": "Gerakan Flos",
+        "MOVES.Fresh": "Gerakan Segar",
+        "MOVES.Roll": "Gerakan Gulung Badan",
+        "MOVES.Kick": "Gerakan Bintang",
+        "MOVES.ThisOrThat": "Gerakan Ini atau Itu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Tiada"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "{SPRITE} lompat ke {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "bahagian atas",
+        "{x: 200, y: 300}": "bahagian bawah",
+        "{x: 100, y: 200}": "kiri",
+        "{x: 300, y: 200}": "kanan",
+        "{x: 200, y: 200}": "pusat",
+        "{x: 100, y: 100}": "bahagian atas sebelah kiri",
+        "{x: 300, y: 100}": "bahagian atas sebelah kanan",
+        "{x: 100, y: 300}": "bahagian bawah sebelah kiri",
+        "{x: 300, y: 300}": "bahagian bawah sebelah kanan",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "rawak"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "lompat {GROUP} ke {LOCATION}",
+    "options": {
+      "GROUP": {
+        "sprites": "semua",
+        "\"ALIEN\"": "semua makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloths",
+        "\"UNICORN\"": "unikorn"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "bahagian atas",
+        "{x: 200, y: 300}": "bahagian bawah",
+        "{x: 100, y: 200}": "kiri",
+        "{x: 300, y: 200}": "kanan",
+        "{x: 200, y: 200}": "pusat",
+        "{x: 100, y: 100}": "bahagian atas sebelah kiri",
+        "{x: 300, y: 100}": "bahagian atas sebelah kanan",
+        "{x: 100, y: 300}": "bahagian bawah sebelah kiri",
+        "{x: 300, y: 300}": "bahagian bawah sebelah kanan",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "rawak"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "susun atur {GROUP} seperti {FORMAT}",
+    "options": {
+      "GROUP": {
+        "sprites": "semua",
+        "\"ALIEN\"": "semua makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloths",
+        "\"UNICORN\"": "unikorn"
+      },
+      "FORMAT": {
+        "\"border\"": "sempadan",
+        "\"inner\"": "dalam segi empat",
+        "\"diamond\"": "berlian",
+        "\"circle\"": "bulatan",
+        "\"grid\"": "grid",
+        "\"top\"": "barisan Atas",
+        "\"row\"": "kelas",
+        "\"bottom\"": "barisan Bawah",
+        "\"left\"": "lajur Kiri",
+        "\"column\"": "lajur",
+        "\"right\"": "lajur Kanan",
+        "\"x\"": "bersilang-silang",
+        "\"plus\"": "tambah",
+        "\"spiral\"": "lingkaran",
+        "\"infinity\"": "garis tak terhingga",
+        "\"random\"": "rawak"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "buatkan {COSTUME} baharu di {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloth",
+        "\"UNICORN\"": "unicorn"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "bahagian atas",
+        "{x: 200, y: 300}": "bahagian bawah",
+        "{x: 100, y: 200}": "kiri",
+        "{x: 300, y: 200}": "kanan",
+        "{x: 200, y: 200}": "pusat",
+        "{x: 100, y: 100}": "bahagian atas sebelah kiri",
+        "{x: 300, y: 100}": "bahagian atas sebelah kanan",
+        "{x: 100, y: 300}": "bahagian bawah sebelah kiri",
+        "{x: 300, y: 300}": "bahagian bawah sebelah kanan",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "rawak"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "buatkan {COSTUME} \nbaharudipanggil {NAME} di {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloth",
+        "\"UNICORN\"": "unicorn"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "bahagian atas",
+        "{x: 200, y: 300}": "bahagian bawah",
+        "{x: 100, y: 200}": "kiri",
+        "{x: 300, y: 200}": "kanan",
+        "{x: 200, y: 200}": "pusat",
+        "{x: 100, y: 100}": "bahagian atas sebelah kiri",
+        "{x: 300, y: 100}": "bahagian atas sebelah kanan",
+        "{x: 100, y: 300}": "bahagian bawah sebelah kiri",
+        "{x: 300, y: 300}": "bahagian bawah sebelah kanan",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "rawak"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "buat {N} {COSTUME} \nbaharudalam {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "semua makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloths",
+        "\"UNICORN\"": "unikorn"
+      },
+      "LAYOUT": {
+        "\"border\"": "sempadan",
+        "\"inner\"": "dalam segi empat",
+        "\"diamond\"": "berlian",
+        "\"circle\"": "bulatan",
+        "\"grid\"": "grid",
+        "\"top\"": "barisan Atas",
+        "\"row\"": "kelas",
+        "\"bottom\"": "barisan Bawah",
+        "\"left\"": "lajur Kiri",
+        "\"column\"": "lajur",
+        "\"right\"": "lajur Kanan",
+        "\"x\"": "bersilang-silang",
+        "\"plus\"": "tambah",
+        "\"spiral\"": "lingkaran",
+        "\"infinity\"": "garis tak terhingga",
+        "\"random\"": "rawak"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": "campurkan {COLOR1} dan {COLOR2}"
+  },
+  "Dancelab_randomColor": {
+    "text": "warna rawak"
+  },
+  "Dancelab_setBackground": {
+    "text": "tetapkan warna {COLOR} latar belakang"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "tetapkan kesan\n{EFFECT} {PALETTE} latar belakang",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Tiada",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "(Rawak)",
+        "\"circles\"": "Bulatan",
+        "\"color_cycle\"": "Warna",
+        "\"diamonds\"": "Berlian",
+        "\"disco_ball\"": "Bola Disko",
+        "\"fireworks\"": "Bunga Api",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kaleidoskop",
+        "\"lasers\"": "Lantai Menari Laser",
+        "\"splatter\"": "Percikan Cat",
+        "\"rainbow\"": "Pelangi",
+        "\"snowflakes\"": "Salji",
+        "\"text\"": "Nama Lagu",
+        "\"galaxy\"": "Ruang",
+        "\"sparkles\"": "Berkilau",
+        "\"spiral\"": "Lingkaran",
+        "\"disco\"": "Segi Empat",
+        "\"stars\"": "Bintang"
+      },
+      "PALETTE": {
+        "\"rave\"": "Hitam dan Putih",
+        "\"cool\"": "Sejuk",
+        "\"electronic\"": "Elektronik",
+        "\"iceCream\"": "Aiskrim",
+        "\"default\"": "Lampu",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropikal",
+        "\"vintage\"": "Vintaj",
+        "\"warm\"": "Hangat"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "tetapkan kesan latar belakang\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Tiada",
+        "\"rand\"": "(Rawak)",
+        "\"circles\"": "Bulatan",
+        "\"quads\"": "Sudut",
+        "\"color_cycle\"": "Warna",
+        "\"diamonds\"": "Berlian",
+        "\"disco_ball\"": "Bola Disko",
+        "\"fireworks\"": "Bunga Api",
+        "\"flowers\"": "Bunga",
+        "\"growing_stars\"": "Bintang yang Semakin Meningkat",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kaleidoskop",
+        "\"lasers\"": "Lantai Menari Laser",
+        "\"splatter\"": "Percikan Cat",
+        "\"rainbow\"": "Pelangi",
+        "\"ripples_random\"": "Riak Rawak",
+        "\"ripples\"": "Riak",
+        "\"snowflakes\"": "Salji",
+        "\"text\"": "Nama Lagu",
+        "\"squiggles\"": "Cacing Kerawit",
+        "\"galaxy\"": "Ruang",
+        "\"sparkles\"": "Berkilau",
+        "\"spiral\"": "Lingkaran",
+        "\"disco\"": "Segi Empat",
+        "\"stars\"": "Bintang",
+        "\"music_wave\"": "Gelombang"
+      },
+      "PALETTE": {
+        "\"rave\"": "Hitam dan Putih",
+        "\"cool\"": "Sejuk",
+        "\"electronic\"": "Elektronik",
+        "\"iceCream\"": "Aiskrim",
+        "\"default\"": "Lampu",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropikal",
+        "\"vintage\"": "Vintaj",
+        "\"warm\"": "Hangat"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "tetapkan kesan latar belakang\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Tiada",
+        "\"rand\"": "(Rawak)",
+        "\"quads\"": "Sudut",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "Bulatan",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "Warna",
+        "\"diamonds\"": "Berlian",
+        "\"disco_ball\"": "Bola Disko",
+        "\"fireworks\"": "Bunga Api",
+        "\"flowers\"": "Bunga",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "Bintang yang Semakin Meningkat",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kaleidoskop",
+        "\"lasers\"": "Lantai Menari Laser",
+        "\"splatter\"": "Percikan Cat",
+        "\"rainbow\"": "Pelangi",
+        "\"ripples_random\"": "Riak Rawak",
+        "\"ripples\"": "Riak",
+        "\"snowflakes\"": "Salji",
+        "\"text\"": "Nama Lagu",
+        "\"galaxy\"": "Ruang",
+        "\"sparkles\"": "Berkilau",
+        "\"spiral\"": "Lingkaran",
+        "\"disco\"": "Segi Empat",
+        "\"squiggles\"": "Cacing Kerawit",
+        "\"starburst\"": "Pecahan Cahaya",
+        "\"stars\"": "Bintang",
+        "\"music_wave\"": "Gelombang"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "Hitam dan Putih",
+        "\"cool\"": "Sejuk",
+        "\"electronic\"": "Elektronik",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "Aiskrim",
+        "\"default\"": "Lampu",
+        "\"neon\"": "Neon",
+        "\"ocean\"": "Laut",
+        "\"rainbow\"": "Pelangi",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "Tropikal",
+        "\"twinkling\"": "",
+        "\"vintage\"": "Vintaj",
+        "\"warm\"": "Hangat",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "tetapkan {SPRITE} kelajuan tarian kepada {SPEED}",
+    "options": {
+      "SPEED": {
+        "4": "sangat cepat",
+        "2": "cepat",
+        "1": "normal",
+        "0.5": "perlahan",
+        "0.25": "sangat perlahan"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "tetapkan {GROUP} kelajuan tarian kepada {SPEED}",
+    "options": {
+      "GROUP": {
+        "sprites": "semua",
+        "\"ALIEN\"": "semua makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloths",
+        "\"UNICORN\"": "unikorn"
+      },
+      "SPEED": {
+        "4": "sangat cepat",
+        "2": "cepat",
+        "1": "normal",
+        "0.5": "perlahan",
+        "0.25": "sangat perlahan"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "tetapkan kesan {EFFECT} latar depan",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Tiada",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "(Rawak)",
+        "\"bubbles\"": "Gelembung",
+        "\"confetti\"": "Konfeti",
+        "\"hearts_red\"": "Hati",
+        "\"music_notes\"": "Not Muzik",
+        "\"pineapples\"": "Nenas",
+        "\"pizzas\"": "Piza",
+        "\"smiling_poop\"": "Tahi",
+        "\"rain\"": "Hujan",
+        "\"floating_rainbows\"": "Pelangi",
+        "\"smile_face\"": "Senyuman",
+        "\"spotlight\"": "Lampu Sorot",
+        "\"color_lights\"": "Lampu Pentas",
+        "\"raining_tacos\"": "Tacos"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "tetapkan kesan {EFFECT} latar depan",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Tiada",
+        "\"rand\"": "(Rawak)",
+        "\"bubbles\"": "Gelembung",
+        "\"hearts_colorful\"": "Hati Berwarna-warni",
+        "\"confetti\"": "Konfeti",
+        "\"emojis\"": "Emoji",
+        "\"hearts_red\"": "Hati",
+        "\"music_notes\"": "Not Muzik",
+        "\"paint_drip\"": "Titisan Cat",
+        "\"pineapples\"": "Nenas",
+        "\"pizzas\"": "Piza",
+        "\"smiling_poop\"": "Tahi",
+        "\"rain\"": "Hujan",
+        "\"floating_rainbows\"": "Pelangi",
+        "\"smile_face\"": "Senyuman",
+        "\"spotlight\"": "Lampu Sorot",
+        "\"color_lights\"": "Lampu Pentas",
+        "\"exploding_stars\"": "Pecahan Cahaya",
+        "\"raining_tacos\"": "Tacos"
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "Gerakan Gulung Badan",
+        "\"clap_high\"": "Gerakan Tepukan Tinggi",
+        "\"dab\"": "Gerakan Dab",
+        "\"double_jam\"": "Gerakan Turun Dua Kali",
+        "\"drop\"": "Gerakan Jatuh",
+        "\"floss\"": "Gerakan Flos",
+        "\"fresh\"": "Gerakan Segar",
+        "\"clown\"": "Gerakan Gangnam",
+        "\"kick\"": "Gerakan Bintang",
+        "\"this_or_that\"": "Gerakan Ini atau Itu",
+        "\"thriller\"": "",
+        "\"rest\"": "Tiada"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "tetapkan {SPRITE} {PROPERTY} kepada {VAL} ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"width\"": "lebar",
+        "\"height\"": "ketinggian",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan mendatar",
+        "\"y\"": "kedudukan menegak"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "tetapkan {GROUP} {PROPERTY} kepada {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "semua",
+        "\"ALIEN\"": "semua makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloths",
+        "\"UNICORN\"": "unikorn"
+      },
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"width\"": "lebar",
+        "\"height\"": "ketinggian",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan mendatar",
+        "\"y\"": "kedudukan menegak",
+        "\"tint\"": "warna"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "merawak {SPRITE} {PROPERTY}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"width\"": "lebar",
+        "\"height\"": "ketinggian",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan mendatar",
+        "\"y\"": "kedudukan menegak",
+        "\"tint\"": "warna"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "merawak{GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "sprites": "semua",
+        "\"ALIEN\"": "semua makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloths",
+        "\"UNICORN\"": "unikorn"
+      },
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"width\"": "lebar",
+        "\"height\"": "ketinggian",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan mendatar",
+        "\"y\"": "kedudukan menegak",
+        "\"tint\"": "warna"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "tetapkan {SPRITE} warna kepada {VAL}"
+  },
+  "Dancelab_setTintEach": {
+    "text": "tetapkan {THIS} warna kepada {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "semua",
+        "\"ALIEN\"": "semua makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloths",
+        "\"UNICORN\"": "unikorn"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "tetapkan {THIS} warna kepada {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "semua",
+        "\"ALIEN\"": "semua makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloths",
+        "\"UNICORN\"": "unikorn"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "tetapkan {SPRITE} warna kepada {VAL}"
+  },
+  "Dancelab_setVisible": {
+    "text": "tetapkan {SPRITE} boleh dilihat kepada {VISIBILITY}",
+    "options": {
+      "VISIBILITY": {
+        "true": "boleh dilihat",
+        "false": "tidak boleh dilihat"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "tetapkan {THIS} tahap penglihatan kepada {VISIBILITY}",
+    "options": {
+      "THIS": {
+        "sprites": "semua",
+        "\"ALIEN\"": "semua makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloths",
+        "\"UNICORN\"": "unikorn"
+      },
+      "VISIBILITY": {
+        "true": "boleh dilihat",
+        "false": "tidak boleh dilihat"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "{SPRITE} bermula {PROPERTY} berikutan {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"width\"": "lebar",
+        "\"height\"": "ketinggian",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan mendatar",
+        "\"y\"": "kedudukan menegak",
+        "\"tint\"": "warna"
+      },
+      "RANGE": {
+        "\"bass\"": "bes",
+        "\"mid\"": "julat tengah",
+        "\"treble\"": "trebel"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "{GROUP} bermula {PROPERTY} berikutan {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "semua",
+        "\"ALIEN\"": "semua makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloths",
+        "\"UNICORN\"": "unikorn"
+      },
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"width\"": "lebar",
+        "\"height\"": "ketinggian",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan mendatar",
+        "\"y\"": "kedudukan menegak",
+        "\"tint\"": "warna"
+      },
+      "RANGE": {
+        "\"bass\"": "bes",
+        "\"mid\"": "julat tengah",
+        "\"treble\"": "trebel"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "{SPRITE} berhenti {PROPERTY} berikutan {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"width\"": "lebar",
+        "\"height\"": "ketinggian",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan mendatar",
+        "\"y\"": "kedudukan menegak",
+        "\"direction\"": "arah pergerakan",
+        "\"tint\"": "warna"
+      },
+      "RANGE": {
+        "\"bass\"": "bes",
+        "\"mid\"": "julat tengah",
+        "\"treble\"": "trebel"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "{GROUP} berhenti {PROPERTY} berikutan {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "semua",
+        "\"ALIEN\"": "semua makhluk asing",
+        "\"BEAR\"": "beruang",
+        "\"CAT\"": "kucing",
+        "\"DOG\"": "anjing",
+        "\"DUCK\"": "itik",
+        "\"FROG\"": "katak",
+        "\"MOOSE\"": "rusa",
+        "\"PINEAPPLE\"": "nenas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ikan Jerung",
+        "\"SLOTH\"": "sloths",
+        "\"UNICORN\"": "unikorn"
+      },
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"width\"": "lebar",
+        "\"height\"": "ketinggian",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan mendatar",
+        "\"y\"": "kedudukan menegak",
+        "\"direction\"": "arah pergerakan",
+        "\"tint\"": "warna"
+      },
+      "RANGE": {
+        "\"bass\"": "bes",
+        "\"mid\"": "julat tengah",
+        "\"treble\"": "trebel"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "terjemahkan {STRING}",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "Gelombang",
+        "\"ripples\"": "Riak",
+        "\"ripples_random\"": "Riak Rawak",
+        "\"quads\"": "Sudut",
+        "\"flowers\"": "Bunga",
+        "\"popsicles\"": "Popsikel",
+        "\"squiggles\"": "Cacing Kerawit",
+        "\"growing_stars\"": "Bintang yang Semakin Meningkat",
+        "\"emojis\"": "Emoji",
+        "\"hearts_colorful\"": "Hati",
+        "\"paint_drio\"": "Titisan Cat",
+        "\"exploding_stars\"": "Pecahan Cahaya",
+        "\"row_top\"": "barisan Atas",
+        "\"row_bottom\"": "barisan Bawah",
+        "\"column_left\"": "lajur Kiri",
+        "\"column_right\"": "lajur Kanan",
+        "\"diamond\"": "berlian",
+        "\"mural\"": "Mural",
+        "\"safari\"": "Safari",
+        "\"network\"": "Rangkaian",
+        "\"highway\"": "Lebuh Raya",
+        "\"stream\"": "Aliran",
+        "\"tile\"": "Jubin",
+        "\"shadow\"": "Bayang-bayang",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "ketika {KEY} ditekan",
+    "options": {
+      "KEY": {
+        "\"up\"": "atas",
+        "\"left\"": "kiri",
+        "\"down\"": "bawah",
+        "\"right\"": "kanan",
+        "\"space\"": "angkasa",
+        "\"enter\"": "masuk",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "apabila kemuncak {RANGE}",
+    "options": {
+      "RANGE": {
+        "0": "bes",
+        "1": "julat tengah",
+        "2": "trebel"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "persediaan"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "persediaan"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "",
+        "\"hammer\"": "",
+        "\"peas\"": ""
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "Mikroskop mempunyai {INPUT1}",
+    "options": {
+      "INPUT1": {
+        "1": "jus lemon",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "lakukan {EFFECT} kesan",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Gelembung",
+        "\"confetti\"": "Konfeti",
+        "\"hearts\"": "hati",
+        "\"emojis\"": "Emoji gembira",
+        "\"rain\"": "hujan",
+        "\"starburst\"": "Pecahan Cahaya",
+        "\"glass\"": "Kaca Pecah",
+        "\"twinkling\"": "Berkelip"
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "jus lemon",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "besar",
+        "\"small\"": "kecil"
+      },
+      "COLOR": {
+        "\"blue\"": "biru",
+        "\"red\"": "merah"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": "Berkomunikasi {VAR1} dengan {SPRITE1COSTUME}"
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": "membuat {NUM} baru {ANIMATION_NAME} sprites  {BEHAVIOR}"
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": "mewakili {NUM} baru {ANIMATION_NAME} sprites [BEHAVIOR][2]"
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": "{SPRITE}katakan{TEXT1}"
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "rendah",
+        "-0.5": "sederhana",
+        "-1": "tinggi"
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "PlaySound {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "boing",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "buih",
+        "'sound://category_collect/clicky_crunch.mp3'": "rangup",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "kecapi",
+        "'sound://category_digital/jump_7.mp3'": "lompat",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "sumpahan magik",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "pop",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "debu bintang",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "pukulan tonal",
+        "'sound://category_collect/trill_stings.mp3'": "getaran",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "bersinar"
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "kecil",
+        "13": "sederhana",
+        "17": "besar"
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "pemain",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "pemain",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "pemain",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "bidadari {SPRITE} bermula {BEHAVIOR}"
+  },
+  "gamelab_addTarget": {
+    "text": "{SPRITE} mendapat sasaran {TARGET} kepada {OPT}",
+    "options": {
+      "OPT": {
+        "\"follow\"": "ikuti",
+        "\"avoid\"": "elak"
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "pada {N} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "saat",
+        "\"frames\"": "bingkai"
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": "mengelak sasaran"
+  },
+  "gamelab_beginCollectingData": {
+    "text": "mula mengumpul data {BREAK} nilai {VALUE} dengan label {LABEL}"
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": "{SPRITE} melantun {TARGET}"
+  },
+  "gamelab_changePropBy": {
+    "text": "tukar {SPRITE} {PROPERTY} dengan {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan x",
+        "\"y\"": "kedudukan y",
+        "\"direction\"": "arah pergerakan",
+        "\"speed\"": "kelajuan"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION} {SPRITE1} menyentuh {SPRITE2}",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "apabila",
+        "\"while\"": "semasa"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "ketika {SPRITE} diklik"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "berputar ke kanan",
+        "new Behavior(spinning_left, [])": "berputar ke kiri",
+        "new Behavior(fluttering, [])": "bergetar",
+        "new Behavior(jittering, [])": "terketar",
+        "new Behavior(wobbling, [])": "bergoyang",
+        "new Behavior(wandering, [])": "merayau",
+        "new Behavior(patrolling, [])": "meronda",
+        "new Behavior(moving_west_and_looping, [])": "bergerak ke barat dan bergelung",
+        "new Behavior(moving_east_and_looping, [])": "bergerak ke timur dan bergelung",
+        "new Behavior(moving_north_and_looping, [])": "bergerak ke utara dan gelung",
+        "new Behavior(moving_south_and_looping, [])": "bergerak ke selatan dan gelung"
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "komen: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": "jumlah {SPRITE}"
+  },
+  "gamelab_createNewSprite": {
+    "text": "buat sprite baru \n Dipanggil {NAME} \n dengan pakaian {COSTUME} \n Pada {LOCATION}"
+  },
+  "gamelab_destroy": {
+    "text": "keluarkan {THIS}"
+  },
+  "gamelab_draggable": {
+    "text": "diseret"
+  },
+  "gamelab_drawLine": {
+    "text": "lukis garisan {COLOR} {LOC1} {LOC2}"
+  },
+  "gamelab_edgesDisplace": {
+    "text": "tepi blok {SPRITE} dari bergerak"
+  },
+  "gamelab_everyInterval": {
+    "text": "ulangi setiap {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "saat",
+        "\"frames\"": "bingkai"
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": "mengikut sasaran"
+  },
+  "gamelab_getAllSprites": {
+    "text": "semua pari-pari"
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan x",
+        "\"y\"": "kedudukan y",
+        "\"direction\"": "arah pergerakan",
+        "\"tint\"": "warna",
+        "\"speed\"": "kelajuan"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "ini\n",
+        "\"other\"": "lain"
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "masa dalam {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "saat",
+        "\"frames\"": "bingkai"
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": "{SPRITE} meluncur ke {LOCATION}"
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "sembunyikan skrin tajuk"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": "jika {NUM} ={VAL}\n{STATEMENT}"
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": "[SPRITE] [0] kostum adalah {COSTUME}"
+  },
+  "gamelab_isKeyPressed": {
+    "text": "[KEKUNCI] [0] ditekan",
+    "options": {
+      "KEY": {
+        "\"up\"": "atas",
+        "\"down\"": "bawah",
+        "\"left\"": "kiri",
+        "\"right\"": "kanan",
+        "\"space\"": "angkasa",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} menyentuh tepi"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": "[SPRITE] [0] menyentuh {TARGET}"
+  },
+  "gamelab_jumpTo": {
+    "text": "{SPRITE} lompat ke {LOCATION}"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} {KEY} ditekan",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "apabila",
+        "\"while\"": "semasa"
+      },
+      "KEY": {
+        "\"up\"": "atas",
+        "\"down\"": "bawah",
+        "\"left\"": "kiri",
+        "\"right\"": "kanan",
+        "\"space\"": "angkasa",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "susun atur {GROUP} seperti {FORMAT}",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "sempadan",
+        "\"circle\"": "bulatan",
+        "\"grid\"": "grid",
+        "\"top\"": "barisan Atas",
+        "\"row\"": "kelas",
+        "\"bottom\"": "barisan Bawah",
+        "\"left\"": "lajur Kiri",
+        "\"column\"": "lajur",
+        "\"right\"": "lajur Kanan"
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": "lokasi x: {X} y: {Y}"
+  },
+  "gamelab_locationModifier": {
+    "text": "{DISTANCE} piksel {DIRECTION} daripada {LOCATION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Utara",
+        "\"East\"": "Timur",
+        "\"South\"": "Selatan",
+        "\"West\"": "Barat"
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "lokasi tetikus"
+  },
+  "gamelab_locationOf": {
+    "text": "lokasi {SPRITE}"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "cipta  {EFFECT} kesan dengan {NUM} {ANIMATION_NAME} pari-pari",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "pecah",
+        "\"pop\"": "pop",
+        "\"rain\"": "hujan",
+        "\"spiral\"": "lingkaran"
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "membuat baru {ANIMATION_NAME} bidadari {LOCATION}"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "sempadan",
+        "\"circle\"": "bulatan",
+        "\"grid\"": "grid",
+        "\"top\"": "barisan Atas",
+        "\"row\"": "kelas",
+        "\"bottom\"": "barisan Bawah",
+        "\"left\"": "lajur Kiri",
+        "\"column\"": "lajur",
+        "\"right\"": "lajur Kanan"
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": "jadikan {NUM} pari-pari {ANIMATION_NAME} baharu"
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "cipta projektil \n[ANIMATION_NAME] [0] dari {LOCATION} dengan kelajuan {SPEED}direction{DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "270": "atas",
+        "90": "bawah",
+        "180": "kiri",
+        "0": "kanan"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "jadikan {NUM} {SIZE} {COSTUME} sprite baharu",
+    "options": {
+      "SIZE": {
+        "100": "besar",
+        "50": "sederhana",
+        "30": "kecil"
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "{SPRITE} muka {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "kanan",
+        "\"left\"": "kiri"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "lokasi tetikus"
+  },
+  "gamelab_moveBackward": {
+    "text": "alih {SPRITE} {DISTANCE} piksel ke belakang"
+  },
+  "gamelab_moveForward": {
+    "text": "bergerak {SPRITE} {DISTANCE} piksel ke hadapan"
+  },
+  "gamelab_moveInDirection": {
+    "text": "bergerak {SPRITE} {DISTANCE} piksel {DIRECTION} 12321",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Utara",
+        "\"East\"": "Timur",
+        "\"South\"": "Selatan",
+        "\"West\"": "Barat"
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": "bergerak {SPRITE} piksel {DISTANCE} ke arah {TARGET}"
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": "meronda ke atas dan ke bawah"
+  },
+  "gamelab_playSound": {
+    "text": "PlaySound {SOUND}"
+  },
+  "gamelab_playSoundOptions": {
+    "text": "PlaySound {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "loghat",
+        "'sound://category_digital/boing_2.mp3'": "boing",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "pop",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "bersinar",
+        "'sound://category_app/app_button_1.mp3'": "butang",
+        "'sound://category_collect/clicky_crunch.mp3'": "rangup",
+        "'sound://category_swish/quick_swing.mp3'": "ayunan",
+        "'sound://category_nature/summer_night_loop.mp3'": "malam musim panas",
+        "'sound://category_background/ocean_waves.mp3'": "gelombang laut\n",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "riak pantai",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "buih",
+        "'sound://category_animals/bear.mp3'": "beruang",
+        "'sound://category_animals/cat.mp3'": "kucing",
+        "'sound://category_animals/cow.mp3'": "lembu",
+        "'sound://category_animals/pig.mp3'": "babi",
+        "'sound://category_animals/sheep.mp3'": "biri-biri",
+        "'sound://category_animals/goat.mp3'": "kambing",
+        "'sound://category_animals/chicken.mp3'": "ayam",
+        "'sound://category_animals/rooster.mp3'": "ayam jantan",
+        "'sound://category_animals/elephant.mp3'": "gajah",
+        "'sound://category_animals/dolphin.mp3'": "lumba-lumba",
+        "'sound://category_nature/thunderstorm_1.mp3'": "ribut petir",
+        "'sound://category_animals/chick.mp3'": "anak ayam",
+        "'sound://category_animals/dog.mp3'": "anjing",
+        "'sound://category_animals/tiger.mp3'": "harimau",
+        "'sound://category_collect/trill_stings.mp3'": "getaran",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "kecapi",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "ketik",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "pukulan tonal",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "peralihan robotik",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "debu bintang",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "kapal makhluk asing",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "sumpahan magik",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "pilih",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "bass yang unik",
+        "'sound://category_digital/jump_7.mp3'": "lompat"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "PlaySound {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "tanduk udara",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "bertepuk tangan",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "laung",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "bunyi bersorak",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "bunyi sepakan",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "two whistles",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": "wisel"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "PlaySound {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "black hole",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "bullet cluster",
+        "'sound://category_space/Carina_SFX.mp3'": "carina",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "cassiopeia",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "crab nebula",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "",
+        "'sound://category_space/Launch_SFX.mp3'": "launch",
+        "'sound://category_space/Lift_Off.mp3'": "lift off",
+        "'sound://category_space/Pillars_SFX.mp3'": "pillars",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "",
+        "'sound://category_space/Supernova_SFX.mp3'": "supernova",
+        "'sound://category_space/Tycho_SFX.mp3'": "tycho",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "bergerak dengan kunci arah",
+        "new Behavior(driving_with_arrow_keys, [])": "memandu dengan kekunci anak panah",
+        "draggable()": "diseret"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "titik {SPRITE} {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Utara",
+        "\"East\"": "Timur",
+        "\"South\"": "Selatan",
+        "\"West\"": "Barat"
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "cetak {TEXT}"
+  },
+  "gamelab_randColor": {
+    "text": "warna rawak"
+  },
+  "gamelab_randomColor": {
+    "text": "warna rawak"
+  },
+  "gamelab_randomLocation": {
+    "text": "lokasi rawak"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "{SPRITE} menghentikan segala-galanya"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "bidadari {SPRITE} berhenti {BEHAVIOR}"
+  },
+  "gamelab_removeTint": {
+    "text": "keluarkan warna dari {THIS}"
+  },
+  "gamelab_repeatForever": {
+    "text": "ulang selamanya"
+  },
+  "gamelab_resetTimer": {
+    "text": "set semula pemasa"
+  },
+  "gamelab_setAnimation": {
+    "text": "menukar {THIS} pakaian untuk {ANIMATION}"
+  },
+  "gamelab_setBackground": {
+    "text": "tetapkan warna {COLOR} latar belakang"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "tetapkan latar belakang ke {IMG}",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "gua",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "bandar",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "rumput kekal",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "mahkamah",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "padang pasir",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "jalan padang pasir",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "tanah ladang",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "rumput terapung",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "bahagian depan rumah",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "galaksi",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "grid",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "dapur",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "Ruang tamu",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "padang rumput",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "pemandangan taman",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "pokok pine",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "pelangi",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "sains fiksyen",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "padang bola",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "peringkat",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "bintang",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "kereta api bawah tanah",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "matahari dan pelangi",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "dihujani matahari",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "gelanggang tenis",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "pulau pokok",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "bawah tanah",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "di bawah permukaan air",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "musim sejuk",
+        "undefined": "tiada"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "tetapkan latar belakang ke {IMG}"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "tetapkan saiz lalai pari-pari baharu kepada {SIZE}",
+    "options": {
+      "SIZE": {
+        "100": "besar",
+        "75": "sederhana",
+        "50": "kecil",
+        "25": "lebih kecil"
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "lakukan {EFFECT} kesan",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Gelembung",
+        "\"confetti\"": "Konfeti",
+        "\"hearts\"": "hati",
+        "\"emojis\"": "Emoji gembira",
+        "\"rain\"": "hujan",
+        "\"starburst\"": "Pecahan Cahaya",
+        "\"glass\"": "Kaca Pecah",
+        "\"twinkling\"": "Berkelip"
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": "pengguna prom {QUESTION} untuk pembolehubah {VAR}"
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": ""
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": "pengguna prom {QUESTION} untuk pembolehubah {VAR} dengan pilihan {A}{B}{C}"
+  },
+  "gamelab_setProp": {
+    "text": "Set {SPRITE} {PROPERTY} Untuk {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan x",
+        "\"y\"": "kedudukan y",
+        "\"direction\"": "arah pergerakan",
+        "\"speed\"": "kelajuan"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "tetapkan {SPRITE} {PROPERTY} kepada {SIZE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "saiz"
+      },
+      "SIZE": {
+        "100": "besar",
+        "75": "sederhana",
+        "50": "kecil",
+        "25": "lebih kecil"
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "Set {SPRITE} {PROPERTY} Untuk {N}%",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"width\"": "lebar",
+        "\"height\"": "ketinggian"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "1": "",
+        "3": "perlahan",
+        "5": "normal",
+        "7": "cepat",
+        "9": ""
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "menukar warna {THIS} untuk {COLOR}"
+  },
+  "gamelab_setupScoreboard": {
+    "text": "lukis papan markah\n{SPRITE1COSTUME}markah{VAR1}{SPRITE2COSTUME}markah{VAR2}sasaran{SPRITE3COSTUME}"
+  },
+  "gamelab_setupSim": {
+    "text": "Persediaan simulasi dengan\n{SPRITE1N}{SPRITE1COSTUME}Kelajuan{SPRITE1SPEED}\n{SPRITE2N}{SPRITE2COSTUME}Kelajuan{SPRITE2SPEED}\nMengumpul\n{SPRITE3N}{SPRITE3COSTUME}"
+  },
+  "gamelab_showTitleScreen": {
+    "text": "paparkan tajuk skrin {BREAK} tajuk {TITLE} teks {SUBTITLE}"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION} {SPRITE} diklik",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "apabila",
+        "\"while\"": "semasa"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": "{SPRITE} katakan {SPEECH}"
+  },
+  "gamelab_spriteSayTime": {
+    "text": "{SPRITE} katakan {TEXT1} untuk {NUM} saat"
+  },
+  "gamelab_spriteThink": {
+    "text": "{SPRITE} fikir {SPEECH}"
+  },
+  "gamelab_spriteThinkTime": {
+    "text": "{SPRITE}fikir{TEXT1}selama{NUM}saat"
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "{SPRITE} fikir {THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "Hmm...",
+        "\"Time to make friends with the sheep.\"": "Masa untuk berkawan dengan biri-biri.",
+        "\"She'll never recognize me now.\"": "Dia tidak akan mengenali saya sekarang.",
+        "\"This costume keeps me warm.\"": "Kostum ini membuatkan saya tetap hangat.",
+        "\"I am actually a wolf.\"": "Saya sebenarnya seekor serigala."
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "{SPRITE} fikir {THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "Hmm...",
+        "\"I'm feeling sleepy.\"": "Saya rasa mengantuk.",
+        "\"No one could ever beat me.\"": "Tiada siapa yang boleh mengalahkan saya.",
+        "\"I've done this race before.\"": "Saya pernah melakukan perlumbaan ini sebelum ini.",
+        "\"My feet are bigger than Turtle's feet.\"": "Kaki saya lebih besar daripada kaki Penyu."
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "{SPRITE} fikir {THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "Hmm...",
+        "\"I'm so hungry.\"": "Saya sangat lapar.",
+        "\"I'm a visitor in this town.\"": "Saya seorang pelawat di bandar ini.",
+        "\"If we share, we'll all have something to eat. \"": "Jika kita berkongsi, kita semua akan mempunyai sesuatu untuk dimakan.",
+        "\"I'll trick everyone into giving me their food.\"": "Saya akan menipu semua orang supaya mereka memberi saya makanan mereka."
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": "{SPRITE} mula mengelak {TARGET}"
+  },
+  "gamelab_startFollowing": {
+    "text": "{SPRITE} mula mengikuti {TARGET}"
+  },
+  "gamelab_startGliding": {
+    "text": "{SPRITE} mula meluncur"
+  },
+  "gamelab_stopAvoiding": {
+    "text": "{SPRITE} berhenti mengelak pari-pari lain"
+  },
+  "gamelab_stopCollectingData": {
+    "text": "berhenti mengumpul data"
+  },
+  "gamelab_stopFollowing": {
+    "text": "{SPRITE} berhenti mengikuti pari-pari lain"
+  },
+  "gamelab_stopGliding": {
+    "text": "{SPRITE} berhenti meluncur"
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": "berguling"
+  },
+  "gamelab_turn": {
+    "text": "Menghidupkan {SPRITE} {DIRECTION} {N} Darjah",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "kanan",
+        "\"left\"": "kiri"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": "tunjukkan skrin tajuk {BREAK} tajuk {TITLE} warna {COLOR}"
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": "apabila semua prom dijawab"
+  },
+  "gamelab_whenDownArrow": {
+    "text": "apabila anak panah bawah ditekan"
+  },
+  "gamelab_whenKey": {
+    "text": "ketika {KEY} ditekan",
+    "options": {
+      "KEY": {
+        "\"up\"": "atas",
+        "\"down\"": "bawah",
+        "\"left\"": "kiri",
+        "\"right\"": "kanan",
+        "\"space\"": "angkasa",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "bila anak panah kiri ditekan"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": "apabila {VAR} dijawab"
+  },
+  "gamelab_whenRightArrow": {
+    "text": "ketika panah kanan ditekan"
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": "apabila {SPRITE} dicipta"
+  },
+  "gamelab_whenTouching": {
+    "text": "ketika {SPRITE1} menyentuh {SPRITE2}"
+  },
+  "gamelab_whenUpArrow": {
+    "text": "apabila anak panah atas ditekan"
+  },
+  "gamelab_whileDownArrow": {
+    "text": "ketika panah bawah ditekan"
+  },
+  "gamelab_whileKey": {
+    "text": "manakala {KEY} ditekan",
+    "options": {
+      "KEY": {
+        "\"up\"": "atas",
+        "\"down\"": "bawah",
+        "\"left\"": "kiri",
+        "\"right\"": "kanan",
+        "\"space\"": "angkasa",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "ketika panah kiri ditekan"
+  },
+  "gamelab_whileRightArrow": {
+    "text": "ketika panah kanan ditekan"
+  },
+  "gamelab_whileTouching": {
+    "text": "manakala {SPRITE1} menyentuh {SPRITE2}"
+  },
+  "gamelab_whileUpArrow": {
+    "text": "semasa anak panah ditekan"
+  },
+  "gamelab_withPercentChance": {
+    "text": "jika {NUM}% peluang\n{STATEMENT}"
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": " {NUM} peluang\n {STATEMENT}",
+    "options": {
+      "NUM": {
+        "90": "sangat tinggi",
+        "75": "tinggi",
+        "50": "50/50",
+        "25": "rendah",
+        "10": "sangat rendah"
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": "koordinat x dari {SPRITE}"
+  },
+  "gamelab_yLocationOf": {
+    "text": "y koordinat dari {SPRITE}"
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "{GROUP} berselang-seli setiap {N} corak berirama \nantara {MOVE1} dan {MOVE2}",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Gerakan Gulung Badan",
+        "MOVES.ClapHigh": "Gerakan Tepukan Tinggi",
+        "MOVES.Dab": "Gerakan Dab",
+        "MOVES.DoubleJam": "Gerakan Turun Dua Kali",
+        "MOVES.Drop": "Gerakan Jatuh",
+        "MOVES.Floss": "Gerakan Flos",
+        "MOVES.Fresh": "Gerakan Segar",
+        "MOVES.Clown": "Gerakan Gangnam",
+        "MOVES.Kick": "Gerakan Bintang",
+        "MOVES.ThisOrThat": "Gerakan Ini atau Itu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Tiada"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Gerakan Gulung Badan",
+        "MOVES.ClapHigh": "Gerakan Tepukan Tinggi",
+        "MOVES.Dab": "Gerakan Dab",
+        "MOVES.DoubleJam": "Gerakan Turun Dua Kali",
+        "MOVES.Drop": "Gerakan Jatuh",
+        "MOVES.Floss": "Gerakan Flos",
+        "MOVES.Fresh": "Gerakan Segar",
+        "MOVES.Clown": "Gerakan Gangnam",
+        "MOVES.Kick": "Gerakan Bintang",
+        "MOVES.ThisOrThat": "Gerakan Ini atau Itu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Tiada"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "(Seterusnya)",
+        "\"prev\"": "(Terdahulu)",
+        "\"rand\"": "(Rawak)",
+        "MOVES.Roll": "Gerakan Gulung Badan",
+        "MOVES.ClapHigh": "Gerakan Tepukan Tinggi",
+        "MOVES.Dab": "Gerakan Dab",
+        "MOVES.DoubleJam": "Gerakan Turun Dua Kali",
+        "MOVES.Drop": "Gerakan Jatuh",
+        "MOVES.Floss": "Gerakan Flos",
+        "MOVES.Fresh": "Gerakan Segar",
+        "MOVES.Clown": "Gerakan Gangnam",
+        "MOVES.Kick": "Gerakan Bintang",
+        "MOVES.ThisOrThat": "Gerakan Ini atau Itu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Tiada"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "tukar {GROUP} {PROPERTY} dengan {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"width\"": "lebar",
+        "\"height\"": "ketinggian",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan mendatar",
+        "\"y\"": "kedudukan menegak"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "pusat",
+        "{x: 200, y: 100}": "bahagian atas",
+        "{x: 200, y: 300}": "bahagian bawah",
+        "{x: 100, y: 200}": "kiri",
+        "{x: 300, y: 200}": "kanan",
+        "{x: 100, y: 100}": "bahagian atas sebelah kiri",
+        "{x: 300, y: 100}": "bahagian atas sebelah kanan",
+        "{x: 100, y: 300}": "bahagian bawah sebelah kiri",
+        "{x: 300, y: 300}": "bahagian bawah sebelah kanan",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "rawak"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "buat {N} {COSTUME} \nbaharudalam {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "sempadan",
+        "\"inner\"": "dalam segi empat",
+        "\"diamond\"": "berlian",
+        "\"circle\"": "bulatan",
+        "\"grid\"": "grid",
+        "\"top\"": "barisan Atas",
+        "\"row\"": "kelas",
+        "\"bottom\"": "barisan Bawah",
+        "\"left\"": "lajur Kiri",
+        "\"column\"": "lajur",
+        "\"right\"": "lajur Kanan",
+        "\"x\"": "bersilang-silang",
+        "\"plus\"": "tambah",
+        "\"spiral\"": "lingkaran",
+        "\"infinity\"": "garis tak terhingga",
+        "\"random\"": "rawak"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "tetapkan kesan latar belakang\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Tiada",
+        "\"rand\"": "(Rawak)",
+        "\"quads\"": "Sudut",
+        "\"disco_ball\"": "Bola Disko",
+        "\"fireworks\"": "Bunga Api",
+        "\"growing_stars\"": "Bintang yang Semakin Meningkat",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kaleidoskop",
+        "\"lasers\"": "Lantai Menari Laser",
+        "\"splatter\"": "Percikan Cat",
+        "\"snowflakes\"": "Salji",
+        "\"squiggles\"": "Cacing Kerawit",
+        "\"galaxy\"": "Ruang",
+        "\"sparkles\"": "Berkilau",
+        "\"spiral\"": "Lingkaran",
+        "\"stars\"": "Bintang"
+      },
+      "PALETTE": {
+        "\"rave\"": "Hitam dan Putih",
+        "\"cool\"": "Sejuk",
+        "\"electronic\"": "Elektronik",
+        "\"iceCream\"": "Aiskrim",
+        "\"default\"": "Lampu",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropikal",
+        "\"vintage\"": "Vintaj",
+        "\"warm\"": "Hangat"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "tetapkan {GROUP} {PROPERTY} kepada {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"width\"": "lebar",
+        "\"height\"": "ketinggian",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan mendatar",
+        "\"y\"": "kedudukan menegak",
+        "\"tint\"": "warna"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "merawak{GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"width\"": "lebar",
+        "\"height\"": "ketinggian",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan mendatar",
+        "\"y\"": "kedudukan menegak",
+        "\"tint\"": "warna"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "bidadari {SPRITE} bermula {BEHAVIOR}"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan x",
+        "\"y\"": "kedudukan y",
+        "\"direction\"": "arah pergerakan"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "bahagian atas",
+        "{x: 200, y: 300}": "bahagian bawah",
+        "{x: 100, y: 200}": "kiri",
+        "{x: 300, y: 200}": "kanan",
+        "{x: 200, y: 200}": "pusat",
+        "{x: 100, y: 100}": "bahagian atas sebelah kiri",
+        "{x: 300, y: 100}": "bahagian atas sebelah kanan",
+        "{x: 100, y: 300}": "bahagian bawah sebelah kiri",
+        "{x: 300, y: 300}": "bahagian bawah sebelah kanan",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan x",
+        "\"y\"": "kedudukan y",
+        "\"direction\"": "arah pergerakan"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": "{SPRITE} kini {BEHAVIOR}"
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "warna rawak"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "bidadari {SPRITE} berhenti {BEHAVIOR}"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "bandar",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "rumput kekal",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "jalan padang pasir",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "tanah ladang",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "rumput terapung",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "bahagian depan rumah",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "dapur",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "Ruang tamu",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "padang rumput",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "pemandangan taman",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "pokok pine",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "padang bola",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "peringkat",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "kereta api bawah tanah",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "matahari dan pelangi",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "dihujani matahari",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "gelanggang tenis",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "pulau pokok",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "bawah tanah"
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "saiz",
+        "\"rotation\"": "putaran",
+        "\"x\"": "kedudukan x",
+        "\"y\"": "kedudukan y",
+        "\"direction\"": "arah pergerakan"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "kanan",
+        "\"left\"": "kiri"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "",
+        "\"below\"": ""
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "[COSTUME]baru[0] bidadari {LOCATION} baru",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "bahagian atas",
+        "{x: 200, y: 300}": "bahagian bawah",
+        "{x: 100, y: 200}": "kiri",
+        "{x: 300, y: 200}": "kanan",
+        "{x: 200, y: 200}": "pusat",
+        "{x: 100, y: 100}": "bahagian atas sebelah kiri",
+        "{x: 300, y: 100}": "bahagian atas sebelah kanan",
+        "{x: 100, y: 300}": "bahagian bawah sebelah kiri",
+        "{x: 300, y: 300}": "bahagian bawah sebelah kanan",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "ketika {SPRITE} diklik"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "ketika {KEY} ditekan",
+    "options": {
+      "KEY": {
+        "\"up\"": "anak panah atas",
+        "\"down\"": "anak panah ke bawah",
+        "\"left\"": "anak panah kiri",
+        "\"right\"": "anak panah kanan",
+        "\"space\"": "",
+        "\"w\"": "W",
+        "\"a\"": "A",
+        "\"s\"": "S",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "anak panah atas",
+        "\"down\"": "anak panah ke bawah",
+        "\"left\"": "anak panah kiri",
+        "\"right\"": "anak panah kanan",
+        "\"space\"": "",
+        "\"w\"": "W",
+        "\"a\"": "A",
+        "\"s\"": "S",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": "apabila tetikus diklik"
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "anak panah atas",
+        "\"down\"": "anak panah ke bawah",
+        "\"left\"": "anak panah kiri",
+        "\"right\"": "anak panah kanan",
+        "\"space\"": ""
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "Mikroskop mempunyai {INPUT1}",
+    "options": {
+      "INPUT1": {
+        "1": "jus lemon",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "jus lemon",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "pepejal",
+        "new Behavior(liquid, [])": "cecair",
+        "new Behavior(wandering, [])": "gas"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "Tetapkan {COSTUME} hingga {BEHAVIOR} tingkah laku",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "zarah pepejal ",
+        "\"liquid\"": "zarah cecair",
+        "\"gas\"": "zarah gas"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "zarah pepejal ",
+        "\"liquid\"": "zarah cecair",
+        "\"gas\"": "zarah gas"
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "",
+        "\"beaded\"": "",
+        "\"brick\"": "bata",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "api",
+        "\"flowers\"": "bunga",
+        "\"gilded\"": "",
+        "\"hearts\"": "hati",
+        "\"iceCream\"": "Aiskrim",
+        "\"leaves\"": "dedaun",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "pelangi",
+        "\"stars\"": "bintang",
+        "\"swirls\"": "",
+        "\"waves\"": "ombak",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": "tambah baris {LINE}"
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": "teks beranimasi"
+  },
+  "Poetry_destroy": {
+    "text": "alih keluar {ANIMATION_NAME}"
+  },
+  "Poetry_glideTo": {
+    "text": "{SPRITE} meluncur ke {LOCATION}"
+  },
+  "Poetry_hideText": {
+    "text": "sembunyikan teks"
+  },
+  "Poetry_makeBurst": {
+    "text": "cipta  {EFFECT} kesan dengan {NUM} {ANIMATION_NAME} pari-pari",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "pecah",
+        "\"pop\"": "pop",
+        "\"rain\"": "hujan",
+        "\"spiral\"": "lingkaran"
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "membuat baru {ANIMATION_NAME} bidadari {LOCATION}"
+  },
+  "Poetry_makeNumSprites": {
+    "text": "jadikan {NUM} pari-pari {ANIMATION_NAME} baharu"
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "Tenang",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "unggun api",
+        "\"sound://category_nature/rain_loop.mp3\"": "Gerimis",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "hutan",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "Berhantu",
+        "\"sound://category_background/inside_plane.mp3\"": "Dengung",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "Misi",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "malam",
+        "\"sound://category_background/ocean_waves.mp3\"": "lautan",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "hutan hujan",
+        "\"sound://category_background/repitition.mp3\"": "Menunggang",
+        "\"sound://category_background/wavering_wind.mp3\"": "mengantuk",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "perlahan",
+        "\"sound://category_background/waterfall.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "PlaySound {SOUND}",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "loceng",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "boing",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "buih",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "Peserta Sembang",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "Kempis",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "Gagal",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "Berkibar",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "lompat",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "lampu",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "Poof",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "Imbas",
+        "\"sound://category_background/typewriter.mp3\"": "Mesin taip",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "Bersemangat",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "Menang",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "Pusar",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": "Loceng Angin"
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": "set pengarang {AUTHOR}"
+  },
+  "Poetry_setBackground": {
+    "text": "tetapkan warna {COLOR} latar belakang"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "tetapkan latar belakang kepada {EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "Mekar",
+        "\"bubbles\"": "Gelembung",
+        "\"clouds\"": "mendung",
+        "\"confetti\"": "Konfeti",
+        "\"darkCircles\"": "Pudar",
+        "\"fadeColors\"": "Dibekukan",
+        "\"hearts\"": "hati",
+        "\"space\"": "Ruang",
+        "\"rain\"": "hujan",
+        "\"ripples\"": "Riak",
+        "\"colors\"": "Warna",
+        "\"stars\"": "Bintang",
+        "\"squiggles\"": "Cacing Kerawit"
+      },
+      "PALETTE": {
+        "\"autumn\"": "Musim Luruh",
+        "\"sunrise\"": "Subuh",
+        "\"sunset\"": "Senja",
+        "\"grayscale\"": "Kelabu",
+        "\"ocean\"": "lautan",
+        "\"rainbow\"": "pelangi",
+        "\"roses\"": "Mawar",
+        "\"sky\"": "Langit",
+        "\"spring\"": "musim bunga",
+        "\"summer\"": "Musim Panas",
+        "\"winter\"": "musim sejuk"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "tetapkan latar belakang ke {IMG}"
+  },
+  "Poetry_setFont": {
+    "text": "tetapkan font {FONT}",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "Arial",
+        "\"Arial Black\"": "Arial Black",
+        "\"Courier\"": "Courier",
+        "\"Cursive\"": "Tulisan tangan",
+        "\"Impact\"": "Impact",
+        "\"Georgia\"": "Georgia",
+        "\"Times\"": "Times"
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": "tetapkan warna teks {FILL}"
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "lakukan {EFFECT} kesan",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Gelembung",
+        "\"confetti\"": "Konfeti",
+        "\"hearts\"": "hati",
+        "\"emojis\"": "Emoji gembira",
+        "\"rain\"": "hujan",
+        "\"starburst\"": "Pecahan Cahaya",
+        "\"glass\"": "Kaca Pecah",
+        "\"twinkling\"": "Berkelip"
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": "tetapkan saiz {SPRITE} kepada {VAL}"
+  },
+  "Poetry_setTextEffect": {
+    "text": "tetapkan kesan teks {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "pudar",
+        "\"flyLeft\"": "terbang dari kiri",
+        "\"flyRight\"": "terbang dari kanan",
+        "\"flyTop\"": "terbang dari atas",
+        "\"flyBottom\"": "terbang dari bawah",
+        "\"typewriter\"": "Mesin taip"
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": "tetapkan tajuk {TITLE}"
+  },
+  "Poetry_startBehavior": {
+    "text": "sprite {ANIMATION_NAME} bermula {BEHAVIOR} ",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "bergetar",
+        "\"growing\"": "membesar",
+        "\"jittering\"": "terketar",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "mengecil",
+        "\"spinning_left\"": "berputar ke kiri",
+        "\"spinning_right\"": "berputar ke kanan",
+        "\"swimming_left_and_right\"": "Berenang",
+        "\"wandering\"": "merayau",
+        "\"wobbling\"": "bergoyang"
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "sprite {ANIMATION_NAME} berhenti {BEHAVIOR} ",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "bergetar",
+        "\"growing\"": "membesar",
+        "\"jittering\"": "terketar",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "mengecil",
+        "\"spinning_left\"": "berputar ke kiri",
+        "\"spinning_right\"": "berputar ke kanan",
+        "\"swimming_left_and_right\"": "Berenang",
+        "\"wandering\"": "merayau",
+        "\"wobbling\"": "bergoyang",
+        "\"all\"": "--semua tingkah laku--"
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "apabila baris {N} ditunjukkan",
+    "options": {
+      "N": {
+        "0": "",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "berputar ke kanan",
+        "new Behavior(spinning_left, [])": "berputar ke kiri",
+        "new Behavior(fluttering, [])": "bergetar",
+        "new Behavior(jittering, [])": "terketar",
+        "new Behavior(wobbling, [])": "bergoyang",
+        "new Behavior(wandering, [])": "merayau",
+        "new Behavior(patrolling, [])": "meronda"
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": "menarik binari {BIN}"
+  },
+  "binary_drawBinScreen": {
+    "text": "skrin Lukis\n{B1}\n{B2}\n{B3}\n{B4}\n{B5}\n{B6}\n{B7}\n{B8}"
+  },
+  "binary_drawDec": {
+    "text": "lukis perpuluhan {DEC}"
+  },
+  "binary_drawPixelHere": {
+    "text": "tetapkan piksel {VAL}",
+    "options": {
+      "VAL": {
+        "1": "pada",
+        "0": "off",
+        "\"toggle\"": ""
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": "lukis rentetan {STR}"
+  },
+  "binary_goTo": {
+    "text": "melompat ke {LOC}"
+  },
+  "binary_goToHome": {
+    "text": "melompat ke kiri atas"
+  },
+  "binary_gridSize": {
+    "text": "menetapkan saiz grid {SIZE}"
+  },
+  "binary_move": {
+    "text": "bergerak {DIR}",
+    "options": {
+      "DIR": {
+        "\"up\"": "atas",
+        "\"down\"": "bawah",
+        "\"left\"": "kiri",
+        "\"right\"": "kanan"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "ketika {KEY} ditekan",
+    "options": {
+      "KEY": {
+        "\"up\"": "atas",
+        "\"down\"": "bawah",
+        "\"left\"": "kiri",
+        "\"right\"": "kanan",
+        "\"space\"": "angkasa",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "jika jalan {DIR}\n{STATEMENT} 123_321",
+    "options": {
+      "DIR": {
+        "'ahead'": "di hadapan",
+        "'right'": "",
+        "'left'": ""
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "jika berdiri di {TYPE}\n{STATEMENT} 123_321",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "",
+        "'redCoralBlock'": "",
+        "'sand'": "pasir",
+        "'wool_blue'": "",
+        "'planksOak'": "papan oak",
+        "'seaLantern'": ""
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "jika berdiri di {TYPE}\n{STATEMENT} 123_321",
+    "options": {
+      "TYPE": {
+        "'sand'": "pasir",
+        "'darkPrismarine'": "",
+        "'seaLantern'": ""
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "bergerak ke hadapan"
+  },
+  "craft_placeBlock": {
+    "text": "tempat {blockType}",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "",
+        "\"strippedDarkOak\"": "",
+        "\"stoneBricks\"": "",
+        "\"mossyStoneBricks\"": "",
+        "\"crackedStoneBricks\"": "",
+        "\"chiseledStoneBricks\"": "",
+        "\"blueCoralBlock\"": "",
+        "\"pinkCoralBlock\"": "",
+        "\"magentaCoralBlock\"": "",
+        "\"redCoralBlock\"": "",
+        "\"yellowCoralBlock\"": "",
+        "\"blueDeadCoralBlock\"": "",
+        "\"pinkDeadCoralBlock\"": "",
+        "\"magentaDeadCoralBlock\"": "",
+        "\"readDeadCoralBlock\"": "",
+        "\"yellowDeadCoralBlock\"": "",
+        "\"prismarine\"": "",
+        "\"darkPrismarine\"": "",
+        "\"seaLantern\"": "",
+        "\"packedIce\"": "",
+        "\"blueIce\"": "",
+        "\"blackConcrete\"": "",
+        "\"seaGrass\"": "",
+        "\"kelp\"": "",
+        "\"polishedGranite\"": ""
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "tempat prismarine"
+  },
+  "craft_placeTorch": {
+    "text": "letakkan obor"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "ulangi sampai saluran selesai\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "ulangi sehingga matlamat\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "bertelur {ENTITY}",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "",
+        "\"dolphin\"": "lumba-lumba",
+        "\"salmon\"": "",
+        "\"seaTurtle\"": "",
+        "\"squid\"": "sotong",
+        "\"tropicalFish\"": ""
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "menghidupkan {DIR}",
+    "options": {
+      "DIR": {
+        "right": "kanan?",
+        "left": "kiri"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": ""
+  },
+  "ecosystems_eat": {
+    "text": ""
+  },
+  "ecosystems_goldilocks": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "",
+        "\"just right\"": "",
+        "\"too little\"": ""
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "",
+        "{x1:0, x2:400, y1:150, y2:250}": "",
+        "{x1:0, x2:400, y1:0, y2:200}": ""
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": "cetak {TEXT}"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "lakukan {EFFECT} kesan",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Gelembung",
+        "\"confetti\"": "Konfeti",
+        "\"hearts\"": "hati",
+        "\"rain\"": "hujan",
+        "\"starburst\"": "Pecahan Cahaya",
+        "\"twinkling\"": "Berkelip"
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": "tetapkan tajuk {HEADING}"
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": "tetapkan subtajuk {SUBHEADING}"
+  },
+  "transformers_playSoundOptions": {
+    "text": "PlaySound {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": ""
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "kecil",
+        "0.75": "sederhana",
+        "1.00": "besar",
+        "2.00": "",
+        "0": "rawak"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "kecil",
+        "0.75": "sederhana",
+        "1.00": "besar",
+        "2.00": "",
+        "0": "rawak"
+      }
+    }
+  }
+}

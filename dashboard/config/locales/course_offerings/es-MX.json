@@ -1,0 +1,492 @@
+{
+  "es-MX": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Curso acelerado de Introducción a CS"
+        },
+        "2021drafting": {
+          "display_name": "Programa de planificación para CI y CSF 2021"
+        },
+        "ai-classroom-test": {
+          "display_name": "prueba-aula-ia"
+        },
+        "ai-ethics": {
+          "display_name": "Nuestro Código Ético de la Inteligencia Artificial"
+        },
+        "ai-lab": {
+          "display_name": "ai-lab"
+        },
+        "ai-unit-pilot": {
+          "display_name": "ia-unidad-piloto"
+        },
+        "aiml": {
+          "display_name": "Inteligencia Artificial y Aprendizaje Automático"
+        },
+        "algebra": {
+          "display_name": "Informática en Álgebra"
+        },
+        "algebraa": {
+          "display_name": "Informática en Álgebra: Curso A"
+        },
+        "algebrab": {
+          "display_name": "Ciencias de la Computación en Álgebra: curso B"
+        },
+        "alltheblocklythings": {
+          "display_name": "todaslascosasdeblockly"
+        },
+        "alltheselfpacedplthings": {
+          "display_name": "Todas las Cosas del PL Autodidacta"
+        },
+        "allthesurveys": {
+          "display_name": "todas las encuestas"
+        },
+        "allthethingscourse": {
+          "display_name": "allthethingscourse"
+        },
+        "andrea-test": {
+          "display_name": "andrea-prueba"
+        },
+        "applab-intro": {
+          "display_name": "Introducción al Laboratorio de aplicaciones"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Viaje Acuático"
+        },
+        "artist": {
+          "display_name": "Artista"
+        },
+        "code-break": {
+          "display_name": "Code Break"
+        },
+        "code-break-younger": {
+          "display_name": "Code Break para los alumnos más jóvenes"
+        },
+        "contagion-guided-practice": {
+          "display_name": "Contagio Práctica Guiada [Sólo para el profesor]"
+        },
+        "course1": {
+          "display_name": "Curso 1"
+        },
+        "course2": {
+          "display_name": "Curso 2"
+        },
+        "course3": {
+          "display_name": "Curso 3"
+        },
+        "course4": {
+          "display_name": "Curso 4"
+        },
+        "coursea": {
+          "display_name": "Fundamentos de Ciencias de la Computación: Curso A"
+        },
+        "courseb": {
+          "display_name": "Fundamentos de Ciencias de la Computación: Curso B"
+        },
+        "coursec": {
+          "display_name": "Fundamentos de Ciencias de la Computación: Curso C"
+        },
+        "coursed": {
+          "display_name": "Fundamentos de Ciencias de la Computación: Curso D"
+        },
+        "coursee": {
+          "display_name": "Fundamentos de Ciencias de la Computación: Curso E"
+        },
+        "coursee-ramp": {
+          "display_name": "coursee-ramp"
+        },
+        "coursef": {
+          "display_name": "Fundamentos de Ciencias de la Computación: Curso F"
+        },
+        "coursef-2022-pilot": {
+          "display_name": "cursof-2022-piloto"
+        },
+        "cs4all-invasive-species": {
+          "display_name": "cs4all-especies-invasoras"
+        },
+        "csa-backpack-2022": {
+          "display_name": "csa-mochila-2022"
+        },
+        "csa-examples-21": {
+          "display_name": "csa-ejemplos-21"
+        },
+        "csa-pl-standalone-code-2022": {
+          "display_name": "csa-pl-código-independiente-2022"
+        },
+        "csa-preview": {
+          "display_name": "csa-vista-previa"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "Navegando por Code.org Piloto para Profesores de CSA"
+        },
+        "csa-u6-dev": {
+          "display_name": "csa-u6-dev"
+        },
+        "csa-u7-dev": {
+          "display_name": "csa-u7-dev"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa-videos": {
+          "display_name": "csa-vídeos"
+        },
+        "csa1-2022-exemplars": {
+          "display_name": "csa1-2022-ejemplos"
+        },
+        "csa1-exemplars": {
+          "display_name": "csa1-ejemplos"
+        },
+        "csa2-2022-exemplars": {
+          "display_name": "csa2-2022-ejemplos"
+        },
+        "csa2-exemplars": {
+          "display_name": "csa2-ejemplos"
+        },
+        "csa3-exemplars": {
+          "display_name": "csa3-ejemplos"
+        },
+        "csa4-exemplars": {
+          "display_name": "csa4-ejemplos"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-ejemplos"
+        },
+        "csa6-exemplars": {
+          "display_name": "csa6-ejemplos"
+        },
+        "csa7-exemplars": {
+          "display_name": "csa7-ejemplos"
+        },
+        "csa8-exemplars": {
+          "display_name": "csa8-ejemplos"
+        },
+        "csc-pilot-2022-ecosystems": {
+          "display_name": "csc-piloto-2022-ecosistemas"
+        },
+        "csc-pilot-2022-fables": {
+          "display_name": "csc-piloto-2022-fábulas"
+        },
+        "csc-pilot-2022-starquilts": {
+          "display_name": "csc-piloto-2022-colcha-de-estrellas"
+        },
+        "csc-pilot-2022-timecapsule": {
+          "display_name": "csc-piloto-2022-cápsuladeltiempo"
+        },
+        "csd": {
+          "display_name": "Descubrimientos de Ciencias de la Computación"
+        },
+        "csd-post-survey": {
+          "display_name": "Encuesta de fin de curso para estudiantes de CSD ('18-'19)"
+        },
+        "csd3-virtual": {
+          "description": "Avanza a tu propio ritmo en esta introducción a Game Lab, donde podrás programar animaciones, arte interactivo, y video juegos.",
+          "display_name": "Introducción autodidacta al Laboratorio de Juegos"
+        },
+        "csd4-preview-2021": {
+          "display_name": "CSD Unidad 4 - El proceso de diseño (21-22 Vista Previa Beta)"
+        },
+        "csd5-preview-2021": {
+          "display_name": "CSD Unidad 5 - Datos y sociedad (21-22 Vista Previa Beta)"
+        },
+        "csd6-pilot": {
+          "display_name": "Computación Física - Piloto (2022)"
+        },
+        "csd6-projects": {
+          "display_name": "csd6-proyectos"
+        },
+        "csf-2021-pilot": {
+          "display_name": "Fundamentos de Ciencias de la Computación 2021 Piloto"
+        },
+        "csp": {
+          "display_name": "Principios de Ciencias de la Computación"
+        },
+        "csp-mid-survey": {
+          "display_name": "Encuesta de mitad de año para estudiantes de CSP"
+        },
+        "csp-pre-survey": {
+          "display_name": "csp-pre-encuesta"
+        },
+        "csp3-virtual": {
+          "description": "¡Descubre cómo crear aplicaciones sofisticadas e interactivas con JavaScript en App Lab!",
+          "display_name": "Introducción autodidacta a la programación de tortugas en App Lab"
+        },
+        "csp5-virtual": {
+          "display_name": "Programación basada en sucesos en el Laboratorio de Aplicaciones"
+        },
+        "curriculum-sandbox-levels": {
+          "display_name": "plan-estudios-niveles-sandbox"
+        },
+        "customizing-llms": {
+          "display_name": "Cómo Personalizar los Modelos de Lenguage"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "Ciberseguridad e impactos globales"
+        },
+        "dance": {
+          "display_name": "Fiesta de baile (remix 2018)"
+        },
+        "dance-ai": {
+          "display_name": "Fiesta de Baile: Edición IA"
+        },
+        "dance-extras": {
+          "display_name": "Sigue bailando (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Fiesta de baile sin conexión"
+        },
+        "data-science": {
+          "display_name": "Ciencia de Datos"
+        },
+        "deepdive-debugging": {
+          "display_name": "Lecciones de depuración para educadores"
+        },
+        "design-process": {
+          "display_name": "El proceso de diseño"
+        },
+        "devices": {
+          "display_name": "Creación de aplicaciones con dispositivos (Circuit Playground)"
+        },
+        "edit-code": {
+          "display_name": "Editar el código"
+        },
+        "exploring-gen-ai": {
+          "display_name": "Explorando la IA generativa"
+        },
+        "facilitator-onboarding": {
+          "display_name": "Incorporación de facilitadores"
+        },
+        "fancygeometry-pilot": {
+          "display_name": "geometríaartística-piloto"
+        },
+        "fit2019-apprentice": {
+          "display_name": "Reflexiones de aprendices para el taller de verano 2019"
+        },
+        "flappy": {
+          "display_name": "Código Flappy"
+        },
+        "foundations-gen-ai": {
+          "display_name": "Fundamentos de la IA Generativa"
+        },
+        "frozen": {
+          "display_name": "Programa con Ana y Elsa"
+        },
+        "gumball": {
+          "display_name": "Laboratorio de juegos de Gumball"
+        },
+        "haikubot-pilot": {
+          "display_name": "bothaiku-piloto"
+        },
+        "halloween": {
+          "display_name": "halloween"
+        },
+        "hello-world-animals": {
+          "display_name": "Hola Mundo: Animales"
+        },
+        "hello-world-batman": {
+          "display_name": "hola-mundo-batman"
+        },
+        "hello-world-csc": {
+          "display_name": "hola-mundo-csc"
+        },
+        "hello-world-emoji": {
+          "display_name": "Hola Mundo: Emoji"
+        },
+        "hello-world-food": {
+          "display_name": "Hola Mundo: Alimentos"
+        },
+        "hello-world-retro": {
+          "display_name": "Hola Mundo: Retro"
+        },
+        "hello-world-soccer": {
+          "display_name": "Hola Mundo: Fútbol"
+        },
+        "hello-world-space": {
+          "display_name": "Hola Mundo: Espacio Exterior"
+        },
+        "hero": {
+          "display_name": "Minecraft: Viaje del héroe"
+        },
+        "hoc-encryption": {
+          "display_name": "La Hora del Código: Encriptación Simple"
+        },
+        "hourofcode": {
+          "description": "¡Prueba los fundamentos de la informática con los personajes de Angry Birds, Plantas vs Zombies y Scrat de La Era del Hielo!",
+          "display_name": "Laberinto clásico"
+        },
+        "how-ai-works": {
+          "display_name": "Cómo funciona la Inteligencia Artificial"
+        },
+        "iceage": {
+          "display_name": "Laboratorio de juegos de la Edad de hielo"
+        },
+        "infinity": {
+          "display_name": "Laboratorio de Juegos: Disney Infinity"
+        },
+        "jess-test-script": {
+          "display_name": "guión-prueba-jess"
+        },
+        "jigsaw": {
+          "display_name": "Rompecabezas"
+        },
+        "kaitie-test-script": {
+          "display_name": "kaitie-guion-prueba"
+        },
+        "kodea-pd-2021": {
+          "display_name": "CSF Online PD - Kodea"
+        },
+        "mc": {
+          "display_name": "Aventurero de Minecraft"
+        },
+        "minecraft": {
+          "display_name": "Diseñador de Minecraft"
+        },
+        "ml-playground": {
+          "display_name": "ml-área de juegos"
+        },
+        "music-jam": {
+          "display_name": "Music Lab: Sesión Jam"
+        },
+        "music-tutorial-2024": {
+          "description": "En esta lección, los estudiantes utilizan Music Lab para desarrollar habilidades de programación, componer canciones y conectar su creatividad con la tecnología.",
+          "display_name": "Tutorial Music Lab"
+        },
+        "oceans": {
+          "display_name": "Inteligencia Artificial para océanos"
+        },
+        "outbreak": {
+          "display_name": "Simulación de Brote Epidémico"
+        },
+        "outbreak-csc": {
+          "display_name": "Epidemia"
+        },
+        "outbreak-module": {
+          "display_name": "módulo-brotes"
+        },
+        "outbreakmodule": {
+          "display_name": "módulobrote"
+        },
+        "physcomp-temp": {
+          "display_name": "physcomp-temp"
+        },
+        "pixelation": {
+          "display_name": "Pixelación"
+        },
+        "pl-playground": {
+          "display_name": "pl-áreajuegos"
+        },
+        "playlab": {
+          "display_name": "Laboratorio de juegos"
+        },
+        "poem-art": {
+          "display_name": "El Arte del Poema"
+        },
+        "poembot": {
+          "display_name": "Botpoema"
+        },
+        "poembot-springforum21": {
+          "display_name": "poembot-springforum21"
+        },
+        "poetry": {
+          "display_name": "Programación con Poesía"
+        },
+        "poetry-hoc3": {
+          "display_name": "poesía-hoc3"
+        },
+        "poster": {
+          "display_name": "póster"
+        },
+        "poster-draft": {
+          "display_name": "cartel-borrador"
+        },
+        "poster-experiment": {
+          "display_name": "póster-experimento"
+        },
+        "rbo-reference": {
+          "display_name": "rbo-referencia"
+        },
+        "sb-chardev-v1": {
+          "display_name": "sb-chardev-v1"
+        },
+        "sb-pt-cont": {
+          "display_name": "sb-pt-cont"
+        },
+        "sb-pt-exp": {
+          "display_name": "sb-pt-exp"
+        },
+        "self-paced-pl-aiml": {
+          "display_name": "Enseñanza de IA y aprendizaje automático"
+        },
+        "self-paced-pl-csc": {
+          "display_name": "Preparación para Enseñar la Unidad 1 "
+        },
+        "self-paced-pl-csd": {
+          "display_name": "autodidáctico-pl-csd-2021"
+        },
+        "self-paced-pl-csd-unit1": {
+          "display_name": "Enseñanza de la Resolución de Problemas y la Informática"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "Enseñar Desarrollo Web"
+        },
+        "self-paced-pl-csd-unit5": {
+          "display_name": "Enseñanza de Datos y Sociedad"
+        },
+        "self-paced-pl-csd7-2021": {
+          "display_name": "autodidáctico-pl-csd7-2021"
+        },
+        "self-paced-pl-csd8-2021": {
+          "display_name": "autodidáctico-pl-csd8-2021"
+        },
+        "self-paced-pl-csp": {
+          "display_name": "Enseñanza de los Principios de las Ciencias de la Computación"
+        },
+        "self-paced-pl-microbit": {
+          "display_name": "Enseñando a crear aplicaciones con dispositivos (micro:bit)"
+        },
+        "soccer": {
+          "display_name": "fútbol"
+        },
+        "sports": {
+          "display_name": "Programa tu propio Juego de Deportes"
+        },
+        "starwars": {
+          "display_name": "Star Wars: cómo crear una galaxia con el código (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "Guerra de las Galaxias: Programa una galaxia (Bloques)"
+        },
+        "step": {
+          "display_name": "paso"
+        },
+        "teaching-csd-aiml": {
+          "display_name": "Enseñanza de IA y aprendizaje automático"
+        },
+        "teaching-csd-unit1": {
+          "display_name": "Enseñanza de la Resolución de Problemas y la Informática"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "Enseñar Desarrollo Web"
+        },
+        "teaching-csd-unit5": {
+          "display_name": "Enseñanza de Datos y Sociedad"
+        },
+        "tesstest921": {
+          "display_name": "tesstest921"
+        },
+        "testtess": {
+          "display_name": "pruebatess"
+        },
+        "text-compression": {
+          "display_name": "Compresión de texto"
+        },
+        "valentine": {
+          "display_name": "valentín"
+        },
+        "web-development": {
+          "display_name": "Desarrollo Web"
+        }
+      }
+    }
+  }
+}

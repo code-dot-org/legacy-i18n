@@ -1,0 +1,95 @@
+{
+  "pt-PT": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataLabelMouseover": "Ver Dados + Random Mad Lib - isso permitirá que você visualize os dados brutos de 1000 pessoas que também completaram esta louca lib. Também pode visualizar aleatoriamente uma das libs loucas deste conjunto de dados",
+            "dataTitle_16": "Exibir dados",
+            "dataViewButton_25": "Exibir dados",
+            "detailsLabelMouseover": "Gerar uma Mad Lib - isto permitir-lhe-á introduzir 6 palavras para gerar uma lib louca que corresponda ao exemplo usado na aula.",
+            "madlibnumber": "Mad Lib #",
+            "madlibsentence1": "Era uma vez, num vasto e místico ",
+            "madlibsentence2": ", vivia um pequeno mas aventureiro ",
+            "madlibsentence3": ". Todas as manhãs, partia para explorar o ",
+            "madlibsentence4": ", à procura de tesouros escondidos e segredos ",
+            "madlibsentence5": ". Um dia, durante as suas viagens, tropeçou num antigo ",
+            "madlibsentence6": ", coberto de videiras e mistério. No interior, havia um mágico ",
+            "madlibsentence7": " que prometeu conceder ao encontrador o desejo mais profundo do seu coração.",
+            "noun1": "floresta",
+            "noun10": "espada",
+            "noun11": "lápis",
+            "noun17": "cavaleiro",
+            "noun2": "passagens",
+            "noun21": "castelo",
+            "noun25": "deserto",
+            "noun26": "livros",
+            "noun27": "telescópio",
+            "noun28": "vela",
+            "noun29": "robô",
+            "noun3": "panqueca",
+            "noun30": "livro",
+            "noun32": "adesivo",
+            "noun33": "jardim",
+            "noun37": "oceano",
+            "noun4": "escova dental",
+            "noun43": "cacto",
+            "noun45": "pedra",
+            "noun46": "Abacaxi",
+            "noun47": "biscoito",
+            "noun48": "vale",
+            "noun5": "raposa",
+            "noun50": "guarda-chuva",
+            "noun52": "dragão",
+            "noun6": "mapa",
+            "noun60": "Ilha",
+            "noun63": "Teclado",
+            "noun64": "pirata",
+            "noun66": "bule",
+            "noun67": "óculos de sol",
+            "noun68": "rio",
+            "noun69": "poção",
+            "noun7": "espátula",
+            "noun71": "bolha",
+            "noun8": "sanduíche",
+            "noun9": "caverna",
+            "nounLabel": "Substantivo",
+            "probabilityContinueButton_24": "Continuar",
+            "probabilityLabelMouseover": "Probabilidade Mad Lib - isto permitir-lhe-á introduzir múltiplas possibilidades para um único espaço em branco e, em seguida, o programa escolherá a palavra mais popular entre as respostas das 1000 pessoas que completaram esta mesma louca lib."
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Anterior"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Comida",
+            "PEOPLE": "Pessoas",
+            "allButtonText": "Todos"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Comida",
+            "PEOPLE": "Pessoas",
+            "allButtonText": "Todos"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Repor"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Exibir dados",
+            "dataViewButton_25": "Exibir dados",
+            "probabilityContinueButton_24": "Continuar"
+          }
+        }
+      }
+    }
+  }
+}

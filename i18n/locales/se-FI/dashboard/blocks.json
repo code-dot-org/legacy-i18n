@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "ráhkat ođđa {ANIMATION_NAME} sprite dán {LOCATION}"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "",
+        "2.00": "",
+        "3.00": ""
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "",
+        "2.00": "",
+        "3.00": ""
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": ""
+  },
+  "Dancelab_alternateMoves": {
+    "text": "{GROUP} lonohola juohke {N} távtta \ngaskkal {MOVE1} and {MOVE2}",
+    "options": {
+      "GROUP": {
+        "sprites": "",
+        "\"ALIEN\"": "Buot alien:at",
+        "\"BEAR\"": "guovžžat",
+        "\"CAT\"": "bussát",
+        "\"DOG\"": "beatnagat",
+        "\"DUCK\"": "čáhcelottit",
+        "\"FROG\"": "rihcihat",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananasat",
+        "\"ROBOT\"": "robotat",
+        "\"SHARK\"": "háiat",
+        "\"SLOTH\"": "láikkeseallit",
+        "\"UNICORN\"": "unikornat"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Gorut Jorran",
+        "MOVES.ClapHigh": "Spežže Bajas",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Duppalit Vulos",
+        "MOVES.Drop": "Gahčá",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Ođas",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Násti",
+        "MOVES.ThisOrThat": "Dát vai Duot",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": ""
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Gorut Jorran",
+        "MOVES.ClapHigh": "Spežže Bajas",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Duppalit Vulos",
+        "MOVES.Drop": "Gahčá",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Ođas",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Násti",
+        "MOVES.ThisOrThat": "Dát vai Duot",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": ""
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "maŋŋil {TIMESTAMP} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "távttat",
+        "\"seconds\"": ""
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "távttat",
+        "\"seconds\"": ""
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "rievdat {COLOR} {METHOD} {AMOUNT}:iin",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "ivdnetona",
+        "\"saturation\"": "Man garra ivdni",
+        "\"brightness\"": "ivdnečuovgadat"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "{GROUP} daga {MOVE} {DIR} vaikko man galle geardde",
+    "options": {
+      "GROUP": {
+        "sprites": "",
+        "\"ALIEN\"": "Buot alien:at",
+        "\"BEAR\"": "guovžžat",
+        "\"CAT\"": "bussát",
+        "\"DOG\"": "beatnagat",
+        "\"DUCK\"": "čáhcelottit",
+        "\"FROG\"": "rihcihat",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananasat",
+        "\"ROBOT\"": "robotat",
+        "\"SHARK\"": "háiat",
+        "\"SLOTH\"": "láikkeseallit",
+        "\"UNICORN\"": "unikornat"
+      },
+      "MOVE": {
+        "\"next\"": "(Boahtte)",
+        "\"prev\"": "(Ovddit)",
+        "\"rand\"": "(Sahtedohko)",
+        "MOVES.Roll": "Gorut Jorran",
+        "MOVES.ClapHigh": "Spežže Bajas",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Duppalit Vulos",
+        "MOVES.Drop": "Gahčá",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Ođas",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Násti",
+        "MOVES.ThisOrThat": "Dát vai Duot",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": ""
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "{GROUP} daga {MOVE} {DIR} vaikko man galle geardde",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "bussát",
+        "\"SLOTH\"": "láikkeseallit"
+      },
+      "MOVE": {
+        "MOVES.Roll": "Gorut Jorran",
+        "MOVES.ClapHigh": "Spežže Bajas",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Duppalit Vulos",
+        "MOVES.Drop": "Gahčá",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Ođas",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Násti",
+        "MOVES.ThisOrThat": "Dát vai Duot",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "",
+        "\"next\"": "(Boahtte)",
+        "\"prev\"": "(Ovddit)",
+        "\"rand\"": "(Sahtedohko)"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "{SPRITE} daga {MOVE} {DIR} vaikko man galle geardde",
+    "options": {
+      "MOVE": {
+        "\"next\"": "(Boahtte)",
+        "\"prev\"": "(Ovddit)",
+        "\"rand\"": "(Sahtedohko)",
+        "MOVES.Roll": "Gorut Jorran",
+        "MOVES.ClapHigh": "Spežže Bajas",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Duppalit Vulos",
+        "MOVES.Drop": "Gahčá",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Ođas",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Násti",
+        "MOVES.ThisOrThat": "Dát vai Duot",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": ""
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "rievdat {SPRITE} {PROPERTY} {VAL}:in",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"width\"": "govdodat",
+        "\"height\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "horisontála posišuvdna",
+        "\"y\"": "vertikála posišuvdna"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "rievdat {GROUP} {PROPERTY} {VAL}:in",
+    "options": {
+      "GROUP": {
+        "sprites": "",
+        "\"ALIEN\"": "Buot alien:at",
+        "\"BEAR\"": "guovžžat",
+        "\"CAT\"": "bussát",
+        "\"DOG\"": "beatnagat",
+        "\"DUCK\"": "čáhcelottit",
+        "\"FROG\"": "rihcihat",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananasat",
+        "\"ROBOT\"": "robotat",
+        "\"SHARK\"": "háiat",
+        "\"SLOTH\"": "láikkeseallit",
+        "\"UNICORN\"": "unikornat"
+      },
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"width\"": "govdodat",
+        "\"height\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "horisontála posišuvdna",
+        "\"y\"": "vertikála posišuvdna"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "{GROUP} daga {MOVE} {DIR} ovtta geardde",
+    "options": {
+      "GROUP": {
+        "sprites": "",
+        "\"ALIEN\"": "Buot alien:at",
+        "\"BEAR\"": "guovžžat",
+        "\"CAT\"": "bussát",
+        "\"DOG\"": "beatnagat",
+        "\"DUCK\"": "čáhcelottit",
+        "\"FROG\"": "rihcihat",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananasat",
+        "\"ROBOT\"": "robotat",
+        "\"SHARK\"": "háiat",
+        "\"SLOTH\"": "láikkeseallit",
+        "\"UNICORN\"": "unikornat"
+      },
+      "MOVE": {
+        "\"rand\"": "(Sahtedohko)",
+        "MOVES.XBend": "Bend",
+        "MOVES.Roll": "Gorut Jorran",
+        "MOVES.XClapSide": "Speaččo",
+        "MOVES.ClapHigh": "Spežže Bajas",
+        "MOVES.Dab": "Dab",
+        "MOVES.XFever": "Disco",
+        "MOVES.DoubleJam": "Duppalit Vulos",
+        "MOVES.Drop": "Gahčá",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Ođas",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.XHeadHips": "Oaivi + Alimat",
+        "MOVES.XHop": "Njuike",
+        "MOVES.XHighKick": "Čievččas",
+        "MOVES.XKnee": "Čibbi",
+        "MOVES.XKneel": "Čippus",
+        "MOVES.XOle": "Ole",
+        "MOVES.XArmsSide": "Olat",
+        "MOVES.XSlide": "Olat",
+        "MOVES.Kick": "Násti",
+        "MOVES.XArmsUp": "Faŋut",
+        "MOVES.ThisOrThat": "Dát vai Duot",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": ""
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "{SPRITE} daga {MOVE} {DIR} ovtta geardde",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "(Sahtedohko)",
+        "MOVES.XBend": "Bend",
+        "MOVES.Roll": "Gorut Jorran",
+        "MOVES.XClapSide": "Speaččo",
+        "MOVES.ClapHigh": "Spežže Bajas",
+        "MOVES.Dab": "Dab",
+        "MOVES.XFever": "Disco",
+        "MOVES.DoubleJam": "Duppalit Vulos",
+        "MOVES.Drop": "Gahčá",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Ođas",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.XHeadHips": "Oaivi + Alimat",
+        "MOVES.XHop": "Njuike",
+        "MOVES.XHighKick": "Čievččas",
+        "MOVES.XKnee": "Čibbi",
+        "MOVES.XKneel": "Čippus",
+        "MOVES.XOle": "Ole",
+        "MOVES.XArmsSide": "Olat",
+        "MOVES.XSlide": "Olat",
+        "MOVES.Kick": "Násti",
+        "MOVES.XArmsUp": "Faŋut",
+        "MOVES.ThisOrThat": "Dát vai Duot",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": ""
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "gearddut juohke {N} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "távttat",
+        "\"seconds\"": ""
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "viečča {RANGE}",
+    "options": {
+      "RANGE": {
+        "\"low\"": "bássa",
+        "\"mid\"": "gaskatona",
+        "\"high\"": "diskánta"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "Dálá áigi {UNIT}:is",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "távttat",
+        "\"seconds\"": ""
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "jus {SPRITE} lea dahkame {DANCE}\n{DO1} {DO2}",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "Spežže Bajas",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Duppalit Vulos",
+        "MOVES.Drop": "Gahčá",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Ođas",
+        "MOVES.Roll": "Gorut Jorran",
+        "MOVES.Kick": "Násti",
+        "MOVES.ThisOrThat": "Dát vai Duot",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": ""
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "{SPRITE} njuike {LOCATION}:ii",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "bajemusas",
+        "{x: 200, y: 300}": "vuolemusas",
+        "{x: 100, y: 200}": "",
+        "{x: 300, y: 200}": "",
+        "{x: 200, y: 200}": "guovddáš",
+        "{x: 100, y: 100}": "bajemusas gurut",
+        "{x: 300, y: 100}": "bajemusas olgeš",
+        "{x: 100, y: 300}": "vuolemusas gurut",
+        "{x: 300, y: 300}": "vuolemusas olgeš",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "njuike {GROUP} {LOCATION}:ii",
+    "options": {
+      "GROUP": {
+        "sprites": "",
+        "\"ALIEN\"": "Buot alien:at",
+        "\"BEAR\"": "guovžžat",
+        "\"CAT\"": "bussát",
+        "\"DOG\"": "beatnagat",
+        "\"DUCK\"": "čáhcelottit",
+        "\"FROG\"": "rihcihat",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananasat",
+        "\"ROBOT\"": "robotat",
+        "\"SHARK\"": "háiat",
+        "\"SLOTH\"": "láikkeseallit",
+        "\"UNICORN\"": "unikornat"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "bajemusas",
+        "{x: 200, y: 300}": "vuolemusas",
+        "{x: 100, y: 200}": "",
+        "{x: 300, y: 200}": "",
+        "{x: 200, y: 200}": "guovddáš",
+        "{x: 100, y: 100}": "bajemusas gurut",
+        "{x: 300, y: 100}": "bajemusas olgeš",
+        "{x: 100, y: 300}": "vuolemusas gurut",
+        "{x: 300, y: 300}": "vuolemusas olgeš",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": ""
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "layouta {GROUP} dákkár {FORMAT}:an",
+    "options": {
+      "GROUP": {
+        "sprites": "",
+        "\"ALIEN\"": "Buot alien:at",
+        "\"BEAR\"": "guovžžat",
+        "\"CAT\"": "bussát",
+        "\"DOG\"": "beatnagat",
+        "\"DUCK\"": "čáhcelottit",
+        "\"FROG\"": "rihcihat",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananasat",
+        "\"ROBOT\"": "robotat",
+        "\"SHARK\"": "háiat",
+        "\"SLOTH\"": "láikkeseallit",
+        "\"UNICORN\"": "unikornat"
+      },
+      "FORMAT": {
+        "\"border\"": "ravda",
+        "\"inner\"": "siskkáldas njealječiegat",
+        "\"diamond\"": "",
+        "\"circle\"": "jorba",
+        "\"grid\"": "ruhtu",
+        "\"top\"": "bajimus ráidu",
+        "\"row\"": "ráidu",
+        "\"bottom\"": "vuolimus ráidu",
+        "\"left\"": "gurut kolonna",
+        "\"column\"": "kolonna",
+        "\"right\"": "olgeš kolonna",
+        "\"x\"": "ruossa",
+        "\"plus\"": "plussa",
+        "\"spiral\"": "",
+        "\"infinity\"": "",
+        "\"random\"": ""
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "ráhkat ođđa {COSTUME} {LOCATION}:s",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "",
+        "\"BEAR\"": "guovža",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "rihcit",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananas",
+        "\"ROBOT\"": "",
+        "\"SHARK\"": "háia",
+        "\"SLOTH\"": "láikkesealli",
+        "\"UNICORN\"": ""
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "bajemusas",
+        "{x: 200, y: 300}": "vuolemusas",
+        "{x: 100, y: 200}": "",
+        "{x: 300, y: 200}": "",
+        "{x: 200, y: 200}": "guovddáš",
+        "{x: 100, y: 100}": "bajemusas gurut",
+        "{x: 300, y: 100}": "bajemusas olgeš",
+        "{x: 100, y: 300}": "vuolemusas gurut",
+        "{x: 300, y: 300}": "vuolemusas olgeš",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "ráhkat ođđa {COSTUME}\nman namma lea {NAME} {LOCATION}:is",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "",
+        "\"BEAR\"": "guovža",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "rihcit",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananas",
+        "\"ROBOT\"": "",
+        "\"SHARK\"": "háia",
+        "\"SLOTH\"": "láikkesealli",
+        "\"UNICORN\"": ""
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "bajemusas",
+        "{x: 200, y: 300}": "vuolemusas",
+        "{x: 100, y: 200}": "",
+        "{x: 300, y: 200}": "",
+        "{x: 200, y: 200}": "guovddáš",
+        "{x: 100, y: 100}": "bajemusas gurut",
+        "{x: 300, y: 100}": "bajemusas olgeš",
+        "{x: 100, y: 300}": "vuolemusas gurut",
+        "{x: 300, y: 300}": "vuolemusas olgeš",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "ráhkat {N} ođđa {COSTUME}\n{LAYOUT}:s",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "Buot alien:at",
+        "\"BEAR\"": "guovžžat",
+        "\"CAT\"": "bussát",
+        "\"DOG\"": "beatnagat",
+        "\"DUCK\"": "čáhcelottit",
+        "\"FROG\"": "rihcihat",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananasat",
+        "\"ROBOT\"": "robotat",
+        "\"SHARK\"": "háiat",
+        "\"SLOTH\"": "láikkeseallit",
+        "\"UNICORN\"": "unikornat"
+      },
+      "LAYOUT": {
+        "\"border\"": "ravda",
+        "\"inner\"": "siskkáldas njealječiegat",
+        "\"diamond\"": "",
+        "\"circle\"": "jorba",
+        "\"grid\"": "ruhtu",
+        "\"top\"": "bajimus ráidu",
+        "\"row\"": "ráidu",
+        "\"bottom\"": "vuolimus ráidu",
+        "\"left\"": "gurut kolonna",
+        "\"column\"": "kolonna",
+        "\"right\"": "olgeš kolonna",
+        "\"x\"": "ruossa",
+        "\"plus\"": "plussa",
+        "\"spiral\"": "",
+        "\"infinity\"": "",
+        "\"random\"": ""
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": "seagut {COLOR1} ja {COLOR2}"
+  },
+  "Dancelab_randomColor": {
+    "text": ""
+  },
+  "Dancelab_setBackground": {
+    "text": "bija duogábeal-ivnni {COLOR}"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "bija duogábeal-effeavtta\n{EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "(Sahtedohko)",
+        "\"circles\"": "Jorbbát",
+        "\"color_cycle\"": "Ivnnit",
+        "\"diamonds\"": "Diamánttat",
+        "\"disco_ball\"": "Diskospábba",
+        "\"fireworks\"": "Dollarusonat",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kaleidoskohpa",
+        "\"lasers\"": "Laser Dánsenguolbi",
+        "\"splatter\"": "Málá Goaikkanas",
+        "\"rainbow\"": "Arvedávgi",
+        "\"snowflakes\"": "Muohta",
+        "\"text\"": "Lávlagiid namat",
+        "\"galaxy\"": "Gomuvuohta",
+        "\"sparkles\"": "Šelggonat",
+        "\"spiral\"": "Spirála",
+        "\"disco\"": "Njealječiegagat",
+        "\"stars\"": "Násttit"
+      },
+      "PALETTE": {
+        "\"rave\"": "Čáhppes ja Vilges",
+        "\"cool\"": "Čáffa",
+        "\"electronic\"": "Elektrovnnalaš",
+        "\"iceCream\"": "LákcaJiekŋa",
+        "\"default\"": "Čuovga",
+        "\"neon\"": "Neona",
+        "\"tropical\"": "Trohpalaš",
+        "\"vintage\"": "Retro",
+        "\"warm\"": "Liekkus"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "bija duogábeal-effeavtta\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "",
+        "\"rand\"": "(Sahtedohko)",
+        "\"circles\"": "Jorbbát",
+        "\"quads\"": "Čiegat",
+        "\"color_cycle\"": "Ivnnit",
+        "\"diamonds\"": "Diamánttat",
+        "\"disco_ball\"": "Diskospábba",
+        "\"fireworks\"": "Dollarusonat",
+        "\"flowers\"": "Lieđit",
+        "\"growing_stars\"": "Šaddi Násttit",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kaleidoskohpa",
+        "\"lasers\"": "Laser Dánsenguolbi",
+        "\"splatter\"": "Málá Goaikkanas",
+        "\"rainbow\"": "Arvedávgi",
+        "\"ripples_random\"": "Sahtedohko Bárožat",
+        "\"ripples\"": "Bárožat",
+        "\"snowflakes\"": "Muohta",
+        "\"text\"": "Lávlagiid namat",
+        "\"squiggles\"": "Squiggles",
+        "\"galaxy\"": "Gomuvuohta",
+        "\"sparkles\"": "Šelggonat",
+        "\"spiral\"": "Spirála",
+        "\"disco\"": "Njealječiegagat",
+        "\"stars\"": "Násttit",
+        "\"music_wave\"": "Bárut"
+      },
+      "PALETTE": {
+        "\"rave\"": "Čáhppes ja Vilges",
+        "\"cool\"": "Čáffa",
+        "\"electronic\"": "Elektrovnnalaš",
+        "\"iceCream\"": "LákcaJiekŋa",
+        "\"default\"": "Čuovga",
+        "\"neon\"": "Neona",
+        "\"tropical\"": "Trohpalaš",
+        "\"vintage\"": "Retro",
+        "\"warm\"": "Liekkus"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "bija duogábeal-effeavtta\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "",
+        "\"rand\"": "(Sahtedohko)",
+        "\"quads\"": "Čiegat",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "Jorbbát",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "Ivnnit",
+        "\"diamonds\"": "Diamánttat",
+        "\"disco_ball\"": "Diskospábba",
+        "\"fireworks\"": "Dollarusonat",
+        "\"flowers\"": "Lieđit",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "Šaddi Násttit",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kaleidoskohpa",
+        "\"lasers\"": "Laser Dánsenguolbi",
+        "\"splatter\"": "Málá Goaikkanas",
+        "\"rainbow\"": "Arvedávgi",
+        "\"ripples_random\"": "Sahtedohko Bárožat",
+        "\"ripples\"": "Bárožat",
+        "\"snowflakes\"": "Muohta",
+        "\"text\"": "Lávlagiid namat",
+        "\"galaxy\"": "Gomuvuohta",
+        "\"sparkles\"": "Šelggonat",
+        "\"spiral\"": "Spirála",
+        "\"disco\"": "Njealječiegagat",
+        "\"squiggles\"": "Squiggles",
+        "\"starburst\"": "Starburst",
+        "\"stars\"": "Násttit",
+        "\"music_wave\"": "Bárut"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "Čáhppes ja Vilges",
+        "\"cool\"": "Čáffa",
+        "\"electronic\"": "Elektrovnnalaš",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "LákcaJiekŋa",
+        "\"default\"": "Čuovga",
+        "\"neon\"": "Neona",
+        "\"ocean\"": "",
+        "\"rainbow\"": "Arvedávgi",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "Trohpalaš",
+        "\"twinkling\"": "",
+        "\"vintage\"": "Retro",
+        "\"warm\"": "Liekkus",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "bija {SPRITE} dánsenleavttu {SPEED}",
+    "options": {
+      "SPEED": {
+        "4": "hui jođánit",
+        "2": "jođánit",
+        "1": "",
+        "0.5": "njozet",
+        "0.25": "hui njozet"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "bija {GROUP} dánsenleavttu {SPEED}",
+    "options": {
+      "GROUP": {
+        "sprites": "",
+        "\"ALIEN\"": "Buot alien:at",
+        "\"BEAR\"": "guovžžat",
+        "\"CAT\"": "bussát",
+        "\"DOG\"": "beatnagat",
+        "\"DUCK\"": "čáhcelottit",
+        "\"FROG\"": "rihcihat",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananasat",
+        "\"ROBOT\"": "robotat",
+        "\"SHARK\"": "háiat",
+        "\"SLOTH\"": "láikkeseallit",
+        "\"UNICORN\"": "unikornat"
+      },
+      "SPEED": {
+        "4": "hui jođánit",
+        "2": "jođánit",
+        "1": "",
+        "0.5": "njozet",
+        "0.25": "hui njozet"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "bija ovddabeal-effeavtta {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "(Sahtedohko)",
+        "\"bubbles\"": "Bulljarasat",
+        "\"confetti\"": "Konfetti",
+        "\"hearts_red\"": "Váimmut",
+        "\"music_notes\"": "MusihkkaNotat",
+        "\"pineapples\"": "Ananasat",
+        "\"pizzas\"": "Pizzat",
+        "\"smiling_poop\"": "Baika",
+        "\"rain\"": "Arvi",
+        "\"floating_rainbows\"": "Arvedávggit",
+        "\"smile_face\"": "Mojit",
+        "\"spotlight\"": "Spotčuovga",
+        "\"color_lights\"": "LávdeČuovggat",
+        "\"raining_tacos\"": "Tacos"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "bija ovddabeal-effeavtta {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "",
+        "\"rand\"": "(Sahtedohko)",
+        "\"bubbles\"": "Bulljarasat",
+        "\"hearts_colorful\"": "Ivdnás Váimmut",
+        "\"confetti\"": "Konfetti",
+        "\"emojis\"": "Emojit",
+        "\"hearts_red\"": "Váimmut",
+        "\"music_notes\"": "MusihkkaNotat",
+        "\"paint_drip\"": "MálaGoaikkanas",
+        "\"pineapples\"": "Ananasat",
+        "\"pizzas\"": "Pizzat",
+        "\"smiling_poop\"": "Baika",
+        "\"rain\"": "Arvi",
+        "\"floating_rainbows\"": "Arvedávggit",
+        "\"smile_face\"": "Mojit",
+        "\"spotlight\"": "Spotčuovga",
+        "\"color_lights\"": "LávdeČuovggat",
+        "\"exploding_stars\"": "Starburst",
+        "\"raining_tacos\"": "Tacos"
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "Gorut Jorran",
+        "\"clap_high\"": "Spežže Bajas",
+        "\"dab\"": "Dab",
+        "\"double_jam\"": "Duppalit Vulos",
+        "\"drop\"": "Gahčá",
+        "\"floss\"": "Flossa",
+        "\"fresh\"": "Ođas",
+        "\"clown\"": "Gangnam",
+        "\"kick\"": "Násti",
+        "\"this_or_that\"": "Dát vai Duot",
+        "\"thriller\"": "",
+        "\"rest\"": ""
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "bija {SPRITE} {PROPERTY} dása {VAL} ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"width\"": "govdodat",
+        "\"height\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "horisontála posišuvdna",
+        "\"y\"": "vertikála posišuvdna"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "bija {GROUP} {PROPERTY} dása {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "",
+        "\"ALIEN\"": "Buot alien:at",
+        "\"BEAR\"": "guovžžat",
+        "\"CAT\"": "bussát",
+        "\"DOG\"": "beatnagat",
+        "\"DUCK\"": "čáhcelottit",
+        "\"FROG\"": "rihcihat",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananasat",
+        "\"ROBOT\"": "robotat",
+        "\"SHARK\"": "háiat",
+        "\"SLOTH\"": "láikkeseallit",
+        "\"UNICORN\"": "unikornat"
+      },
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"width\"": "govdodat",
+        "\"height\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "horisontála posišuvdna",
+        "\"y\"": "vertikála posišuvdna",
+        "\"tint\"": "Ivdnenyánsa "
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "bija sahtedohko {SPRITE} {PROPERTY}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"width\"": "govdodat",
+        "\"height\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "horisontála posišuvdna",
+        "\"y\"": "vertikála posišuvdna",
+        "\"tint\"": "Ivdnenyánsa "
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "bija sahtedohko {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "sprites": "",
+        "\"ALIEN\"": "Buot alien:at",
+        "\"BEAR\"": "guovžžat",
+        "\"CAT\"": "bussát",
+        "\"DOG\"": "beatnagat",
+        "\"DUCK\"": "čáhcelottit",
+        "\"FROG\"": "rihcihat",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananasat",
+        "\"ROBOT\"": "robotat",
+        "\"SHARK\"": "háiat",
+        "\"SLOTH\"": "láikkeseallit",
+        "\"UNICORN\"": "unikornat"
+      },
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"width\"": "govdodat",
+        "\"height\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "horisontála posišuvdna",
+        "\"y\"": "vertikála posišuvdna",
+        "\"tint\"": "Ivdnenyánsa "
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "bija {SPRITE} ivdnenyánssa dása {VAL}"
+  },
+  "Dancelab_setTintEach": {
+    "text": "bija {THIS} ivdnenyánssa dása  {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "",
+        "\"ALIEN\"": "Buot alien:at",
+        "\"BEAR\"": "guovžžat",
+        "\"CAT\"": "bussát",
+        "\"DOG\"": "beatnagat",
+        "\"DUCK\"": "čáhcelottit",
+        "\"FROG\"": "rihcihat",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananasat",
+        "\"ROBOT\"": "robotat",
+        "\"SHARK\"": "háiat",
+        "\"SLOTH\"": "láikkeseallit",
+        "\"UNICORN\"": "unikornat"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "bija {THIS} ivdnenyánssa dása  {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "",
+        "\"ALIEN\"": "Buot alien:at",
+        "\"BEAR\"": "guovžžat",
+        "\"CAT\"": "bussát",
+        "\"DOG\"": "beatnagat",
+        "\"DUCK\"": "čáhcelottit",
+        "\"FROG\"": "rihcihat",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananasat",
+        "\"ROBOT\"": "robotat",
+        "\"SHARK\"": "háiat",
+        "\"SLOTH\"": "láikkeseallit",
+        "\"UNICORN\"": "unikornat"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "bija {SPRITE} ivdnenyánssa dása {VAL}"
+  },
+  "Dancelab_setVisible": {
+    "text": "bija {SPRITE} oidnot  {VISIBILITY}",
+    "options": {
+      "VISIBILITY": {
+        "true": "oidnosis",
+        "false": "čihkosis"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "bija {THIS} oidnot  {VISIBILITY}",
+    "options": {
+      "THIS": {
+        "sprites": "",
+        "\"ALIEN\"": "Buot alien:at",
+        "\"BEAR\"": "guovžžat",
+        "\"CAT\"": "bussát",
+        "\"DOG\"": "beatnagat",
+        "\"DUCK\"": "čáhcelottit",
+        "\"FROG\"": "rihcihat",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananasat",
+        "\"ROBOT\"": "robotat",
+        "\"SHARK\"": "háiat",
+        "\"SLOTH\"": "láikkeseallit",
+        "\"UNICORN\"": "unikornat"
+      },
+      "VISIBILITY": {
+        "true": "oidnosis",
+        "false": "čihkosis"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "{SPRITE} álgá {PROPERTY} dáinna {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"width\"": "govdodat",
+        "\"height\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "horisontála posišuvdna",
+        "\"y\"": "vertikála posišuvdna",
+        "\"tint\"": "Ivdnenyánsa "
+      },
+      "RANGE": {
+        "\"bass\"": "bássa",
+        "\"mid\"": "gaskatona",
+        "\"treble\"": "diskánta"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "{GROUP} álgá {PROPERTY} dáinna {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "",
+        "\"ALIEN\"": "Buot alien:at",
+        "\"BEAR\"": "guovžžat",
+        "\"CAT\"": "bussát",
+        "\"DOG\"": "beatnagat",
+        "\"DUCK\"": "čáhcelottit",
+        "\"FROG\"": "rihcihat",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananasat",
+        "\"ROBOT\"": "robotat",
+        "\"SHARK\"": "háiat",
+        "\"SLOTH\"": "láikkeseallit",
+        "\"UNICORN\"": "unikornat"
+      },
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"width\"": "govdodat",
+        "\"height\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "horisontála posišuvdna",
+        "\"y\"": "vertikála posišuvdna",
+        "\"tint\"": "Ivdnenyánsa "
+      },
+      "RANGE": {
+        "\"bass\"": "bássa",
+        "\"mid\"": "gaskatona",
+        "\"treble\"": "diskánta"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "{SPRITE} bisána {PROPERTY} dáinna {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"width\"": "govdodat",
+        "\"height\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "horisontála posišuvdna",
+        "\"y\"": "vertikála posišuvdna",
+        "\"direction\"": "lihkadanguovlu",
+        "\"tint\"": "Ivdnenyánsa "
+      },
+      "RANGE": {
+        "\"bass\"": "bássa",
+        "\"mid\"": "gaskatona",
+        "\"treble\"": "diskánta"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "{GROUP} bisána {PROPERTY} dáinna {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "",
+        "\"ALIEN\"": "Buot alien:at",
+        "\"BEAR\"": "guovžžat",
+        "\"CAT\"": "bussát",
+        "\"DOG\"": "beatnagat",
+        "\"DUCK\"": "čáhcelottit",
+        "\"FROG\"": "rihcihat",
+        "\"MOOSE\"": "ealggat",
+        "\"PINEAPPLE\"": "ananasat",
+        "\"ROBOT\"": "robotat",
+        "\"SHARK\"": "háiat",
+        "\"SLOTH\"": "láikkeseallit",
+        "\"UNICORN\"": "unikornat"
+      },
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"width\"": "govdodat",
+        "\"height\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "horisontála posišuvdna",
+        "\"y\"": "vertikála posišuvdna",
+        "\"direction\"": "lihkadanguovlu",
+        "\"tint\"": "Ivdnenyánsa "
+      },
+      "RANGE": {
+        "\"bass\"": "bássa",
+        "\"mid\"": "gaskatona",
+        "\"treble\"": "diskánta"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "jorgal {STRING}",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "Bárut",
+        "\"ripples\"": "Bárožat",
+        "\"ripples_random\"": "Sahtedohko Bárožat",
+        "\"quads\"": "Čiegat",
+        "\"flowers\"": "Lieđit",
+        "\"popsicles\"": "Lákcasággi",
+        "\"squiggles\"": "Squiggles",
+        "\"growing_stars\"": "Šaddi Násttit",
+        "\"emojis\"": "Emojit",
+        "\"hearts_colorful\"": "Váimmut",
+        "\"paint_drio\"": "MálaGoaikkanas",
+        "\"exploding_stars\"": "Starburst",
+        "\"row_top\"": "bajimus ráidu",
+        "\"row_bottom\"": "vuolimus ráidu",
+        "\"column_left\"": "gurut kolonna",
+        "\"column_right\"": "olgeš kolonna",
+        "\"diamond\"": "",
+        "\"mural\"": "Seaidnemaleriija",
+        "\"safari\"": "Safári",
+        "\"network\"": "Fierbmi",
+        "\"highway\"": "Váldoluodda",
+        "\"stream\"": "Rávdnje",
+        "\"tile\"": "Flisa",
+        "\"shadow\"": "Suoivvan",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "go {KEY} deaddilat",
+    "options": {
+      "KEY": {
+        "\"up\"": "",
+        "\"left\"": "",
+        "\"down\"": "",
+        "\"right\"": "",
+        "\"space\"": "",
+        "\"enter\"": "enter",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "go {RANGE} stuorimusas",
+    "options": {
+      "RANGE": {
+        "0": "bássa",
+        "1": "gaskatona",
+        "2": "diskánta"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "setup"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "setup"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "",
+        "\"hammer\"": "",
+        "\"peas\"": ""
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Bulljarasat",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "váimmut",
+        "\"emojis\"": "",
+        "\"rain\"": "",
+        "\"starburst\"": "Starburst",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "",
+        "\"small\"": ""
+      },
+      "COLOR": {
+        "\"blue\"": "",
+        "\"red\"": ""
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": ""
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": ""
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": ""
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": ""
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "",
+        "-0.5": "",
+        "-1": ""
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "čuojatJiena {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "",
+        "'sound://category_collect/clicky_crunch.mp3'": "",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "",
+        "'sound://category_digital/jump_7.mp3'": "",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": ""
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "",
+        "13": "",
+        "17": ""
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "sprite {SPRITE} álgá {BEHAVIOR}"
+  },
+  "gamelab_addTarget": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"follow\"": "",
+        "\"avoid\"": ""
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "dáppe {N} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "",
+        "\"frames\"": "govat"
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": ""
+  },
+  "gamelab_beginCollectingData": {
+    "text": ""
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": "{SPRITE} báhccá {TARGET}"
+  },
+  "gamelab_changePropBy": {
+    "text": "rievdat {SPRITE} {PROPERTY} {VAL}:in",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"direction\"": "lihkadanguovlu",
+        "\"speed\"": ""
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION} {SPRITE1} guoskkeha {SPRITE2}",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "",
+        "\"while\"": ""
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "go {SPRITE} coahkkalat"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "",
+        "new Behavior(spinning_left, [])": "",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "",
+        "new Behavior(patrolling, [])": "",
+        "new Behavior(moving_west_and_looping, [])": "",
+        "new Behavior(moving_east_and_looping, [])": "",
+        "new Behavior(moving_north_and_looping, [])": "",
+        "new Behavior(moving_south_and_looping, [])": ""
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "kommentára: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": "galle {SPRITE}"
+  },
+  "gamelab_createNewSprite": {
+    "text": "ráhkat ođđa sprite \n man namma lea {NAME} \n biktasiin {COSTUME} \n dáppe [LOCATION][2"
+  },
+  "gamelab_destroy": {
+    "text": "sihko {THIS}"
+  },
+  "gamelab_draggable": {
+    "text": "maid sáhttá gaikut"
+  },
+  "gamelab_drawLine": {
+    "text": ""
+  },
+  "gamelab_edgesDisplace": {
+    "text": "ravddat lássejit {SPRITE} sirdimis"
+  },
+  "gamelab_everyInterval": {
+    "text": "gearddut juohke {N} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "",
+        "\"frames\"": "govat"
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": ""
+  },
+  "gamelab_getAllSprites": {
+    "text": "buot sprite:at"
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"direction\"": "lihkadanguovlu",
+        "\"tint\"": "Ivdnenyánsa ",
+        "\"speed\"": ""
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "dát",
+        "\"other\"": "eará"
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "áigi {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "",
+        "\"frames\"": "govat"
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": ""
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "čiega šearpma bajilčállaga"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": ""
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": ""
+  },
+  "gamelab_isKeyPressed": {
+    "text": "go {KEY} lea deaddiluvvon",
+    "options": {
+      "KEY": {
+        "\"up\"": "",
+        "\"down\"": "",
+        "\"left\"": "",
+        "\"right\"": "",
+        "\"space\"": "",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} guoskkaha ravddaid"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": "{SPRITE} guoskkaha {TARGET}"
+  },
+  "gamelab_jumpTo": {
+    "text": "{SPRITE} njuike {LOCATION}:ii"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} {KEY} deaddiluvvon",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "",
+        "\"while\"": ""
+      },
+      "KEY": {
+        "\"up\"": "",
+        "\"down\"": "",
+        "\"left\"": "",
+        "\"right\"": "",
+        "\"space\"": "",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "layouta {GROUP} dákkár {FORMAT}:an",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "ravda",
+        "\"circle\"": "jorba",
+        "\"grid\"": "ruhtu",
+        "\"top\"": "bajimus ráidu",
+        "\"row\"": "ráidu",
+        "\"bottom\"": "vuolimus ráidu",
+        "\"left\"": "gurut kolonna",
+        "\"column\"": "kolonna",
+        "\"right\"": "olgeš kolonna"
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": "sadji x: {X} y: {Y}"
+  },
+  "gamelab_locationModifier": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Davvi",
+        "\"East\"": "Nuorta",
+        "\"South\"": "Lulli",
+        "\"West\"": "Oarji"
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "sáhpán sadji"
+  },
+  "gamelab_locationOf": {
+    "text": "sadji {SPRITE}:s"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "",
+        "\"pop\"": "",
+        "\"rain\"": "",
+        "\"spiral\"": ""
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "ráhkat ođđa {ANIMATION_NAME} sprite dán {LOCATION}"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "ravda",
+        "\"circle\"": "jorba",
+        "\"grid\"": "ruhtu",
+        "\"top\"": "bajimus ráidu",
+        "\"row\"": "ráidu",
+        "\"bottom\"": "vuolimus ráidu",
+        "\"left\"": "gurut kolonna",
+        "\"column\"": "kolonna",
+        "\"right\"": "olgeš kolonna"
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": "ráhkat{NUM} ođđa {ANIMATION_NAME} sprite:id"
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "270": "",
+        "90": "",
+        "180": "",
+        "0": ""
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "",
+        "50": "",
+        "30": ""
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "{SPRITE} geahčesta {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "",
+        "\"left\"": ""
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "sáhpán sadji"
+  },
+  "gamelab_moveBackward": {
+    "text": "sirdde  {SPRITE} {DISTANCE} pixeliid maŋos"
+  },
+  "gamelab_moveForward": {
+    "text": "sirdde  {SPRITE} {DISTANCE} pixeliid ovddos"
+  },
+  "gamelab_moveInDirection": {
+    "text": "sirdde  {SPRITE} {DISTANCE} pixeliid {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Davvi",
+        "\"East\"": "Nuorta",
+        "\"South\"": "Lulli",
+        "\"West\"": "Oarji"
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": "sirdde  {SPRITE} pixeliid {DISTANCE} {TARGET} guvlui"
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": "patruljere bajás ja vulos"
+  },
+  "gamelab_playSound": {
+    "text": "čuojatJiena {SOUND}"
+  },
+  "gamelab_playSoundOptions": {
+    "text": "čuojatJiena {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "",
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "",
+        "'sound://category_app/app_button_1.mp3'": "",
+        "'sound://category_collect/clicky_crunch.mp3'": "",
+        "'sound://category_swish/quick_swing.mp3'": "",
+        "'sound://category_nature/summer_night_loop.mp3'": "",
+        "'sound://category_background/ocean_waves.mp3'": "",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "Strandstreifen",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "",
+        "'sound://category_animals/bear.mp3'": "guovža",
+        "'sound://category_animals/cat.mp3'": "",
+        "'sound://category_animals/cow.mp3'": "",
+        "'sound://category_animals/pig.mp3'": "",
+        "'sound://category_animals/sheep.mp3'": "",
+        "'sound://category_animals/goat.mp3'": "",
+        "'sound://category_animals/chicken.mp3'": "",
+        "'sound://category_animals/rooster.mp3'": "",
+        "'sound://category_animals/elephant.mp3'": "",
+        "'sound://category_animals/dolphin.mp3'": "delfiidna",
+        "'sound://category_nature/thunderstorm_1.mp3'": "",
+        "'sound://category_animals/chick.mp3'": "",
+        "'sound://category_animals/dog.mp3'": "",
+        "'sound://category_animals/tiger.mp3'": "",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "",
+        "'sound://category_digital/jump_7.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "čuojatJiena {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "čuojatJiena {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "",
+        "'sound://category_space/Carina_SFX.mp3'": "",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "",
+        "'sound://category_space/Launch_SFX.mp3'": "",
+        "'sound://category_space/Lift_Off.mp3'": "",
+        "'sound://category_space/Pillars_SFX.mp3'": "",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "",
+        "'sound://category_space/Supernova_SFX.mp3'": "",
+        "'sound://category_space/Tycho_SFX.mp3'": "",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "",
+        "new Behavior(driving_with_arrow_keys, [])": "",
+        "draggable()": "maid sáhttá gaikut"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "čujut {SPRITE} {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Davvi",
+        "\"East\"": "Nuorta",
+        "\"South\"": "Lulli",
+        "\"West\"": "Oarji"
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "čálit {TEXT}"
+  },
+  "gamelab_randColor": {
+    "text": ""
+  },
+  "gamelab_randomColor": {
+    "text": ""
+  },
+  "gamelab_randomLocation": {
+    "text": "sahtedohko sadji"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "{SPRITE} bisseha visot"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "sprite {SPRITE} bisána {BEHAVIOR}"
+  },
+  "gamelab_removeTint": {
+    "text": "sihko ivnni {THIS}:s"
+  },
+  "gamelab_repeatForever": {
+    "text": ""
+  },
+  "gamelab_resetTimer": {
+    "text": ""
+  },
+  "gamelab_setAnimation": {
+    "text": "rievdat {THIS} {ANIMATION} biktasa"
+  },
+  "gamelab_setBackground": {
+    "text": "bija duogábeal-ivnni {COLOR}"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "bija duogábeali dása {IMG}",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "bána",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "galáksa",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "ruhtu",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "sci-fi",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "násttit",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "",
+        "undefined": "ii oktage"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "bija duogábeali dása {IMG}"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "",
+        "75": "",
+        "50": "",
+        "25": ""
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Bulljarasat",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "váimmut",
+        "\"emojis\"": "",
+        "\"rain\"": "",
+        "\"starburst\"": "Starburst",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": ""
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": ""
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": ""
+  },
+  "gamelab_setProp": {
+    "text": "bija {SPRITE} {PROPERTY} dása {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"direction\"": "lihkadanguovlu",
+        "\"speed\"": ""
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "bija {SPRITE} {PROPERTY} dása {SIZE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": ""
+      },
+      "SIZE": {
+        "100": "",
+        "75": "",
+        "50": "",
+        "25": ""
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "bija {SPRITE} {PROPERTY} dása {N}%",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"width\"": "govdodat",
+        "\"height\"": ""
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "1": "",
+        "3": "njozet",
+        "5": "",
+        "7": "jođánit",
+        "9": ""
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "rievdat {THIS} ivnni  dákkár {COLOR}"
+  },
+  "gamelab_setupScoreboard": {
+    "text": ""
+  },
+  "gamelab_setupSim": {
+    "text": "setup simulašuvdnii\n{SPRITE1N}{SPRITE1COSTUME}leahtu{SPRITE1SPEED}\n{SPRITE2N}{SPRITE2COSTUME}leahtu{SPRITE2SPEED}\nčoaggimiin\n{SPRITE3N}{SPRITE3COSTUME}"
+  },
+  "gamelab_showTitleScreen": {
+    "text": "čájet šearpma bajilčállaga {BREAK} bajilčála {TITLE} vuolit-teaksta {SUBTITLE}"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION} {SPRITE} coahkkaluvvon",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "",
+        "\"while\"": ""
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": ""
+  },
+  "gamelab_spriteSayTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink": {
+    "text": ""
+  },
+  "gamelab_spriteThinkTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"Time to make friends with the sheep.\"": "",
+        "\"She'll never recognize me now.\"": "",
+        "\"This costume keeps me warm.\"": "",
+        "\"I am actually a wolf.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm feeling sleepy.\"": "",
+        "\"No one could ever beat me.\"": "",
+        "\"I've done this race before.\"": "",
+        "\"My feet are bigger than Turtle's feet.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm so hungry.\"": "",
+        "\"I'm a visitor in this town.\"": "",
+        "\"If we share, we'll all have something to eat. \"": "",
+        "\"I'll trick everyone into giving me their food.\"": ""
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": ""
+  },
+  "gamelab_startFollowing": {
+    "text": ""
+  },
+  "gamelab_startGliding": {
+    "text": ""
+  },
+  "gamelab_stopAvoiding": {
+    "text": ""
+  },
+  "gamelab_stopCollectingData": {
+    "text": ""
+  },
+  "gamelab_stopFollowing": {
+    "text": ""
+  },
+  "gamelab_stopGliding": {
+    "text": ""
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": "fierrat"
+  },
+  "gamelab_turn": {
+    "text": "jorat {SPRITE} {DIRECTION} {N} grádaid",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "",
+        "\"left\"": ""
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": "čájet šearpma bajilčállaga {BREAK} bajilčála {TITLE} ivnni {COLOR}"
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": ""
+  },
+  "gamelab_whenDownArrow": {
+    "text": "go vulos-njuolla lea deaddiluvvon"
+  },
+  "gamelab_whenKey": {
+    "text": "go {KEY} deaddilat",
+    "options": {
+      "KEY": {
+        "\"up\"": "",
+        "\"down\"": "",
+        "\"left\"": "",
+        "\"right\"": "",
+        "\"space\"": "",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "go gurut-njuolla lea deaddiluvvon"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": ""
+  },
+  "gamelab_whenRightArrow": {
+    "text": "go olgeš-njuolla lea deaddiluvvon "
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": ""
+  },
+  "gamelab_whenTouching": {
+    "text": "go {SPRITE1} guoskkeha {SPRITE2}"
+  },
+  "gamelab_whenUpArrow": {
+    "text": "go bajás-njuolla lea deaddiluvvon"
+  },
+  "gamelab_whileDownArrow": {
+    "text": "go vulos-njuolla lea deaddiluvvon"
+  },
+  "gamelab_whileKey": {
+    "text": "go {KEY} lea deaddiluvvon",
+    "options": {
+      "KEY": {
+        "\"up\"": "",
+        "\"down\"": "",
+        "\"left\"": "",
+        "\"right\"": "",
+        "\"space\"": "",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "go gurut-njuolla lea deaddiluvvon"
+  },
+  "gamelab_whileRightArrow": {
+    "text": "go olgeš-njuolla lea deaddiluvvon"
+  },
+  "gamelab_whileTouching": {
+    "text": "go {SPRITE1} guoská {SPRITE2}"
+  },
+  "gamelab_whileUpArrow": {
+    "text": "go bajás-njuolla lea deaddiluvvo"
+  },
+  "gamelab_withPercentChance": {
+    "text": ""
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": "",
+    "options": {
+      "NUM": {
+        "90": "",
+        "75": "",
+        "50": "",
+        "25": "",
+        "10": ""
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": "x koordináhta {SPRITE}"
+  },
+  "gamelab_yLocationOf": {
+    "text": "y koordináhta {SPRITE}"
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "{GROUP} lonohola juohke {N} távtta \ngaskkal {MOVE1} and {MOVE2}",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Gorut Jorran",
+        "MOVES.ClapHigh": "Spežže Bajas",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Duppalit Vulos",
+        "MOVES.Drop": "Gahčá",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Ođas",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Násti",
+        "MOVES.ThisOrThat": "Dát vai Duot",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": ""
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Gorut Jorran",
+        "MOVES.ClapHigh": "Spežže Bajas",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Duppalit Vulos",
+        "MOVES.Drop": "Gahčá",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Ođas",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Násti",
+        "MOVES.ThisOrThat": "Dát vai Duot",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": ""
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "(Boahtte)",
+        "\"prev\"": "(Ovddit)",
+        "\"rand\"": "(Sahtedohko)",
+        "MOVES.Roll": "Gorut Jorran",
+        "MOVES.ClapHigh": "Spežže Bajas",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Duppalit Vulos",
+        "MOVES.Drop": "Gahčá",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Ođas",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Násti",
+        "MOVES.ThisOrThat": "Dát vai Duot",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": ""
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "rievdat {GROUP} {PROPERTY} {VAL}:in",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"width\"": "govdodat",
+        "\"height\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "horisontála posišuvdna",
+        "\"y\"": "vertikála posišuvdna"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "guovddáš",
+        "{x: 200, y: 100}": "bajemusas",
+        "{x: 200, y: 300}": "vuolemusas",
+        "{x: 100, y: 200}": "",
+        "{x: 300, y: 200}": "",
+        "{x: 100, y: 100}": "bajemusas gurut",
+        "{x: 300, y: 100}": "bajemusas olgeš",
+        "{x: 100, y: 300}": "vuolemusas gurut",
+        "{x: 300, y: 300}": "vuolemusas olgeš",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "ráhkat {N} ođđa {COSTUME}\n{LAYOUT}:s",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "ravda",
+        "\"inner\"": "siskkáldas njealječiegat",
+        "\"diamond\"": "",
+        "\"circle\"": "jorba",
+        "\"grid\"": "ruhtu",
+        "\"top\"": "bajimus ráidu",
+        "\"row\"": "ráidu",
+        "\"bottom\"": "vuolimus ráidu",
+        "\"left\"": "gurut kolonna",
+        "\"column\"": "kolonna",
+        "\"right\"": "olgeš kolonna",
+        "\"x\"": "ruossa",
+        "\"plus\"": "plussa",
+        "\"spiral\"": "",
+        "\"infinity\"": "",
+        "\"random\"": ""
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "bija duogábeal-effeavtta\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "",
+        "\"rand\"": "(Sahtedohko)",
+        "\"quads\"": "Čiegat",
+        "\"disco_ball\"": "Diskospábba",
+        "\"fireworks\"": "Dollarusonat",
+        "\"growing_stars\"": "Šaddi Násttit",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kaleidoskohpa",
+        "\"lasers\"": "Laser Dánsenguolbi",
+        "\"splatter\"": "Málá Goaikkanas",
+        "\"snowflakes\"": "Muohta",
+        "\"squiggles\"": "Squiggles",
+        "\"galaxy\"": "Gomuvuohta",
+        "\"sparkles\"": "Šelggonat",
+        "\"spiral\"": "Spirála",
+        "\"stars\"": "Násttit"
+      },
+      "PALETTE": {
+        "\"rave\"": "Čáhppes ja Vilges",
+        "\"cool\"": "Čáffa",
+        "\"electronic\"": "Elektrovnnalaš",
+        "\"iceCream\"": "LákcaJiekŋa",
+        "\"default\"": "Čuovga",
+        "\"neon\"": "Neona",
+        "\"tropical\"": "Trohpalaš",
+        "\"vintage\"": "Retro",
+        "\"warm\"": "Liekkus"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "bija {GROUP} {PROPERTY} dása {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"width\"": "govdodat",
+        "\"height\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "horisontála posišuvdna",
+        "\"y\"": "vertikála posišuvdna",
+        "\"tint\"": "Ivdnenyánsa "
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "bija sahtedohko {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"width\"": "govdodat",
+        "\"height\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "horisontála posišuvdna",
+        "\"y\"": "vertikála posišuvdna",
+        "\"tint\"": "Ivdnenyánsa "
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "sprite {SPRITE} álgá {BEHAVIOR}"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"direction\"": "lihkadanguovlu"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "bajemusas",
+        "{x: 200, y: 300}": "vuolemusas",
+        "{x: 100, y: 200}": "",
+        "{x: 300, y: 200}": "",
+        "{x: 200, y: 200}": "guovddáš",
+        "{x: 100, y: 100}": "bajemusas gurut",
+        "{x: 300, y: 100}": "bajemusas olgeš",
+        "{x: 100, y: 300}": "vuolemusas gurut",
+        "{x: 300, y: 300}": "vuolemusas olgeš",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"direction\"": "lihkadanguovlu"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": "{SPRITE} lea juste dál {BEHAVIOR}"
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": ""
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "sprite {SPRITE} bisána {BEHAVIOR}"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": ""
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "",
+        "\"rotation\"": "jorrat",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"direction\"": "lihkadanguovlu"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "",
+        "\"left\"": ""
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "",
+        "\"below\"": ""
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "ođđa {COSTUME} sprite {LOCATION}:s",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "bajemusas",
+        "{x: 200, y: 300}": "vuolemusas",
+        "{x: 100, y: 200}": "",
+        "{x: 300, y: 200}": "",
+        "{x: 200, y: 200}": "guovddáš",
+        "{x: 100, y: 100}": "bajemusas gurut",
+        "{x: 300, y: 100}": "bajemusas olgeš",
+        "{x: 100, y: 300}": "vuolemusas gurut",
+        "{x: 300, y: 300}": "vuolemusas olgeš",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "go {SPRITE} coahkkalat"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "go {KEY} deaddilat",
+    "options": {
+      "KEY": {
+        "\"up\"": "",
+        "\"down\"": "",
+        "\"left\"": "",
+        "\"right\"": "",
+        "\"space\"": "",
+        "\"w\"": "",
+        "\"a\"": "",
+        "\"s\"": "",
+        "\"d\"": ""
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "",
+        "\"down\"": "",
+        "\"left\"": "",
+        "\"right\"": "",
+        "\"space\"": "",
+        "\"w\"": "",
+        "\"a\"": "",
+        "\"s\"": "",
+        "\"d\"": ""
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": "go sáhpán lea coahkkaluvvon"
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "",
+        "\"down\"": "",
+        "\"left\"": "",
+        "\"right\"": "",
+        "\"space\"": ""
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "",
+        "new Behavior(liquid, [])": "",
+        "new Behavior(wandering, [])": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "",
+        "\"liquid\"": "",
+        "\"gas\"": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "",
+        "\"liquid\"": "",
+        "\"gas\"": ""
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "",
+        "\"beaded\"": "",
+        "\"brick\"": "",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "",
+        "\"flowers\"": "",
+        "\"gilded\"": "",
+        "\"hearts\"": "váimmut",
+        "\"iceCream\"": "LákcaJiekŋa",
+        "\"leaves\"": "",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "",
+        "\"stars\"": "násttit",
+        "\"swirls\"": "",
+        "\"waves\"": "",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": ""
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": ""
+  },
+  "Poetry_destroy": {
+    "text": ""
+  },
+  "Poetry_glideTo": {
+    "text": ""
+  },
+  "Poetry_hideText": {
+    "text": ""
+  },
+  "Poetry_makeBurst": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "",
+        "\"pop\"": "",
+        "\"rain\"": "",
+        "\"spiral\"": ""
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "ráhkat ođđa {ANIMATION_NAME} sprite dán {LOCATION}"
+  },
+  "Poetry_makeNumSprites": {
+    "text": "ráhkat{NUM} ođđa {ANIMATION_NAME} sprite:id"
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "",
+        "\"sound://category_nature/rain_loop.mp3\"": "",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "",
+        "\"sound://category_background/inside_plane.mp3\"": "",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "",
+        "\"sound://category_background/ocean_waves.mp3\"": "",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "",
+        "\"sound://category_background/repitition.mp3\"": "",
+        "\"sound://category_background/wavering_wind.mp3\"": "",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "njozet",
+        "\"sound://category_background/waterfall.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "čuojatJiena {SOUND}",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "",
+        "\"sound://category_background/typewriter.mp3\"": "",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": ""
+  },
+  "Poetry_setBackground": {
+    "text": "bija duogábeal-ivnni {COLOR}"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "",
+        "\"bubbles\"": "Bulljarasat",
+        "\"clouds\"": "",
+        "\"confetti\"": "Konfetti",
+        "\"darkCircles\"": "",
+        "\"fadeColors\"": "",
+        "\"hearts\"": "váimmut",
+        "\"space\"": "Gomuvuohta",
+        "\"rain\"": "",
+        "\"ripples\"": "Bárožat",
+        "\"colors\"": "Ivnnit",
+        "\"stars\"": "Násttit",
+        "\"squiggles\"": "Squiggles"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"grayscale\"": "",
+        "\"ocean\"": "",
+        "\"rainbow\"": "",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "bija duogábeali dása {IMG}"
+  },
+  "Poetry_setFont": {
+    "text": "",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "",
+        "\"Arial Black\"": "",
+        "\"Courier\"": "",
+        "\"Cursive\"": "",
+        "\"Impact\"": "",
+        "\"Georgia\"": "",
+        "\"Times\"": ""
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": ""
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Bulljarasat",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "váimmut",
+        "\"emojis\"": "",
+        "\"rain\"": "",
+        "\"starburst\"": "Starburst",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": ""
+  },
+  "Poetry_setTextEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "",
+        "\"flyLeft\"": "",
+        "\"flyRight\"": "",
+        "\"flyTop\"": "",
+        "\"flyBottom\"": "",
+        "\"typewriter\"": ""
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": ""
+  },
+  "Poetry_startBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "",
+        "\"jittering\"": "",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "",
+        "\"spinning_left\"": "",
+        "\"spinning_right\"": "",
+        "\"swimming_left_and_right\"": "",
+        "\"wandering\"": "",
+        "\"wobbling\"": ""
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "",
+        "\"jittering\"": "",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "",
+        "\"spinning_left\"": "",
+        "\"spinning_right\"": "",
+        "\"swimming_left_and_right\"": "",
+        "\"wandering\"": "",
+        "\"wobbling\"": "",
+        "\"all\"": ""
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "",
+    "options": {
+      "N": {
+        "0": "",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "",
+        "new Behavior(spinning_left, [])": "",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "",
+        "new Behavior(patrolling, [])": ""
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": "tevdne binára {BIN}"
+  },
+  "binary_drawBinScreen": {
+    "text": "tevdne šearpma\n{B1}\n{B2}\n{B3}\n{B4}\n{B5}\n{B6}\n{B7}\n{B8}"
+  },
+  "binary_drawDec": {
+    "text": "tevdne desimála {DEC}"
+  },
+  "binary_drawPixelHere": {
+    "text": "bija pixela {VAL}",
+    "options": {
+      "VAL": {
+        "1": "nalde",
+        "0": "eret",
+        "\"toggle\"": "lonohala"
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": "tevdne streaŋgga {STR}"
+  },
+  "binary_goTo": {
+    "text": "njuike dohko {LOC}"
+  },
+  "binary_goToHome": {
+    "text": "Njuike gurut guvlui"
+  },
+  "binary_gridSize": {
+    "text": "bija ruvttu sturrodaga {SIZE}"
+  },
+  "binary_move": {
+    "text": "sirdde {DIR}",
+    "options": {
+      "DIR": {
+        "\"up\"": "",
+        "\"down\"": "",
+        "\"left\"": "",
+        "\"right\"": ""
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "go {KEY} deaddilat",
+    "options": {
+      "KEY": {
+        "\"up\"": "",
+        "\"down\"": "",
+        "\"left\"": "",
+        "\"right\"": "",
+        "\"space\"": "",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "jus geaidnu {DIR}\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "",
+        "'right'": "olgeš guvlui",
+        "'left'": "gurut guvlui"
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "jus lea {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "alit korálla",
+        "'redCoralBlock'": "rukses korálla",
+        "'sand'": "",
+        "'wool_blue'": "čieŋal",
+        "'planksOak'": "",
+        "'seaLantern'": "mearrá likta"
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "jus lea {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'sand'": "",
+        "'darkPrismarine'": "sevdnjes prismarina",
+        "'seaLantern'": "mearrá likta"
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": ""
+  },
+  "craft_placeBlock": {
+    "text": "sadji {blockType}",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "nálukeahtes áika",
+        "\"strippedDarkOak\"": "nálukeahtes sevdnjes áika",
+        "\"stoneBricks\"": "geađgediillat",
+        "\"mossyStoneBricks\"": "jeagilduvvon geađgediillat",
+        "\"crackedStoneBricks\"": "cuovkanan geađgediillat",
+        "\"chiseledStoneBricks\"": "girjás geađgediillat",
+        "\"blueCoralBlock\"": "alit korálla blohkka",
+        "\"pinkCoralBlock\"": "čuvgesrukses korálla blohkka",
+        "\"magentaCoralBlock\"": "mageanta korálla blohkka",
+        "\"redCoralBlock\"": "rukses korálla blohkka",
+        "\"yellowCoralBlock\"": "fiskes korálla blohkka",
+        "\"blueDeadCoralBlock\"": "jápmán alit korálla blohkka",
+        "\"pinkDeadCoralBlock\"": "jápmán čuvgesrukses korálla blohkka",
+        "\"magentaDeadCoralBlock\"": "jápmán magenta korálla blohkka",
+        "\"readDeadCoralBlock\"": "jápmán rukses korálla blohkka",
+        "\"yellowDeadCoralBlock\"": "jápmán fiskes korálla blohkka",
+        "\"prismarine\"": "prismarina",
+        "\"darkPrismarine\"": "sevdnjes prismarina",
+        "\"seaLantern\"": "mearrá likta",
+        "\"packedIce\"": "jiekŋa",
+        "\"blueIce\"": "alit jiekŋa",
+        "\"blackConcrete\"": "čáhppes betoŋga",
+        "\"seaGrass\"": "mearrarássi",
+        "\"kelp\"": "debbot",
+        "\"polishedGranite\"": "šelges granihtta"
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "bija prismarina"
+  },
+  "craft_placeTorch": {
+    "text": ""
+  },
+  "craft_repeatUntilConduit": {
+    "text": "gearddut dassážii go kanála lea válmmas\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "gearddut dassážii go mihttu\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "go leat bidjan olggos {ENTITY}",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "dorski",
+        "\"dolphin\"": "delfiidna",
+        "\"salmon\"": "luossa",
+        "\"seaTurtle\"": "mearragalbarihcit",
+        "\"squid\"": "áhkkár",
+        "\"tropicalFish\"": "trohpalaš guolli"
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "jorgal {DIR}",
+    "options": {
+      "DIR": {
+        "right": "olgeš ↻",
+        "left": "gurut ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": ""
+  },
+  "ecosystems_eat": {
+    "text": ""
+  },
+  "ecosystems_goldilocks": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "",
+        "\"just right\"": "",
+        "\"too little\"": ""
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "",
+        "{x1:0, x2:400, y1:150, y2:250}": "",
+        "{x1:0, x2:400, y1:0, y2:200}": ""
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": "čálit {TEXT}"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Bulljarasat",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "váimmut",
+        "\"rain\"": "",
+        "\"starburst\"": "Starburst",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": ""
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": ""
+  },
+  "transformers_playSoundOptions": {
+    "text": "čuojatJiena {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": ""
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "",
+        "2.00": "",
+        "0": ""
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "",
+        "2.00": "",
+        "0": ""
+      }
+    }
+  }
+}

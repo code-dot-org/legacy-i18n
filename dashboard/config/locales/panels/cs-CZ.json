@@ -1,0 +1,41 @@
+{
+  "cs-CZ": {
+    "data": {
+      "panels": {
+        "music_lab_intro_panels_start2": {
+          "musiclab_intro_panels_start_v2-415ec56a-f841-421b-adff-b680e8d4ca35": "✨ Vítejte v Music Labu ✨\n\nPřipravte se tvořit hudbu pomocí kódu!",
+          "musiclab_intro_panels_start_v2-623c36d1-b475-414b-8e2f-da7d27012391": "### Změnit zvuk\n\nKliknutím na zvukový blok otevřete zvukovou knihovnu.\n\nVyberte si jakýkoli zvuk, který se vám líbí!",
+          "musiclab_intro_panels_start_v2-d2e2064a-8f39-452f-81f5-aab175d5a165": "#### Použití průvodce\n\n<p style=\"color: black;\"><span style=\"color: #009EB0;\">→</span> 1. Přečti si instrukce.</p>\n\n<p style=\"color: black;\"><span style=\"color: #ED6060;\">→</span> 2.  Přetáhni bloky do pracovní plochy.</p>\n\n<p style=\"color: black;\"><span style=\"color: #FFA400;\">→</span> 3. Stisknutím tlačítka ▶ Run spusť skladbu.</p>\n\n<p style=\"color: black;\"><span style=\"color: #9660BF;\">→</span>  4. Stiskni Pokračovat pro další úroveň.</p>"
+        },
+        "musiclab_intro_panels_function_2": {
+          "musiclab_intro_panels_function-b2da9c67-9c99-42b2-9c72-c2e576663899": "V Music Labu je skvělá funkce, se kterou můžete vložit sadu bloků do svého vlastního bloku. V programování se to nazývá nastavení _funkce_.",
+          "musiclab_intro_panels_function-e62e1783-6e0c-4dfb-9300-5dd081a80614": "Svou novou funkci můžeš „zavolat“ pomocí bloku s podobným názvem, takto."
+        },
+        "musiclab_intro_panels_start_2": {
+          "musiclab_intro_panels_start-421d64b2-c4db-42cb-ac1f-de66a4d22fa7": "#### Vítejte v Music Labu!\n\nMusic Lab vám umožňuje mixovat, remixovat a dokonce provádět hudbu pomocí kódu. Nevadí, pokud moc nevíte o kódu, nebo dokonce i o hudbě! Potřebujete jen trochu času a zvědavosti, a naučíte se tvořit své vlastní tvorby."
+        },
+        "musiclab_tutorial_panels_function": {
+          "musiclab_intro_panels_function_pdx-952b5575-5487-40c6-8a7e-4e37339d81d3": "### Použijte svou novou funkci!\n\nNyní můžete kdykoli použít svou novou funkci tím, že vyberete blok se jménem vaší funkce.\n\nTento nový blok **zavolá** vaši funkci, když stisknete Spustit.",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "### Funkce\n\nVytvořte **funkci**, která bude přehrávat část kódu pokaždé, když je zavolána.\n\n**První**, sestavte svou funkci pomocí zvuků, které se vám líbí."
+        },
+        "musiclab_tutorial_panels_notes": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### Složte si vlastní melodii!\n\nPoužijte blok **přehrát noty** k složení vlastní melodii.",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "### Složte si vlastní rytmy!\n\nPomocí bloku **hrát na bubny** složte své vlastní rytmy.\n\nBavte se!"
+        },
+        "musiclab_tutorial_panels_playtogether": {
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "### Hrajte společně\n\nPřehrávejte zvuky současně! Přetáhněte dva nebo více zvuků do bloku **přehrát společně**."
+        },
+        "musiclab_tutorial_panels_repeat": {
+          "musiclab_intro_panels_playtogether_pdx-a0d88b4a-e9a8-4641-8ec9-3ce98e7a1cc4": "### Opakování zvuku\n\nVyberte zvuk a nastavte počet přehrávání pomocí bloku opakování."
+        },
+        "musiclab_tutorial_panels_trigger": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### Přehrávejte živou hudbu!\n\nK přehrávání živé hudby můžete použít spouštěč.\n\nNejprve zakódujte svůj **spouštěč** blok zvukem, který chcete přehrávat.",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "Poté během přehrávání skladby spusťte nové zvuky."
+        },
+        "usiclab_tutorial_panels_end": {
+          "musiclab_intro_panels_end_pdx-88ca8817-6cb7-4c5b-a08a-69fc2267eb0b": "#### 🎶 Jste připraveni si zahrát? 🎶\n\nNaučili jste se základy a nyní jste připraveni vytvořit svou vlastní píseň!\n\nPodívejte se na všechny nové zvuky a úpravy v panelu.\n\nKliknutím na Pokračovat můžete začít."
+        }
+      }
+    }
+  }
+}

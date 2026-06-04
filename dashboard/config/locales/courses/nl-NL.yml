@@ -1,0 +1,1046 @@
+---
+nl:
+  data:
+    course:
+      name:
+        20-hour:
+          description_short: Deze 20 uur durende cursus behandeld de informatica en
+            de programmeerconcepten in de cursussen 2-4.
+          description_student: Deze cursus van 20 uur introduceert basisbegrippen
+            voor informatica en programmeren. De cursus is bedoeld voor basisschool-klassen,
+            maar is voor alle leeftijden leuk om te leren.
+          description_teacher: Deze cursus van 20 uur introduceert basisbegrippen
+            voor informatica en programmeren. De cursus is bedoeld voor basisschool-klassen,
+            maar is voor alle leeftijden leuk om te leren.
+          title: 20-uur Intro cursus
+        2021drafting:
+          description_short: Intern
+        2022drafting:
+          description_short: Intern
+        ai-temp:
+          title: Hoe AI werkt
+        algebra:
+          description_short: Leer functioneel programmeren door Algebra.
+          description_student: Leer functioneel programmeren door Algebra.
+          description_teacher: Leer functioneel programmeren door Algebra.
+          title: Informatica in Algebra
+        algebraa:
+          description_short: Leer functioneel programmeren door Algebra
+          description_student: Leer functioneel programmeren door Algebra
+          description_teacher: Leer functioneel programmeren door Algebra
+        algebrab:
+          description_short: Leer functioneel programmeren door Algebra
+          description_student: Leer functioneel programmeren door Algebra
+          description_teacher: Leer functioneel programmeren door Algebra
+        algebrademo:
+          description_short: Een handvol puzzels om de programmeertaal en omgeving
+            te tonen die gebruikt is in Code.org CS in Algebra
+          description_student: Een handvol puzzels om de programmeertaal en omgeving
+            te tonen die gebruikt is in Code.org CS in Algebra
+          description_teacher: Een handvol puzzels om de programmeertaal en omgeving
+            te tonen die gebruikt is in Code.org CS in Algebra
+          title: Algebra Demo
+        allthethingscourse:
+          description_short: Dit is een cursus voor alledingen
+          description_student: Dit is een cursus voor alledingen en heeft een langere
+            beschrijving voor studenten
+          description_teacher: Dit is een cursus voor alledingen en heeft een langere
+            beschrijving voor docenten
+          title: alledingencursus
+        aquatic:
+          description_short: Minecraft is terug met een gloednieuwe activiteit voor
+            het Codeuur!
+          title: 'Minecraft: Aquatische reis'
+        artist:
+          description_short: Teken coole plaatjes en ontwerpen met de Kunstenaar!
+          description_student: Teken coole plaatjes en ontwerpen met de Kunstenaar!
+          description_teacher: Teken coole plaatjes en ontwerpen met de Kunstenaar!
+          title: Kunstenaar
+        codestudiopuzzlechallenge:
+          description_short: Daag jezelf uit!
+          description_student: Probeer deze leuke programmeerpuzzels uit. Doe je best!
+          description_teacher: Probeer deze leuke programmeerpuzzels uit. Doe je best!
+        contagion-pilot:
+          description_short: Gebruik Sprite Lab om een simulatie van een virusuitbraak
+            te simuleren.
+          description_student: Gebruik Sprite Lab om een simulatie van een virusuitbraak
+            te simuleren.
+          description_teacher: Gebruik Sprite Lab om een simulatie van een virusuitbraak
+            te simuleren.
+        counting-csc-2021:
+          title: Tellen met Laurel
+        course1:
+          description_short: Cursus 1 is bedoeld voor beginnende lezers.
+          description_student: Cursus 1 is ontwikkeld om het voor vroege lezers mogelijk
+            te maken om computerprogramma's te maken die ze helpen met het omgaan
+            met anderen, met het ontwikkelen van probleemoplossende vaardigheden en
+            vol te houden in moeilijke taken. Aan het eind van de cursus maakt de
+            student een zelfgemaakte spel of verhaal die ze kunnen delen. aanbevolen
+            voor groep 1 - groep 3.
+          description_teacher: Cursus 1 is ontwikkeld om het voor vroege lezers mogelijk
+            te maken om computerprogramma's te maken die ze helpen met het omgaan
+            met anderen, met het ontwikkelen van probleemoplossende vaardigheden en
+            vol te houden in moeilijke taken. Aan het eind van de cursus maakt de
+            student een zelfgemaakte spel of verhaal die ze kunnen delen. aanbevolen
+            voor groep 1 - groep 3.
+          title: Cursus 1
+        course2:
+          description_short: Cursus 2 is bedoeld voor leerlingen die kunnen lezen.
+          description_student: Les 2 is ontwikkeld voor studenten die kunnen lezen
+            en geen eerdere programeerervaring hebben. In deze les maken studenten
+            programma's om problemen op te lossen en ontwikkelen ze interactieve spellen
+            en verhalen die ze kunnen delen. Aanbevolen voor graad 2-5.
+          description_teacher: Les 2 is ontwikkeld voor studenten die kunnen lezen
+            en geen eerdere programeerervaring hebben. In deze les maken studenten
+            programma's om problemen op te lossen en ontwikkelen ze interactieve spellen
+            en verhalen die ze kunnen delen. Aanbevolen voor graad 2-5.
+          title: Cursus 2
+        course3:
+          description_short: Cursus 3 is een vervolg op cursus 2.
+          description_student: Cursus 3 is ontwikkeld voor studenten die Cursus 2
+            hebben gevolgd. Studenten zullen dieper ingaan op de programmeeronderwerpen
+            die geïntroduceerd zijn in vorige cursussen om flexibele oplossingen te
+            maken om moeilijkere problemen op te lossen. Aan het einde van deze cursus
+            kunnen leerlingen interactieve verhalen en spellen maken die ze met iedereen
+            kunnen delen. Aanbevolen voor rangen 4-5.
+          description_teacher: Cursus 3 is ontwikkeld voor studenten die Cursus 2
+            hebben gevolgd. Studenten zullen dieper ingaan op de programmeeronderwerpen
+            die geïntroduceerd zijn in vorige cursussen om flexibele oplossingen te
+            maken om moeilijkere problemen op te lossen. Aan het einde van deze cursus
+            kunnen leerlingen interactieve verhalen en spellen maken die ze met iedereen
+            kunnen delen. Aanbevolen voor rangen 4-5.
+          title: Cursus 3
+        course4:
+          description_short: Leerlingen die les 4 starten moeten eerst lessen 2 en
+            3 doorlopen hebben.
+          description_student: Cursus 4 is bedoeld voor leerlingen die Cursus 2 en
+            3 hebben afgerond. Door verschillende concepten te combineren bij het
+            oplossen van de problemen leren de leerlingen om te gaan met moeilijkere
+            opdrachten. Tegen de tijd dat deze Cursus is afgerond kunnen leerlingen
+            programma's schrijven die verschillende vaardigheden vragen, waaronder
+            for loops en functies met parameters. Geschikt voor groep 6 t/m klas 2.
+          description_teacher: Cursus 4 is bedoeld voor leerlingen die Cursus 2 en
+            3 hebben afgerond. Door verschillende concepten te combineren bij het
+            oplossen van de problemen leren de leerlingen om te gaan met moeilijkere
+            opdrachten. Tegen de tijd dat deze Cursus is afgerond kunnen leerlingen
+            programma's schrijven die verschillende vaardigheden vragen, waaronder
+            for loops en functies met parameters. Geschikt voor groep 6 t/m klas 2.
+          title: Les 4
+        course4pre:
+          description_short: Een korte samenvatting van concepten voor leerlingen
+            die cursus 2 en 3 niet hebben afgewerkt.
+          description_student: Een korte samenvatting van concepten voor leerlingen
+            die cursus 2 en 3 niet hebben afgewerkt.
+          description_teacher: Een korte samenvatting van concepten voor leerlingen
+            die cursus 2 en 3 niet hebben afgewerkt.
+          title: Vereisten voor cursus 4
+        coursea-2017:
+          description_short: Een inleiding tot informatica voor pre-readers.
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          description_teacher: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          title: Cursus A
+        coursea-2018:
+          description_short: Een inleiding tot informatica voor pre-readers.
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          description_teacher: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          title: Cursus A (2018)
+        coursea-2019:
+          description_short: Een inleiding tot informatica voor pre-readers.
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          description_teacher: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          title: Cursus A (2019)
+        coursea-2020:
+          description_short: Een inleiding tot informatica voor pre-readers.
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          description_teacher: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          title: Cursus A (2020)
+        coursea-2021:
+          description_short: Een inleiding tot informatica voor pre-readers.
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+        coursea-2022:
+          description_short: Een inleiding tot informatica voor pre-readers.
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+        coursea-2023:
+          description_short: Een inleiding tot informatica voor pre-readers.
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+        coursea-2024:
+          description_short: Een inleiding tot informatica voor pre-readers.
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+        coursea-2025:
+          title: Cursus A
+        courseb-2017:
+          description_short: Een inleiding tot informatica voor pre-readers. (Vergelijkbaar
+            met cursus A, maar met meer variatie voor oudere studenten.)
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          description_teacher: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          title: Cursus B
+        courseb-2018:
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          description_teacher: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          title: Cursus B (2018)
+        courseb-2019:
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          description_teacher: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          title: Cursus B (2019)
+        courseb-2020:
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          description_teacher: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          title: Cursus B (2020)
+        courseb-2021:
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+        courseb-2022:
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+        courseb-2023:
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+        courseb-2024:
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+        courseb-2025:
+          title: Cursus B
+        coursec-2017:
+          description_short: Leer de basisprincipes van informatica en creëer je eigen
+            kunst, verhalen en games.
+          description_student: Maak programma's met sequencing, loops en gebeurtenissen.
+            Vertaal uw initialen in binair, onderzoek verschillende probleemoplossende
+            technieken en leer hoe u kunt reageren op cyberpesten. Maak aan het einde
+            van de cursus je eigen spel of verhaal dat je kunt delen!
+          description_teacher: Maak programma's met sequencing, loops en gebeurtenissen.
+            Vertaal uw initialen in binair, onderzoek verschillende probleemoplossende
+            technieken en leer hoe u kunt reageren op cyberpesten. Maak aan het einde
+            van de cursus je eigen spel of verhaal dat je kunt delen!
+          title: Cursus C
+        coursec-2018:
+          description_short: Leer de basisprincipes van informatica en creëer je eigen
+            kunst, verhalen en games.
+          description_student: Maak programma's met sequencing, loops en gebeurtenissen.
+            Vertaal uw initialen in binair, onderzoek verschillende probleemoplossende
+            technieken en leer hoe u kunt reageren op cyberpesten. Maak aan het einde
+            van de cursus je eigen spel of verhaal dat je kunt delen!
+          description_teacher: Maak programma's met sequencing, loops en gebeurtenissen.
+            Vertaal uw initialen in binair, onderzoek verschillende probleemoplossende
+            technieken en leer hoe u kunt reageren op cyberpesten. Maak aan het einde
+            van de cursus je eigen spel of verhaal dat je kunt delen!
+          title: Cursus C (2018)
+        coursec-2019:
+          description_short: Leer de basisprincipes van informatica en creëer je eigen
+            kunst, verhalen en games.
+          description_student: Maak programma's met sequencing, loops en gebeurtenissen.
+            Vertaal uw initialen in binair, onderzoek verschillende probleemoplossende
+            technieken en leer hoe u kunt reageren op cyberpesten. Maak aan het einde
+            van de cursus je eigen spel of verhaal dat je kunt delen!
+          description_teacher: Maak programma's met sequencing, loops en gebeurtenissen.
+            Vertaal uw initialen in binair, onderzoek verschillende probleemoplossende
+            technieken en leer hoe u kunt reageren op cyberpesten. Maak aan het einde
+            van de cursus je eigen spel of verhaal dat je kunt delen!
+          title: Cursus C (2019)
+        coursec-2020:
+          description_short: Leer de basisprincipes van informatica en creëer je eigen
+            kunst, verhalen en games.
+          description_student: Maak programma's met sequencing, loops en gebeurtenissen.
+            Vertaal uw initialen in binair, onderzoek verschillende probleemoplossende
+            technieken en leer hoe u kunt reageren op cyberpesten. Maak aan het einde
+            van de cursus je eigen spel of verhaal dat je kunt delen!
+          description_teacher: Maak programma's met sequencing, loops en gebeurtenissen.
+            Vertaal uw initialen in binair, onderzoek verschillende probleemoplossende
+            technieken en leer hoe u kunt reageren op cyberpesten. Maak aan het einde
+            van de cursus je eigen spel of verhaal dat je kunt delen!
+          title: Cursus C (2020)
+        coursec-2021:
+          description_short: Leer de basisprincipes van informatica en creëer je eigen
+            kunst, verhalen en games.
+          description_student: Maak programma's met sequencing, loops en gebeurtenissen.
+            Vertaal uw initialen in binair, onderzoek verschillende probleemoplossende
+            technieken en leer hoe u kunt reageren op cyberpesten. Maak aan het einde
+            van de cursus je eigen spel of verhaal dat je kunt delen!
+        coursec-2022:
+          description_short: Leer de basisprincipes van informatica en creëer je eigen
+            kunst, verhalen en games.
+          description_student: Maak programma's met sequencing, loops en gebeurtenissen.
+            Vertaal uw initialen in binair, onderzoek verschillende probleemoplossende
+            technieken en leer hoe u kunt reageren op cyberpesten. Maak aan het einde
+            van de cursus je eigen spel of verhaal dat je kunt delen!
+        coursec-2023:
+          description_short: Leer de basisprincipes van informatica en creëer je eigen
+            kunst, verhalen en games.
+          description_student: Maak programma's met sequencing, loops en gebeurtenissen.
+            Vertaal uw initialen in binair, onderzoek verschillende probleemoplossende
+            technieken en leer hoe u kunt reageren op cyberpesten. Maak aan het einde
+            van de cursus je eigen spel of verhaal dat je kunt delen!
+        coursec-2024:
+          description_short: Leer de basisprincipes van informatica en creëer je eigen
+            kunst, verhalen en games.
+          description_student: Maak programma's met sequencing, loops en gebeurtenissen.
+            Vertaal uw initialen in binair, onderzoek verschillende probleemoplossende
+            technieken en leer hoe u kunt reageren op cyberpesten. Maak aan het einde
+            van de cursus je eigen spel of verhaal dat je kunt delen!
+        coursec-2025:
+          title: Cursus C
+        coursec-draft:
+          description_short: Leer de basisprincipes van informatica en creëer je eigen
+            kunst, verhalen en games.
+        coursed-2017:
+          description_short: Behandel snel concepten uit Cursus C en ga verder met
+            algoritmen, geneste loops, conditionals en meer.
+          title: Cursus D
+        coursed-2018:
+          title: Cursus D (2018)
+        coursed-2019:
+          description_student: Studenten ontwikkelen hun begrip van loops, conditionals
+            en gebeurtenissen. Naast codering leren studenten over digitaal burgerschap.
+          description_teacher: Studenten ontwikkelen hun begrip van loops, conditionals
+            en gebeurtenissen. Naast codering leren studenten over digitaal burgerschap.
+          title: Cursus D (2019)
+        coursed-2020:
+          description_student: Studenten ontwikkelen hun begrip van loops, conditionals
+            en gebeurtenissen. Naast codering leren studenten over digitaal burgerschap.
+          description_teacher: Studenten ontwikkelen hun begrip van loops, conditionals
+            en gebeurtenissen. Naast codering leren studenten over digitaal burgerschap.
+          title: Cursus D (2020)
+        coursed-2025:
+          title: Cursus D
+        coursed-draft:
+          description_short: Leer de basisprincipes van informatica en creëer je eigen
+            kunst, verhalen en games.
+        coursee-2017:
+          description_short: Behandel snel concepten in Cursus C & D en ga dan verder
+            met functies.
+          description_student: Begin met coderen met algoritmen, loops, conditionals
+            en gebeurtenissen en daarna ga je verder met functies. Ontwerp en maak
+            in het tweede deel van deze cursus een sluitsteenproject dat je kunt delen
+            met je vrienden en familie.
+          description_teacher: Begin met coderen met algoritmen, loops, conditionals
+            en gebeurtenissen en daarna ga je verder met functies. Ontwerp en maak
+            in het tweede deel van deze cursus een sluitsteenproject dat je kunt delen
+            met je vrienden en familie.
+          title: Cursus E
+        coursee-2018:
+          description_student: Begin met coderen met algoritmen, loops, conditionals
+            en gebeurtenissen en daarna ga je verder met functies. Ontwerp en maak
+            in het tweede deel van deze cursus een sluitsteenproject dat je kunt delen
+            met je vrienden en familie.
+          description_teacher: Begin met coderen met algoritmen, loops, conditionals
+            en gebeurtenissen en daarna ga je verder met functies. Ontwerp en maak
+            in het tweede deel van deze cursus een sluitsteenproject dat je kunt delen
+            met je vrienden en familie.
+          title: Cursus E (2018)
+        coursee-2019:
+          description_student: Begin met coderen met algoritmen, loops, conditionals
+            en gebeurtenissen en daarna ga je verder met functies. Ontwerp en maak
+            in het tweede deel van deze cursus een sluitsteenproject dat je kunt delen
+            met je vrienden en familie.
+          description_teacher: Begin met coderen met algoritmen, loops, conditionals
+            en gebeurtenissen en daarna ga je verder met functies. Ontwerp en maak
+            in het tweede deel van deze cursus een sluitsteenproject dat je kunt delen
+            met je vrienden en familie.
+          title: Cursus E (2019)
+        coursee-2020:
+          description_student: Begin met coderen met algoritmen, loops, conditionals
+            en gebeurtenissen en daarna ga je verder met functies. Ontwerp en maak
+            in het tweede deel van deze cursus een sluitsteenproject dat je kunt delen
+            met je vrienden en familie.
+          description_teacher: Begin met coderen met algoritmen, loops, conditionals
+            en gebeurtenissen en daarna ga je verder met functies. Ontwerp en maak
+            in het tweede deel van deze cursus een sluitsteenproject dat je kunt delen
+            met je vrienden en familie.
+          title: Cursus E (2020)
+        coursee-2025:
+          title: Cursus E
+        coursee-draft:
+          description_short: Leer de basisprincipes van informatica en creëer je eigen
+            kunst, verhalen en games.
+        coursef-2017:
+          description_short: Leer alle concepten in Informatica Fundamentals en creëer
+            je eigen kunst, verhaal of spel.
+          description_student: Leer verschillende soorten loops, gebeurtenissen, functies
+            en conditionals te gebruiken. Onderzoek verschillende probleemoplossende
+            technieken en bespreek maatschappelijke gevolgen van computergebruik en
+            internet. Ontwerp en maak in het tweede deel van deze cursus een sluitsteenproject
+            dat je kunt delen met vrienden en familie.
+          description_teacher: Leer verschillende soorten loops, gebeurtenissen, functies
+            en conditionals te gebruiken. Onderzoek verschillende probleemoplossende
+            technieken en bespreek maatschappelijke gevolgen van computergebruik en
+            internet. Ontwerp en maak in het tweede deel van deze cursus een sluitsteenproject
+            dat je kunt delen met vrienden en familie.
+          title: Cursus F
+        coursef-2018:
+          description_short: Leer alle concepten in Informatica Fundamentals en creëer
+            je eigen kunst, verhaal of spel.
+          description_student: Leer verschillende soorten loops, gebeurtenissen, functies
+            en conditionals te gebruiken. Onderzoek verschillende probleemoplossende
+            technieken en bespreek maatschappelijke gevolgen van computergebruik en
+            internet. Ontwerp en maak in het tweede deel van deze cursus een sluitsteenproject
+            dat je kunt delen met vrienden en familie.
+          description_teacher: Leer verschillende soorten loops, gebeurtenissen, functies
+            en conditionals te gebruiken. Onderzoek verschillende probleemoplossende
+            technieken en bespreek maatschappelijke gevolgen van computergebruik en
+            internet. Ontwerp en maak in het tweede deel van deze cursus een sluitsteenproject
+            dat je kunt delen met vrienden en familie.
+          title: Cursus F (2018)
+        coursef-2019:
+          description_short: Leer alle concepten in Informatica Fundamentals en creëer
+            je eigen kunst, verhaal of spel.
+          description_student: Leer verschillende soorten loops, gebeurtenissen, functies
+            en conditionals te gebruiken. Onderzoek verschillende probleemoplossende
+            technieken en bespreek maatschappelijke gevolgen van computergebruik en
+            internet. Ontwerp en maak in het tweede deel van deze cursus een sluitsteenproject
+            dat je kunt delen met vrienden en familie.
+          description_teacher: Leer verschillende soorten loops, gebeurtenissen, functies
+            en conditionals te gebruiken. Onderzoek verschillende probleemoplossende
+            technieken en bespreek maatschappelijke gevolgen van computergebruik en
+            internet. Ontwerp en maak in het tweede deel van deze cursus een sluitsteenproject
+            dat je kunt delen met vrienden en familie.
+          title: Cursus F (2019)
+        coursef-2020:
+          description_short: Leer alle concepten in Informatica Fundamentals en creëer
+            je eigen kunst, verhaal of spel.
+          description_student: Leer verschillende soorten loops, gebeurtenissen, functies
+            en conditionals te gebruiken. Onderzoek verschillende probleemoplossende
+            technieken en bespreek maatschappelijke gevolgen van computergebruik en
+            internet. Ontwerp en maak in het tweede deel van deze cursus een sluitsteenproject
+            dat je kunt delen met vrienden en familie.
+          description_teacher: Leer verschillende soorten loops, gebeurtenissen, functies
+            en conditionals te gebruiken. Onderzoek verschillende probleemoplossende
+            technieken en bespreek maatschappelijke gevolgen van computergebruik en
+            internet. Ontwerp en maak in het tweede deel van deze cursus een sluitsteenproject
+            dat je kunt delen met vrienden en familie.
+          title: Cursus F (2020)
+        coursef-2021:
+          description_short: Leer alle concepten in Informatica Fundamentals en creëer
+            je eigen kunst, verhaal of spel.
+        coursef-2022:
+          description_short: Leer alle concepten in Informatica Fundamentals en creëer
+            je eigen kunst, verhaal of spel.
+        coursef-2022-pilot:
+          description_short: Leer alle concepten in Informatica Fundamentals en creëer
+            je eigen kunst, verhaal of spel.
+        coursef-2023:
+          description_short: Leer alle concepten in Informatica Fundamentals en creëer
+            je eigen kunst, verhaal of spel.
+        coursef-2024:
+          description_short: Leer alle concepten in Informatica Fundamentals en creëer
+            je eigen kunst, verhaal of spel.
+        coursef-2025:
+          title: Cursus F
+        coursef-draft:
+          description_short: Leer de basisprincipes van informatica en creëer je eigen
+            kunst, verhalen en games.
+        csa-self-paced-pl:
+          description_teacher: "Deze module is ontworpen om u te oriënteren op de
+            middelen die u zult gebruiken om het leren van studenten te ondersteunen
+            terwijl u lesgeeft in CSA. \n\n**U zult leren hoe:**\n\n-   te navigeren
+            door door website van Code.org en hulpmiddelen voor leraren.\n-   de lesplannen
+            van de cursus en middelen voor leraren te vinden en te gebruiken. \n\n**Aanbevolen
+            tijdsduur:** 1 uur "
+          title: Navigeen door Code.org voor leraren van de CSA Pilot
+        csa-u8-dev:
+          title: CSA Unit 8 ontwikkeling
+        csa5-exemplars:
+          title: Unit 5 - Objecten organiseren [Exemplars]
+        csd-2017:
+          assignment_family_title: Ontdekkingen in de informatica
+          description_short: Een inleidende informaticacursus die studenten in staat
+            stelt authentieke artefacten te maken.
+          description_student: Ontdekkingen in de informatica (CS Discoveries) is
+            een inleidende informaticacursus die studenten in staat stelt authentieke
+            artefacten te maken en informatica te gebruiken als een medium voor creativiteit,
+            communicatie, probleemoplossing, en plezier.
+          description_teacher: Ontdekkingen in de informatica (CS Discoveries) is
+            een inleidende informaticacursus die studenten in staat stelt authentieke
+            artefacten te maken en informatica te gebruiken als een medium voor creativiteit,
+            communicatie, probleemoplossing, en plezier.
+          title: Ontdekkingen in de informatica ('17-'18)
+          version_title: "'17-'18"
+        csd-2018:
+          assignment_family_title: Ontdekkingen in de informatica
+          description_short: Een inleidende informaticacursus die studenten in staat
+            stelt authentieke artefacten te maken.
+          description_student: Ontdekkingen in de informatica (CS Discoveries) is
+            een inleidende informaticacursus die studenten in staat stelt authentieke
+            artefacten te maken en informatica te gebruiken als een medium voor creativiteit,
+            communicatie, probleemoplossing, en plezier.
+          description_teacher: Ontdekkingen in de informatica (CS Discoveries) is
+            een inleidende informaticacursus die studenten in staat stelt authentieke
+            artefacten te maken en informatica te gebruiken als een medium voor creativiteit,
+            communicatie, probleemoplossing, en plezier.
+          title: Ontdekkingen in de informatica ('18-'19)
+          version_title: "'18-'19"
+        csd-2019:
+          description_short: Een inleidende informaticacursus die studenten in staat
+            stelt authentieke artefacten te maken.
+          description_student: Ontdekkingen in de informatica (CS Discoveries) is
+            een inleidende informaticacursus die studenten in staat stelt authentieke
+            artefacten te maken en informatica te gebruiken als een medium voor creativiteit,
+            communicatie, probleemoplossing, en plezier.
+          description_teacher: Ontdekkingen in de informatica (CS Discoveries) is
+            een inleidende informaticacursus die studenten in staat stelt authentieke
+            artefacten te maken en informatica te gebruiken als een medium voor creativiteit,
+            communicatie, probleemoplossing, en plezier.
+          title: Ontdekkingen in de informatica ('19-'20)
+          version_title: "'19-'20"
+        csd-2020:
+          description_short: Een inleidende informaticacursus die studenten in staat
+            stelt authentieke artefacten te maken.
+          description_student: Ontdekkingen in de informatica (CS Discoveries) is
+            een inleidende informaticacursus die studenten in staat stelt authentieke
+            artefacten te maken en informatica te gebruiken als een medium voor creativiteit,
+            communicatie, probleemoplossing, en plezier.
+          description_teacher: Ontdekkingen in de informatica (CS Discoveries) is
+            een inleidende informaticacursus die studenten in staat stelt authentieke
+            artefacten te maken en informatica te gebruiken als een medium voor creativiteit,
+            communicatie, probleemoplossing, en plezier.
+        csd-2023:
+          title: Ontdekkingen in de informatica
+        csd-pilot:
+          description_student: Ontdekkingen in de informatica (CS Discoveries) is
+            een inleidende informaticacursus die studenten in staat stelt authentieke
+            artefacten te maken en informatica te gebruiken als een medium voor creativiteit,
+            communicatie, probleemoplossing, en plezier.
+        csdu6-playground:
+          description_short: CSD U6 Playground. Neem contact op met Dan Schneider
+            als u vragen hebt.
+          description_student: CSD U6 Playground. Neem contact op met Dan Schneider
+            als u vragen hebt.
+          title: CSD Unit 6 Playground
+        csp-2017:
+          assignment_family_title: Basisprincipes uit de informatica
+          description_short: Leer basis computerwetenschappelijke principes.
+          description_student: In het najaar van 2016 lanceerde het (Amerikaanse)
+            College Board zijn nieuwste AP®-cursus, AP Computer Science Principles.
+            De cursus laat studenten kennismaken met de basisconcepten van informatica
+            en daagt hen uit om te onderzoeken hoe computers en technologie de wereld
+            kunnen beïnvloeden. Het AP-programma heeft AP Computer Science Principles
+            ontworpen met als doel leiders te creëren op het gebied van informatica
+            en diegenen die traditioneel ondervertegenwoordigd zijn aan te trekken
+            en uit te rusten met essentiële informaticavaardigheden en multidisciplinaire
+            kansen.
+          description_teacher: In het najaar van 2016 lanceerde het (Amerikaanse)
+            College Board zijn nieuwste AP®-cursus, AP Computer Science Principles.
+            De cursus laat studenten kennismaken met de basisconcepten van informatica
+            en daagt hen uit om te onderzoeken hoe computers en technologie de wereld
+            kunnen beïnvloeden. Het AP-programma heeft AP Computer Science Principles
+            ontworpen met als doel leiders te creëren op het gebied van informatica
+            en diegenen die traditioneel ondervertegenwoordigd zijn aan te trekken
+            en uit te rusten met essentiële informaticavaardigheden en multidisciplinaire
+            kansen.
+          title: Basisprincipes uit de informatica ('17-'18)
+          version_title: "'17-'18"
+        csp-2018:
+          assignment_family_title: Basisprincipes uit de informatica
+          description_short: Leer basis computerwetenschappelijke principes.
+          description_student: In het najaar van 2016 lanceerde het (Amerikaanse)
+            College Board zijn nieuwste AP®-cursus, AP Computer Science Principles.
+            De cursus laat studenten kennismaken met de basisconcepten van informatica
+            en daagt hen uit om te onderzoeken hoe computers en technologie de wereld
+            kunnen beïnvloeden. Het AP-programma heeft AP Computer Science Principles
+            ontworpen met als doel leiders te creëren op het gebied van informatica
+            en diegenen die traditioneel ondervertegenwoordigd zijn aan te trekken
+            en uit te rusten met essentiële informaticavaardigheden en multidisciplinaire
+            kansen.
+          description_teacher: In het najaar van 2016 lanceerde het (Amerikaanse)
+            College Board zijn nieuwste AP®-cursus, AP Computer Science Principles.
+            De cursus laat studenten kennismaken met de basisconcepten van informatica
+            en daagt hen uit om te onderzoeken hoe computers en technologie de wereld
+            kunnen beïnvloeden. Het AP-programma heeft AP Computer Science Principles
+            ontworpen met als doel leiders te creëren op het gebied van informatica
+            en diegenen die traditioneel ondervertegenwoordigd zijn aan te trekken
+            en uit te rusten met essentiële informaticavaardigheden en multidisciplinaire
+            kansen.
+          title: Basisprincipes uit de informatica ('18-'19)
+          version_title: "'18-'19"
+        csp-2019:
+          description_short: Leer basis computerwetenschappelijke principes.
+          description_student: In het najaar van 2016 lanceerde het (Amerikaanse)
+            College Board zijn nieuwste AP®-cursus, AP Computer Science Principles.
+            De cursus laat studenten kennismaken met de basisconcepten van informatica
+            en daagt hen uit om te onderzoeken hoe computers en technologie de wereld
+            kunnen beïnvloeden. Het AP-programma heeft AP Computer Science Principles
+            ontworpen met als doel leiders te creëren op het gebied van informatica
+            en diegenen die traditioneel ondervertegenwoordigd zijn aan te trekken
+            en uit te rusten met essentiële informaticavaardigheden en multidisciplinaire
+            kansen.
+          description_teacher: In het najaar van 2016 lanceerde het (Amerikaanse)
+            College Board zijn nieuwste AP®-cursus, AP Computer Science Principles.
+            De cursus laat studenten kennismaken met de basisconcepten van informatica
+            en daagt hen uit om te onderzoeken hoe computers en technologie de wereld
+            kunnen beïnvloeden. Het AP-programma heeft AP Computer Science Principles
+            ontworpen met als doel leiders te creëren op het gebied van informatica
+            en diegenen die traditioneel ondervertegenwoordigd zijn aan te trekken
+            en uit te rusten met essentiële informaticavaardigheden en multidisciplinaire
+            kansen.
+          title: Basisprincipes uit de informatica ('19-'20)
+          version_title: "'19-'20"
+        csp-2020:
+          description_short: Leer basis computerwetenschappelijke principes.
+        csp-2021:
+          description_short: Leer basis computerwetenschappelijke principes.
+        csp-2022:
+          description_short: Leer basis computerwetenschappelijke principes.
+        csp-2023:
+          description_short: Leer basis computerwetenschappelijke principes.
+        csp-2024:
+          description_short: Leer basis computerwetenschappelijke principes.
+        csp-2025:
+          description_short: Leer basis computerwetenschappelijke principes.
+          title: Basisprincipes uit de informatica
+        csp5-virtual:
+          description_student: Deze module - die je in je eigen tempo kan volgen -
+            introduceert fundamentele concepten van programmeren. Dit biedt de mogelijkheid
+            om rijke, interactieve apps te maken. Deze cursus gebruikt JavaScript
+            als programmeertaal en App Lab als programmeeromgeving om apps te bouwen,
+            maar de concepten die in deze lessen worden geleerd, zijn van toepassing
+            op alle programmeertalen en tools.
+          description_teacher: Deze module - die je in je eigen tempo kan volgen -
+            introduceert fundamentele concepten van programmeren. Dit biedt de mogelijkheid
+            om rijke, interactieve apps te maken. Deze cursus gebruikt JavaScript
+            als programmeertaal en App Lab als programmeeromgeving om apps te bouwen,
+            maar de concepten die in deze lessen worden geleerd, zijn van toepassing
+            op alle programmeertalen en tools.
+        csp5-virtual-part2:
+          description_student: Deze module introduceert fundamentele concepten van
+            programmeren. Dit biedt de mogelijkheid om rijke, interactieve apps te
+            maken. Deze cursus gebruikt JavaScript als programmeertaal en App Lab
+            als programmeeromgeving om apps te bouwen, maar de concepten die in deze
+            lessen worden geleerd, zijn van toepassing op alle programmeertalen en
+            tools.
+          description_teacher: Deze module introduceert fundamentele concepten van
+            programmeren. Dit biedt de mogelijkheid om rijke, interactieve apps te
+            maken. Deze cursus gebruikt JavaScript als programmeertaal en App Lab
+            als programmeeromgeving om apps te bouwen, maar de concepten die in deze
+            lessen worden geleerd, zijn van toepassing op alle programmeertalen en
+            tools.
+        cspunit4draft:
+          description_short: Data
+        dance:
+          description_short: Met Katy Perry, Madonna, J. Calvin, Sia, Keith Urban,
+            Ciara en nog 25 anderen!
+          description_student: Programmeer je eigen dansfeest om te delen met je vrienden!
+          description_teacher: Programmeer je eigen dansfeest om te delen met je vrienden!
+        dance-2019:
+          description_student: Programmeer je eigen dansfeest om te delen met je vrienden!
+          description_teacher: Programmeer je eigen dansfeest om te delen met je vrienden!
+          title: Dansfeest
+        dance-extras:
+          description_student: Breid de kennis van het eerste uur uit met uitgebreide
+            projectideeën.
+          description_teacher: Breid de kennis van het eerste uur uit met uitgebreide
+            projectideeën.
+        dance-extras-2019:
+          description_student: Breid de kennis van het eerste uur uit met uitgebreide
+            projectideeën.
+          description_teacher: Breid de kennis van het eerste uur uit met uitgebreide
+            projectideeën.
+          title: Blijf dansen
+        dance-extras-gallery:
+          description_student: Breid de kennis van het eerste uur uit met uitgebreide
+            projectideeën.
+          description_teacher: Breid de kennis van het eerste uur uit met uitgebreide
+            projectideeën.
+          title: Blijf dansen
+        dance-unplugged:
+          title: Unplugged dansfeest
+        edit-code:
+          description_short: Code Bewerken
+          description_student: Code Bewerken
+          description_teacher: Code Bewerken
+          title: Code Bewerken
+        events:
+          description_short: Gebeurtenissen
+          description_student: Gebeurtenissen
+          description_teacher: Gebeurtenissen
+          title: Gebeurtenissen
+        express-2017:
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          description_teacher: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          title: Express-cursus
+        express-2018:
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          description_teacher: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          title: Express-cursus
+        express-2019:
+          description_student: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+          description_teacher: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+          title: Express-cursus (2019)
+        express-2020:
+          description_student: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+          description_teacher: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+          title: Express-cursus (2020)
+        express-2021:
+          description_student: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+          description_teacher: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+        express-2022:
+          description_student: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+          description_teacher: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+        express-2023:
+          description_student: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+          description_teacher: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+        express-2024:
+          description_student: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+          description_teacher: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+        flappy:
+          description_short: Schrijf je eigen Flappy spel in minder dan 10 minuten!
+          description_student: Wil je ook binnen 10 minuten je eigen spel schrijven?
+            Probeer onze Flappy Code opdracht!
+          description_teacher: Wil je ook binnen 10 minuten je eigen spel schrijven?
+            Probeer onze Flappy Code opdracht!
+          title: Flappy Code
+        flappy-impact-study:
+          title: Flappy Code met enquête
+        frozen:
+          description_short: Ga met Anna en Elsa mee op hun speurtocht naar de magie
+            en schoonheid van ijs door middel van programma-code.
+          description_student: laten we code gebruiken om Anna en Elsa te helpen bij
+            het ontdekken van de magie en schoonheid van ijs. Je zal leren sneeuwvlokken
+            en patronen te maken terwijl je schaatst en een een mooi winterlandschap
+            maken dat je kan delen met je vrienden!
+          description_teacher: laten we code gebruiken om Anna en Elsa te helpen bij
+            het ontdekken van de magie en schoonheid van ijs. Je zal leren sneeuwvlokken
+            en patronen te maken terwijl je schaatst en een een mooi winterlandschap
+            maken dat je kan delen met je vrienden!
+          title: Code met Anna en Elsa
+        gamelab:
+          title: Game Lab
+        grade5:
+          title: Rang 5
+        gumball:
+          description_short: Maken een verhaal of een spel met de Kauwgom Speel Lab!
+          description_student: Maken een verhaal of een spel met de Kauwgom Speel
+            Lab!
+          description_teacher: Maken een verhaal of een spel met de Kauwgom Speel
+            Lab!
+          title: Kauwgom Speel Lab
+        hello-world-batman:
+          title: Hallo Wereld
+        hello-world-csc:
+          title: Hallo Wereld
+        hello-world-draft:
+          title: '"Hallo, wereld!"'
+        hello-world-soccer-2022:
+          title: 'Hello World: Voetbal'
+        hello-world-space-2022:
+          title: 'Hallo World: Space'
+        hero:
+          description_short: Minecraft is terug bij Uur Code met een gloednieuwe activiteit!
+          description_student: Minecraft is terug bij Uur Code met een gloednieuwe
+            activiteit! Programmeer om door Minecraft te reizen.
+          description_teacher: Minecraft is terug bij Uur Code met een gloednieuwe
+            activiteit! Programmeer om door Minecraft te reizen.
+          title: 'Minecraft: Heldenreis'
+        hoc-impact-study:
+          description_short: Probeer de grondbeginselen van de informatica met veel
+            leuke figuren!
+          title: Klassiek doolhof met enquête
+        hour-of-code:
+          description_short: Probeer de grondbeginselen van de informatica met veel
+            leuke figuren!
+          description_student: Probeer de basis van de informatica met figuren van
+            Angry Birds an Plants vs Zombies!
+          description_teacher: Probeer de basis van de informatica met figuren van
+            Angry Birds an Plants vs Zombies!
+          title: Uur van Code 2013
+        hourofcode:
+          description_short: Probeer de grondbeginselen van de informatica met veel
+            leuke figuren!
+          description_student: Probeer de grondbeginselen van de informatica met figuren
+            uit angry Birds, Plant vs. Zombies en Scrat van Ice Age!
+          description_teacher: Probeer de grondbeginselen van de informatica met figuren
+            uit angry Birds, Plant vs. Zombies en Scrat van Ice Age!
+          title: Klassiek doolhof
+        how-ai-works-2023:
+          title: Hoe AI werkt
+        iceage:
+          description_short: Maken een verhaal of een spel met de ijs tijd Speel Lab!
+          description_student: Maken een verhaal of een spel met de ijs tijd Speel
+            Lab!
+          description_teacher: Maken een verhaal of een spel met de ijs tijd Speel
+            Lab!
+          title: Ijs tijd Speel Lab
+        infinity:
+          description_short: Gebruik Play Lab om een verhaal of spel te maken met
+            Disney Infinity figuren in de hoofdrol.
+          description_student: Gebruik Play Lab om een verhaal of spel te maken met
+            Disney Infinity figuren in de hoofdrol.
+          description_teacher: Gebruik Play Lab om een verhaal of spel te maken met
+            Disney Infinity figuren in de hoofdrol.
+          title: Disney Infinity Play Lab
+        jigsaw:
+          description_short: probeer onze legpuzzelcursus.
+          description_student: probeer onze legpuzzelcursus.
+          description_teacher: probeer onze legpuzzelcursus.
+          title: Legpuzzel
+        mc:
+          description_short: Ontdek een Minecraft-wereld met code
+          description_student: Gebruik blokken code om Steve of Alex te helpen op
+            hun avontuur door deze Minecraft-wereld.
+          description_teacher: Gebruik blokken code om Steve of Alex te helpen op
+            hun avontuur door deze Minecraft-wereld.
+          title: Minecraft avonturier
+        mike-test:
+          title: Basisbegrippen Informatica
+        minecraft:
+          description_short: Ga dieren en andere Minecraft wezens programmeren in
+            je eigen Minecraft omgeving.
+          description_student: Ga dieren en andere Minecraft wezens programmeren in
+            je eigen Minecraft omgeving.
+          description_teacher: Ga dieren en andere Minecraft wezens programmeren in
+            je eigen Minecraft omgeving.
+          title: Minecraft Ontwerper
+        netsim:
+          description_short: Leer hoe het internet werkt.
+          description_student: Leer hoe het internet werkt.
+          description_teacher: Leer hoe het internet werkt.
+          title: Internetsimulator
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: Leer alle concepten in Informatica Fundamentals en creëer
+            je eigen kunst, verhaal of spel.
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: Leer alle concepten in Informatica Fundamentals en creëer
+            je eigen kunst, verhaal of spel.
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: Een inleiding tot informatica voor pre-readers.
+        oceans:
+          title: AI voor oceanen
+        outbreak:
+          description_short: Gebruik Sprite Lab om een simulatie van een virusuitbraak
+            te simuleren.
+          description_student: Gebruik Sprite Lab om een simulatie van een virusuitbraak
+            te simuleren.
+          description_teacher: Gebruik Sprite Lab om een simulatie van een virusuitbraak
+            te simuleren.
+          title: Uitbraaksimulator
+        outbreak-csc:
+          title: Uitbraak
+        outbreak-module:
+          title: Uitbraak
+        pixelation:
+          description_short: Maak afbeeldingen met bits en bytes.
+          description_student: Maak afbeeldingen met bits en bytes.
+          description_teacher: Maak afbeeldingen met bits en bytes.
+          title: Pixelachtig
+        playlab:
+          description_short: Maak een verhaal of een spel met Speel Lab!
+          description_student: Maak een verhaal of een spel met Speel Lab!
+          description_teacher: Maak een verhaal of een spel met Speel Lab!
+          title: Speel Lab
+        poem-art-2021:
+          title: Poëzie
+        poetry-hoc:
+          description_short: "'Hour of Code'-activiteiten -V2 "
+          title: Poetry HoC
+        poetry-hoc3:
+          title: Poëzie HoC v3
+        pre-express-2017:
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          description_teacher: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+        pre-express-2018:
+          description_student: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+          description_teacher: Leer de basisprincipes van informatica en internetveiligheid.
+            Maak aan het einde van de cursus je eigen spel of verhaal dat je kunt
+            delen.
+        pre-express-2019:
+          description_student: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+          description_teacher: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+        pre-express-2020:
+          description_student: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+          description_teacher: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+        pre-express-2021:
+          description_student: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+          description_teacher: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+        pre-express-2022:
+          description_student: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+          description_teacher: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+        pre-express-2023:
+          description_student: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+          description_teacher: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+        pre-express-2024:
+          description_student: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+          description_teacher: Leer informatica door de onderstaande lessen in je
+            eigen tempo uit te proberen. Leer hoe je computerprogramma's maakt en
+            problemen oplost door leuke uitdagingen aan te gaan. Maak games en creatieve
+            projecten die je met vrienden, familie en leerkrachten kunt delen.
+        public-key-cryptography:
+          title: Publieke Sleutel Cryptografie Widget
+        sports:
+          description_short: Mix en match over sporten
+          description_student: Mix en match over sporten
+          description_teacher: Mix en match over sporten
+          title: Codeer je eigen sportspel
+        starwars:
+          description_short: Leer hoe je droids moet programmeren en maak je eigen
+            Star Wars-spel en een heelal heel, heel ver weg.
+          description_student: Leer hoe je droids moet programmeren en maak je eigen
+            Star Wars-spel en een heelal heel, heel ver weg.
+          description_teacher: Leer hoe je droids moet programmeren en maak je eigen
+            Star Wars-spel en een heelal heel, heel ver weg.
+        starwarsblocks:
+          description_short: Leer hoe je droids moet programmeren en maak je eigen
+            Star Wars-spel en een heelal heel, heel ver weg.
+          description_student: Leer hoe je droids moet programmeren en maak je eigen
+            Star Wars-spel en een heelal heel, heel ver weg.
+          description_teacher: Leer hoe je droids moet programmeren en maak je eigen
+            Star Wars-spel en een heelal heel, heel ver weg.
+        step:
+          description_short: stapcursus
+          description_student: stapcursus
+          description_teacher: stapcursus
+          title: Stap
+        text-compression:
+          title: Tekstcompressie
+        tutorial-video---code-studio-puzzle-challenge:
+          description_short: Daag jezelf uit!
+          description_student: Probeer deze leuke programmeerpuzzels uit. Doe je best!
+          description_teacher: Probeer deze leuke programmeerpuzzels uit. Doe je best!
+        usability:
+          description_student: Een selectie van cursus 4 puzzels voor gebruiksvriendelijkheidstesten.
+          description_teacher: Een selectie van cursus 4 puzzels voor gebruiksvriendelijkheidstesten.
+          title: Gebruiksvriendelijkheid testen
+        virustest:
+          description_short: Gebruik Sprite Lab om een simulatie van een virusuitbraak
+            te simuleren.
+          title: Een uitbraak simuleren
+    resources:
+      curriculum/csd/2017:
+        name: Lesprogramma
+      curriculum/csd/2018:
+        name: Lesprogramma
+      curriculum/csd/2019:
+        name: Lesprogramma
+      curriculum/csd/2020:
+        name: Lesprogramma
+      teacher_forum/csd/2019:
+        name: Lerarenforum
+      teacher_forum/csd/2020:
+        name: Lerarenforum
+      teacher_forum_6/csd/2017:
+        name: Lerarenforum
+      teacher_forum_6/csd/2018:
+        name: Lerarenforum

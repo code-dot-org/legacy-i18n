@@ -1,0 +1,75 @@
+{
+  "ne-NP": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Accelerated Intro to CS Course"
+        },
+        "algebra": {
+          "display_name": "Computer Science in Algebra"
+        },
+        "artist": {
+          "display_name": "Artist"
+        },
+        "course1": {
+          "display_name": "Course 1"
+        },
+        "course2": {
+          "display_name": "Course 2"
+        },
+        "course3": {
+          "display_name": "Course 3"
+        },
+        "course4": {
+          "display_name": "Course 4"
+        },
+        "csp": {
+          "display_name": "AP® Computer Science Principles"
+        },
+        "flappy": {
+          "display_name": "Flappy Code"
+        },
+        "frozen": {
+          "display_name": "Code with Anna and Elsa"
+        },
+        "gumball": {
+          "display_name": "Gumball Play Lab"
+        },
+        "hourofcode": {
+          "description": "Try the basics of computer science with characters from Angry Birds, Plants vs. Zombies, and Scrat from Ice Age!",
+          "display_name": "Classic Maze"
+        },
+        "iceage": {
+          "display_name": "Ice Age Play Lab"
+        },
+        "infinity": {
+          "display_name": "Disney Infinity Play Lab"
+        },
+        "jigsaw": {
+          "display_name": "Jigsaw"
+        },
+        "mc": {
+          "display_name": "Minecraft Adventurer"
+        },
+        "minecraft": {
+          "display_name": "Minecraft Designer"
+        },
+        "oceans": {
+          "display_name": "महासागरका लागि A.I"
+        },
+        "playlab": {
+          "display_name": "Play Lab"
+        },
+        "soccer": {
+          "display_name": "प्राप्तांक"
+        },
+        "starwars": {
+          "display_name": "Star Wars: Building a Galaxy With Code (JavaScript)"
+        },
+        "step": {
+          "display_name": "step"
+        }
+      }
+    }
+  }
+}

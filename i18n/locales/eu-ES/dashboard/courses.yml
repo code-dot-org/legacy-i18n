@@ -1,0 +1,139 @@
+---
+eu:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: AP® Informatikaren Oinarriak
+        csp-2018:
+          assignment_family_title: AP® Informatikaren Oinarriak
+        csp-2025:
+          title: AP® Informatikaren Oinarriak
+        step:
+          title: Pauso
+          description_short: Pausokako tutoriala
+          description_student: Pausokako tutoriala
+          description_teacher: Pausokako tutoriala
+        course4pre:
+          title: 4 kurtsoko aurrebaldintza
+          description_short: Bigarren eta hirugarren kurtsoak landu ez dituzten ikasleentzako laburpena
+          description_student: Bigarren eta hirugarren kurtsoak landu ez dituzten ikasleentzako laburpena
+          description_teacher: Bigarren eta hirugarren kurtsoak landu ez dituzten ikasleentzako laburpena
+        algebra:
+          title: Informatika Aljebran
+        cspunit4draft:
+          description_short: Datu
+        hoc-impact-study:
+          description_short: Informatikaren oinarriak ikasi itzazu pertsonaia alaiekin!
+        edit-code:
+          title: Editatu kodea
+          description_short: Editatu kodea
+          description_student: Editatu kodea
+          description_teacher: Editatu kodea
+        gamelab:
+          title: Jolas laborategia
+        netsim:
+          title: Internet simulagailua
+        events:
+          title: Gertaerak
+          description_short: Gertaerak
+          description_student: Gertaerak
+          description_teacher: Gertaerak
+        jigsaw:
+          title: Buruhaustea
+          description_short: Proba ezazu gure buruhauste tutoriala!!!
+          description_student: Proba ezazu gure buruhauste tutoriala!!!
+          description_teacher: Proba ezazu gure buruhauste tutoriala!!!
+        playlab:
+          title: Jolas Laborategia
+          description_short: Sortu istorio bat edo egin ezazu jolas bat Jolas Labekin!
+          description_student: Sortu istorio bat edo egin ezazu jolas bat Jolas Labekin!
+          description_teacher: Sortu istorio bat edo egin ezazu jolas bat Jolas Labekin!
+        hour-of-code:
+          title: Kodearen ordua 2013
+          description_short: Informatikaren oinarriak ikasi itzazu pertsonaia alaiekin!
+          description_student: Murgildu konputagailu zientziaren oinarrietan Angry Birds eta Plants vs. Zombiesen pertsonaien laguntzaz!
+          description_teacher: Murgildu konputagailu zientziaren oinarrietan Angry Birds eta Plants vs. Zombiesen pertsonaien laguntzaz!
+        iceage:
+          title: Ice Age joku laborategia
+          description_short: Ice Age joku laborategiarekin sortu istorio bat edo egin joku bat!
+          description_student: Ice Age joku laborategiarekin sortu istorio bat edo egin joku bat!
+          description_teacher: Ice Age joku laborategiarekin sortu istorio bat edo egin joku bat!
+        gumball:
+          title: Gumball joko laborategia
+          description_short: Gumball joku laborategiarekin sortu istorio bat edo egin joku bat!
+          description_student: Gumball joku laborategiarekin sortu istorio bat edo egin joku bat!
+          description_teacher: Gumball joku laborategiarekin sortu istorio bat edo egin joku bat!
+        infinity:
+          title: Disneyren Infinity Play Lab
+          description_short: Erabil ezazu Play Lab Disney Infinity ko pertsonaiekin istorioak edo jokoak sortzeko
+          description_student: Erabil ezazu Play Lab Disney Infinity ko pertsonaiekin istorioak edo jokoak sortzeko
+          description_teacher: Erabil ezazu Play Lab Disney Infinity ko pertsonaiekin istorioak edo jokoak sortzeko
+        starwars:
+          description_short: Ikasi droideak programatzen, eta sortu zure Star Wars jokua urrun, urruneko galaxia batetan.
+          description_student: Ikasi droideak programatzen, eta sortu zure Star Wars jokua urrun, urruneko galaxia batetan.
+          description_teacher: Ikasi droideak programatzen, eta sortu zure Star Wars jokua urrun, urruneko galaxia batetan.
+        artist:
+          title: Artista
+          description_short: Irudi eta diseinu ederrak irudikatu itzazu artistarekin!
+          description_student: Irudi eta diseinu ederrak irudikatu itzazu artistarekin!
+          description_teacher: Irudi eta diseinu ederrak irudikatu itzazu artistarekin!
+        starwarsblocks:
+          description_short: Ikasi droideak programatzen, eta sortu zure Star Wars jokua urrun, urruneko galaxia batetan.
+          description_student: Ikasi droideak programatzen, eta sortu zure Star Wars jokua urrun, urruneko galaxia batetan.
+          description_teacher: Ikasi droideak programatzen, eta sortu zure Star Wars jokua urrun, urruneko galaxia batetan.
+        frozen:
+          title: Anna eta Elsarekin programatu
+          description_short: Erabil dezagun kodea Ana eta Elsarekin bat egin dezagun izotz mundu magiko eta ederra esploratzeko.
+          description_student: Erabil dezagun kodea Ana eta Elsa elkar daitezen izotzaren edertasuna eta magia aurkitzen duten bitartean. Elur malutak eta patroiak sortuko dituzu izotz gainean patinatzen duzun bitartean eta modu honetan zure lagunekin partekatu dezakezun neguko paisaia sortuko duzu!
+          description_teacher: Erabil dezagun kodea Ana eta Elsa elkar daitezen izotzaren edertasuna eta magia aurkitzen duten bitartean. Elur malutak eta patroiak sortuko dituzu izotz gainean patinatzen duzun bitartean eta modu honetan zure lagunekin partekatu dezakezun neguko paisaia sortuko duzu!
+        course4:
+          title: 4.  Kurtsoa
+          description_short: 4.  kurtsoa egin ahal izateko, ikasleek 2, eta 3. kurtsoak eginda izan behar dituzte.
+        flappy:
+          title: Flappy Code
+          description_short: Idatz ezazu zure Flappy joko propioa
+          description_student: Nahi al duzu zure jokoa idatzi 10 baino minutu gutxiagotan? Saiatu Flappy Code tutoriala!
+          description_teacher: Nahi al duzu zure jokoa idatzi 10 baino minutu gutxiagotan? Saiatu Flappy Code tutoriala!
+        mc:
+          description_short: Esploratu Minecraft mundu bat kodearen bitartez.
+          description_student: Erabili kode blokeak Steve edo Alex eramateko abentura batera Minecraft mundu honetan.
+          description_teacher: Erabili kode blokeak Steve edo Alex eramateko abentura batera Minecraft mundu honetan.
+        course3:
+          title: 3.  Kurtsoa
+          description_short: 3.  kurtsoa 2. kurtsoaren jarraipena da.
+          description_student: Hirugarren maila, bigarren maila egin duten ikasleentzat dago dineinatuta. Ikasleak aurreko mailetan emandako irakasgailetan gehiago sakonduko dute, problema komplexuagoei erantzuna ematen gai izateko. Maila honen amaierarako, ikasleak gai izango dira isotio iteraktiboak eta jokuak sortu, eta edozeinekin partekatzeko. 4-5 urte artekoentzat gomendatua.
+          description_teacher: Hirugarren maila, bigarren maila egin duten ikasleentzat dago dineinatuta. Ikasleak aurreko mailetan emandako irakasgailetan gehiago sakonduko dute, problema komplexuagoei erantzuna ematen gai izateko. Maila honen amaierarako, ikasleak gai izango dira isotio iteraktiboak eta jokuak sortu, eta edozeinekin partekatzeko. 4-5 urte artekoentzat gomendatua.
+        course2:
+          title: 2.  Kurtsoa
+          description_short: Hasi 2 kurtosarekin irakurtzen dakiten ikasleekin.
+          description_student: Hasi 2 kurtsoarekin irakurtzen dakiten eta programatzen esperientziarik ez duten ikasleekin. Kurtso honetan ikasleek programak sortuko dituzte problemak ebazteko eta joku interaktiboak garatu edo elkarbanatu ditzaketen istorioak sortuko dituzte. 2-5 mailetako ikasleentzako gomendatzen da.
+          description_teacher: Hasi 2 kurtsoarekin irakurtzen dakiten eta programatzen esperientziarik ez duten ikasleekin. Kurtso honetan ikasleek programak sortuko dituzte problemak ebazteko eta joku interaktiboak garatu edo elkarbanatu ditzaketen istorioak sortuko dituzte. 2-5 mailetako ikasleentzako gomendatzen da.
+        course1:
+          title: 1.  Kurtsoa
+          description_short: Hasi 1. kurtsoarekin irakurle goiztiarrekin.
+          description_student: Lehenengo kurtsoa erabiltzaile berriei zuzenduta dago. Ikasleek programazioko oinarrizko kontzeptuak ulertuko dituzte, beste batrzuekin lan egiten ikasten duten bitartean.  Problemak ebazteklo gaitasunak eta lan gogorren aurrean dirautzeko gaitasuna garatzen laguntzen du. Kurtso bukaerarako, ikasleak beraien joku edo historio sortu ahal izango dute, eta elkarbanatu.
+          description_teacher: Lehenengo kurtsoa erabiltzaile berriei zuzenduta dago. Ikasleek programazioko oinarrizko kontzeptuak ulertuko dituzte, beste batrzuekin lan egiten ikasten duten bitartean.  Problemak ebazteklo gaitasunak eta lan gogorren aurrean dirautzeko gaitasuna garatzen laguntzen du. Kurtso bukaerarako, ikasleak beraien joku edo historio sortu ahal izango dute, eta elkarbanatu.
+        20-hour:
+          title: CS kurtsora sarrera azkarra
+          description_short: 20 orduko ikastaro honek 2-4 kurtsotako informatikako eta programazioko oinarrizko kontzeptuak biltzen ditu.
+          description_student: |-
+            20 orduko ikastaro honek DBHko lehen mailetako programazio eta konputazio kontzeptuak lantzen ditu, dena den, 10 eta 18 urte bitartekoentzat da aproposa.
+            Gehiago ikasteko ikusi maila bereko gure ikastaroak!
+          description_teacher: |-
+            20 orduko ikastaro honek DBHko lehen mailetako programazio eta konputazio kontzeptuak lantzen ditu, dena den, 10 eta 18 urte bitartekoentzat da aproposa.
+            Gehiago ikasteko ikusi maila bereko gure ikastaroak!
+        hourofcode:
+          title: Labirinto klasikoa
+          description_short: Informatikaren oinarriak ikasi itzazu pertsonaia alaiekin!
+          description_student: Informatikaren oinarriak ikasi itzazu Angry Birds, Plants vs Zombies eta Ice Age-ko Scrat-ekin!
+          description_teacher: Informatikaren oinarriak ikasi itzazu Angry Birds, Plants vs Zombies eta Ice Age-ko Scrat-ekin!
+    resources:
+      curriculum/csd/2017:
+        name: Kurrikuluma
+      curriculum/csd/2018:
+        name: Kurrikuluma
+      curriculum/csd/2019:
+        name: Kurrikuluma
+      curriculum/csd/2020:
+        name: Kurrikuluma

@@ -1,0 +1,627 @@
+---
+sv:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: AP ® Computer Science principer
+          version_title: "'17-'18"
+        csd-2017:
+          version_title: "'17-'18"
+        csd-2018:
+          version_title: "'18-'19"
+        csp-2018:
+          assignment_family_title: AP ® Computer Science principer
+          version_title: "'18-'19"
+        csp-2019:
+          version_title: "'19-'20"
+        csd-2019:
+          version_title: "'19-'20"
+        csp-2020:
+          version_title: "'20-'21"
+        csd-2020:
+          version_title: "'20-'21"
+        csp-2021:
+          version_title: "'21-'22"
+        csd-2021:
+          version_title: "'21-'22"
+        self-paced-pl-csd-2021:
+          version_title: "'21 - '22"
+        self-paced-pl-csp-2021:
+          version_title: "'21-'22"
+        csa-async-2022:
+          version_title: "'22"
+        vpl-csd-summer-pilot-ci-2022:
+          version_title: "'21-'22"
+        vpl-csd-2024:
+          version_title: '2024'
+        vpl-csa-2024:
+          version_title: '2024'
+        vpl-csp-2024:
+          version_title: '2024'
+        ui-test-single-unit-course-2025:
+          version_title: '2025'
+        ui-test-single-unit-course-2026:
+          version_title: '2026'
+        csp-2025:
+          title: AP ® Computer Science principer
+        step:
+          title: Steg
+          description_short: Steg handledning
+          description_student: Steg handledning
+          description_teacher: Steg handledning
+        course4pre:
+          title: Kurs 4 förutsättning
+          description_short: En kort sammanfattning av begrepp för elever som inte har tagit kurs 2 och 3.
+          description_student: En kort sammanfattning av begrepp för elever som inte har tagit kurs 2 och 3.
+          description_teacher: En kort sammanfattning av begrepp för elever som inte har tagit kurs 2 och 3.
+        usability:
+          title: Användbarhetstest
+          description_student: Ett urval av kurs 4 nivåer för användartester.
+          description_teacher: Ett urval av kurs 4 nivåer för användartester.
+        algebra:
+          title: Datavetenskap i Algebra
+          description_short: Lär dig funktionell programmering genom algebra.
+          description_student: Lär dig funktionell programmering genom algebra.
+          description_teacher: Lär dig funktionell programmering genom algebra.
+        algebrademo:
+          title: Algebra Demo
+          description_short: En handfull pussel för att demonstrera miljön och programmeringsspråket som används i Code.org CS i Algebra
+          description_student: En handfull pussel för att demonstrera miljön och programmeringsspråket som används i Code.org CS i Algebra
+          description_teacher: En handfull pussel för att demonstrera miljön och programmeringsspråket som används i Code.org CS i Algebra
+        tutorial-video---code-studio-puzzle-challenge:
+          title: Tutorial - Kod Studio pussel utmaning
+          description_short: Utmana dig själv!
+          description_student: Prova dessa roliga kodnings- pusslen. Gör ditt bästa!
+          description_teacher: Prova dessa roliga kodnings- pusslen. Gör ditt bästa!
+        csplessonsamples:
+          title: CSP lektionsexempel
+        cspunit4draft:
+          description_short: Data
+        algebraa:
+          description_short: Lär dig funktionell programmering genom algebra
+          description_student: Lär dig funktionell programmering genom algebra
+          description_teacher: Lär dig funktionell programmering genom algebra
+        algebrab:
+          description_short: Lär dig funktionell programmering genom algebra
+          description_student: Lär dig funktionell programmering genom algebra
+          description_teacher: Lär dig funktionell programmering genom algebra
+        hoc-impact-study:
+          description_short: Prova grunderna i datavetenskap med många roliga figurer!
+        dance-extras-gallery:
+          title: Fortsätt att dansa
+          description_student: Med ytterligare projektidéer kan du fortsätta efter den första timmen.
+          description_teacher: Med ytterligare projektidéer kan du fortsätta efter den första timmen.
+        peru-2019:
+          version_title: '2019'
+        vpl-csd-2020:
+          version_title: '2020'
+        virustest:
+          title: Simulera ett utbrott
+          description_short: Använd Sprite Lab för att skapa en simulering av ett virusutbrott.
+        contagion-pilot:
+          description_short: Använd Sprite Lab för att programmera en simulering av ett virusutbrott.
+          description_student: Använd Sprite Lab för att programmera en simulering av ett virusutbrott.
+          description_teacher: Använd Sprite Lab för att programmera en simulering av ett virusutbrott.
+        allthemigratedthings:
+          version_title: '2020'
+        vpl-csp-2021:
+          version_title: '2021'
+        outbreak-module:
+          title: Utbrott
+        csdu6-playground:
+          version_title: '2022'
+        dance-unplugged:
+          title: Dansparty akustiskt
+        outbreak-csc:
+          title: Utbrott
+          version_title: '2021'
+        ai-ethics-2021:
+          version_title: '2021'
+        2022drafting:
+          version_title: '2022'
+        csd6-pilot-2022:
+          version_title: '2021'
+        csf-2022-pilot:
+          version_title: '2022'
+        tessplayground:
+          version_title: '2021'
+        tess-test-csa:
+          version_title: '2022'
+        csa-pl-standalone-code-2022:
+          version_title: '2022'
+        dlp-csd-mod4-2022:
+          version_title: '2022'
+        dlp-csp-mod4-2022:
+          version_title: '2022'
+        csc-starquilts-2022:
+          version_title: '2022'
+        vpl-csa-2022:
+          version_title: '2022'
+        microbit-2022:
+          version_title: '2022'
+        ai-temp:
+          title: Hur AI fungerar
+        melissa-test-1:
+          version_title: '2024'
+        k5-onlinepd-2024:
+          version_title: '2024'
+        k5aisandbox-2024:
+          version_title: '2024'
+        k5gamedesignsandbox-2024:
+          version_title: '2024'
+        self-paced-gen-ai-2024:
+          version_title: '2024'
+        computer-systems-and-devices-no-device-2024:
+          version_title: '2024'
+        intro-to-programming-python-2024:
+          version_title: '2024'
+        tessnew-2024:
+          version_title: '2024'
+        music-extras-2024:
+          version_title: '2024'
+        edit-code:
+          title: Redigera kod
+          description_short: Redigera kod
+          description_student: Redigera kod
+          description_teacher: Redigera kod
+        vpl-csp-2022:
+          version_title: '2022'
+        k5-onlinepd-2019:
+          version_title: '2019'
+        k5-onlinepd-2021:
+          version_title: '2021'
+        csc-timecapsule-2022:
+          version_title: '2022'
+        cspunit1:
+          title: CSP enhet 1 - Digital Information
+        csc-fables-2022:
+          version_title: '2022'
+        self-paced-pl-ai-districts-2024:
+          version_title: '2024'
+        kodea-pd-2021:
+          version_title: '2021'
+        vpl-csd-2021:
+          version_title: '2021'
+        vpl-csp-2020:
+          version_title: '2020'
+        csc-ecosystems-2022:
+          version_title: '2022'
+        vpl-csd-2022:
+          version_title: '2022'
+        self-paced-pl-csd5-2021:
+          version_title: '2021'
+        k5-onlinepd-2020:
+          version_title: '2020'
+        self-paced-pl-csd5-2022:
+          version_title: '2022'
+        k5-onlinepd:
+          version_title: '2018'
+        poetry-2021:
+          version_title: '2021'
+        codestudiopuzzlechallenge:
+          title: Kod Studio pussel utmaning
+          description_short: Utmana dig själv!
+          description_student: Prova dessa roliga kodnings- pusslen. Gör ditt bästa!
+          description_teacher: Prova dessa roliga kodnings- pusslen. Gör ditt bästa!
+        devices-2022:
+          version_title: '2022'
+        text-compression:
+          title: Text komprimering
+          description_short: Komprimera text genom att identifiera upprepade mönster.
+          description_student: Komprimera text genom att identifiera upprepade mönster.
+          description_teacher: Komprimera text genom att identifiera upprepade mönster.
+        netsim:
+          title: Internet Simulator
+        explore-data-1-2021:
+          version_title: '2021'
+        aiml-2022:
+          version_title: '2022'
+        aiml-2021:
+          version_title: '2021'
+        events:
+          title: Händelser
+          description_short: Händelser
+          description_student: Händelser
+          description_teacher: Händelser
+        dance-extras:
+          description_student: Med ytterligare projektidéer kan du fortsätta efter den första timmen.
+          description_teacher: Med ytterligare projektidéer kan du fortsätta efter den första timmen.
+        spelling-bee-2021:
+          version_title: '2021'
+        data-society-2024:
+          version_title: '2024'
+        poem-art-2021:
+          version_title: '2021'
+        dance-extras-2019:
+          title: Fortsätt att dansa
+          description_student: Med ytterligare projektidéer kan du fortsätta efter den första timmen.
+          description_teacher: Med ytterligare projektidéer kan du fortsätta efter den första timmen.
+        how-ai-works-2023:
+          title: Hur AI fungerar
+        counting-csc-2021:
+          version_title: '2021'
+        jigsaw:
+          title: Pussel
+          description_short: Prova vår Jigsaw handledning.
+          description_student: Prova vår Jigsaw handledning.
+          description_teacher: Prova vår Jigsaw handledning.
+        design-process-2024:
+          version_title: '2024'
+        pixelation:
+          title: Pixelering
+        playlab:
+          title: Spel-labb
+          description_short: Skapa en berättelse eller gör ett spel med Spel-labbet!
+          description_student: Skapa en berättelse eller gör ett spel med Spel-labbet!
+          description_teacher: Skapa en berättelse eller gör ett spel med Spel-labbet!
+        hello-world-soccer-2022:
+          version_title: '2022'
+        hello-world-food-2021:
+          version_title: '2021'
+        problem-solving-computing-2024:
+          version_title: '2024'
+        hello-world-animals-2021:
+          version_title: '2021'
+        outbreak:
+          title: Utbrottssimulator
+          description_short: Använd Sprite Lab för att programmera en simulering av ett virusutbrott.
+          description_student: Använd Sprite Lab för att programmera en simulering av ett virusutbrott.
+          description_teacher: Använd Sprite Lab för att programmera en simulering av ett virusutbrott.
+        hello-world-space-2022:
+          version_title: '2022'
+        hello-world-emoji-2021:
+          version_title: '2021'
+        hour-of-code:
+          title: Timme av Kod 2013
+          description_short: Prova grunderna i datavetenskap med många roliga figurer!
+          description_student: Prova grunderna i datavetenskap med karaktärerna från Angry Birds och Plants vs. Zombies!
+          description_teacher: Prova grunderna i datavetenskap med karaktärerna från Angry Birds och Plants vs. Zombies!
+        iceage:
+          title: Ice Age Play Lab
+          description_short: Skapa en berättelse eller gör ett spel med Ice Age Play Lab!
+          description_student: Skapa en berättelse eller gör ett spel med Ice Age Play Lab!
+          description_teacher: Skapa en berättelse eller gör ett spel med Ice Age Play Lab!
+        coursed-2022:
+          version_title: '2022'
+        gumball:
+          title: Gumball Play Lab
+          description_short: Skapa en berättelse eller gör ett spel med Gumball Play Lab!
+          description_student: Skapa en berättelse eller gör ett spel med Gumball Play Lab!
+          description_teacher: Skapa en berättelse eller gör ett spel med Gumball Play Lab!
+        infinity:
+          title: Disney Infinity Play Lab
+          description_short: Använd Play Lab för att skapa en berättelse eller ett spel med Disney Infinity karaktärer i huvudrollen .
+          description_student: Använd Play Lab för att skapa en berättelse eller ett spel med Disney Infinity karaktärer i huvudrollen .
+          description_teacher: Använd Play Lab för att skapa en berättelse eller ett spel med Disney Infinity karaktärer i huvudrollen .
+        grade5-maker-2024:
+          version_title: '2024'
+        coursef-2017:
+          title: Kurs F
+          version_title: '2017'
+        starwars:
+          title: 'Star Wars: Bygg en galax med kod i JavaScript'
+          description_short: Lär dig att programmera droider och skapa ditt eget Star Wars-spel i en galax långt, långt borta.
+          description_student: Lär dig att programmera droider och skapa ditt eget Star Wars-spel i en galax långt, långt borta.
+          description_teacher: Lär dig att programmera droider och skapa ditt eget Star Wars-spel i en galax långt, långt borta.
+        hello-world-retro-2021:
+          version_title: '2021'
+        dance:
+          description_short: Med Katy Perry, Madonna, J. Balvin, Sia, Keith Urban, Ciara och 25 andra!
+          description_student: Koda ditt egna dansparty som du kan dela med dina vänner.
+          description_teacher: Koda ditt egna dansparty som du kan dela med dina vänner.
+        hello-world-transformers-one-2024:
+          version_title: '2024'
+        sports:
+          title: Sport
+          description_short: Koda din egen sport
+          description_student: Koda din egen sport
+          description_teacher: Koda din egen sport
+        basketball:
+          title: Göra en basketmatch
+          description_short: Göra en basketmatch
+          description_student: Göra en basketmatch
+          description_teacher: Göra en basketmatch
+        k5-ai-data-2024:
+          version_title: '2024'
+        dance-2019:
+          title: Dansparty
+          description_student: Koda ditt egna dansparty som du kan dela med dina vänner.
+          description_teacher: Koda ditt egna dansparty som du kan dela med dina vänner.
+        artist:
+          title: Konstnären
+          description_short: Rita häftiga bilder och mönster med konstnären!
+          description_student: Rita häftiga bilder och mönster med konstnären!
+          description_teacher: Rita häftiga bilder och mönster med konstnären!
+        starwarsblocks:
+          description_short: Lär dig att programmera droider och skapa ditt eget Star Wars-spel i en galax långt, långt borta.
+          description_student: Lär dig att programmera droider och skapa ditt eget Star Wars-spel i en galax långt, långt borta.
+          description_teacher: Lär dig att programmera droider och skapa ditt eget Star Wars-spel i en galax långt, långt borta.
+        coursea-2022:
+          version_title: '2022'
+        express-2019:
+          version_title: '2019'
+        music-intro-2024:
+          version_title: '2024'
+        devices-2024:
+          version_title: '2024'
+        minecraft:
+          description_short: Programmera djur och andra Minecraft varelser i din egen version av Minecraft.
+          description_student: Programmera djur och andra Minecraft varelser i din egen version av Minecraft.
+          description_teacher: Programmera djur och andra Minecraft varelser i din egen version av Minecraft.
+        microbit-2024:
+          version_title: '2024'
+        coursef-2021:
+          version_title: '2021'
+        hero:
+          description_student: Minecraft är tillbaka för Hour of Code med en helt ny aktivitet! Res genom Minecraft via koden.
+          description_teacher: Minecraft är tillbaka för Hour of Code med en helt ny aktivitet! Res genom Minecraft via koden.
+        express-2022:
+          version_title: '2022'
+        frozen:
+          title: Koda med Anna och Elsa
+          description_short: Vi kan använda kod för att följa Anna och Elsa när de utforskar isens magi och skönhet.
+          description_student: Vi kan använda kod för att följa Anna och Elsa när de utforskar isens magi och skönhet. Du kommer att skapa snöflingor och mönster genom skridskoåkning och skapa ett underbart vinterland som du kan dela med dina vänner!
+          description_teacher: Vi kan använda kod för att följa Anna och Elsa när de utforskar isens magi och skönhet. Du kommer att skapa snöflingor och mönster genom skridskoåkning och skapa ett underbart vinterland som du kan dela med dina vänner!
+        aquatic:
+          title: 'Minecraft: Resande vattenlevande'
+          description_short: Minecraft är tillbaka med en helt ny aktivitet för “Hour of Code”!
+        course4:
+          title: Kurs 4
+          description_short: Elever som går kurs 4 bör ha gått kurs 2 och 3 innan.
+          description_student: Kurs 4 är utformad för elever som har gjort kurserna 2 och 3. Eleverna lär sig att ta itu med pussel med ökad komplexitet medan de lär sig hur man kombinerar flera begrepp genom att lösa varje utmaning. När kursen är klar, kommer eleverna att skapa program som låter dem visa upp flera färdigheter, inklusive för loopar och funktioner med parametrar. Rekommenderas för årskurs 4-8.
+          description_teacher: Kurs 4 är utformad för elever som har gjort kurserna 2 och 3. Eleverna lär sig att ta itu med pussel med ökad komplexitet medan de lär sig hur man kombinerar flera begrepp genom att lösa varje utmaning. När kursen är klar, kommer eleverna att skapa program som låter dem visa upp flera färdigheter, inklusive för loopar och funktioner med parametrar. Rekommenderas för årskurs 4-8.
+        coursee-2021:
+          version_title: '2021'
+        elem-game-design-2024:
+          version_title: '2024'
+        flappy:
+          title: Flappy kod
+          description_short: Skriv ditt eget Flappy spel på mindre än 10 minuter!
+          description_student: Vill du skriva ditt egna spel på mindre än 10 minuter? Prova vår Flappy Code övning!
+          description_teacher: Vill du skriva ditt egna spel på mindre än 10 minuter? Prova vår Flappy Code övning!
+        mc:
+          description_short: Utforska en Minecraft-värld genom kod
+          description_student: Använd block av kod för att ta Steve eller Alex på ett äventyr genom denna Minecraft-värld.
+          description_teacher: Använd block av kod för att ta Steve eller Alex på ett äventyr genom denna Minecraft-värld.
+        aiml-2024:
+          version_title: '2024'
+        pre-express-2021:
+          version_title: '2021'
+        course3:
+          title: Kurs 3
+          description_short: Kurs 3 är en uppföljning till kurs 2.
+          description_student: Kurs 3 är utformad för elever som har gått kurs 2. Eleverna kommer att fördjupa sig i de programmeringsområden som introducerats i föregående kurser för att skapa flexibla lösningar till mer komplexa problem. I slutet av kursen skapar eleverna interaktiva berättelser och spel som de kan dela. Rekommenderas för årskurs 4-5.
+          description_teacher: Kurs 3 är utformad för elever som har gått kurs 2. Eleverna kommer att fördjupa sig i de programmeringsområden som introducerats i föregående kurser för att skapa flexibla lösningar till mer komplexa problem. I slutet av kursen skapar eleverna interaktiva berättelser och spel som de kan dela. Rekommenderas för årskurs 4-5.
+        music-jam-2024:
+          version_title: '2024'
+        coursed-2021:
+          version_title: '2021'
+        courseb-2021:
+          version_title: '2021'
+        coursea-2021:
+          version_title: '2021'
+        coursec-2021:
+          version_title: '2021'
+        web-development-2024:
+          version_title: '2024'
+        course2:
+          title: Kurs 2
+          description_short: Kurs 2 är utformad för elever som kan läsa.
+          description_student: Kurs 2 är utformad för elever som kan läsa och inte har tidigare erfarenhet av programmering. I kursen kommer eleverna skapa program för att lösa problem och utveckla interaktiva spel eller berättelser som de kan dela. Rekommenderas för årskurserna 2-5.
+          description_teacher: Kurs 2 är utformad för elever som kan läsa och inte har tidigare erfarenhet av programmering. I kursen kommer eleverna skapa program för att lösa problem och utveckla interaktiva spel eller berättelser som de kan dela. Rekommenderas för årskurserna 2-5.
+        interactive-games-animations-2024:
+          version_title: '2024'
+        course1:
+          title: Kurs 1
+          description_short: Börja med kurs 1 för nybörjar-läsare.
+          description_student: Börja med Kurs 1 för dem som börjat lära sig läsa. Eleverna kommer att skapa datorprogram som hjälper dem att lära sig att samarbeta med andra, utveckla förmågan att lösa problem och vara uthålliga vid svåra uppgifter. I slutet av kursen skapar eleverna ett eget spel eller en berättelse som de kan dela med andra. Rekommenderas för förskolan-årskurs 1.
+          description_teacher: Börja med Kurs 1 för dem som börjat lära sig läsa. Eleverna kommer att skapa datorprogram som hjälper dem att lära sig att samarbeta med andra, utveckla förmågan att lösa problem och vara uthålliga vid svåra uppgifter. I slutet av kursen skapar eleverna ett eget spel eller en berättelse som de kan dela med andra. Rekommenderas för förskolan-årskurs 1.
+        coursef-2024:
+          version_title: '2024'
+        pre-express-2024:
+          version_title: '2024'
+        20-hour:
+          title: 20 timmars Intro kurs
+          description_short: Denna 20-timmars kurs omfattar ren dator vetenskap och programmeringsbegrepp i kurserna 2-4.
+          description_student: Denna 20-timmars kurs introducerar grundläggande datavetenskap och programmeringsbegrepp. Kursen är utformad för användning i klassrummet från förskoleklass till årskurs 8, men det är roligt att lära sig i alla åldrar.
+          description_teacher: Denna 20-timmars kurs introducerar grundläggande datavetenskap och programmeringsbegrepp. Kursen är utformad för användning i klassrummet från förskoleklass till årskurs 8, men det är roligt att lära sig i alla åldrar.
+        coursee-2024:
+          version_title: '2024'
+        express-2021:
+          version_title: '2021'
+        coursec-2024:
+          version_title: '2024'
+        courseb-2024:
+          version_title: '2024'
+        coursed-2024:
+          version_title: '2024'
+        coursea-2024:
+          version_title: '2024'
+        express-2024:
+          version_title: '2024'
+        hourofcode:
+          title: Klassisk labyrint
+          description_short: Prova grunderna i datavetenskap med många roliga figurer!
+          description_student: Prova grunderna i datavetenskap med figurer från Angry Birds, Plants vs. Zombies och Scrat från Ice Age!
+          description_teacher: Prova grunderna i datavetenskap med figurer från Angry Birds, Plants vs. Zombies och Scrat från Ice Age!
+        coursea-2018:
+          version_title: '2018'
+        coursee-2018:
+          version_title: '2018'
+        coursed-2018:
+          version_title: '2018'
+        coursef-2019:
+          version_title: '2019'
+        courseb-2019:
+          version_title: '2019'
+        coursec-2019:
+          version_title: '2019'
+        coursee-2019:
+          version_title: '2019'
+        coursef-2018:
+          version_title: '2018'
+        coursec-2018:
+          version_title: '2018'
+        coursed-2019:
+          version_title: '2019'
+        coursef-2020:
+          version_title: '2020'
+        courseb-2018:
+          version_title: '2018'
+        coursea-2019:
+          version_title: '2019'
+        coursee-2020:
+          version_title: '2020'
+        coursed-2020:
+          version_title: '2020'
+        coursea-2017:
+          title: Kurs A
+          version_title: '2017'
+        coursee-2017:
+          title: Kurs E
+          version_title: '2017'
+        coursef-2022:
+          version_title: '2022'
+        courseb-2017:
+          title: Kurs B
+          version_title: '2017'
+        coursec-2017:
+          title: Kurs C
+          version_title: '2017'
+        coursed-2017:
+          title: Kurs D
+          version_title: '2017'
+        courseb-2022:
+          version_title: '2022'
+        courseb-2020:
+          version_title: '2020'
+        coursec-2020:
+          version_title: '2020'
+        coursee-2022:
+          version_title: '2022'
+        coursec-2022:
+          version_title: '2022'
+        coursea-2020:
+          version_title: '2020'
+        coursec-maker-2024:
+          version_title: '2024'
+        coursed-maker-2024:
+          version_title: '2024'
+        coursee-maker-2024:
+          version_title: '2024'
+        coursef-maker-2024:
+          version_title: '2024'
+        music-intro-elementary-2024:
+          version_title: '2024'
+        programming-with-music-lab-2024:
+          version_title: '2024'
+        pre-express-2017:
+          version_title: '2017'
+        pre-express-2018:
+          version_title: '2018'
+        pre-express-2020:
+          version_title: '2020'
+        express-2017:
+          version_title: '2017'
+        grade3-maker-2024:
+          version_title: '2024'
+        express-2018:
+          version_title: '2018'
+        grade4-maker-2024:
+          version_title: '2024'
+        grade2-maker-2024:
+          version_title: '2024'
+        pre-express-2022:
+          version_title: '2022'
+        pre-express-2019:
+          version_title: '2019'
+        express-2020:
+          version_title: '2020'
+        introduction-to-programming-in-music-lab-for-elementary:
+          version_title: '2025'
+        self-paced-pl-csd-unit1-2025:
+          version_title: 25-26
+        self-paced-pl-csd-unit3-2025:
+          version_title: 25-26
+        self-paced-pl-csd-unit4-2025:
+          version_title: 25-26
+        coursea-2025:
+          title: Kurs A
+          version_title: '2025'
+        courseb-2025:
+          title: Kurs B
+          version_title: '2025'
+        coursec-2025:
+          title: Kurs C
+          version_title: '2025'
+        coursed-2025:
+          title: Kurs D
+          version_title: '2025'
+        coursee-2025:
+          title: Kurs E
+          version_title: '2025'
+        coursef-2025:
+          title: Kurs F
+          version_title: '2025'
+        express-2025:
+          version_title: '2025'
+        pre-express-2025:
+          version_title: '2025'
+        virtual-pl-csa-summer-2025:
+          version_title: 25-26
+        teaching-csd-microbit-2025:
+          version_title: 25-26
+        ai-and-the-systems-that-power-it-2025:
+          version_title: 25-26
+        coding-with-music-2025:
+          version_title: '2025'
+        career-journeys-for-elementary-2025:
+          version_title: '2025'
+        problem-solving-computing-2025:
+          version_title: '2025'
+        web-development-2025:
+          version_title: '2025'
+        interactive-games-animations-2025:
+          version_title: '2025'
+        data-society-2025:
+          version_title: '2025'
+        allthelessonplans:
+          version_title: '2020'
+        ui-test-versioned-script-2017:
+          version_title: '2017'
+        ui-test-versioned-script-2019:
+          version_title: '2019'
+    resources:
+      curriculum/csd/2017:
+        name: Läroplan
+      curriculum/csd/2018:
+        name: Läroplan
+      curriculum/csd/2019:
+        name: Läroplan
+      curriculum/csd/2020:
+        name: Läroplan
+      all_code/csd/2021:
+        name: All kod
+      all_code_5/csd/2022:
+        name: All kod
+      all_code_2/csd/2023:
+        name: All kod
+      csd_guide_to_assessment/csd/2023:
+        url: https://docs.google.com/document/d/1IO5XgPW_Apil_Uziq5hAMCBgilm8txZ3sp8atxiKiLU/view
+      csd_guide_to_code_org_values_and_philosophy/csd/2023:
+        url: https://docs.google.com/document/d/1Ql3w7D_cWFZVPzRA-2yjuxjCaRP-lneiRGZPpmg81tc/view
+      all_code_6/csd/2024:
+        name: All kod
+      csd_changelog_24-25/csd/2024:
+        url: "https://docs.google.com/document/d/1DN6WF64Jy3cr1hkeDySNAujMhb9yQZlJvt3ls8OCvRw/edit#heading=h.ydx1g8n6vyu8"
+      csd_guide_to_assessment_1/csd/2024:
+        url: https://docs.google.com/document/d/1IO5XgPW_Apil_Uziq5hAMCBgilm8txZ3sp8atxiKiLU/view
+      csd_guide_to_code_org_values_and_philosophy/csd/2024:
+        url: https://docs.google.com/document/d/1Ql3w7D_cWFZVPzRA-2yjuxjCaRP-lneiRGZPpmg81tc/view
+      all_code_6/csd/2025:
+        name: All kod
+      csd_guide_to_assessment_1/csd/2025:
+        url: https://docs.google.com/document/d/1IO5XgPW_Apil_Uziq5hAMCBgilm8txZ3sp8atxiKiLU/view
+      csd_guide_to_code_org_values_and_philosophy/csd/2025:
+        url: https://docs.google.com/document/d/1Ql3w7D_cWFZVPzRA-2yjuxjCaRP-lneiRGZPpmg81tc/view

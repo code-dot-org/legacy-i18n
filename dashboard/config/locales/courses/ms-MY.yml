@@ -1,0 +1,1135 @@
+---
+ms:
+  data:
+    course:
+      name:
+        20-hour:
+          description_student: Kursus 20 jam ini memperkenalkan asas Sains komputer
+            dan konsep programming. Kursus ini direka untuk kegunaan di bilik darjah
+            bagi gred K-8, tetapi ia adalah menyeronokkan untuk belajar di semua peringkat
+            umur.
+          description_teacher: Kursus 20 jam ini memperkenalkan asas Sains komputer
+            dan konsep programming. Kursus ini direka untuk kegunaan di bilik darjah
+            bagi gred K-8, tetapi ia adalah menyeronokkan untuk belajar di semua peringkat
+            umur.
+          title: Pengenalan Dipercepatkan kepada Kursus CS
+        ai-ethics-2021:
+          title: Kod Etika AI kami
+        ai-temp:
+          title: Cara AI Berfungsi
+        aiml-2021:
+          title: Modul Pembelajaran AI dan Mesin
+        aiml-2022:
+          description_short: Ketahui tentang Kepintaran Buatan dan Pembelajaran Mesin
+          title: Modul Pembelajaran AI dan Mesin
+        algebra:
+          title: Sains Komputer dalam Algebra
+        applab-intro:
+          title: Pengenalan kepada Makmal Aplikasi
+        aquatic:
+          description_short: Gunakan kreativiti dan kemahiran menyelesaikan masalah
+            anda untuk meneroka dan membina dunia di bawah permukaan air dengan kod!
+          title: 'Minecraft: Voyage Aquatic'
+        artist:
+          description_short: Lukis gambar and reka bentuk menarik dengan Artis!
+          description_student: Lukis gambar and reka bentuk menarik dengan Artis!
+          description_teacher: Lukis gambar and reka bentuk menarik dengan Artis!
+          title: Artis
+        basketball:
+          description_short: Pilih pasukan anda dan buat permainan bola keranjang
+          description_student: Pilih pasukan anda dan buat permainan bola keranjang
+          description_teacher: Pilih pasukan anda dan buat permainan bola keranjang
+          title: Pilih pasukan anda dan buat permainan bola keranjang
+        contagion-pilot:
+          description_short: Gunakan Makmal Jin untuk memprogramkan simulasi wabak
+            virus.
+          description_student: Gunakan Makmal Jin untuk memprogramkan simulasi wabak
+            virus.
+          description_teacher: Gunakan Makmal Jin untuk memprogramkan simulasi wabak
+            virus.
+        counting-csc-2021:
+          title: Mengira dengan Laurel
+        course1:
+          title: Kursus 1
+        course2:
+          title: Kursus 2
+        course3:
+          title: Kursus 3
+        course4:
+          title: Kursus 4
+        coursea-2017:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca.
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          description_teacher: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Kursus A
+        coursea-2018:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca.
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          description_teacher: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Kursus A (2018)
+        coursea-2019:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca.
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          description_teacher: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Kursus A (2019)
+        coursea-2020:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca.
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          description_teacher: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Kursus A (2020)
+        coursea-2021:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca.
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Kursus A (2021)
+        coursea-2022:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca.
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Kursus A (2021)
+        coursea-2023:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca.
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Kursus A (2021)
+        coursea-2024:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca.
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+        coursea-2025:
+          title: Kursus A
+        coursea-draft:
+          description_short: Pengenalan kepada sains komputer untuk pembaca awal.
+          title: 'Asas CS: Kursus A'
+        courseb-2017:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca. (Serupa
+            dengan Kursus A, tetapi lebih banyak kepelbagaian untuk pelajar yang lebih
+            tua.)
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          description_teacher: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Kursus B
+        courseb-2018:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca. Serupa
+            dengan Kursus A, tetapi dengan kedalaman konsep tambahan.
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          description_teacher: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Kursus B (2018)
+        courseb-2019:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca. Serupa
+            dengan Kursus A, tetapi dengan kedalaman konsep tambahan.
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          description_teacher: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Kursus B (2019)
+        courseb-2020:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca. Serupa
+            dengan Kursus A, tetapi dengan kedalaman konsep tambahan.
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          description_teacher: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Kursus B (2020)
+        courseb-2021:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca. Serupa
+            dengan Kursus A, tetapi dengan kedalaman konsep tambahan.
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Kursus B (2021)
+        courseb-2022:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca. Serupa
+            dengan Kursus A, tetapi dengan kedalaman konsep tambahan.
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Kursus B (2021)
+        courseb-2023:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca. Serupa
+            dengan Kursus A, tetapi dengan kedalaman konsep tambahan.
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Kursus B (2021)
+        courseb-2024:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca. Serupa
+            dengan Kursus A, tetapi dengan kedalaman konsep tambahan.
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+        courseb-2025:
+          title: Kursus B
+        courseb-draft:
+          description_short: Pengenalan kepada sains komputer untuk pembaca awal.
+          title: 'Asas CS: Kursus B'
+        coursec-2017:
+          description_short: Pelajari asas sains komputer dan cipta seni, cerita dan
+            permainan anda sendiri.
+          description_student: Cipta atur cara dengan penjujukan, gelung dan peristiwa.
+            Terjemahkan tanda nama anda kepada binari, selidik teknik penyelesaian
+            masalah yang berbeza dan pelajari cara bertindak balas terhadap buli siber.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan!
+          description_teacher: Cipta atur cara dengan penjujukan, gelung dan peristiwa.
+            Terjemahkan tanda nama anda kepada binari, selidik teknik penyelesaian
+            masalah yang berbeza dan pelajari cara bertindak balas terhadap buli siber.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan!
+          title: Kursus C
+        coursec-2018:
+          description_short: Pelajari asas sains komputer dan cipta seni, cerita dan
+            permainan anda sendiri.
+          description_student: Cipta atur cara dengan penjujukan, gelung dan peristiwa.
+            Terjemahkan tanda nama anda kepada binari, selidik teknik penyelesaian
+            masalah yang berbeza dan pelajari cara bertindak balas terhadap buli siber.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan!
+          description_teacher: Cipta atur cara dengan penjujukan, gelung dan peristiwa.
+            Terjemahkan tanda nama anda kepada binari, selidik teknik penyelesaian
+            masalah yang berbeza dan pelajari cara bertindak balas terhadap buli siber.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan!
+          title: Kursus C (2018)
+        coursec-2019:
+          description_short: Pelajari asas sains komputer dan cipta seni, cerita dan
+            permainan anda sendiri.
+          description_student: Cipta atur cara dengan penjujukan, gelung dan peristiwa.
+            Terjemahkan tanda nama anda kepada binari, selidik teknik penyelesaian
+            masalah yang berbeza dan pelajari cara bertindak balas terhadap buli siber.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan!
+          description_teacher: Cipta atur cara dengan penjujukan, gelung dan peristiwa.
+            Terjemahkan tanda nama anda kepada binari, selidik teknik penyelesaian
+            masalah yang berbeza dan pelajari cara bertindak balas terhadap buli siber.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan!
+          title: Kursus C (2019)
+        coursec-2020:
+          description_short: Pelajari asas sains komputer dan cipta seni, cerita dan
+            permainan anda sendiri.
+          description_student: Cipta atur cara dengan penjujukan, gelung dan peristiwa.
+            Terjemahkan tanda nama anda kepada binari, selidik teknik penyelesaian
+            masalah yang berbeza dan pelajari cara bertindak balas terhadap buli siber.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan!
+          description_teacher: Cipta atur cara dengan penjujukan, gelung dan peristiwa.
+            Terjemahkan tanda nama anda kepada binari, selidik teknik penyelesaian
+            masalah yang berbeza dan pelajari cara bertindak balas terhadap buli siber.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan!
+          title: Kursus C (2020)
+        coursec-2021:
+          description_short: Pelajari asas sains komputer dan cipta seni, cerita dan
+            permainan anda sendiri.
+          description_student: Cipta atur cara dengan penjujukan, gelung dan peristiwa.
+            Terjemahkan tanda nama anda kepada binari, selidik teknik penyelesaian
+            masalah yang berbeza dan pelajari cara bertindak balas terhadap buli siber.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan!
+          title: Kursus C (2021)
+        coursec-2022:
+          description_short: Pelajari asas sains komputer dan cipta seni, cerita dan
+            permainan anda sendiri.
+          description_student: Cipta atur cara dengan penjujukan, gelung dan peristiwa.
+            Terjemahkan tanda nama anda kepada binari, selidik teknik penyelesaian
+            masalah yang berbeza dan pelajari cara bertindak balas terhadap buli siber.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan!
+          title: Kursus C (2021)
+        coursec-2023:
+          description_short: Pelajari asas sains komputer dan cipta seni, cerita dan
+            permainan anda sendiri.
+          description_student: Cipta atur cara dengan penjujukan, gelung dan peristiwa.
+            Terjemahkan tanda nama anda kepada binari, selidik teknik penyelesaian
+            masalah yang berbeza dan pelajari cara bertindak balas terhadap buli siber.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan!
+          title: Kursus C (2021)
+        coursec-2024:
+          description_short: Pelajari asas sains komputer dan cipta seni, cerita dan
+            permainan anda sendiri.
+          description_student: Cipta atur cara dengan penjujukan, gelung dan peristiwa.
+            Terjemahkan tanda nama anda kepada binari, selidik teknik penyelesaian
+            masalah yang berbeza dan pelajari cara bertindak balas terhadap buli siber.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan!
+        coursec-2025:
+          title: Kursus C
+        coursec-draft:
+          description_short: Pelajari asas sains komputer dan cipta seni, cerita dan
+            permainan anda sendiri.
+          title: 'Asas CS: Kursus C'
+        coursed-2017:
+          description_short: Meliputi konsep daripada Kursus C dengan pantas, kemudian
+            pergi lebih jauh dengan algoritma, gelung bersarang, bersyarat dan banyak
+            lagi.
+          description_student: Pelajari konsep pengekodan baharu termasuk algoritma,
+            gelung bersarang, gelung semasa, bersyarat dan peristiwa. Dapatkan pengenalan
+            kepada kewarganegaraan digital sebelum mencipta permainan atau cerita
+            anda sendiri yang boleh anda kongsikan.
+          description_teacher: Pelajari konsep pengekodan baharu termasuk algoritma,
+            gelung bersarang, gelung semasa, bersyarat dan peristiwa. Dapatkan pengenalan
+            kepada kewarganegaraan digital sebelum mencipta permainan atau cerita
+            anda sendiri yang boleh anda kongsikan.
+          title: Kursus D
+        coursed-2018:
+          description_short: Pelajari tentang pernyataan bersyarat dan cipta seni,
+            cerita atau permainan anda sendiri.
+          description_student: Pelajar membangunkan pemahaman mereka mengenai gelung
+            bersarang, gelung semasa, bersyarat dan peristiwa. Di luar pengekodan,
+            pelajar mempelajari tentang kewarganegaraan digital.
+          description_teacher: Pelajar membangunkan pemahaman mereka mengenai gelung
+            bersarang, gelung semasa, bersyarat dan peristiwa. Di luar pengekodan,
+            pelajar mempelajari tentang kewarganegaraan digital.
+          title: Kursus D (2018)
+        coursed-2019:
+          description_short: Pelajari tentang pernyataan bersyarat. Cipta seni, permainan
+            dan malah majlis tari-menari anda sendiri.
+          description_student: Pelajar membangunkan pemahaman mereka mengenai gelung,
+            bersyarat dan peristiwa. Di luar pengekodan, pelajar mempelajari tentang
+            kewarganegaraan digital.
+          description_teacher: Pelajar membangunkan pemahaman mereka mengenai gelung,
+            bersyarat dan peristiwa. Di luar pengekodan, pelajar mempelajari tentang
+            kewarganegaraan digital.
+          title: Kursus D (2019)
+        coursed-2020:
+          description_short: Pelajari tentang pernyataan bersyarat. Cipta seni, permainan
+            dan malah majlis tari-menari anda sendiri.
+          description_student: Pelajar membangunkan pemahaman mereka mengenai gelung,
+            bersyarat dan peristiwa. Di luar pengekodan, pelajar mempelajari tentang
+            kewarganegaraan digital.
+          description_teacher: Pelajar membangunkan pemahaman mereka mengenai gelung,
+            bersyarat dan peristiwa. Di luar pengekodan, pelajar mempelajari tentang
+            kewarganegaraan digital.
+          title: Kursus D (2020)
+        coursed-2021:
+          description_short: Pelajari tentang pernyataan bersyarat. Cipta seni, permainan
+            dan malah majlis tari-menari anda sendiri.
+          title: Kursus D (2021)
+        coursed-2022:
+          description_short: Pelajari tentang pernyataan bersyarat. Cipta seni, permainan
+            dan malah majlis tari-menari anda sendiri.
+          title: Kursus D (2021)
+        coursed-2023:
+          description_short: Pelajari tentang pernyataan bersyarat. Cipta seni, permainan
+            dan malah majlis tari-menari anda sendiri.
+          title: Kursus D (2021)
+        coursed-2024:
+          description_short: Pelajari tentang pernyataan bersyarat. Cipta seni, permainan
+            dan malah majlis tari-menari anda sendiri.
+        coursed-2025:
+          title: Kursus D
+        coursed-draft:
+          description_short: Pelajari asas sains komputer dan cipta seni, cerita dan
+            permainan anda sendiri.
+          title: 'Asas CS: Kursus D'
+        coursed-ramp:
+          title: 'Asas CS: Kursus D'
+        coursee-2017:
+          description_short: Meliputi konsep dalam Kursus C & D dengan pantas dan
+            kemudian pergi lebih jauh dengan fungsi.
+          description_student: Mulakan pengekodan dengan algoritma, gelung, bersyarat
+            dan peristiwa dan kemudian anda akan bergerak kepada fungsi. Dalam bahagian
+            kedua kursus ini, sila reka bentuk dan cipta projek kemuncak yang boleh
+            anda kongsikan dengan rakan dan keluarga anda.
+          description_teacher: Mulakan pengekodan dengan algoritma, gelung, bersyarat
+            dan peristiwa dan kemudian anda akan bergerak kepada fungsi. Dalam bahagian
+            kedua kursus ini, sila reka bentuk dan cipta projek kemuncak yang boleh
+            anda kongsikan dengan rakan dan keluarga anda.
+          title: Kursus E
+        coursee-2018:
+          description_short: Semak semula konsep dalam Kursus C & D, kemudian pergi
+            lebih jauh dengan fungsi pembelajaran.
+          description_student: Mulakan pengekodan dengan algoritma, gelung, bersyarat
+            dan peristiwa dan kemudian anda akan bergerak kepada fungsi. Dalam bahagian
+            kedua kursus ini, sila reka bentuk dan cipta projek kemuncak yang boleh
+            anda kongsikan dengan rakan dan keluarga anda.
+          description_teacher: Mulakan pengekodan dengan algoritma, gelung, bersyarat
+            dan peristiwa dan kemudian anda akan bergerak kepada fungsi. Dalam bahagian
+            kedua kursus ini, sila reka bentuk dan cipta projek kemuncak yang boleh
+            anda kongsikan dengan rakan dan keluarga anda.
+          title: Kursus E (2018)
+        coursee-2019:
+          description_short: Semak semula konsep dalam Kursus C & D, kemudian pergi
+            lebih jauh dengan fungsi pembelajaran.
+          description_student: Mulakan pengekodan dengan algoritma, gelung, bersyarat
+            dan peristiwa dan kemudian anda akan bergerak kepada fungsi. Dalam bahagian
+            kedua kursus ini, sila reka bentuk dan cipta projek kemuncak yang boleh
+            anda kongsikan dengan rakan dan keluarga anda.
+          description_teacher: Mulakan pengekodan dengan algoritma, gelung, bersyarat
+            dan peristiwa dan kemudian anda akan bergerak kepada fungsi. Dalam bahagian
+            kedua kursus ini, sila reka bentuk dan cipta projek kemuncak yang boleh
+            anda kongsikan dengan rakan dan keluarga anda.
+          title: Kursus E (2019)
+        coursee-2020:
+          description_short: Semak semula konsep dalam Kursus C & D, kemudian pergi
+            lebih jauh dengan fungsi pembelajaran.
+          description_student: Mulakan pengekodan dengan algoritma, gelung, bersyarat
+            dan peristiwa dan kemudian anda akan bergerak kepada fungsi. Dalam bahagian
+            kedua kursus ini, sila reka bentuk dan cipta projek kemuncak yang boleh
+            anda kongsikan dengan rakan dan keluarga anda.
+          description_teacher: Mulakan pengekodan dengan algoritma, gelung, bersyarat
+            dan peristiwa dan kemudian anda akan bergerak kepada fungsi. Dalam bahagian
+            kedua kursus ini, sila reka bentuk dan cipta projek kemuncak yang boleh
+            anda kongsikan dengan rakan dan keluarga anda.
+          title: Kursus E (2020)
+        coursee-2021:
+          title: Kursus E (2021)
+        coursee-2025:
+          title: Kursus E
+        coursee-draft:
+          description_short: Pelajari asas sains komputer dan cipta seni, cerita dan
+            permainan anda sendiri.
+          title: 'Asas CS: Kursus E'
+        coursee-ramp:
+          title: kursuse-tanjakan
+        coursef-2017:
+          description_short: Pelajari semua konsep dalam Asas Sains Komputer dan cipta
+            seni, cerita atau permainan anda sendiri.
+          description_student: Pelajari menggunakan pelbagai jenis gelung, peristiwa,
+            fungsi dan bersyarat. Selidik teknik penyelesaian masalah yang berbeza
+            dan bincangkan kesan pengkomputeran dan internet terhadap kemasyarakatan.
+            Dalam bahagian kedua kursus ini, sila reka bentuk dan cipta projek kemuncak
+            yang boleh anda kongsikan dengan rakan dan keluarga.
+          description_teacher: Pelajari menggunakan pelbagai jenis gelung, peristiwa,
+            fungsi dan bersyarat. Selidik teknik penyelesaian masalah yang berbeza
+            dan bincangkan kesan pengkomputeran dan internet terhadap kemasyarakatan.
+            Dalam bahagian kedua kursus ini, sila reka bentuk dan cipta projek kemuncak
+            yang boleh anda kongsikan dengan rakan dan keluarga.
+          title: Kursus F
+        coursef-2018:
+          description_short: Pelajari semua konsep dalam Asas Sains Komputer dan cipta
+            seni, cerita atau permainan anda sendiri.
+          description_student: Pelajari menggunakan pelbagai jenis gelung, peristiwa,
+            fungsi dan bersyarat. Selidik teknik penyelesaian masalah yang berbeza
+            dan bincangkan kesan pengkomputeran dan internet terhadap kemasyarakatan.
+            Dalam bahagian kedua kursus ini, sila reka bentuk dan cipta projek kemuncak
+            yang boleh anda kongsikan dengan rakan dan keluarga.
+          description_teacher: Pelajari menggunakan pelbagai jenis gelung, peristiwa,
+            fungsi dan bersyarat. Selidik teknik penyelesaian masalah yang berbeza
+            dan bincangkan kesan pengkomputeran dan internet terhadap kemasyarakatan.
+            Dalam bahagian kedua kursus ini, sila reka bentuk dan cipta projek kemuncak
+            yang boleh anda kongsikan dengan rakan dan keluarga.
+          title: Kursus F (2018)
+        coursef-2019:
+          description_short: Pelajari semua konsep dalam Asas Sains Komputer dan cipta
+            seni, cerita atau permainan anda sendiri.
+          description_student: Pelajari menggunakan pelbagai jenis gelung, peristiwa,
+            fungsi dan bersyarat. Selidik teknik penyelesaian masalah yang berbeza
+            dan bincangkan kesan pengkomputeran dan internet terhadap kemasyarakatan.
+            Dalam bahagian kedua kursus ini, sila reka bentuk dan cipta projek kemuncak
+            yang boleh anda kongsikan dengan rakan dan keluarga.
+          description_teacher: Pelajari menggunakan pelbagai jenis gelung, peristiwa,
+            fungsi dan bersyarat. Selidik teknik penyelesaian masalah yang berbeza
+            dan bincangkan kesan pengkomputeran dan internet terhadap kemasyarakatan.
+            Dalam bahagian kedua kursus ini, sila reka bentuk dan cipta projek kemuncak
+            yang boleh anda kongsikan dengan rakan dan keluarga.
+          title: Kursus F (2019)
+        coursef-2020:
+          description_short: Pelajari semua konsep dalam Asas Sains Komputer dan cipta
+            seni, cerita atau permainan anda sendiri.
+          description_student: Pelajari menggunakan pelbagai jenis gelung, peristiwa,
+            fungsi dan bersyarat. Selidik teknik penyelesaian masalah yang berbeza
+            dan bincangkan kesan pengkomputeran dan internet terhadap kemasyarakatan.
+            Dalam bahagian kedua kursus ini, sila reka bentuk dan cipta projek kemuncak
+            yang boleh anda kongsikan dengan rakan dan keluarga.
+          description_teacher: Pelajari menggunakan pelbagai jenis gelung, peristiwa,
+            fungsi dan bersyarat. Selidik teknik penyelesaian masalah yang berbeza
+            dan bincangkan kesan pengkomputeran dan internet terhadap kemasyarakatan.
+            Dalam bahagian kedua kursus ini, sila reka bentuk dan cipta projek kemuncak
+            yang boleh anda kongsikan dengan rakan dan keluarga.
+          title: Kursus F (2020)
+        coursef-2021:
+          description_short: Pelajari semua konsep dalam Asas Sains Komputer dan cipta
+            seni, cerita atau permainan anda sendiri.
+          title: Kursus F (2021)
+        coursef-2022:
+          description_short: Pelajari semua konsep dalam Asas Sains Komputer dan cipta
+            seni, cerita atau permainan anda sendiri.
+        coursef-2022-pilot:
+          description_short: Pelajari semua konsep dalam Asas Sains Komputer dan cipta
+            seni, cerita atau permainan anda sendiri.
+        coursef-2023:
+          description_short: Pelajari semua konsep dalam Asas Sains Komputer dan cipta
+            seni, cerita atau permainan anda sendiri.
+        coursef-2024:
+          description_short: Pelajari semua konsep dalam Asas Sains Komputer dan cipta
+            seni, cerita atau permainan anda sendiri.
+        coursef-2025:
+          title: Kursus F
+        coursef-draft:
+          description_short: Pelajari asas sains komputer dan cipta seni, cerita dan
+            permainan anda sendiri.
+          title: 'Asas CS: Kursus F'
+        csa-self-paced-pl:
+          description_teacher: "Modul ini direka untuk mengarahkan anda ke alat yang
+            akan anda gunakan untuk menyokong pembelajaran pelajar semasa mengajar
+            CSA. \n\n**Anda akan belajar cara untuk:**\n\n-   Navigasi laman web Code.org
+            dan alat guru.\n-   Cari dan gunakan rancangan pelajaran kursus dan sumber
+            guru. \n\n**Masa yang dicadangkan:** 1 jam"
+          title: Menavigasi Code.org untuk Guru Perintis CSA
+        csa-u8-dev:
+          title: Pembangunan Unit 8 CSA
+        csa5-exemplars:
+          title: Unit 5 - Organisasi Objek Pemberian [Exemplars]
+        csd-2017:
+          assignment_family_title: Penemuan Sains Komputer
+        csd-2018:
+          assignment_family_title: Penemuan Sains Komputer
+        csd-2023:
+          title: Penemuan Sains Komputer
+        csd-playground:
+          description_short: Untuk mengemas kini pelajaran atau peringkat antara versi
+            kurikulum
+          description_teacher: Untuk mengemas kini pelajaran atau peringkat antara
+            versi kurikulum
+          title: Taman Permainan CSD
+        csd2-old:
+          description_short: Pembangunan Web
+        csd3-virtual:
+          title: Pengenalan Diri kepada Makmal Permainan
+        csdu6-playground:
+          description_short: Taman permainan CSD U6. Lihat Dan Schneider untuk soalan
+          description_student: Taman permainan CSD U6. Lihat Dan Schneider untuk soalan
+          title: csdu6-taman permainan kanak-kanak
+        csp-2017:
+          assignment_family_title: Prinsip Sains Komputer
+        csp-2018:
+          assignment_family_title: Prinsip Sains Komputer
+        csp-2025:
+          title: Prinsip Sains Komputer
+        csp-playground:
+          description_short: Untuk mengemas kini pelajaran atau peringkat antara versi
+            kurikulum
+        csp3-research-mxghyt:
+          description_student: Unit ini memperkenalkan konsep asas pengaturcaraan
+            komputer, yang membuka keupayaan untuk membuat aplikasi yang kaya dan
+            interaktif. Kursus ini menggunakan JavaScript sebagai bahasa pengaturcaraan,
+            dan App Lab sebagai persekitaran pengaturcaraan untuk membina aplikasi,
+            tetapi konsep yang dipelajari dalam pelajaran ini merangkumi semua bahasa
+            dan alat pengaturcaraan.
+          description_teacher: Unit ini memperkenalkan konsep asas pengaturcaraan
+            komputer, yang membuka keupayaan untuk membuat aplikasi yang kaya dan
+            interaktif. Kursus ini menggunakan JavaScript sebagai bahasa pengaturcaraan,
+            dan App Lab sebagai persekitaran pengaturcaraan untuk membina aplikasi,
+            tetapi konsep yang dipelajari dalam pelajaran ini merangkumi semua bahasa
+            dan alat pengaturcaraan.
+        csp3-virtual:
+          description_student: Unit ini memperkenalkan konsep asas pengaturcaraan
+            komputer, yang membuka keupayaan untuk membuat aplikasi yang kaya dan
+            interaktif. Kursus ini menggunakan JavaScript sebagai bahasa pengaturcaraan,
+            dan App Lab sebagai persekitaran pengaturcaraan untuk membina aplikasi,
+            tetapi konsep yang dipelajari dalam pelajaran ini merangkumi semua bahasa
+            dan alat pengaturcaraan.
+          description_teacher: Unit ini memperkenalkan konsep asas pengaturcaraan
+            komputer, yang membuka keupayaan untuk membuat aplikasi yang kaya dan
+            interaktif. Kursus ini menggunakan JavaScript sebagai bahasa pengaturcaraan,
+            dan App Lab sebagai persekitaran pengaturcaraan untuk membina aplikasi,
+            tetapi konsep yang dipelajari dalam pelajaran ini merangkumi semua bahasa
+            dan alat pengaturcaraan.
+        csp5-virtual:
+          title: Pengaturcaraan Pacuan Peristiwa di dalam Makmal Aplikasi
+        cspunit3:
+          description_student: Unit ini memperkenalkan konsep asas pengaturcaraan
+            komputer, yang membuka keupayaan untuk membuat aplikasi yang kaya dan
+            interaktif. Kursus ini menggunakan JavaScript sebagai bahasa pengaturcaraan,
+            dan App Lab sebagai persekitaran pengaturcaraan untuk membina aplikasi,
+            tetapi konsep yang dipelajari dalam pelajaran ini merangkumi semua bahasa
+            dan alat pengaturcaraan.
+          description_teacher: Unit ini memperkenalkan konsep asas pengaturcaraan
+            komputer, yang membuka keupayaan untuk membuat aplikasi yang kaya dan
+            interaktif. Kursus ini menggunakan JavaScript sebagai bahasa pengaturcaraan,
+            dan App Lab sebagai persekitaran pengaturcaraan untuk membina aplikasi,
+            tetapi konsep yang dipelajari dalam pelajaran ini merangkumi semua bahasa
+            dan alat pengaturcaraan.
+          title: "(lama) Prinsip CS Unit 3 - Pengaturcaraan"
+        cspunit3temp:
+          description_student: Unit ini memperkenalkan konsep asas pengaturcaraan
+            komputer, yang membuka keupayaan untuk membuat aplikasi yang kaya dan
+            interaktif. Kursus ini menggunakan JavaScript sebagai bahasa pengaturcaraan,
+            dan App Lab sebagai persekitaran pengaturcaraan untuk membina aplikasi,
+            tetapi konsep yang dipelajari dalam pelajaran ini merangkumi semua bahasa
+            dan alat pengaturcaraan.
+          description_teacher: Unit ini memperkenalkan konsep asas pengaturcaraan
+            komputer, yang membuka keupayaan untuk membuat aplikasi yang kaya dan
+            interaktif. Kursus ini menggunakan JavaScript sebagai bahasa pengaturcaraan,
+            dan App Lab sebagai persekitaran pengaturcaraan untuk membina aplikasi,
+            tetapi konsep yang dipelajari dalam pelajaran ini merangkumi semua bahasa
+            dan alat pengaturcaraan.
+          title: "(lama) Prinsip CS Unit 3 - Pengaturcaraan"
+        cspunit4draft:
+          description_short: Data
+        dance:
+          description_short: Menampilkan Katy Perry, Madonna, J. Balvin, Sia, Keith
+            Urban, Ciara, dan 25 lagi!
+          description_student: Kod majlis tari-menari anda sendiri untuk berkongsi
+            dengan rakan anda!
+          description_teacher: Kod majlis tari-menari anda sendiri untuk berkongsi
+            dengan rakan anda!
+          title: Majlis Tari-Menari (2018)
+        dance-2019:
+          description_short: Kod Majlis Tari-Menari untuk berkongsi dengan rakan anda.
+            Menampilkan Beyoncé, Harry Styles, Lizzo, Lil Nas X, Selena Gomez, muzik
+            dari “Encanto,” dan banyak lagi!
+          description_student: Kod majlis tari-menari anda sendiri untuk berkongsi
+            dengan rakan anda!
+          description_teacher: Kod majlis tari-menari anda sendiri untuk berkongsi
+            dengan rakan anda!
+          title: Majlis Tari-Menari
+        dance-extras:
+          description_student: Melampaui jam pertama dengan idea projek lanjutan.
+          description_teacher: Melampaui jam pertama dengan idea projek lanjutan.
+          title: Teruskan Menari (2018)
+        dance-extras-2019:
+          description_student: Melampaui jam pertama dengan idea projek lanjutan.
+          description_teacher: Melampaui jam pertama dengan idea projek lanjutan.
+          title: Teruskan Menari
+        dance-extras-gallery:
+          description_student: Melampaui jam pertama dengan idea projek lanjutan.
+          description_teacher: Melampaui jam pertama dengan idea projek lanjutan.
+          title: Teruskan Menari
+        dance-low:
+          description_short: Kod majlis tari-menari anda sendiri untuk berkongsi dengan
+            rakan anda! (Versi ini untuk penyambungan yang perlahan)
+        dance-unplugged:
+          title: Nirplag Majlis Tari-Menari
+        devices-2022:
+          title: Mewujudkan Apl dengan Peranti (Circuit Playground)
+        edit-code:
+          description_short: Mengedit kod
+          description_student: Mengedit kod
+          description_teacher: Mengedit kod
+          title: Mengedit kod
+        events:
+          description_short: Acara-acara
+          description_student: Acara-acara
+          description_teacher: Acara-acara
+          title: Acara-acara
+        explore-data-1-2021:
+          title: Visualisasi Data
+        express-2017:
+          description_short: 'Pengenalan kepada sains komputer: menggabungkan kurikulum
+            sekolah rendah yang terbaik untuk pelajar yang lebih tua.'
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          description_teacher: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Kursus Ekspres
+        express-2018:
+          description_short: 'Pengenalan kepada sains komputer: menggabungkan kurikulum
+            sekolah rendah yang terbaik untuk pelajar yang lebih tua.'
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          description_teacher: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Kursus Ekspres
+        express-2019:
+          description_short: 'Pengenalan kepada sains komputer: menggabungkan kurikulum
+            sekolah rendah yang terbaik untuk pelajar yang lebih tua.'
+          description_student: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+          description_teacher: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+          title: Kursus Dipercepatkan (2019)
+        express-2020:
+          description_short: 'Pengenalan kepada sains komputer: menggabungkan kurikulum
+            sekolah rendah yang terbaik untuk pelajar yang lebih tua.'
+          description_student: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+          description_teacher: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+          title: Kursus Dipercepatkan (2020)
+        express-2021:
+          description_short: 'Pengenalan kepada sains komputer: menggabungkan kurikulum
+            sekolah rendah yang terbaik untuk pelajar yang lebih tua.'
+          description_student: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+          description_teacher: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+        express-2022:
+          description_short: 'Pengenalan kepada sains komputer: menggabungkan kurikulum
+            sekolah rendah yang terbaik untuk pelajar yang lebih tua.'
+          description_student: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+          description_teacher: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+        express-2023:
+          description_short: 'Pengenalan kepada sains komputer: menggabungkan kurikulum
+            sekolah rendah yang terbaik untuk pelajar yang lebih tua.'
+          description_student: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+          description_teacher: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+        express-2024:
+          description_short: 'Pengenalan kepada sains komputer: menggabungkan kurikulum
+            sekolah rendah yang terbaik untuk pelajar yang lebih tua.'
+          description_student: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+          description_teacher: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+        express-2025:
+          title: Ekspres
+        flappy:
+          description_student: Anda mahu menulis permainan anda sendiri dalam masa
+            kurang daripada 10 minit? Cuba tutorial Kod Flappy kami!
+          description_teacher: Anda mahu menulis permainan anda sendiri dalam masa
+            kurang daripada 10 minit? Cuba tutorial Kod Flappy kami!
+          title: Kod Flappy
+        flappy-impact-study:
+          title: Flappy Code with Survey
+        frozen:
+          description_short: Mari kita gunakan kod untuk menyertai Anna dan Elsa semasa
+            mereka meneroka keajaiban dan kecantikan ais.
+          description_student: Mari kita gunakan kod untuk menyertai Anna dan Elsa
+            semasa mereka meneroka keajaiban dan kecantikan ais. Anda akan mencipta
+            emping salji dan corak apabila anda meluncur ais dan membuat alam ajaib
+            musim sejuk yang anda boleh kongsikan dengan rakan anda nanti!
+          description_teacher: Mari kita gunakan kod untuk menyertai Anna dan Elsa
+            semasa mereka meneroka keajaiban dan kecantikan ais. Anda akan mencipta
+            emping salji dan corak apabila anda meluncur ais dan membuat alam ajaib
+            musim sejuk yang anda boleh kongsikan dengan rakan anda nanti!
+          title: Kod dengan Anna dan Elsa
+        frozen-2018:
+          title: Skrip Frozen Baharu
+        frozen-2018-test:
+          title: Skrip Frozen Baharu
+        frozen-2018-test-b:
+          title: Skrip Frozen Baharu
+        gamelab:
+          title: Makmal Permainan
+        gumball:
+          title: Makmal Permainan Gumball
+        hello-world-animals-2021:
+          title: 'Hello World: Haiwan'
+        hello-world-batman:
+          title: Helo Dunia
+        hello-world-csc:
+          title: Helo Dunia
+        hello-world-retro-2021:
+          title: 'Hello World: Retro'
+        hello-world-soccer-2022:
+          title: 'Helo Dunia: Bola Sepak'
+        hello-world-space-2022:
+          title: 'Helo Dunia: Ruang'
+        hero:
+          description_short: Minecraft kembali dengan aktiviti baharu untuk Hour of
+            Code!
+          description_student: Minecraft kembali untuk Jam Kod dengan aktiviti baharu!
+            Perjalanan merentasi Minecraft dengan kod.
+          description_teacher: Minecraft kembali untuk Jam Kod dengan aktiviti baharu!
+            Perjalanan merentasi Minecraft dengan kod.
+          title: 'Minecraft: Hero''s Journey'
+        hoc-impact-study:
+          description_short: Cuba asas sains komputer dengan banyak watak yang menyeronokkan!
+          title: Classic Maze with Survey
+        hour-of-code:
+          description_short: Cuba asas sains komputer dengan banyak watak yang menyeronokkan!
+          description_student: Cuba asas sains komputer dengan watak daripada Angry
+            Birds dan Tumbuhan lwn. Zombi!
+          description_teacher: Cuba asas sains komputer dengan watak daripada Angry
+            Birds dan Tumbuhan lwn. Zombi!
+        hourofcode:
+          description_short: Cuba asas sains komputer dengan banyak watak yang menyeronokkan!
+          description_student: Cuba asas sains komputer dengan watak daripada Angry
+            Birds, Tumbuhan lwn. Zombi dan Scrat daripada Ice Age!
+          description_teacher: Cuba asas sains komputer dengan watak daripada Angry
+            Birds, Tumbuhan lwn. Zombi dan Scrat daripada Ice Age!
+          title: Pagar Sesat Klasik
+        how-ai-works-2023:
+          title: Cara AI Berfungsi
+        infinity:
+          description_short: Gunakan Makmal Mainan untuk mencipta cerita atau permainan
+            yang dibintangi oleh watak Disney Infinity.
+          description_student: Gunakan Makmal Mainan untuk mencipta cerita atau permainan
+            yang dibintangi oleh watak Disney Infinity.
+          description_teacher: Gunakan Makmal Mainan untuk mencipta cerita atau permainan
+            yang dibintangi oleh watak Disney Infinity.
+          title: Makmal Permainan Disney Infinity
+        jigsaw:
+          title: Gergaji jig
+        mc:
+          description_short: Terokai dunia Minecraft melalui pengekodan.
+          description_student: Gunakan blok kod untuk membawa Steve atau Alex mengembara
+            melalui dunia Minecraft ini.
+          description_teacher: Gunakan blok kod untuk membawa Steve atau Alex mengembara
+            melalui dunia Minecraft ini.
+          title: Pengembara Minecraft
+        mike-test:
+          title: Asas Sains Komputer
+        minecraft:
+          description_short: Program haiwan dan makhluk Minecraft lain dalam versi
+            Minecraft anda sendiri.
+          description_student: Program haiwan dan makhluk Minecraft lain dalam versi
+            Minecraft anda sendiri.
+          description_teacher: Program haiwan dan makhluk Minecraft lain dalam versi
+            Minecraft anda sendiri.
+          title: Pereka Minecraft
+        netsim:
+          title: Simulator Internet
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: Pelajari semua konsep dalam Asas Sains Komputer dan cipta
+            seni, cerita atau permainan anda sendiri.
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: Pelajari semua konsep dalam Asas Sains Komputer dan cipta
+            seni, cerita atau permainan anda sendiri.
+        nevada-standards-aligned-first-grade-2023:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca. Serupa
+            dengan Kursus A, tetapi dengan kedalaman konsep tambahan.
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: Pengenalan kepada sains komputer untuk prapembaca.
+        nevada-standards-aligned-third-grade-2023:
+          description_short: Pelajari tentang pernyataan bersyarat. Cipta seni, permainan
+            dan malah majlis tari-menari anda sendiri.
+        oceans:
+          title: Kecerdasan Buatan (AI) untuk Lautan
+        outbreak:
+          description_short: Gunakan Makmal Jin untuk memprogramkan simulasi wabak
+            virus.
+          description_student: Gunakan Makmal Jin untuk memprogramkan simulasi wabak
+            virus.
+          description_teacher: Gunakan Makmal Jin untuk memprogramkan simulasi wabak
+            virus.
+          title: Simulator Wabak
+        outbreak-csc:
+          title: Wabak
+        outbreak-module:
+          title: Wabak
+        pixelation:
+          title: Pixelation
+        playlab:
+          description_short: Cipta cerita atau buat permainan dengan Makmal Mainan!
+          description_student: Cipta cerita atau buat permainan dengan Makmal Mainan!
+          description_teacher: Cipta cerita atau buat permainan dengan Makmal Mainan!
+          title: Main Makmal
+        poem-art-2021:
+          title: Seni Puisi
+        poetry-2021:
+          title: Pengekodan dengan Puisi
+        poetry-2023:
+          title: Pengekodan dengan Puisi
+        poetry-hoc:
+          description_short: Waktu Aktiviti Kod - V2
+          title: Puisi HoC
+        poetry-hoc3:
+          title: Puisi HoC v3
+        pre-express-2017:
+          description_short: 'Pengenalan kepada sains komputer untuk prapembaca: menggabungkan
+            kursus tadika dan gred satu yang terbaik.'
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          description_teacher: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Ekspres Prapembaca
+        pre-express-2018:
+          description_short: 'Pengenalan kepada sains komputer untuk prapembaca: menggabungkan
+            kursus tadika dan gred satu yang terbaik.'
+          description_student: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          description_teacher: Pelajari asas sains komputer dan keselamatan internet.
+            Pada akhir kursus, cipta permainan atau cerita anda sendiri yang boleh
+            anda kongsikan.
+          title: Ekspres Prapembaca (2018)
+        pre-express-2019:
+          description_short: 'Pengenalan kepada sains komputer untuk prapembaca: menggabungkan
+            kursus tadika dan gred satu yang terbaik.'
+          description_student: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+          description_teacher: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+          title: Ekspres Prapembaca (2019)
+        pre-express-2020:
+          description_short: 'Pengenalan kepada sains komputer untuk prapembaca: menggabungkan
+            kursus tadika dan gred satu yang terbaik.'
+          description_student: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+          description_teacher: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+          title: Ekspres Prapembaca (2020)
+        pre-express-2021:
+          description_short: 'Pengenalan kepada sains komputer untuk prapembaca: menggabungkan
+            kursus tadika dan gred satu yang terbaik.'
+          description_student: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+          description_teacher: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+        pre-express-2022:
+          description_short: 'Pengenalan kepada sains komputer untuk prapembaca: menggabungkan
+            kursus tadika dan gred satu yang terbaik.'
+          description_student: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+          description_teacher: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+        pre-express-2023:
+          description_short: 'Pengenalan kepada sains komputer untuk prapembaca: menggabungkan
+            kursus tadika dan gred satu yang terbaik.'
+          description_student: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+          description_teacher: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+        pre-express-2024:
+          description_short: 'Pengenalan kepada sains komputer untuk prapembaca: menggabungkan
+            kursus tadika dan gred satu yang terbaik.'
+          description_student: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+          description_teacher: Pelajari sains komputer dengan mencuba pelajaran di
+            bawah mengikut tahap kelajuan anda sendiri! Pelajari mencipta atur cara
+            komputer, membangunkan kemahiran penyelesaian masalah dan berusaha mengharungi
+            cabaran yang menyeronokkan! Buat permainan dan projek kreatif untuk dikongsikan
+            dengan rakan, keluarga dan guru.
+        self-paced-pl-csd-unit2-2023:
+          title: Pengajaran Pembangunan Web
+        self-paced-pl-csd-unit2-2024:
+          title: Pengajaran Pembangunan Web
+        self-paced-pl-csd-unit2-2025:
+          title: Pengajaran Pembangunan Web
+        self-paced-pl-csd5-2021:
+          description_student: |-
+            Modul pembelajaran profesional ini direka bentuk untuk membantu anda bersedia untuk mengajar unit AI dan Pembelajaran Mesin Code.org.
+
+            **Dalam modul pembelajaran profesional ini, anda akan:**
+
+            -   Dapatkan pengenalan kepada kecerdasan buatan dan pembelajaran mesin.
+            -   Latih model pembelajaran mesin menggunakan AI Lab.
+            -   Terlibat dengan aplikasi pembelajaran mesin.
+            -   Pertimbangkan implikasi dunia sebenar AI dan pembelajaran mesin.
+            -   Terokai projek akhir bab.
+
+            **Masa Dicadangkan:** 120 minit
+          description_teacher: |-
+            Modul pembelajaran profesional ini direka bentuk untuk membantu anda bersedia untuk mengajar unit AI dan Pembelajaran Mesin Code.org.
+
+            **Dalam modul pembelajaran profesional ini, anda akan:**
+
+            -   Dapatkan pengenalan kepada kecerdasan buatan dan pembelajaran mesin.
+            -   Mengamalkan konsep utama yang disertakan dalam unit.
+            -   Terlibat dengan AI Lab dan App Lab.
+            -   Terokai projek akhir bab.
+            -   Buat rancangan untuk melaksanakan unit dengan pelajar anda.
+
+            **Masa Dicadangkan:** 120 minit
+          title: Mengajar AI dan pembelajaran mesin
+        self-paced-pl-csd5-2022:
+          description_student: |-
+            Modul pembelajaran profesional ini direka bentuk untuk membantu anda bersedia untuk mengajar unit AI dan Pembelajaran Mesin Code.org.
+
+            **Dalam modul pembelajaran profesional ini, anda akan:**
+
+            -   Dapatkan pengenalan kepada kecerdasan buatan dan pembelajaran mesin.
+            -   Mengamalkan konsep utama yang disertakan dalam unit.
+            -   Terlibat dengan AI Lab dan App Lab.
+            -   Terokai projek akhir bab.
+            -   Buat rancangan untuk melaksanakan unit dengan pelajar anda.
+
+            **Masa Dicadangkan:** 120 minit
+          description_teacher: |-
+            Modul pembelajaran profesional ini direka bentuk untuk membantu anda bersedia untuk mengajar unit AI dan Pembelajaran Mesin Code.org.
+
+            **Dalam modul pembelajaran profesional ini, anda akan:**
+
+            -   Dapatkan pengenalan kepada kecerdasan buatan dan pembelajaran mesin.
+            -   Mengamalkan konsep utama yang disertakan dalam unit.
+            -   Terlibat dengan AI Lab dan App Lab.
+            -   Terokai projek akhir bab.
+            -   Buat rancangan untuk melaksanakan unit dengan pelajar anda.
+
+            **Masa Dicadangkan:** 120 minit
+        self-paced-pl-csd6-2021:
+          description_teacher: |-
+            Modul pembelajaran profesional ini direka bentuk untuk membantu anda bersedia untuk mengajar unit AI dan Pembelajaran Mesin Code.org.
+
+            **Dalam modul pembelajaran profesional ini, anda akan:**
+
+            -   Dapatkan pengenalan kepada kecerdasan buatan dan pembelajaran mesin.
+            -   Latih model pembelajaran mesin menggunakan AI Lab.
+            -   Terlibat dengan aplikasi pembelajaran mesin.
+            -   Pertimbangkan implikasi dunia sebenar AI dan pembelajaran mesin.
+            -   Terokai projek akhir bab.
+
+            **Masa Dicadangkan:** 120 minit
+        soccer:
+          description_short: Buat permainan bola sepak
+          description_teacher: Buat permainan bola sepak
+          title: Mengekod permainan bola sepak anda sendiri
+        sports:
+          description_short: Gaul dan padan merentasi sukan
+          description_student: Gaul dan padan merentasi sukan
+          description_teacher: Gaul dan padan merentasi sukan
+          title: Mengekod permainan sukan anda sendiri
+        starwars:
+          description_short: Pelajari mengatur cara droid dan cipta permainan Star
+            Wars anda sendiri di galaksi yang amat jauh.
+          description_student: Pelajari mengatur cara droid dan cipta permainan Star
+            Wars anda sendiri di galaksi yang amat jauh.
+          description_teacher: Pelajari mengatur cara droid dan cipta permainan Star
+            Wars anda sendiri di galaksi yang amat jauh.
+          title: 'Star Wars: Membina Galaksi Dengan Menggunakan Kod (JavaScript)'
+        starwarsblocks:
+          description_short: Pelajari mengatur cara droid dan cipta permainan Star
+            Wars anda sendiri di galaksi yang amat jauh.
+          description_student: Pelajari mengatur cara droid dan cipta permainan Star
+            Wars anda sendiri di galaksi yang amat jauh.
+          description_teacher: Pelajari mengatur cara droid dan cipta permainan Star
+            Wars anda sendiri di galaksi yang amat jauh.
+          title: 'Star Wars: Membina Galaksi Dengan Menggunakan Kod (Blokly)'
+        step:
+          title: Langkah
+        teaching-csd-unit2-2025:
+          title: Pengajaran Pembangunan Web
+        teaching-csd-unit3-2025:
+          description_student: |-
+            Modul pembelajaran profesional ini direka bentuk untuk membantu anda bersedia untuk mengajar unit Animasi dan Permainan Interaktif Code.org.
+
+            **Dalam modul pembelajaran profesional ini, anda akan:**
+
+            -   Mendapat pengenalan tentang Animasi dan Permainan Interaktif.
+            -   Mengamalkan konsep utama yang disertakan dalam unit.
+            -   Terlibat dengan Makmal Permainan.
+            -   Terokai projek akhir bab.
+
+            **Masa yang dicadangkan:** 120 minit
+          description_teacher: |-
+            Modul pembelajaran profesional ini direka bentuk untuk membantu anda bersedia untuk mengajar unit Animasi dan Permainan Interaktif Code.org.
+
+            **Dalam modul pembelajaran profesional ini, anda akan:**
+
+            -   Mendapat pengenalan tentang Animasi dan Permainan Interaktif.
+            -   Mengamalkan konsep utama yang disertakan dalam unit.
+            -   Terlibat dengan Makmal Permainan.
+            -   Terokai projek akhir bab.
+
+            **Masa yang dicadangkan:** 120 minit
+          title: Bersedia untuk Mengajar Animasi dan Permainan Interaktif
+        tess-testing-problem-solving-2023:
+          title: Penyelesaian Masalah
+        text-compression:
+          title: Pemampatan Teks
+        virustest:
+          description_short: Gunakan Makmal Jin untuk mencipta simulasi wabak virus.
+          title: Mensimulasikan Wabak
+    resources:
+      curriculum/csd/2017:
+        name: Kurikulum
+      curriculum/csd/2018:
+        name: Kurikulum
+      curriculum/csd/2019:
+        name: Kurikulum
+      curriculum/csd/2020:
+        name: Kurikulum
+      getting_started_with_csd/csd/2021:
+        name: Bermula dengan CSD
+      teacher_forum/csd/2019:
+        name: Forum Guru
+      teacher_forum/csd/2020:
+        name: Forum Guru
+      teacher_forum_6/csd/2017:
+        name: Forum Guru
+      teacher_forum_6/csd/2018:
+        name: Forum Guru

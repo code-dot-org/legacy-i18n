@@ -1,0 +1,443 @@
+{
+  "tr-TR": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Hızlandırılmış Bilgisayar Bilimlerine Giriş Kursu"
+        },
+        "2021drafting": {
+          "display_name": "CI ve CSF 2021 için planlama komut dosyası"
+        },
+        "ai-classroom-test": {
+          "display_name": "ai-sınıf-testi"
+        },
+        "ai-ethics": {
+          "display_name": "Yapay Zeka Etik Kurallarımız"
+        },
+        "ai-lab": {
+          "display_name": "ai-lab (yapay zeka laboratuarı)"
+        },
+        "ai-unit-pilot": {
+          "display_name": "ai-ünite-pilot"
+        },
+        "aiml": {
+          "display_name": "Yapay Zeka ve Makine Öğrenimi"
+        },
+        "algebra": {
+          "display_name": "Cebirde Bilgisayar Bilimi"
+        },
+        "algebraa": {
+          "display_name": "Cebirde Bilgisayar Bilimi: Kurs A"
+        },
+        "algebrab": {
+          "display_name": "Cebirde Bilgisayar Bilimi: Kurs B"
+        },
+        "allthesurveys": {
+          "display_name": "tüm anketler"
+        },
+        "allthethingscourse": {
+          "display_name": "tümherşeykursu"
+        },
+        "andrea-test": {
+          "display_name": "andrea-testi"
+        },
+        "applab-intro": {
+          "display_name": "Uygulama Labına Giriş"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Su Yolculuğu"
+        },
+        "artist": {
+          "display_name": "Sanatçı"
+        },
+        "code-break": {
+          "display_name": "Kod Kırma"
+        },
+        "code-break-younger": {
+          "display_name": "Daha Genç Öğrenciler için Kod Kırma"
+        },
+        "contagion-guided-practice": {
+          "display_name": "Bulaşma Yönlendirmeli Uygulama (Öğretmenler için)"
+        },
+        "course1": {
+          "display_name": "Kurs 1"
+        },
+        "course2": {
+          "display_name": "Kurs 2"
+        },
+        "course3": {
+          "display_name": "Kurs 3"
+        },
+        "course4": {
+          "display_name": "Kurs 4"
+        },
+        "coursea": {
+          "display_name": "CS Temelleri: Ders A"
+        },
+        "courseb": {
+          "display_name": "BB Temelleri: Ders B"
+        },
+        "coursec": {
+          "display_name": "CS Temelleri: Ders C"
+        },
+        "coursed": {
+          "display_name": "CS Temelleri: Ders D"
+        },
+        "coursee": {
+          "display_name": "BB Temelleri: Ders E"
+        },
+        "coursee-ramp": {
+          "display_name": "kursiyer-hızlan"
+        },
+        "coursef": {
+          "display_name": "BB Temelleri: Ders F"
+        },
+        "coursef-2022-pilot": {
+          "display_name": "kursf-2022-pilot"
+        },
+        "cs4all-invasive-species": {
+          "display_name": "cs4all-istilacı-türler"
+        },
+        "csa-backpack-2022": {
+          "display_name": "csa-sırt çantası-2022"
+        },
+        "csa-examples-21": {
+          "display_name": "csa-örnekler-21"
+        },
+        "csa-preview": {
+          "display_name": "csa-önizleme"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "BBA Pilot Öğretmenleri için Code.org'da Gezinme"
+        },
+        "csa-u6-dev": {
+          "display_name": "csa-u6-dev"
+        },
+        "csa-u7-dev": {
+          "display_name": "csa-u7-dev"
+        },
+        "csa-u8-dev": {
+          "display_name": "bba-ü8-gel"
+        },
+        "csa-videos": {
+          "display_name": "csa-videolar"
+        },
+        "csa1-2022-exemplars": {
+          "display_name": "csa1-2022-örnekler"
+        },
+        "csa1-exemplars": {
+          "display_name": "csa1-örnekler"
+        },
+        "csa2-2022-exemplars": {
+          "display_name": "csa2-2022-örnekler"
+        },
+        "csa2-exemplars": {
+          "display_name": "csa2-örnekler"
+        },
+        "csa3-exemplars": {
+          "display_name": "csa3-örnekler"
+        },
+        "csa4-exemplars": {
+          "display_name": "csa4-örnekler"
+        },
+        "csa5-exemplars": {
+          "display_name": "bba5-örnekler"
+        },
+        "csa6-exemplars": {
+          "display_name": "csa6-örnekler"
+        },
+        "csa7-exemplars": {
+          "display_name": "csa7-örnekler"
+        },
+        "csc-pilot-2022-ecosystems": {
+          "display_name": "csc-pilot-2022-ekosistemler"
+        },
+        "csc-pilot-2022-fables": {
+          "display_name": "csc-pilot-2022-masallar"
+        },
+        "csc-pilot-2022-starquilts": {
+          "display_name": "csc-pilot-2022-starquilts"
+        },
+        "csc-pilot-2022-timecapsule": {
+          "display_name": "csc-pilot-2022-zamankapsülü"
+        },
+        "csd": {
+          "display_name": "Bilgisayar Bilimi Keşifleri"
+        },
+        "csd-post-survey": {
+          "display_name": "CSD Öğrenci Kurs Sonrası Anketi ('18-'19)"
+        },
+        "csd3-virtual": {
+          "description": "Animasyonları, interafktif sanatları ve oyunları programlarken Game Lab ortamina bu giriş bölümünde kendi hızınızda hareket edin.",
+          "display_name": "Oyun Laboratuvarına Kişiye Özel Giriş"
+        },
+        "csd4-preview-2021": {
+          "display_name": "CSD Ünite 4 - Tasarım Süreci ('21-'22 Beta Önizlemesi)"
+        },
+        "csd5-preview-2021": {
+          "display_name": "CSD Ünite 5 - Veri ve Toplum ('21-'22 Beta Önizlemesi)"
+        },
+        "csf-2021-pilot": {
+          "display_name": "Bilgisayar Biliminin Temelleri 2021Pilot"
+        },
+        "csp": {
+          "display_name": "Bilgisayar Bilimleri Prensipleri"
+        },
+        "csp-mid-survey": {
+          "display_name": "CSP Öğrenci Yıl-Ortası Anketi"
+        },
+        "csp-pre-survey": {
+          "display_name": "csp-ön anket"
+        },
+        "csp3-virtual": {
+          "display_name": "Uygulama Laboratuvarında Kaplumbağa Programlamaya Kişiye Özel Giriş"
+        },
+        "csp5-virtual": {
+          "display_name": "Uygulama Laboratuvarında Olaya Dayalı Programlama"
+        },
+        "curriculum-sandbox-levels": {
+          "display_name": "müfredat-korumalı alan-düzeyler"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "Siber güvenlik ve Küresel Etkiler"
+        },
+        "dance": {
+          "display_name": "Dans Partisi (2018)"
+        },
+        "dance-ai": {
+          "display_name": "Dans Partisi: AI (Yapay Zeka) Sürümü"
+        },
+        "dance-extras": {
+          "display_name": "Dans Etmeye Devam (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Bağlantısız Dans Partisi"
+        },
+        "deepdive-debugging": {
+          "display_name": "Eğitimciler için Hata Ayıklama Dersleri"
+        },
+        "design-process": {
+          "display_name": "Tasarım işlemi"
+        },
+        "devices": {
+          "display_name": "Cihazlarla Uygulama Oluşturma (Circuit Playground)"
+        },
+        "edit-code": {
+          "display_name": "Kodu Düzenle"
+        },
+        "fancygeometry-pilot": {
+          "display_name": "süslügeometri-pilot"
+        },
+        "fit2019-apprentice": {
+          "display_name": "Yaz Atölyesi 2019 için Çırak Yansımaları"
+        },
+        "flappy": {
+          "display_name": "Flappy Kod"
+        },
+        "frozen": {
+          "display_name": "Anna ve Elsa ile kodlama yap"
+        },
+        "gumball": {
+          "display_name": "Gumball oyun Labaratuarı"
+        },
+        "haikubot-pilot": {
+          "display_name": "haikubot-pilot"
+        },
+        "halloween": {
+          "display_name": "cadılar bayramı"
+        },
+        "hello-world-animals": {
+          "display_name": "Merhaba Dünya: Hayvanlar"
+        },
+        "hello-world-batman": {
+          "display_name": "merhaba-dünya-batman"
+        },
+        "hello-world-emoji": {
+          "display_name": "Merhaba Dünya: Emoji"
+        },
+        "hello-world-food": {
+          "display_name": "Merhaba dünya: Gıda"
+        },
+        "hello-world-retro": {
+          "display_name": "Merhaba Dünya: Geçmiş"
+        },
+        "hello-world-soccer": {
+          "display_name": "Merhaba Dünya: Futbol"
+        },
+        "hello-world-space": {
+          "display_name": "Merhaba dünya: Evren"
+        },
+        "hero": {
+          "display_name": "Minecraft: Kahramanın Yolculuğu"
+        },
+        "hoc-encryption": {
+          "display_name": "Hour of Code: Basit Şifreleme"
+        },
+        "hourofcode": {
+          "description": "Angry Birds, Plants vs. Zombies karakterlerini ve Buz Devrinden sincap Scrat ile birlikte bilgisayar biliminin temel yapısını dene!",
+          "display_name": "Klasik Labirent"
+        },
+        "how-ai-works": {
+          "display_name": "Yapay Zeka Nasıl Çalışır?"
+        },
+        "iceage": {
+          "display_name": "Buz Devri Oyun Laboratuvarı"
+        },
+        "infinity": {
+          "display_name": "Disney Infinity Play Laboratuarı"
+        },
+        "jess-test-script": {
+          "display_name": "jess-test-komut"
+        },
+        "jigsaw": {
+          "display_name": "Yapboz"
+        },
+        "kaitie-test-script": {
+          "display_name": "kaitie-test-komut"
+        },
+        "mc": {
+          "display_name": "Minecraft Maceracısı"
+        },
+        "minecraft": {
+          "display_name": "Minecraft Tasarımcısı"
+        },
+        "ml-playground": {
+          "display_name": "ml-oyun alanı"
+        },
+        "music-jam": {
+          "display_name": "Music Lab: Jam Session"
+        },
+        "music-tutorial-2024": {
+          "description": "Bu ilgi çekici derste, öğrenciler kodlama becerilerini geliştirmek, şarkı bestelemek ve teknoloji ile yaratıcılık arasında bağlantı kurmak için Müzik Laboratuvarı'nı kullanıyor.\n",
+          "display_name": "Müzik Laboratuvarı Eğitimi"
+        },
+        "oceans": {
+          "display_name": "Okyanuslar için Yapay Zeka\n"
+        },
+        "outbreak": {
+          "display_name": "Salgın Simülatörü"
+        },
+        "outbreak-csc": {
+          "display_name": "Salgın"
+        },
+        "outbreak-module": {
+          "display_name": "salgın-modülü"
+        },
+        "outbreakmodule": {
+          "display_name": "salgınmodülü"
+        },
+        "pixelation": {
+          "display_name": "Pikselleşme"
+        },
+        "pl-playground": {
+          "display_name": "pl-oyun alanı"
+        },
+        "playlab": {
+          "display_name": "Oyun Laboratuvarı"
+        },
+        "poem-art": {
+          "display_name": "Şiir Sanatı"
+        },
+        "poembot": {
+          "display_name": "Şiir botu"
+        },
+        "poembot-springforum21": {
+          "display_name": "şiirbotu-baharforumu21"
+        },
+        "poetry": {
+          "display_name": "Şiirle Kodlama"
+        },
+        "poetry-hoc3": {
+          "display_name": "şiir-hoc3"
+        },
+        "poster": {
+          "display_name": "poster"
+        },
+        "poster-draft": {
+          "display_name": "poster-taslağı"
+        },
+        "poster-experiment": {
+          "display_name": "poster-deneyi"
+        },
+        "rbo-reference": {
+          "display_name": "rbo-referans"
+        },
+        "sb-chardev-v1": {
+          "display_name": "sb-chardev-v1"
+        },
+        "sb-pt-cont": {
+          "display_name": "sb-pt-cont"
+        },
+        "sb-pt-exp": {
+          "display_name": "sb-pt-exp"
+        },
+        "self-paced-pl-aiml": {
+          "display_name": "Yapay zeka ve makine öğrenimini öğretmek"
+        },
+        "self-paced-pl-csd-unit1": {
+          "display_name": "Problem Çözme ve Bilişim Öğretmek"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "Web Geliştirmeyi Öğretmek"
+        },
+        "self-paced-pl-csd-unit5": {
+          "display_name": "Veri ve Toplum Öğretimi"
+        },
+        "self-paced-pl-csd7-2021": {
+          "display_name": "kendi-temposunda-pl-csd7-2021"
+        },
+        "self-paced-pl-csd8-2021": {
+          "display_name": "kendi-temposunda-pl-csd8-2021"
+        },
+        "self-paced-pl-csp": {
+          "display_name": "kendi-temposunda-pl-csp-2021"
+        },
+        "self-paced-pl-k5": {
+          "display_name": "K-5 Öğretmenleri için Bilgisayar Bilimi Temelleri"
+        },
+        "soccer": {
+          "display_name": "futbol"
+        },
+        "sports": {
+          "display_name": "Kendi Spor Oyununuzu Kodlayın"
+        },
+        "starwars": {
+          "display_name": "Yıldız Savaşları: Kod İle Bir Galaksiyi İnşa Etmek (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "Star Wars: Galaksiyi Kod ile Yapmak (Blockly)"
+        },
+        "step": {
+          "display_name": "adım"
+        },
+        "teaching-csd-aiml": {
+          "display_name": "Yapay zeka ve makine öğrenimini öğretmek"
+        },
+        "teaching-csd-unit1": {
+          "display_name": "Problem Çözme ve Bilişim Öğretmek"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "Web Geliştirmeyi Öğretmek"
+        },
+        "teaching-csd-unit5": {
+          "display_name": "Veri ve Toplum Öğretimi"
+        },
+        "tesstest921": {
+          "display_name": "tesstest921"
+        },
+        "testtess": {
+          "display_name": "testtess"
+        },
+        "text-compression": {
+          "display_name": "Metin Sıkıştırma"
+        },
+        "valentine": {
+          "display_name": "sevgili"
+        },
+        "web-development": {
+          "display_name": "Web Geliştirme"
+        }
+      }
+    }
+  }
+}

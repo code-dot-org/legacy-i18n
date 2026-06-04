@@ -1,0 +1,79 @@
+{
+  "ta-IN": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "தரவை காண்க",
+            "dataViewButton_25": "தரவை காண்க",
+            "noun1": "காடு",
+            "noun11": "பென்சில்",
+            "noun17": "நைட்",
+            "noun21": "கோட்டை",
+            "noun25": "பாலைவனம்",
+            "noun26": "புத்தகங்கள்",
+            "noun27": "தொலைநோக்கி",
+            "noun28": "மெழுகுவத்தி",
+            "noun29": "ரோபோக்கள்",
+            "noun30": "புத்தகம்",
+            "noun32": "ஸ்டிக்கர்",
+            "noun33": "தோட்டம்",
+            "noun37": "கடல்",
+            "noun4": "பர்துலக்கும் பிரஷ்",
+            "noun43": "சப்பாத்திக்கள்ளி",
+            "noun45": "கல்",
+            "noun46": "பைன்ஆப்பிள்",
+            "noun47": "பிஸ்கெட்",
+            "noun48": "பள்ளத்தாக்கு ",
+            "noun5": "நரி",
+            "noun50": "குடை",
+            "noun52": "ராகன்",
+            "noun60": "தீவு",
+            "noun63": "விசைபலகை",
+            "noun64": "கடற்கொள்ளையன்",
+            "noun66": "தேநீர் குவளை",
+            "noun67": "சன் கிளாசஸ்",
+            "noun68": "ஆறு",
+            "noun69": "விஷ முறிவு",
+            "noun7": "கரண்டி",
+            "noun71": "நீர்க்குமிழி",
+            "noun8": "சாண்டுவிச்சு",
+            "noun9": "குகை",
+            "probabilityContinueButton_24": "தொடர்க"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "பின் செல்லவும்"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "உணவு",
+            "PEOPLE": "மக்கள்",
+            "allButtonText": "எல்லாம்"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "உணவு",
+            "PEOPLE": "மக்கள்",
+            "allButtonText": "எல்லாம்"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "மீட்டமை"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "தரவை காண்க",
+            "dataViewButton_25": "தரவை காண்க",
+            "probabilityContinueButton_24": "தொடர்க"
+          }
+        }
+      }
+    }
+  }
+}

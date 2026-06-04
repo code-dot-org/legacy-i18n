@@ -1,0 +1,22 @@
+{
+  "cancel": "Revocare",
+  "closeVersionHistory": "Închide istoricul versiunilor",
+  "error": "Eroare",
+  "expand": "Extinde",
+  "forTeachersOnly": "Doar pentru profesori",
+  "initialVersion": "Versiunea inițială",
+  "instructions": "Instrucţiuni",
+  "learnMore": "Află mai mult",
+  "library": "Bibliotecă",
+  "lightTheme": "Lumină",
+  "skip": "Omite",
+  "stopValidation": "Opriți validarea",
+  "test": "Test",
+  "testName": "Nume test",
+  "validate": "Validează",
+  "validationResults": "Rezultatele validării",
+  "validationTour_resultsTitle": "Rezultatele validării",
+  "versionHistoryLoadFailure": "Ne pare rău, nu am putut încărca istoricul versiunilor. Te rugăm să încerci din nou.",
+  "versionHistoryLoading": "Se încarcă istoricul versiunilor...",
+  "versionLoadFailure": "Ne pare rău, nu am putut încărca această versiune. Te rugăm să încerci din nou."
+}

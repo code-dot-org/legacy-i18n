@@ -1,0 +1,195 @@
+{
+  "uz-UZ": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Accelerated Intro to CS Course"
+        },
+        "ai-unit-pilot": {
+          "display_name": "ai-unit-pilot"
+        },
+        "algebra": {
+          "display_name": "Computer Science in Algebra"
+        },
+        "algebrab": {
+          "display_name": "Computer Science in Algebra: Course B"
+        },
+        "allthethingscourse": {
+          "display_name": "Barcha narsalar kursi"
+        },
+        "andrea-test": {
+          "display_name": "andrea-test"
+        },
+        "applab-intro": {
+          "display_name": "Intro to App Lab"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Suvga sayohat"
+        },
+        "artist": {
+          "display_name": "Rassom"
+        },
+        "course1": {
+          "display_name": "Kurs 1"
+        },
+        "course2": {
+          "display_name": "Kurs 2"
+        },
+        "course3": {
+          "display_name": "Kurs 3"
+        },
+        "course4": {
+          "display_name": "Kurs 4"
+        },
+        "coursea": {
+          "display_name": "Kompyuter fanlari asoslari: A Kursi"
+        },
+        "courseb": {
+          "display_name": "Kompyuter fanlari asoslari: B Kursi"
+        },
+        "coursec": {
+          "display_name": "Kompyuter fanlari asoslari: C Kursi"
+        },
+        "coursed": {
+          "display_name": "Kompyuter fanlari asoslari: D Kursi"
+        },
+        "coursee": {
+          "display_name": "Kompyuter fanlari asoslari: E Kursi"
+        },
+        "coursee-ramp": {
+          "display_name": "coursee-ramp"
+        },
+        "coursef": {
+          "display_name": "Kompyuter fanlari asoslari: F Kursi"
+        },
+        "csd": {
+          "display_name": "Informatika kashfiyotlari"
+        },
+        "csd-post-survey": {
+          "display_name": "CSD Student Post-Course Survey ('18-'19)"
+        },
+        "csd3-virtual": {
+          "display_name": "Game Lab (O'yin laboratoriyasi)ga erkin grafik asosida kirish"
+        },
+        "csf-2021-pilot": {
+          "display_name": "Kompyuter fanlari asoslari 2019-2020 (Pilot)"
+        },
+        "csp": {
+          "display_name": "Informatika tamoyillari"
+        },
+        "csp-mid-survey": {
+          "display_name": "CSP Student Mid-year Survey"
+        },
+        "csp5-virtual": {
+          "display_name": "App Labda hodisalarga asoslangan holda dasturlash "
+        },
+        "dance": {
+          "display_name": "Raqs bazmi (2018)"
+        },
+        "dance-extras": {
+          "display_name": "Keep On Dancing (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Raqs Bazmi: Kompyutersiz"
+        },
+        "deepdive-debugging": {
+          "display_name": "Debugging Lessons for Educators"
+        },
+        "design-process": {
+          "display_name": "The Design Process"
+        },
+        "devices": {
+          "display_name": "Vositalar (Circuit Playground) yordamida ilovalarni yaratish "
+        },
+        "flappy": {
+          "display_name": "Flappy o‘yinini dasturlash"
+        },
+        "frozen": {
+          "display_name": "Anna va Elza bilan kod yozing"
+        },
+        "gumball": {
+          "display_name": "Gumball Play Lab"
+        },
+        "halloween": {
+          "display_name": "Xellouin"
+        },
+        "hello-world-animals": {
+          "display_name": "Salom dunyo: Hayvonlar"
+        },
+        "hello-world-soccer": {
+          "display_name": "Salom Dunyo: Futbol"
+        },
+        "hello-world-space": {
+          "display_name": "Salom Dunyo: Kosmik"
+        },
+        "hero": {
+          "display_name": "Minecraft: Hero's Journey"
+        },
+        "hourofcode": {
+          "description": "\"Angry Birds\", \"Plants vs Zombies\" va \"Ice Age\" o‘yinidagi Skrat personajlari bilan kompyuter savodxonligi asoslarini sinab ko‘ring!\n",
+          "display_name": "Klassik labirint"
+        },
+        "how-ai-works": {
+          "display_name": "SI (AI) qanday ishlaydi"
+        },
+        "iceage": {
+          "display_name": "Ice Age Play Lab"
+        },
+        "infinity": {
+          "display_name": "Disney Cheksiz O‘yin laboratoriyasi"
+        },
+        "jigsaw": {
+          "display_name": "Topishmoq"
+        },
+        "mc": {
+          "display_name": "Minecraft Sarguzashtchi"
+        },
+        "minecraft": {
+          "display_name": "Minecraft Dizayner"
+        },
+        "oceans": {
+          "display_name": "AI for Oceans"
+        },
+        "outbreak": {
+          "display_name": "Yoyilish Simulyatori"
+        },
+        "pixelation": {
+          "display_name": "Piksellash"
+        },
+        "playlab": {
+          "display_name": "Play Lab - O‘yin laboratoriyasi"
+        },
+        "poem-art": {
+          "display_name": "She'r San'ati"
+        },
+        "poetry": {
+          "display_name": "She'riyat bilan dasturlash"
+        },
+        "soccer": {
+          "display_name": "futbol"
+        },
+        "sports": {
+          "display_name": "O'z Sport O'yiningizni dasturlang "
+        },
+        "starwars": {
+          "display_name": "Yulduzlar Jangi: Kod bilan Galaktika qurish (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "Star Wars: Building a Galaxy With Code (Blockly)"
+        },
+        "step": {
+          "display_name": "qadam"
+        },
+        "text-compression": {
+          "display_name": "Matnni Zichlash"
+        },
+        "valentine": {
+          "display_name": "valentin"
+        },
+        "web-development": {
+          "display_name": "Web dasturlash"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,976 @@
+---
+hu:
+  data:
+    course:
+      name:
+        20-hour:
+          description_short: A 20 órás tanfolyam kiterjed az alapvető számítógépes
+            tudományra és a programozási fogalmakra a 2-4. tanfolyamban.
+          description_student: Ez a 20 órás kurzus bemutatja a  számítástechnika és
+            programozás alap fogalmait. A kurzus általános iskolásoknak lett kitalálva,
+            de mindenki számára jó időtöltés lehet.
+          description_teacher: Ez a 20 órás kurzus bemutatja a  számítástechnika és
+            programozás alap fogalmait. A kurzus általános iskolásoknak lett kitalálva,
+            de mindenki számára jó időtöltés lehet.
+          title: Gyorsított bemutató a CS tanfolyamra
+        ai-temp:
+          title: Hogyan működik az MI?
+        aiml-2022:
+          description_short: Ismerkedés a mesterséges intelligenciával és a gépi tanulással
+        algebra:
+          title: A számítógépes-tudomány az algebrában
+        allthethingscourse:
+          description_short: Ez a minden-dolog tanfolyama
+          description_student: Ez a minden-dolog tanfolyam; a tanulók számára hosszabb
+            leírás tartozik hozzá
+          description_teacher: Ez a minden-dolog tanfolyam; a tanárok számára hosszabb
+            leírás tartozik hozzá
+          title: minden-dolog tanfolyam
+        aquatic:
+          description_short: A Minecraft egy vadonatúj programmal tér vissza a Kódolás
+            Órájára!
+          title: 'Minecraft: Tengeri utazás'
+        artist:
+          description_short: Rajzolj menő rajzokat és dizájnokat a Művész segítségével!
+          description_student: Rajzolj menő rajzokat és dizájnokat a Művész segítségével!
+          description_teacher: Rajzolj menő rajzokat és dizájnokat a Művész segítségével!
+          title: Művész
+        basketball:
+          description_short: Válaszd ki a csapatodat, majd készíts egy kosárlabda
+            játékot
+          description_student: Válaszd ki a csapatodat, majd készíts egy kosárlabda
+            játékot
+          description_teacher: Válaszd ki a csapatodat, majd készíts egy kosárlabda
+            játékot
+          title: Válaszd ki a csapatodat, majd készíts egy kosárlabda játékot
+        counting-csc-2021:
+          title: Számolás Laurer segítségével
+        course1:
+          description_short: Az 1. tanfolyam a olvasással épp hogy csak ismerkedő
+            korosztály számára készült.
+          description_student: Az 1. tanfolyam a olvasással épp hogy csak ismerkedő
+            korosztály számára készült számítógépes programok elkészítése céljából,
+            amely segít számukra megtanulni a másokkal való együttműködést, fejleszteni
+            a problémamegoldó készségeket és legyőzni a nehézségeket. A tanfolyam
+            végére a tanulók létrehoznak egy egyedi saját játékot vagy egy történetet,
+            amit majd meg tudnak osztani. 1. osztályosok számára ajánlott.
+          description_teacher: Az 1. tanfolyam a olvasással épp hogy csak ismerkedő
+            korosztály számára készült számítógépes programok elkészítése céljából,
+            amely segít számukra megtanulni a másokkal való együttműködést, fejleszteni
+            a problémamegoldó készségeket és legyőzni a nehézségeket. A tanfolyam
+            végére a tanulók létrehoznak egy egyedi saját játékot vagy egy történetet,
+            amit majd meg tudnak osztani. 1. osztályosok számára ajánlott.
+          title: 1.  tanfolyam
+        course2:
+          description_short: A 2. tanfolyam a már olvasó korosztály számára készült.
+          description_student: A 2. tanfolyam a már olvasni tudó és előzetes programozási
+            tapasztalattal bíró tanulók számára készült. Ezen a tanfolyamon a tanulók
+            programokat készítenek majd bizonyos problémák megoldására, továbbá interaktív
+            játékokat fognak fejleszteni vagy történetek fognak létrehozni, amelyeket
+            majd megtudnak osztani. 2.-5. osztályosok számára ajánlott.
+          description_teacher: A 2. tanfolyam a már olvasni tudó és előzetes programozási
+            tapasztalattal bíró tanulók számára készült. Ezen a tanfolyamon a tanulók
+            programokat készítenek majd bizonyos problémák megoldására, továbbá interaktív
+            játékokat fognak fejleszteni vagy történetek fognak létrehozni, amelyeket
+            majd megtudnak osztani. 2.-5. osztályosok számára ajánlott.
+          title: 2.  tanfolyam
+        course3:
+          description_short: A 3. tanfolyam a 2. tanfolyam folytatása.
+          description_student: A 3. tanfolyam azoknak a tanulóknak ajánlott, akik
+            már elvégezték a 2. tanfolyamot. A tanulók mélyebbre hatóan fogják tanulmányozni
+            az előző tanfolyamokban bevezetett programozási fogalmakat az összetettebb
+            problémák rugalmasabb megoldásának érdekében. E tanfolyam végére a tanulók
+            interaktív történeteket és játékokat hoznak létre, amiket bárkivel megoszthatnak.
+            4.-5. osztályosok számára ajánlott.
+          description_teacher: A 3. tanfolyam azoknak a tanulóknak ajánlott, akik
+            már elvégezték a 2. tanfolyamot. A tanulók mélyebbre hatóan fogják tanulmányozni
+            az előző tanfolyamokban bevezetett programozási fogalmakat az összetettebb
+            problémák rugalmasabb megoldásának érdekében. E tanfolyam végére a tanulók
+            interaktív történeteket és játékokat hoznak létre, amiket bárkivel megoszthatnak.
+            4.-5. osztályosok számára ajánlott.
+          title: 3.  tanfolyam
+        course4:
+          description_short: A 4. tanfolyam azoknak a tanulóknak ajánlott, akik már
+            befejezték a 2. és a 3. tanfolyamot.
+          description_student: 4.  tanfolyam célja a diákok akik teljesítették a 2.
+            és 3. tanfolyamot megtanulják, hogyan boldoguljanak a növekvő bonyolultságú
+            feladványokkal és hogyan alkalmazzanak több koncepciót a feladvány megoldásához.
+            A tanfolyam befejezése után a diákok az általuk létrehozott programokkal
+            demonstrálhatják a ciklusok, függvények használatát paraméterekkel. 4-8
+            évfolyamnak ajánlott.
+          description_teacher: 4.  tanfolyam célja a diákok akik teljesítették a 2.
+            és 3. tanfolyamot megtanulják, hogyan boldoguljanak a növekvő bonyolultságú
+            feladványokkal és hogyan alkalmazzanak több koncepciót a feladvány megoldásához.
+            A tanfolyam befejezése után a diákok az általuk létrehozott programokkal
+            demonstrálhatják a ciklusok, függvények használatát paraméterekkel. 4-8
+            évfolyamnak ajánlott.
+          title: 4.  tanfolyam
+        course4pre:
+          description_short: A fogalmak egy rövid összefoglalása azon tanulók számára,
+            akik nem vettek részt a 2. és 3. tanfolyamon.
+          description_student: A fogalmak egy rövid összefoglalása azon tanulók számára,
+            akik nem vettek részt a 2. és 3. tanfolyamon.
+          description_teacher: A fogalmak egy rövid összefoglalása azon tanulók számára,
+            akik nem vettek részt a 2. és 3. tanfolyamon.
+          title: A 4. tanfolyam előfeltétel
+        coursea-2017:
+          description_short: Bevezetés a számítástechnikába az előolvasók számára.
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          description_teacher: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          title: A tanfolyam
+        coursea-2018:
+          description_short: Bevezetés a számítástechnikába az előolvasók számára.
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          description_teacher: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          title: A tanfolyam (2018)
+        coursea-2019:
+          description_short: Bevezetés a számítástechnikába az előolvasók számára.
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          description_teacher: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          title: A tanfolyam (2019)
+        coursea-2020:
+          description_short: Bevezetés a számítástechnikába az előolvasók számára.
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          description_teacher: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          title: A tanfolyam (2020)
+        coursea-2021:
+          description_short: Bevezetés a számítástechnikába az előolvasók számára.
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          description_teacher: 'Az A kurzus számítástechnikai tantervet kínál azoknak
+            az olvasással épp csak ismerkedő gyerekek számára, beleértve akár az óvodásokat
+            is. A diákok megtanulnak programozni olyan parancsokkal, mint a ciklusok
+            és az események. Az ebben a kurzusban bemutatott leckék arra is megtanítják
+            a diákokat, hogy értelmesen együttműködjenek másokkal, vizsgálják meg
+            a különböző problémamegoldó technikákat, a kihívást jelentő feladatok
+            megoldásával kitartóak legyenek, és megismerjék az internetbiztonságot. '
+        coursea-2022:
+          description_short: Bevezetés a számítástechnikába az előolvasók számára.
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          description_teacher: 'Az A kurzus számítástechnikai tantervet kínál azoknak
+            az olvasással épp csak ismerkedő gyerekek számára, beleértve akár az óvodásokat
+            is. A diákok megtanulnak programozni olyan parancsokkal, mint a ciklusok
+            és az események. Az ebben a kurzusban bemutatott leckék arra is megtanítják
+            a diákokat, hogy értelmesen együttműködjenek másokkal, vizsgálják meg
+            a különböző problémamegoldó technikákat, a kihívást jelentő feladatok
+            megoldásával kitartóak legyenek, és megismerjék az internetbiztonságot. '
+        coursea-2023:
+          description_short: Bevezetés a számítástechnikába az előolvasók számára.
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          description_teacher: 'Az A kurzus számítástechnikai tantervet kínál azoknak
+            az olvasással épp csak ismerkedő gyerekek számára, beleértve akár az óvodásokat
+            is. A diákok megtanulnak programozni olyan parancsokkal, mint a ciklusok
+            és az események. Az ebben a kurzusban bemutatott leckék arra is megtanítják
+            a diákokat, hogy értelmesen együttműködjenek másokkal, vizsgálják meg
+            a különböző problémamegoldó technikákat, a kihívást jelentő feladatok
+            megoldásával kitartóak legyenek, és megismerjék az internetbiztonságot. '
+        coursea-2024:
+          description_short: Bevezetés a számítástechnikába az előolvasók számára.
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+        coursea-2025:
+          title: A tanfolyam
+        courseb-2017:
+          description_short: Bevezetés a számítástechnikába az előolvasók számára.
+            (Hasonló az A kurzushoz, de több változatossággal az idősebb diákok számára.)
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          description_teacher: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          title: B tanfolyam
+        courseb-2018:
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          description_teacher: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          title: B tanfolyam (2018)
+        courseb-2019:
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          description_teacher: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          title: B tanfolyam (2019)
+        courseb-2020:
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          description_teacher: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          title: B tanfolyam (2020)
+        courseb-2021:
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+        courseb-2022:
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+        courseb-2023:
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+        courseb-2024:
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+        courseb-2025:
+          title: B tanfolyam
+        coursec-2017:
+          description_short: Ismerje meg a számítástechnika alapjait, és hozzon létre
+            saját műalkotásokat, történeteket és játékokat.
+          description_student: Hozzon létre programokat szekvenálással, hurkokkal
+            és eseményekkel. Fordítsa le a monogramját binárisra, vizsgálja meg a
+            különböző problémamegoldó technikákat, és megtanulja, hogyan reagáljon
+            a kiberzaklatásra. A kurzus végén hozd létre saját játékodat vagy történeted,
+            amit megoszthatsz!
+          description_teacher: Hozzon létre programokat szekvenálással, hurkokkal
+            és eseményekkel. Fordítsa le a monogramját binárisra, vizsgálja meg a
+            különböző problémamegoldó technikákat, és megtanulja, hogyan reagáljon
+            a kiberzaklatásra. A kurzus végén hozd létre saját játékodat vagy történeted,
+            amit megoszthatsz!
+          title: C tanfolyam
+        coursec-2018:
+          description_short: Ismerje meg a számítástechnika alapjait, és hozzon létre
+            saját műalkotásokat, történeteket és játékokat.
+          description_student: Hozzon létre programokat szekvenálással, hurkokkal
+            és eseményekkel. Fordítsa le a monogramját binárisra, vizsgálja meg a
+            különböző problémamegoldó technikákat, és megtanulja, hogyan reagáljon
+            a kiberzaklatásra. A kurzus végén hozd létre saját játékodat vagy történeted,
+            amit megoszthatsz!
+          description_teacher: Hozzon létre programokat szekvenálással, hurkokkal
+            és eseményekkel. Fordítsa le a monogramját binárisra, vizsgálja meg a
+            különböző problémamegoldó technikákat, és megtanulja, hogyan reagáljon
+            a kiberzaklatásra. A kurzus végén hozd létre saját játékodat vagy történeted,
+            amit megoszthatsz!
+          title: C tanfolyam (2018)
+        coursec-2019:
+          description_short: Ismerje meg a számítástechnika alapjait, és hozzon létre
+            saját műalkotásokat, történeteket és játékokat.
+          description_student: Hozzon létre programokat szekvenálással, hurkokkal
+            és eseményekkel. Fordítsa le a monogramját binárisra, vizsgálja meg a
+            különböző problémamegoldó technikákat, és megtanulja, hogyan reagáljon
+            a kiberzaklatásra. A kurzus végén hozd létre saját játékodat vagy történeted,
+            amit megoszthatsz!
+          description_teacher: Hozzon létre programokat szekvenálással, hurkokkal
+            és eseményekkel. Fordítsa le a monogramját binárisra, vizsgálja meg a
+            különböző problémamegoldó technikákat, és megtanulja, hogyan reagáljon
+            a kiberzaklatásra. A kurzus végén hozd létre saját játékodat vagy történeted,
+            amit megoszthatsz!
+          title: C tanfolyam (2019)
+        coursec-2020:
+          description_short: Ismerje meg a számítástechnika alapjait, és hozzon létre
+            saját műalkotásokat, történeteket és játékokat.
+          description_student: Hozzon létre programokat szekvenálással, hurkokkal
+            és eseményekkel. Fordítsa le a monogramját binárisra, vizsgálja meg a
+            különböző problémamegoldó technikákat, és megtanulja, hogyan reagáljon
+            a kiberzaklatásra. A kurzus végén hozd létre saját játékodat vagy történeted,
+            amit megoszthatsz!
+          description_teacher: Hozzon létre programokat szekvenálással, hurkokkal
+            és eseményekkel. Fordítsa le a monogramját binárisra, vizsgálja meg a
+            különböző problémamegoldó technikákat, és megtanulja, hogyan reagáljon
+            a kiberzaklatásra. A kurzus végén hozd létre saját játékodat vagy történeted,
+            amit megoszthatsz!
+          title: C tanfolyam (2020)
+        coursec-2021:
+          description_short: Ismerje meg a számítástechnika alapjait, és hozzon létre
+            saját műalkotásokat, történeteket és játékokat.
+          description_student: Hozzon létre programokat szekvenálással, hurkokkal
+            és eseményekkel. Fordítsa le a monogramját binárisra, vizsgálja meg a
+            különböző problémamegoldó technikákat, és megtanulja, hogyan reagáljon
+            a kiberzaklatásra. A kurzus végén hozd létre saját játékodat vagy történeted,
+            amit megoszthatsz!
+        coursec-2022:
+          description_short: Ismerje meg a számítástechnika alapjait, és hozzon létre
+            saját műalkotásokat, történeteket és játékokat.
+          description_student: Hozzon létre programokat szekvenálással, hurkokkal
+            és eseményekkel. Fordítsa le a monogramját binárisra, vizsgálja meg a
+            különböző problémamegoldó technikákat, és megtanulja, hogyan reagáljon
+            a kiberzaklatásra. A kurzus végén hozd létre saját játékodat vagy történeted,
+            amit megoszthatsz!
+        coursec-2023:
+          description_short: Ismerje meg a számítástechnika alapjait, és hozzon létre
+            saját műalkotásokat, történeteket és játékokat.
+          description_student: Hozzon létre programokat szekvenálással, hurkokkal
+            és eseményekkel. Fordítsa le a monogramját binárisra, vizsgálja meg a
+            különböző problémamegoldó technikákat, és megtanulja, hogyan reagáljon
+            a kiberzaklatásra. A kurzus végén hozd létre saját játékodat vagy történeted,
+            amit megoszthatsz!
+        coursec-2024:
+          description_short: Ismerje meg a számítástechnika alapjait, és hozzon létre
+            saját műalkotásokat, történeteket és játékokat.
+          description_student: Hozzon létre programokat szekvenálással, hurkokkal
+            és eseményekkel. Fordítsa le a monogramját binárisra, vizsgálja meg a
+            különböző problémamegoldó technikákat, és megtanulja, hogyan reagáljon
+            a kiberzaklatásra. A kurzus végén hozd létre saját játékodat vagy történeted,
+            amit megoszthatsz!
+        coursec-2025:
+          title: C tanfolyam
+        coursec-draft:
+          description_short: Ismerje meg a számítástechnika alapjait, és hozzon létre
+            saját műalkotásokat, történeteket és játékokat.
+        coursed-2017:
+          description_short: Gyorsan fedezze le a C kurzusból származó fogalmakat,
+            majd lépjen tovább algoritmusokkal, beágyazott hurkokkal, feltételekkel
+            stb.
+          title: D tanfolyam
+        coursed-2018:
+          title: D tanfolyam (2018)
+        coursed-2019:
+          description_student: A diákok fejlesztik a hurkok, feltételrendszerek és
+            események megértését. A kódoláson túl a diákok megismerik a digitális
+            állampolgárságot.
+          description_teacher: A diákok fejlesztik a hurkok, feltételrendszerek és
+            események megértését. A kódoláson túl a diákok megismerik a digitális
+            állampolgárságot.
+          title: D tanfolyam (2019)
+        coursed-2020:
+          description_student: A diákok fejlesztik a hurkok, feltételrendszerek és
+            események megértését. A kódoláson túl a diákok megismerik a digitális
+            állampolgárságot.
+          description_teacher: A diákok fejlesztik a hurkok, feltételrendszerek és
+            események megértését. A kódoláson túl a diákok megismerik a digitális
+            állampolgárságot.
+          title: D tanfolyam (2020)
+        coursed-2025:
+          title: D tanfolyam
+        coursed-draft:
+          description_short: Ismerje meg a számítástechnika alapjait, és hozzon létre
+            saját műalkotásokat, történeteket és játékokat.
+        coursee-2017:
+          description_short: Gyorsan fedezze le a C és D kurzus fogalmait, majd lépjen
+            tovább a funkciókkal.
+          description_student: Kezdje el a kódolást algoritmusokkal, hurkokkal, feltételekkel
+            és eseményekkel, majd továbbléphet a funkciókra. A kurzus második részében
+            tervezzen és hozzon létre egy capstone projektet, amit megoszthat barátaival
+            és családjával.
+          description_teacher: Kezdje el a kódolást algoritmusokkal, hurkokkal, feltételekkel
+            és eseményekkel, majd továbbléphet a funkciókra. A kurzus második részében
+            tervezzen és hozzon létre egy capstone projektet, amit megoszthat barátaival
+            és családjával.
+          title: E tanfolyam
+        coursee-2018:
+          description_student: Kezdje el a kódolást algoritmusokkal, hurkokkal, feltételekkel
+            és eseményekkel, majd továbbléphet a funkciókra. A kurzus második részében
+            tervezzen és hozzon létre egy capstone projektet, amit megoszthat barátaival
+            és családjával.
+          description_teacher: Kezdje el a kódolást algoritmusokkal, hurkokkal, feltételekkel
+            és eseményekkel, majd továbbléphet a funkciókra. A kurzus második részében
+            tervezzen és hozzon létre egy capstone projektet, amit megoszthat barátaival
+            és családjával.
+          title: E tanfolyam (2018)
+        coursee-2019:
+          description_student: Kezdje el a kódolást algoritmusokkal, hurkokkal, feltételekkel
+            és eseményekkel, majd továbbléphet a funkciókra. A kurzus második részében
+            tervezzen és hozzon létre egy capstone projektet, amit megoszthat barátaival
+            és családjával.
+          description_teacher: Kezdje el a kódolást algoritmusokkal, hurkokkal, feltételekkel
+            és eseményekkel, majd továbbléphet a funkciókra. A kurzus második részében
+            tervezzen és hozzon létre egy capstone projektet, amit megoszthat barátaival
+            és családjával.
+          title: E tanfolyam (2019)
+        coursee-2020:
+          description_student: Kezdje el a kódolást algoritmusokkal, hurkokkal, feltételekkel
+            és eseményekkel, majd továbbléphet a funkciókra. A kurzus második részében
+            tervezzen és hozzon létre egy capstone projektet, amit megoszthat barátaival
+            és családjával.
+          description_teacher: Kezdje el a kódolást algoritmusokkal, hurkokkal, feltételekkel
+            és eseményekkel, majd továbbléphet a funkciókra. A kurzus második részében
+            tervezzen és hozzon létre egy capstone projektet, amit megoszthat barátaival
+            és családjával.
+          title: E tanfolyam (2020)
+        coursee-2025:
+          title: E tanfolyam
+        coursee-draft:
+          description_short: Ismerje meg a számítástechnika alapjait, és hozzon létre
+            saját műalkotásokat, történeteket és játékokat.
+        coursef-2017:
+          description_short: Ismerje meg a Computer Science Fundamentals összes koncepcióját,
+            és hozzon létre saját művészetét, történetét vagy
+          description_student: Ismerje meg a különböző típusú hurkok, események, függvények
+            és feltételrendszerek használatát. Vizsgálja meg a különböző problémamegoldó
+            technikákat, és vitassa meg a számítástechnika és az internet társadalmi
+            hatásait. A kurzus második részében tervezzen és hozzon létre egy capstone
+            projektet, amit megoszthat barátaival és családjával.
+          description_teacher: Ismerje meg a különböző típusú hurkok, események, függvények
+            és feltételrendszerek használatát. Vizsgálja meg a különböző problémamegoldó
+            technikákat, és vitassa meg a számítástechnika és az internet társadalmi
+            hatásait. A kurzus második részében tervezzen és hozzon létre egy capstone
+            projektet, amit megoszthat barátaival és családjával.
+          title: F tanfolyam
+        coursef-2018:
+          description_short: Ismerje meg a Computer Science Fundamentals összes koncepcióját,
+            és hozzon létre saját művészetét, történetét vagy
+          description_student: Ismerje meg a különböző típusú hurkok, események, függvények
+            és feltételrendszerek használatát. Vizsgálja meg a különböző problémamegoldó
+            technikákat, és vitassa meg a számítástechnika és az internet társadalmi
+            hatásait. A kurzus második részében tervezzen és hozzon létre egy capstone
+            projektet, amit megoszthat barátaival és családjával.
+          description_teacher: Ismerje meg a különböző típusú hurkok, események, függvények
+            és feltételrendszerek használatát. Vizsgálja meg a különböző problémamegoldó
+            technikákat, és vitassa meg a számítástechnika és az internet társadalmi
+            hatásait. A kurzus második részében tervezzen és hozzon létre egy capstone
+            projektet, amit megoszthat barátaival és családjával.
+          title: F tanfolyam (2018)
+        coursef-2019:
+          description_short: Ismerje meg a Computer Science Fundamentals összes koncepcióját,
+            és hozzon létre saját művészetét, történetét vagy
+          description_student: Ismerje meg a különböző típusú hurkok, események, függvények
+            és feltételrendszerek használatát. Vizsgálja meg a különböző problémamegoldó
+            technikákat, és vitassa meg a számítástechnika és az internet társadalmi
+            hatásait. A kurzus második részében tervezzen és hozzon létre egy capstone
+            projektet, amit megoszthat barátaival és családjával.
+          description_teacher: Ismerje meg a különböző típusú hurkok, események, függvények
+            és feltételrendszerek használatát. Vizsgálja meg a különböző problémamegoldó
+            technikákat, és vitassa meg a számítástechnika és az internet társadalmi
+            hatásait. A kurzus második részében tervezzen és hozzon létre egy capstone
+            projektet, amit megoszthat barátaival és családjával.
+          title: F tanfolyam (2019)
+        coursef-2020:
+          description_short: Ismerje meg a Computer Science Fundamentals összes koncepcióját,
+            és hozzon létre saját művészetét, történetét vagy
+          description_student: Ismerje meg a különböző típusú hurkok, események, függvények
+            és feltételrendszerek használatát. Vizsgálja meg a különböző problémamegoldó
+            technikákat, és vitassa meg a számítástechnika és az internet társadalmi
+            hatásait. A kurzus második részében tervezzen és hozzon létre egy capstone
+            projektet, amit megoszthat barátaival és családjával.
+          description_teacher: Ismerje meg a különböző típusú hurkok, események, függvények
+            és feltételrendszerek használatát. Vizsgálja meg a különböző problémamegoldó
+            technikákat, és vitassa meg a számítástechnika és az internet társadalmi
+            hatásait. A kurzus második részében tervezzen és hozzon létre egy capstone
+            projektet, amit megoszthat barátaival és családjával.
+          title: F tanfolyam (2020)
+        coursef-2021:
+          description_short: Ismerje meg a Computer Science Fundamentals összes koncepcióját,
+            és hozzon létre saját művészetét, történetét vagy
+        coursef-2022:
+          description_short: Ismerje meg a Computer Science Fundamentals összes koncepcióját,
+            és hozzon létre saját művészetét, történetét vagy
+        coursef-2022-pilot:
+          description_short: Ismerje meg a Computer Science Fundamentals összes koncepcióját,
+            és hozzon létre saját művészetét, történetét vagy
+        coursef-2023:
+          description_short: Ismerje meg a Computer Science Fundamentals összes koncepcióját,
+            és hozzon létre saját művészetét, történetét vagy
+        coursef-2024:
+          description_short: Ismerje meg a Computer Science Fundamentals összes koncepcióját,
+            és hozzon létre saját művészetét, történetét vagy
+        coursef-2025:
+          title: F tanfolyam
+        coursef-draft:
+          description_short: Ismerje meg a számítástechnika alapjait, és hozzon létre
+            saját műalkotásokat, történeteket és játékokat.
+        csa-self-paced-pl:
+          description_teacher: |-
+            A modul célja azoknak az eszközöknek a megismerése, amelyeket a CSA tanítása során a diákok tanulásának támogatására használnak.
+
+            **Megtanulja a hogyant:**
+
+            -   Navigálás a Code.org weboldalon és a tanári eszközök között.
+            -   Óravázlatok és tanári erőforrások helyének megkeresése és azok használata.
+
+            **Javasolt időtartam:** 1 óra
+          title: Navigálás a Code.org platformon a CSA kísérletben résztvevő tanárok
+            számára
+        csa-u8-dev:
+          title: 'CSA 8. rész: Fejlesztés'
+        csa5-exemplars:
+          title: 5.  rész  - Tárgyak rendszerezése [Exemplars]
+        csd-2017:
+          assignment_family_title: Számítástechnikai Felfedezések
+          description_short: Bevezető számítástechnikai tanfolyam, amely lehetővé
+            teszi, hogy a tanulók eredeti tartalmakat hozzanak létre.
+          description_student: A Számítástechnikai Felfedezések (SZT Felfedezések)
+            egy bevezető tanfolyam, amely lehetővé teszi, hogy a tanulók eredeti tartalmakat
+            hozzanak létre, és hogy a számítástechnika eszközeit használják az alkotás,
+            a kommunikáció, a problémamegoldás és szórakozás során.
+          description_teacher: A Számítástechnikai Felfedezések (SZT Felfedezések)
+            egy bevezető tanfolyam, amely lehetővé teszi, hogy a tanulók eredeti tartalmakat
+            hozzanak létre, és hogy a számítástechnika eszközeit használják az alkotás,
+            a kommunikáció, a problémamegoldás és szórakozás során.
+          title: Számítástechnikai Felfedezések ('17-'18)
+          version_title: "'17-'18"
+        csd-2018:
+          assignment_family_title: Számítástechnikai Felfedezések
+          description_short: Bevezető számítástechnikai tanfolyam, amely lehetővé
+            teszi, hogy a tanulók eredeti tartalmakat hozzanak létre.
+          description_student: A Számítástechnikai Felfedezések (SZT Felfedezések)
+            egy bevezető tanfolyam, amely lehetővé teszi, hogy a tanulók eredeti tartalmakat
+            hozzanak létre, és hogy a számítástechnika eszközeit használják az alkotás,
+            a kommunikáció, a problémamegoldás és szórakozás során.
+          description_teacher: A Számítástechnikai Felfedezések (SZT Felfedezések)
+            egy bevezető tanfolyam, amely lehetővé teszi, hogy a tanulók eredeti tartalmakat
+            hozzanak létre, és hogy a számítástechnika eszközeit használják az alkotás,
+            a kommunikáció, a problémamegoldás és szórakozás során.
+          title: Számítástechnikai Felfedezések ('18-'19)
+          version_title: "'18-'19"
+        csd-2019:
+          description_short: Bevezető számítástechnikai tanfolyam, amely lehetővé
+            teszi, hogy a tanulók eredeti tartalmakat hozzanak létre.
+          description_student: A Számítástechnikai Felfedezések (SZT Felfedezések)
+            egy bevezető tanfolyam, amely lehetővé teszi, hogy a tanulók eredeti tartalmakat
+            hozzanak létre, és hogy a számítástechnika eszközeit használják az alkotás,
+            a kommunikáció, a problémamegoldás és szórakozás során.
+          description_teacher: A Számítástechnikai Felfedezések (SZT Felfedezések)
+            egy bevezető tanfolyam, amely lehetővé teszi, hogy a tanulók eredeti tartalmakat
+            hozzanak létre, és hogy a számítástechnika eszközeit használják az alkotás,
+            a kommunikáció, a problémamegoldás és szórakozás során.
+        csd-2020:
+          description_short: Bevezető számítástechnikai tanfolyam, amely lehetővé
+            teszi, hogy a tanulók eredeti tartalmakat hozzanak létre.
+          description_student: A Számítástechnikai Felfedezések (SZT Felfedezések)
+            egy bevezető tanfolyam, amely lehetővé teszi, hogy a tanulók eredeti tartalmakat
+            hozzanak létre, és hogy a számítástechnika eszközeit használják az alkotás,
+            a kommunikáció, a problémamegoldás és szórakozás során.
+          description_teacher: A Számítástechnikai Felfedezések (SZT Felfedezések)
+            egy bevezető tanfolyam, amely lehetővé teszi, hogy a tanulók eredeti tartalmakat
+            hozzanak létre, és hogy a számítástechnika eszközeit használják az alkotás,
+            a kommunikáció, a problémamegoldás és szórakozás során.
+        csd-2023:
+          title: Számítástechnikai Felfedezések
+        csd-pilot:
+          description_student: A Számítástechnikai Felfedezések (SZT Felfedezések)
+            egy bevezető tanfolyam, amely lehetővé teszi, hogy a tanulók eredeti tartalmakat
+            hozzanak létre, és hogy a számítástechnika eszközeit használják az alkotás,
+            a kommunikáció, a problémamegoldás és szórakozás során.
+        csd3-1819draft:
+          description_student: A 3. Egységben a kódolási tapasztalatszerzés lesz a
+            cél, animáció programozással, interaktív művészettel és játékokkal a Game
+            Labban. Az egység egyszerű formákkal kezdődik és kifinomultabb sprite
+            alapú játékokkkal folytatódik, ugyanazokkal a programozási fogalmakkal
+            és tervezési folyamattal, mint amit az informatikusok nap mint nap használnak.
+            A végső projektben egy személyre szabott, interaktív programot fogsz fejleszteni.
+          description_teacher: A 3. Egységben a kódolási tapasztalatszerzés lesz a
+            cél, animáció programozással, interaktív művészettel és játékokkal a Game
+            Labban. Az egység egyszerű formákkal kezdődik és kifinomultabb sprite
+            alapú játékokkkal folytatódik, ugyanazokkal a programozási fogalmakkal
+            és tervezési folyamattal, mint amit az informatikusok nap mint nap használnak.
+            A végső projektben egy személyre szabott, interaktív programot fogsz fejleszteni.
+        csd4-preview-2021:
+          description_student: A 4. Egység bemutatja az informatika szélesebb körű
+            társadalmi hatásait mutatja be. Egy sor tervezési kihíváson keresztül
+            megtanulod hogyan értsd meg mások igényeit miközben egy megoldást dolgozol
+            ki egy problémára. Az egység második felét egy iteratív csapatprojekt
+            alkotja, amelynek során a csapatoknak lehetőségük van arra, hogy azonosítsanak
+            egy számukra fontos igényt, prototípus megoldásokat készítsenek papíron
+            és az App Labban, és valós felhasználókkal teszteljék a megoldásokat,
+            hogy visszajelzést kapjanak és további iterációt hajtsanak végre.
+          description_teacher: A 4. Egység bemutatja az informatika szélesebb körű
+            társadalmi hatásait mutatja be. Egy sor tervezési kihíváson keresztül
+            megtanulod hogyan értsd meg mások igényeit miközben egy megoldást dolgozol
+            ki egy problémára. Az egység második felét egy iteratív csapatprojekt
+            alkotja, amelynek során a csapatoknak lehetőségük van arra, hogy azonosítsanak
+            egy számukra fontos igényt, prototípus megoldásokat készítsenek papíron
+            és az App Labban, és valós felhasználókkal teszteljék a megoldásokat,
+            hogy visszajelzést kapjanak és további iterációt hajtsanak végre.
+        csd5-preview-2021:
+          description_student: Az 5. Egység az adat fontosságáról szól a problémák
+            megoldása során és kiemeli a számítógépek hogyan segítenek a folyamatban.
+            Az első fejezet az információk számítógépes reprezentációjára használt
+            különböző rendszereket, valamint az ezek használata során felmerülő kihívásokat
+            és kompromisszumokat vizsgálja. A második fejezetben megtudhatja, hogyan
+            használják az adatgyűjteményeket a problémák megoldására, és hogyan segítik
+            a számítógépek ennek a folyamatnak a lépéseit automatizálni. A fejezet
+            annak mérlegelésével záródik, hogy az adat problémák megoldási folyamatát
+            hogyan lehet alkalmazni egy általad választott területen.
+          description_teacher: Az 5. Egység az adat fontosságáról szól a problémák
+            megoldása során és kiemeli a számítógépek hogyan segítenek a folyamatban.
+            Az első fejezet az információk számítógépes reprezentációjára használt
+            különböző rendszereket, valamint az ezek használata során felmerülő kihívásokat
+            és kompromisszumokat vizsgálja. A második fejezetben megtudhatja, hogyan
+            használják az adatgyűjteményeket a problémák megoldására, és hogyan segítik
+            a számítógépek ennek a folyamatnak a lépéseit automatizálni. A fejezet
+            annak mérlegelésével záródik, hogy az adat problémák megoldási folyamatát
+            hogyan lehet alkalmazni egy általad választott területen.
+        csdu6-playground:
+          description_short: 'CSD 6. egység: Péayground. Kérdésekkel forduljon Dan
+            Schneiderhez'
+          description_student: 'CSD 6. egység: Péayground. Kérdésekkel forduljon Dan
+            Schneiderhez'
+          title: 'CSD 6. egység: Playground'
+        csp-2017:
+          assignment_family_title: Számítástechnikai Alapelvek
+          description_short: Ismerd meg az alapvető számítástechnikai fogalmakat!
+          description_student: 2016 őszén mutatkozott be a College Board legújabb
+            AP® (előrehozott felsőfokú) tanfolyama, az AP Számítógép-tudomány alapjai.
+            A tanfolyam bevezeti a tanulókat a számítógép-tudomány alapvető fogalmaiba
+            és arra ösztönzi őket, hogy felfedezzék, hogyan változtathat a számítógép
+            és a technológia a világon. Az előrehozott felsőfokú programként tervezett
+            AP Számítógép-tudomány alapjainak célja a számítógép-tudományi területek
+            vezetőinek képzése, és olyan személyek bevonása, akik hagyományosan alacsonyabb
+            számban voltak jelen, szükséges eszközök és interdiszciplináris lehetőségek
+            felkínálásával.
+          description_teacher: 2016 őszén mutatkozott be a College Board legújabb
+            AP® (előrehozott felsőfokú) tanfolyama, az AP Számítógép-tudomány alapjai.
+            A tanfolyam bevezeti a tanulókat a számítógép-tudomány alapvető fogalmaiba
+            és arra ösztönzi őket, hogy felfedezzék, hogyan változtathat a számítógép
+            és a technológia a világon. Az előrehozott felsőfokú programként tervezett
+            AP Számítógép-tudomány alapjainak célja a számítógép-tudományi területek
+            vezetőinek képzése, és olyan személyek bevonása, akik hagyományosan alacsonyabb
+            számban voltak jelen, szükséges eszközök és interdiszciplináris lehetőségek
+            felkínálásával.
+          title: Számítástechnikai Alapelvek ('17-'18)
+          version_title: "'17-'18"
+        csp-2018:
+          assignment_family_title: Számítástechnikai Alapelvek
+          description_short: Ismerd meg az alapvető számítástechnikai fogalmakat!
+          description_student: 2016 őszén mutatkozott be a College Board legújabb
+            AP® (előrehozott felsőfokú) tanfolyama, az AP Számítógép-tudomány alapjai.
+            A tanfolyam bevezeti a tanulókat a számítógép-tudomány alapvető fogalmaiba
+            és arra ösztönzi őket, hogy felfedezzék, hogyan változtathat a számítógép
+            és a technológia a világon. Az előrehozott felsőfokú programként tervezett
+            AP Számítógép-tudomány alapjainak célja a számítógép-tudományi területek
+            vezetőinek képzése, és olyan személyek bevonása, akik hagyományosan alacsonyabb
+            számban voltak jelen, szükséges eszközök és interdiszciplináris lehetőségek
+            felkínálásával.
+          description_teacher: 2016 őszén mutatkozott be a College Board legújabb
+            AP® (előrehozott felsőfokú) tanfolyama, az AP Számítógép-tudomány alapjai.
+            A tanfolyam bevezeti a tanulókat a számítógép-tudomány alapvető fogalmaiba
+            és arra ösztönzi őket, hogy felfedezzék, hogyan változtathat a számítógép
+            és a technológia a világon. Az előrehozott felsőfokú programként tervezett
+            AP Számítógép-tudomány alapjainak célja a számítógép-tudományi területek
+            vezetőinek képzése, és olyan személyek bevonása, akik hagyományosan alacsonyabb
+            számban voltak jelen, szükséges eszközök és interdiszciplináris lehetőségek
+            felkínálásával.
+          title: Számítástechnikai Alapelvek ('18-'19)
+          version_title: "'18-'19"
+        csp-2019:
+          description_short: Ismerd meg az alapvető számítástechnikai fogalmakat!
+          description_student: 2016 őszén mutatkozott be a College Board legújabb
+            AP® (előrehozott felsőfokú) tanfolyama, az AP Számítógép-tudomány alapjai.
+            A tanfolyam bevezeti a tanulókat a számítógép-tudomány alapvető fogalmaiba
+            és arra ösztönzi őket, hogy felfedezzék, hogyan változtathat a számítógép
+            és a technológia a világon. Az előrehozott felsőfokú programként tervezett
+            AP Számítógép-tudomány alapjainak célja a számítógép-tudományi területek
+            vezetőinek képzése, és olyan személyek bevonása, akik hagyományosan alacsonyabb
+            számban voltak jelen, szükséges eszközök és interdiszciplináris lehetőségek
+            felkínálásával.
+          description_teacher: 2016 őszén mutatkozott be a College Board legújabb
+            AP® (előrehozott felsőfokú) tanfolyama, az AP Számítógép-tudomány alapjai.
+            A tanfolyam bevezeti a tanulókat a számítógép-tudomány alapvető fogalmaiba
+            és arra ösztönzi őket, hogy felfedezzék, hogyan változtathat a számítógép
+            és a technológia a világon. Az előrehozott felsőfokú programként tervezett
+            AP Számítógép-tudomány alapjainak célja a számítógép-tudományi területek
+            vezetőinek képzése, és olyan személyek bevonása, akik hagyományosan alacsonyabb
+            számban voltak jelen, szükséges eszközök és interdiszciplináris lehetőségek
+            felkínálásával.
+        csp-2020:
+          description_short: Ismerd meg az alapvető számítástechnikai fogalmakat!
+        csp-2021:
+          description_short: Ismerd meg az alapvető számítástechnikai fogalmakat!
+        csp-2022:
+          description_short: Ismerd meg az alapvető számítástechnikai fogalmakat!
+        csp-2023:
+          description_short: Ismerd meg az alapvető számítástechnikai fogalmakat!
+        csp-2024:
+          description_short: Ismerd meg az alapvető számítástechnikai fogalmakat!
+        csp-2025:
+          description_short: Ismerd meg az alapvető számítástechnikai fogalmakat!
+          title: Számítástechnikai Alapelvek
+        cspunit4draft:
+          description_short: Adat
+        dance:
+          description_short: Közreműködik Katy Perry, Madonna, J. Balvin, Sia, Keith
+            Urban, Ciara és 25 további előadó!
+          description_student: Kódold le saját táncos bulidat, és oszd meg az ismerőseiddel!
+          description_teacher: Kódold le saját táncos bulidat, és oszd meg az ismerőseiddel!
+        dance-2019:
+          description_short: Kódozzon egy táncpartit, amelyet megoszthat barátaival
+            és családjával. Közreműködik Beyoncé, Harry Styles, Lizzo, Lil Nas X,
+            Selena Gomez, zene a Disney „Encanto,” és több!
+          description_student: Kódold le saját táncos bulidat, és oszd meg az ismerőseiddel!
+          description_teacher: Kódold le saját táncos bulidat, és oszd meg az ismerőseiddel!
+          title: Táncos buli
+        dance-extras:
+          description_student: Egy óra elteltével is folytathatod a bulit további
+            projektötletekkel.
+          description_teacher: Egy óra elteltével is folytathatod a bulit további
+            projektötletekkel.
+        dance-extras-2019:
+          description_student: Egy óra elteltével is folytathatod a bulit további
+            projektötletekkel.
+          description_teacher: Egy óra elteltével is folytathatod a bulit további
+            projektötletekkel.
+          title: Táncolj tovább
+        dance-extras-gallery:
+          description_student: Egy óra elteltével is folytathatod a bulit további
+            projektötletekkel.
+          description_teacher: Egy óra elteltével is folytathatod a bulit további
+            projektötletekkel.
+          title: Táncolj tovább
+        dance-unplugged:
+          title: Offline táncos buli
+        edit-code:
+          description_short: Kód szerkesztése
+          description_student: Kód szerkesztése
+          description_teacher: Kód szerkesztése
+          title: Kód szerkesztése
+        events:
+          description_short: Események
+          description_student: Események
+          description_teacher: Események
+          title: Események
+        explore-data-1-2021:
+          title: Adatvizualizáció
+        express-2017:
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          description_teacher: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          title: Expressz tanfolyam
+        express-2018:
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          description_teacher: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          title: Expressz tanfolyam
+        express-2019:
+          title: Expressz tanfolyam (2019)
+        express-2020:
+          title: Expressz tanfolyam (2020)
+        flappy:
+          description_short: Írd meg a saját Flappy játékod kevesebb, mint 10 perc
+            alatt!
+          description_student: Szeretnéd megírni a saját játékodat kevesebb, mint
+            10 perc alatt? Próbáld ki a Flappy kód gyakorlatot!
+          description_teacher: Szeretnéd megírni a saját játékodat kevesebb, mint
+            10 perc alatt? Próbáld ki a Flappy kód gyakorlatot!
+          title: Flappy kód
+        flappy-impact-study:
+          title: Flappy kód felméréssel
+        frozen:
+          description_short: Használj kódot, és csatlakozz Annához és Elsához, akik
+            felfedezik a jég varázslatos és szépséges világát.
+          description_student: Használjuk a programozást, hogy csatlakozzunk Annához
+            és Elsához, ahogy felfedezik a jég varázsát és szépségét. Hópihéket fogsz
+            készíteni és mintákat ahogy jégkorcsolyázol, és így egy téli csodaországot
+            készítesz, amelyet majd megoszthatsz a barátaiddal!
+          description_teacher: Használjuk a programozást, hogy csatlakozzunk Annához
+            és Elsához, ahogy felfedezik a jég varázsát és szépségét. Hópihéket fogsz
+            készíteni és mintákat ahogy jégkorcsolyázol, és így egy téli csodaországot
+            készítesz, amelyet majd megoszthatsz a barátaiddal!
+          title: Kódolás Annával és Elsával
+        gamelab:
+          title: Játék Labor
+        gumball:
+          description_short: írj egy történetet vagy készíts egy játékot a Gumball
+            Játéklaborban!
+          description_student: írj egy történetet vagy készíts egy játékot a Gumball
+            Játéklaborban!
+          description_teacher: írj egy történetet vagy készíts egy játékot a Gumball
+            Játéklaborban!
+          title: Gumball Játéklabor
+        hello-world-batman:
+          title: Helló világ
+        hello-world-csc:
+          title: Helló világ
+        hello-world-draft:
+          title: '"Helló, világ!"'
+        hello-world-soccer-2022:
+          title: 'Helló Világ: Labdarúgás'
+        hello-world-space-2022:
+          title: 'Helló Világ: Space'
+        hero:
+          description_short: A Minecraft visszatért egy vadonatúj tevékenységgel a
+            Hour of Code játékhoz!
+          description_student: A Minecraft egy vadonatúj programmal tér vissza a Kódolás
+            Órájára! Utazz végig a Minecraft világán kódok segítségével.
+          description_teacher: A Minecraft egy vadonatúj programmal tér vissza a Kódolás
+            Órájára! Utazz végig a Minecraft világán kódok segítségével.
+          title: 'Minecraft: Hős utazás'
+        hoc-impact-study:
+          description_short: Ismerd meg a számítógép-tudomány alapjait közösen a sok
+            szórakoztató karakterrel!
+          title: Klasszikus labirintus felméréssel
+        hour-of-code:
+          description_short: Ismerd meg a számítógép-tudomány alapjait közösen a sok
+            szórakoztató karakterrel!
+          description_student: Próbáld ki az alapszintű számítástechnikát az Angry
+            Birds, Plants vs. Zombies karaktereivel!
+          description_teacher: Próbáld ki az alapszintű számítástechnikát az Angry
+            Birds, Plants vs. Zombies karaktereivel!
+          title: Kódolás órája 2013
+        hourofcode:
+          description_short: Ismerd meg a számítógép-tudomány alapjait közösen a sok
+            szórakoztató karakterrel!
+          description_student: Ismerd meg a számítástechnika alapjait közösen az Angry
+            Birds, Plants vs. Zombies karaktereivel valamint Motkányal a Jégkorszakból!
+          description_teacher: Ismerd meg a számítástechnika alapjait közösen az Angry
+            Birds, Plants vs. Zombies karaktereivel valamint Motkányal a Jégkorszakból!
+          title: Hagyományos labirintus
+        how-ai-works-2023:
+          title: Hogyan működik az MI?
+        iceage:
+          description_short: Mesélj el egy történetet vagy készíts egy játékot a Jégkorszak
+            játéklaborral!
+          description_student: Mesélj el egy történetet vagy készíts egy játékot a
+            Jégkorszak játéklaborral!
+          description_teacher: Mesélj el egy történetet vagy készíts egy játékot a
+            Jégkorszak játéklaborral!
+          title: Jégkorszak játéklabor
+        infinity:
+          description_short: Használd a Játéklabort, hogy megalkoss egy történetet
+            vagy játékot Disney Infinity szereplőkkel.
+          description_student: Használd a Játéklabort, hogy megalkoss egy történetet
+            vagy játékot Disney Infinity szereplőkkel.
+          description_teacher: Használd a Játéklabort, hogy megalkoss egy történetet
+            vagy játékot Disney Infinity szereplőkkel.
+          title: Disney Infinity játéklabor
+        jigsaw:
+          description_short: Próbáld ki a kirakós játék bemutatóját.
+          description_student: Próbáld ki a kirakós játék bemutatóját.
+          description_teacher: Próbáld ki a kirakós játék bemutatóját.
+          title: Kirakós játék
+        mc:
+          description_short: Fedezd fel a Minecraft világát kódolással
+          description_student: Használj blokkokat a programozáshoz és kalandozz el
+            Steve-vel vagy Alexszel a Minecraft világába
+          description_teacher: Használj blokkokat a programozáshoz és kalandozz el
+            Steve-vel vagy Alexszel a Minecraft világába
+          title: Minecraft kaland
+        mike-test:
+          title: A számítógép-tudomány alapjai
+        minecraft:
+          description_short: Programozz állatokat és egyéb Minecraft lényeket a saját
+            Minecraft verziódban.
+          description_student: Programozz állatokat és egyéb Minecraft lényeket a
+            saját Minecraft verziódban.
+          description_teacher: Programozz állatokat és egyéb Minecraft lényeket a
+            saját Minecraft verziódban.
+          title: Minecraft tervező
+        netsim:
+          title: Internet szimulátor
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: Ismerje meg a Computer Science Fundamentals összes koncepcióját,
+            és hozzon létre saját művészetét, történetét vagy
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: Ismerje meg a Computer Science Fundamentals összes koncepcióját,
+            és hozzon létre saját művészetét, történetét vagy
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: Bevezetés a számítástechnikába az előolvasók számára.
+          description_teacher: Az A kurzus számítástechnikai tantervet kínál azoknak
+            az olvasással épp csak ismerkedő gyerekek számára, beleértve akár az óvodásokat
+            is. A diákok megtanulnak programozni olyan parancsokkal, mint a ciklusok
+            és az események. Az ebben a kurzusban bemutatott leckék arra is megtanítják
+            a diákokat, hogy értelmesen együttműködjenek másokkal, vizsgálják meg
+            a különböző problémamegoldó technikákat, a kihívást jelentő feladatok
+            megoldásával kitartóak legyenek, és megismerjék az internetbiztonságot.
+        oceans:
+          title: AI óceánok
+        playlab:
+          description_short: Hozz létre egy történetet vagy készíts egy játékot a
+            Játéklaborral!
+          description_student: Hozz létre egy történetet vagy készíts egy játékot
+            a Játéklaborral!
+          description_teacher: Hozz létre egy történetet vagy készíts egy játékot
+            a Játéklaborral!
+          title: Játéklabor
+        poem-art-2021:
+          title: Versművészet
+        poetry-hoc:
+          description_short: Kódolás órája aktivitás - V2
+          title: Poetry HoC
+        poetry-hoc3:
+          title: Poetry HoC v3
+        pre-express-2017:
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          description_teacher: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+        pre-express-2018:
+          description_student: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+          description_teacher: Ismerje meg a számítástechnika és az internetbiztonság
+            alapjait. A kurzus végén hozd létre saját játékodat vagy történeted, amit
+            megoszthatsz.
+        soccer:
+          description_short: Focimeccs készítése
+          description_teacher: Focimeccs készítése
+          title: Saját focimeccs kódolása
+        sports:
+          description_short: Kombinálj össze különböző sportágakat
+          description_student: Kombinálj össze különböző sportágakat
+          description_teacher: Kombinálj össze különböző sportágakat
+          title: Kódold le a saját sportjátékodat
+        starwars:
+          description_short: Tanulj meg droidokat programozni és készítsd el a saját
+            Star Wars játékodat egy messzi, messzi galaxisban.
+          description_student: Tanulj meg droidokat programozni és készítsd el a saját
+            Star Wars játékodat egy messzi, messzi galaxisban.
+          description_teacher: Tanulj meg droidokat programozni és készítsd el a saját
+            Star Wars játékodat egy messzi, messzi galaxisban.
+          title: 'Star Wars: Egy galaxis építése kóddal (JavaScript)'
+        starwarsblocks:
+          description_short: Tanulj meg droidokat programozni és készítsd el a saját
+            Star Wars játékodat egy messzi, messzi galaxisban.
+          description_student: Tanulj meg droidokat programozni és készítsd el a saját
+            Star Wars játékodat egy messzi, messzi galaxisban.
+          description_teacher: Tanulj meg droidokat programozni és készítsd el a saját
+            Star Wars játékodat egy messzi, messzi galaxisban.
+        step:
+          description_short: Lépésről-lépésre bemutató
+          description_student: Lépésről-lépésre bemutató
+          description_teacher: Lépésről-lépésre bemutató
+          title: Lépés
+        tess-testing-problem-solving-2023:
+          title: Problémamegoldás
+        text-compression:
+          title: Szöveg tömörítése
+        usability:
+          description_student: Válogatás a 4. tanfolyam szakaszaiból a használhatósági
+            teszthez.
+          description_teacher: Válogatás a 4. tanfolyam szakaszaiból a használhatósági
+            teszthez.
+          title: Használhatóság tesztelése
+    resources:
+      curriculum/csd/2017:
+        name: Tanterv
+      curriculum/csd/2018:
+        name: Tanterv
+      curriculum/csd/2019:
+        name: Tanterv
+      curriculum/csd/2020:
+        name: Tanterv
+      teacher_forum/csd/2019:
+        name: Tanári fórum
+      teacher_forum/csd/2020:
+        name: Tanári fórum
+      teacher_forum_6/csd/2017:
+        name: Tanári fórum
+      teacher_forum_6/csd/2018:
+        name: Tanári fórum

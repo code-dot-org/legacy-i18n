@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "face noi {ANIMATION_NAME} sprite la {LOCATION}"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "extra mic",
+        "0.75": "mic",
+        "1.00": "mediu",
+        "2.00": "mare",
+        "3.00": ""
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "extra mic",
+        "0.75": "mic",
+        "1.00": "mediu",
+        "2.00": "mare",
+        "3.00": ""
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": ""
+  },
+  "Dancelab_alternateMoves": {
+    "text": "{GROUP} alternează fiecare {N} \nmăsuri între {MOVE1} și {MOVE2}",
+    "options": {
+      "GROUP": {
+        "sprites": "toate",
+        "\"ALIEN\"": "extratereștrii",
+        "\"BEAR\"": "urșii",
+        "\"CAT\"": "pisicile",
+        "\"DOG\"": "câinii",
+        "\"DUCK\"": "rațele",
+        "\"FROG\"": "toate broaștele",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "toţi ananaşii",
+        "\"ROBOT\"": "toţi roboţii",
+        "\"SHARK\"": "toţi rechinii",
+        "\"SLOTH\"": "leneși",
+        "\"UNICORN\"": "unicorni"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Corpul ca un val",
+        "MOVES.ClapHigh": "Bate din palme sus",
+        "MOVES.Dab": "Mişcare dab",
+        "MOVES.DoubleJam": "Dublă jos",
+        "MOVES.Drop": "Cădere",
+        "MOVES.Floss": "Flutură",
+        "MOVES.Fresh": "Vioi",
+        "MOVES.Clown": "Stil Gangnam",
+        "MOVES.Kick": "Stea",
+        "MOVES.ThisOrThat": "Asta sau aia",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Nici unul"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Corpul ca un val",
+        "MOVES.ClapHigh": "Bate din palme sus",
+        "MOVES.Dab": "Mişcare dab",
+        "MOVES.DoubleJam": "Dublă jos",
+        "MOVES.Drop": "Cădere",
+        "MOVES.Floss": "Flutură",
+        "MOVES.Fresh": "Vioi",
+        "MOVES.Clown": "Stil Gangnam",
+        "MOVES.Kick": "Stea",
+        "MOVES.ThisOrThat": "Asta sau aia",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Nici unul"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "după {TIMESTAMP} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "măsuri",
+        "\"seconds\"": "secunde"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "măsuri",
+        "\"seconds\"": "secunde"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "schimbă {COLOR} {METHOD} cu {AMOUNT}",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "nuanță",
+        "\"saturation\"": "saturație",
+        "\"brightness\"": "luminozitate"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "{GROUP} fă {MOVE} {DIR} tot mereu",
+    "options": {
+      "GROUP": {
+        "sprites": "toate",
+        "\"ALIEN\"": "extratereștrii",
+        "\"BEAR\"": "urșii",
+        "\"CAT\"": "pisicile",
+        "\"DOG\"": "câinii",
+        "\"DUCK\"": "rațele",
+        "\"FROG\"": "toate broaștele",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "toţi ananaşii",
+        "\"ROBOT\"": "toţi roboţii",
+        "\"SHARK\"": "toţi rechinii",
+        "\"SLOTH\"": "leneși",
+        "\"UNICORN\"": "unicorni"
+      },
+      "MOVE": {
+        "\"next\"": "(Următorul)",
+        "\"prev\"": "(Precedentul)",
+        "\"rand\"": "Aleatoriu",
+        "MOVES.Roll": "Corpul ca un val",
+        "MOVES.ClapHigh": "Bate din palme sus",
+        "MOVES.Dab": "Mişcare dab",
+        "MOVES.DoubleJam": "Dublă jos",
+        "MOVES.Drop": "Cădere",
+        "MOVES.Floss": "Flutură",
+        "MOVES.Fresh": "Vioi",
+        "MOVES.Clown": "Stil Gangnam",
+        "MOVES.Kick": "Stea",
+        "MOVES.ThisOrThat": "Asta sau aia",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Nici unul"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "{GROUP} fă {MOVE} {DIR} tot mereu",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "pisicile",
+        "\"SLOTH\"": "leneși"
+      },
+      "MOVE": {
+        "MOVES.Roll": "Corpul ca un val",
+        "MOVES.ClapHigh": "Bate din palme sus",
+        "MOVES.Dab": "Mişcare dab",
+        "MOVES.DoubleJam": "Dublă jos",
+        "MOVES.Drop": "Cădere",
+        "MOVES.Floss": "Flutură",
+        "MOVES.Fresh": "Vioi",
+        "MOVES.Clown": "Stil Gangnam",
+        "MOVES.Kick": "Stea",
+        "MOVES.ThisOrThat": "Asta sau aia",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Nici unul",
+        "\"next\"": "(Următorul)",
+        "\"prev\"": "(Precedentul)",
+        "\"rand\"": "Aleatoriu"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "{SPRITE} fă {MOVE} {DIR} tot mereu",
+    "options": {
+      "MOVE": {
+        "\"next\"": "(Următorul)",
+        "\"prev\"": "(Precedentul)",
+        "\"rand\"": "Aleatoriu",
+        "MOVES.Roll": "Corpul ca un val",
+        "MOVES.ClapHigh": "Bate din palme sus",
+        "MOVES.Dab": "Mişcare dab",
+        "MOVES.DoubleJam": "Dublă jos",
+        "MOVES.Drop": "Cădere",
+        "MOVES.Floss": "Flutură",
+        "MOVES.Fresh": "Vioi",
+        "MOVES.Clown": "Stil Gangnam",
+        "MOVES.Kick": "Stea",
+        "MOVES.ThisOrThat": "Asta sau aia",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Nici unul"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "schimbă {SPRITE} {PROPERTY} cu {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"width\"": "lăţime",
+        "\"height\"": "înălțime",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţie orizontală",
+        "\"y\"": "poziţie verticală"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "schimbă {GROUP} {PROPERTY} cu {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "toate",
+        "\"ALIEN\"": "extratereștrii",
+        "\"BEAR\"": "urșii",
+        "\"CAT\"": "pisicile",
+        "\"DOG\"": "câinii",
+        "\"DUCK\"": "rațele",
+        "\"FROG\"": "toate broaștele",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "toţi ananaşii",
+        "\"ROBOT\"": "toţi roboţii",
+        "\"SHARK\"": "toţi rechinii",
+        "\"SLOTH\"": "leneși",
+        "\"UNICORN\"": "unicorni"
+      },
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"width\"": "lăţime",
+        "\"height\"": "înălțime",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţie orizontală",
+        "\"y\"": "poziţie verticală"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "{GROUP} fă {MOVE} {DIR} o dată",
+    "options": {
+      "GROUP": {
+        "sprites": "toate",
+        "\"ALIEN\"": "extratereștrii",
+        "\"BEAR\"": "urșii",
+        "\"CAT\"": "pisicile",
+        "\"DOG\"": "câinii",
+        "\"DUCK\"": "rațele",
+        "\"FROG\"": "toate broaștele",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "toţi ananaşii",
+        "\"ROBOT\"": "toţi roboţii",
+        "\"SHARK\"": "toţi rechinii",
+        "\"SLOTH\"": "leneși",
+        "\"UNICORN\"": "unicorni"
+      },
+      "MOVE": {
+        "\"rand\"": "Aleatoriu",
+        "MOVES.XBend": "Îndoire",
+        "MOVES.Roll": "Corpul ca un val",
+        "MOVES.XClapSide": "Bate din palme",
+        "MOVES.ClapHigh": "Bate din palme sus",
+        "MOVES.Dab": "Mişcare dab",
+        "MOVES.XFever": "Disco",
+        "MOVES.DoubleJam": "Dublă jos",
+        "MOVES.Drop": "Cădere",
+        "MOVES.Floss": "Flutură",
+        "MOVES.Fresh": "Vioi",
+        "MOVES.Clown": "Stil Gangnam",
+        "MOVES.XHeadHips": "Cap + Şolduri",
+        "MOVES.XHop": "Săritură",
+        "MOVES.XHighKick": "Lovitură",
+        "MOVES.XKnee": "Genunchi",
+        "MOVES.XKneel": "Îngenunchează",
+        "MOVES.XOle": "Ole",
+        "MOVES.XArmsSide": "Întinde",
+        "MOVES.XSlide": "Alunecă",
+        "MOVES.Kick": "Stea",
+        "MOVES.XArmsUp": "Mâini sus",
+        "MOVES.ThisOrThat": "Asta sau aia",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Nici unul"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "{SPRITE} fă {MOVE} {DIR} o dată",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "Aleatoriu",
+        "MOVES.XBend": "Îndoire",
+        "MOVES.Roll": "Corpul ca un val",
+        "MOVES.XClapSide": "Bate din palme",
+        "MOVES.ClapHigh": "Bate din palme sus",
+        "MOVES.Dab": "Mişcare dab",
+        "MOVES.XFever": "Disco",
+        "MOVES.DoubleJam": "Dublă jos",
+        "MOVES.Drop": "Cădere",
+        "MOVES.Floss": "Flutură",
+        "MOVES.Fresh": "Vioi",
+        "MOVES.Clown": "Stil Gangnam",
+        "MOVES.XHeadHips": "Cap + Şolduri",
+        "MOVES.XHop": "Săritură",
+        "MOVES.XHighKick": "Lovitură",
+        "MOVES.XKnee": "Genunchi",
+        "MOVES.XKneel": "Îngenunchează",
+        "MOVES.XOle": "Ole",
+        "MOVES.XArmsSide": "Întinde",
+        "MOVES.XSlide": "Alunecă",
+        "MOVES.Kick": "Stea",
+        "MOVES.XArmsUp": "Mâini sus",
+        "MOVES.ThisOrThat": "Asta sau aia",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Nici unul"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "la fiecare {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "măsuri",
+        "\"seconds\"": "secunde"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "primeşte {RANGE}",
+    "options": {
+      "RANGE": {
+        "\"low\"": "sunet jos",
+        "\"mid\"": "sunet mediu",
+        "\"high\"": "sunet înalt"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "ora curentă {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "măsuri",
+        "\"seconds\"": "secunde"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "dacă {SPRITE} face {DANCE}\n{DO1} {DO2}",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "Bate din palme sus",
+        "MOVES.Clown": "Stil Gangnam",
+        "MOVES.Dab": "Mişcare dab",
+        "MOVES.DoubleJam": "Dublă jos",
+        "MOVES.Drop": "Cădere",
+        "MOVES.Floss": "Flutură",
+        "MOVES.Fresh": "Vioi",
+        "MOVES.Roll": "Corpul ca un val",
+        "MOVES.Kick": "Stea",
+        "MOVES.ThisOrThat": "Asta sau aia",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Nici unul"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "{SPRITE} sare la {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "sus",
+        "{x: 200, y: 300}": "la bază",
+        "{x: 100, y: 200}": "stânga",
+        "{x: 300, y: 200}": "dreapta",
+        "{x: 200, y: 200}": "centru",
+        "{x: 100, y: 100}": "stânga sus",
+        "{x: 300, y: 100}": "dreapta sus",
+        "{x: 100, y: 300}": "stânga jos",
+        "{x: 300, y: 300}": "dreapta jos",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "aleator"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "sari {GROUP} la {LOCATION}",
+    "options": {
+      "GROUP": {
+        "sprites": "toate",
+        "\"ALIEN\"": "extratereștrii",
+        "\"BEAR\"": "urșii",
+        "\"CAT\"": "pisicile",
+        "\"DOG\"": "câinii",
+        "\"DUCK\"": "rațele",
+        "\"FROG\"": "toate broaștele",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "toţi ananaşii",
+        "\"ROBOT\"": "toţi roboţii",
+        "\"SHARK\"": "toţi rechinii",
+        "\"SLOTH\"": "leneși",
+        "\"UNICORN\"": "unicorni"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "sus",
+        "{x: 200, y: 300}": "la bază",
+        "{x: 100, y: 200}": "stânga",
+        "{x: 300, y: 200}": "dreapta",
+        "{x: 200, y: 200}": "centru",
+        "{x: 100, y: 100}": "stânga sus",
+        "{x: 300, y: 100}": "dreapta sus",
+        "{x: 100, y: 300}": "stânga jos",
+        "{x: 300, y: 300}": "dreapta jos",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "aleator"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "schema {GROUP} de forma {FORMAT}",
+    "options": {
+      "GROUP": {
+        "sprites": "toate",
+        "\"ALIEN\"": "extratereștrii",
+        "\"BEAR\"": "urșii",
+        "\"CAT\"": "pisicile",
+        "\"DOG\"": "câinii",
+        "\"DUCK\"": "rațele",
+        "\"FROG\"": "toate broaștele",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "toţi ananaşii",
+        "\"ROBOT\"": "toţi roboţii",
+        "\"SHARK\"": "toţi rechinii",
+        "\"SLOTH\"": "leneși",
+        "\"UNICORN\"": "unicorni"
+      },
+      "FORMAT": {
+        "\"border\"": "margine",
+        "\"inner\"": "pătrat interior",
+        "\"diamond\"": "diamant",
+        "\"circle\"": "cerc",
+        "\"grid\"": "rețea",
+        "\"top\"": "rândul de sus",
+        "\"row\"": "rând",
+        "\"bottom\"": "rândul de jos",
+        "\"left\"": "coloana stângă",
+        "\"column\"": "coloană",
+        "\"right\"": "coloana dreaptă",
+        "\"x\"": "încrucişat",
+        "\"plus\"": "plus",
+        "\"spiral\"": "spirală",
+        "\"infinity\"": "",
+        "\"random\"": "aleator"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "crează un nou {COSTUME} la {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "extraterestru",
+        "\"BEAR\"": "ursi",
+        "\"CAT\"": "pisică",
+        "\"DOG\"": "câine",
+        "\"DUCK\"": "rață",
+        "\"FROG\"": "broaște",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "ananași",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "rechini",
+        "\"SLOTH\"": "leneș",
+        "\"UNICORN\"": "unicorn"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "sus",
+        "{x: 200, y: 300}": "la bază",
+        "{x: 100, y: 200}": "stânga",
+        "{x: 300, y: 200}": "dreapta",
+        "{x: 200, y: 200}": "centru",
+        "{x: 100, y: 100}": "stânga sus",
+        "{x: 300, y: 100}": "dreapta sus",
+        "{x: 100, y: 300}": "stânga jos",
+        "{x: 300, y: 300}": "dreapta jos",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "aleator"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "fă un nou {COSTUME}\nnumit {NAME} la {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "extraterestru",
+        "\"BEAR\"": "ursi",
+        "\"CAT\"": "pisică",
+        "\"DOG\"": "câine",
+        "\"DUCK\"": "rață",
+        "\"FROG\"": "broaște",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "ananași",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "rechini",
+        "\"SLOTH\"": "leneș",
+        "\"UNICORN\"": "unicorn"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "sus",
+        "{x: 200, y: 300}": "la bază",
+        "{x: 100, y: 200}": "stânga",
+        "{x: 300, y: 200}": "dreapta",
+        "{x: 200, y: 200}": "centru",
+        "{x: 100, y: 100}": "stânga sus",
+        "{x: 300, y: 100}": "dreapta sus",
+        "{x: 100, y: 300}": "stânga jos",
+        "{x: 300, y: 300}": "dreapta jos",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "aleator"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "fă {N} noi {COSTUME}\nîn {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "extratereștrii",
+        "\"BEAR\"": "urșii",
+        "\"CAT\"": "pisicile",
+        "\"DOG\"": "câinii",
+        "\"DUCK\"": "rațele",
+        "\"FROG\"": "toate broaștele",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "toţi ananaşii",
+        "\"ROBOT\"": "toţi roboţii",
+        "\"SHARK\"": "toţi rechinii",
+        "\"SLOTH\"": "leneși",
+        "\"UNICORN\"": "unicorni"
+      },
+      "LAYOUT": {
+        "\"border\"": "margine",
+        "\"inner\"": "pătrat interior",
+        "\"diamond\"": "diamant",
+        "\"circle\"": "cerc",
+        "\"grid\"": "rețea",
+        "\"top\"": "rândul de sus",
+        "\"row\"": "rând",
+        "\"bottom\"": "rândul de jos",
+        "\"left\"": "coloana stângă",
+        "\"column\"": "coloană",
+        "\"right\"": "coloana dreaptă",
+        "\"x\"": "încrucişat",
+        "\"plus\"": "plus",
+        "\"spiral\"": "spirală",
+        "\"infinity\"": "",
+        "\"random\"": "aleator"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": "amestecă {COLOR1} şi {COLOR2}"
+  },
+  "Dancelab_randomColor": {
+    "text": "culoare aleatorie"
+  },
+  "Dancelab_setBackground": {
+    "text": "setează culoarea de fundal la {COLOR}"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "setare efect fundal\n{EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Nici unul",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "Aleatoriu",
+        "\"circles\"": "Cercuri",
+        "\"color_cycle\"": "Culori",
+        "\"diamonds\"": "Diamante",
+        "\"disco_ball\"": "Glob de discotecă",
+        "\"fireworks\"": "Artificii",
+        "\"swirl\"": "Hipnotic",
+        "\"kaleidoscope\"": "Caleidoscope",
+        "\"lasers\"": "Ring de dans cu lasere",
+        "\"splatter\"": "Stropi de vopsea",
+        "\"rainbow\"": "Curcubeu",
+        "\"snowflakes\"": "Zăpadă",
+        "\"text\"": "Nume cântec",
+        "\"galaxy\"": "Spaţiu",
+        "\"sparkles\"": "Scântei",
+        "\"spiral\"": "Spirală",
+        "\"disco\"": "Pătrate",
+        "\"stars\"": "Stele"
+      },
+      "PALETTE": {
+        "\"rave\"": "Negru şi alb",
+        "\"cool\"": "Interesant",
+        "\"electronic\"": "Electronic",
+        "\"iceCream\"": "Îngheţată",
+        "\"default\"": "Lumină",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropical",
+        "\"vintage\"": "Vechi",
+        "\"warm\"": "Cald"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "setează efectul de fundal la\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Nici unul",
+        "\"rand\"": "Aleatoriu",
+        "\"circles\"": "Cercuri",
+        "\"quads\"": "Îngeri",
+        "\"color_cycle\"": "Culori",
+        "\"diamonds\"": "Diamante",
+        "\"disco_ball\"": "Glob de discotecă",
+        "\"fireworks\"": "Artificii",
+        "\"flowers\"": "Flori",
+        "\"growing_stars\"": "Stele crescânde",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hipnotic",
+        "\"kaleidoscope\"": "Caleidoscope",
+        "\"lasers\"": "Ring de dans cu lasere",
+        "\"splatter\"": "Stropi de vopsea",
+        "\"rainbow\"": "Curcubeu",
+        "\"ripples_random\"": "Ondulații aleatorii",
+        "\"ripples\"": "Ondulații",
+        "\"snowflakes\"": "Zăpadă",
+        "\"text\"": "Nume cântec",
+        "\"squiggles\"": "Mâzgălituri",
+        "\"galaxy\"": "Spaţiu",
+        "\"sparkles\"": "Scântei",
+        "\"spiral\"": "Spirală",
+        "\"disco\"": "Pătrate",
+        "\"stars\"": "Stele",
+        "\"music_wave\"": "Valuri"
+      },
+      "PALETTE": {
+        "\"rave\"": "Negru şi alb",
+        "\"cool\"": "Interesant",
+        "\"electronic\"": "Electronic",
+        "\"iceCream\"": "Îngheţată",
+        "\"default\"": "Lumină",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropical",
+        "\"vintage\"": "Vechi",
+        "\"warm\"": "Cald"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "setează efectul de fundal la\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Nici unul",
+        "\"rand\"": "Aleatoriu",
+        "\"quads\"": "Îngeri",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "Cercuri",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "Culori",
+        "\"diamonds\"": "Diamante",
+        "\"disco_ball\"": "Glob de discotecă",
+        "\"fireworks\"": "Artificii",
+        "\"flowers\"": "Flori",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "Stele crescânde",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hipnotic",
+        "\"kaleidoscope\"": "Caleidoscope",
+        "\"lasers\"": "Ring de dans cu lasere",
+        "\"splatter\"": "Stropi de vopsea",
+        "\"rainbow\"": "Curcubeu",
+        "\"ripples_random\"": "Ondulații aleatorii",
+        "\"ripples\"": "Ondulații",
+        "\"snowflakes\"": "Zăpadă",
+        "\"text\"": "Nume cântec",
+        "\"galaxy\"": "Spaţiu",
+        "\"sparkles\"": "Scântei",
+        "\"spiral\"": "Spirală",
+        "\"disco\"": "Pătrate",
+        "\"squiggles\"": "Mâzgălituri",
+        "\"starburst\"": "Accelerare",
+        "\"stars\"": "Stele",
+        "\"music_wave\"": "Valuri"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "Negru şi alb",
+        "\"cool\"": "Interesant",
+        "\"electronic\"": "Electronic",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "Îngheţată",
+        "\"default\"": "Lumină",
+        "\"neon\"": "Neon",
+        "\"ocean\"": "Ocean",
+        "\"rainbow\"": "Curcubeu",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "Tropical",
+        "\"twinkling\"": "",
+        "\"vintage\"": "Vechi",
+        "\"warm\"": "Cald",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "setează {SPRITE} la viteza de dans {SPEED}",
+    "options": {
+      "SPEED": {
+        "4": "foarte repede",
+        "2": "repede",
+        "1": "normal",
+        "0.5": "încet",
+        "0.25": "foarte încet"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "setează {GROUP} la viteza de dans {SPEED}",
+    "options": {
+      "GROUP": {
+        "sprites": "toate",
+        "\"ALIEN\"": "extratereștrii",
+        "\"BEAR\"": "urșii",
+        "\"CAT\"": "pisicile",
+        "\"DOG\"": "câinii",
+        "\"DUCK\"": "rațele",
+        "\"FROG\"": "toate broaștele",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "toţi ananaşii",
+        "\"ROBOT\"": "toţi roboţii",
+        "\"SHARK\"": "toţi rechinii",
+        "\"SLOTH\"": "leneși",
+        "\"UNICORN\"": "unicorni"
+      },
+      "SPEED": {
+        "4": "foarte repede",
+        "2": "repede",
+        "1": "normal",
+        "0.5": "încet",
+        "0.25": "foarte încet"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "setează efect pentru planul din faţă {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Nici unul",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "Aleatoriu",
+        "\"bubbles\"": "Baloane",
+        "\"confetti\"": "Confeti",
+        "\"hearts_red\"": "Inimi",
+        "\"music_notes\"": "Note muzicale",
+        "\"pineapples\"": "Ananaşi",
+        "\"pizzas\"": "Piţe",
+        "\"smiling_poop\"": "Căcăţel",
+        "\"rain\"": "Ploaie",
+        "\"floating_rainbows\"": "Curcubeu",
+        "\"smile_face\"": "Zâmbete",
+        "\"spotlight\"": "Reflector",
+        "\"color_lights\"": "Lumini de scenă",
+        "\"raining_tacos\"": "Tacos"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "setează efect pentru planul din faţă {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Nici unul",
+        "\"rand\"": "Aleatoriu",
+        "\"bubbles\"": "Baloane",
+        "\"hearts_colorful\"": "Inimi colorate",
+        "\"confetti\"": "Confeti",
+        "\"emojis\"": "Emoticoane",
+        "\"hearts_red\"": "Inimi",
+        "\"music_notes\"": "Note muzicale",
+        "\"paint_drip\"": "Strop de culoare",
+        "\"pineapples\"": "Ananaşi",
+        "\"pizzas\"": "Piţe",
+        "\"smiling_poop\"": "Căcăţel",
+        "\"rain\"": "Ploaie",
+        "\"floating_rainbows\"": "Curcubeu",
+        "\"smile_face\"": "Zâmbete",
+        "\"spotlight\"": "Reflector",
+        "\"color_lights\"": "Lumini de scenă",
+        "\"exploding_stars\"": "Accelerare",
+        "\"raining_tacos\"": "Tacos"
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "Corpul ca un val",
+        "\"clap_high\"": "Bate din palme sus",
+        "\"dab\"": "Mişcare dab",
+        "\"double_jam\"": "Dublă jos",
+        "\"drop\"": "Cădere",
+        "\"floss\"": "Flutură",
+        "\"fresh\"": "Vioi",
+        "\"clown\"": "Stil Gangnam",
+        "\"kick\"": "Stea",
+        "\"this_or_that\"": "Asta sau aia",
+        "\"thriller\"": "",
+        "\"rest\"": "Nici unul"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "setează {SPRITE} {PROPERTY} la {VAL} ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"width\"": "lăţime",
+        "\"height\"": "înălțime",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţie orizontală",
+        "\"y\"": "poziţie verticală"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "setare {GROUP} {PROPERTY} pe {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "toate",
+        "\"ALIEN\"": "extratereștrii",
+        "\"BEAR\"": "urșii",
+        "\"CAT\"": "pisicile",
+        "\"DOG\"": "câinii",
+        "\"DUCK\"": "rațele",
+        "\"FROG\"": "toate broaștele",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "toţi ananaşii",
+        "\"ROBOT\"": "toţi roboţii",
+        "\"SHARK\"": "toţi rechinii",
+        "\"SLOTH\"": "leneși",
+        "\"UNICORN\"": "unicorni"
+      },
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"width\"": "lăţime",
+        "\"height\"": "înălțime",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţie orizontală",
+        "\"y\"": "poziţie verticală",
+        "\"tint\"": "tentă"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "alege aleatoriu {SPRITE} {PROPERTY}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"width\"": "lăţime",
+        "\"height\"": "înălțime",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţie orizontală",
+        "\"y\"": "poziţie verticală",
+        "\"tint\"": "tentă"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "alege aleatoriu {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "sprites": "toate",
+        "\"ALIEN\"": "extratereștrii",
+        "\"BEAR\"": "urșii",
+        "\"CAT\"": "pisicile",
+        "\"DOG\"": "câinii",
+        "\"DUCK\"": "rațele",
+        "\"FROG\"": "toate broaștele",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "toţi ananaşii",
+        "\"ROBOT\"": "toţi roboţii",
+        "\"SHARK\"": "toţi rechinii",
+        "\"SLOTH\"": "leneși",
+        "\"UNICORN\"": "unicorni"
+      },
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"width\"": "lăţime",
+        "\"height\"": "înălțime",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţie orizontală",
+        "\"y\"": "poziţie verticală",
+        "\"tint\"": "tentă"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "setează {SPRITE} nuanţa la {VAL}"
+  },
+  "Dancelab_setTintEach": {
+    "text": "setează {THIS} nuanţa la {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "toate",
+        "\"ALIEN\"": "extratereștrii",
+        "\"BEAR\"": "urșii",
+        "\"CAT\"": "pisicile",
+        "\"DOG\"": "câinii",
+        "\"DUCK\"": "rațele",
+        "\"FROG\"": "toate broaștele",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "toţi ananaşii",
+        "\"ROBOT\"": "toţi roboţii",
+        "\"SHARK\"": "toţi rechinii",
+        "\"SLOTH\"": "leneși",
+        "\"UNICORN\"": "unicorni"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "setează {THIS} nuanţa la {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "toate",
+        "\"ALIEN\"": "extratereștrii",
+        "\"BEAR\"": "urșii",
+        "\"CAT\"": "pisicile",
+        "\"DOG\"": "câinii",
+        "\"DUCK\"": "rațele",
+        "\"FROG\"": "toate broaștele",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "toţi ananaşii",
+        "\"ROBOT\"": "toţi roboţii",
+        "\"SHARK\"": "toţi rechinii",
+        "\"SLOTH\"": "leneși",
+        "\"UNICORN\"": "unicorni"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "setează {SPRITE} nuanţa la {VAL}"
+  },
+  "Dancelab_setVisible": {
+    "text": "setează {SPRITE} vizibilitatea la {VISIBILITY}",
+    "options": {
+      "VISIBILITY": {
+        "true": "vizibil",
+        "false": "invizibil"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "setează {THIS} vizibilitatea la {VISIBILITY}",
+    "options": {
+      "THIS": {
+        "sprites": "toate",
+        "\"ALIEN\"": "extratereștrii",
+        "\"BEAR\"": "urșii",
+        "\"CAT\"": "pisicile",
+        "\"DOG\"": "câinii",
+        "\"DUCK\"": "rațele",
+        "\"FROG\"": "toate broaștele",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "toţi ananaşii",
+        "\"ROBOT\"": "toţi roboţii",
+        "\"SHARK\"": "toţi rechinii",
+        "\"SLOTH\"": "leneși",
+        "\"UNICORN\"": "unicorni"
+      },
+      "VISIBILITY": {
+        "true": "vizibil",
+        "false": "invizibil"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "{SPRITE} începe {PROPERTY} cu {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"width\"": "lăţime",
+        "\"height\"": "înălțime",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţie orizontală",
+        "\"y\"": "poziţie verticală",
+        "\"tint\"": "tentă"
+      },
+      "RANGE": {
+        "\"bass\"": "sunet jos",
+        "\"mid\"": "sunet mediu",
+        "\"treble\"": "sunet înalt"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "{GROUP} începe {PROPERTY} urmând {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "toate",
+        "\"ALIEN\"": "extratereștrii",
+        "\"BEAR\"": "urșii",
+        "\"CAT\"": "pisicile",
+        "\"DOG\"": "câinii",
+        "\"DUCK\"": "rațele",
+        "\"FROG\"": "toate broaștele",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "toţi ananaşii",
+        "\"ROBOT\"": "toţi roboţii",
+        "\"SHARK\"": "toţi rechinii",
+        "\"SLOTH\"": "leneși",
+        "\"UNICORN\"": "unicorni"
+      },
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"width\"": "lăţime",
+        "\"height\"": "înălțime",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţie orizontală",
+        "\"y\"": "poziţie verticală",
+        "\"tint\"": "tentă"
+      },
+      "RANGE": {
+        "\"bass\"": "sunet jos",
+        "\"mid\"": "sunet mediu",
+        "\"treble\"": "sunet înalt"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "{SPRITE} opreşte {PROPERTY} la {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"width\"": "lăţime",
+        "\"height\"": "înălțime",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţie orizontală",
+        "\"y\"": "poziţie verticală",
+        "\"direction\"": "direcţie de mişcare",
+        "\"tint\"": "tentă"
+      },
+      "RANGE": {
+        "\"bass\"": "sunet jos",
+        "\"mid\"": "sunet mediu",
+        "\"treble\"": "sunet înalt"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "{GROUP} opreşte {PROPERTY} urmând {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "toate",
+        "\"ALIEN\"": "extratereștrii",
+        "\"BEAR\"": "urșii",
+        "\"CAT\"": "pisicile",
+        "\"DOG\"": "câinii",
+        "\"DUCK\"": "rațele",
+        "\"FROG\"": "toate broaștele",
+        "\"MOOSE\"": "toţi elanii",
+        "\"PINEAPPLE\"": "toţi ananaşii",
+        "\"ROBOT\"": "toţi roboţii",
+        "\"SHARK\"": "toţi rechinii",
+        "\"SLOTH\"": "leneși",
+        "\"UNICORN\"": "unicorni"
+      },
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"width\"": "lăţime",
+        "\"height\"": "înălțime",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţie orizontală",
+        "\"y\"": "poziţie verticală",
+        "\"direction\"": "direcţie de mişcare",
+        "\"tint\"": "tentă"
+      },
+      "RANGE": {
+        "\"bass\"": "sunet jos",
+        "\"mid\"": "sunet mediu",
+        "\"treble\"": "sunet înalt"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "tradu {STRING}",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "Valuri",
+        "\"ripples\"": "Ondulații",
+        "\"ripples_random\"": "Ondulații aleatorii",
+        "\"quads\"": "Îngeri",
+        "\"flowers\"": "Flori",
+        "\"popsicles\"": "Acadele",
+        "\"squiggles\"": "Mâzgălituri",
+        "\"growing_stars\"": "Stele crescânde",
+        "\"emojis\"": "Emoticoane",
+        "\"hearts_colorful\"": "Inimi",
+        "\"paint_drio\"": "Strop de culoare",
+        "\"exploding_stars\"": "Accelerare",
+        "\"row_top\"": "rândul de sus",
+        "\"row_bottom\"": "rândul de jos",
+        "\"column_left\"": "coloana stângă",
+        "\"column_right\"": "coloana dreaptă",
+        "\"diamond\"": "diamant",
+        "\"mural\"": "Frescă",
+        "\"safari\"": "Safari",
+        "\"network\"": "Rețea",
+        "\"highway\"": "Autostradă",
+        "\"stream\"": "Flux",
+        "\"tile\"": "Ceramică",
+        "\"shadow\"": "Umbră",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "când {KEY} apăsat(ă)",
+    "options": {
+      "KEY": {
+        "\"up\"": "sus",
+        "\"left\"": "stânga",
+        "\"down\"": "jos",
+        "\"right\"": "dreapta",
+        "\"space\"": "spaţiu",
+        "\"enter\"": "enter",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "când {RANGE} vârf(uri)",
+    "options": {
+      "RANGE": {
+        "0": "sunet jos",
+        "1": "sunet mediu",
+        "2": "sunet înalt"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "configurare"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "configurare"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "",
+        "\"hammer\"": "",
+        "\"peas\"": ""
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "Microscopul are {INPUT1}",
+    "options": {
+      "INPUT1": {
+        "1": "suc de lămâie",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "realizează efectul {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Baloane",
+        "\"confetti\"": "Confeti",
+        "\"hearts\"": "inimi",
+        "\"emojis\"": "Emoji-uri Vesele",
+        "\"rain\"": "ploaie",
+        "\"starburst\"": "Accelerare",
+        "\"glass\"": "Cioburi de Sticlă",
+        "\"twinkling\"": "Licărire"
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "suc de lămâie",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "mare",
+        "\"small\"": "mic"
+      },
+      "COLOR": {
+        "\"blue\"": "albastru",
+        "\"red\"": "roşu"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": "Comunică {VAR1} cu {SPRITE1COSTUME}"
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": "creează {NUM} noi {ANIMATION_NAME} spiriduși {BEHAVIOR}"
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": "reprezintă {NUM} noi {ANIMATION_NAME} spiriduși [BEHAVIOR][2]"
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": "{SPRITE}spune{TEXT1}"
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "mic",
+        "-0.5": "mediu",
+        "-1": "mare"
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "PlaySound {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "boing",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "balon",
+        "'sound://category_collect/clicky_crunch.mp3'": "criză",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "harpă",
+        "'sound://category_digital/jump_7.mp3'": "sari",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "vrajă magică",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "pop",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "praf de stele",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "lovitură tonală",
+        "'sound://category_collect/trill_stings.mp3'": "tril",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "scânteiere"
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "mic",
+        "13": "mediu",
+        "17": "mare"
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "jucător",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "jucător",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "jucător",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "sprite {SPRITE} începe {BEHAVIOR}"
+  },
+  "gamelab_addTarget": {
+    "text": "{SPRITE} obține ținta {TARGET} la {OPT}",
+    "options": {
+      "OPT": {
+        "\"follow\"": "urmărește",
+        "\"avoid\"": "evită"
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "la {N} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "secunde",
+        "\"frames\"": "cadre"
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": "evita țintele"
+  },
+  "gamelab_beginCollectingData": {
+    "text": "începe colectarea datelor {BREAK} valoare {VALUE} cu eticheta {LABEL}"
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": "{SPRITE} ricoșează în {TARGET}"
+  },
+  "gamelab_changePropBy": {
+    "text": "schimbă {SPRITE} {PROPERTY} cu {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţia x",
+        "\"y\"": "poziţia y",
+        "\"direction\"": "direcţie de mişcare",
+        "\"speed\"": "viteză"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION} {SPRITE1} atinge {SPRITE2}",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "când",
+        "\"while\"": "în timp ce"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "când {SPRITE} e apăsat"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "învârtit spre dreapta",
+        "new Behavior(spinning_left, [])": "învârtit spre stânga",
+        "new Behavior(fluttering, [])": "fluturat",
+        "new Behavior(jittering, [])": "tremurat",
+        "new Behavior(wobbling, [])": "clătinat",
+        "new Behavior(wandering, [])": "rătăcit",
+        "new Behavior(patrolling, [])": "patrulare",
+        "new Behavior(moving_west_and_looping, [])": "deplasare către vest și buclă",
+        "new Behavior(moving_east_and_looping, [])": "deplasare către est și buclă",
+        "new Behavior(moving_north_and_looping, [])": "mergând către nord și formarea de bucle",
+        "new Behavior(moving_south_and_looping, [])": "mergând către sud și formarea de bucle"
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "comentariu: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": "număr de {SPRITE}"
+  },
+  "gamelab_createNewSprite": {
+    "text": "face un nou sprite \n numit {NAME} \n cu {COSTUME} \n la {LOCATION}"
+  },
+  "gamelab_destroy": {
+    "text": "elimină {THIS}"
+  },
+  "gamelab_draggable": {
+    "text": "fiind draggable"
+  },
+  "gamelab_drawLine": {
+    "text": "trage o linie {COLOR} {LOC1} {LOC2}"
+  },
+  "gamelab_edgesDisplace": {
+    "text": "marginile blochează {SPRITE} să se deplaseze"
+  },
+  "gamelab_everyInterval": {
+    "text": "la fiecare {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "secunde",
+        "\"frames\"": "cadre"
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": "următoarele ținte"
+  },
+  "gamelab_getAllSprites": {
+    "text": "toate spiritele"
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţia x",
+        "\"y\"": "poziţia y",
+        "\"direction\"": "direcţie de mişcare",
+        "\"tint\"": "tentă",
+        "\"speed\"": "viteză"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "acest",
+        "\"other\"": "alta"
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "ora în {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "secunde",
+        "\"frames\"": "cadre"
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": "{SPRITE} culisează către {LOCATION}"
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "ascend ecranul cu titlu"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": "dacă {NUM} ={VAL}\n{STATEMENT}"
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": "{SPRITE} costum este {COSTUME}"
+  },
+  "gamelab_isKeyPressed": {
+    "text": "{KEY} este apăsată",
+    "options": {
+      "KEY": {
+        "\"up\"": "sus",
+        "\"down\"": "jos",
+        "\"left\"": "stânga",
+        "\"right\"": "dreapta",
+        "\"space\"": "spaţiu",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} atinge marginile"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": "{SPRITE} atinge {TARGET}"
+  },
+  "gamelab_jumpTo": {
+    "text": "{SPRITE} sare la {LOCATION}"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} {KEY} apăsat",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "când",
+        "\"while\"": "în timp ce"
+      },
+      "KEY": {
+        "\"up\"": "sus",
+        "\"down\"": "jos",
+        "\"left\"": "stânga",
+        "\"right\"": "dreapta",
+        "\"space\"": "spaţiu",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "schema {GROUP} de forma {FORMAT}",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "margine",
+        "\"circle\"": "cerc",
+        "\"grid\"": "rețea",
+        "\"top\"": "rândul de sus",
+        "\"row\"": "rând",
+        "\"bottom\"": "rândul de jos",
+        "\"left\"": "coloana stângă",
+        "\"column\"": "coloană",
+        "\"right\"": "coloana dreaptă"
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": "locaţie x: {X} y: {Y}"
+  },
+  "gamelab_locationModifier": {
+    "text": "{DISTANCE} pixeli {DIRECTION} de {LOCATION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Nord",
+        "\"East\"": "Est",
+        "\"South\"": "Sud",
+        "\"West\"": "Vest"
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "locația mouse-ului"
+  },
+  "gamelab_locationOf": {
+    "text": "locaţia {SPRITE}"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "creează {EFFECT} efect cu {NUM} {ANIMATION_NAME} spirite",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "explozie",
+        "\"pop\"": "pop",
+        "\"rain\"": "ploaie",
+        "\"spiral\"": "spirală"
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "face noi {ANIMATION_NAME} sprite la {LOCATION}"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "margine",
+        "\"circle\"": "cerc",
+        "\"grid\"": "rețea",
+        "\"top\"": "rândul de sus",
+        "\"row\"": "rând",
+        "\"bottom\"": "rândul de jos",
+        "\"left\"": "coloana stângă",
+        "\"column\"": "coloană",
+        "\"right\"": "coloana dreaptă"
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": "creează {NUM} noi {ANIMATION_NAME} spirite"
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "creează proiectile\n[ANIMATION_NAME] de la [LOCATION] cu viteza {SPEED} direcția{DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "270": "sus",
+        "90": "jos",
+        "180": "stânga",
+        "0": "dreapta"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "mare",
+        "50": "mediu",
+        "30": "mic"
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "{SPRITE} îndreptat {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "dreapta",
+        "\"left\"": "stânga"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "locația mouse-ului"
+  },
+  "gamelab_moveBackward": {
+    "text": "mută {SPRITE} {DISTANCE} pixeli invers"
+  },
+  "gamelab_moveForward": {
+    "text": "mută {SPRITE} {DISTANCE} pixeli înainte"
+  },
+  "gamelab_moveInDirection": {
+    "text": "mută {SPRITE} {DISTANCE} pixeli {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Nord",
+        "\"East\"": "Est",
+        "\"South\"": "Sud",
+        "\"West\"": "Vest"
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": "mută {SPRITE} pixeli {DISTANCE} spre {TARGET}"
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": "patrulare în sus și în jos"
+  },
+  "gamelab_playSound": {
+    "text": "PlaySound {SOUND}"
+  },
+  "gamelab_playSoundOptions": {
+    "text": "PlaySound {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "accent",
+        "'sound://category_digital/boing_2.mp3'": "boing",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "pop",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "scânteiere",
+        "'sound://category_app/app_button_1.mp3'": "buton",
+        "'sound://category_collect/clicky_crunch.mp3'": "criză",
+        "'sound://category_swish/quick_swing.mp3'": "pendulare",
+        "'sound://category_nature/summer_night_loop.mp3'": "noapte de vară",
+        "'sound://category_background/ocean_waves.mp3'": "valuri de ocean",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "plajă ondulată",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "balon",
+        "'sound://category_animals/bear.mp3'": "ursi",
+        "'sound://category_animals/cat.mp3'": "pisică",
+        "'sound://category_animals/cow.mp3'": "vacă",
+        "'sound://category_animals/pig.mp3'": "porc",
+        "'sound://category_animals/sheep.mp3'": "oaie",
+        "'sound://category_animals/goat.mp3'": "capră",
+        "'sound://category_animals/chicken.mp3'": "gaina",
+        "'sound://category_animals/rooster.mp3'": "cocoș",
+        "'sound://category_animals/elephant.mp3'": "elefant",
+        "'sound://category_animals/dolphin.mp3'": "delfin",
+        "'sound://category_nature/thunderstorm_1.mp3'": "furtună cu trăsnete",
+        "'sound://category_animals/chick.mp3'": "puicuță",
+        "'sound://category_animals/dog.mp3'": "câine",
+        "'sound://category_animals/tiger.mp3'": "tigru",
+        "'sound://category_collect/trill_stings.mp3'": "tril",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "harpă",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "atingere",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "lovitură tonală",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "tranziție robotică",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "praf de stele",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "navă extraterestră",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "vrajă magică",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "selectează",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "bass neuzual",
+        "'sound://category_digital/jump_7.mp3'": "sari"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "PlaySound {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "claxon pnematic",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "aplauze",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "cântec",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "aclamare",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "lovitură",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "două fluiere",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": "fluier"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "PlaySound {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "gaura neagră",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "grup de buline",
+        "'sound://category_space/Carina_SFX.mp3'": "carina",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "casiopeea",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "nebuloasa crabului",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "",
+        "'sound://category_space/Launch_SFX.mp3'": "lansare",
+        "'sound://category_space/Lift_Off.mp3'": "lansare",
+        "'sound://category_space/Pillars_SFX.mp3'": "stâlpi",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "inel sudic",
+        "'sound://category_space/Supernova_SFX.mp3'": "supernova",
+        "'sound://category_space/Tycho_SFX.mp3'": "tycho",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "mutare cu tastele săgeată",
+        "new Behavior(driving_with_arrow_keys, [])": "condus cu tastele cu săgeți",
+        "draggable()": "fiind draggable"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "îndreaptă {SPRITE} {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Nord",
+        "\"East\"": "Est",
+        "\"South\"": "Sud",
+        "\"West\"": "Vest"
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "afişează {TEXT}"
+  },
+  "gamelab_randColor": {
+    "text": "culoare aleatorie"
+  },
+  "gamelab_randomColor": {
+    "text": "culoare aleatorie"
+  },
+  "gamelab_randomLocation": {
+    "text": "locație aleatorie"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "{SPRITE} opreşte totul"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "obiectul {SPRITE} opreşte {BEHAVIOR}"
+  },
+  "gamelab_removeTint": {
+    "text": "elimină culoarea din {THIS}"
+  },
+  "gamelab_repeatForever": {
+    "text": "repetă pentru totdeauna"
+  },
+  "gamelab_resetTimer": {
+    "text": ""
+  },
+  "gamelab_setAnimation": {
+    "text": "schimbă costumul {THIS} cu {ANIMATION}"
+  },
+  "gamelab_setBackground": {
+    "text": "setează culoarea de fundal la {COLOR}"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "setează fundalul cu {IMG}",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "peșteră",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "oraș",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "iarbă continuă",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "instanţă",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "deșert",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "drum în deșert",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "pământ de fermă",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "iarbă plutitoare",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "fațada casei",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "galaxie",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "rețea",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "bucătărie",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "sufragerie",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "păpajiște",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "vedere la parc",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "pini",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "curcubeu",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "SF",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "teren de fotbal",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "scenă",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "stele",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "sundae",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "soare și curcubeu",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "averse de soare",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "teren de tenis",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "insula arborilor",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "subteran",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "subacvatic",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "iarna",
+        "undefined": "nici unul"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "setează fundalul cu {IMG}"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "setează dimensiunea implicită a noului spiriduș la {SIZE}",
+    "options": {
+      "SIZE": {
+        "100": "mare",
+        "75": "mediu",
+        "50": "mic",
+        "25": "extra mic"
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "realizează efectul {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Baloane",
+        "\"confetti\"": "Confeti",
+        "\"hearts\"": "inimi",
+        "\"emojis\"": "Emoji-uri Vesele",
+        "\"rain\"": "ploaie",
+        "\"starburst\"": "Accelerare",
+        "\"glass\"": "Cioburi de Sticlă",
+        "\"twinkling\"": "Licărire"
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": "solicită utilizatorului {QUESTION} pentru variabila {VAR}"
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": ""
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": "solicită utilizatorului {QUESTION} pentru variabila [VAR][VAR] cu variantele {A}{B}{C}"
+  },
+  "gamelab_setProp": {
+    "text": "setează {SPRITE} {PROPERTY} la {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţia x",
+        "\"y\"": "poziţia y",
+        "\"direction\"": "direcţie de mişcare",
+        "\"speed\"": "viteză"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "setează {SPRITE} {PROPERTY} la {SIZE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "dimensiune"
+      },
+      "SIZE": {
+        "100": "mare",
+        "75": "mediu",
+        "50": "mic",
+        "25": "extra mic"
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "setează {SPRITE} {PROPERTY} la {N}%",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"width\"": "lăţime",
+        "\"height\"": "înălțime"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "1": "",
+        "3": "încet",
+        "5": "normal",
+        "7": "repede",
+        "9": ""
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "schimbă culoarea {THIS} cu {COLOR}"
+  },
+  "gamelab_setupScoreboard": {
+    "text": "tablou de marcaj cu tragere la sorți\n{SPRITE1COSTUME}scor{VAR1}{SPRITE2COSTUME}scor{VAR2}țintă{SPRITE3COSTUME}"
+  },
+  "gamelab_setupSim": {
+    "text": "configurează simularea cu\n{SPRITE1N}{SPRITE1COSTUME}viteză{SPRITE1SPEED}\n{SPRITE2N}{SPRITE2COSTUME}viteză{SPRITE2SPEED}\nstrângând\n{SPRITE3N}{SPRITE3COSTUME}"
+  },
+  "gamelab_showTitleScreen": {
+    "text": "arată ecranul titlu {BREAK} titlu {TITLE} text {SUBTITLE}"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION} {SPRITE} apăsat",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "când",
+        "\"while\"": "în timp ce"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": "{SPRITE}spune{SPEECH}"
+  },
+  "gamelab_spriteSayTime": {
+    "text": "{SPRITE}spune{TEXT1}timp de{NUM}secunde"
+  },
+  "gamelab_spriteThink": {
+    "text": ""
+  },
+  "gamelab_spriteThinkTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"Time to make friends with the sheep.\"": "",
+        "\"She'll never recognize me now.\"": "",
+        "\"This costume keeps me warm.\"": "",
+        "\"I am actually a wolf.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm feeling sleepy.\"": "",
+        "\"No one could ever beat me.\"": "",
+        "\"I've done this race before.\"": "",
+        "\"My feet are bigger than Turtle's feet.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm so hungry.\"": "",
+        "\"I'm a visitor in this town.\"": "",
+        "\"If we share, we'll all have something to eat. \"": "",
+        "\"I'll trick everyone into giving me their food.\"": ""
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": "{SPRITE}începe să evite{TARGET}"
+  },
+  "gamelab_startFollowing": {
+    "text": "{SPRITE}începe să urmărească {TARGET}"
+  },
+  "gamelab_startGliding": {
+    "text": "{SPRITE} începe să gliseze"
+  },
+  "gamelab_stopAvoiding": {
+    "text": "{SPRITE} se oprește să evite alte spirite"
+  },
+  "gamelab_stopCollectingData": {
+    "text": "oprește colectarea datelor"
+  },
+  "gamelab_stopFollowing": {
+    "text": "{SPRITE} se oprește să urmărească alte spirite"
+  },
+  "gamelab_stopGliding": {
+    "text": "{SPRITE} se oprește din glisare"
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": "acrobatică"
+  },
+  "gamelab_turn": {
+    "text": "întoarce {SPRITE} {DIRECTION} {N} grade",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "dreapta",
+        "\"left\"": "stânga"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": "afișare ecran titlu {BREAK} titlu {TITLE} culoare {COLOR}"
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": "când se răspunde la toate mesajele"
+  },
+  "gamelab_whenDownArrow": {
+    "text": "când săgeata jos este apăsată"
+  },
+  "gamelab_whenKey": {
+    "text": "când {KEY} apăsat(ă)",
+    "options": {
+      "KEY": {
+        "\"up\"": "sus",
+        "\"down\"": "jos",
+        "\"left\"": "stânga",
+        "\"right\"": "dreapta",
+        "\"space\"": "spaţiu",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "când săgeata stânga este apăsată"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": "când se răspunde la {VAR}"
+  },
+  "gamelab_whenRightArrow": {
+    "text": "când săgeata dreapta este apăsată"
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": "când {SPRITE} sunt create"
+  },
+  "gamelab_whenTouching": {
+    "text": "când {SPRITE1} atinge {SPRITE2}"
+  },
+  "gamelab_whenUpArrow": {
+    "text": "când săgeata sus este apăsată"
+  },
+  "gamelab_whileDownArrow": {
+    "text": "în timp ce săgeata jos este apăsată"
+  },
+  "gamelab_whileKey": {
+    "text": "cât timp {KEY} apăsat(ă)",
+    "options": {
+      "KEY": {
+        "\"up\"": "sus",
+        "\"down\"": "jos",
+        "\"left\"": "stânga",
+        "\"right\"": "dreapta",
+        "\"space\"": "spaţiu",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "în timp ce săgeata stânga este apăsată"
+  },
+  "gamelab_whileRightArrow": {
+    "text": "în timp ce săgeata dreapta este apăsată"
+  },
+  "gamelab_whileTouching": {
+    "text": "cât timp {SPRITE1} atinge {SPRITE2}"
+  },
+  "gamelab_whileUpArrow": {
+    "text": "în timp ce săgeata sus este apăsată"
+  },
+  "gamelab_withPercentChance": {
+    "text": "dacă {NUM}% probabilitatea\n{STATEMENT}"
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": "{NUM} șansă\n{STATEMENT}",
+    "options": {
+      "NUM": {
+        "90": "foarte sus",
+        "75": "mare",
+        "50": "50/50",
+        "25": "mic",
+        "10": "foarte jos"
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": "coordonatele x ale {SPRITE}"
+  },
+  "gamelab_yLocationOf": {
+    "text": "coordonatele y ale {SPRITE}"
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "{GROUP} alternează fiecare {N} \nmăsuri între {MOVE1} și {MOVE2}",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Corpul ca un val",
+        "MOVES.ClapHigh": "Bate din palme sus",
+        "MOVES.Dab": "Mişcare dab",
+        "MOVES.DoubleJam": "Dublă jos",
+        "MOVES.Drop": "Cădere",
+        "MOVES.Floss": "Flutură",
+        "MOVES.Fresh": "Vioi",
+        "MOVES.Clown": "Stil Gangnam",
+        "MOVES.Kick": "Stea",
+        "MOVES.ThisOrThat": "Asta sau aia",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Nici unul"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Corpul ca un val",
+        "MOVES.ClapHigh": "Bate din palme sus",
+        "MOVES.Dab": "Mişcare dab",
+        "MOVES.DoubleJam": "Dublă jos",
+        "MOVES.Drop": "Cădere",
+        "MOVES.Floss": "Flutură",
+        "MOVES.Fresh": "Vioi",
+        "MOVES.Clown": "Stil Gangnam",
+        "MOVES.Kick": "Stea",
+        "MOVES.ThisOrThat": "Asta sau aia",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Nici unul"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "(Următorul)",
+        "\"prev\"": "(Precedentul)",
+        "\"rand\"": "Aleatoriu",
+        "MOVES.Roll": "Corpul ca un val",
+        "MOVES.ClapHigh": "Bate din palme sus",
+        "MOVES.Dab": "Mişcare dab",
+        "MOVES.DoubleJam": "Dublă jos",
+        "MOVES.Drop": "Cădere",
+        "MOVES.Floss": "Flutură",
+        "MOVES.Fresh": "Vioi",
+        "MOVES.Clown": "Stil Gangnam",
+        "MOVES.Kick": "Stea",
+        "MOVES.ThisOrThat": "Asta sau aia",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Nici unul"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "schimbă {GROUP} {PROPERTY} cu {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"width\"": "lăţime",
+        "\"height\"": "înălțime",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţie orizontală",
+        "\"y\"": "poziţie verticală"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "centru",
+        "{x: 200, y: 100}": "sus",
+        "{x: 200, y: 300}": "la bază",
+        "{x: 100, y: 200}": "stânga",
+        "{x: 300, y: 200}": "dreapta",
+        "{x: 100, y: 100}": "stânga sus",
+        "{x: 300, y: 100}": "dreapta sus",
+        "{x: 100, y: 300}": "stânga jos",
+        "{x: 300, y: 300}": "dreapta jos",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "aleator"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "fă {N} noi {COSTUME}\nîn {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "margine",
+        "\"inner\"": "pătrat interior",
+        "\"diamond\"": "diamant",
+        "\"circle\"": "cerc",
+        "\"grid\"": "rețea",
+        "\"top\"": "rândul de sus",
+        "\"row\"": "rând",
+        "\"bottom\"": "rândul de jos",
+        "\"left\"": "coloana stângă",
+        "\"column\"": "coloană",
+        "\"right\"": "coloana dreaptă",
+        "\"x\"": "încrucişat",
+        "\"plus\"": "plus",
+        "\"spiral\"": "spirală",
+        "\"infinity\"": "",
+        "\"random\"": "aleator"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "setează efectul de fundal la\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Nici unul",
+        "\"rand\"": "Aleatoriu",
+        "\"quads\"": "Îngeri",
+        "\"disco_ball\"": "Glob de discotecă",
+        "\"fireworks\"": "Artificii",
+        "\"growing_stars\"": "Stele crescânde",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hipnotic",
+        "\"kaleidoscope\"": "Caleidoscope",
+        "\"lasers\"": "Ring de dans cu lasere",
+        "\"splatter\"": "Stropi de vopsea",
+        "\"snowflakes\"": "Zăpadă",
+        "\"squiggles\"": "Mâzgălituri",
+        "\"galaxy\"": "Spaţiu",
+        "\"sparkles\"": "Scântei",
+        "\"spiral\"": "Spirală",
+        "\"stars\"": "Stele"
+      },
+      "PALETTE": {
+        "\"rave\"": "Negru şi alb",
+        "\"cool\"": "Interesant",
+        "\"electronic\"": "Electronic",
+        "\"iceCream\"": "Îngheţată",
+        "\"default\"": "Lumină",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropical",
+        "\"vintage\"": "Vechi",
+        "\"warm\"": "Cald"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "setare {GROUP} {PROPERTY} pe {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"width\"": "lăţime",
+        "\"height\"": "înălțime",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţie orizontală",
+        "\"y\"": "poziţie verticală",
+        "\"tint\"": "tentă"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "alege aleatoriu {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"width\"": "lăţime",
+        "\"height\"": "înălțime",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţie orizontală",
+        "\"y\"": "poziţie verticală",
+        "\"tint\"": "tentă"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "sprite {SPRITE} începe {BEHAVIOR}"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţia x",
+        "\"y\"": "poziţia y",
+        "\"direction\"": "direcţie de mişcare"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "sus",
+        "{x: 200, y: 300}": "la bază",
+        "{x: 100, y: 200}": "stânga",
+        "{x: 300, y: 200}": "dreapta",
+        "{x: 200, y: 200}": "centru",
+        "{x: 100, y: 100}": "stânga sus",
+        "{x: 300, y: 100}": "dreapta sus",
+        "{x: 100, y: 300}": "stânga jos",
+        "{x: 300, y: 300}": "dreapta jos",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "Aleatoriu"
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţia x",
+        "\"y\"": "poziţia y",
+        "\"direction\"": "direcţie de mişcare"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": "{SPRITE} este în prezent {BEHAVIOR}"
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "culoare aleatorie"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "obiectul {SPRITE} opreşte {BEHAVIOR}"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "oraș",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "iarbă continuă",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "drum în deșert",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "pământ de fermă",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "iarbă plutitoare",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "fațada casei",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "bucătărie",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "sufragerie",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "păpajiște",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "vedere la parc",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "pini",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "teren de fotbal",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "scenă",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "sundae",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "soare și curcubeu",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "averse de soare",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "teren de tenis",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "insula arborilor",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "subteran"
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "dimensiune",
+        "\"rotation\"": "rotație",
+        "\"x\"": "poziţia x",
+        "\"y\"": "poziţia y",
+        "\"direction\"": "direcţie de mişcare"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "dreapta",
+        "\"left\"": "stânga"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "",
+        "\"below\"": ""
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "nou {COSTUME} sprite la {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "sus",
+        "{x: 200, y: 300}": "la bază",
+        "{x: 100, y: 200}": "stânga",
+        "{x: 300, y: 200}": "dreapta",
+        "{x: 200, y: 200}": "centru",
+        "{x: 100, y: 100}": "stânga sus",
+        "{x: 300, y: 100}": "dreapta sus",
+        "{x: 100, y: 300}": "stânga jos",
+        "{x: 300, y: 300}": "dreapta jos",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "Aleatoriu"
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "când {SPRITE} e apăsat"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "când {KEY} apăsat(ă)",
+    "options": {
+      "KEY": {
+        "\"up\"": "săgeată în sus",
+        "\"down\"": "săgeată în jos",
+        "\"left\"": "săgeată la stânga",
+        "\"right\"": "săgeată dreapta",
+        "\"space\"": "",
+        "\"w\"": "V",
+        "\"a\"": "A",
+        "\"s\"": "S",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "săgeată în sus",
+        "\"down\"": "săgeată în jos",
+        "\"left\"": "săgeată la stânga",
+        "\"right\"": "săgeată dreapta",
+        "\"space\"": "",
+        "\"w\"": "V",
+        "\"a\"": "A",
+        "\"s\"": "S",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": "când se face clic cu mouse-ul"
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "săgeată în sus",
+        "\"down\"": "săgeată în jos",
+        "\"left\"": "săgeată la stânga",
+        "\"right\"": "săgeată dreapta",
+        "\"space\"": ""
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "Microscopul are {INPUT1}",
+    "options": {
+      "INPUT1": {
+        "1": "suc de lămâie",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "suc de lămâie",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "solid",
+        "new Behavior(liquid, [])": "lichid",
+        "new Behavior(wandering, [])": "gaz"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "Aplică {COSTUME} la {BEHAVIOR} comportament",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "particulă solidă",
+        "\"liquid\"": "particulă lichidă",
+        "\"gas\"": "particulă de gaz"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "particulă solidă",
+        "\"liquid\"": "particulă lichidă",
+        "\"gas\"": "particulă de gaz"
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "",
+        "\"beaded\"": "",
+        "\"brick\"": "cărămidă",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "foc",
+        "\"flowers\"": "flori",
+        "\"gilded\"": "",
+        "\"hearts\"": "inimi",
+        "\"iceCream\"": "Îngheţată",
+        "\"leaves\"": "frunze",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "curcubeu",
+        "\"stars\"": "stele",
+        "\"swirls\"": "",
+        "\"waves\"": "valuri",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": "adaugă rând {LINE}"
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": "text animat"
+  },
+  "Poetry_destroy": {
+    "text": "elimină {ANIMATION_NAME}"
+  },
+  "Poetry_glideTo": {
+    "text": "{SPRITE} culisează către {LOCATION}"
+  },
+  "Poetry_hideText": {
+    "text": "ascunde text"
+  },
+  "Poetry_makeBurst": {
+    "text": "creează {EFFECT} efect cu {NUM} {ANIMATION_NAME} spirite",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "explozie",
+        "\"pop\"": "pop",
+        "\"rain\"": "ploaie",
+        "\"spiral\"": "spirală"
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "face noi {ANIMATION_NAME} sprite la {LOCATION}"
+  },
+  "Poetry_makeNumSprites": {
+    "text": "creează {NUM} noi {ANIMATION_NAME} spirite"
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "Calm",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "foc de tabără",
+        "\"sound://category_nature/rain_loop.mp3\"": "Burniță",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "pădure",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "Bântuit",
+        "\"sound://category_background/inside_plane.mp3\"": "Murmurat",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "Misiune",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "noapte",
+        "\"sound://category_background/ocean_waves.mp3\"": "ocean",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "pădure tropicală",
+        "\"sound://category_background/repitition.mp3\"": "Călărit",
+        "\"sound://category_background/wavering_wind.mp3\"": "somnoros",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "încet",
+        "\"sound://category_background/waterfall.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "PlaySound {SOUND}",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "clopot",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "boing",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "balon",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "Pălăvrăgeală",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "Dezumfla",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "Eșec",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "Fâlfâit",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "sari",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "lumină",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "Poof",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "Scanare",
+        "\"sound://category_background/typewriter.mp3\"": "Mașină de scris",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "Plin de viață",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "Câștig",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "Vârtej",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": "Clopoței de vânt"
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": "seteazu autorul {AUTHOR}"
+  },
+  "Poetry_setBackground": {
+    "text": "setează culoarea de fundal la {COLOR}"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "setează fundalul în {EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "Înflorit",
+        "\"bubbles\"": "Baloane",
+        "\"clouds\"": "înnorat",
+        "\"confetti\"": "Confeti",
+        "\"darkCircles\"": "Atenuare",
+        "\"fadeColors\"": "Glazurat",
+        "\"hearts\"": "inimi",
+        "\"space\"": "Spaţiu",
+        "\"rain\"": "ploaie",
+        "\"ripples\"": "Ondulații",
+        "\"colors\"": "Culori",
+        "\"stars\"": "Stele",
+        "\"squiggles\"": "Mâzgălituri"
+      },
+      "PALETTE": {
+        "\"autumn\"": "Toamnă",
+        "\"sunrise\"": "Zori",
+        "\"sunset\"": "Amurg",
+        "\"grayscale\"": "Cenușii",
+        "\"ocean\"": "ocean",
+        "\"rainbow\"": "curcubeu",
+        "\"roses\"": "Trandafiri",
+        "\"sky\"": "Cer",
+        "\"spring\"": "primăvară",
+        "\"summer\"": "Vară",
+        "\"winter\"": "iarna"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "setează fundalul cu {IMG}"
+  },
+  "Poetry_setFont": {
+    "text": "stabilește fontul {FONT}",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "Arial",
+        "\"Arial Black\"": "Arial Bold",
+        "\"Courier\"": "Courier",
+        "\"Cursive\"": "Scris de mână",
+        "\"Impact\"": "Impact\n",
+        "\"Georgia\"": "Georgia",
+        "\"Times\"": "Times"
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": "stabilește culoarea fontului{FILL}"
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "realizează efectul {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Baloane",
+        "\"confetti\"": "Confeti",
+        "\"hearts\"": "inimi",
+        "\"emojis\"": "Emoji-uri Vesele",
+        "\"rain\"": "ploaie",
+        "\"starburst\"": "Accelerare",
+        "\"glass\"": "Cioburi de Sticlă",
+        "\"twinkling\"": "Licărire"
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": "stabilește dimensiunea {SPRITE} la {VAL}"
+  },
+  "Poetry_setTextEffect": {
+    "text": "stabilește efectul textului {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "atenuează",
+        "\"flyLeft\"": "zboară de la stânga",
+        "\"flyRight\"": "zboară de la dreapta",
+        "\"flyTop\"": "zboară de sus",
+        "\"flyBottom\"": "zboară de jos",
+        "\"typewriter\"": "Mașină de scris"
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": "stabilește titlul {TITLE}"
+  },
+  "Poetry_startBehavior": {
+    "text": "spiridușul {ANIMATION_NAME} începe {BEHAVIOR}",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "fluturat",
+        "\"growing\"": "creștere",
+        "\"jittering\"": "tremurat",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "micșorare",
+        "\"spinning_left\"": "învârtit spre stânga",
+        "\"spinning_right\"": "învârtit spre dreapta",
+        "\"swimming_left_and_right\"": "înot",
+        "\"wandering\"": "rătăcit",
+        "\"wobbling\"": "clătinat"
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "spiridușul {ANIMATION_NAME} oprește {BEHAVIOR}",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "fluturat",
+        "\"growing\"": "creștere",
+        "\"jittering\"": "tremurat",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "micșorare",
+        "\"spinning_left\"": "învârtit spre stânga",
+        "\"spinning_right\"": "învârtit spre dreapta",
+        "\"swimming_left_and_right\"": "înot",
+        "\"wandering\"": "rătăcit",
+        "\"wobbling\"": "clătinat",
+        "\"all\"": "--toate comportamentele--"
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "când apare linia {N}",
+    "options": {
+      "N": {
+        "0": "",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "învârtit spre dreapta",
+        "new Behavior(spinning_left, [])": "învârtit spre stânga",
+        "new Behavior(fluttering, [])": "fluturat",
+        "new Behavior(jittering, [])": "tremurat",
+        "new Behavior(wobbling, [])": "clătinat",
+        "new Behavior(wandering, [])": "rătăcit",
+        "new Behavior(patrolling, [])": "patrulare"
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": "trage binar {BIN}"
+  },
+  "binary_drawBinScreen": {
+    "text": ""
+  },
+  "binary_drawDec": {
+    "text": "desena zecimal {DEC}"
+  },
+  "binary_drawPixelHere": {
+    "text": "setează pixel {VAL}",
+    "options": {
+      "VAL": {
+        "1": "pornit",
+        "0": "oprit",
+        "\"toggle\"": "comută"
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": "trage șir {STR}"
+  },
+  "binary_goTo": {
+    "text": "sari la {LOC}"
+  },
+  "binary_goToHome": {
+    "text": "sari stânga sus"
+  },
+  "binary_gridSize": {
+    "text": "setează dimensiunea grilei {SIZE}"
+  },
+  "binary_move": {
+    "text": "mută {DIR}",
+    "options": {
+      "DIR": {
+        "\"up\"": "sus",
+        "\"down\"": "jos",
+        "\"left\"": "stânga",
+        "\"right\"": "dreapta"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "când {KEY} apăsat(ă)",
+    "options": {
+      "KEY": {
+        "\"up\"": "sus",
+        "\"down\"": "jos",
+        "\"left\"": "stânga",
+        "\"right\"": "dreapta",
+        "\"space\"": "spaţiu",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "dacă drumul {DIR}\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "inainte",
+        "'right'": "în dreapta ",
+        "'left'": "în stânga "
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "dacă stă pe {TYPE}{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "coral albastru",
+        "'redCoralBlock'": "coral roșu",
+        "'sand'": "nisip",
+        "'wool_blue'": "apă adâncă",
+        "'planksOak'": "cherestea de stejar",
+        "'seaLantern'": ""
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "dacă stă pe {TYPE}{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'sand'": "nisip",
+        "'darkPrismarine'": "prismarin întunecat",
+        "'seaLantern'": ""
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "mută înainte"
+  },
+  "craft_placeBlock": {
+    "text": "așază {blockType}",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "stejar dungat",
+        "\"strippedDarkOak\"": "stejar dungat întunecat",
+        "\"stoneBricks\"": "cărămizi de piatră",
+        "\"mossyStoneBricks\"": "cărămizi de piatră cu muşchi",
+        "\"crackedStoneBricks\"": "cărămizi de piatra crăpate",
+        "\"chiseledStoneBricks\"": "cărămizi decorative",
+        "\"blueCoralBlock\"": "bloc de coral albastru",
+        "\"pinkCoralBlock\"": "bloc de coral roz",
+        "\"magentaCoralBlock\"": "bloc de coral maro",
+        "\"redCoralBlock\"": "bloc de coral roşu",
+        "\"yellowCoralBlock\"": "bloc de coral galben",
+        "\"blueDeadCoralBlock\"": "bloc mort de coral albastru",
+        "\"pinkDeadCoralBlock\"": "bloc mort de coral roz",
+        "\"magentaDeadCoralBlock\"": "bloc mort de coral maro",
+        "\"readDeadCoralBlock\"": "bloc mort de coral roşu",
+        "\"yellowDeadCoralBlock\"": "bloc mort de coral galben",
+        "\"prismarine\"": "prismarin",
+        "\"darkPrismarine\"": "prismarin întunecat",
+        "\"seaLantern\"": "",
+        "\"packedIce\"": "gheaţă împachetată",
+        "\"blueIce\"": "gheaţă albastră",
+        "\"blackConcrete\"": "beton negru",
+        "\"seaGrass\"": "iarbă de mare",
+        "\"kelp\"": "alge",
+        "\"polishedGranite\"": "granit lustruit"
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "așază prismarinul"
+  },
+  "craft_placeTorch": {
+    "text": "plaseaza torta"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "repetă până când conducta este terminată\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "repetă până la obiectiv\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "creează {ENTITY}",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "cod",
+        "\"dolphin\"": "delfin",
+        "\"salmon\"": "somon",
+        "\"seaTurtle\"": "ţestoasă de mare",
+        "\"squid\"": "sepie",
+        "\"tropicalFish\"": "peşte tropical"
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "întoarce {DIR}",
+    "options": {
+      "DIR": {
+        "right": "dreapta ↻",
+        "left": "stânga ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": ""
+  },
+  "ecosystems_eat": {
+    "text": ""
+  },
+  "ecosystems_goldilocks": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "",
+        "\"just right\"": "",
+        "\"too little\"": ""
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "",
+        "{x1:0, x2:400, y1:150, y2:250}": "",
+        "{x1:0, x2:400, y1:0, y2:200}": ""
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": "afişează {TEXT}"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "realizează efectul {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Baloane",
+        "\"confetti\"": "Confeti",
+        "\"hearts\"": "inimi",
+        "\"rain\"": "ploaie",
+        "\"starburst\"": "Accelerare",
+        "\"twinkling\"": "Licărire"
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": "stabilește titlul {HEADING}"
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": "stabilește subtitlul {SUBHEADING}"
+  },
+  "transformers_playSoundOptions": {
+    "text": "PlaySound {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "Glitch",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": "Crash"
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "mic",
+        "0.75": "mediu",
+        "1.00": "mare",
+        "2.00": "",
+        "0": "aleator"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "mic",
+        "0.75": "mediu",
+        "1.00": "mare",
+        "2.00": "",
+        "0": "aleator"
+      }
+    }
+  }
+}

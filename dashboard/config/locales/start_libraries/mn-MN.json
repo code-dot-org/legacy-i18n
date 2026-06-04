@@ -1,0 +1,79 @@
+{
+  "mn-MN": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Өгөгдөл харах",
+            "dataViewButton_25": "Өгөгдөл харах",
+            "noun1": "ойн",
+            "noun11": "харандаа",
+            "noun17": "морьтон",
+            "noun21": "цайз",
+            "noun25": "элсэн цөл",
+            "noun26": "номууд",
+            "noun27": "дуран",
+            "noun28": "лаа",
+            "noun29": "робот",
+            "noun30": "ном",
+            "noun32": "өргөс",
+            "noun33": "цэцэрлэг",
+            "noun37": "далайн",
+            "noun4": "сойз",
+            "noun43": "кактус",
+            "noun45": "чулуу",
+            "noun46": "ханборгоцой",
+            "noun47": "Бялуу",
+            "noun48": "хөндий",
+            "noun5": "үнэг",
+            "noun50": "шүхэр",
+            "noun52": "луу",
+            "noun60": "арал",
+            "noun63": "гар",
+            "noun64": "далайн дээрэмчин",
+            "noun66": "аягыг",
+            "noun67": "нарны шил",
+            "noun68": "голын",
+            "noun69": "сироп",
+            "noun7": "хусуур",
+            "noun71": "хөөс",
+            "noun8": "сэндвич",
+            "noun9": "агуй",
+            "probabilityContinueButton_24": "Үргэлжлүүлэх"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Буцах"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Хоол хүнс",
+            "PEOPLE": "Хүмүүс",
+            "allButtonText": "Бүгд"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Хоол хүнс",
+            "PEOPLE": "Хүмүүс",
+            "allButtonText": "Бүгд"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Дахин тохируулах"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Өгөгдөл харах",
+            "dataViewButton_25": "Өгөгдөл харах",
+            "probabilityContinueButton_24": "Үргэлжлүүлэх"
+          }
+        }
+      }
+    }
+  }
+}

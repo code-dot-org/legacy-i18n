@@ -1,0 +1,1448 @@
+{
+  "columnDetailsMaximumValue": "máx.",
+  "columnDetailsMinimumValue": "mín.",
+  "columnInspectorDescription": "Descripción",
+  "correctAnswer": "Correcto",
+  "dataCardLastUpdated": "Última actualización",
+  "datasets": {
+    "abalone": {
+      "card": {
+        "context": {
+          "potentialUses": "Determina la edad de un abulón."
+        }
+      },
+      "fields": {
+        "Diameter": {
+          "description": "Su diámetro en milímetros.",
+          "id": "Diámetro"
+        },
+        "Height": {
+          "description": "Su altura con el caracol en el caparazón en milímetros. ",
+          "id": "Alto"
+        },
+        "Length": {
+          "description": "Su longitud en el punto más largo en milímetros.",
+          "id": "Extensión"
+        },
+        "Rings": {
+          "description": "La edad en años.",
+          "id": "Anillos"
+        },
+        "Sex": {
+          "description": "El sexo del abulón: M, F o I (infante).",
+          "id": "género"
+        },
+        "Shell weight": {
+          "description": "El peso de la cáscara después de secarse, en gramos.",
+          "id": "Peso de la cáscara"
+        },
+        "Shucked weight": {
+          "description": "El peso del caracol sin cáscara en gramos.",
+          "id": "Peso descascarado "
+        },
+        "Viscera weight": {
+          "description": "El peso de las vísceras, en gramos.",
+          "id": "Peso de las vísceras"
+        },
+        "Whole weight": {
+          "description": "El peso total del adulón en gramos.",
+          "id": "Peso total"
+        }
+      },
+      "name": "Abulón"
+    },
+    "auto_mpg": {
+      "card": {
+        "context": {
+          "potentialMisuses": "Dado que tiene 30 años, es posible que no refleje los avances tecnológicos. ¡No compre su coche basándose en esto!",
+          "potentialUses": "Determine el MPG de un coche en función de varias características, como el peso y la potencia."
+        },
+        "description": "Un pequeño conjunto de datos distintos sobre las estadísticas de distintos coches, originalmente de 1983, fue usada para predecir él MPG (Millas por galón). Es poco probable que el conjunto de datos tenga una gran precisión en sus puntuaciones en una regresión KNN, pero de todos modos es un modelo útil; ¿como puedes tomar un patron general en el modelo y usarlo para determinar qué caracteristicas contribuyen a millas por galon mas altas? ¿Como podrias cambiar el conjunto de datos para conseguir un modelo mas presico - por ejemplo, cambiar el MPG de una columna numérica a una columna categórica con intervalos de 5 MPG?"
+      },
+      "fields": {
+        "acceleration": {
+          "description": "La aceleración del coche.",
+          "id": "Aceleración"
+        },
+        "car name": {
+          "description": "El nombre del coche: todos sus valores únicos.",
+          "id": "El nombre del coche"
+        },
+        "cylinders": {
+          "description": "El número de cilindros en el motor",
+          "id": "cilindros"
+        },
+        "displacement": {
+          "description": "Una medida del volumen del cilindro",
+          "id": "Desplazamiento"
+        },
+        "horsepower": {
+          "description": "La potencia del coche.",
+          "id": "Caballos de fuerza"
+        },
+        "model year": {
+          "description": "El año en el que el coche fue lanzado.",
+          "id": "El año del modelo"
+        },
+        "mpg": {
+          "description": "Millas por galón.",
+          "id": "MPG"
+        },
+        "weight": {
+          "description": "El peso del coche en libras.",
+          "id": "peso"
+        }
+      }
+    },
+    "basketball_shots": {
+      "card": {
+        "context": {
+          "potentialUses": "Predice si se logró o falló un tiro de 3 puntos."
+        },
+        "description": "Esta base de datos contiene todos los intentos de 3 puntos realizados durante el torneo de la NCAA 2017. Con estos datos, es posible predecir si el tiro se realizó o falló."
+      },
+      "fields": {
+        "Away team alias": {
+          "description": "Abreviatura del nombre del equipo visitante.",
+          "id": "Alias del equipo visitante"
+        },
+        "Home team alias": {
+          "description": "Abreviatura del nombre del equipo local.",
+          "id": "Alias del equipo local"
+        },
+        "Inches from bottom sideline": {
+          "description": "Distancia desde la línea lateral del fondo(la línea a lo largo de la cancha).",
+          "id": "Pulgadas desde la línea lateral del fondo"
+        },
+        "Inches from left baseline": {
+          "description": "Pulgadas desde la línea de base izquierda(la línea detrás de la canasta)",
+          "id": "Pulgadas desde la línea de base izquierda"
+        },
+        "Jersey number": {
+          "description": "El número del jugador que hizo el tiro",
+          "id": "Número de camiseta"
+        },
+        "Made or miss": {
+          "description": "Si el tiro de 3 puntos se logró o se falló",
+          "id": "Logrado o fallado"
+        },
+        "Time in seconds": {
+          "description": "Tiempo transcurrido en el reloj de juego, en segundos",
+          "id": "Tiempo en segundos"
+        }
+      },
+      "name": "Intentos de tiros de 3 puntos de la NCAA"
+    },
+    "bike_sharing": {
+      "card": {
+        "context": {
+          "potentialUses": "Predice cuántas bicicletas se alquilarán según las condiciones climáticas, o la época del año."
+        },
+        "description": "Datos de alquiler diarios del sistema Capital Bikeshare de Washington, D.C. desde 2011 y 2012, junto con los datos meteorológicos de aquellos días."
+      },
+      "fields": {
+        "Average \"Feels Like\" Temperature": {
+          "description": "Temperatura promedio de sensación térmica en grados Celsius, normalizada a una escala de 0 a 1 en la que 0 = -16 grados Celsius y 1 equivale a 50 grados Celsius.",
+          "id": "Temperatura promedio de «sensación térmica»"
+        },
+        "Average Temperature (Celsius)": {
+          "description": "Temperatura promedio en grados Celsius, normalizada a una escala de 0 a 1 donde 0 = -8 grados Celsius y 1 es igual a 39 grados Celsius.",
+          "id": "Temperatura media (grados Celsius)"
+        },
+        "Date": {
+          "description": "La fecha en que se tomaron los registros.",
+          "id": "Fecha"
+        },
+        "Day of Week": {
+          "description": "El día de la semana: 0 (domingo) a 6 (sábado).",
+          "id": "Día de la semana"
+        },
+        "Holiday": {
+          "description": "Si el día es festivo o no.",
+          "id": "Festivo"
+        },
+        "Humidity (0 - 1)": {
+          "description": "Humedad, normalizada de 0 (0% de humedad) a 1 (100% de humedad).",
+          "id": "Humedad (0 - 1)"
+        },
+        "Month": {
+          "description": "El mes: del 1 (enero) al 12 (diciembre).",
+          "id": "Mes"
+        },
+        "Number of Casual Users": {
+          "description": "Número de usuarios sin cuenta.",
+          "id": "Número de usuarios ocasionales"
+        },
+        "Number of Registered Users": {
+          "description": "Número de usuarios con una cuenta.",
+          "id": "Número de usuarios registrados"
+        },
+        "Season": {
+          "description": "Estación del año: primavera, verano, invierno u otoño.",
+          "id": "Estación"
+        },
+        "Total Users": {
+          "description": "Número de usuarios totales.",
+          "id": "Usuarios totales"
+        },
+        "Weather Description": {
+          "description": "Una descripción del clima del día, que va desde unas pocas nubes hasta nieve ligera o lluvia.",
+          "id": "Descripción del clima"
+        },
+        "Wind Speed": {
+          "description": "Velocidad del viento.",
+          "id": "Velocidad del viento"
+        },
+        "Workday": {
+          "description": "Si es un día de diario o no.",
+          "id": "Día de diario"
+        },
+        "Year": {
+          "description": "El año (2011 o 2012).",
+          "id": "Año"
+        },
+        "index": {
+          "description": "El índice o la clave únicos del registro. No debe usarse como una característica.",
+          "id": "índice"
+        }
+      },
+      "name": "Bicicletas compartidas"
+    },
+    "billionaires": {
+      "card": {
+        "context": {
+          "potentialMisuses": "Por ejemplo, determinar si los hombres son «mejores» para convertirse en multimillonarios que las mujeres. Las mujeres están infra-representadas entre los multimillonarios, pero hay muchas razones por las que los datos no lo reflejan.",
+          "potentialUses": "Predice el tipo de riqueza de un multimillonario en función de otras características."
+        },
+        "description": "Datos de varias décadas sobre multimillonarios individuales, clasificados para cada año, con características como la edad, la industria, el patrimonio familiar y el tipo de patrimonio (por ejemplo, fundador de una empresa en el sector financiero)."
+      },
+      "fields": {
+        "Age": {
+          "description": "Su edad.",
+          "id": "Edad"
+        },
+        "Citizenship": {
+          "description": "El país del que es ciudadano oficial.",
+          "id": "Nacionalidad"
+        },
+        "Company Founding Year": {
+          "description": "El año en que se fundó su empresa.",
+          "id": "Año de fundación de la empresa"
+        },
+        "Company Name": {
+          "description": "El nombre de su empresa.",
+          "id": "Nombre de la compañía"
+        },
+        "Company Relationship": {
+          "description": "Su relación con la empresa: por ejemplo, «fundador», «director ejecutivo», «presidente»).",
+          "id": "Relación con la empresa"
+        },
+        "Company Sector": {
+          "description": "El sector en el que se encuentra su empresa, por ejemplo, «Finanzas» o «Software».",
+          "id": "Sector empresarial"
+        },
+        "Company Type": {
+          "description": "El tipo de empresa: si era nueva, una empresa privatizada o una empresa adquirida.",
+          "id": "Tipo de empresa"
+        },
+        "Country of Residence": {
+          "description": "El país en el que residen.",
+          "id": "País de residencia"
+        },
+        "Gender": {
+          "description": "Su género",
+          "id": "Sexo"
+        },
+        "Net Worth In Billions": {
+          "description": "Su patrimonio neto en miles de millones de dólares.",
+          "id": "Patrimonio neto en miles de millones"
+        },
+        "Rank": {
+          "description": "Su rango de riqueza para el año de este registro.",
+          "id": "Posición"
+        },
+        "Region": {
+          "description": "La región en la que se encuentra su país de residencia, por ejemplo, «Norteamérica» o «Asia Oriental»",
+          "id": "Región"
+        },
+        "Type Of Wealth": {
+          "description": "Su tipo de riqueza, por ejemplo: «fundador no financiero», «heredado», «financiación propia»",
+          "id": "Tipo de riqueza"
+        },
+        "Wealth Category": {
+          "description": "Su categoría de riqueza, por ejemplo, «sectores financieros», «sectores no negociados» o «sectores negociados».",
+          "id": "Categoría de riqueza"
+        },
+        "Wealth Industry": {
+          "description": "La industria en la que se encuentra su riqueza.",
+          "id": "Industria patrimonial"
+        },
+        "Wealth Inherited": {
+          "description": "Si su patrimonio fue heredado y de dónde, por ejemplo, «no heredado», «padre», «tercera generación».",
+          "id": "Riqueza heredada"
+        },
+        "Year": {
+          "description": "El año de las clasificaciones (1996, 2001 o 2014).",
+          "id": "Año"
+        }
+      },
+      "name": "Multimillonarios"
+    },
+    "boba_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "Cualquier cosa que no sean recomendaciones de té de burbujas.",
+          "potentialUses": "Ayuda a hacer recomendaciones sobre qué tipo de té de burbujas debe pedir un nuevo cliente."
+        },
+        "description": "Encuesta a clientes de una cafetería de té de burbujas sobre si les gustan o no ciertas combinaciones de té de burbujas."
+      },
+      "fields": {
+        "banana": {
+          "description": "¿El té de burbujas tiene complementos de plátano?",
+          "id": "plátano"
+        },
+        "crystal boba": {
+          "description": "¿El té de burbujas tiene complementos de boba de cristal?",
+          "id": "¿El té de burbujas tiene complementos de boba de cristal?"
+        },
+        "herbal": {
+          "description": "¿El té de burbujas tiene complementos a base de hierbas?",
+          "id": "a base de hierbas"
+        },
+        "lychee": {
+          "description": "¿El té de burbujas tiene complementos de lichi?",
+          "id": "lichi"
+        },
+        "mango jelly": {
+          "description": "¿El té de burbujas tiene complementos de gelatina de mango?",
+          "id": "gelatina de mango"
+        },
+        "preference": {
+          "description": "¿Te gustó o no te gustó?",
+          "id": "preferencia"
+        },
+        "red beans": {
+          "description": "¿El té de burbujas tiene complementos de alubias rojas?",
+          "id": "alubias rojas"
+        },
+        "regular boba": {
+          "description": "¿El té de burbujas tiene complementos de boba normales?",
+          "id": "té de burbujas normal"
+        },
+        "sea salt cream": {
+          "description": "¿El té de burbujas tiene complementos de crema de sal marina?",
+          "id": "crema de sal marina"
+        },
+        "vanilla": {
+          "description": "¿El té de burbujas tiene complementos de vainilla?",
+          "id": "vainilla"
+        }
+      },
+      "name": "Té de burbujas"
+    },
+    "car_evaluation": {
+      "card": {
+        "context": {
+          "potentialMisuses": "Es posible que tengas criterios de coche diferentes a los de este sistema de clasificación. ¡Este sistema no puede tomar una mejor decisión a la hora de comprar un coche que tú! Aunque puede que te ayude en tu búsqueda.",
+          "potentialUses": "Determina la clasificación de aceptabilidad de un automóvil en función de una característica determinada."
+        },
+        "description": "Un conjunto de datos de automóviles clasificados según su «aceptabilidad», en función de características como el precio, la seguridad y la cantidad de pasajeros. Las clasificaciones provienen de un modelo de decisión diseñado por Marko Bohanec."
+      },
+      "fields": {
+        "Boot Size": {
+          "description": "El tamaño del maletero: pequeño, mediano, o grande.",
+          "id": "Tamaño del maletero"
+        },
+        "Buying Price": {
+          "description": "El precio de compra del coche, de muy alto a bajo.",
+          "id": "Precio de compra"
+        },
+        "Car Acceptability": {
+          "description": "La calificación de aceptabilidad del automóvil: inaceptable, aceptable, buena o muy buena.",
+          "id": "Aceptabilidad del automóvil"
+        },
+        "Maintenance Cost": {
+          "description": "El coste de mantenimiento del coche, de muy alto a bajo.",
+          "id": "Coste de mantenimiento"
+        },
+        "Number Of Doors": {
+          "description": "El número de puertas, de 2 a 5 o más.",
+          "id": "Número de puertas"
+        },
+        "Number of Passengers": {
+          "description": "El número de pasajeros: 2, 4 o más.",
+          "id": "Número de pasajeros"
+        },
+        "Safety Rating": {
+          "description": "Clasificación de seguridad: alta, media o baja.",
+          "id": "Clasificación de seguridad"
+        }
+      },
+      "name": "Evaluación de vehículos"
+    },
+    "census_part": {
+      "fields": {
+        "age": {
+          "id": "edad"
+        }
+      }
+    },
+    "club_random_toy": {
+      "fields": {
+        "color": {
+          "id": "color"
+        },
+        "food": {
+          "id": "comida"
+        },
+        "music": {
+          "id": "música"
+        }
+      }
+    },
+    "global_happiness_raw": {
+      "fields": {
+        "Year": {
+          "id": "Año"
+        }
+      }
+    },
+    "heart": {
+      "fields": {
+        "Age": {
+          "id": "Edad"
+        },
+        "Sex": {
+          "id": "género"
+        }
+      }
+    },
+    "housing_data": {
+      "card": {
+        "context": {
+          "potentialMisuses": "Este es un conjunto de datos antiguo, por lo que es poco probable que refleje los valores de las viviendas contemporáneas. Este también es un conjunto de datos que refleja los sesgos raciales y económicos: ¿es correcto o justo que el valor de las viviendas tienda a ser más alto en áreas donde la población era más rica, o menos negra?",
+          "potentialUses": "Prediga el valor medio de una vivienda en función de la población negra y la ratio de padres profesores."
+        },
+        "description": "Un conjunto de datos pequeño y ampliamente utilizado sobre viviendas en el área de Boston, Massachusetts."
+      },
+      "fields": {
+        "% of buildings pre-1940": {
+          "description": "Proporción de unidades ocupadas por propietarios construidas antes de 1940.",
+          "id": "% de edificios anteriores a 1940"
+        },
+        "Accessibility to highways": {
+          "description": "Una medida ponderada de la accesibilidad a las principales autopistas.",
+          "id": "Accesibilidad a las autopistas"
+        },
+        "Bounds Charles River?": {
+          "description": "1 si el terreno está junto al río Charles, 0 en caso contrario. Algunas ciudades tienen una «NA» en la que la respuesta es incierta.",
+          "id": "¿Límites del río Charles?"
+        },
+        "Distance to employment centers": {
+          "description": "Distancia ponderada a los 5 principales centros de empleo de Boston.",
+          "id": "Distancia a los centros de empleo"
+        },
+        "Lower status population": {
+          "description": "El porcentaje de la población designado como de «estatus inferior».",
+          "id": "Población de estatus inferior"
+        },
+        "Median home value": {
+          "description": "Valor medio de una vivienda en 1000 dólares.",
+          "id": "Valor medio de la vivienda"
+        },
+        "Nitric Oxide Concentration (PPM)": {
+          "description": "Concentración de óxido nítrico en partes por 10 millones.",
+          "id": "Concentración de óxido nítrico (PPM)"
+        },
+        "Per Capita Crime Rate": {
+          "description": "Tasa de criminalidad per cápita por ciudad.",
+          "id": "Tasa de criminalidad per cápita"
+        },
+        "Property tax": {
+          "description": "Tasa de impuesto a la propiedad por cada 10.000$.",
+          "id": "Impuesto sobre la propiedad"
+        },
+        "Proportion of Residental Land Zoned for >25Kft": {
+          "description": "Proporción de terrenos residenciales divididos en zonas para lotes de más de 25,000 pies cuadrados.",
+          "id": "Proporción de terrenos residenciales divididos en zonas para > 25 mil pies cuadrados"
+        },
+        "Proportion of non-retail business acres": {
+          "description": "Proporción de acres comerciales no minoristas por ciudad.",
+          "id": "Proporción de acres comerciales no minorista"
+        },
+        "Rooms per dwelling": {
+          "description": "Número medio de habitaciones por vivienda.",
+          "id": "Habitaciones por vivienda"
+        },
+        "Student-teacher ratio": {
+          "description": "El ratio medio de estudiantes por maestro por ciudad.",
+          "id": "Proporción de alumnos por profesor"
+        },
+        "Weighted black population": {
+          "description": "Una medida ponderada de la población negra por ciudad.",
+          "id": "Población negra ponderada"
+        }
+      }
+    },
+    "icecream_toppings_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "Cualquier otra cosa que no sean recomendaciones de helados.",
+          "potentialUses": "Ayude a hacer recomendaciones sobre qué tipo de helado debe comprar un nuevo cliente."
+        },
+        "description": "Encuesta a los clientes de una heladería sobre si les gustan o no ciertas combinaciones de helados."
+      },
+      "fields": {
+        "Cherry": {
+          "description": "¿Había una cereza?",
+          "id": "Cereza"
+        },
+        "Hot Fudge": {
+          "description": "¿Había chocolate caliente?",
+          "id": "Salsa de chocolate caliente"
+        },
+        "Preference": {
+          "description": "¿Te gustó el cono de helado?",
+          "id": "Preferencia"
+        },
+        "Sprinkles": {
+          "description": "¿Había chispas de colores?",
+          "id": "Chispas de colores"
+        },
+        "Waffle Cone": {
+          "description": "¿Había un cono de gofre?",
+          "id": "Cono de gofre"
+        },
+        "Whipped Cream": {
+          "description": "¿Había crema batida?",
+          "id": "Crema batida"
+        }
+      }
+    },
+    "insurance_cost": {
+      "card": {
+        "context": {
+          "potentialUses": "Se puede usar para predecir si alguien es fumador o no basándose en otra información del seguro"
+        },
+        "description": "Costes del seguro junto con factores como el número de hijos, la ubicación, fumador/no fumador, edad, sexo, IMC."
+      },
+      "fields": {
+        "age": {
+          "description": "edad del beneficiario principal.",
+          "id": "edad"
+        },
+        "bmi": {
+          "description": "Índice de masa corporal.",
+          "id": "IMC"
+        },
+        "charges": {
+          "description": "Costes médicos individuales facturados por el seguro médico.",
+          "id": "cargos"
+        },
+        "children": {
+          "description": "Número de niños cubiertos por el seguro médico.",
+          "id": "niños"
+        },
+        "region": {
+          "description": "el área residencial del beneficiario en los EE. UU., noreste, sureste, suroeste, noroeste.",
+          "id": "región"
+        },
+        "sex": {
+          "description": "género del contratista del seguro: mujer, hombre.",
+          "id": "género"
+        },
+        "smoker": {
+          "description": "Si la persona fuma o no.",
+          "id": "fumador"
+        }
+      }
+    },
+    "loneliness_interests": {
+      "fields": {
+        "Internet": {
+          "id": "Internet"
+        },
+        "Writing": {
+          "id": "Escribir"
+        }
+      }
+    },
+    "loneliness_music": {
+      "fields": {
+        "Country": {
+          "id": "País"
+        },
+        "Dance": {
+          "id": "Baile"
+        },
+        "Music": {
+          "id": "Música"
+        }
+      }
+    },
+    "loneliness_personality": {
+      "fields": {
+        "Assertiveness": {
+          "description": "No tengo miedo de dar mi opinión si tengo una opinión firme sobre algo.",
+          "id": "Asertividad"
+        },
+        "Friends versus money": {
+          "description": "Prefiero tener muchos amigos que mucho dinero.",
+          "id": "Amigos contra dinero"
+        },
+        "Funniness": {
+          "description": "Siempre intento ser el más divertido.",
+          "id": "Diversión"
+        },
+        "Judgment calls": {
+          "description": "Puedo saber si la gente me escucha o no cuando hablo con ellos.",
+          "id": "Juicios de valor"
+        },
+        "Number of friends": {
+          "description": "Tengo muchos amigos.",
+          "id": "Número de amigos"
+        },
+        "Prioritising workload": {
+          "id": "Priorizar la carga de trabajo"
+        },
+        "Reliability": {
+          "description": "Soy fiable en el trabajo y siempre realizo todas las tareas que se me asignan.",
+          "id": "Fiabilidad"
+        },
+        "Socializing": {
+          "description": "Disfruto conociendo gente nueva.",
+          "id": "Socializar"
+        },
+        "Waiting": {
+          "description": "Soy muy paciente.",
+          "id": "Esperar"
+        },
+        "Workaholism": {
+          "description": "A menudo estudio o trabajo, incluso en mi tiempo libre.",
+          "id": "Adicción al trabajo"
+        }
+      }
+    },
+    "medical_priority": {
+      "fields": {
+        "age": {
+          "id": "edad"
+        }
+      },
+      "name": "Prioridad Médica"
+    },
+    "movies": {
+      "fields": {
+        "Country": {
+          "id": "País"
+        },
+        "Name": {
+          "id": "Nombre"
+        },
+        "Score": {
+          "id": "Puntuación"
+        },
+        "Star": {
+          "id": "Estrella"
+        },
+        "Year": {
+          "id": "Año"
+        }
+      }
+    },
+    "naan_toy": {
+      "fields": {
+        "cheese": {
+          "id": "queso"
+        },
+        "chicken": {
+          "id": "pollo"
+        },
+        "lamb": {
+          "id": "cordero"
+        },
+        "onion": {
+          "id": "cebolla"
+        }
+      }
+    },
+    "nutrition": {
+      "fields": {
+        "Category": {
+          "id": "Categoría"
+        },
+        "Description": {
+          "id": "Descripción"
+        }
+      }
+    },
+    "poke_toy": {
+      "fields": {
+        "avocado": {
+          "id": "aguacate"
+        },
+        "ginger": {
+          "id": "pelirroja"
+        },
+        "onion": {
+          "id": "cebolla"
+        }
+      }
+    },
+    "poutine_toy": {
+      "fields": {
+        "bacon": {
+          "id": "beicon"
+        },
+        "cheese": {
+          "id": "queso"
+        },
+        "lobster": {
+          "id": "langosta"
+        },
+        "meat": {
+          "id": "carne"
+        },
+        "mushrooms": {
+          "id": "setas"
+        }
+      }
+    },
+    "raspado_toy": {
+      "fields": {
+        "lime": {
+          "id": "lima"
+        },
+        "strawberry": {
+          "id": "fresa"
+        },
+        "vanilla": {
+          "id": "vainilla"
+        }
+      }
+    },
+    "safari_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "Solo se rastrean ciertos tipos de animales, así que evita sacar conclusiones precipitadas sobre animales que no forman parte de este conjunto (como las cebras o los hipopótamos).",
+          "potentialUses": "Se puede usar para determinar los mejores momentos para visitar el safari y asegurarse de ver la mayor cantidad de vida silvestre."
+        },
+        "description": "Datos recopilados de 'African Safari Tours', una empresa que ofrece recorridos por las llanuras del Serengeti en África."
+      },
+      "fields": {
+        "alligator": {
+          "description": "Número de caimanes vistos durante una visita.",
+          "id": "caimán"
+        },
+        "antelope": {
+          "description": "Número de antílopes vistos durante una visita.",
+          "id": "antílope"
+        },
+        "dayOfMonth": {
+          "description": "El día del mes (1-31) de la visita.",
+          "id": "Día del mes"
+        },
+        "elephant": {
+          "description": "Número de elefantes vistos durante una visita.",
+          "id": "elefante"
+        },
+        "lions": {
+          "description": "Número de leones vistos durante una visita.",
+          "id": "leones"
+        },
+        "mosquitos": {
+          "description": "Número de mosquitos vistos durante la visita.",
+          "id": "mosquitos"
+        },
+        "overgrowthPercent": {
+          "description": "Porcentaje del terreno que tiene pastos, arbustos y matorrales durante una visita.",
+          "id": "Porcentaje de crecimiento excesivo de maleza"
+        },
+        "people": {
+          "description": "Cantidad total de personas que participaron en un safari durante una visita.",
+          "id": "personas"
+        },
+        "rhino": {
+          "description": "Número de rinocerontes vistos durante una visita.",
+          "id": "rinoceronte"
+        },
+        "temperature": {
+          "description": "Temperatura durante una visita.",
+          "id": "temperatura"
+        },
+        "ticketRevenue": {
+          "description": "El beneficio de la empresa de safaris el día de la visita.",
+          "id": "Ingresos por entradas"
+        },
+        "trees": {
+          "description": "Cantidad de maleza y árboles que proporcionan sombra, vistos durante la visita.",
+          "id": "árboles"
+        }
+      },
+      "name": "Safari"
+    },
+    "salad_toy": {
+      "fields": {
+        "avocado": {
+          "id": "aguacate"
+        },
+        "beans": {
+          "id": "alubias"
+        },
+        "cheese": {
+          "id": "queso"
+        },
+        "chicken": {
+          "id": "pollo"
+        },
+        "fruit": {
+          "id": "fruta"
+        },
+        "tomato": {
+          "id": "tomate"
+        }
+      }
+    },
+    "salsa_toy": {
+      "fields": {
+        "avocado": {
+          "id": "aguacate"
+        },
+        "beans": {
+          "id": "alubias"
+        },
+        "corn": {
+          "id": "maíz"
+        },
+        "lime": {
+          "id": "lima"
+        },
+        "onion": {
+          "id": "cebolla"
+        }
+      }
+    },
+    "shapes_v1_toy": {
+      "fields": {
+        "sides": {
+          "id": "lados"
+        },
+        "size": {
+          "id": "tamaño"
+        }
+      }
+    },
+    "shapes_v2_toy": {
+      "fields": {
+        "sides": {
+          "id": "lados"
+        },
+        "size": {
+          "id": "tamaño"
+        }
+      }
+    },
+    "shoe_survey_toy": {
+      "fields": {
+        "day": {
+          "id": "día"
+        },
+        "shoe": {
+          "id": "zapato"
+        },
+        "weather": {
+          "id": "tiempo"
+        }
+      }
+    },
+    "songs": {
+      "fields": {
+        "Artist": {
+          "id": "Artista"
+        },
+        "Year": {
+          "id": "Año"
+        }
+      }
+    },
+    "student_alcohol_consumption": {
+      "card": {
+        "description": "Contiene respuestas individuales a una encuesta social de estudiantes de secundaria portugueses, con un seguimiento de la información social, de género y de estudios."
+      },
+      "fields": {
+        "G1": {
+          "description": "Calificación del primer semestre.",
+          "id": "G1"
+        },
+        "G2": {
+          "description": "Calificación del segundo semestre.",
+          "id": "G2"
+        },
+        "G3": {
+          "description": "Calificación final",
+          "id": "G3"
+        },
+        "absences": {
+          "description": "Número de ausencias escolares.",
+          "id": "ausencias"
+        },
+        "activities": {
+          "description": "Actividades extracurriculares.",
+          "id": "actividades"
+        },
+        "address": {
+          "description": "Tipo de dirección del domicilio del estudiante: U (urbana) o R (rural).",
+          "id": "dirección"
+        },
+        "age": {
+          "description": "La edad del estudiante.",
+          "id": "edad"
+        },
+        "daily alcohol": {
+          "description": "Consumo de alcohol entre semana: 1 (muy bajo) a 5 (muy alto).",
+          "id": "alcohol diario"
+        },
+        "failures": {
+          "description": "Número de suspensos de clases anteriores (de 0 a 4).",
+          "id": "Suspensos"
+        },
+        "family relationships": {
+          "description": "Calidad de las relaciones familiares: 1 (muy mala) a 5 (excelente).",
+          "id": "relaciones familiares"
+        },
+        "family size": {
+          "description": "Tamaño de la familia: LE3 (menor o igual a 3) y GT3 (mayor a 3)",
+          "id": "tamaño de la familia"
+        },
+        "family support": {
+          "description": "Apoyo educativo adicional de la familia.",
+          "id": "apoyo familiar"
+        },
+        "father's education": {
+          "description": "Educación del padre de 0 (ninguna) a 4 (educación superior)",
+          "id": "educación del padre"
+        },
+        "father's job": {
+          "description": "Tipo de trabajo del padre.",
+          "id": "trabajo del padre"
+        },
+        "freetime": {
+          "description": "Tiempo libre después de la escuela: 1 (muy bajo) a 5 (muy alto).",
+          "id": "tiempo libre"
+        },
+        "go out": {
+          "description": "La frecuencia con la que los estudiantes salen con amigos: 1 (muy raramente) a 5 (muy a menudo).",
+          "id": "salir"
+        },
+        "guardian": {
+          "description": "Tutor del estudiante.",
+          "id": "tutor"
+        },
+        "health": {
+          "description": "Estado de salud: 1 (muy malo) a 5 (muy bueno)",
+          "id": "salud"
+        },
+        "higher": {
+          "description": "Quiere cursar estudios superiores.",
+          "id": "mayor"
+        },
+        "internet": {
+          "description": "Acceso a Internet en casa.",
+          "id": "internet"
+        },
+        "mother's education": {
+          "description": "Educación de la madre de 0 (ninguna) a 4 (educación superior).",
+          "id": "educación de la madre"
+        },
+        "mother's job": {
+          "description": "Tipo de trabajo de la madre.",
+          "id": "trabajo de la madre"
+        },
+        "nursery": {
+          "description": "Asistió a la guardería.",
+          "id": "guardería"
+        },
+        "paid": {
+          "description": "Clases extras pagadas.",
+          "id": "pagado"
+        },
+        "parent cohabitation status": {
+          "description": "Si sus padres viven juntos (T) o separados (A)",
+          "id": "estado de convivencia de los padres"
+        },
+        "reason": {
+          "description": "Motivo para elegir esta escuela.",
+          "id": "razón"
+        },
+        "romantic": {
+          "description": "En una relación romántica.",
+          "id": "romántico"
+        },
+        "school": {
+          "description": "El acrónimo de su escuela, GP o MS.",
+          "id": "escuela"
+        },
+        "school support": {
+          "description": "Apoyo educativo adicional de la escuela.",
+          "id": "apoyo escolar"
+        },
+        "sex": {
+          "description": "El sexo del estudiante (binario).",
+          "id": "género"
+        },
+        "studytime": {
+          "description": "Tiempo de estudio semanal del estudiante, de 1 a 10 horas.",
+          "id": "tiempo de estudio"
+        },
+        "traveltime": {
+          "description": "Tiempo de viaje del estudiante a la escuela, en horas.",
+          "id": "tiempo de viaje"
+        },
+        "weekend alcohol": {
+          "description": "Consumo de alcohol durante los fines de semana: 1 (muy bajo) a 5 (muy alto)",
+          "id": "alcohol de fin de semana"
+        }
+      }
+    },
+    "student_survey": {
+      "card": {
+        "context": {
+          "potentialMisuses": "Usar la información demográfica de un conjunto limitado de datos para hacer suposiciones sobre subgrupos de personas: por ejemplo, hacer predicciones sobre qué géneros tienen más probabilidades de tener qué miedos.",
+          "potentialUses": "Por ejemplo, determina si a alguien le puede gustar cierto tipo de música en función de sus otros gustos."
+        },
+        "description": "Un conjunto de datos de respuestas a encuestas recopiladas por estudiantes eslovacos de la FSEV UK. Se hicieron preguntas sobre la música, la cultura, sus propias fobias y su información demográfica. La mayoría de las respuestas se clasifican en una escala del 1 al 5. Por ejemplo, la pregunta «¿Te gusta escuchar música?» ofreció una escala del 1 (Totalmente en desacuerdo) al 5 (Totalmente de acuerdo). Este conjunto de datos tiene una enorme cantidad de preguntas que explorar."
+      },
+      "fields": {
+        "Achievements": {
+          "description": "Siempre hago saber a otras personas sobre mis logros.",
+          "id": "Logros"
+        },
+        "Age": {
+          "description": "Edad",
+          "id": "Edad"
+        },
+        "Alcohol": {
+          "description": "Hábitos de bebida",
+          "id": "Alcohol"
+        },
+        "Alternative": {
+          "description": "Me gusta la música alternativa",
+          "id": "Alternativa"
+        },
+        "Appearence and gestures": {
+          "description": "Tengo buenos modales y cuido mi apariencia.",
+          "id": "Apariencia y gestos"
+        },
+        "Assertiveness": {
+          "description": "No tengo miedo de dar mi opinión si tengo una opinión firme sobre algo.",
+          "id": "Asertividad"
+        },
+        "Borrowed stuff": {
+          "description": "Cuido las cosas que he pedido prestadas a otros.",
+          "id": "Cosas prestadas"
+        },
+        "Branded clothing": {
+          "description": "Prefiero la ropa de marca a la ropa sin marca.",
+          "id": "Ropa de marca"
+        },
+        "Changing the past": {
+          "description": "Ojalá pudiera cambiar el pasado por las cosas que he hecho.",
+          "id": "Cambiando el pasado"
+        },
+        "Charity": {
+          "description": "Siempre dono a obras de caridad.",
+          "id": "Caridad"
+        },
+        "Cheating in school": {
+          "description": "Solía copiar en la escuela.",
+          "id": "Copiar en la escuela"
+        },
+        "Children": {
+          "description": "Disfruto de la compañía de los niños.",
+          "id": "Niños"
+        },
+        "Classical music": {
+          "description": "Disfruto de la música clásica",
+          "id": "Música clásica"
+        },
+        "Comedy": {
+          "description": "Disfruto de las películas de comedia",
+          "id": "Comedia"
+        },
+        "Compassion to animals": {
+          "description": "No me gusta ver sufrir a los animales.",
+          "id": "Compasión por los animales"
+        },
+        "Country": {
+          "description": "Disfruto de la música country",
+          "id": "País"
+        },
+        "Criminal damage": {
+          "description": "Dañé cosas en el pasado cuando estaba enfadado.",
+          "id": "Daño criminal"
+        },
+        "Daily events": {
+          "description": "Tomo nota de lo que pasa a mi alrededor.",
+          "id": "Eventos diarios"
+        },
+        "Dance": {
+          "description": "Disfruto de la música dance",
+          "id": "Baile"
+        },
+        "Decision making": {
+          "description": "Me tomo mi tiempo para tomar decisiones.",
+          "id": "Toma de decisiones"
+        },
+        "Dreams": {
+          "description": "Siempre tengo buenos sueños.",
+          "id": "Sueños"
+        },
+        "Eating to survive": {
+          "description": "Como porque tengo que hacerlo. No me gusta la comida y como lo más rápido que puedo.",
+          "id": "Comer para sobrevivir"
+        },
+        "Education": {
+          "description": "Educación más alta alcanzada:",
+          "id": "Educación"
+        },
+        "Elections": {
+          "description": "Siempre intento votar en las elecciones.",
+          "id": "Elecciones"
+        },
+        "Empathy": {
+          "description": "Soy una persona empática.",
+          "id": "Empatía"
+        },
+        "Energy levels": {
+          "description": "Siempre estoy lleno de vida y energía.",
+          "id": "Niveles de energía"
+        },
+        "Entertainment spending": {
+          "description": "Gasto mucho dinero en fiestas y socialización.",
+          "id": "Gastos de entretenimiento"
+        },
+        "Fake": {
+          "description": "A veces puedo tener dos caras.",
+          "id": "Falso"
+        },
+        "Final judgement": {
+          "description": "Creo que la gente mala sufrirá algún día y la gente buena será recompensada.",
+          "id": "Juicio final"
+        },
+        "Finances": {
+          "description": "Ahorro todo el dinero que puedo.",
+          "id": "Finanzas"
+        },
+        "Finding lost valuables": {
+          "description": "Si encuentro algo que no me pertenece, lo entregaré.",
+          "id": "Encontrando objetos de valor perdidos"
+        },
+        "Folk": {
+          "description": "Disfruto de la música folclórica",
+          "id": "Folk"
+        },
+        "Friends versus money": {
+          "description": "Prefiero tener muchos amigos que mucho dinero.",
+          "id": "Amigos contra dinero"
+        },
+        "Funniness": {
+          "description": "Siempre intento ser el más divertido.",
+          "id": "Diversión"
+        },
+        "Gender": {
+          "description": "Sexo",
+          "id": "Sexo"
+        },
+        "Getting angry": {
+          "description": "Me puedo enfadar muy fácilmente.",
+          "id": "Enfadarse"
+        },
+        "Getting up": {
+          "description": "Me cuesta mucho levantarme por la mañana.",
+          "id": "Levantarse"
+        },
+        "Giving": {
+          "description": "Intento dar todo lo que puedo a otras personas en Navidad.",
+          "id": "Donación"
+        },
+        "God": {
+          "description": "Creo en Dios.",
+          "id": "Dios"
+        },
+        "Happiness in life": {
+          "description": "Estoy 100% feliz con mi vida.",
+          "id": "Felicidad en la vida"
+        },
+        "Health": {
+          "description": "Me preocupo por mi salud.",
+          "id": "Salud"
+        },
+        "Healthy eating": {
+          "description": "Vivo un estilo de vida muy saludable",
+          "id": "Alimentación saludable"
+        },
+        "Height": {
+          "description": "Alto",
+          "id": "Alto"
+        },
+        "Hiphop, Rap": {
+          "description": "Disfruto de la música hip hop o rap",
+          "id": "Hip hop, Rap"
+        },
+        "Horror": {
+          "description": "Disfruto de las películas de terror",
+          "id": "Horror"
+        },
+        "House - block of flats": {
+          "description": "Viví la mayor parte de mi infancia en una: casa o bloque de pisos (apartamentos).",
+          "id": "Casa - bloque de viviendas"
+        },
+        "Hypochondria": {
+          "description": "Soy hipocondríaco.",
+          "id": "Hipocondría"
+        },
+        "Interests or hobbies": {
+          "description": "Tengo muchos pasatiempos e intereses diferentes.",
+          "id": "Intereses o aficiones"
+        },
+        "Internet": {
+          "id": "Internet"
+        },
+        "Internet usage": {
+          "description": "¿Cuánto tiempo pasas en línea?",
+          "id": "Uso de Internet"
+        },
+        "Judgment calls": {
+          "description": "Puedo saber si la gente me escucha o no cuando hablo con ellos.",
+          "id": "Juicios de valor"
+        },
+        "Keeping promises": {
+          "description": "Siempre cumplo mis promesas.",
+          "id": "Cumplir las promesas"
+        },
+        "Knowing the right people": {
+          "description": "Siempre me aseguro de conectar con las personas adecuadas.",
+          "id": "Conocer a las personas adecuadas"
+        },
+        "Latino": {
+          "description": "Disfruto de la música Latina",
+          "id": "Música Latina"
+        },
+        "Left - right handed": {
+          "description": "Zurdo - diestro",
+          "id": "Zurdo - diestro"
+        },
+        "Life struggles": {
+          "description": "Lloro cuando me siento mal o las cosas no van bien.",
+          "id": "Complicaciones de la vida "
+        },
+        "Loss of interest": {
+          "description": "Puedo enamorarme de alguien muy rápido y luego perder completamente el interés.",
+          "id": "Pérdida de interés"
+        },
+        "Lying": {
+          "description": "¿Le mientes a los demás?",
+          "id": "Mentir"
+        },
+        "Metal or Hardrock": {
+          "description": "Me gusta la música Metal o Hardrock",
+          "id": "Metal o Hardrock"
+        },
+        "Mood swings": {
+          "description": "Mis estados de ánimo cambian rápidamente.",
+          "id": "Cambios de humor"
+        },
+        "Movies": {
+          "description": "Disfruto viendo películas",
+          "id": "Películas"
+        },
+        "Music": {
+          "description": "Disfruto escuchando música",
+          "id": "Música"
+        },
+        "Musical": {
+          "description": "Me gusta la música de musicales",
+          "id": "Musical"
+        },
+        "New environment": {
+          "description": "Puedo adaptarme rápidamente a un nuevo ambiente.",
+          "id": "Nuevo ambiente"
+        },
+        "Number of friends": {
+          "description": "Tengo muchos amigos.",
+          "id": "Número de amigos"
+        },
+        "Number of siblings": {
+          "description": "Número de hermanos",
+          "id": "Número de hermanos"
+        },
+        "Only child": {
+          "description": "Soy el único hijo",
+          "id": "Hijo único"
+        },
+        "Opera": {
+          "description": "Disfruto de la música de ópera",
+          "id": "Ópera"
+        },
+        "Parents' advice": {
+          "description": "Siempre escucho los consejos de mis padres.",
+          "id": "Consejos de los padres"
+        },
+        "Personality": {
+          "description": "Creo que todos mis rasgos de personalidad son positivos.",
+          "id": "Personalidad"
+        },
+        "Pop": {
+          "description": "Disfruto de la música pop",
+          "id": "Pop"
+        },
+        "Prioritising workload": {
+          "description": "Intento hacer las tareas lo antes posible y no dejarlas para última hora.",
+          "id": "Priorizar la carga de trabajo"
+        },
+        "Public speaking": {
+          "description": "Tengo que estar bien preparado antes de hablar en público.",
+          "id": "Hablar en público"
+        },
+        "Punctuality": {
+          "description": "Puntualidad.",
+          "id": "Puntualidad"
+        },
+        "Punk": {
+          "description": "Disfruto de la música punk",
+          "id": "Punk"
+        },
+        "Questionnaires or polls": {
+          "description": "Me gusta participar en las encuestas.",
+          "id": "Cuestionarios o encuestas"
+        },
+        "Reggae, Ska": {
+          "description": "Disfruto de la música Reggae o Ska",
+          "id": "Reggae, Ska"
+        },
+        "Reliability": {
+          "description": "Soy fiable en el trabajo y siempre realizo todas las tareas que se me asignan.",
+          "id": "Fiabilidad"
+        },
+        "Responding to a serious letter": {
+          "description": "Pienso detenidamente antes de responder cualquier carta importante.",
+          "id": "Responder una carta seria"
+        },
+        "Rock": {
+          "description": "Disfruto de la música rock",
+          "id": "Rock"
+        },
+        "Romantic": {
+          "description": "Disfruto de las películas románticas",
+          "id": "Romántica"
+        },
+        "Sci-fi": {
+          "description": "Disfruto de las películas de ciencia ficción",
+          "id": "Ciencia ficción"
+        },
+        "Self-criticism": {
+          "description": "A menudo pienso en las decisiones que tomo y me arrepiento de ellas.",
+          "id": "Autocrítica"
+        },
+        "Shopping centres": {
+          "description": "Me gusta ir a los grandes centros comerciales.",
+          "id": "Centros comerciales"
+        },
+        "Slow songs or fast songs": {
+          "description": "Prefiero la música de ritmo rápido",
+          "id": "Canciones lentas o rápidas"
+        },
+        "Small - big dogs": {
+          "description": "Prefiero los perros grandes y peligrosos a los perros más pequeños y tranquilos.",
+          "id": "Perros pequeños - grandes"
+        },
+        "Smoking": {
+          "description": "Hábitos de fumar",
+          "id": "Fumar"
+        },
+        "Socializing": {
+          "description": "Disfruto conociendo gente nueva.",
+          "id": "Socializar"
+        },
+        "Spending on gadgets": {
+          "description": "Gasto mucho dinero en aparatos.",
+          "id": "Gastar en aparatos"
+        },
+        "Spending on healthy eating": {
+          "description": "Con mucho gusto pagaré más dinero por alimentos buenos, de calidad o saludables.",
+          "id": "Gasto en alimentación saludable"
+        },
+        "Spending on looks": {
+          "description": "Gasto mucho dinero en mi apariencia.",
+          "id": "Gastar en looks"
+        },
+        "Swing, Jazz": {
+          "description": "Disfruto de la música Swing o Jazz",
+          "id": "Swing, Jazz"
+        },
+        "Techno, Trance": {
+          "description": "Me gusta la música Techno o Trance",
+          "id": "Tecno, Trance"
+        },
+        "Thinking ahead": {
+          "description": "Miro las cosas desde diferentes ángulos antes de seguir adelante.",
+          "id": "Pensar en el futuro"
+        },
+        "Unpopularity": {
+          "description": "Encontraré un defecto en mí mismo si no le caigo bien a la gente.",
+          "id": "Impopularidad"
+        },
+        "Village - town": {
+          "description": "Pasé la mayor parte de mi infancia en un: pueblo o ciudad.",
+          "id": "Pueblo - ciudad"
+        },
+        "Waiting": {
+          "description": "Soy muy paciente.",
+          "id": "Esperar"
+        },
+        "War": {
+          "id": "Guerra"
+        },
+        "Weight": {
+          "description": "Peso",
+          "id": "Peso"
+        },
+        "Workaholism": {
+          "description": "A menudo estudio o trabajo, incluso en mi tiempo libre.",
+          "id": "Adicción al trabajo"
+        },
+        "Writing": {
+          "id": "Escribir"
+        },
+        "Writing notes": {
+          "description": "Siempre hago una lista para no olvidar nada.",
+          "id": "Escribir notas"
+        }
+      },
+      "name": "Encuesta de estilo de vida estudiantil"
+    },
+    "zoo": {
+      "fields": {
+        "Aquatic": {
+          "id": "Aquatic"
+        }
+      }
+    }
+  },
+  "incorrectAnswer": "Incorrecto",
+  "modelCardFeatures": "Características",
+  "modelCardLabel": "Etiquetas",
+  "modelCardLimitations": "Limitaciones y Advertencias",
+  "modelCardPossibleValuesMaximum": "máx.",
+  "modelCardPossibleValuesMinimum": "mín.",
+  "navigateBack": "Atrás",
+  "navigateDone": "Terminar",
+  "navigateForward": "Continuar",
+  "potentialMisusesLabel": "Limitaciones y Advertencias",
+  "predictButton": "Predecir",
+  "resultsTableFeatureHeader": "Características",
+  "saveProgress": "Guardar",
+  "trainModelHeading": "Entrenamiento",
+  "tryAgain": "Vuelve a intentarlo",
+  "uniqueOptionsWarningNotice": "Nota"
+}

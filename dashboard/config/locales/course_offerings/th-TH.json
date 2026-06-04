@@ -1,0 +1,211 @@
+{
+  "th-TH": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Accelerated Intro to CS คอร์ส"
+        },
+        "ai-ethics": {
+          "display_name": "จรรยาบรรณ AI ของเรา"
+        },
+        "aiml": {
+          "display_name": "AI และแมชชีนเลิร์นนิง"
+        },
+        "applab-intro": {
+          "display_name": "แอปแลปเบื้องต้น"
+        },
+        "aquatic": {
+          "display_name": "ไมน์คราฟท์: การผจญภัยใต้น้ำ"
+        },
+        "artist": {
+          "display_name": "ศิลปิน"
+        },
+        "computer-vision": {
+          "display_name": "วิสัยทัศน์คอมพิวเตอร์"
+        },
+        "course1": {
+          "display_name": "คอร์ส 1"
+        },
+        "course2": {
+          "display_name": "คอร์ส 2"
+        },
+        "course3": {
+          "display_name": "คอร์ส 3"
+        },
+        "course4": {
+          "display_name": "คอร์ส 4"
+        },
+        "coursea": {
+          "display_name": "ความรู้พื้นฐานด้านวิทยาการคอมพิวเตอร์: หลักสูตร A"
+        },
+        "courseb": {
+          "display_name": "ความรู้พื้นฐานด้านวิทยาการคอมพิวเตอร์: หลักสูตร B"
+        },
+        "coursec": {
+          "display_name": "ความรู้พื้นฐานด้านวิทยาการคอมพิวเตอร์: หลักสูตร C"
+        },
+        "coursed": {
+          "display_name": "ความรู้พื้นฐานด้านวิทยาการคอมพิวเตอร์: หลักสูตร D"
+        },
+        "coursee": {
+          "display_name": "ความรู้พื้นฐานด้านวิทยาการคอมพิวเตอร์: หลักสูตร E"
+        },
+        "coursee-ramp": {
+          "display_name": "หลักสูตร E-เลื่อนชั้น"
+        },
+        "coursef": {
+          "display_name": "ความรู้พื้นฐานด้านบริการลูกค้า: หลักสูตร F"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "ไปที่ครูนำร่อง CSA ใน Code.org"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csd": {
+          "display_name": "การค้นพบของวิทยาการคอมพิวเตอร์"
+        },
+        "csd3-virtual": {
+          "display_name": "บทนำด้วยตนเองเกี่ยวกับ Game Lab"
+        },
+        "csp": {
+          "display_name": "หลักการของวิทยาการคอมพิวเตอร์"
+        },
+        "csp5-virtual": {
+          "display_name": "การเขียนโปรแกรมที่ขับเคลื่อนด้วยเหตุการณ์ใน App Lab"
+        },
+        "dance": {
+          "display_name": "แดนซ์ปาร์ตี้ (2018)"
+        },
+        "dance-extras": {
+          "display_name": "สร้างโค้ดเต้นรำกันต่อไป (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "สร้างเกมปาร์ตี้เต้นรำแบบออฟไลน์"
+        },
+        "design-process": {
+          "display_name": "ขั้นตอนการออกแบบ"
+        },
+        "devices": {
+          "display_name": "การสร้างแอปด้วยอุปกรณ์ (Circuit Playground)"
+        },
+        "edit-code": {
+          "display_name": "แก้ไข Code"
+        },
+        "flappy": {
+          "display_name": "แฟลปปี้โค้ด"
+        },
+        "frozen": {
+          "display_name": "เขียนโค้ดไปพร้อมกับแอนนาและเอลซ่า"
+        },
+        "gumball": {
+          "display_name": "กัมบอล เพลย์ แล็บ"
+        },
+        "halloween": {
+          "display_name": "ฮาโลวีน"
+        },
+        "hello-world-animals": {
+          "display_name": "สวัสดีโลก: สัตว์"
+        },
+        "hello-world-retro": {
+          "display_name": "Hello World: เรโทร"
+        },
+        "hello-world-soccer": {
+          "display_name": "สวัสดีชาวโลก: ฟุตบอล"
+        },
+        "hello-world-space": {
+          "display_name": "สวัสดีชาวโลก: จักรวาล"
+        },
+        "hero": {
+          "display_name": "ไมน์คราฟท์: การผจญภัยของฮีโร่"
+        },
+        "hourofcode": {
+          "description": "ลองทำความคุ้นเคยกับวิทยาการคอมพิวเตอร์พื้นฐานผ่านตัวละครจากเจ้านกขี้โมโห แพล็นส์ วีเอส. ซอมบีส์และเจ้ากระรอกจากไอซ์ เอจ!",
+          "display_name": "เขาวงกตสุดคลาสสิค"
+        },
+        "how-ai-works": {
+          "display_name": "AI ทำงานอย่างไร"
+        },
+        "infinity": {
+          "display_name": "ดิสนีย์ อินฟินิตี้ เพลย์ แล็บ"
+        },
+        "jigsaw": {
+          "display_name": "จิ๊กซอว์"
+        },
+        "mc": {
+          "display_name": "การผจญภัยในไมน์คราฟท์"
+        },
+        "minecraft": {
+          "display_name": "นักออกแบบ Minecraft"
+        },
+        "music-jam": {
+          "display_name": "เซสชันร่วมวงใน Music Lab"
+        },
+        "music-tutorial-2024": {
+          "description": "ในบทเรียนที่น่าสนใจนี้ นักเรียนใช้ Music Lab เพื่อพัฒนาทักษะการเขียนโค้ด แต่งเพลง และเชื่อมโยงเทคโนโลยีเข้ากับความคิดสร้างสรรค์",
+          "display_name": "บทช่วยสอน Music Lab"
+        },
+        "oceans": {
+          "display_name": "ปัญญาประดิษฐ์สำหรับท้องทะเล"
+        },
+        "outbreak": {
+          "display_name": "เครื่องจำลองการระบาด"
+        },
+        "outbreak-csc": {
+          "display_name": "การระบาด"
+        },
+        "pixelation": {
+          "display_name": "พิกเซลเลชัน"
+        },
+        "playlab": {
+          "display_name": "เรื่องราวและเกม"
+        },
+        "poem-art": {
+          "display_name": "ภาพปกบทกวี"
+        },
+        "poetry": {
+          "display_name": "การเข้ารหัสด้วยบทกวี"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "การสอนการพัฒนาเว็บ"
+        },
+        "soccer": {
+          "display_name": "สนามฟุตบอล"
+        },
+        "sports": {
+          "display_name": "เขียนโค้ดเกมกีฬาของคุณเอง"
+        },
+        "starwars": {
+          "display_name": "สตาร์วอร์ส: สร้างกาแลคซี่ด้วยการเขียนโค้ด (จาวาสคริปต์)"
+        },
+        "starwarsblocks": {
+          "display_name": "สตาร์วอร์ส: สร้างกาแลคซี่ด้วยการเขียนโค้ด (Blockly)"
+        },
+        "step": {
+          "display_name": "ขั้นตอน"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "การสอนการพัฒนาเว็บ"
+        },
+        "tesstest921": {
+          "display_name": "testest921"
+        },
+        "text-compression": {
+          "display_name": "การบีบอัดข้อความ"
+        },
+        "valentine": {
+          "display_name": "วาเลนไทน์"
+        },
+        "web-development": {
+          "display_name": "การพัฒนาเว็บ"
+        }
+      }
+    }
+  }
+}

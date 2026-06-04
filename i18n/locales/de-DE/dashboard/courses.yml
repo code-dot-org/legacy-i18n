@@ -1,0 +1,1635 @@
+---
+de:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: Informatik Prinzipien
+          title: Informatik Prinzipien ('17-'18)
+          version_title: "'17-'18"
+          description_student: Im Herbst 2016, startete die College-Leitung ihren neusten AP®-Kurs, AP Computer Science Principles (Informatik-Grundprinzipien). Der Kurs führt Schüler in die grundlegenden Konzepte der Informatik ein und fordert sie heraus, herauszufinden, wie Computer und Technologie die Welt beeinflussen können. Das AP-Programm gestaltete AP Informatik-Grundprinzipien mit dem Ziel, Führungspersönlichkeiten im Feld der Informatik hervorzubringen und die anzuziehen und zu fördern, die traditionell unterrepräsentiert sind by essenziellen Computer-Werkzeugen und multi-disziplinären Möglichkeiten.
+          description_teacher: Im Herbst 2016, startete die College-Leitung ihren neusten AP®-Kurs, AP Computer Science Principles (Informatik-Grundprinzipien). Der Kurs führt Schüler in die grundlegenden Konzepte der Informatik ein und fordert sie heraus, herauszufinden, wie Computer und Technologie die Welt beeinflussen können. Das AP-Programm gestaltete AP Informatik-Grundprinzipien mit dem Ziel, Führungspersönlichkeiten im Feld der Informatik hervorzubringen und die anzuziehen und zu fördern, die traditionell unterrepräsentiert sind by essenziellen Computer-Werkzeugen und multi-disziplinären Möglichkeiten.
+          description_short: Lerne grundlegende Konzepte der Informatik!
+        csd-2017:
+          assignment_family_title: Informatik Entdeckungen
+          title: Informatik entdecken ('17-'18)
+          version_title: "'17-'18"
+          description_student: Computer Science Discoveries (CS Discoveries) ist ein einführender Informatikkurs, der die Studenten befähigt, authentische Artefakte zu schaffen und sich mit der Informatik als Medium für Kreativität, Kommunikation, Problemlösung und Spaß zu beschäftigen.
+          description_teacher: Computer Science Discoveries (CS Discoveries) ist ein einführender Informatikkurs, der die Studenten befähigt, authentische Artefakte zu schaffen und sich mit der Informatik als Medium für Kreativität, Kommunikation, Problemlösung und Spaß zu beschäftigen.
+          description_short: Ein Einführungs-Informatik-Kurs, der Schülern ermöglicht, echte Produkte zu erzeugen.
+        allthethingscourse:
+          title: Allthethingskurs
+          description_short: Dies ist ein Kurs für Allthethings
+          description_student: Dies ist ein Kurs für Allthethings und er hat eine längere Beschreibung für Schüler
+          description_teacher: Dies ist ein Kurs für Allthethings und er hat eine längere Beschreibung für Lehrer
+        csd-2018:
+          assignment_family_title: Informatik Entdeckungen
+          title: Informatik entdecken ('18-'19)
+          version_title: "'18-'19"
+          description_short: Ein Einführungs-Informatik-Kurs, der Schülern ermöglicht, echte Produkte zu erzeugen.
+          description_student: Computer Science Discoveries (CS Discoveries) ist ein einführender Informatikkurs, der die Studenten befähigt, authentische Artefakte zu schaffen und sich mit der Informatik als Medium für Kreativität, Kommunikation, Problemlösung und Spaß zu beschäftigen.
+          description_teacher: Computer Science Discoveries (CS Discoveries) ist ein einführender Informatikkurs, der die Studenten befähigt, authentische Artefakte zu schaffen und sich mit der Informatik als Medium für Kreativität, Kommunikation, Problemlösung und Spaß zu beschäftigen.
+        csp-2018:
+          assignment_family_title: Informatik-Prinzipien
+          title: Informatik Prinzipien ('18-'19)
+          version_title: "'18-'19"
+          description_short: Lerne grundlegende Konzepte der Informatik!
+          description_student: Im Herbst 2016, startete die College-Leitung ihren neusten AP®-Kurs, AP Computer Science Principles (Informatik-Grundprinzipien). Der Kurs führt Schüler in die grundlegenden Konzepte der Informatik ein und fordert sie heraus, herauszufinden, wie Computer und Technologie die Welt beeinflussen können. Das AP-Programm gestaltete AP Informatik-Grundprinzipien mit dem Ziel, Führungspersönlichkeiten im Feld der Informatik hervorzubringen und die anzuziehen und zu fördern, die traditionell unterrepräsentiert sind by essenziellen Computer-Werkzeugen und multi-disziplinären Möglichkeiten.
+          description_teacher: Im Herbst 2016, startete die College-Leitung ihren neusten AP®-Kurs, AP Computer Science Principles (Informatik-Grundprinzipien). Der Kurs führt Schüler in die grundlegenden Konzepte der Informatik ein und fordert sie heraus, herauszufinden, wie Computer und Technologie die Welt beeinflussen können. Das AP-Programm gestaltete AP Informatik-Grundprinzipien mit dem Ziel, Führungspersönlichkeiten im Feld der Informatik hervorzubringen und die anzuziehen und zu fördern, die traditionell unterrepräsentiert sind by essenziellen Computer-Werkzeugen und multi-disziplinären Möglichkeiten.
+        csp-2019:
+          title: Informatik-Grundprinzipien ('19-'20)
+          version_title: "'19-'20"
+          description_short: Lerne grundlegende Konzepte der Informatik!
+          description_student: Im Herbst 2016, startete die College-Leitung ihren neusten AP®-Kurs, AP Computer Science Principles (Informatik-Grundprinzipien). Der Kurs führt Schüler in die grundlegenden Konzepte der Informatik ein und fordert sie heraus, herauszufinden, wie Computer und Technologie die Welt beeinflussen können. Das AP-Programm gestaltete AP Informatik-Grundprinzipien mit dem Ziel, Führungspersönlichkeiten im Feld der Informatik hervorzubringen und die anzuziehen und zu fördern, die traditionell unterrepräsentiert sind by essenziellen Computer-Werkzeugen und multi-disziplinären Möglichkeiten.
+          description_teacher: Im Herbst 2016, startete die College-Leitung ihren neusten AP®-Kurs, AP Computer Science Principles (Informatik-Grundprinzipien). Der Kurs führt Schüler in die grundlegenden Konzepte der Informatik ein und fordert sie heraus, herauszufinden, wie Computer und Technologie die Welt beeinflussen können. Das AP-Programm gestaltete AP Informatik-Grundprinzipien mit dem Ziel, Führungspersönlichkeiten im Feld der Informatik hervorzubringen und die anzuziehen und zu fördern, die traditionell unterrepräsentiert sind by essenziellen Computer-Werkzeugen und multi-disziplinären Möglichkeiten.
+        csd-2019:
+          title: Informatik entdecken ('19-'20)
+          version_title: "'19-'20"
+          description_short: Ein Einführungs-Informatik-Kurs, der Schülern ermöglicht, echte Produkte zu erzeugen.
+          description_student: Computer Science Discoveries (CS Discoveries) ist ein einführender Informatikkurs, der die Studenten befähigt, authentische Artefakte zu schaffen und sich mit der Informatik als Medium für Kreativität, Kommunikation, Problemlösung und Spaß zu beschäftigen.
+          description_teacher: Computer Science Discoveries (CS Discoveries) ist ein einführender Informatikkurs, der die Studenten befähigt, authentische Artefakte zu schaffen und sich mit der Informatik als Medium für Kreativität, Kommunikation, Problemlösung und Spaß zu beschäftigen.
+        csd-pilot:
+          title: Erkenntnisse aus der Informatik - Pilotkurs
+          description_student: Computer Science Discoveries (CS Discoveries) ist ein einführender Informatikkurs, der die Studenten befähigt, authentische Artefakte zu schaffen und sich mit der Informatik als Medium für Kreativität, Kommunikation, Problemlösung und Spaß zu beschäftigen.
+        time4cs-control: {}
+        time4cs-experiment: {}
+        csp-2020:
+          description_short: Lerne grundlegende Konzepte der Informatik!
+        csd-2020:
+          description_short: Ein Einführungs-Informatik-Kurs, der Schülern ermöglicht, echte Produkte zu erzeugen.
+          description_student: Computer Science Discoveries (CS Discoveries) ist ein einführender Informatikkurs, der die Studenten befähigt, authentische Artefakte zu schaffen und sich mit der Informatik als Medium für Kreativität, Kommunikation, Problemlösung und Spaß zu beschäftigen.
+          description_teacher: Computer Science Discoveries (CS Discoveries) ist ein einführender Informatikkurs, der die Studenten befähigt, authentische Artefakte zu schaffen und sich mit der Informatik als Medium für Kreativität, Kommunikation, Problemlösung und Spaß zu beschäftigen.
+        csp-2021:
+          description_short: Lerne grundlegende Konzepte der Informatik!
+        csd-2021:
+          description_short: Ein Einführungskurs in die Informatik, der es den Studierenden ermöglicht, authentische Artefakte zu erstellen
+        csa-pilot: {}
+        mike-test:
+          title: Informatik Grundlagen
+        self-paced-pl-csd-2021: {}
+        self-paced-pl-csp-2021: {}
+        csa-pilot-facilitator:
+          title: CSA Pilot Moderatoren
+        csp-2022:
+          description_short: Lerne grundlegende Konzepte der Informatik!
+        csa-pilot-extra: {}
+        vpl-csd-summer-pilot-2022: {}
+        csa-async-2022:
+          title: " Erste Schritte Module CSA"
+        vpl-csd-summer-pilot-ci-2022: {}
+        self-paced-pl-csa-2022: {}
+        csd-2022:
+          description_short: Ein Einführungskurs in die Informatik, der es den Studierenden ermöglicht, authentische Artefakte zu erstellen
+        self-paced-pl-csd-2022: {}
+        self-paced-pl-csp-2022: {}
+        vpl-csd-ayw-pilot-2022: {}
+        self-paced-pl-physical-computing-2022: {}
+        csp-2023:
+          description_short: Lerne grundlegende Konzepte der Informatik!
+        self-paced-pl-csa-2023: {}
+        tess-testing-focus-on-creativity-2023: {}
+        csd-2023:
+          title: Informatik Entdeckungen
+          description_short: Ein Einführungskurs in die Informatik, der es den Studierenden ermöglicht, authentische Artefakte zu erstellen
+        vpl-csd-summer-ci-2023: {}
+        self-paced-pl-physical-computing-2023: {}
+        self-paced-pl-csd-2023: {}
+        self-paced-pl-microbit-2023: {}
+        pl-csd-summer-2023: {}
+        virtual-pl-csd-summer-2023: {}
+        self-paced-pl-csp-2023: {}
+        self-paced-pl-aiml-2023: {}
+        vpl-csp-2023: {}
+        vpl-csa-2023: {}
+        vpl-csd-2023: {}
+        virtual-pl-csa-summer-2024: {}
+        virtual-pl-csp-summer-2024: {}
+        self-paced-pl-csd-unit1-2023: {}
+        self-paced-pl-csd-unit2-2023:
+          title: Webentwicklung unterrichten
+        self-paced-pl-csd-unit3-2023: {}
+        self-paced-pl-csd-unit4-2023: {}
+        self-paced-pl-csd-unit5-2023: {}
+        web-dev-2024: {}
+        csd-2024:
+          description_short: Ein Einführungskurs in die Informatik, der es den Studierenden ermöglicht, authentische Artefakte zu erstellen
+        melissasandbox-2024: {}
+        self-paced-pl-k5-2024: {}
+        csp-2024:
+          description_short: Lerne grundlegende Konzepte der Informatik!
+        self-paced-pl-microbit-2024: {}
+        k5-maker-pilot-2024: {}
+        foundations-of-cs-beta-2024: {}
+        self-paced-pl-csd-2024: {}
+        self-paced-pl-csd-unit1-2024: {}
+        self-paced-pl-csd-unit2-2024:
+          title: Webentwicklung unterrichten
+        self-paced-pl-csd-unit3-2024: {}
+        self-paced-pl-csd-unit5-2024: {}
+        self-paced-pl-physical-computing-2024: {}
+        pl-csd-summer-2024: {}
+        virtual-pl-csd-summer-2024: {}
+        vpl-csd-2024: {}
+        vpl-csa-2024: {}
+        self-paced-pl-csa-2024: {}
+        vpl-csp-2024: {}
+        self-paced-pl-csp-2024: {}
+        csf-sandbox-2024: {}
+        self-paced-pl-aiml-2024:
+          title: Unterrichten von KI und maschinellem Lernen
+        self-paced-pl-csd-unit4-2024: {}
+        self-paced-pl-ai-101-2024: {}
+        lorisandbox: {}
+        sandbox-pl-cv: {}
+        self-paced-foundations-cs-2024: {}
+        self-paced-pl-computer-vision: {}
+        self-paced-pl-coding-with-ai: {}
+        3-5gamedesign-2024: {}
+        microbitmakermodule-2024: {}
+        elementaryai-2024: {}
+        self-paced-pl-computer-vision-2024: {}
+        self-paced-pl-coding-with-ai-2024: {}
+        tesselementaryai-2024: {}
+        sandbox-csf-2025: {}
+        csd-ayw1-debugging: {}
+        sandbox-data-science-pl: {}
+        csd-summer-puertorico-2024: {}
+        creativity-with-ai-2024: {}
+        self-paced-pl-equitymodule-2024: {}
+        melissasandbox-2025: {}
+        melissa-cloning-sandbox-2025: {}
+        6-12-dev-playground: {}
+        tess-modularity-2025: {}
+        music-pilot-gj-2025: {}
+        data-science-beta: {}
+        data-science-with-python-pilot-2024: {}
+        alloftheplaygrounds: {}
+        pilot-pl-teaching-k5-music-lab: {}
+        computer-systems-and-devices-2024: {}
+        programming-fundamentals-2024: {}
+        networks-and-the-internet-2024: {}
+        programming-fundamentals-aitutor-2024: {}
+        teaching-data-science-pilot: {}
+        sandbox-csaif-pl: {}
+        gen-ai-spanish-test-a: {}
+        customizing-llms-latm-pilot: {}
+        self-paced-pl-teaching-computer-science-discoveries-music-lab: {}
+        csp-2025:
+          title: Informatik-Prinzipien
+          description_short: Lerne grundlegende Konzepte der Informatik!
+        csd-2025:
+          description_short: Ein Einführungskurs in die Informatik, der es den Studierenden ermöglicht, authentische Artefakte zu erstellen
+        computer-science-and-artificial-intelligence-foundations-2025: {}
+        introduction-to-programming-in-music-lab-for-elementary-2025: {}
+        problem-solving-with-ai-2024: {}
+        csaif-preview: {}
+        step:
+          title: Schritt
+          description_short: Schritt-für-Schritt-Anleitung
+          description_student: Schritt-für-Schritt-Anleitung
+          description_teacher: Schritt-für-Schritt-Anleitung
+        course4pre:
+          title: Voraussetzungen für Kurs 4
+          description_short: Eine kurze Einführung der Konzepte für Schüler, die Kurs 2 und 3 nicht absolviert haben.
+          description_student: Eine kurze Einführung der Konzepte für Schüler, die Kurs 2 und 3 nicht absolviert haben.
+          description_teacher: Eine kurze Einführung der Konzepte für Schüler, die Kurs 2 und 3 nicht absolviert haben.
+        usability:
+          title: Nutzbarkeit Überprüfung
+        algebra:
+          title: Computertechnologie in Algebra
+          description_short: Lerne funktionales Programmieren mithilfe von Algebra.
+          description_student: Lerne funktionales Programmieren mithilfe von Algebra.
+          description_teacher: Lerne funktionales Programmieren mithilfe von Algebra.
+        algebrademo:
+          title: Algebra-Demo
+          description_short: Eine Handvoll Puzzle zur Demonstration der Umgebung und der Programmiersprache, die in Code.org CS in Algebra verwendet werden
+          description_student: Eine Handvoll Puzzle zur Demonstration der Umgebung und der Programmiersprache, die in Code.org CS in Algebra verwendet werden
+          description_teacher: Eine Handvoll Puzzle zur Demonstration der Umgebung und der Programmiersprache, die in Code.org CS in Algebra verwendet werden
+        tutorial-video---code-studio-puzzle-challenge:
+          title: Anleitung - Code Studio Puzzle-Herausforderung
+          description_short: Fordere Dich selbst heraus!
+          description_student: Probiere diese lustigen Programmierpuzzle aus. Gib dein Bestes!
+          description_teacher: Probiere diese lustigen Programmierpuzzle aus. Gib dein Bestes!
+        csplessonsamples:
+          title: Beispiele für CSP-Lektionen
+          description_short: Unterrichtsbeispiele für CSP
+          description_student: Unterrichtsbeispiele für CSP
+          description_teacher: Unterrichtsbeispiele für CSP
+        rbo-reference:
+          title: rbo-referenz
+          description_short: rbo-referenz
+          description_student: rbo-referenz
+          description_teacher: rbo-referenz
+        test-wednesday:
+          title: Test-Mittwoch
+          description_short: Test-Mittwoch
+          description_student: Test-Mittwoch
+          description_teacher: Test-Mittwoch
+        testing:
+          title: Testen
+          description_short: Testen
+          description_student: Testen
+          description_teacher: Testen
+        asunplugged:
+          title: Unplugged nach der Schule
+          description_short: Kurzer Unplugged-Kurs für informelles Lernen
+          description_student: '"Unplugged nach der Schule" wurde entwickelt, um computergestütztes Denken und Informatik-Ideen durch Offline-Spiele und Basteln zu vermitteln. Diese Unterrichtseinheiten wurden speziell für informelle Unterrichtsräume konzipiert und eignen sich hervorragend für sich allein oder in Kombination mit "Nach der Schule 1". Dieser Kurs konzentriert sich auf Lernen durch Unterhaltung. Empfohlen für die Klassen (Alter 5-6).'
+          description_teacher: '"Unplugged nach der Schule" wurde entwickelt, um computergestütztes Denken und Informatik-Ideen durch Offline-Spiele und Basteln zu vermitteln. Diese Unterrichtseinheiten wurden speziell für informelle Unterrichtsräume konzipiert und eignen sich hervorragend für sich allein oder in Kombination mit "Nach der Schule 1". Dieser Kurs konzentriert sich auf Lernen durch Unterhaltung. Empfohlen für die Klassen (Alter 5-6).'
+        cspunit4draft:
+          description_short: Daten
+        duino: {}
+        special-fun: {}
+        cspunit3temp:
+          title: "(alt) CS-Prinzipien Einheit 3 - Programmierung"
+          description_short: Diese Lerneinheit ist eine Pilotversion und wird nicht mehr unterstützt oder aktualisiert. Sie finden die neuen Einheiten unter code.org/educate/csp.
+          description_student: In dieser Einheit werden die grundlegenden Konzepte der Computerprogrammierung vorgestellt, die die Erstellung umfangreicher, interaktiver Apps ermöglichen. In diesem Kurs werden JavaScript als Programmiersprache und App Lab als Programmierumgebung zum Erstellen von Apps verwendet. Die in diesen Lektionen erlernten Konzepte beziehen sich jedoch auf alle Programmiersprachen und Tools.
+          description_teacher: In dieser Einheit werden die grundlegenden Konzepte der Computerprogrammierung vorgestellt, die die Erstellung umfangreicher, interaktiver Apps ermöglichen. In diesem Kurs werden JavaScript als Programmiersprache und App Lab als Programmierumgebung zum Erstellen von Apps verwendet. Die in diesen Lektionen erlernten Konzepte beziehen sich jedoch auf alle Programmiersprachen und Tools.
+        cspunit5:
+          description_short: Diese Lerneinheit ist eine Pilotversion und wird nicht mehr unterstützt oder aktualisiert. Sie finden die neuen Einheiten unter code.org/educate/csp.
+        algebraa:
+          description_short: Lerne funktionales Programmieren mithilfe von Algebra
+          description_student: Lerne funktionales Programmieren mithilfe von Algebra
+          description_teacher: Lerne funktionales Programmieren mithilfe von Algebra
+        algebrab:
+          description_short: Lerne funktionales Programmieren mithilfe von Algebra
+          description_student: Lerne funktionales Programmieren mithilfe von Algebra
+          description_teacher: Lerne funktionales Programmieren mithilfe von Algebra
+        csf-secret-sample:
+          title: Geheimes Beispiel
+          description_short: Das ist ein Geheimnis... psst
+          description_student: Test der neuen Bildungsphilosophie
+          description_teacher: Test der neuen Bildungsphilosophie
+        cspunit1-support:
+          title: Online-Unterstützung für CSP Unit 1
+          description_student: Das ist ein professioneller Lernkurs zum Testen
+          description_teacher: Das ist ein professioneller Lernkurs zum Testen
+        cspunit1-support-test:
+          title: CSP Einheit 1 Unterstützung für Lehrer
+          description_student: Online-Unterstützung für CSP Unit 1
+          description_teacher: Online-Unterstützung für CSP Unit 1
+        test-teaching-ap-cs-unit-1:
+          title: Testen Sie CPS PD
+        cspexam1-mwu7ildym9:
+          title: Der abschließende Test der CS-Prinzipien — Teil 1
+          description_short: Diese Multiple-Choice-Prüfung umfasst Fragen zu 7 großen Ideen der Informatik. Sie ist der erste Teil einer zweiteiligen Prüfung mit 50 Fragen.
+          description_student: 'Dieser Multiple-Choice-Test mit 25 Fragen behandelt Fragen zu den 7 großen Ideen der Informatik: Kreativität, Abstraktion, Daten, Algorithmen, Programmierung, Internet und globale Auswirkungen.'
+          description_teacher: 'Dieser Multiple-Choice-Test mit 25 Fragen behandelt Fragen zu den 7 großen Ideen der Informatik: Kreativität, Abstraktion, Daten, Algorithmen, Programmierung, Internet und globale Auswirkungen.'
+        cspexam2-akwgah1ac5:
+          title: Der abschließende Test der CS-Prinzipien — Teil 2
+          description_short: Diese Multiple-Choice-Prüfung umfasst Fragen zu 7 wichtigen Konzepten der Informatik. Sie ist der 2. Teil einer zweiteiligen Prüfung mit 50 Fragen.
+          description_student: 'Dieser Multiple-Choice-Test mit 25 Fragen behandelt Fragen zu den 7 großen Ideen der Informatik: Kreativität, Abstraktion, Daten, Algorithmen, Programmierung, Internet und globale Auswirkungen. Es ist Teil 2 einer zweiteiligen Prüfung mit 50 Fragen'
+          description_teacher: 'Dieser Multiple-Choice-Test mit 25 Fragen behandelt Fragen zu den 7 großen Ideen der Informatik: Kreativität, Abstraktion, Daten, Algorithmen, Programmierung, Internet und globale Auswirkungen. Es ist Teil 2 einer zweiteiligen Prüfung mit 50 Fragen'
+        csf-secret-sample-story:
+          title: Geheime Probe mit einer Geschichte
+          description_short: Das ist ein Geheimnis... shhhh
+          description_student: Test einer neuen Bildungsphilosophie mit führender Handlung
+          description_teacher: Test einer neuen Bildungsphilosophie mit führender Handlung
+        teachercon:
+          title: TeacherCon Unterstützung
+          description_short: Wir werden dies während der TeacherCon verwenden, um Unterstützungen und Materialien für die Sitzungen bereitzustellen
+          description_student: Wir werden dies während der TeacherCon verwenden, um Unterstützungen und Materialien für die Sitzungen bereitzustellen
+          description_teacher: Wir werden dies während der TeacherCon verwenden, um Unterstützungen und Materialien für die Sitzungen bereitzustellen
+        artistexemplar:
+          title: Künstlerexemplar
+          description_short: Wie können wir die Künstler-Levels so richtig zum Summen bringen?
+          description_student: Diese Künstler-Level werden Drittklässler vom Hocker hauen
+          description_teacher: Diese Künstler-Level werden Drittklässler vom Hocker hauen
+        kindertest: {}
+        transferring-over: {}
+        k5concepts:
+          title: K5-Konzepte
+        csp-online-test:
+          title: Testbereich für CSP-Online-Unterstützung
+          description_short: Dies ist ein Beispielkurs zum Testen von csp online pd
+          description_student: Dies ist ein Testraum für Online-PD. Die Einschreibung in diesen Kurs bringt nichts.
+          description_teacher: Dies ist ein Testraum für Online-PD. Die Einschreibung in diesen Kurs bringt nichts.
+        flappy-impact-study:
+          title: Flappy Code mit Umfrage
+          description_short: 'Schreibe dein eigenes Flappy Bird in weniger als 10 Minuten! '
+          description_student: Willst du dein eigenes Spiel in weniger als 10 Minuten schreiben? Probiere unser Flappy Code-Einführung aus! Diese Version bietet Umfragen vor und nach der Bearbeitung, um Hour of Code weiter zu verbessern. Bitten Sie Ihre Klasse, 10 Minuten vor Ende des Unterrichts zur Umfrage zu springen.
+          description_teacher: Willst du dein eigenes Spiel in weniger als 10 Minuten schreiben? Probiere unser Flappy Code-Einführung aus! Diese Version bietet Umfragen vor und nach der Bearbeitung, um Hour of Code weiter zu verbessern. Bitten Sie Ihre Klasse, 10 Minuten vor Ende des Unterrichts zur Umfrage zu springen.
+        hoc-impact-study:
+          title: Klassisches Labyrinth mit Umfrage
+          description_short: Lerne die Grundlagen der Computertechnologie mit Deinen Lieblingsfiguren kennen!
+          description_student: Probiere die Grundlagen der Informatik mit Charakteren aus Angry Birds und Plants vs. Zombies aus! Diese Version beinhaltet Umfragen vor und nach der Bearbeitung, um Hour of Code weiter zu verbessern. Bitten Sie Ihre Klasse, 10 Minuten vor Ende des Unterrichts zur Umfrage vorzuspringen.
+          description_teacher: Probiere die Grundlagen der Informatik mit Charakteren aus Angry Birds und Plants vs. Zombies aus! Diese Version beinhaltet Umfragen vor und nach der Bearbeitung, um Hour of Code weiter zu verbessern. Bitten Sie Ihre Klasse, 10 Minuten vor Ende des Unterrichts zur Umfrage vorzuspringen.
+        csdgraveyard: {}
+        csf2harvey:
+          title: Mr. Harveys Klasse
+          description_student: Spezielle Blase nur für unsere Klasse!
+          description_teacher: Spezielle Blase nur für unsere Klasse!
+        csp-ca-a: {}
+        gamelab-demo:
+          title: gamelab-demo
+        workshop-gamelab:
+          title: Spiel-Labor-Workshop
+          description_short: Levelfortschritt im Rahmen eines Spiel-Labor-Workshops vor Ort
+          description_student: Dieser Levelfortschritt soll einen persönlichen Spiel Labor-Workshop begleiten. Dies ist nicht dazu gedacht, das Tool oder die CS-Konzepte zu vermitteln, sondern vielmehr einen Workshop-Moderator dabei zu unterstützen, den Teilnehmern die Bandbreite vom Spiele Labor näherzubringen.
+          description_teacher: Dieser Levelfortschritt soll einen persönlichen Spiel Labor-Workshop begleiten. Dies ist nicht dazu gedacht, das Tool oder die CS-Konzepte zu vermitteln, sondern vielmehr einen Workshop-Moderator dabei zu unterstützen, den Teilnehmern die Bandbreite vom Spiele Labor näherzubringen.
+        csd5-draft:
+          title: Entwurf zu Informatik 5
+        applab-2hour:
+          title: App Lab - zweistündiger Workshop
+          description_student: Dieser Workshop ist so konzipiert, dass die SchülerInnen in 2 Stunden eine grundlegende Einführung in das App-Lab erhalten. Auch SchülerInnen mit unterschiedlichem Vorwissen im Bereich der Informatik sollten mitmachen können und Spaß daran haben, etwas zu kreieren.
+          description_teacher: Dieser Workshop ist so konzipiert, dass die SchülerInnen in 2 Stunden eine grundlegende Einführung in das App-Lab erhalten. Auch SchülerInnen mit unterschiedlichem Vorwissen im Bereich der Informatik sollten mitmachen können und Spaß daran haben, etwas zu kreieren.
+        workshop-maker:
+          title: Maker Toolkit Workshop
+          description_short: Steigerung der Levels zur Begleitung eines persönlichen Maker Toolkit-Workshops
+          description_student: Diese Steigerung der Levels soll einen persönlichen Workshop zum Thema "Maker Toolkit" begleiten. Dabei geht es nicht darum, das Tool oder die Informatikkonzepte zu erklären, sondern vielmehr darum, einen Workshop-Moderator dabei zu unterstützen, die Teilnehmer in den Umfang von App Lab und Maker Toolkits einzuführen.
+          description_teacher: Diese Steigerung der Levels soll einen persönlichen Workshop zum Thema "Maker Toolkit" begleiten. Dabei geht es nicht darum, das Tool oder die Informatikkonzepte zu erklären, sondern vielmehr darum, einen Workshop-Moderator dabei zu unterstützen, die Teilnehmer in den Umfang von App Lab und Maker Toolkits einzuführen.
+        csd1-old:
+          title: Erkenntnisse aus der Informatik Lerneinheit 1 (VERALTET)
+          description_short: 2016/2017 Entwurf Erkenntnisse aus der Informatik Lerneinheit 1
+          description_student: Dies ist der ursprüngliche Entwurf der CSD Lerneinheit 1, der ursprünglich im Herbst 2016 veröffentlicht wurde. Diese Version wurde durch eine aktualisierte Lerneinheit unter studio.code.org/s/csd1-2019 ersetzt und ist nur noch bis zum 1. Juli 2017 verfügbar.
+          description_teacher: Dies ist der ursprüngliche Entwurf der CSD Lerneinheit 1, der ursprünglich im Herbst 2016 veröffentlicht wurde. Diese Version wurde durch eine aktualisierte Lerneinheit unter studio.code.org/s/csd1-2019 ersetzt und ist nur noch bis zum 1. Juli 2017 verfügbar.
+        csd3-old:
+          title: Erkenntnisse aus der Informatik Lerneinheit 3 (VERALTET)
+          description_short: 2016/2017 Entwurf Erkenntnisse aus der Informatik Lerneinheit 3
+          description_student: Dies ist der ursprüngliche Entwurf der CSD Lerneinheit 3, der im Herbst 2016 veröffentlicht wurde. Sofern Sie keine SchülerInnen haben, die diesen Kurs derzeit verwenden, sollten Sie stattdessen die aktualisierte Version dieser Lerneinheit unter studio.code.org/s/csd3-2019 verwenden - dieser ursprüngliche Entwurf ist bis zum 1. Juli 2017 verfügbar.
+          description_teacher: Dies ist der ursprüngliche Entwurf der CSD Lerneinheit 3, der im Herbst 2016 veröffentlicht wurde. Sofern Sie keine SchülerInnen haben, die diesen Kurs derzeit verwenden, sollten Sie stattdessen die aktualisierte Version dieser Lerneinheit unter studio.code.org/s/csd3-2019 verwenden - dieser ursprüngliche Entwurf ist bis zum 1. Juli 2017 verfügbar.
+        fmscsd3preview:
+          title: Erkenntnisse aus der Informatik - Zeichnen im Game Lab
+        csd2-old:
+          title: Erkenntnisse aus der Informatik Lerneinheit 2 (VERALTET)
+          description_short: Webentwicklung
+        artist-and-bb8: {}
+        novice-view:
+          title: Antworten von Neulingen ansehen
+          description_short: NA
+          description_student: NA
+          description_teacher: NA
+        allthettsthings:
+          title: allettsdinge
+        subgoal-labels-opt-in:
+          title: Subgoal Labels Study Opt-in
+        craft17:
+          title: Craft17 Entwicklungsskript
+        e-f-ramp:
+          title: Kurs E & F Ramp
+        new-d:
+          title: Neuer Kurs D - Skript
+        new-express:
+          title: Neues Skript für Schnellkurse
+        new-stages-sept-2017:
+          title: Neue Etappen für 9/17
+        new-e:
+          title: Neues Skript für E
+        new-f:
+          title: Neues Skript für F
+        csd5-old:
+          title: Erkenntnisse aus der Informatik Lerneinheit 5 - Daten und Gesellschaft
+          description_short: Erfahren Sie, wie Menschen Computer verwenden, um Datenprobleme zu lösen.
+          description_student: Lerneinheit 5 befasst sich mit der Bedeutung von Daten bei der Lösung von Problemen und erklärt, wie Computer dabei helfen können. Das erste Kapitel befasst sich mit verschiedenen Systemen, die zur Darstellung von Informationen in einem Computer verwendet werden, sowie mit den Aufgaben und Kompromissen, die mit ihrer Verwendung einhergehen. Im zweiten Kapitel erfahren Sie, wie Datensammlungen zur Lösung von Problemen verwendet werden und wie Computer dabei helfen, die Schritte dieses Prozesses zu automatisieren. Das Kapitel schließt mit der Überlegung, wie ein Problemlösungsprozess für Daten in einem Bereich Ihrer Wahl eingesetzt werden kann.
+          description_teacher: Lerneinheit 5 befasst sich mit der Bedeutung von Daten bei der Lösung von Problemen und erklärt, wie Computer dabei helfen können. Das erste Kapitel befasst sich mit verschiedenen Systemen, die zur Darstellung von Informationen in einem Computer verwendet werden, sowie mit den Aufgaben und Kompromissen, die mit ihrer Verwendung einhergehen. Im zweiten Kapitel erfahren Sie, wie Datensammlungen zur Lösung von Problemen verwendet werden und wie Computer dabei helfen, die Schritte dieses Prozesses zu automatisieren. Das Kapitel schließt mit der Überlegung, wie ein Problemlösungsprozess für Daten in einem Bereich Ihrer Wahl eingesetzt werden kann.
+        subgoals-assessment-staging: {}
+        colehoc2017:
+          title: HoC 17 - Cole
+        craft17-kiki: {}
+        csd4-old:
+          title: "(VERALTET) Erkenntnisse aus der Informatik Lerneinheit 4 - Das Entwicklungs-/Designverfahren"
+          description_short: 2016/17 Beta-Version Erkenntnisse aus der Informatik Lerneinheit 4
+        csp3-staging:
+          title: CSP 3 Proposed Changes Temporary Staging Ground
+          description_short: Temporary staging ground for Oct. changes to csp3
+          description_student: Dies ist eine Nachbildung der Live-Levels in /s/csp3-2017, wobei neue und geänderte Stufen hinzugefügt wurden. BEARBEITE KEINE LIVE-LEVELS.
+          description_teacher: Dies ist eine Nachbildung der Live-Levels in /s/csp3-2017, wobei neue und geänderte Stufen hinzugefügt wurden. BEARBEITE KEINE LIVE-LEVELS.
+        allthesurveys:
+          title: Alle Befragungen
+          description_short: Bereitstellungsbereich für die Durchführung und das Testen von Code.org-Befragungen
+        k1hoc2017:
+          title: Hour of Code 2017 für die Vorschule bis zur 1. Klasse
+        applab-intro-staging:
+          title: Einführung in AppLab Staging
+        csp3-recovery:
+          title: Grundsätze der Informatik 3 Erholung von der Arbeit unter Wasser für die SchülerInnen
+        aws-demo:
+          title: AWS-Demo
+        halloween: {}
+        valentine:
+          title: Spezialeinheit zum Valentinstag
+          description_short: Viel Spaß beim Gestalten von Valentinskarten
+        colehoc17: {}
+        csd6-old:
+          title: "(VERALTET) Erkenntnisse aus der Informatik Lerneinheit 6 - Physische Datenverarbeitung"
+        csd3-1819draft:
+          title: 'Erkenntnisse aus der Informatik Lerneinheit 3: Animation und Spiele'
+          description_student: In Lerneinheit 3 arbeiten Sie bei der Programmierung von Animationen, interaktiver Kunst und Spielen im Game Lab mit Ihrer Programmiererfahrung. Die Lerneinheit beginnt mit einfachen Formen und baut auf anspruchsvollere spritebasierte Spiele auf, wobei dieselben Programmierkonzepte und der Designprozess eingesetzt werden, die Informatiker täglich verwenden. Beim dem abschließenden Projekt entwickeln Sie ein personalisiertes, interaktives Programm.
+          description_teacher: In Lerneinheit 3 arbeiten Sie bei der Programmierung von Animationen, interaktiver Kunst und Spielen im Game Lab mit Ihrer Programmiererfahrung. Die Lerneinheit beginnt mit einfachen Formen und baut auf anspruchsvollere spritebasierte Spiele auf, wobei dieselben Programmierkonzepte und der Designprozess eingesetzt werden, die Informatiker täglich verwenden. Beim dem abschließenden Projekt entwickeln Sie ein personalisiertes, interaktives Programm.
+        textbook:
+          title: CSF Lehrbuch-Seiten
+        glj-behavior-test:
+          title: Game Lab Jr. Test - Verhalten
+        jr-test: {}
+        petgame: {}
+        csp-exam:
+          title: CS Principles AP Prüfungsvorbereitung
+          description_short: CS Principles AP Prüfungsvorbereitung
+          description_student: Diese Seite enthält Kopien aller Multiple-Choice-Fragen aus den Lerneinheiten 1-5 des Kurses. Die SchülerInnen können für die Multiple-Choice-Prüfung üben, indem sie diese kleinen Tests wiederholen.
+          description_teacher: Diese Seite enthält Kopien aller Multiple-Choice-Fragen aus den Lerneinheiten 1-5 des Kurses. Die SchülerInnen können für die Multiple-Choice-Prüfung üben, indem sie diese kleinen Tests wiederholen.
+        csd-post-survey:
+          title: Erkenntnisse aus der Informatik Befragung der SchülerInnen nach dem Kurs ('18-'19)
+          description_short: Erkenntnisse aus der Informatik Befragung der SchülerInnen nach dem Kurs
+          description_student: Willkommen bei der Befragung nach dem Kurs zu Erkenntnissen aus der Informatik von Code.org. Diese Befragung dauert ca. 15 Minuten. Ihre Antworten sind privat und anonym- Ihr Lehrer kann anonyme Gesamtergebnisse für die gesamte Klasse einsehen. Die Ergebnisse sind für Ihren Lehrer und für Code.org von entscheidender Bedeutung, um den Kurs weiterzuführen und zu verbessern. Vielen Dank für Ihre Zeit und Aufmerksamkeit.
+          description_teacher: Willkommen bei der Befragung nach dem Kurs zu Erkenntnissen aus der Informatik von Code.org. Diese Befragung dauert ca. 15 Minuten. Ihre Antworten sind privat und anonym- Ihr Lehrer kann anonyme Gesamtergebnisse für die gesamte Klasse einsehen. Die Ergebnisse sind für Ihren Lehrer und für Code.org von entscheidender Bedeutung, um den Kurs weiterzuführen und zu verbessern. Vielen Dank für Ihre Zeit und Aufmerksamkeit.
+        spritelab-validated: {}
+        2018hoc-ab: {}
+        spritelab-simple:
+          title: Einführung in Sprite Lab (EE)
+          description_short: Dies ist ein Pilotkurs für Code.org's neues Sprite Lab-Werkzeuge für die Kurse E und F
+          description_student: Dies ist ein Pilotkurs für Code.org's neues Sprite Lab-Werkzeuge für die Kurse E und F
+          description_teacher: Dies ist ein Pilotkurs für Code.org's neues Sprite Lab-Werkzeuge für die Kurse E und F
+        spritelab-ee:
+          title: Einführung in Sprite Lab (EE)
+        craft18:
+          title: craft18 test script
+        frozen-2018-test:
+          title: Neues `Frozen`- Skript
+        frozen-2018:
+          title: Neues `Frozen`- Skript
+        frozen-2018-test-b:
+          title: Neues `Frozen`- Skript
+        dance-draft:
+          title: NICHT VERWENDEN
+        sconyers:
+          title: Traceys Spielplatz
+        dance-low:
+          title: Tanzparty (niedrige Bandbreite)
+          description_short: Programmiere Deine eigene Tanzparty, um sie mit Deinen Freunden zu teilen! (Diese Version ist für langsame Verbindungen)
+        dance-extras-gallery:
+          title: Tanzt weiter
+          description_short: Gehen Sie mit dieser Folgeaktivität zu dem Tanzpartie-Tutorial von Code.org den nächsten Schritt über die Hour of Code hinaus.
+          description_student: Überschreite die erste Stunde mit erweiterten Projektideen.
+          description_teacher: Überschreite die erste Stunde mit erweiterten Projektideen.
+        removed19:
+          title: Für 2019 aus CSF gestrichen
+        csd-tests:
+          title: Tests nach dem Projekt für Erkenntnisse aus der Informatik
+        csd-videos:
+          title: Videos zu Erkenntnissen aus der Informatik
+          description_short: Alle Videos zu Erkenntnissen aus der Informatik
+          description_student: Alle Videos zu Erkenntnissen aus der Informatik
+          description_teacher: Alle Videos zu Erkenntnissen aus der Informatik
+        time4csdemo:
+          title: Time4CS Floridas Vielfalt
+          description_short: Dieses Modul konzentriert sich auf die Anforderungen der 4. Klasse in den Naturwissenschaften und Sozialkunde. In den Naturwissenschaften geht es um Lebensstandards, Lebensräume, Ökosysteme, einheimische Arten und invasive Arten. Im Fach Sozialkunde betrachten die SchülerInnen die Behörden der Regierung von Florida und wie die normale BürgerInnen die kommunale und staatliche Politik beeinflussen können.
+          description_student: Dieses Modul konzentriert sich auf die Anforderungen der 4. Klasse in den Naturwissenschaften und Sozialkunde. In den Naturwissenschaften geht es um Lebensstandards, Lebensräume, Ökosysteme, einheimische Arten und invasive Arten. Im Fach Sozialkunde betrachten die SchülerInnen die Behörden der Regierung von Florida und wie die normale BürgerInnen die kommunale und staatliche Politik beeinflussen können.
+          description_teacher: Dieses Modul konzentriert sich auf die Anforderungen der 4. Klasse in den Naturwissenschaften und Sozialkunde. In den Naturwissenschaften geht es um Lebensstandards, Lebensräume, Ökosysteme, einheimische Arten und invasive Arten. Im Fach Sozialkunde betrachten die SchülerInnen die Behörden der Regierung von Florida und wie die normale BürgerInnen die kommunale und staatliche Politik beeinflussen können.
+        pluralsight:
+          title: Zugang zu Pluralsight One
+        csd-test-saving-state:
+          title: Beispiel für Online-Aktivitäten
+        fit2019-apprentice-course:
+          title: Reflexionen für den Sommer-Workshop 2019
+          description_short: Reflexionsmaterialien für 2019 für Moderatoren in der Ausbildung
+          description_student: Dies ist die Reihe von Überlegungen für Moderatoren in der Ausbildung während ihres 5-tägigen Sommer-Workshops. Hier finden Sie Reflexionsanregungen für jeden Tag Ihres persönlichen 5-tägigen Sommer-Workshops. Diese Fragen sind die Grundlage unserer Arbeit während des Trainings-Workshops für Moderatoren.
+          description_teacher: Dies ist die Reihe von Überlegungen für Moderatoren in der Ausbildung während ihres 5-tägigen Sommer-Workshops. Hier finden Sie Reflexionsanregungen für jeden Tag Ihres persönlichen 5-tägigen Sommer-Workshops. Diese Fragen sind die Grundlage unserer Arbeit während des Trainings-Workshops für Moderatoren.
+        csd-sample-online:
+          title: Beispiele von Online-Aktivitäten für Erkenntnisse aus der Informatik
+        grade5:
+          title: 5.  Klasse
+          description_short: Planungsskript für CSF 2.0
+          description_student: Planungsskript für CSF 2.0
+          description_teacher: Planungsskript für CSF 2.0
+        csd-bugs:
+          title: Beispiel für Fehler/Bugs für Lehrkräfte für Erkenntnisse aus der Informatik
+        csl-vn:
+          title: Informatik-Kompetenz für Vietnam
+        pl-csd-bugs:
+          title: Informatik-Workshop 1 Fehler/Bugs
+          description_short: Fehlerbeseitigung/Debugging im Game Lab - Akademisches Jahr Workshop 1
+        denny-science:
+          title: Erdbeben-Detektor
+        peru-2019:
+          title: Hora del Código Perú 2019
+        denny-science-copy:
+          title: denny-wissenschaft-kopie
+        denny-science-8:
+          title: Kollisions-Detektor
+        csd2-projects-temp:
+          title: Erkenntnisse aus der Informatik Web-Projekte - TEMP
+          description_student: Vorübergehender Ort für die neuen Mini-Projekte zu Erkenntnissen aus der Informatik - Web-Entwicklung
+          description_teacher: Vorübergehender Ort für die neuen Mini-Projekte zu Erkenntnissen aus der Informatik - Web-Entwicklung
+        moneppo-1: {}
+        csd2-virtual:
+          title: Einführung in Web Lab - im eigenen Tempo
+          description_short: Lernen Sie, Ihre eigene Website in Web Lab zu erstellen.
+          description_student: Sie lernen, wie Sie Inhalte auf Ihren eigenen Webseiten erstellen und weitergeben können. Nachdem Sie entschieden haben, welche Inhalte Sie mit der Allgemeinheit teilen möchten, lernen Sie, wie Sie Ihre Seiten mit HTML und CSS strukturieren und gestalten können. Außerdem üben Sie wertvolle Programmierkenntnisse wie Fehlerbeseitigung/Debugging und Kommentieren. Am Ende der Lerneinheit haben Sie eine private Website erstellt, die Sie im Internet veröffentlichen können.
+          description_teacher: Sie lernen, wie Sie Inhalte auf Ihren eigenen Webseiten erstellen und weitergeben können. Nachdem Sie entschieden haben, welche Inhalte Sie mit der Allgemeinheit teilen möchten, lernen Sie, wie Sie Ihre Seiten mit HTML und CSS strukturieren und gestalten können. Außerdem üben Sie wertvolle Programmierkenntnisse wie Fehlerbeseitigung/Debugging und Kommentieren. Am Ende der Lerneinheit haben Sie eine private Website erstellt, die Sie im Internet veröffentlichen können.
+        jess-test-script:
+          title: Jess' Drehbuch
+        virtual-holding-place: {}
+        code-break-staging:
+          title: Code Break Vorbereitung
+        code-break-younger-staging:
+          title: Code Break Vorbereitung für jüngere
+        csp5-virtual-part2:
+          description_short: Lernen Sie grundlegende Konzepte der Computerprogrammierung in JavaScript, indem Sie interessante, interaktive Apps erstellen.
+        gamelabprojects:
+          title: gamelabprojects
+        dani-june-2020-test: {}
+        kaitie-test-script: {}
+        vpl-csd-2020: {}
+        curriculum-sandbox-levels: {}
+        virustest:
+          title: Simulieren eines Ausbruchs
+          description_short: 'Entwickle mit Sprite Lab die Simulation eines Virenausbruchs. '
+        apps-for-good: {}
+        2021drafting: {}
+        csd4-preview-2021:
+          description_short: Lernen Sie, wie Sie ein Programm entwerfen, das den Bedürfnissen Ihrer Benutzer entspricht.
+          description_student: Die Lerneinheit 4 stellt die breiteren sozialen Auswirkungen der Informatik vor. Anhand einer Reihe von Design-Aufgaben lernen Sie, wie Sie die Bedürfnisse anderer besser verstehen und gleichzeitig eine Lösung für ein Problem entwickeln können. Die zweite Hälfte der Lerneinheit besteht aus einem iterativen Teamprojekt, bei dem die Teams die Möglichkeit haben, einen Bedarf zu identifizieren, der ihnen am Herzen liegt, Lösungen sowohl auf Papier als auch im App-Lab prototypisch zu entwickeln und Lösungen mit realen Benutzern zu testen, um Feedback zu erhalten und die Iteration weiter voranzutreiben.
+          description_teacher: Die Lerneinheit 4 stellt die breiteren sozialen Auswirkungen der Informatik vor. Anhand einer Reihe von Design-Aufgaben lernen Sie, wie Sie die Bedürfnisse anderer besser verstehen und gleichzeitig eine Lösung für ein Problem entwickeln können. Die zweite Hälfte der Lerneinheit besteht aus einem iterativen Teamprojekt, bei dem die Teams die Möglichkeit haben, einen Bedarf zu identifizieren, der ihnen am Herzen liegt, Lösungen sowohl auf Papier als auch im App-Lab prototypisch zu entwickeln und Lösungen mit realen Benutzern zu testen, um Feedback zu erhalten und die Iteration weiter voranzutreiben.
+        csd5-preview-2021:
+          description_short: Erfahren Sie, wie Menschen Computer verwenden, um Datenprobleme zu lösen.
+          description_student: Lerneinheit 5 befasst sich mit der Bedeutung von Daten bei der Lösung von Problemen und erklärt, wie Computer dabei helfen können. Das erste Kapitel befasst sich mit verschiedenen Systemen, die zur Darstellung von Informationen in einem Computer verwendet werden, sowie mit den Aufgaben und Kompromissen, die mit ihrer Verwendung einhergehen. Im zweiten Kapitel erfahren Sie, wie Datensammlungen zur Lösung von Problemen verwendet werden und wie Computer dabei helfen, die Schritte dieses Prozesses zu automatisieren. Das Kapitel schließt mit der Überlegung, wie ein Problemlösungsprozess für Daten in einem Bereich Ihrer Wahl eingesetzt werden kann.
+          description_teacher: Lerneinheit 5 befasst sich mit der Bedeutung von Daten bei der Lösung von Problemen und erklärt, wie Computer dabei helfen können. Das erste Kapitel befasst sich mit verschiedenen Systemen, die zur Darstellung von Informationen in einem Computer verwendet werden, sowie mit den Aufgaben und Kompromissen, die mit ihrer Verwendung einhergehen. Im zweiten Kapitel erfahren Sie, wie Datensammlungen zur Lösung von Problemen verwendet werden und wie Computer dabei helfen, die Schritte dieses Prozesses zu automatisieren. Das Kapitel schließt mit der Überlegung, wie ein Problemlösungsprozess für Daten in einem Bereich Ihrer Wahl eingesetzt werden kann.
+        testtess: {}
+        contagion-pilot:
+          description_short: 'Programmiere mit Sprite Lab die Simulation eines Virenausbruchs. '
+          description_student: 'Programmiere mit Sprite Lab die Simulation eines Virenausbruchs. '
+          description_teacher: 'Programmiere mit Sprite Lab die Simulation eines Virenausbruchs. '
+        contagion-guided-practice: {}
+        ai-unit-pilot: {}
+        teststandard: {}
+        haikubot-pilot:
+          description_student: Benutze Grafikobjekte-Labor, um einen Haiku-Bot zu erstellen!
+        allthemigratedthings: {}
+        fancygeometry-pilot: {}
+        poembot-springforum21: {}
+        pl-playground: {}
+        outbreakmodule:
+          title: Modul Ausbruch\_V2
+        poster: {}
+        self-paced-pl-csd6-2021:
+          description_teacher: "In diesem professionellen Lernmodul bereiten Sie sich auf den Unterricht der Code.org-Stunde \"KI und maschinelles Lernen\" vor. \n\n**Aktivitäten dieses professionellen Lernmoduls:**\n\n– Einführung in die künstliche Intelligenz und maschinelles Lernen.\n– Trainieren eines Modells des maschinellen Lernens mithilfe von AI Lab.\n– Beschäftigung mit Apps des maschinellen Lernens.\n– Aspekte der Auswirkungen von KI und maschinellem Lernen auf die Realität\n– Erkunden der Projekte am Ende des Kapitels.\n\n**Geschätzte Dauer:** 120 Minuten"
+        self-paced-pl-csd7-2021: {}
+        self-paced-pl-csd8-2021: {}
+        vpl-csp-2021: {}
+        poster-draft: {}
+        outbreak-module:
+          title: Ausbruch
+        poembot: {}
+        csa1-exemplars: {}
+        csa2-exemplars: {}
+        csa-videos: {}
+        csa3-exemplars: {}
+        poster-experiment: {}
+        sb-pt-cont: {}
+        sb-pt-exp: {}
+        csa-u6-dev: {}
+        hello-world-draft:
+          title: '"Hallo, Welt!"'
+        csa-self-paced-pl:
+          title: Navigieren in Code.org für Lehrer von CSA Pilot
+          description_teacher: "Dieses Modul soll Ihnen Orientierung geben, wie Sie die Werkzeuge nutzen, im die Schüler im CSA-Unterricht zu unterstützen. \n\n**Sie lernen Folgendes:**\n\n–   Navigieren auf der Website Code.org und in den Werkzeugen für Lehrer.\n–   Finden und Verwenden der Unterrichtspläne und Ressource für Lehrer. \n\n**Empfohlene Zeit:** 1 Stunde"
+        poetry-hoc:
+          title: Poesie HoC
+          description_short: 'Hour of Code Aktivität – V2 '
+        csdu6-playground:
+          title: CSD Einheit 6 Playground
+          description_short: CSD U6 Playground. Bei Fragen bitte an Dan Schneider wenden
+          description_student: CSD U6 Playground. Bei Fragen bitte an Dan Schneider wenden
+        csa-u7-dev: {}
+        hello-world-batman:
+          title: Hallo Welt
+        csa4-exemplars: {}
+        dance-unplugged:
+          title: Unplugged-Tanzparty
+        csa-u8-dev:
+          title: 'CSA-Einheit 8: Entwicklung'
+        outbreak-csc:
+          title: Ausbruch
+        csa5-exemplars:
+          title: Einheit 5 – Objekte organisieren [Exemplars]
+        csa-examples-21: {}
+        ai-ethics-2021:
+          title: Unser KI-Ethikkodex
+        2022drafting: {}
+        csa6-exemplars: {}
+        csa7-exemplars: {}
+        csa8-exemplars: {}
+        csd6-pilot-2022: {}
+        alltheselfpacedplthings: {}
+        tessplayground: {}
+        tess-test-csa: {}
+        csa1-2022-exemplars: {}
+        csa-backpack-2022: {}
+        csd6-projects: {}
+        csa-preview: {}
+        csa2-2022-exemplars: {}
+        hello-world-csc:
+          title: Hallo Welt
+        csd-playground:
+          title: CSD Playground
+          description_short: Für die Bereitstellung von Aktualisierungen der Lektionen oder Stufen zwischen Lehrplanversionen
+          description_teacher: Für die Bereitstellung von Aktualisierungen der Lektionen oder Stufen zwischen Lehrplanversionen
+        csc-pilot-2022-ecosystems: {}
+        csc-pilot-2022-starquilts: {}
+        csc-pilot-2022-timecapsule: {}
+        csc-pilot-2022-fables: {}
+        csa-pl-standalone-code-2022: {}
+        dlp-csd-mod4-2022: {}
+        dlp-csp-mod4-2022: {}
+        csc-starquilts-2022: {}
+        alltheblocklythings: {}
+        vpl-csa-2022: {}
+        csa-labs-2022: {}
+        csa-draft-pl: {}
+        soccer:
+          title: Programmiere dein eigenes Fußballspiel
+          description_short: Entwickle ein Fußballspiel
+          description_teacher: Entwickle ein Fußballspiel
+        katie-practice: {}
+        emma: {}
+        csd6-2023:
+          description_short: Programmieren mit Geräten lernen.
+        physcomp-temp: {}
+        csc-landmarks-pilot: {}
+        csc-playground: {}
+        emmas-playground: {}
+        csa-examples-22: {}
+        amy-playground: {}
+        angelina-playground: {}
+        csp-playground:
+          title: Grundsätze der Informatik - Spielplatz
+          description_short: Für die Bereitstellung von Aktualisierungen der Lektionen oder Stufen zwischen Lehrplanversionen
+        allthevalidation: {}
+        katies-playground: {}
+        microbit-2022: {}
+        microbit-temp: {}
+        drafting: {}
+        tess-testing-problem-solving-2023:
+          title: Problemlösung
+        testing-digital-information-2023: {}
+        poemmaker-2023: {}
+        dlp-core-2023: {}
+        csc-particles-2023: {}
+        ai-temp:
+          title: So funktioniert KI
+        seesaw-adaptations: {}
+        ey-ecosystems: {}
+        musiclab: {}
+        hoc-amazon-poc: {}
+        csa-frq-practice-2019: {}
+        csa-frq-practice-2021: {}
+        csa-frq-practice-2022: {}
+        csa-frq-practice-2023: {}
+        csa-frq-practice-pre2019: {}
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: Lernen Sie alle Konzepte in den Grundlagen der Informatik und erstellen Sie Ihre eigene Zeichnung, Geschichte oder Ihr eigenes Spiel.
+        tesspltest23: {}
+        ai-ethics-2023: {}
+        draft-hoc-dp: {}
+        genai-temp: {}
+        draft-hoc-dp-2: {}
+        draft-hoc-dp-2-a: {}
+        draft-hoc-dp-2-b: {}
+        hoc-dp-oct-beta-b: {}
+        hoc-dp-oct-beta: {}
+        ai-tutor-test: {}
+        aryanna-sandbox: {}
+        pl-team-design-guide: {}
+        gen-ai-customizing-draft: {}
+        gen-ai-foundations-draft: {}
+        melissa-test-1: {}
+        music-accessibility: {}
+        lesson-plan-feedback-v1: {}
+        computer-vision-pilot: {}
+        k5aisandbox-2024: {}
+        k5gamedesignsandbox-2024: {}
+        gen-ai-foudations-pilot-v1: {}
+        sandbox-coding-with-ai: {}
+        musiclab-pdx-test: {}
+        baruch-pilot-v1: {}
+        gen-ai-customizing-pilot-v1: {}
+        gettingstarted-k5: {}
+        data-science-playground: {}
+        for-screenshots-only: {}
+        data-science-2024-pilot: {}
+        gen-ai-customizing-pilot-v2: {}
+        gen-ai-standalone: {}
+        gen-ai-staging: {}
+        self-paced-gen-ai-2024: {}
+        music-ai-2024: {}
+        hoc-music-ai-pilot-1: {}
+        creativity-with-ai-playground: {}
+        music-lab-advanced-model-sandbox: {}
+        hoc-music-ai-pilot-2: {}
+        computer-systems-and-devices-no-device-2024: {}
+        computer-systems-nondevice-playground: {}
+        computer-systems-playground: {}
+        intro-to-programming-playground: {}
+        intro-to-programming-python-2024: {}
+        networks-and-internet-playground: {}
+        programming-with-music-lab-playground: {}
+        hoc-music-ai-pilot-3: {}
+        tessnew-2024: {}
+        hoc-music-ai-pilot-4: {}
+        music-keyboard-accessibility: {}
+        music-extras-2024:
+          title: Weiter jammen
+        dan-test:
+          title: dan-test
+        net-int: {}
+        none-none: {}
+        jamila-sandbox: {}
+        edit-code:
+          title: Code bearbeiten
+          description_short: Code bearbeiten
+          description_student: Code bearbeiten
+          description_teacher: Code bearbeiten
+        cspoptional:
+          title: CS-Prinzipien optionale Unterrichtseinheiten
+          description_short: Optional
+          description_student: Optionale Lektionen und Inhalte für alle Einheiten der CS-Prinzipien sind hier aufgelistet
+          description_teacher: Optionale Lektionen und Inhalte für alle Einheiten der CS-Prinzipien sind hier aufgelistet
+        coursee-ramp:
+          title: coursee-ramp
+        csp-ap:
+          title: Grundsätze der Informatik AP-Prüfung und Leistungsaufgaben
+          description_short: Die Lektionen leiten die SchülerInnen dabei an, sich auf die AP-Prüfung und die Leistungsaufgaben vorzubereiten und es zu absolvieren.
+          description_student: Die Lektionen leiten die SchülerInnen dabei an, sich auf die AP-Prüfung und die Leistungsaufgaben vorzubereiten und es zu absolvieren.
+          description_teacher: Die Lektionen leiten die SchülerInnen dabei an, sich auf die AP-Prüfung und die Leistungsaufgaben vorzubereiten und es zu absolvieren.
+        vpl-csp-2022: {}
+        csc-pilot-fa2022-particles: {}
+        gamelab:
+          title: Spielelabor
+          description_student: Tutorials für Lehrer zur Entwicklung in Game Lab. Diese Tutorials gehen über die in Erkenntnisse aus der Informatik behandelten Konzepte hinaus.
+          description_teacher: Tutorials für Lehrer zur Entwicklung in Game Lab. Diese Tutorials gehen über die in Erkenntnisse aus der Informatik behandelten Konzepte hinaus.
+        coursef-draft:
+          title: 'CS-Grundlagen: Kurs F'
+          description_short: Lerne die Grundlagen der Informatik und erstelle Deine eigene Kunst, Geschichten und Spiele.
+          description_student: In diesem Kurs erstellen die Schülerinnen Programme zur Lösung von Problemen und entwickeln interaktive Spiele oder Geschichten, die sie teilen können. Der Kurs gipfelt in einem mehrtägigen Projekt. Empfohlen für die 5. Klasse.
+          description_teacher: In diesem Kurs erstellen die Schülerinnen Programme zur Lösung von Problemen und entwickeln interaktive Spiele oder Geschichten, die sie teilen können. Der Kurs gipfelt in einem mehrtägigen Projekt. Empfohlen für die 5. Klasse.
+        coursed-ramp:
+          title: 'CS-Grundlagen: Kurs D'
+        csc-pilot-fa2022-timecapsule: {}
+        k5-onlinepd-2019:
+          description_short: Lernen Sie mit diesem kostenlosen Online-Kurs zum Selbststudium, wie man Informatik mit Hilfe von „Grundlagen der Informatik“ von Code.org Informatik unterrichtet.
+          description_student: Lernen Sie mit diesem kostenlosen Online-Kurs zum Selbststudium, wie man Informatik mit Hilfe von „Grundlagen der Informatik“ von Code.org Informatik unterrichtet!
+          description_teacher: Lernen Sie mit diesem kostenlosen Online-Kurs zum Selbststudium, wie man Informatik mit Hilfe von „Grundlagen der Informatik“ von Code.org Informatik unterrichtet!
+        ai-lab: {}
+        coursef-ramp: {}
+        cs4all-invasive-species: {}
+        csc-bookcover: {}
+        deepdive-debugging:
+          title: Debugging-Lektionen für Pädagogen
+        csc-timecapsule-2022: {}
+        csc-pilot-fa2022-ecosystem: {}
+        cspunit1:
+          title: "(alt) CS-Prinzipien Einheit 1 — Digitale Information"
+          description_short: Diese Lerneinheit ist eine Pilotversion und wird nicht mehr unterstützt oder aktualisiert. Sie finden die neuen Einheiten unter code.org/educate/csp.
+          description_student: In dieser Lerneinheit werden die technischen Herausforderungen und Fragen untersucht, die sich aus der Notwendigkeit ergeben, digitale Informationen in Computern darzustellen und zwischen Menschen und Rechengeräten zu übertragen. Dieses Gerät ist eine Pilotversion und wird nicht mehr unterstützt oder aktualisiert. Sie finden die neuen Einheiten unter code.org/educate/csp.
+          description_teacher: In dieser Lerneinheit werden die technischen Herausforderungen und Fragen untersucht, die sich aus der Notwendigkeit ergeben, digitale Informationen in Computern darzustellen und zwischen Menschen und Rechengeräten zu übertragen. Dieses Gerät ist eine Pilotversion und wird nicht mehr unterstützt oder aktualisiert. Sie finden die neuen Einheiten unter code.org/educate/csp.
+        frequency-analysis:
+          title: Frequenzanalyse-Widget
+          description_short: Verwende das Frequenzanalyse-Widget, um Buchstabenhäufigkeiten in einem Text im Vergleich zu erwarteten Häufigkeiten zu analysieren. Knacke Verschiebungs- und Substitutions-Chiffren.
+          description_student: Verwenden Sie das Frequenzanalyse-Widget, um die Buchstabenhäufigkeit in einem Eingabetext im Vergleich zu den erwarteten Häufigkeiten für Standard-Englisch zu analysieren. Verwenden Sie diesen Vergleich, um zu untersuchen, wie Shift- und Substitution-Chiffren geknackt werden können.
+          description_teacher: Verwenden Sie das Frequenzanalyse-Widget, um die Buchstabenhäufigkeit in einem Eingabetext im Vergleich zu den erwarteten Häufigkeiten für Standard-Englisch zu analysieren. Verwenden Sie diesen Vergleich, um zu untersuchen, wie Shift- und Substitution-Chiffren geknackt werden können.
+        coursee-draft:
+          title: 'CS-Grundlagen: Kurs E'
+          description_short: Lerne die Grundlagen der Informatik und erstelle Deine eigene Kunst, Geschichten und Spiele.
+          description_student: In diesem Kurs erstellen die SchülerInnen Programme zur Lösung von Problemen und entwickeln interaktive Spiele oder Geschichten, die sie teilen können. Der Kurs gipfelt in einem mehrtägigen Projekt. Empfohlen für die 4. Klasse.
+          description_teacher: In diesem Kurs erstellen die SchülerInnen Programme zur Lösung von Problemen und entwickeln interaktive Spiele oder Geschichten, die sie teilen können. Der Kurs gipfelt in einem mehrtägigen Projekt. Empfohlen für die 4. Klasse.
+        odometer:
+          title: Kilometerzähler-Widget
+          description_short: Verwenden Sie das Kilometerzähler-Widget, um Kilometerzähler mit verschiedenen Zahlenbasen zu steuern.
+          description_student: Verwenden Sie das Kilometerzähler-Widget, um Kilometerzähler mit verschiedenen Zahlenbasen zu steuern. Binär, Dezimal und Hexadezimal sind die in der Informatik am häufigsten verwendeten Zahlensysteme.
+          description_teacher: Verwenden Sie das Kilometerzähler-Widget, um Kilometerzähler mit verschiedenen Zahlenbasen zu steuern. Binär, Dezimal und Hexadezimal sind die in der Informatik am häufigsten verwendeten Zahlensysteme.
+        csd6-draft:
+          title: Informatik Lerneinheit 6 - Überarbeitungen - Entwurf
+        csc-fables-2022: {}
+        cspunit4:
+          description_short: Diese Lerneinheit ist eine Pilotversion und wird nicht mehr unterstützt oder aktualisiert. Sie finden die neuen Einheiten unter code.org/educate/csp.
+        kodea-pd-2021:
+          description_short: Lernen Sie mit diesem kostenlosen Online-Kurs zum Selbststudium, wie man Informatik mit Hilfe von „Grundlagen der Informatik“ von Code.org Informatik unterrichtet.
+          description_student: Lernen Sie mit diesem kostenlosen Online-Kurs zum Selbststudium, wie man Informatik mit Hilfe von „Grundlagen der Informatik“ von Code.org Informatik unterrichtet.
+          description_teacher: Lernen Sie mit diesem kostenlosen Online-Kurs zum Selbststudium, wie man Informatik mit Hilfe von „Grundlagen der Informatik“ von Code.org Informatik unterrichtet.
+        vpl-csd-2021: {}
+        csc-function-machines-pilot: {}
+        vpl-csp-2020: {}
+        courseb-draft:
+          title: 'CS-Grundlagen: Kurs B'
+          description_short: Eine Einführung in die Informatik für Leseanfänger.
+          description_student: Kurs B richtet sich an Leseanfänger. Die Schüler erstellen Computerprogramme, die ihnen helfen, mit anderen zusammenzuarbeiten, Fähigkeiten zur Problemlösung zu entwickeln und schwierige Aufgaben zu bewältigen. Am Ende dieses Kurses erstellen die Schüler ihr eigenes Spiel oder ihre eigene Geschichte, die sie teilen können. Empfohlen für die 1. Klasse.
+          description_teacher: Kurs B richtet sich an Leseanfänger. Die Schüler erstellen Computerprogramme, die ihnen helfen, mit anderen zusammenzuarbeiten, Fähigkeiten zur Problemlösung zu entwickeln und schwierige Aufgaben zu bewältigen. Am Ende dieses Kurses erstellen die Schüler ihr eigenes Spiel oder ihre eigene Geschichte, die sie teilen können. Empfohlen für die 1. Klasse.
+        csc-ecosystems-2022: {}
+        cspunit2:
+          title: "(alt) CS-Prinzipien Einheit 2 - Das Internet"
+          description_short: Diese Lerneinheit ist eine Pilotversion und wird nicht mehr unterstützt oder aktualisiert. Sie finden die neuen Einheiten unter code.org/educate/csp.
+          description_student: In dieser Einheit erweitern die Schüler ihr Verständnis des Internets und seiner Funktionsweise, indem sie auf den Konzepten aufbauen, die sie beim Senden von Bits in Lerneinheit 1 gelernt haben. Diese Lerneinheit ist eine Pilot-Version und wird nicht mehr unterstützt oder aktualisiert. Sie finden die neuen Lerneinheiten unter code.org/educate/csp.
+          description_teacher: In dieser Einheit erweitern die Schüler ihr Verständnis des Internets und seiner Funktionsweise, indem sie auf den Konzepten aufbauen, die sie beim Senden von Bits in Lerneinheit 1 gelernt haben. Diese Lerneinheit ist eine Pilot-Version und wird nicht mehr unterstützt oder aktualisiert. Sie finden die neuen Lerneinheiten unter code.org/educate/csp.
+        csd4-draft:
+          title: Informatik Lerneinheit 4 - Überarbeitungen - Entwurf
+        vpl-csd-2022: {}
+        spritelab:
+          title: Einführung in Sprite Lab (PILOT)
+          description_short: Dies ist ein Pilotkurs für Code.org's neues Sprite Lab-Werkzeuge für die Kurse E und F
+          description_student: Dies ist ein Pilotkurs für Code.org's neues Sprite Lab-Werkzeuge für die Kurse E und F
+          description_teacher: Dies ist ein Pilotkurs für Code.org's neues Sprite Lab-Werkzeuge für die Kurse E und F
+        vigenere:
+          title: Vigenere Chiffrier-Widget
+          description_short: Verwende das Vigenere-Cipher-Widget, um die Ver- und Entschlüsselung von Nachrichten mit Hilfe einer Vigenere-Chiffre zu untersuchen.
+          description_student: Verwende das Vigenere-Cipher-Widget, um die Ver- und Entschlüsselung von Nachrichten mit Hilfe einer Vigenere-Chiffre zu untersuchen.
+          description_teacher: Verwende das Vigenere-Cipher-Widget, um die Ver- und Entschlüsselung von Nachrichten mit Hilfe einer Vigenere-Chiffre zu untersuchen.
+        cspassessment:
+          title: "[Deprecated] Bewertung der CS-Prinzipien"
+          description_short: Dieser Test ist veraltet und soll im Sommer 2017 entfernt werden.
+          description_student: 'Dieser Test ist veraltet und soll im Sommer 2017 entfernt werden. Die Schüler können den Test abschließen und ihre eigenen Ergebnisse sehen, aber ein Lehrer kann keine Ergebnisse für Schüler in einem Abschnitt sehen. Bitte nutzen Sie die offizielle CSP-Praxisprüfung des College Board. [Dieser Multiple-Choice-Test mit 55 Fragen behandelt Fragen zu sieben großen Ideen der Informatik: Kreativität, Abstraktion, Daten, Algorithmen, Programmierung, Internet und globale Auswirkungen.]'
+          description_teacher: 'Dieser Test ist veraltet und soll im Sommer 2017 entfernt werden. Die Schüler können den Test abschließen und ihre eigenen Ergebnisse sehen, aber ein Lehrer kann keine Ergebnisse für Schüler in einem Abschnitt sehen. Bitte nutzen Sie die offizielle CSP-Praxisprüfung des College Board. [Dieser Multiple-Choice-Test mit 55 Fragen behandelt Fragen zu sieben großen Ideen der Informatik: Kreativität, Abstraktion, Daten, Algorithmen, Programmierung, Internet und globale Auswirkungen.]'
+        self-paced-pl-csd5-2021:
+          title: Unterrichten von KI und maschinellem Lernen
+          description_student: "In diesem professionellen Lernmodul bereiten Sie sich auf den Unterricht der Code.org-Stunde \"KI und maschinelles Lernen\" vor. \n\n**Aktivitäten dieses professionellen Lernmoduls:**\n\n– Einführung in die künstliche Intelligenz und maschinelles Lernen.\n– Trainieren eines Modells des maschinellen Lernens mithilfe von AI Lab.\n– Beschäftigung mit Apps des maschinellen Lernens.\n– Aspekte der Auswirkungen von KI und maschinellem Lernen auf die Realität\n– Erkunden der Projekte am Ende des Kapitels.\n\n**Geschätzte Dauer:** 120 Minuten"
+          description_teacher: "In diesem professionellen Lernmodul bereiten Sie sich auf den Unterricht der Code.org-Stunde \"KI und maschinelles Lernen\" vor. \n\n**Aktivitäten dieses professionellen Lernmoduls:**\n\n– Einführung in die künstliche Intelligenz und maschinelles Lernen.\n– Üben der wichtigsten Konzepte der Einheit.\n– Beschäftigung mit AI Lab und App Lab.\n– Erkunden der Projekte am Ende des Kapitels.\n\n**Geschätzte Dauer:** 120 Minuten"
+        csp-mid-survey:
+          title: Grundsätze der Informatik - Befragung der SchülerInnen während des Kurses
+          description_short: Grundsätze der Informatik - Befragung der SchülerInnen während des Kurses
+          description_student: Willkommen bei der Befragung während des Kurses zu Grundsätzen der Informatik von Code.org. Diese Befragung dauert ca. 15 Minuten. Ihre Antworten sind privat und anonym- Ihr Lehrer kann anonyme Gesamtergebnisse für die gesamte Klasse einsehen. Die Ergebnisse sind für Ihren Lehrer und für Code.org von entscheidender Bedeutung, um den Kurs weiterzuführen und zu verbessern. Vielen Dank für Ihre Zeit und Aufmerksamkeit.
+          description_teacher: Willkommen bei der Befragung während des Kurses zu Grundsätzen der Informatik von Code.org. Diese Befragung dauert ca. 15 Minuten. Ihre Antworten sind privat und anonym- Ihr Lehrer kann anonyme Gesamtergebnisse für die gesamte Klasse einsehen. Die Ergebnisse sind für Ihren Lehrer und für Code.org von entscheidender Bedeutung, um den Kurs weiterzuführen und zu verbessern. Vielen Dank für Ihre Zeit und Aufmerksamkeit.
+        public-key-cryptography:
+          title: Kryptographie-Widgets mit öffentlichem Schlüssel
+        coursed-draft:
+          title: 'CS-Grundlagen: Kurs D'
+          description_short: Lerne die Grundlagen der Informatik und erstelle Deine eigene Kunst, Geschichten und Spiele.
+          description_student: In diesem Kurs erstellen die SchülerInnen Programme zur Lösung von Problemen und entwickeln interaktive Spiele oder Geschichten, die sie teilen können. Empfohlen für die 3. Klasse.
+          description_teacher: In diesem Kurs erstellen die SchülerInnen Programme zur Lösung von Problemen und entwickeln interaktive Spiele oder Geschichten, die sie teilen können. Empfohlen für die 3. Klasse.
+        poetry-hoc3:
+          title: Poesie HoC v3
+        k5-onlinepd-2020:
+          description_short: Lernen Sie mit diesem kostenlosen Online-Kurs zum Selbststudium, wie man Informatik mit Hilfe von „Grundlagen der Informatik“ von Code.org Informatik unterrichtet.
+          description_student: Lernen Sie mit diesem kostenlosen Online-Kurs zum Selbststudium, wie man Informatik mit Hilfe von „Grundlagen der Informatik“ von Code.org Informatik unterrichtet!
+          description_teacher: Lernen Sie mit diesem kostenlosen Online-Kurs zum Selbststudium, wie man Informatik mit Hilfe von „Grundlagen der Informatik“ von Code.org Informatik unterrichtet!
+        design-process-2023:
+          description_student: Die Lerneinheit 4 stellt die breiteren sozialen Auswirkungen der Informatik vor. Anhand einer Reihe von Design-Aufgaben lernen Sie, wie Sie die Bedürfnisse anderer besser verstehen und gleichzeitig eine Lösung für ein Problem entwickeln können. Die zweite Hälfte der Lerneinheit besteht aus einem iterativen Teamprojekt, bei dem die Teams die Möglichkeit haben, einen Bedarf zu identifizieren, der ihnen am Herzen liegt, Lösungen sowohl auf Papier als auch im App-Lab prototypisch zu entwickeln und Lösungen mit realen Benutzern zu testen, um Feedback zu erhalten und die Iteration weiter voranzutreiben.
+        self-paced-pl-csd5-2022:
+          title: Unterrichten von KI und maschinellem Lernen
+          description_student: "In diesem professionellen Lernmodul bereiten Sie sich auf den Unterricht der Code.org-Stunde \"KI und maschinelles Lernen\" vor. \n\n**Aktivitäten dieses professionellen Lernmoduls:**\n\n– Einführung in die künstliche Intelligenz und maschinelles Lernen.\n– Üben der wichtigsten Konzepte der Einheit.\n– Beschäftigung mit AI Lab und App Lab.\n– Erkunden der Projekte am Ende des Kapitels.\n\n**Geschätzte Dauer:** 120 Minuten"
+          description_teacher: "In diesem professionellen Lernmodul bereiten Sie sich auf den Unterricht der Code.org-Stunde \"KI und maschinelles Lernen\" vor. \n\n**Aktivitäten dieses professionellen Lernmoduls:**\n\n– Einführung in die künstliche Intelligenz und maschinelles Lernen.\n– Üben der wichtigsten Konzepte der Einheit.\n– Beschäftigung mit AI Lab und App Lab.\n– Erkunden der Projekte am Ende des Kapitels.\n\n**Geschätzte Dauer:** 120 Minuten"
+        coursea-draft:
+          title: 'CS-Grundlagen: Kurs A'
+          description_short: Eine Einführung in die Informatik für Leseanfänger.
+          description_student: "Kurs A richtet sich an Leseanfänger. Die SchülerInnen erstellen Computerprogramme, die ihnen helfen, mit anderen zusammenzuarbeiten, Fähigkeiten zur Problemlösung zu entwickeln und schwierige Aufgaben zu bewältigen. Am Ende dieses Kurses erstellen die Schüler ihr eigenes Spiel oder ihre eigene Geschichte, die sie teilen können. \nEmpfohlen für Klassen (Alter 5 Jahre)."
+          description_teacher: "Kurs A richtet sich an Leseanfänger. Die SchülerInnen erstellen Computerprogramme, die ihnen helfen, mit anderen zusammenzuarbeiten, Fähigkeiten zur Problemlösung zu entwickeln und schwierige Aufgaben zu bewältigen. Am Ende dieses Kurses erstellen die Schüler ihr eigenes Spiel oder ihre eigene Geschichte, die sie teilen können. \nEmpfohlen für Klassen (Alter 5 Jahre)."
+        cspunit3:
+          title: "(alt) CS-Prinzipien Einheit 3 - Programmierung"
+          description_short: Diese Lerneinheit ist eine Pilotversion und wird nicht mehr unterstützt oder aktualisiert. Sie finden die neuen Einheiten unter code.org/educate/csp.
+          description_student: In dieser Einheit werden die grundlegenden Konzepte der Computerprogrammierung vorgestellt, die die Erstellung umfangreicher, interaktiver Apps ermöglichen. In diesem Kurs werden JavaScript als Programmiersprache und App Lab als Programmierumgebung zum Erstellen von Apps verwendet. Die in diesen Lektionen erlernten Konzepte beziehen sich jedoch auf alle Programmiersprachen und Tools.
+          description_teacher: In dieser Einheit werden die grundlegenden Konzepte der Computerprogrammierung vorgestellt, die die Erstellung umfangreicher, interaktiver Apps ermöglichen. In diesem Kurs werden JavaScript als Programmiersprache und App Lab als Programmierumgebung zum Erstellen von Apps verwendet. Die in diesen Lektionen erlernten Konzepte beziehen sich jedoch auf alle Programmiersprachen und Tools.
+        cspunit6:
+          description_short: Lerne, Daten in App Lab-Anwendungen zu sammeln und zu verwenden.
+        applab-1hour:
+          title: App Lab einstündiger Workshop
+          description_student: Dieser Workshop ist so konzipiert, dass die SchülerInnen in einer Stunde eine grundlegende Einführung in App Lab erhalten. Auch SchülerInnen mit unterschiedlichem Vorwissen im Bereich der Informatik sollten mitmachen können und Spaß dabei haben, etwas zu kreieren.
+          description_teacher: Dieser Workshop ist so konzipiert, dass die SchülerInnen in einer Stunde eine grundlegende Einführung in App Lab erhalten. Auch SchülerInnen mit unterschiedlichem Vorwissen im Bereich der Informatik sollten mitmachen können und Spaß dabei haben, etwas zu kreieren.
+        data-society-2023:
+          description_short: Erfahren Sie, wie Menschen Computer verwenden, um Datenprobleme zu lösen.
+          description_student: Lerneinheit 5 befasst sich mit der Bedeutung von Daten bei der Lösung von Problemen und erklärt, wie Computer dabei helfen können. Das erste Kapitel befasst sich mit verschiedenen Systemen, die zur Darstellung von Informationen in einem Computer verwendet werden, sowie mit den Aufgaben und Kompromissen, die mit ihrer Verwendung einhergehen. Im zweiten Kapitel erfahren Sie, wie Datensammlungen zur Lösung von Problemen verwendet werden und wie Computer dabei helfen, die Schritte dieses Prozesses zu automatisieren. Das Kapitel schließt mit der Überlegung, wie ein Problemlösungsprozess für Daten in einem Bereich Ihrer Wahl eingesetzt werden kann.
+        coursec-draft:
+          title: 'CS-Grundlagen: Kurs C'
+          description_short: Lerne die Grundlagen der Informatik und erstelle Deine eigene Kunst, Geschichten und Spiele.
+          description_student: In diesem Kurs erstellen die SchülerInnen Programme zur Lösung von Problemen und entwickeln interaktive Spiele oder Geschichten, die sie teilen können. Für die 2. Klasse empfohlen.
+          description_teacher: In diesem Kurs erstellen die SchülerInnen Programme zur Lösung von Problemen und entwickeln interaktive Spiele oder Geschichten, die sie teilen können. Für die 2. Klasse empfohlen.
+        k5-onlinepd:
+          title: Unterrichten von Grundlagen der Informatik (2017)
+          description_short: Lernen Sie mit diesem kostenlosen Online-Kurs zum Selbststudium, wie man Informatik mit Hilfe von „Grundlagen der Informatik“ von Code.org Informatik unterrichtet.
+          description_student: Lernen Sie mit diesem kostenlosen Online-Kurs zum Selbststudium, wie man Informatik mit Hilfe von „Grundlagen der Informatik“ von Code.org Informatik unterrichtet.
+          description_teacher: Lernen Sie mit diesem kostenlosen Online-Kurs zum Selbststudium, wie man Informatik mit Hilfe von „Grundlagen der Informatik“ von Code.org Informatik unterrichtet.
+        csp-bingo-2023: {}
+        poetry-2021:
+          title: Code ist Poesie
+        codestudiopuzzlechallenge:
+          title: Code Studio Puzzle-Herausforderung
+          description_short: Fordere Dich selbst heraus!
+          description_student: Probiere diese lustigen Programmierpuzzle aus. Gib dein Bestes!
+          description_teacher: Probiere diese lustigen Programmierpuzzle aus. Gib dein Bestes!
+        pwc:
+          title: Zugang von PwC zu Ihrem potenziellen Studienplan
+          description_student: Wir bei PwC sind davon überzeugt, dass alle SchülerInnen das Potenzial haben, die Führungskräfte von morgen und technisch orientierte Arbeitskräfte zu sein. Access Your Potential- Nutze dein Potenzial - ist unser Engagement, mit dem wir dazu beitragen, Chancenungleichheiten auszugleichen, indem wir junge Menschen, insbesondere aus benachteiligten Gemeinschaften, mit den finanziellen, technologischen und karriererelevanten Kenntnisse ausstatten, die sie benötigen, um ihren Lebensweg zu ändern. Wir freuen uns, unseren Technologie- und Karriere-Lehrplan Access Your Potential- Nutze dein Potenzial für die Mittelstufe als Teil unseres Engagements vorzustellen.
+          description_teacher: Wir bei PwC sind davon überzeugt, dass alle SchülerInnen das Potenzial haben, die Führungskräfte von morgen und technisch orientierte Arbeitskräfte zu sein. Access Your Potential- Nutze dein Potenzial - ist unser Engagement, mit dem wir dazu beitragen, Chancenungleichheiten auszugleichen, indem wir junge Menschen, insbesondere aus benachteiligten Gemeinschaften, mit den finanziellen, technologischen und karriererelevanten Kenntnisse ausstatten, die sie benötigen, um ihren Lebensweg zu ändern. Wir freuen uns, unseren Technologie- und Karriere-Lehrplan Access Your Potential- Nutze dein Potenzial für die Mittelstufe als Teil unseres Engagements vorzustellen.
+        devices-2023: {}
+        csp-pre-survey:
+          title: CS-Prinzipien Vor-Befragung
+        devices-2022:
+          title: Apps mit Geräten erstellen (Circuit Playground)
+        self-paced-pl-csc-2023: {}
+        text-compression:
+          title: Text-Kompression
+          description_short: Komprimieren Sie Text, indem Sie sich wiederholende Muster identifizieren.
+          description_student: Komprimieren Sie Text, indem Sie sich wiederholende Muster identifizieren.
+          description_teacher: Komprimieren Sie Text, indem Sie sich wiederholende Muster identifizieren.
+        netsim:
+          title: Internet-Simulator
+          description_short: Erfahren Sie, wie das Internet funktioniert.
+          description_student: Erfahren Sie, wie das Internet funktioniert.
+          description_teacher: Erfahren Sie, wie das Internet funktioniert.
+        explore-data-1-2021:
+          title: Datenvisualisierung
+        aiml-2022:
+          title: Modul KI und maschinelles Lernen
+          description_short: Erfahren Sie mehr über künstliche Intelligenz und maschinelles Lernen
+        csa-consumer-review-lab:
+          title: CSA Labor für Verbraucherrezensionen
+        csa-data-lab:
+          title: CSA Datenlabor
+        aiml-2021:
+          title: Modul KI und maschinelles Lernen
+        events:
+          title: Ereignisse
+          description_short: Ereignisse
+          description_student: Ereignisse
+          description_teacher: Ereignisse
+        microbit-2023: {}
+        dance-extras:
+          title: Keep On Dancing (2018)
+          description_short: Gehen Sie mit dieser Folgeaktivität zu dem Tanzpartie-Tutorial von Code.org den nächsten Schritt über die Hour of Code hinaus.
+          description_student: Überschreite die erste Stunde mit erweiterten Projektideen.
+          description_teacher: Überschreite die erste Stunde mit erweiterten Projektideen.
+        csa-software-engineering: {}
+        blockchain-2023: {}
+        csa-magpie-lab:
+          title: CSA Magpie Lab
+        codebridge-ascii: {}
+        k5-unplugged: {}
+        csd-web-dev-beta-2024:
+          description_student: In Lerneinheit 2 lernen Sie, wie Sie Inhalte auf Ihren eigenen Webseiten erstellen und veröffentlichen können. Nachdem Sie entschieden haben, welche Inhalte Sie mit der Welt teilen möchten, lernen Sie, wie Sie Ihre Seiten mit HTML und CSS strukturieren und gestalten können. Außerdem üben Sie wertvolle Programmierkenntnisse, wie z. B. Fehlerbehebung/Debugging, Verwendung von Ressourcen und Teamarbeit.
+        computer-vision: {}
+        spelling-bee-2021: {}
+        hoc-encryption:
+          title: 'Hour of Code: Einfache Verschlüsselung'
+          description_short: In dieser Lektion werden die Schüler in die Notwendigkeit von Verschlüsselung und einfachen Techniken zum Entschlüsseln (oder Knacken) geheimer Nachrichten eingeführt.
+          description_student: In dieser Lektion werden die Schüler in die Notwendigkeit von Verschlüsselung und einfachen Techniken zum Entschlüsseln (oder Knacken) geheimer Nachrichten eingeführt.
+          description_teacher: In dieser Lektion werden die Schüler in die Notwendigkeit von Verschlüsselung und einfachen Techniken zum Entschlüsseln (oder Knacken) geheimer Nachrichten eingeführt.
+        data-society-2024:
+          description_short: Erfahren Sie, wie Menschen Computer verwenden, um Datenprobleme zu lösen.
+          description_student: Lerneinheit 5 befasst sich mit der Bedeutung von Daten bei der Lösung von Problemen und erklärt, wie Computer dabei helfen können. Das erste Kapitel befasst sich mit verschiedenen Systemen, die zur Darstellung von Informationen in einem Computer verwendet werden, sowie mit den Aufgaben und Kompromissen, die mit ihrer Verwendung einhergehen. Im zweiten Kapitel erfahren Sie, wie Datensammlungen zur Lösung von Problemen verwendet werden und wie Computer dabei helfen, die Schritte dieses Prozesses zu automatisieren. Das Kapitel schließt mit der Überlegung, wie ein Problemlösungsprozess für Daten in einem Bereich Ihrer Wahl eingesetzt werden kann.
+        poem-art-2021:
+          title: Dichtkunst
+        interactive-games-animations-2023:
+          description_student: In Lerneinheit 3 arbeiten Sie bei der Programmierung von Animationen, interaktiver Kunst und Spielen im Game Lab mit Ihrer Programmiererfahrung. Die Lerneinheit beginnt mit einfachen Formen und baut auf anspruchsvollere spritebasierte Spiele auf, wobei dieselben Programmierkonzepte und der Designprozess eingesetzt werden, die Informatiker täglich verwenden. Beim dem abschließenden Projekt entwickeln Sie ein personalisiertes, interaktives Programm.
+        dance-extras-2019:
+          title: Tanzt weiter
+          description_short: Gehen Sie mit dieser Folgeaktivität zu dem Tanzpartie-Tutorial von Code.org den nächsten Schritt über die Hour of Code hinaus.
+          description_student: Überschreite die erste Stunde mit erweiterten Projektideen.
+          description_teacher: Überschreite die erste Stunde mit erweiterten Projektideen.
+        how-ai-works-2023:
+          title: So funktioniert KI
+        counting-csc-2021:
+          title: Zählen mit Laurel
+        jigsaw:
+          title: Puzzle
+          description_short: Testen Sie unser Puzzle-Tutorial.
+          description_student: Testen Sie unser Puzzle-Tutorial.
+          description_teacher: Testen Sie unser Puzzle-Tutorial.
+        design-process-2024:
+          description_student: Die Lerneinheit 4 stellt die breiteren sozialen Auswirkungen der Informatik vor. Anhand einer Reihe von Design-Aufgaben lernen Sie, wie Sie die Bedürfnisse anderer besser verstehen und gleichzeitig eine Lösung für ein Problem entwickeln können. Die zweite Hälfte der Lerneinheit besteht aus einem iterativen Teamprojekt, bei dem die Teams die Möglichkeit haben, einen Bedarf zu identifizieren, der ihnen am Herzen liegt, Lösungen sowohl auf Papier als auch im App-Lab prototypisch zu entwickeln und Lösungen mit realen Benutzern zu testen, um Feedback zu erhalten und die Iteration weiter voranzutreiben.
+        poetry-2023:
+          title: Code ist Poesie
+        pixelation:
+          title: Pixelierung
+          description_short: Erstelle Bilder mit Bits und Bytes.
+          description_student: Erstelle Bilder mit Bits und Bytes.
+          description_teacher: Erstelle Bilder mit Bits und Bytes.
+        playlab:
+          title: Spielelabor
+          description_short: Erstelle eine Geschichte oder ein Spiel mit Play Lab!
+          description_student: Erstelle eine Geschichte oder ein Spiel mit Play Lab!
+          description_teacher: Erstelle eine Geschichte oder ein Spiel mit Play Lab!
+        hello-world-soccer-2022:
+          title: 'Hello World: Fußball'
+        code-break-younger:
+          title: Code Break für jüngere SchülerInnen
+          description_student: 'Wenn die Schulen geschlossen und Millionen von SchülerInnen zu Hause sind, beginnt Code.org Code Break - ein wöchentliches interaktives Live-Klassenzimmer, in dem unser Team Ihre Kinder zu Hause unterrichtet, während die Schule geschlossen ist, und eine wöchentliche Aufgabe, an der Schüler aller Kenntnisstufen, auch solche ohne Computer, teilnehmen können. Weitere Informationen finden Sie unter Code.org/break. Alter: 6-12 Jahre.'
+          description_teacher: 'Wenn die Schulen geschlossen und Millionen von SchülerInnen zu Hause sind, beginnt Code.org Code Break - ein wöchentliches interaktives Live-Klassenzimmer, in dem unser Team Ihre Kinder zu Hause unterrichtet, während die Schule geschlossen ist, und eine wöchentliche Aufgabe, an der Schüler aller Kenntnisstufen, auch solche ohne Computer, teilnehmen können. Weitere Informationen finden Sie unter Code.org/break. Alter: 6-12 Jahre.'
+        hello-world-food-2021: {}
+        csc-timecapsule-2023: {}
+        hello-world-animals-2021:
+          title: 'Hallo Welt: Tiere'
+        outbreak:
+          title: Ausbruch-Simulator
+          description_short: 'Programmiere mit Sprite Lab die Simulation eines Virenausbruchs. '
+          description_student: 'Programmiere mit Sprite Lab die Simulation eines Virenausbruchs. '
+          description_teacher: 'Programmiere mit Sprite Lab die Simulation eines Virenausbruchs. '
+        web-development-2023:
+          title: Webentwicklung
+          description_student: In Lerneinheit 2 lernen Sie, wie Sie Inhalte auf Ihren eigenen Webseiten erstellen und veröffentlichen können. Nachdem Sie entschieden haben, welche Inhalte Sie mit der Welt teilen möchten, lernen Sie, wie Sie Ihre Seiten mit HTML und CSS strukturieren und gestalten können. Außerdem üben Sie wertvolle Programmierkenntnisse, wie z. B. Fehlerbehebung/Debugging, Verwendung von Ressourcen und Teamarbeit.
+        hello-world-space-2022:
+          title: 'Hello World: Weltraum'
+        hello-world-emoji-2021:
+          title: 'Hallo Welt: Emoji'
+        csp3-virtual:
+          title: Einführung in die Schildkrötenprogrammierung in App Lab - im eigenen Tempo
+          description_student: In dieser Einheit werden die grundlegenden Konzepte der Computerprogrammierung vorgestellt, die die Erstellung umfangreicher, interaktiver Apps ermöglichen. In diesem Kurs werden JavaScript als Programmiersprache und App Lab als Programmierumgebung zum Erstellen von Apps verwendet. Die in diesen Lektionen erlernten Konzepte beziehen sich jedoch auf alle Programmiersprachen und Tools.
+          description_teacher: In dieser Einheit werden die grundlegenden Konzepte der Computerprogrammierung vorgestellt, die die Erstellung umfangreicher, interaktiver Apps ermöglichen. In diesem Kurs werden JavaScript als Programmiersprache und App Lab als Programmierumgebung zum Erstellen von Apps verwendet. Die in diesen Lektionen erlernten Konzepte beziehen sich jedoch auf alle Programmiersprachen und Tools.
+        hour-of-code:
+          title: Hour of Code 2013
+          description_short: Lerne die Grundlagen der Computertechnologie mit Deinen Lieblingsfiguren kennen!
+          description_student: Teste die Grundlagen der Informatik mit Charakteren aus Angry Birds und Pflanzen gegen Zombies!
+          description_teacher: Teste die Grundlagen der Informatik mit Charakteren aus Angry Birds und Pflanzen gegen Zombies!
+        csd-programming-with-music-lab-2025-pilot: {}
+        getting-started-2025: {}
+        facilitator-access-csaif-2025: {}
+        vpl-csp-2025: {}
+        vpl-csa-2025: {}
+        lori-sandbox-2025: {}
+        virtual-pl-csd-summer-2025: {}
+        iceage:
+          title: Ice Age Spielelabor
+          description_short: Erstelle eine Geschichte oder ein Spiel mit dem Spielelabor!
+          description_student: Erstelle eine Geschichte oder ein Spiel mit dem Spielelabor!
+          description_teacher: Erstelle eine Geschichte oder ein Spiel mit dem Spielelabor!
+        coursed-2022:
+          title: Kurs D (2021)
+          description_short: Erfahre mehr über bedingte Anweisungen. Kreiere Deine eigene Kunst, Deine eigenen Spiele und sogar eine Tanzparty.
+        coursef-2023:
+          description_short: Lernen Sie alle Konzepte in den Grundlagen der Informatik und erstellen Sie Ihre eigene Zeichnung, Geschichte oder Ihr eigenes Spiel.
+        gumball:
+          title: Gumball Spielelabor
+          description_short: Erstelle eine Geschichte oder ein Spiel mit dem Spielelabor!
+          description_student: Erstelle eine Geschichte oder ein Spiel mit dem Spielelabor!
+          description_teacher: Erstelle eine Geschichte oder ein Spiel mit dem Spielelabor!
+        infinity:
+          title: Disney Infinity Spielelabor
+          description_short: Verwende das Spielelabor, um eine Geschichte oder ein Spiel mit den Disney Infinity Figuren zu erstellen.
+          description_student: Verwende das Spielelabor, um eine Geschichte oder ein Spiel mit den Disney Infinity Figuren zu erstellen.
+          description_teacher: Verwende das Spielelabor, um eine Geschichte oder ein Spiel mit den Disney Infinity Figuren zu erstellen.
+        grade5-maker-2024: {}
+        coursef-2017:
+          title: Kurs F
+          description_short: Lernen Sie alle Konzepte in den Grundlagen der Informatik und erstellen Sie Ihre eigene Zeichnung, Geschichte oder Ihr eigenes Spiel.
+          description_student: Lerne die Verwendung verschiedener Arten von Schleifen, Ereignissen, Funktionen und Bedingungen kennen. Untersuche verschiedene Problemlösungstechniken und diskutiere die gesellschaftlichen Auswirkungen von Computer und Internet. Im zweiten Teil dieses Kurses entwerfe und erstelle ein Capstone Projekt, das du mit Freunden und Familie teilen kannst.
+          description_teacher: Lerne die Verwendung verschiedener Arten von Schleifen, Ereignissen, Funktionen und Bedingungen kennen. Untersuche verschiedene Problemlösungstechniken und diskutiere die gesellschaftlichen Auswirkungen von Computer und Internet. Im zweiten Teil dieses Kurses entwerfe und erstelle ein Capstone Projekt, das du mit Freunden und Familie teilen kannst.
+        starwars:
+          title: 'Star Wars: Aufbau einer Galaxis mit Code (JavaScript)'
+          description_short: Lerne, Droiden zu programmieren und erschaffe dein eigenes Star Wars Spiel in einer weit, weit entfernten Galaxie.
+          description_student: Lerne, Droiden zu programmieren und erschaffe dein eigenes Star Wars Spiel in einer weit, weit entfernten Galaxie.
+          description_teacher: Lerne, Droiden zu programmieren und erschaffe dein eigenes Star Wars Spiel in einer weit, weit entfernten Galaxie.
+        hello-world-retro-2021:
+          title: 'Hallo Welt: Retro'
+        pre-express-2023:
+          description_short: 'Eine Einführung in die Informatik für Leseanfänger: Kombiniert das Beste aus unseren Kursen für die Vorschule und für Erstklässler.'
+          description_student: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+          description_teacher: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+        csc-adaptations-2023:
+          title: Modellierung von Tieranpassungen
+        dance:
+          title: Tanzparty (2018)
+          description_short: Mit Katy Perry, Madonna, J. Balvin, Sia, Keith Urban, Ciara und 25 weiteren!
+          description_student: Programmiere deine eigene Tanzparty, um sie mit deinen Freunden zu teilen!
+          description_teacher: Programmiere deine eigene Tanzparty, um sie mit deinen Freunden zu teilen!
+        csc-mappinglandmarks-2023:
+          title: Programmierung interaktiver Karten
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: Lernen Sie alle Konzepte in den Grundlagen der Informatik und erstellen Sie Ihre eigene Zeichnung, Geschichte oder Ihr eigenes Spiel.
+        csc-ecosystems-2023:
+          title: Simulation eines marinen Ökosystems
+        nevada-standards-aligned-first-grade-2023:
+          description_short: Eine Einführung in die Informatik für Leseanfänger. (Ähnlich wie Kurs A, aber mit mehr Konzepttiefe.)
+        nevada-standards-aligned-second-grade-2023: {}
+        code-break:
+          title: Code Break
+        csc-bookcovers-2023:
+          title: Coding von Buchumschlägen
+        nevada-standards-aligned-fourth-grade-2023:
+          description_short: Erlernen Sie die Grundlagen von Grafikobjekten, Nested Loops und Funktionen.
+        csc-starquilts-2023: {}
+        hello-world-transformers-one-2024: {}
+        nevada-standards-aligned-third-grade-2023:
+          description_short: Erfahre mehr über bedingte Anweisungen. Kreiere Deine eigene Kunst, Deine eigenen Spiele und sogar eine Tanzparty.
+        sports:
+          title: Programmiere Dein eigenes Sport-Spiel
+          description_short: Kombiniere Elemente unterschiedlicher Sportarten
+          description_student: Kombiniere Elemente unterschiedlicher Sportarten
+          description_teacher: Kombiniere Elemente unterschiedlicher Sportarten
+        coursee-2023:
+          description_short: Erlernen Sie die Grundlagen von Grafikobjekten, Nested Loops und Funktionen.
+        basketball:
+          title: Wähle Dein Team und spiele eine Runde Basketball
+          description_short: Wähle Dein Team und spiele eine Runde Basketball
+          description_student: Wähle Dein Team und spiele eine Runde Basketball
+          description_teacher: Wähle Dein Team und spiele eine Runde Basketball
+        k5-ai-data-2024: {}
+        courseb-2023:
+          title: Kurs B (2021)
+          description_short: Eine Einführung in die Informatik für Leseanfänger. (Ähnlich wie Kurs A, aber mit mehr Konzepttiefe.)
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        coursec-2023:
+          title: Kurs C (2021)
+          description_short: Lerne die Grundlagen der Informatik und erstelle Deine eigene Kunst, Geschichten und Spiele.
+          description_student: Erstellen Sie Programme mit Sequenzen, Schleifen und Ereignissen. Übersetzen Sie Ihre Initialen in Binärzahlen, untersuchen Sie verschiedene Techniken der Problemlösung und lernen Sie, wie Sie mit Cybermobbing umgehen können. Erstellen Sie am Ende des Kurses Ihr ganz eigenes Spiel oder Ihre eigene Geschichte, die Sie mit anderen teilen können!
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: Eine Einführung in die Informatik für Leseanfänger.
+        dance-2019:
+          title: Tanzparty
+          description_short: Programmiere eine Tanzparty, um sie mit Freunden und Familie zu teilen. Mit Beyoncé, Harry Styles, Lizzo, Lil Nas X, Selena Gomez, Musik aus Disneys „Encanto“ und mehr!
+          description_student: Programmiere deine eigene Tanzparty, um sie mit deinen Freunden zu teilen!
+          description_teacher: Programmiere deine eigene Tanzparty, um sie mit deinen Freunden zu teilen!
+        coursed-2023:
+          title: Kurs D (2021)
+          description_short: Erfahre mehr über bedingte Anweisungen. Kreiere Deine eigene Kunst, Deine eigenen Spiele und sogar eine Tanzparty.
+        artist:
+          title: Künstler
+          description_short: Zeichne coole Bilder und Designs mit dem Künstler!
+          description_student: Zeichne coole Bilder und Designs mit dem Künstler!
+          description_teacher: Zeichne coole Bilder und Designs mit dem Künstler!
+        starwarsblocks:
+          title: 'Star Wars: Erschaffe eine Galaxie mit Code (Blocky)'
+          description_short: Lerne, Droiden zu programmieren und erschaffe dein eigenes Star Wars Spiel in einer weit, weit entfernten Galaxie.
+          description_student: Lerne, Droiden zu programmieren und erschaffe dein eigenes Star Wars Spiel in einer weit, weit entfernten Galaxie.
+          description_teacher: Lerne, Droiden zu programmieren und erschaffe dein eigenes Star Wars Spiel in einer weit, weit entfernten Galaxie.
+        coursea-2023:
+          title: Kurs A (2021)
+          description_short: Eine Einführung in die Informatik für Leseanfänger.
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        coursea-2022:
+          title: Kurs A (2021)
+          description_short: Eine Einführung in die Informatik für Leseanfänger.
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        express-2019:
+          title: Expresskurs (2019)
+          description_short: 'Eine Einführung in die Informatik: kombiniert das Beste aus unserem Grundschullehrplan für ältere SchülerInnen.'
+          description_student: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+          description_teacher: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+        music-intro-2024:
+          description_short: Eine Einführung in Music Lab.
+        devices-2024: {}
+        minecraft:
+          title: Minecraft Designer
+          description_short: Baue ein Minecraft-Spiel. Erschaffe deine eigene Version von Hühnern, Schafen, Creepern, Zombies und mehr.
+          description_student: Baue ein Minecraft-Spiel. Erschaffe deine eigene Version von Hühnern, Schafen, Creepern, Zombies und mehr.
+          description_teacher: Baue ein Minecraft-Spiel. Erschaffe deine eigene Version von Hühnern, Schafen, Creepern, Zombies und mehr.
+        microbit-2024: {}
+        dance-ai-2023: {}
+        music-tutorial-2024:
+          title: Music Lab Anleitung
+          description_short: In dieser spannenden Lektion nutzen Schüler das Music Lab, um Programmierkenntnisse zu entwickeln, Songs zu komponieren und Technologie mit Kreativität zu verbinden.
+          description_student: In dieser spannenden Lektion nutzen Schüler das Music Lab, um Programmierkenntnisse zu entwickeln, Songs zu komponieren und Technologie mit Kreativität zu verbinden.
+          description_teacher: In diesem spannenden und interaktiven Unterricht tauchen die Studenten in die Welt des Komponieren mittels programmieren ein. Mit Music Lab, einer blockbasierten, integrierten Entwicklungsumgebung (IDE), werden die Lernenden die kreativität des Programmierens entdecken, um ihre eigenen Töne zu erzeugen, Songs zu komponieren und live Musik zu spielen. Am Ende dieses Unterrichts haben die Studenten nicht nur grundlegende Programmierkentnisse erworben, sondern auch ein Verständnis für die Verbindung zwischen Musik und Technologie entwickelt. In dieser Anleitung lernen die Studierenden alle notwendigen Fähigkeiten, um danach im [Music Lab-Projekt](https://studio.code.org/projects/music/new) jeden Song zu erstellen, den sie möchten!
+        coursef-2021:
+          title: Kurs F (2021)
+          description_short: Lernen Sie alle Konzepte in den Grundlagen der Informatik und erstellen Sie Ihre eigene Zeichnung, Geschichte oder Ihr eigenes Spiel.
+        hero:
+          title: Minecraft Heldenreise
+          description_short: Minecraft ist zurück - mit einer brandneuen Aktivität für Hour of Code!
+          description_student: Minecraft präsentiert eine brandneue Aktivität zur Hour of Code! Entdecke die Welt von Minecraft mit Code.
+          description_teacher: Minecraft präsentiert eine brandneue Aktivität zur Hour of Code! Entdecke die Welt von Minecraft mit Code.
+        applab-intro:
+          title: Einführung in AppLab
+          description_short: Erstellen Sie Ihre eigene Anwendung in JavaScript, indem Sie entweder Baustein-basierte Programmierung oder Text verwenden. Wenn Sie bereits etwas mit Bausteinen programmiert haben, bringen Sie Ihre Kenntnisse auf die nächste Stufe.
+          description_student: Erstellen Sie Ihre eigene Anwendung in JavaScript, indem Sie entweder Baustein-basierte Programmierung oder Text verwenden. Wenn Sie bereits etwas mit Bausteinen programmiert haben, bringen Sie Ihre Kenntnisse auf die nächste Stufe.
+          description_teacher: Erstellen Sie Ihre eigene Anwendung in JavaScript, indem Sie entweder Baustein-basierte Programmierung oder Text verwenden. Wenn Sie bereits etwas mit Bausteinen programmiert haben, bringen Sie Ihre Kenntnisse auf die nächste Stufe.
+        oceans:
+          title: KI für Meere
+          description_short: Lerne, wie KI und maschinelles Lernen zur Lösung von Weltproblemen eingesetzt werden können.
+          description_student: Lerne, wie KI und maschinelles Lernen zur Lösung von Weltproblemen eingesetzt werden können.
+          description_teacher: Lerne, wie KI und maschinelles Lernen zur Lösung von Weltproblemen eingesetzt werden können.
+        express-2022:
+          description_short: 'Eine Einführung in die Informatik: kombiniert das Beste aus unserem Grundschullehrplan für ältere SchülerInnen.'
+          description_student: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+          description_teacher: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+        frozen:
+          title: Programmiere mit Anna und Elsa
+          description_short: Lasst uns Code verwenden, um Anna und Elsa bei der Erforschung der Magie und Schönheit von Eis zu begleiten.
+          description_student: Wir wollen mit unseren Programmen gemeinsam mit Anna und Elsa den Zauber und die Schönheit des Eises erkunden. Beim Eislaufen wirst Du Schneeflocken und Muster erschaffen - ein Winter- Wunderland, das du mit deinen Freunden teilen kannst!
+          description_teacher: Wir wollen mit unseren Programmen gemeinsam mit Anna und Elsa den Zauber und die Schönheit des Eises erkunden. Beim Eislaufen wirst Du Schneeflocken und Muster erschaffen - ein Winter- Wunderland, das du mit deinen Freunden teilen kannst!
+        express-2023:
+          description_short: 'Eine Einführung in die Informatik: kombiniert das Beste aus unserem Grundschullehrplan für ältere SchülerInnen.'
+          description_student: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+          description_teacher: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+        aquatic:
+          title: 'Minecraft: Aquatische Bedingungen Reise'
+          description_short: Nutze deine Kreativität und deine Problemlösungsfähigkeiten, um mit Code Unterwasserwelten zu bauen und zu erforschen!
+          description_student: Minecraft ist zurück - mit einer brandneuen Aktivität! Setzen Sie Ihre Kreativität und Problemlösungsfähigkeiten ein, um Unterwasserwelten mit Code zu erforschen und zu bauen.
+          description_teacher: Minecraft ist zurück - mit einer brandneuen Aktivität! Setzen Sie Ihre Kreativität und Problemlösungsfähigkeiten ein, um Unterwasserwelten mit Code zu erforschen und zu bauen.
+        course4:
+          title: Kurs 4
+          description_short: Baue komplexere Programme indem du Konzepte wie Schleifen und Funktionen mit Parametern verwendest. Dies ist eine Fortsetzung von Kurs 3.
+          description_student: Kurs 4 richtet sich an Schüler, die Kurs 2 und 3 absolviert haben. Schüler vertiefen die in vorherigen Kursen eingeführten Programmierkenntnisse, um flexible Lösungen für komplexere Probleme zu finden. Am Ende des Kurses erstellen Schüler interaktive Geschichten und Spiele, die sie mit anderen teilen können. Empfohlen für die Klassen 4-8.
+          description_teacher: Kurs 4 richtet sich an Schüler, die Kurs 2 und 3 absolviert haben. Schüler vertiefen die in vorherigen Kursen eingeführten Programmierkenntnisse, um flexible Lösungen für komplexere Probleme zu finden. Am Ende des Kurses erstellen Schüler interaktive Geschichten und Spiele, die sie mit anderen teilen können. Empfohlen für die Klassen 4-8.
+        coursee-2021:
+          title: Kurs E (2021)
+          description_short: Erlernen Sie die Grundlagen von Grafikobjekten, Nested Loops und Funktionen.
+        elem-game-design-2024: {}
+        csp5-virtual:
+          title: Einführung in App Lab - im eigenen Tempo
+          description_short: Lernen Sie grundlegende Konzepte der Computerprogrammierung in JavaScript, indem Sie interessante, interaktive Apps erstellen.
+          description_student: In dieser Lerneinheit werden die grundlegenden Konzepte der Computerprogrammierung vorgestellt, welche die Erstellung reichhaltiger, interaktiver Anwendungen ermöglicht. Diese Lerneinheit verwendet JavaScript als Programmiersprache und App Lab als Programmierumgebung zur Erstellung von Anwendungen. Die in diesen Lektionen erlernten Konzepte umfassen jedoch alle Programmiersprachen und Werkzeuge.
+          description_teacher: In dieser Lerneinheit werden die grundlegenden Konzepte der Computerprogrammierung vorgestellt, welche die Erstellung reichhaltiger, interaktiver Anwendungen ermöglicht. Diese Lerneinheit verwendet JavaScript als Programmiersprache und App Lab als Programmierumgebung zur Erstellung von Anwendungen. Die in diesen Lektionen erlernten Konzepte umfassen jedoch alle Programmiersprachen und Werkzeuge.
+        flappy:
+          title: Flappy Code
+          description_short: Schreibe dein eigenes Flappy Bird in weniger als 10 Minuten!
+          description_student: Schreibe dein eigenes Spiel in weniger als 10 Minuten! Probiere unsere Flappy-Code-Anleitung!
+          description_teacher: Schreibe dein eigenes Spiel in weniger als 10 Minuten! Probiere unsere Flappy-Code-Anleitung!
+        mc:
+          title: Minecraft Abenteurer
+          description_short: Erkunde eine Minecraft-Welt durch programmieren
+          description_student: Verwende Code-Bausteine, um Steve oder Alex auf einem Abenteuer durch die Minecraft-Welt zu begleiten.
+          description_teacher: Verwende Code-Bausteine, um Steve oder Alex auf einem Abenteuer durch die Minecraft-Welt zu begleiten.
+        pre-express-2021:
+          description_short: 'Eine Einführung in die Informatik für Leseanfänger: Kombiniert das Beste aus unseren Kursen für die Vorschule und für Erstklässler.'
+          description_student: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+          description_teacher: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+        course3:
+          title: Kurs 3
+          description_short: Tauchen Sie noch tiefer in die Welt des Programmierens ein, indem Sie Spiele und interaktive Geschichten erstellen. Kurs 3 schließt sich an Kurs 2 an.
+          description_student: Kurs 3 wendet sich an Schüler, die Kurs 2 absolviert haben. Der Stoff des vorangegangenen Kurses wird mit Blick auf flexible Lösungen und komplexere Probleme vertieft. Am Ende des Kurses entwickeln die Schüler interaktive Geschichten und Spiele, an denen sie andere teilhaben lassen können. Empfohlen für Klasse 4-5.
+          description_teacher: Kurs 3 wendet sich an Schüler, die Kurs 2 absolviert haben. Der Stoff des vorangegangenen Kurses wird mit Blick auf flexible Lösungen und komplexere Probleme vertieft. Am Ende des Kurses entwickeln die Schüler interaktive Geschichten und Spiele, an denen sie andere teilhaben lassen können. Empfohlen für Klasse 4-5.
+        music-jam-2024:
+          title: 'Music Lab: Jam Session'
+          description_teacher: 'Verbinden Sie Musik und Programmierung mit unserem Music Lab: Jam Session-Tutorial! In dieser unterhaltsamen, selbstgeführten Aktivität mischen die Schüler_innen Tracks von beliebten Künstler_innen wie Sabrina Carpenter, Lady Gaga und Shakira neu und lernen dabei die Grundlagen des Codierens wie Sequenzierung und Funktionen kennen, während sie gleichzeitig die künstlerische Schöpfung mit Hilfe von KI erkunden. Perfekt, um Kreativität und Selbstvertrauen zu entfachen!'
+        coursed-2021:
+          title: Kurs D (2021)
+          description_short: Erfahre mehr über bedingte Anweisungen. Kreiere Deine eigene Kunst, Deine eigenen Spiele und sogar eine Tanzparty.
+        courseb-2021:
+          title: Kurs B (2021)
+          description_short: Eine Einführung in die Informatik für Leseanfänger. (Ähnlich wie Kurs A, aber mit mehr Konzepttiefe.)
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        coursea-2021:
+          title: Kurs A (2021)
+          description_short: Eine Einführung in die Informatik für Leseanfänger.
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        coursec-2021:
+          title: Kurs C (2021)
+          description_short: Lerne die Grundlagen der Informatik und erstelle Deine eigene Kunst, Geschichten und Spiele.
+          description_student: Erstellen Sie Programme mit Sequenzen, Schleifen und Ereignissen. Übersetzen Sie Ihre Initialen in Binärzahlen, untersuchen Sie verschiedene Techniken der Problemlösung und lernen Sie, wie Sie mit Cybermobbing umgehen können. Erstellen Sie am Ende des Kurses Ihr ganz eigenes Spiel oder Ihre eigene Geschichte, die Sie mit anderen teilen können!
+        course2:
+          title: Kurs 2
+          description_short: Einführung in die Informatik für SchülerInnen, die bereits lesen können.
+          description_student: Kurs 2 wurde für Schüler entwickelt, die lesen können und noch keine Programmiererfahrung haben. In diesem Kurs entwickeln die Schüler Programme zur Problemlösung und entwickeln interaktive Spiele oder Geschichten, an denen sie andere teilhaben lassen können. Empfohlen für Klasse 2-5.
+          description_teacher: Kurs 2 wurde für Schüler entwickelt, die lesen können und noch keine Programmiererfahrung haben. In diesem Kurs entwickeln die Schüler Programme zur Problemlösung und entwickeln interaktive Spiele oder Geschichten, an denen sie andere teilhaben lassen können. Empfohlen für Klasse 2-5.
+        csd3-virtual:
+          title: Einführung in Game Lab - im eigenen Tempo
+        interactive-games-animations-2024:
+          description_student: In Lerneinheit 3 arbeiten Sie bei der Programmierung von Animationen, interaktiver Kunst und Spielen im Game Lab mit Ihrer Programmiererfahrung. Die Lerneinheit beginnt mit einfachen Formen und baut auf anspruchsvollere spritebasierte Spiele auf, wobei dieselben Programmierkonzepte und der Designprozess eingesetzt werden, die Informatiker täglich verwenden. Beim dem abschließenden Projekt entwickeln Sie ein personalisiertes, interaktives Programm.
+        course1:
+          title: Kurs 1
+          description_short: Einführung in die Informatik für Leseanfänger.
+          description_student: Kurs 1 soll es frühen Lesern ermöglichen, Computerprogramme zu erstellen, mit deren Hilfe sie lernen, mit anderen zusammenzuarbeiten, Fähigkeiten zur Problemlösung zu entwickeln und an schwierige Aufgaben dranzubleiben. Am Ende dieses Kurses werden die Studenten ihr eigenes benutzerdefiniertes Spiel oder Ihre eigene Geschichte erstellen, die sie teilen können. Empfohlen für Klassen K-1.
+          description_teacher: Kurs 1 soll es frühen Lesern ermöglichen, Computerprogramme zu erstellen, mit deren Hilfe sie lernen, mit anderen zusammenzuarbeiten, Fähigkeiten zur Problemlösung zu entwickeln und an schwierige Aufgaben dranzubleiben. Am Ende dieses Kurses werden die Studenten ihr eigenes benutzerdefiniertes Spiel oder Ihre eigene Geschichte erstellen, die sie teilen können. Empfohlen für Klassen K-1.
+        coursef-2024:
+          description_short: Lernen Sie alle Konzepte in den Grundlagen der Informatik und erstellen Sie Ihre eigene Zeichnung, Geschichte oder Ihr eigenes Spiel.
+        pre-express-2024:
+          description_short: 'Eine Einführung in die Informatik für Leseanfänger: Kombiniert das Beste aus unseren Kursen für die Vorschule und für Erstklässler.'
+          description_student: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+          description_teacher: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+        20-hour:
+          title: Kurzeinführung in die Informatik
+          description_short: Dieser 20-stündige Kurs umfasst die Informatik- und Programmierkonzepte aus den Kursen 2-4.
+          description_student: Dieser 20-stündige Kurs umfasst die Informatik- und Programmierkonzepte aus den Kursen 2-4. Der Kurs eignet sich für Kinder und Jugendliche zwischen 10 und 18 Jahren. Unsere Kurse 2-4 vermitteln umfassendere Kenntnisse!
+          description_teacher: Dieser 20-stündige Kurs umfasst die Informatik- und Programmierkonzepte aus den Kursen 2-4. Der Kurs eignet sich für Kinder und Jugendliche zwischen 10 und 18 Jahren. Unsere Kurse 2-4 vermitteln umfassendere Kenntnisse!
+        coursee-2024:
+          description_short: Erlernen Sie die Grundlagen von Grafikobjekten, Nested Loops und Funktionen.
+        express-2021:
+          description_short: 'Eine Einführung in die Informatik: kombiniert das Beste aus unserem Grundschullehrplan für ältere SchülerInnen.'
+          description_student: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+          description_teacher: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+        coursec-2024:
+          description_short: Lerne die Grundlagen der Informatik und erstelle Deine eigene Kunst, Geschichten und Spiele.
+          description_student: Erstellen Sie Programme mit Sequenzen, Schleifen und Ereignissen. Übersetzen Sie Ihre Initialen in Binärzahlen, untersuchen Sie verschiedene Techniken der Problemlösung und lernen Sie, wie Sie mit Cybermobbing umgehen können. Erstellen Sie am Ende des Kurses Ihr ganz eigenes Spiel oder Ihre eigene Geschichte, die Sie mit anderen teilen können!
+        courseb-2024:
+          description_short: Eine Einführung in die Informatik für Leseanfänger. (Ähnlich wie Kurs A, aber mit mehr Konzepttiefe.)
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        coursed-2024:
+          description_short: Erfahre mehr über bedingte Anweisungen. Kreiere Deine eigene Kunst, Deine eigenen Spiele und sogar eine Tanzparty.
+        coursea-2024:
+          description_short: Eine Einführung in die Informatik für Leseanfänger.
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        express-2024:
+          description_short: 'Eine Einführung in die Informatik: kombiniert das Beste aus unserem Grundschullehrplan für ältere SchülerInnen.'
+          description_student: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+          description_teacher: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+        hourofcode:
+          title: Klassisches Labyrinth
+          description_short: Lerne die Grundlagen der Computertechnologie mit Deinen Lieblingsfiguren kennen!
+          description_student: Lerne die Grundlagen der Informatik kennen – mit Figuren aus Angry Birds, Plants vs. Zombies, und mit Scrat aus Ice Age!
+          description_teacher: Lerne die Grundlagen der Informatik kennen – mit Figuren aus Angry Birds, Plants vs. Zombies, und mit Scrat aus Ice Age!
+        coursea-2018:
+          title: Kurs A (2018)
+          description_short: Eine Einführung in die Informatik für Leseanfänger.
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+          description_teacher: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        coursee-2018:
+          title: Kurs E (2018)
+          description_short: Überprüfen Sie die Konzepte in den Kursen C und D und gehen Sie dann anhand der Lernfunktionen weiter.
+          description_student: Beginne mit der Programmierung von Algorithmen, Schleifen, Bedingungen und Ereignissen und dann geht es weiter mit Funktionen. Im zweiten Teil dieses Kurses entwirfst und erstellst du ein Grundstein-Projekt, das du mit deinen Freunden und deiner Familie teilen kannst.
+          description_teacher: Beginne mit der Programmierung von Algorithmen, Schleifen, Bedingungen und Ereignissen und dann geht es weiter mit Funktionen. Im zweiten Teil dieses Kurses entwirfst und erstellst du ein Grundstein-Projekt, das du mit deinen Freunden und deiner Familie teilen kannst.
+        coursed-2018:
+          title: Kurs D (2018)
+          description_short: Anleitungen zu bedingten Aussagen und eigener Kunst, Geschichten oder einem eigenen Spiel.
+          description_student: Die SchülerInnen entwickeln ihr Verständnis für geschachtelte Schleifen,`während`-Schleifen, Bedingungen und Ereignisse. Außer Programmierung lernen die SchülerInnen auch etwas über digitale Bürgerschaft.
+          description_teacher: Die SchülerInnen entwickeln ihr Verständnis für geschachtelte Schleifen,`während`-Schleifen, Bedingungen und Ereignisse. Außer Programmierung lernen die SchülerInnen auch etwas über digitale Bürgerschaft.
+        coursef-2019:
+          title: Kurs F (2019)
+          description_short: Lernen Sie alle Konzepte in den Grundlagen der Informatik und erstellen Sie Ihre eigene Zeichnung, Geschichte oder Ihr eigenes Spiel.
+          description_student: Lerne die Verwendung verschiedener Arten von Schleifen, Ereignissen, Funktionen und Bedingungen kennen. Untersuche verschiedene Problemlösungstechniken und diskutiere die gesellschaftlichen Auswirkungen von Computer und Internet. Im zweiten Teil dieses Kurses entwerfe und erstelle ein Capstone Projekt, das du mit Freunden und Familie teilen kannst.
+          description_teacher: Lerne die Verwendung verschiedener Arten von Schleifen, Ereignissen, Funktionen und Bedingungen kennen. Untersuche verschiedene Problemlösungstechniken und diskutiere die gesellschaftlichen Auswirkungen von Computer und Internet. Im zweiten Teil dieses Kurses entwerfe und erstelle ein Capstone Projekt, das du mit Freunden und Familie teilen kannst.
+        courseb-2019:
+          title: Kurs B (2019)
+          description_short: Eine Einführung in die Informatik für Leseanfänger. (Ähnlich wie Kurs A, aber mit mehr Konzepttiefe.)
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+          description_teacher: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        coursec-2019:
+          title: Kurs C (2019)
+          description_short: Lerne die Grundlagen der Informatik und erstelle Deine eigene Kunst, Geschichten und Spiele.
+          description_student: Erstellen Sie Programme mit Sequenzen, Schleifen und Ereignissen. Übersetzen Sie Ihre Initialen in Binärzahlen, untersuchen Sie verschiedene Techniken der Problemlösung und lernen Sie, wie Sie mit Cybermobbing umgehen können. Erstellen Sie am Ende des Kurses Ihr ganz eigenes Spiel oder Ihre eigene Geschichte, die Sie mit anderen teilen können!
+          description_teacher: Erstellen Sie Programme mit Sequenzen, Schleifen und Ereignissen. Übersetzen Sie Ihre Initialen in Binärzahlen, untersuchen Sie verschiedene Techniken der Problemlösung und lernen Sie, wie Sie mit Cybermobbing umgehen können. Erstellen Sie am Ende des Kurses Ihr ganz eigenes Spiel oder Ihre eigene Geschichte, die Sie mit anderen teilen können!
+        coursee-2019:
+          title: Kurs E (2019)
+          description_short: Überprüfen Sie die Konzepte in den Kursen C und D und gehen Sie dann anhand der Lernfunktionen weiter.
+          description_student: Beginne mit der Programmierung von Algorithmen, Schleifen, Bedingungen und Ereignissen und dann geht es weiter mit Funktionen. Im zweiten Teil dieses Kurses entwirfst und erstellst du ein Grundstein-Projekt, das du mit deinen Freunden und deiner Familie teilen kannst.
+          description_teacher: Beginne mit der Programmierung von Algorithmen, Schleifen, Bedingungen und Ereignissen und dann geht es weiter mit Funktionen. Im zweiten Teil dieses Kurses entwirfst und erstellst du ein Grundstein-Projekt, das du mit deinen Freunden und deiner Familie teilen kannst.
+        coursef-2018:
+          title: Kurs F (2018)
+          description_short: Lernen Sie alle Konzepte in den Grundlagen der Informatik und erstellen Sie Ihre eigene Zeichnung, Geschichte oder Ihr eigenes Spiel.
+          description_student: Lerne die Verwendung verschiedener Arten von Schleifen, Ereignissen, Funktionen und Bedingungen kennen. Untersuche verschiedene Problemlösungstechniken und diskutiere die gesellschaftlichen Auswirkungen von Computer und Internet. Im zweiten Teil dieses Kurses entwerfe und erstelle ein Capstone Projekt, das du mit Freunden und Familie teilen kannst.
+          description_teacher: Lerne die Verwendung verschiedener Arten von Schleifen, Ereignissen, Funktionen und Bedingungen kennen. Untersuche verschiedene Problemlösungstechniken und diskutiere die gesellschaftlichen Auswirkungen von Computer und Internet. Im zweiten Teil dieses Kurses entwerfe und erstelle ein Capstone Projekt, das du mit Freunden und Familie teilen kannst.
+        coursec-2018:
+          title: Kurs C (2018)
+          description_short: Lerne die Grundlagen der Informatik und erstelle Deine eigene Kunst, Geschichten und Spiele.
+          description_student: Erstellen Sie Programme mit Sequenzen, Schleifen und Ereignissen. Übersetzen Sie Ihre Initialen in Binärzahlen, untersuchen Sie verschiedene Techniken der Problemlösung und lernen Sie, wie Sie mit Cybermobbing umgehen können. Erstellen Sie am Ende des Kurses Ihr ganz eigenes Spiel oder Ihre eigene Geschichte, die Sie mit anderen teilen können!
+          description_teacher: Erstellen Sie Programme mit Sequenzen, Schleifen und Ereignissen. Übersetzen Sie Ihre Initialen in Binärzahlen, untersuchen Sie verschiedene Techniken der Problemlösung und lernen Sie, wie Sie mit Cybermobbing umgehen können. Erstellen Sie am Ende des Kurses Ihr ganz eigenes Spiel oder Ihre eigene Geschichte, die Sie mit anderen teilen können!
+        coursed-2019:
+          title: Kurs D (2019)
+          description_short: Erfahre mehr über bedingte Anweisungen. Kreiere Deine eigene Kunst, Deine eigenen Spiele und sogar eine Tanzparty.
+          description_student: Die SchülerInnen entwickeln ihr Verständnis für Schleifen, Bedingungen und Ereignisse. Außer der Codierung lernen die SchülerInnen auch etwas über digitale Bürgerschaft.
+          description_teacher: Die SchülerInnen entwickeln ihr Verständnis für Schleifen, Bedingungen und Ereignisse. Außer der Codierung lernen die SchülerInnen auch etwas über digitale Bürgerschaft.
+        coursef-2020:
+          title: Kurs F (2019)
+          description_short: Lernen Sie alle Konzepte in den Grundlagen der Informatik und erstellen Sie Ihre eigene Zeichnung, Geschichte oder Ihr eigenes Spiel.
+          description_student: Lerne die Verwendung verschiedener Arten von Schleifen, Ereignissen, Funktionen und Bedingungen kennen. Untersuche verschiedene Problemlösungstechniken und diskutiere die gesellschaftlichen Auswirkungen von Computer und Internet. Im zweiten Teil dieses Kurses entwerfe und erstelle ein Capstone Projekt, das du mit Freunden und Familie teilen kannst.
+          description_teacher: Lerne die Verwendung verschiedener Arten von Schleifen, Ereignissen, Funktionen und Bedingungen kennen. Untersuche verschiedene Problemlösungstechniken und diskutiere die gesellschaftlichen Auswirkungen von Computer und Internet. Im zweiten Teil dieses Kurses entwerfe und erstelle ein Capstone Projekt, das du mit Freunden und Familie teilen kannst.
+        courseb-2018:
+          title: Kurs B (2018)
+          description_short: Eine Einführung in die Informatik für Leseanfänger. (Ähnlich wie Kurs A, aber mit mehr Konzepttiefe.)
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+          description_teacher: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        coursea-2019:
+          title: Kurs A (2019)
+          description_short: Eine Einführung in die Informatik für Leseanfänger.
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+          description_teacher: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        coursee-2020:
+          title: Kurs E (2019)
+          description_short: Überprüfen Sie die Konzepte in den Kursen C und D und gehen Sie dann anhand der Lernfunktionen weiter.
+          description_student: Beginne mit der Programmierung von Algorithmen, Schleifen, Bedingungen und Ereignissen und dann geht es weiter mit Funktionen. Im zweiten Teil dieses Kurses entwirfst und erstellst du ein Grundstein-Projekt, das du mit deinen Freunden und deiner Familie teilen kannst.
+          description_teacher: Beginne mit der Programmierung von Algorithmen, Schleifen, Bedingungen und Ereignissen und dann geht es weiter mit Funktionen. Im zweiten Teil dieses Kurses entwirfst und erstellst du ein Grundstein-Projekt, das du mit deinen Freunden und deiner Familie teilen kannst.
+        coursed-2020:
+          title: Kurs D (2019)
+          description_short: Erfahre mehr über bedingte Anweisungen. Kreiere Deine eigene Kunst, Deine eigenen Spiele und sogar eine Tanzparty.
+          description_student: Die SchülerInnen entwickeln ihr Verständnis für Schleifen, Bedingungen und Ereignisse. Außer der Codierung lernen die SchülerInnen auch etwas über digitale Bürgerschaft.
+          description_teacher: Die SchülerInnen entwickeln ihr Verständnis für Schleifen, Bedingungen und Ereignisse. Außer der Codierung lernen die SchülerInnen auch etwas über digitale Bürgerschaft.
+        coursea-2017:
+          title: Kurs A
+          description_short: Eine Einführung in die Informatik für Leseanfänger.
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+          description_teacher: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        coursee-2017:
+          title: Kurs E
+          description_short: Handle Konzepte in Kurs C & D schnell ab und gehe dann mit Funktionen weiter.
+          description_student: Beginne mit der Programmierung von Algorithmen, Schleifen, Bedingungen und Ereignissen und dann geht es weiter mit Funktionen. Im zweiten Teil dieses Kurses entwirfst und erstellst du ein Grundstein-Projekt, das du mit deinen Freunden und deiner Familie teilen kannst.
+          description_teacher: Beginne mit der Programmierung von Algorithmen, Schleifen, Bedingungen und Ereignissen und dann geht es weiter mit Funktionen. Im zweiten Teil dieses Kurses entwirfst und erstellst du ein Grundstein-Projekt, das du mit deinen Freunden und deiner Familie teilen kannst.
+        coursef-2022:
+          description_short: Lernen Sie alle Konzepte in den Grundlagen der Informatik und erstellen Sie Ihre eigene Zeichnung, Geschichte oder Ihr eigenes Spiel.
+        courseb-2017:
+          title: Kurs B
+          description_short: Eine Einführung in die Informatik für Leseanfänger. (Ähnlich wie Kurs A, aber mit mehr Abwechslung für ältere Schüler.)
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+          description_teacher: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        coursec-2017:
+          title: Kurs C
+          description_short: Lerne die Grundlagen der Informatik und erstelle Deine eigene Kunst, Geschichten und Spiele.
+          description_student: Erstellen Sie Programme mit Sequenzen, Schleifen und Ereignissen. Übersetzen Sie Ihre Initialen in Binärzahlen, untersuchen Sie verschiedene Techniken der Problemlösung und lernen Sie, wie Sie mit Cybermobbing umgehen können. Erstellen Sie am Ende des Kurses Ihr ganz eigenes Spiel oder Ihre eigene Geschichte, die Sie mit anderen teilen können!
+          description_teacher: Erstellen Sie Programme mit Sequenzen, Schleifen und Ereignissen. Übersetzen Sie Ihre Initialen in Binärzahlen, untersuchen Sie verschiedene Techniken der Problemlösung und lernen Sie, wie Sie mit Cybermobbing umgehen können. Erstellen Sie am Ende des Kurses Ihr ganz eigenes Spiel oder Ihre eigene Geschichte, die Sie mit anderen teilen können!
+        coursed-2017:
+          title: Kurs D
+          description_short: Behandele Konzepte aus Kurs C, und gehe dann weiter mit Algorithmen, verschachtelten Schleifen, Bedingungen und mehr.
+          description_student: Lernen Sie neue Kodierungskonzepte kennen, unter anderem Algorithmen, geschachtelte Schleifen, `während`-Schleifen, Bedingungen und Ereignisse. Sie werden in das Konzept der digitalen Bürgerschaft eingeführt, bevor Sie Ihr eigenes Spiel oder Ihre eigene Geschichte erstellen, die Sie mit anderen teilen können.
+          description_teacher: Lernen Sie neue Kodierungskonzepte kennen, unter anderem Algorithmen, geschachtelte Schleifen, `während`-Schleifen, Bedingungen und Ereignisse. Sie werden in das Konzept der digitalen Bürgerschaft eingeführt, bevor Sie Ihr eigenes Spiel oder Ihre eigene Geschichte erstellen, die Sie mit anderen teilen können.
+        courseb-2022:
+          title: Kurs B (2021)
+          description_short: Eine Einführung in die Informatik für Leseanfänger. (Ähnlich wie Kurs A, aber mit mehr Konzepttiefe.)
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        courseb-2020:
+          title: Kurs B (2019)
+          description_short: Eine Einführung in die Informatik für Leseanfänger. (Ähnlich wie Kurs A, aber mit mehr Konzepttiefe.)
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+          description_teacher: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        coursec-2020:
+          title: Kurs C (2019)
+          description_short: Lerne die Grundlagen der Informatik und erstelle Deine eigene Kunst, Geschichten und Spiele.
+          description_student: Erstellen Sie Programme mit Sequenzen, Schleifen und Ereignissen. Übersetzen Sie Ihre Initialen in Binärzahlen, untersuchen Sie verschiedene Techniken der Problemlösung und lernen Sie, wie Sie mit Cybermobbing umgehen können. Erstellen Sie am Ende des Kurses Ihr ganz eigenes Spiel oder Ihre eigene Geschichte, die Sie mit anderen teilen können!
+          description_teacher: Erstellen Sie Programme mit Sequenzen, Schleifen und Ereignissen. Übersetzen Sie Ihre Initialen in Binärzahlen, untersuchen Sie verschiedene Techniken der Problemlösung und lernen Sie, wie Sie mit Cybermobbing umgehen können. Erstellen Sie am Ende des Kurses Ihr ganz eigenes Spiel oder Ihre eigene Geschichte, die Sie mit anderen teilen können!
+        coursee-2022:
+          description_short: Erlernen Sie die Grundlagen von Grafikobjekten, Nested Loops und Funktionen.
+        coursec-2022:
+          title: Kurs C (2021)
+          description_short: Lerne die Grundlagen der Informatik und erstelle Deine eigene Kunst, Geschichten und Spiele.
+          description_student: Erstellen Sie Programme mit Sequenzen, Schleifen und Ereignissen. Übersetzen Sie Ihre Initialen in Binärzahlen, untersuchen Sie verschiedene Techniken der Problemlösung und lernen Sie, wie Sie mit Cybermobbing umgehen können. Erstellen Sie am Ende des Kurses Ihr ganz eigenes Spiel oder Ihre eigene Geschichte, die Sie mit anderen teilen können!
+        coursea-2020:
+          title: Kurs A (2019)
+          description_short: Eine Einführung in die Informatik für Leseanfänger.
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+          description_teacher: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        course-e-2018:
+          title: Kurs E 2018 (Veraltet!)
+        course-f-2018:
+          title: Kurs F 2018 (Veraltet!)
+        coursef-2022-pilot:
+          description_short: Lernen Sie alle Konzepte in den Grundlagen der Informatik und erstellen Sie Ihre eigene Zeichnung, Geschichte oder Ihr eigenes Spiel.
+        coursec-maker-2024: {}
+        coursed-maker-2024: {}
+        coursee-maker-2024: {}
+        coursef-maker-2024: {}
+        music-intro-elementary-2024:
+          title: 'Music Lab - Grundschule '
+          description_short: 'Eine Einführung in Music Lab für Schüler im Grundschulalter. '
+          description_teacher: In Arbeit.
+        pilot-coursec-maker-2024: {}
+        pilot-coursed-maker-2024: {}
+        pilot-coursee-maker-2024: {}
+        music-onboard:
+          title: Einführung in das Music Lab
+        programming-with-music-lab-2024: {}
+        pilot-k5-ai: {}
+        pilot-k5-game-design: {}
+        pilot-coursef-maker-2024: {}
+        pre-express-2017:
+          title: Schnellkurs für Leseanfänger
+          description_short: 'Eine Einführung in die Informatik für Leseanfänger: Kombiniert das Beste aus unseren Kursen für die Vorschule und für Erstklässler.'
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+          description_teacher: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        pre-express-2018:
+          title: Schnellkurs für Leseanfänger (2018)
+          description_short: 'Eine Einführung in die Informatik für Leseanfänger: Kombiniert das Beste aus unseren Kursen für die Vorschule und für Erstklässler.'
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+          description_teacher: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        pre-express-2020:
+          title: Schnellkurs für Leseanfänger (2020)
+          description_short: 'Eine Einführung in die Informatik für Leseanfänger: Kombiniert das Beste aus unseren Kursen für die Vorschule und für Erstklässler.'
+          description_student: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+          description_teacher: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+        express-2017:
+          title: Expresskurs (2018)
+          description_short: 'Eine Einführung in die Informatik: kombiniert das Beste aus unserem Grundschullehrplan für ältere SchülerInnen.'
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+          description_teacher: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        grade3-maker-2024: {}
+        express-2018:
+          title: Expresskurs (2018)
+          description_short: 'Eine Einführung in die Informatik: kombiniert das Beste aus unserem Grundschullehrplan für ältere SchülerInnen.'
+          description_student: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+          description_teacher: Erlernen der Grundlagen der Informatik und der Internetsicherheit. Erstellen eines eigenen Spiels oder einer eigenen Geschichte am Ende des Kurses, die mit anderen geteilt werden kann.
+        grade4-maker-2024: {}
+        grade2-maker-2024: {}
+        pre-express-2022:
+          description_short: 'Eine Einführung in die Informatik für Leseanfänger: Kombiniert das Beste aus unseren Kursen für die Vorschule und für Erstklässler.'
+          description_student: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+          description_teacher: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+        pilot-elem-music-lab: {}
+        pre-express-2019:
+          title: Schnellkurs für Leseanfänger (2019)
+          description_short: 'Eine Einführung in die Informatik für Leseanfänger: Kombiniert das Beste aus unseren Kursen für die Vorschule und für Erstklässler.'
+          description_student: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+          description_teacher: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+        express-2020:
+          title: Expresskurs (2019)
+          description_short: 'Eine Einführung in die Informatik: kombiniert das Beste aus unserem Grundschullehrplan für ältere SchülerInnen.'
+          description_student: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+          description_teacher: Lernen Sie Informatik, indem Sie die folgenden Lektionen in Ihrem eigenen Tempo testen! Lernen Sie, Computerprogramme zu erstellen, Fähigkeiten für Problemlösungen zu entwickeln und lustige Aufgaben zu bewältigen! Erstellen Sie Spiele und kreative Projekte, die Sie mit Freunden, Familie und Lehrern teilen können.
+        introduction-to-programming-in-music-lab-for-elementary: {}
+        facilitator-access-2-csaif-2025: {}
+        vpl-csd-2025: {}
+        self-paced-pl-csd-unit1-2025: {}
+        self-paced-pl-csd-unit2-2025:
+          title: Webentwicklung unterrichten
+        self-paced-pl-csd-unit3-2025: {}
+        self-paced-pl-csd-unit4-2025: {}
+        self-paced-pl-csd-unit5-2025: {}
+        self-paced-pl-physical-computing-2025: {}
+        self-paced-pl-microbit-2025: {}
+        self-paced-pl-aiml-2025:
+          title: Unterrichten von KI und maschinellem Lernen
+        pl-csd-summer-2025: {}
+        faciliators-ea-pl-python-2025: {}
+        self-paced-pl-csa-2025: {}
+        self-paced-pl-k5-2025: {}
+        career-journey-pilot-a: {}
+        career-journey-pilot-b: {}
+        ui-test-unnumbered-lessons: {}
+        coursea-2025:
+          title: Kurs A
+        courseb-2025:
+          title: Kurs B
+        coursec-2025:
+          title: Kurs C
+        coursed-2025:
+          title: Kurs D
+        coursee-2025:
+          title: Kurs E
+        coursef-2025:
+          title: Kurs F
+        express-2025:
+          title: Expres
+        pre-express-2025: {}
+        self-paced-pl-ai-foundations-2025: {}
+        teaching-k5-music-lab-2025: {}
+        virtual-pl-csp-summer-2025: {}
+        codechella2025: {}
+        virtual-pl-csa-summer-2025: {}
+        python-madlibs: {}
+        aif-testing-modularity-2025: {}
+        tess-testing-coding-with-music-2025: {}
+        computing-foundations-for-a-digital-age-2025:
+          title: 'Computergrundlagen für ein digitales Zeitalter: Indiana (KI Grundlagen)'
+        teaching-csd-unit2-2025:
+          title: Webentwicklung unterrichten
+        teaching-csd-unit3-2025:
+          title: Vorbereitung auf das Unterrichten von interaktiven Animationen und Spielen
+          description_student: "In diesem professionellen Lernmodul bereiten Sie sich auf den Unterricht der Code.org-Stunde Interaktive Animationen und Spiele vor. \n\n**Aktivitäten dieses professionellen Lernmoduls:**\n\n– Einführung in interaktive Animationen und Spiele.\n– Üben der wichtigsten Konzepte der Unterrichtseinheit.\n– Beschäftigung mit Game Lab.\n– Erkunden der Projekte am Ende des Kapitels.\n\n**Geschätzte Dauer:** 120 Minuten"
+          description_teacher: "In diesem professionellen Lernmodul bereiten Sie sich auf den Unterricht der Code.org-Stunde Interaktive Animationen und Spiele vor. \n\n**Aktivitäten dieses professionellen Lernmoduls:**\n\n– Einführung in interaktive Animationen und Spiele.\n– Üben der wichtigsten Konzepte der Unterrichtseinheit.\n– Beschäftigung mit Game Lab.\n– Erkunden der Projekte am Ende des Kapitels.\n\n**Geschätzte Dauer:** 120 Minuten"
+        teaching-csd-unit4-2025: {}
+        sandbox-java-pl: {}
+        teaching-csd-aiml-2025:
+          title: Unterrichten von KI und maschinellem Lernen
+        foundations-of-ai-programming-2025: {}
+        insights-from-data-and-ai-2025: {}
+        the-fabric-of-the-internet-and-ai-2025: {}
+        ai-and-the-systems-that-power-it-2025:
+          title: KI und die Systeme, die sie antreiben
+        cybersecurity-and-global-impacts-2025:
+          title: Cybersicherheit und globale Auswirkungen
+        coding-with-music-2025:
+          title: Programmieren mit Musik
+        problem-solving-with-ai-2025: {}
+        python-adlibs: {}
+        teaching-ai-foundations-2025: {}
+        teaching-ai-systems-that-power-it-2025: {}
+        teaching-cyber-and-global-impacts-2025: {}
+        teaching-insights-from-data-and-ai-2025: {}
+        teaching-problem-solving-with-ai-2025: {}
+        ui-test-course-2017: {}
+        ui-test-course-2019: {}
+        interactive-games-animations-2025:
+          description_student: In Lerneinheit 3 arbeiten Sie bei der Programmierung von Animationen, interaktiver Kunst und Spielen im Game Lab mit Ihrer Programmiererfahrung. Die Lerneinheit beginnt mit einfachen Formen und baut auf anspruchsvollere spritebasierte Spiele auf, wobei dieselben Programmierkonzepte und der Designprozess eingesetzt werden, die Informatiker täglich verwenden. Beim dem abschließenden Projekt entwickeln Sie ein personalisiertes, interaktives Programm.
+        design-process-2025:
+          description_teacher: Die Lerneinheit 4 stellt die breiteren sozialen Auswirkungen der Informatik vor. Anhand einer Reihe von Design-Aufgaben lernen Sie, wie Sie die Bedürfnisse anderer besser verstehen und gleichzeitig eine Lösung für ein Problem entwickeln können. Die zweite Hälfte der Lerneinheit besteht aus einem iterativen Teamprojekt, bei dem die Teams die Möglichkeit haben, einen Bedarf zu identifizieren, der ihnen am Herzen liegt, Lösungen sowohl auf Papier als auch im App-Lab prototypisch zu entwickeln und Lösungen mit realen Benutzern zu testen, um Feedback zu erhalten und die Iteration weiter voranzutreiben.
+        data-society-2025:
+          description_short: Erfahren Sie, wie Menschen Computer verwenden, um Datenprobleme zu lösen.
+          description_student: Lerneinheit 5 befasst sich mit der Bedeutung von Daten bei der Lösung von Problemen und erklärt, wie Computer dabei helfen können. Das erste Kapitel befasst sich mit verschiedenen Systemen, die zur Darstellung von Informationen in einem Computer verwendet werden, sowie mit den Aufgaben und Kompromissen, die mit ihrer Verwendung einhergehen. Im zweiten Kapitel erfahren Sie, wie Datensammlungen zur Lösung von Problemen verwendet werden und wie Computer dabei helfen, die Schritte dieses Prozesses zu automatisieren. Das Kapitel schließt mit der Überlegung, wie ein Problemlösungsprozess für Daten in einem Bereich Ihrer Wahl eingesetzt werden kann.
+        microbit-2025: {}
+        devices-2025: {}
+        original-allthethings-course: {}
+        allthelessonplans: {}
+        original-allthettsthings-course: {}
+        ui-test-original-course-2017: {}
+        ui-test-original-course-2019: {}
+        ui-test-versioned-script-2017: {}
+        ui-test-versioned-script-2019: {}
+        facilitator-onboarding-2025:
+          title: Einführung für Moderatoren
+        facilitator-training-2025: {}
+        foundations-generative-ai-unplugged: {}
+        ai-powered-threats-and-defenses-2025: {}
+        musiclab-instructions-bash: {}
+        teaching-ai-powered-theats-and-defenses-2025: {}
+        csp3-research-mxghyt:
+          title: Grundsätze der Informatik Lerneinheit 3 - Einführung in die Programmierung (Teilziele)
+          description_student: In dieser Einheit werden die grundlegenden Konzepte der Computerprogrammierung vorgestellt, die die Erstellung umfangreicher, interaktiver Apps ermöglichen. In diesem Kurs werden JavaScript als Programmiersprache und App Lab als Programmierumgebung zum Erstellen von Apps verwendet. Die in diesen Lektionen erlernten Konzepte beziehen sich jedoch auf alle Programmiersprachen und Tools.
+          description_teacher: In dieser Einheit werden die grundlegenden Konzepte der Computerprogrammierung vorgestellt, die die Erstellung umfangreicher, interaktiver Apps ermöglichen. In diesem Kurs werden JavaScript als Programmiersprache und App Lab als Programmierumgebung zum Erstellen von Apps verwendet. Die in diesen Lektionen erlernten Konzepte beziehen sich jedoch auf alle Programmiersprachen und Tools.
+        sb-chardev-v1: {}
+        hoai2025-dev: {}
+        hoai-dance-pilot1: {}
+        pl-sandbox-aif-sem-2: {}
+        artificial-intelligence-foundations-v2-2025: {}
+        hoai-dance-pilot2-course: {}
+        hoai-dance-pilot3: {}
+        hoai-dance-pilot4: {}
+        dani-test:
+          title: dani-test
+        pilot5: {}
+        hoai-dance-5: {}
+        sandbox-hoai-pl: {}
+        hoai-pilot-6: {}
+        foundations-of-ai-programming-tutor-pilot-2025: {}
+        hoai-pilot-7: {}
+        teaching-ai-foundations-semester2-2025: {}
+        mix-move-ai-2025: {}
+        mix-move-ai-educators-2025: {}
+    resources:
+      curriculum/csd/2017:
+        name: Lehrplan
+      teacher_forum_6/csd/2017:
+        name: Lehrer Forum
+      curriculum/csd/2018:
+        name: Lehrplan
+      teacher_forum_6/csd/2018:
+        name: Lehrer Forum
+      curriculum/csd/2019:
+        name: Lehrplan
+      teacher_forum/csd/2019:
+        name: Lehrer Forum
+      curriculum/csd/2020:
+        name: Lehrplan
+      teacher_forum/csd/2020:
+        name: Lehrer Forum
+      getting_started_with_csd/csd/2021:
+        name: Erste Schritte der Informatik

@@ -1,0 +1,394 @@
+---
+bs:
+  data:
+    course:
+      name:
+        20-hour:
+          description_short: Ovaj 20-satni kurs pokriva osnove računarske nauke i
+            koncepte programiranja u kursevima 2-4.
+          description_student: Ovaj 20-satni kurs objašnjava osnovne koncepte programiranja
+            i nformatike. Kurs je namijenjen za korištenje u nižim razredima osnovne
+            škole, ali je zabavan za učenje bez obzira na dob polaznika.
+          description_teacher: Ovaj 20-satni kurs objašnjava osnovne koncepte programiranja
+            i nformatike. Kurs je namijenjen za korištenje u nižim razredima osnovne
+            škole, ali je zabavan za učenje bez obzira na dob polaznika.
+          title: 20-satni Uvodni Kurs
+        algebra:
+          description_short: Nauči Funkcionalno Programiranje kroz Algebru.
+          description_student: Nauči Funkcionalno Programiranje kroz Algebru.
+          description_teacher: Nauči Funkcionalno Programiranje kroz Algebru.
+          title: Računarstvo u Algebri
+        algebraa:
+          description_short: Nauči Funkcionalno Programiranje kroz Algebru
+          description_student: Nauči Funkcionalno Programiranje kroz Algebru
+          description_teacher: Nauči Funkcionalno Programiranje kroz Algebru
+        algebrab:
+          description_short: Nauči Funkcionalno Programiranje kroz Algebru
+          description_student: Nauči Funkcionalno Programiranje kroz Algebru
+          description_teacher: Nauči Funkcionalno Programiranje kroz Algebru
+        algebrademo:
+          description_short: Evo nekoliko zadataka za demonstraciju okruženja i programskog
+            jezika korištenog u Code.org Računarstvo za Algebru
+          description_student: Evo nekoliko zadataka za demonstraciju okruženja i
+            programskog jezika korištenog u Code.org Računarstvo za Algebru
+          description_teacher: Evo nekoliko zadataka za demonstraciju okruženja i
+            programskog jezika korištenog u Code.org Računarstvo za Algebru
+          title: Algebra Demo
+        artist:
+          description_short: Crtanje cool slike i dizajn s Umjetnikom!
+          description_student: Crtanje cool slike i dizajn s Umjetnikom!
+          description_teacher: Crtanje cool slike i dizajn s Umjetnikom!
+          title: Umjetnik
+        basketball:
+          description_short: Napravi igru košarke
+          description_student: Napravi igru košarke
+          description_teacher: Napravi igru košarke
+          title: Napravi igru košarke
+        codestudiopuzzlechallenge:
+          description_short: Izazovi sam/a sebe!
+          description_student: Isprobaj ove zabavne zadatke kodiranja. Daj sve od
+            sebe!
+          description_teacher: Isprobaj ove zabavne zadatke kodiranja. Daj sve od
+            sebe!
+          title: Izazov Studija Kodiranja
+        course1:
+          description_short: Kurs 1 je predviđen za one koji su tek naučili čitati.
+          description_student: Kurs 1 pomaže učenicima koji su tek naučili čitati
+            pri stvaranju kompjuterskih programa koji će im pomoći pri surađivanju
+            s drugima, razvijanju sposobnosti rješavanja problema i ustrajavanju kroz
+            teške zadatke. Do kraja ovog kursa, učenici će stvoriti vlastitu igru
+            ili priču koju mogu podijeliti. Preporučuje se za uzrast do 1. razreda.
+          description_teacher: Kurs 1 pomaže učenicima koji su tek naučili čitati
+            pri stvaranju kompjuterskih programa koji će im pomoći pri surađivanju
+            s drugima, razvijanju sposobnosti rješavanja problema i ustrajavanju kroz
+            teške zadatke. Do kraja ovog kursa, učenici će stvoriti vlastitu igru
+            ili priču koju mogu podijeliti. Preporučuje se za uzrast do 1. razreda.
+          title: Kurs 1
+        course2:
+          description_short: Početi sa Kurs 2 za učenike koji znaju čitati.
+          description_student: Početi sa Kurs 2 za učenike koji znaju čitati i bez
+            prethodnog iskustva u programiranju. U ovam kursu učenici će napraviti
+            programe za rješavanje problema i razvoj interaktivnih igara ili priča
+            koje mogu dijeliti. Preporučuje se za uzrast 2.-5. razreda.
+          description_teacher: Početi sa Kurs 2 za učenike koji znaju čitati i bez
+            prethodnog iskustva u programiranju. U ovam kursu učenici će napraviti
+            programe za rješavanje problema i razvoj interaktivnih igara ili priča
+            koje mogu dijeliti. Preporučuje se za uzrast 2.-5. razreda.
+          title: Kurs 2
+        course3:
+          description_short: Kurs 3 je nastavak Kursa 2.
+          description_student: Kurs 3 je namijenjen učenicima koji su odradili Kurs
+            2. Učenici će ući dublje u tematiku programiranja iz prethodnog kursa
+            da bi mogli stvarati fleksibilna rješenja za kompleksne zadatke. Do kraja
+            ovog kursa, učenici će moći napraviti priče i igrice koje mogu dijeliti
+            sa prijateljima. Preporučuje se za 4-5 razred.
+          description_teacher: Kurs 3 je namijenjen učenicima koji su odradili Kurs
+            2. Učenici će ući dublje u tematiku programiranja iz prethodnog kursa
+            da bi mogli stvarati fleksibilna rješenja za kompleksne zadatke. Do kraja
+            ovog kursa, učenici će moći napraviti priče i igrice koje mogu dijeliti
+            sa prijateljima. Preporučuje se za 4-5 razred.
+          title: Kurs 3
+        course4:
+          description_short: Učenici koji uzimaju Kurs 4 bi trebali prvo odraditi
+            Kurseve 2 i 3.
+          title: Kurs 4
+        course4pre:
+          description_short: Kratko objašnjenje pojmova za učenike koji nisu prošli
+            Kurseve 2 i 3.
+          description_student: Kratko objašnjenje pojmova za učenike koji nisu prošli
+            Kurseve 2 i 3.
+          description_teacher: Kratko objašnjenje pojmova za učenike koji nisu prošli
+            Kurseve 2 i 3.
+          title: Preduvjeti za Kurs 4
+        coursea-2017:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+          description_teacher: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+          title: Kurs A
+        coursea-2018:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+          description_teacher: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        coursea-2019:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+          description_teacher: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        coursea-2020:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+          description_teacher: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        coursea-2021:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        coursea-2022:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        coursea-2023:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        coursea-2024:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        coursea-2025:
+          title: Kurs A
+        courseb-2017:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+          description_teacher: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+          title: Kurs B
+        courseb-2018:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+          description_teacher: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        courseb-2019:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+          description_teacher: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        courseb-2020:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+          description_teacher: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        courseb-2021:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        courseb-2022:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        courseb-2023:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        courseb-2024:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        courseb-2025:
+          title: Kurs B
+        csd-2017:
+          assignment_family_title: Otkrića računarske nauke
+          description_short: Uvod u kurs računarske nauke koji osposobljava studente
+            za stvaranje autentičnih rukotvorina.
+          title: Otkrića računarske nauke
+        csd-2018:
+          assignment_family_title: Otkrića računarske nauke
+          description_short: Uvod u kurs računarske nauke koji osposobljava studente
+            za stvaranje autentičnih rukotvorina.
+        csd-2019:
+          description_short: Uvod u kurs računarske nauke koji osposobljava studente
+            za stvaranje autentičnih rukotvorina.
+        csd-2020:
+          description_short: Uvod u kurs računarske nauke koji osposobljava studente
+            za stvaranje autentičnih rukotvorina.
+        csd-2023:
+          title: Otkrića računarske nauke
+        csd5-old:
+          description_short: Naučite kako ljudi koriste računala za rješavanje problema
+            podataka.
+        csd5-preview-2021:
+          description_short: Naučite kako ljudi koriste računala za rješavanje problema
+            podataka.
+        csp-2017:
+          assignment_family_title: Principi računarske nauke
+          description_short: Naučiti temeljne koncepte računarstva.
+          title: Principi računarske nauke
+        csp-2018:
+          assignment_family_title: Principi računarske nauke
+          description_short: Naučiti temeljne koncepte računarstva.
+        csp-2019:
+          description_short: Naučiti temeljne koncepte računarstva.
+        csp-2020:
+          description_short: Naučiti temeljne koncepte računarstva.
+        csp-2021:
+          description_short: Naučiti temeljne koncepte računarstva.
+        csp-2022:
+          description_short: Naučiti temeljne koncepte računarstva.
+        csp-2023:
+          description_short: Naučiti temeljne koncepte računarstva.
+        csp-2024:
+          description_short: Naučiti temeljne koncepte računarstva.
+        csp-2025:
+          description_short: Naučiti temeljne koncepte računarstva.
+          title: Principi računarske nauke
+        csplessonsamples:
+          title: Studio Kodiranja Primjeri za Lekciju
+        cspunit1:
+          title: SK Jedinica 1 - Digitalna Informacija
+        dance-2019:
+          title: Plesna zabava
+        dance-extras:
+          description_student: Izađite iz okvira prvog sata sa proširenim idejama
+            o projektu.
+          description_teacher: Izađite iz okvira prvog sata sa proširenim idejama
+            o projektu.
+        dance-extras-2019:
+          description_student: Izađite iz okvira prvog sata sa proširenim idejama
+            o projektu.
+          description_teacher: Izađite iz okvira prvog sata sa proširenim idejama
+            o projektu.
+          title: Nastavite plesati
+        dance-extras-gallery:
+          description_student: Izađite iz okvira prvog sata sa proširenim idejama
+            o projektu.
+          description_teacher: Izađite iz okvira prvog sata sa proširenim idejama
+            o projektu.
+          title: Nastavite plesati
+        dance-unplugged:
+          title: Plesna zabava bez granica
+        data-society-2023:
+          description_short: Naučite kako ljudi koriste računala za rješavanje problema
+            podataka.
+        data-society-2024:
+          description_short: Naučite kako ljudi koriste računala za rješavanje problema
+            podataka.
+        data-society-2025:
+          description_short: Naučite kako ljudi koriste računala za rješavanje problema
+            podataka.
+        edit-code:
+          description_short: Uredi kôd
+          description_student: Uredi kôd
+          description_teacher: Uredi kôd
+          title: Uredi kôd
+        events:
+          description_short: Događaji
+          description_student: Događaji
+          description_teacher: Događaji
+          title: Događaji
+        express-2017:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+          description_teacher: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        express-2018:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+          description_teacher: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        flappy:
+          description_short: Napiši vlastitu Flappy igru za manje od 10 minuta!
+          description_student: Želite li napisati vlastitu igru u manje od 10 minuta?
+            Isprobajte naš tutorijal izrade Flappy kôda!
+          description_teacher: Želite li napisati vlastitu igru u manje od 10 minuta?
+            Isprobajte naš tutorijal izrade Flappy kôda!
+          title: Flappy kôd
+        frozen:
+          description_short: Hajde da se kodiranjem pridružimo Anni i Elsi dok istražuju
+            čaroliju i ljepotu leda.
+          description_student: Hajde da programiramo sa Anna-om i Elsom pri njihovom
+            istraživanju magičnog i predivnog leda. Napraviti ćeš pahulje snijega
+            dok se kližeš i praviš zimsku idilu koju možeš onda podijeliti sa svojim
+            prijateljima!
+          description_teacher: Hajde da programiramo sa Anna-om i Elsom pri njihovom
+            istraživanju magičnog i predivnog leda. Napraviti ćeš pahulje snijega
+            dok se kližeš i praviš zimsku idilu koju možeš onda podijeliti sa svojim
+            prijateljima!
+          title: Programiraj sa Anna i Elsa
+        grade5:
+          title: Razred 5
+        gumball:
+          description_short: Napisati priču ili napraviti igru s Gumball Play Lab!
+          description_student: Napisati priču ili napraviti igru s Gumball Play Lab!
+          description_teacher: Napisati priču ili napraviti igru s Gumball Play Lab!
+          title: Slatkiši Play Lab
+        hoc-impact-study:
+          description_short: Pokušaj osnove računarstva sa mnogim zabavnim karakterima!
+        hour-of-code:
+          description_short: Pokušaj osnove računarstva sa mnogim zabavnim karakterima!
+          description_student: Pokušajte osnove informatike s likovima iz Angry Birds
+            i Plants vs. Zombies!
+          description_teacher: Pokušajte osnove informatike s likovima iz Angry Birds
+            i Plants vs. Zombies!
+          title: Sat Kodiranja 2013
+        hourofcode:
+          description_short: Pokušaj osnove računarstva sa mnogim zabavnim karakterima!
+          description_student: Isprobaj osnove računarstva sa karakterima kao što
+            su Angry Birds, Plants vs. Zombies i Scrat iz Ice Age!
+          description_teacher: Isprobaj osnove računarstva sa karakterima kao što
+            su Angry Birds, Plants vs. Zombies i Scrat iz Ice Age!
+        iceage:
+          description_short: Napisati priču ili napraviti igru s Ice Age Play Lab!
+          description_student: Napisati priču ili napraviti igru s Ice Age Play Lab!
+          description_teacher: Napisati priču ili napraviti igru s Ice Age Play Lab!
+          title: Ledeno doba Play Lab
+        infinity:
+          description_short: Upotrijebi Laboratorij Igranja da bi napravio/la priču
+            ili igru u kojoj igraju karakteri Disney Beskonačnost.
+          description_student: Upotrijebi Laboratorij Igranja da bi napravio/la priču
+            ili igru u kojoj igraju karakteri Disney Beskonačnost.
+          description_teacher: Upotrijebi Laboratorij Igranja da bi napravio/la priču
+            ili igru u kojoj igraju karakteri Disney Beskonačnost.
+          title: Disney Beskonačni Laboratorij Igranja
+        jigsaw:
+          description_short: Probaj naše Jigsaw upute.
+          description_student: Probaj naše Jigsaw upute.
+          description_teacher: Probaj naše Jigsaw upute.
+          title: Slagalica
+        mc:
+          description_short: Istražite svijet Minecraft-a putem koda
+          description_student: Koristi blokove koda da bi poveo Steve ili Alex u avanturu
+            kroz Minecraft svijet
+          description_teacher: Koristi blokove koda da bi poveo Steve ili Alex u avanturu
+            kroz Minecraft svijet
+        netsim:
+          title: Internet Simulator
+        pixelation:
+          title: Pikselizacija
+        playlab:
+          description_short: Napisati priču ili napraviti igru s Play Lab!
+          description_student: Napisati priču ili napraviti igru s Play Lab!
+          description_teacher: Napisati priču ili napraviti igru s Play Lab!
+          title: Play Lab
+        pre-express-2017:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+          description_teacher: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        pre-express-2018:
+          description_student: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+          description_teacher: Naučite osnove računarstva i internet sigurnosti. Na
+            kraju kursa, kreirajte svoju vlastitu igru ili priču koju možete podijeliti.
+        starwars:
+          description_short: Nauči kako isprogramirati droide, i napravi vlastitu
+            Ratovi Zvijezda igricu u galaksiji daleko daleko.
+          description_student: Nauči kako isprogramirati droide, i napravi vlastitu
+            Ratovi Zvijezda igricu u galaksiji daleko daleko.
+          description_teacher: Nauči kako isprogramirati droide, i napravi vlastitu
+            Ratovi Zvijezda igricu u galaksiji daleko daleko.
+        starwarsblocks:
+          description_short: Nauči kako isprogramirati droide, i napravi vlastitu
+            Ratovi Zvijezda igricu u galaksiji daleko daleko.
+          description_student: Nauči kako isprogramirati droide, i napravi vlastitu
+            Ratovi Zvijezda igricu u galaksiji daleko daleko.
+          description_teacher: Nauči kako isprogramirati droide, i napravi vlastitu
+            Ratovi Zvijezda igricu u galaksiji daleko daleko.
+        step:
+          description_short: Upute korak po korak
+          description_student: Upute korak po korak
+          description_teacher: Upute korak po korak
+          title: Korak
+        tutorial-video---code-studio-puzzle-challenge:
+          description_short: Izazovi sam/a sebe!
+          description_student: Isprobaj ove zabavne zadatke kodiranja. Daj sve od
+            sebe!
+          description_teacher: Isprobaj ove zabavne zadatke kodiranja. Daj sve od
+            sebe!
+          title: Tutorial - Izazov Studija Kodiranja
+        usability:
+          description_student: Izbor nivoa iz Kursa 4 za testiranje upotrebljivosti.
+          description_teacher: Izbor nivoa iz Kursa 4 za testiranje upotrebljivosti.
+          title: Testiranje Upotrebljivosti
+    resources:
+      curriculum/csd/2017:
+        name: Nastavni plan
+      curriculum/csd/2018:
+        name: Nastavni plan
+      curriculum/csd/2019:
+        name: Nastavni plan
+      curriculum/csd/2020:
+        name: Nastavni plan

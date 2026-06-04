@@ -1,0 +1,21 @@
+{
+  "addCustomizationButtonText": "Pridaj",
+  "addCustomizationCompletionText": "Pridaní",
+  "aria_flag": "zástava",
+  "aria_startOver": "Začať odznova",
+  "continue": "Pokračovať",
+  "editModeButtonText": "Upraviť",
+  "modelCard_descriptionHeader": "Popis",
+  "modelComparisonCompletionButton": "Dokončiť",
+  "modelCustomization_updateButtonText": "Aktualizovať",
+  "modelCustomizationTab_modelPublishText": "Publikovať",
+  "modelCustomizationSaveButtonText": "Uložiť",
+  "remove": "Odstrániť",
+  "saveChangesSucessAlert": "Uložené",
+  "startOverAichatModelCustomizations": "Týmto sa obnoví táto úroveň na začiatočný stav a odstránia sa všetky vlastné úpravy modelu alebo informácie o kartách modelu, ktoré ste pridali alebo zmenili.",
+  "technicalInfoHeader_overview": "Prehľad",
+  "technicalInfoHeader_trainingData": "Tréningové dáta",
+  "upload": "Nahrať",
+  "waitingForChatResponse": "Čakanie na odpoveď...",
+  "whatIsPersonalInformation": "Čo sa považuje za osobné údaje?"
+}

@@ -1,0 +1,67 @@
+{
+  "sm-WS": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "noun1": "vaomatua",
+            "noun11": "penitala",
+            "noun17": "fitafita uamea",
+            "noun21": "olo",
+            "noun25": "toafa",
+            "noun26": "tusi ",
+            "noun28": "moligao ",
+            "noun29": "masina faatagata",
+            "noun30": "tusi",
+            "noun32": "pepa faapipii",
+            "noun33": "faatoaga",
+            "noun37": "moana",
+            "noun4": "pulu fulunifo",
+            "noun43": "laau tuitui ",
+            "noun45": "maa",
+            "noun46": "fala",
+            "noun47": "masi ",
+            "noun48": "vanu",
+            "noun5": "alope",
+            "noun50": "faamalu",
+            "noun52": "tarako",
+            "noun60": "motu",
+            "noun63": "ki ta mataitusi o le komepiuta",
+            "noun64": "pairate",
+            "noun66": "tipoti",
+            "noun67": "mata tioata",
+            "noun68": "vaitafe",
+            "noun69": "vai",
+            "noun7": "sali",
+            "noun71": "lio ",
+            "noun8": "sanuisi",
+            "noun9": "ana",
+            "probabilityContinueButton_24": "Faaauau"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "meaai",
+            "PEOPLE": "tagata"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "meaai",
+            "PEOPLE": "tagata"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Toe amata"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "probabilityContinueButton_24": "Faaauau"
+          }
+        }
+      }
+    }
+  }
+}

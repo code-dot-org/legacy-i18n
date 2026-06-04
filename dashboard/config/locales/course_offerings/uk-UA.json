@@ -1,0 +1,226 @@
+{
+  "uk-UA": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Прискорений вступний курс"
+        },
+        "aiml": {
+          "display_name": "ШІ та машинне навчання"
+        },
+        "algebra": {
+          "display_name": "Інформатика в алгебрі"
+        },
+        "allthethingscourse": {
+          "display_name": "allthethingscourse"
+        },
+        "applab-intro": {
+          "display_name": "Вступ до Програмної Лабораторії"
+        },
+        "aquatic": {
+          "display_name": "Майнкрафт: Підводна подорож"
+        },
+        "artist": {
+          "display_name": "Художник"
+        },
+        "code-break": {
+          "display_name": "Кодувальна перерва"
+        },
+        "coding-with-ai": {
+          "display_name": "Програмування з ШІ"
+        },
+        "computer-vision": {
+          "display_name": "Комп'ютерний зір"
+        },
+        "course1": {
+          "display_name": "Курс 1"
+        },
+        "course2": {
+          "display_name": "Курс 2"
+        },
+        "course3": {
+          "display_name": "Курс 3"
+        },
+        "course4": {
+          "display_name": "Курс 4"
+        },
+        "coursea": {
+          "display_name": "Основи інформатики: (Курс A)"
+        },
+        "courseb": {
+          "display_name": "Основи інформатики: (Курс В)"
+        },
+        "coursec": {
+          "display_name": "Основи інформатики: (Курс С)"
+        },
+        "coursed": {
+          "display_name": "Основи інформатики: (Курс D)"
+        },
+        "coursee": {
+          "display_name": "Основи інформатики: (Курс Е)"
+        },
+        "coursef": {
+          "display_name": "Основи інформатики: (Курс F)"
+        },
+        "csd": {
+          "display_name": "Дослідження інформатики CS Discoveries"
+        },
+        "csd3-virtual": {
+          "description": "Рухайтеся у своєму власному темпі в цьому вступі до нашого середовища Game Lab, коли ви програмуєте анімацію, інтерактивне мистецтво та ігри.",
+          "display_name": "Основи Ігрової Лабораторії для самостійного навчання"
+        },
+        "csp": {
+          "display_name": "Принципи інформатики"
+        },
+        "csp3-virtual": {
+          "description": "Розблокуйте можливість створювати багаті інтерактивні програми за допомогою JavaScript у App Lab!"
+        },
+        "csp5-virtual": {
+          "display_name": "Програмування, кероване подіями, в Програмній Лабораторії"
+        },
+        "dance": {
+          "display_name": "Танцювальна вечірка (2018)"
+        },
+        "dance-ai": {
+          "display_name": "Танцювальна вечірка: версія ШІ"
+        },
+        "dance-extras": {
+          "display_name": "Вечірка триває (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Танцювальна вечірка (безмашинний варіант)"
+        },
+        "design-process": {
+          "display_name": "Процес проєктування"
+        },
+        "devices": {
+          "display_name": "Створення застосунків за допомогою пристроїв (Circuit Playground)"
+        },
+        "edit-code": {
+          "display_name": "Редагування коду"
+        },
+        "elementaryai": {
+          "display_name": "Як ШІ приймає рішення"
+        },
+        "facilitator-onboarding": {
+          "display_name": "Фасилітатор Онбординг"
+        },
+        "flappy": {
+          "display_name": "Код Пурха"
+        },
+        "frozen": {
+          "display_name": "Програмуємо з Анною та Ельзою"
+        },
+        "gen-ai-humanities": {
+          "display_name": "Генеративний ШІ для гуманітарних наук"
+        },
+        "gumball": {
+          "display_name": "Ігрова студія Гамбола"
+        },
+        "halloween": {
+          "display_name": "геловін"
+        },
+        "hello-world-animals": {
+          "display_name": "Привіт, світ: Тварини"
+        },
+        "hello-world-soccer": {
+          "display_name": "Привіт, світ: Футбол"
+        },
+        "hello-world-space": {
+          "display_name": "Привіт, світ: Космос"
+        },
+        "hero": {
+          "display_name": "Minecraft: Подорож героя"
+        },
+        "hoc-encryption": {
+          "display_name": "Година коду: Просте шифрування"
+        },
+        "hourofcode": {
+          "description": "Спробуйте основи інформатики з персонажами  Angry Birds, Plants vs. Zombies, та Білкою з Льодовикового періоду!",
+          "display_name": "Лабіринт"
+        },
+        "how-ai-works": {
+          "display_name": "Як працює ШІ"
+        },
+        "iceage": {
+          "display_name": "Ігрова студія Льодовикового періоду"
+        },
+        "infinity": {
+          "display_name": "Ігрова Лабораторія Діснея Infinity"
+        },
+        "jigsaw": {
+          "display_name": "Пазли"
+        },
+        "k5-ai-data": {
+          "display_name": "Як ШІ приймає рішення"
+        },
+        "mc": {
+          "display_name": "Майнкрафт: Пригоди"
+        },
+        "minecraft": {
+          "display_name": "Майнкрафт: Розробник"
+        },
+        "music-jam": {
+          "display_name": "Музична Лабораторія: Джем-сесія"
+        },
+        "music-tutorial-2024": {
+          "display_name": "Підручник до Музичної Лабораторії"
+        },
+        "oceans": {
+          "display_name": "Штучний інтелект для океанів"
+        },
+        "outbreak": {
+          "display_name": "Симулятор спалаху"
+        },
+        "outbreak-csc": {
+          "display_name": "Спалах"
+        },
+        "pixelation": {
+          "display_name": "Пікселізація"
+        },
+        "playlab": {
+          "display_name": "Ігрова студія"
+        },
+        "poem-art": {
+          "display_name": "Мистецтво віршування"
+        },
+        "poetry": {
+          "display_name": "Кодування поезії"
+        },
+        "self-paced-pl-aiml": {
+          "display_name": "Викладання ШІ та машинного навчання"
+        },
+        "self-paced-pl-coding-with-ai": {
+          "display_name": "Навчання програмуванню з ШІ"
+        },
+        "self-paced-pl-csd": {
+          "display_name": "Викладання Досліджень інформатики"
+        },
+        "soccer": {
+          "display_name": "футбол"
+        },
+        "sports": {
+          "display_name": "Створи код власної спортивної гри"
+        },
+        "starwars": {
+          "display_name": "Зоряні війни: Закодуємо далеку Галактику (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "Зоряні війни: Закодуємо далеку Галактику"
+        },
+        "step": {
+          "display_name": "крок"
+        },
+        "teaching-csd-aiml": {
+          "display_name": "Викладання ШІ та машинного навчання"
+        },
+        "text-compression": {
+          "display_name": "Стиснення тексту"
+        },
+        "web-development": {
+          "display_name": "Веброзробка"
+        }
+      }
+    }
+  }
+}

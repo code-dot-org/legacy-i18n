@@ -1,0 +1,23 @@
+{
+  "blockly_blockPlaySoundAtMeasureTooltip": "свирај звук",
+  "blockly_blockPlaySoundTooltip": "свирај звук",
+  "blockly_blockWhenRun": "Када кренеш",
+  "blockly_blockWhenRunTooltip": "Када кренеш",
+  "blockly_controlsRepeatInputDo": "наредбе",
+  "blockly_controlsRepeatTitle": "понови %1 пута",
+  "blockly_controlsRepeatTooltip": "Изврши задате наредбе неколико пута.",
+  "blockly_functionNamePlaceholder": "моја функција",
+  "blockly_toolboxCategoryEvents": "Догађаји",
+  "blockly_toolboxCategoryFunctions": "Функције",
+  "blockly_toolboxCategoryLogic": "Логика",
+  "blockly_toolboxCategoryMath": "Математика",
+  "blockly_toolboxCategoryVariables": "Променљиве",
+  "continue": "Настави",
+  "effectsLabelsMedium": "Средње",
+  "generate": "Генериши",
+  "panelHeaderInstructions": "Упутства",
+  "panelHeaderWorkspace": "Радни простор: ",
+  "select": "Изабери",
+  "share": "Подели",
+  "startOver": "Počni ponovo"
+}

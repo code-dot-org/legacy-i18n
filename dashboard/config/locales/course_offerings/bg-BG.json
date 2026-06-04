@@ -1,0 +1,129 @@
+{
+  "bg-BG": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "20-часов въвеждащ курс"
+        },
+        "aiml": {
+          "display_name": "AI и Машинно Обучение"
+        },
+        "algebra": {
+          "display_name": "Компютърни науки в алгебрата"
+        },
+        "allthethingscourse": {
+          "display_name": "курс за всичко"
+        },
+        "andrea-test": {
+          "display_name": "андреа-тест"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Подводното пътешествие"
+        },
+        "artist": {
+          "display_name": "Художник"
+        },
+        "course1": {
+          "display_name": "Курс 1 - за малките читатели"
+        },
+        "course2": {
+          "display_name": "Курс 2"
+        },
+        "course3": {
+          "display_name": "Курс 3"
+        },
+        "course4": {
+          "display_name": "Курс 4"
+        },
+        "csd": {
+          "display_name": "Открития в Компютърните Науки"
+        },
+        "csd3-virtual": {
+          "description": "Движете се със собствено темпо в това въведение в нашата среда на Game Lab, докато програмирате анимации, интерактивно изкуство и игри."
+        },
+        "csp": {
+          "display_name": "AP ® Принципи на компютърните науки"
+        },
+        "csp3-virtual": {
+          "description": "Отключете възможността да създавате богати интерактивни приложения с JavaScript в App Lab!"
+        },
+        "dance": {
+          "display_name": "Танцово Парти (2018)"
+        },
+        "design-process": {
+          "display_name": "Процеса на Дизайн"
+        },
+        "edit-code": {
+          "display_name": "Редактиране на кода"
+        },
+        "facilitator-onboarding": {
+          "display_name": "Включване на фасилитатор"
+        },
+        "flappy": {
+          "display_name": "Flappy код"
+        },
+        "frozen": {
+          "display_name": "Код с Анна и Елза"
+        },
+        "gumball": {
+          "display_name": "Гъмбол- игрална лаборатория"
+        },
+        "halloween": {
+          "display_name": "Хелоуин"
+        },
+        "hero": {
+          "display_name": "Minecraft: Пътуването на героя"
+        },
+        "hourofcode": {
+          "description": "Опитайте основите на програмирането с героите отAngry Birds, Plants vs. Zombies и Scrat от Ледена епоха!",
+          "display_name": "Класически лабиринт"
+        },
+        "iceage": {
+          "display_name": "Ледена епоха Play Lab"
+        },
+        "infinity": {
+          "display_name": "Дисни Инфинити Игрална лаборатория"
+        },
+        "jigsaw": {
+          "display_name": "Мозайка"
+        },
+        "mc": {
+          "display_name": "Minecraft авантюрист"
+        },
+        "minecraft": {
+          "display_name": "Minecraft дизайнер"
+        },
+        "outbreak": {
+          "display_name": "Симулатор на Епидемия"
+        },
+        "outbreak-csc": {
+          "display_name": "Епидемия"
+        },
+        "pixelation": {
+          "display_name": "Пикселизация"
+        },
+        "playlab": {
+          "display_name": "Театрална лаборатория"
+        },
+        "soccer": {
+          "display_name": "футбол"
+        },
+        "starwars": {
+          "display_name": "Междузвездни войни: Изграждане на галактика с код (JavaScript)"
+        },
+        "step": {
+          "display_name": "стъпка"
+        },
+        "text-compression": {
+          "display_name": "Компресия на текста"
+        },
+        "valentine": {
+          "display_name": "валентинка"
+        },
+        "web-development": {
+          "display_name": "Уеб Разработка"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "email_address": "El. pašto adresas",
+  "password": "Slaptažodis",
+  "parent": "Vienas iš tėvų",
+  "other": "Kita",
+  "educator": "Pedagogas",
+  "admin": "Administratorius",
+  "female": "Moteris"
+}

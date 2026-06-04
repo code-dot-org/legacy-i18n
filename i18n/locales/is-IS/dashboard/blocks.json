@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "aalab búa til nýja {ANIMATION_NAME} veru á stað {LOCATION}"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "miðlungs",
+        "2.00": "",
+        "3.00": ""
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "miðlungs",
+        "2.00": "",
+        "3.00": ""
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": ""
+  },
+  "Dancelab_alternateMoves": {
+    "text": "{GROUP} skipta hverja {N} takta \nmilli {MOVE1} og {MOVE2}",
+    "options": {
+      "GROUP": {
+        "sprites": "allt",
+        "\"ALIEN\"": "geimverur",
+        "\"BEAR\"": "birnir",
+        "\"CAT\"": "allir kettir",
+        "\"DOG\"": "allir hundar",
+        "\"DUCK\"": "endur",
+        "\"FROG\"": "froskar",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "ananasar",
+        "\"ROBOT\"": "öll vélmenni",
+        "\"SHARK\"": "hákarlar",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningar"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Hlykkja",
+        "MOVES.ClapHigh": "Háklappa",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dobla niður",
+        "MOVES.Drop": "Droppa",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Freska",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjarna",
+        "MOVES.ThisOrThat": "Þetta eða hitt",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ekkert"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Hlykkja",
+        "MOVES.ClapHigh": "Háklappa",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dobla niður",
+        "MOVES.Drop": "Droppa",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Freska",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjarna",
+        "MOVES.ThisOrThat": "Þetta eða hitt",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ekkert"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "eftir {TIMESTAMP} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "takta",
+        "\"seconds\"": "sekúndur"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "takta",
+        "\"seconds\"": "sekúndur"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "breyta {COLOR} {METHOD} um {AMOUNT}",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "litblær",
+        "\"saturation\"": "litamettun",
+        "\"brightness\"": "birtustig"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "{GROUP} gera {MOVE} {DIR} alltaf",
+    "options": {
+      "GROUP": {
+        "sprites": "allt",
+        "\"ALIEN\"": "geimverur",
+        "\"BEAR\"": "birnir",
+        "\"CAT\"": "allir kettir",
+        "\"DOG\"": "allir hundar",
+        "\"DUCK\"": "endur",
+        "\"FROG\"": "froskar",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "ananasar",
+        "\"ROBOT\"": "öll vélmenni",
+        "\"SHARK\"": "hákarlar",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningar"
+      },
+      "MOVE": {
+        "\"next\"": "(Næsti)",
+        "\"prev\"": "(Fyrri)",
+        "\"rand\"": "(Handahóf)",
+        "MOVES.Roll": "Hlykkja",
+        "MOVES.ClapHigh": "Háklappa",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dobla niður",
+        "MOVES.Drop": "Droppa",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Freska",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjarna",
+        "MOVES.ThisOrThat": "Þetta eða hitt",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ekkert"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "{GROUP} gera {MOVE} {DIR} alltaf",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "allir kettir",
+        "\"SLOTH\"": "letidýr"
+      },
+      "MOVE": {
+        "MOVES.Roll": "Hlykkja",
+        "MOVES.ClapHigh": "Háklappa",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dobla niður",
+        "MOVES.Drop": "Droppa",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Freska",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjarna",
+        "MOVES.ThisOrThat": "Þetta eða hitt",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ekkert",
+        "\"next\"": "(Næsti)",
+        "\"prev\"": "(Fyrri)",
+        "\"rand\"": "(Handahóf)"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "{SPRITE} gerir {MOVE} {DIR} alltaf",
+    "options": {
+      "MOVE": {
+        "\"next\"": "(Næsti)",
+        "\"prev\"": "(Fyrri)",
+        "\"rand\"": "(Handahóf)",
+        "MOVES.Roll": "Hlykkja",
+        "MOVES.ClapHigh": "Háklappa",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dobla niður",
+        "MOVES.Drop": "Droppa",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Freska",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjarna",
+        "MOVES.ThisOrThat": "Þetta eða hitt",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ekkert"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "breyta {SPRITE} {PROPERTY} um {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"width\"": "breidd",
+        "\"height\"": "hæð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "lárétt staða",
+        "\"y\"": "lóðrétt staða"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "breyta {GROUP} {PROPERTY} um {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "allt",
+        "\"ALIEN\"": "geimverur",
+        "\"BEAR\"": "birnir",
+        "\"CAT\"": "allir kettir",
+        "\"DOG\"": "allir hundar",
+        "\"DUCK\"": "endur",
+        "\"FROG\"": "froskar",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "ananasar",
+        "\"ROBOT\"": "öll vélmenni",
+        "\"SHARK\"": "hákarlar",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningar"
+      },
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"width\"": "breidd",
+        "\"height\"": "hæð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "lárétt staða",
+        "\"y\"": "lóðrétt staða"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "{GROUP} gera {MOVE} {DIR} einu sinni",
+    "options": {
+      "GROUP": {
+        "sprites": "allt",
+        "\"ALIEN\"": "geimverur",
+        "\"BEAR\"": "birnir",
+        "\"CAT\"": "allir kettir",
+        "\"DOG\"": "allir hundar",
+        "\"DUCK\"": "endur",
+        "\"FROG\"": "froskar",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "ananasar",
+        "\"ROBOT\"": "öll vélmenni",
+        "\"SHARK\"": "hákarlar",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningar"
+      },
+      "MOVE": {
+        "\"rand\"": "(Handahóf)",
+        "MOVES.XBend": "Beygja",
+        "MOVES.Roll": "Hlykkja",
+        "MOVES.XClapSide": "Klappa",
+        "MOVES.ClapHigh": "Háklappa",
+        "MOVES.Dab": "Dabba",
+        "MOVES.XFever": "Diskó",
+        "MOVES.DoubleJam": "Dobla niður",
+        "MOVES.Drop": "Droppa",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Freska",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.XHeadHips": "Höfuð + Mjaðmir",
+        "MOVES.XHop": "Hoppa",
+        "MOVES.XHighKick": "Sparka",
+        "MOVES.XKnee": "Hné",
+        "MOVES.XKneel": "Krjúpa",
+        "MOVES.XOle": "Ólei",
+        "MOVES.XArmsSide": "Seilast",
+        "MOVES.XSlide": "Renna",
+        "MOVES.Kick": "Stjarna",
+        "MOVES.XArmsUp": "Teygja",
+        "MOVES.ThisOrThat": "Þetta eða hitt",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ekkert"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "{SPRITE} gerir {MOVE} {DIR} einu sinni",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "(Handahóf)",
+        "MOVES.XBend": "Beygja",
+        "MOVES.Roll": "Hlykkja",
+        "MOVES.XClapSide": "Klappa",
+        "MOVES.ClapHigh": "Háklappa",
+        "MOVES.Dab": "Dabba",
+        "MOVES.XFever": "Diskó",
+        "MOVES.DoubleJam": "Dobla niður",
+        "MOVES.Drop": "Droppa",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Freska",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.XHeadHips": "Höfuð + Mjaðmir",
+        "MOVES.XHop": "Hoppa",
+        "MOVES.XHighKick": "Sparka",
+        "MOVES.XKnee": "Hné",
+        "MOVES.XKneel": "Krjúpa",
+        "MOVES.XOle": "Ólei",
+        "MOVES.XArmsSide": "Seilast",
+        "MOVES.XSlide": "Renna",
+        "MOVES.Kick": "Stjarna",
+        "MOVES.XArmsUp": "Teygja",
+        "MOVES.ThisOrThat": "Þetta eða hitt",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ekkert"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "á {N} {UNIT} fresti ",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "takta",
+        "\"seconds\"": "sekúndur"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "sækja {RANGE}",
+    "options": {
+      "RANGE": {
+        "\"low\"": "bassahljóð",
+        "\"mid\"": "miðhljóð",
+        "\"high\"": "háhljóð"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "tími nú í {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "takta",
+        "\"seconds\"": "sekúndur"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "ef {SPRITE} gerir {DANCE}\n{DO1} {DO2}",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "Háklappa",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dobla niður",
+        "MOVES.Drop": "Droppa",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Freska",
+        "MOVES.Roll": "Hlykkja",
+        "MOVES.Kick": "Stjarna",
+        "MOVES.ThisOrThat": "Þetta eða hitt",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ekkert"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "{SPRITE} hoppa til {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "efst",
+        "{x: 200, y: 300}": "neðst",
+        "{x: 100, y: 200}": "vinstri",
+        "{x: 300, y: 200}": "hægri",
+        "{x: 200, y: 200}": "í miðju",
+        "{x: 100, y: 100}": "efst til vinstri",
+        "{x: 300, y: 100}": "efst til hægri",
+        "{x: 100, y: 300}": "neðst til vinstri",
+        "{x: 300, y: 300}": "neðst til hægri",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "eitthvað"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "hoppa {GROUP} til {LOCATION}",
+    "options": {
+      "GROUP": {
+        "sprites": "allt",
+        "\"ALIEN\"": "geimverur",
+        "\"BEAR\"": "birnir",
+        "\"CAT\"": "allir kettir",
+        "\"DOG\"": "allir hundar",
+        "\"DUCK\"": "endur",
+        "\"FROG\"": "froskar",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "ananasar",
+        "\"ROBOT\"": "öll vélmenni",
+        "\"SHARK\"": "hákarlar",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningar"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "efst",
+        "{x: 200, y: 300}": "neðst",
+        "{x: 100, y: 200}": "vinstri",
+        "{x: 300, y: 200}": "hægri",
+        "{x: 200, y: 200}": "í miðju",
+        "{x: 100, y: 100}": "efst til vinstri",
+        "{x: 300, y: 100}": "efst til hægri",
+        "{x: 100, y: 300}": "neðst til vinstri",
+        "{x: 300, y: 300}": "neðst til hægri",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "eitthvað"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "stilla {GROUP} upp sem {FORMAT}",
+    "options": {
+      "GROUP": {
+        "sprites": "allt",
+        "\"ALIEN\"": "geimverur",
+        "\"BEAR\"": "birnir",
+        "\"CAT\"": "allir kettir",
+        "\"DOG\"": "allir hundar",
+        "\"DUCK\"": "endur",
+        "\"FROG\"": "froskar",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "ananasar",
+        "\"ROBOT\"": "öll vélmenni",
+        "\"SHARK\"": "hákarlar",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningar"
+      },
+      "FORMAT": {
+        "\"border\"": "rammi",
+        "\"inner\"": "ferningur",
+        "\"diamond\"": "demant",
+        "\"circle\"": "hringur",
+        "\"grid\"": "fylking",
+        "\"top\"": "efri röð",
+        "\"row\"": "bekkur",
+        "\"bottom\"": "neðri röð",
+        "\"left\"": "vinstri röð",
+        "\"column\"": "í röð upp",
+        "\"right\"": "hægri röð",
+        "\"x\"": "þvers-og-kruss",
+        "\"plus\"": "plús",
+        "\"spiral\"": "spírall",
+        "\"infinity\"": "",
+        "\"random\"": "eitthvað"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "búa til {COSTUME} á stað {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "geimvera",
+        "\"BEAR\"": "Björn",
+        "\"CAT\"": "köttur",
+        "\"DOG\"": "hundur",
+        "\"DUCK\"": "önd",
+        "\"FROG\"": "Froskur",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "vélmenni",
+        "\"SHARK\"": "Hákarl",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningur"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "efst",
+        "{x: 200, y: 300}": "neðst",
+        "{x: 100, y: 200}": "vinstri",
+        "{x: 300, y: 200}": "hægri",
+        "{x: 200, y: 200}": "í miðju",
+        "{x: 100, y: 100}": "efst til vinstri",
+        "{x: 300, y: 100}": "efst til hægri",
+        "{x: 100, y: 300}": "neðst til vinstri",
+        "{x: 300, y: 300}": "neðst til hægri",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "eitthvað"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "búa til {COSTUME}\nmeð nafn {NAME} á stað {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "geimvera",
+        "\"BEAR\"": "Björn",
+        "\"CAT\"": "köttur",
+        "\"DOG\"": "hundur",
+        "\"DUCK\"": "önd",
+        "\"FROG\"": "Froskur",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "vélmenni",
+        "\"SHARK\"": "Hákarl",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningur"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "efst",
+        "{x: 200, y: 300}": "neðst",
+        "{x: 100, y: 200}": "vinstri",
+        "{x: 300, y: 200}": "hægri",
+        "{x: 200, y: 200}": "í miðju",
+        "{x: 100, y: 100}": "efst til vinstri",
+        "{x: 300, y: 100}": "efst til hægri",
+        "{x: 100, y: 300}": "neðst til vinstri",
+        "{x: 300, y: 300}": "neðst til hægri",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "eitthvað"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "búa til {N} {COSTUME}\ní uppstillingu {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "geimverur",
+        "\"BEAR\"": "birnir",
+        "\"CAT\"": "allir kettir",
+        "\"DOG\"": "allir hundar",
+        "\"DUCK\"": "endur",
+        "\"FROG\"": "froskar",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "ananasar",
+        "\"ROBOT\"": "öll vélmenni",
+        "\"SHARK\"": "hákarlar",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningar"
+      },
+      "LAYOUT": {
+        "\"border\"": "rammi",
+        "\"inner\"": "ferningur",
+        "\"diamond\"": "demant",
+        "\"circle\"": "hringur",
+        "\"grid\"": "fylking",
+        "\"top\"": "efri röð",
+        "\"row\"": "bekkur",
+        "\"bottom\"": "neðri röð",
+        "\"left\"": "vinstri röð",
+        "\"column\"": "í röð upp",
+        "\"right\"": "hægri röð",
+        "\"x\"": "þvers-og-kruss",
+        "\"plus\"": "plús",
+        "\"spiral\"": "spírall",
+        "\"infinity\"": "",
+        "\"random\"": "eitthvað"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": "blanda litum {COLOR1} og {COLOR2}"
+  },
+  "Dancelab_randomColor": {
+    "text": "einhver litur"
+  },
+  "Dancelab_setBackground": {
+    "text": "stilla bakgrunnslitinn {COLOR}"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "stilla bakgrunnshrifin {EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ekkert",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "(Handahóf)",
+        "\"circles\"": "Hringir",
+        "\"color_cycle\"": "Litir",
+        "\"diamonds\"": "Demantar",
+        "\"disco_ball\"": "Diskókúla",
+        "\"fireworks\"": "Flugeldar",
+        "\"swirl\"": "Dáleiðsla",
+        "\"kaleidoscope\"": "Breytilegt mynstur",
+        "\"lasers\"": "Laser dansgólf",
+        "\"splatter\"": "Málningarslettur",
+        "\"rainbow\"": "Regnbogi",
+        "\"snowflakes\"": "Snjór",
+        "\"text\"": "Nöfn laga",
+        "\"galaxy\"": "Geimur",
+        "\"sparkles\"": "Glitrandi",
+        "\"spiral\"": "Spírall",
+        "\"disco\"": "Reitir",
+        "\"stars\"": "Stjörnur"
+      },
+      "PALETTE": {
+        "\"rave\"": "Svarthvítt",
+        "\"cool\"": "Svalt",
+        "\"electronic\"": "Rafmagnað",
+        "\"iceCream\"": "Rjómaís",
+        "\"default\"": "Ljós",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Hitabelti",
+        "\"vintage\"": "Klassískt",
+        "\"warm\"": "Hlýlegt"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "stilla bakgrunn {PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ekkert",
+        "\"rand\"": "(Handahóf)",
+        "\"circles\"": "Hringir",
+        "\"quads\"": "Horn",
+        "\"color_cycle\"": "Litir",
+        "\"diamonds\"": "Demantar",
+        "\"disco_ball\"": "Diskókúla",
+        "\"fireworks\"": "Flugeldar",
+        "\"flowers\"": "Blóm",
+        "\"growing_stars\"": "Vaxandi stjörnur",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Dáleiðsla",
+        "\"kaleidoscope\"": "Breytilegt mynstur",
+        "\"lasers\"": "Laser dansgólf",
+        "\"splatter\"": "Málningarslettur",
+        "\"rainbow\"": "Regnbogi",
+        "\"ripples_random\"": "Handahófsgárur",
+        "\"ripples\"": "Gárur",
+        "\"snowflakes\"": "Snjór",
+        "\"text\"": "Nöfn laga",
+        "\"squiggles\"": "Hrafnaspark",
+        "\"galaxy\"": "Geimur",
+        "\"sparkles\"": "Glitrandi",
+        "\"spiral\"": "Spírall",
+        "\"disco\"": "Reitir",
+        "\"stars\"": "Stjörnur",
+        "\"music_wave\"": "Bylgjur"
+      },
+      "PALETTE": {
+        "\"rave\"": "Svarthvítt",
+        "\"cool\"": "Svalt",
+        "\"electronic\"": "Rafmagnað",
+        "\"iceCream\"": "Rjómaís",
+        "\"default\"": "Ljós",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Hitabelti",
+        "\"vintage\"": "Klassískt",
+        "\"warm\"": "Hlýlegt"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "stilla bakgrunn {PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ekkert",
+        "\"rand\"": "(Handahóf)",
+        "\"quads\"": "Horn",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "Hringir",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "Litir",
+        "\"diamonds\"": "Demantar",
+        "\"disco_ball\"": "Diskókúla",
+        "\"fireworks\"": "Flugeldar",
+        "\"flowers\"": "Blóm",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "Vaxandi stjörnur",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Dáleiðsla",
+        "\"kaleidoscope\"": "Breytilegt mynstur",
+        "\"lasers\"": "Laser dansgólf",
+        "\"splatter\"": "Málningarslettur",
+        "\"rainbow\"": "Regnbogi",
+        "\"ripples_random\"": "Handahófsgárur",
+        "\"ripples\"": "Gárur",
+        "\"snowflakes\"": "Snjór",
+        "\"text\"": "Nöfn laga",
+        "\"galaxy\"": "Geimur",
+        "\"sparkles\"": "Glitrandi",
+        "\"spiral\"": "Spírall",
+        "\"disco\"": "Reitir",
+        "\"squiggles\"": "Hrafnaspark",
+        "\"starburst\"": "Stjörnublossi",
+        "\"stars\"": "Stjörnur",
+        "\"music_wave\"": "Bylgjur"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "Svarthvítt",
+        "\"cool\"": "Svalt",
+        "\"electronic\"": "Rafmagnað",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "Rjómaís",
+        "\"default\"": "Ljós",
+        "\"neon\"": "Neon",
+        "\"ocean\"": "",
+        "\"rainbow\"": "Regnbogi",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "Hitabelti",
+        "\"twinkling\"": "",
+        "\"vintage\"": "Klassískt",
+        "\"warm\"": "Hlýlegt",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "stilla danshraða {SPRITE} á {SPEED}",
+    "options": {
+      "SPEED": {
+        "4": "mjög hratt",
+        "2": "hratt",
+        "1": "venjulegt",
+        "0.5": "hægt",
+        "0.25": "mjög hægt"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "stilla danshraða {GROUP} á {SPEED}",
+    "options": {
+      "GROUP": {
+        "sprites": "allt",
+        "\"ALIEN\"": "geimverur",
+        "\"BEAR\"": "birnir",
+        "\"CAT\"": "allir kettir",
+        "\"DOG\"": "allir hundar",
+        "\"DUCK\"": "endur",
+        "\"FROG\"": "froskar",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "ananasar",
+        "\"ROBOT\"": "öll vélmenni",
+        "\"SHARK\"": "hákarlar",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningar"
+      },
+      "SPEED": {
+        "4": "mjög hratt",
+        "2": "hratt",
+        "1": "venjulegt",
+        "0.5": "hægt",
+        "0.25": "mjög hægt"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "stilla á forgrunnshrifin {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ekkert",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "(Handahóf)",
+        "\"bubbles\"": "Sápukúlur",
+        "\"confetti\"": "Skraut",
+        "\"hearts_red\"": "Hjörtu",
+        "\"music_notes\"": "Tónlistarnótur",
+        "\"pineapples\"": "Ananasar",
+        "\"pizzas\"": "Pítsur",
+        "\"smiling_poop\"": "Kúkur",
+        "\"rain\"": "Rigning",
+        "\"floating_rainbows\"": "Regnbogar",
+        "\"smile_face\"": "Bros",
+        "\"spotlight\"": "Kastljós",
+        "\"color_lights\"": "Sviðsljós",
+        "\"raining_tacos\"": "Takós"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "stilla á forgrunnshrifin {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ekkert",
+        "\"rand\"": "(Handahóf)",
+        "\"bubbles\"": "Sápukúlur",
+        "\"hearts_colorful\"": "Litrík hjörtu",
+        "\"confetti\"": "Skraut",
+        "\"emojis\"": "Tjákn",
+        "\"hearts_red\"": "Hjörtu",
+        "\"music_notes\"": "Tónlistarnótur",
+        "\"paint_drip\"": "Málningardropar",
+        "\"pineapples\"": "Ananasar",
+        "\"pizzas\"": "Pítsur",
+        "\"smiling_poop\"": "Kúkur",
+        "\"rain\"": "Rigning",
+        "\"floating_rainbows\"": "Regnbogar",
+        "\"smile_face\"": "Bros",
+        "\"spotlight\"": "Kastljós",
+        "\"color_lights\"": "Sviðsljós",
+        "\"exploding_stars\"": "Stjörnublossi",
+        "\"raining_tacos\"": "Takós"
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "Hlykkja",
+        "\"clap_high\"": "Háklappa",
+        "\"dab\"": "Dabba",
+        "\"double_jam\"": "Dobla niður",
+        "\"drop\"": "Droppa",
+        "\"floss\"": "Flossa",
+        "\"fresh\"": "Freska",
+        "\"clown\"": "Gangnam",
+        "\"kick\"": "Stjarna",
+        "\"this_or_that\"": "Þetta eða hitt",
+        "\"thriller\"": "",
+        "\"rest\"": "Ekkert"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "stilla {SPRITE} {PROPERTY} á {VAL} ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"width\"": "breidd",
+        "\"height\"": "hæð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "lárétt staða",
+        "\"y\"": "lóðrétt staða"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "stilla {GROUP} {PROPERTY} á {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "allt",
+        "\"ALIEN\"": "geimverur",
+        "\"BEAR\"": "birnir",
+        "\"CAT\"": "allir kettir",
+        "\"DOG\"": "allir hundar",
+        "\"DUCK\"": "endur",
+        "\"FROG\"": "froskar",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "ananasar",
+        "\"ROBOT\"": "öll vélmenni",
+        "\"SHARK\"": "hákarlar",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningar"
+      },
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"width\"": "breidd",
+        "\"height\"": "hæð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "lárétt staða",
+        "\"y\"": "lóðrétt staða",
+        "\"tint\"": "litur"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "handahófsstilla {SPRITE} {PROPERTY}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"width\"": "breidd",
+        "\"height\"": "hæð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "lárétt staða",
+        "\"y\"": "lóðrétt staða",
+        "\"tint\"": "litur"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "handahófsstilla {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "sprites": "allt",
+        "\"ALIEN\"": "geimverur",
+        "\"BEAR\"": "birnir",
+        "\"CAT\"": "allir kettir",
+        "\"DOG\"": "allir hundar",
+        "\"DUCK\"": "endur",
+        "\"FROG\"": "froskar",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "ananasar",
+        "\"ROBOT\"": "öll vélmenni",
+        "\"SHARK\"": "hákarlar",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningar"
+      },
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"width\"": "breidd",
+        "\"height\"": "hæð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "lárétt staða",
+        "\"y\"": "lóðrétt staða",
+        "\"tint\"": "litur"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "stilla lit {SPRITE} á {VAL}"
+  },
+  "Dancelab_setTintEach": {
+    "text": "stilla lit {THIS} á {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "allt",
+        "\"ALIEN\"": "geimverur",
+        "\"BEAR\"": "birnir",
+        "\"CAT\"": "allir kettir",
+        "\"DOG\"": "allir hundar",
+        "\"DUCK\"": "endur",
+        "\"FROG\"": "froskar",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "ananasar",
+        "\"ROBOT\"": "öll vélmenni",
+        "\"SHARK\"": "hákarlar",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningar"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "stilla lit {THIS} á {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "allt",
+        "\"ALIEN\"": "geimverur",
+        "\"BEAR\"": "birnir",
+        "\"CAT\"": "allir kettir",
+        "\"DOG\"": "allir hundar",
+        "\"DUCK\"": "endur",
+        "\"FROG\"": "froskar",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "ananasar",
+        "\"ROBOT\"": "öll vélmenni",
+        "\"SHARK\"": "hákarlar",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningar"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "stilla lit {SPRITE} á {VAL}"
+  },
+  "Dancelab_setVisible": {
+    "text": "stilla sýnileika {SPRITE} á {VISIBILITY}",
+    "options": {
+      "VISIBILITY": {
+        "true": "sýnilegt",
+        "false": "ósýnilegt"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "stilla sýnileika {THIS} á {VISIBILITY}",
+    "options": {
+      "THIS": {
+        "sprites": "allt",
+        "\"ALIEN\"": "geimverur",
+        "\"BEAR\"": "birnir",
+        "\"CAT\"": "allir kettir",
+        "\"DOG\"": "allir hundar",
+        "\"DUCK\"": "endur",
+        "\"FROG\"": "froskar",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "ananasar",
+        "\"ROBOT\"": "öll vélmenni",
+        "\"SHARK\"": "hákarlar",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningar"
+      },
+      "VISIBILITY": {
+        "true": "sýnilegt",
+        "false": "ósýnilegt"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "{SPRITE} fær eiginleika {PROPERTY} eftir {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"width\"": "breidd",
+        "\"height\"": "hæð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "lárétt staða",
+        "\"y\"": "lóðrétt staða",
+        "\"tint\"": "litur"
+      },
+      "RANGE": {
+        "\"bass\"": "bassahljóð",
+        "\"mid\"": "miðhljóð",
+        "\"treble\"": "háhljóð"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "{GROUP} færa eiginleika {PROPERTY} eftir {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "allt",
+        "\"ALIEN\"": "geimverur",
+        "\"BEAR\"": "birnir",
+        "\"CAT\"": "allir kettir",
+        "\"DOG\"": "allir hundar",
+        "\"DUCK\"": "endur",
+        "\"FROG\"": "froskar",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "ananasar",
+        "\"ROBOT\"": "öll vélmenni",
+        "\"SHARK\"": "hákarlar",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningar"
+      },
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"width\"": "breidd",
+        "\"height\"": "hæð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "lárétt staða",
+        "\"y\"": "lóðrétt staða",
+        "\"tint\"": "litur"
+      },
+      "RANGE": {
+        "\"bass\"": "bassahljóð",
+        "\"mid\"": "miðhljóð",
+        "\"treble\"": "háhljóð"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "{SPRITE} missir eiginleika {PROPERTY} eftir {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"width\"": "breidd",
+        "\"height\"": "hæð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "lárétt staða",
+        "\"y\"": "lóðrétt staða",
+        "\"direction\"": "stefna hreyfingar",
+        "\"tint\"": "litur"
+      },
+      "RANGE": {
+        "\"bass\"": "bassahljóð",
+        "\"mid\"": "miðhljóð",
+        "\"treble\"": "háhljóð"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "{GROUP} missir eiginleika {PROPERTY} eftir {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "allt",
+        "\"ALIEN\"": "geimverur",
+        "\"BEAR\"": "birnir",
+        "\"CAT\"": "allir kettir",
+        "\"DOG\"": "allir hundar",
+        "\"DUCK\"": "endur",
+        "\"FROG\"": "froskar",
+        "\"MOOSE\"": "allir elgir",
+        "\"PINEAPPLE\"": "ananasar",
+        "\"ROBOT\"": "öll vélmenni",
+        "\"SHARK\"": "hákarlar",
+        "\"SLOTH\"": "letidýr",
+        "\"UNICORN\"": "einhyrningar"
+      },
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"width\"": "breidd",
+        "\"height\"": "hæð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "lárétt staða",
+        "\"y\"": "lóðrétt staða",
+        "\"direction\"": "stefna hreyfingar",
+        "\"tint\"": "litur"
+      },
+      "RANGE": {
+        "\"bass\"": "bassahljóð",
+        "\"mid\"": "miðhljóð",
+        "\"treble\"": "háhljóð"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "þýða {STRING}",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "Bylgjur",
+        "\"ripples\"": "Gárur",
+        "\"ripples_random\"": "Handahófsgárur",
+        "\"quads\"": "Horn",
+        "\"flowers\"": "Blóm",
+        "\"popsicles\"": "Íspinnar",
+        "\"squiggles\"": "Hrafnaspark",
+        "\"growing_stars\"": "Vaxandi stjörnur",
+        "\"emojis\"": "Tjákn",
+        "\"hearts_colorful\"": "Hjörtu",
+        "\"paint_drio\"": "Málningardropar",
+        "\"exploding_stars\"": "Stjörnublossi",
+        "\"row_top\"": "efri röð",
+        "\"row_bottom\"": "neðri röð",
+        "\"column_left\"": "vinstri röð",
+        "\"column_right\"": "hægri röð",
+        "\"diamond\"": "demant",
+        "\"mural\"": "Veggmynd",
+        "\"safari\"": "Leiðangur",
+        "\"network\"": "Netkerfi",
+        "\"highway\"": "Hraðbraut",
+        "\"stream\"": "Straumur",
+        "\"tile\"": "Flís",
+        "\"shadow\"": "Skuggi",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "þegar ýtt er á {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "upp",
+        "\"left\"": "vinstri",
+        "\"down\"": "niður",
+        "\"right\"": "hægri",
+        "\"space\"": "geimur",
+        "\"enter\"": "Enter",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "þegar {RANGE} hæst",
+    "options": {
+      "RANGE": {
+        "0": "bassahljóð",
+        "1": "miðhljóð",
+        "2": "háhljóð"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "uppstilling"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "uppstilling"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "",
+        "\"hammer\"": "",
+        "\"peas\"": ""
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Sápukúlur",
+        "\"confetti\"": "Skraut",
+        "\"hearts\"": "hjörtu",
+        "\"emojis\"": "",
+        "\"rain\"": "regn",
+        "\"starburst\"": "Stjörnublossi",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "",
+        "\"small\"": ""
+      },
+      "COLOR": {
+        "\"blue\"": "blár",
+        "\"red\"": "rauður"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": ""
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": ""
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": ""
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": ""
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "",
+        "-0.5": "miðlungs",
+        "-1": ""
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "spilaHljóð {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "sápukúlur",
+        "'sound://category_collect/clicky_crunch.mp3'": "kremja",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "harpa",
+        "'sound://category_digital/jump_7.mp3'": "hoppa",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": ""
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "",
+        "13": "miðlungs",
+        "17": "stór"
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "leikmaður",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "leikmaður",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "leikmaður",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "vera {SPRITE} byrjar {BEHAVIOR}"
+  },
+  "gamelab_addTarget": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"follow\"": "",
+        "\"avoid\"": "forðast"
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "á tíma {N} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "sekúndur",
+        "\"frames\"": "rammar"
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": ""
+  },
+  "gamelab_beginCollectingData": {
+    "text": ""
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": "{SPRITE} endurkastast af {TARGET}"
+  },
+  "gamelab_changePropBy": {
+    "text": "breyta {SPRITE} {PROPERTY} um {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "x staða",
+        "\"y\"": "y staða",
+        "\"direction\"": "stefna hreyfingar",
+        "\"speed\"": "hraða"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION} {SPRITE1} snertir {SPRITE2}",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "þegar",
+        "\"while\"": "meðan"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "þegar smellt á {SPRITE}"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "",
+        "new Behavior(spinning_left, [])": "",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "",
+        "new Behavior(patrolling, [])": "",
+        "new Behavior(moving_west_and_looping, [])": "",
+        "new Behavior(moving_east_and_looping, [])": "",
+        "new Behavior(moving_north_and_looping, [])": "",
+        "new Behavior(moving_south_and_looping, [])": ""
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "athugasemd: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": "fjöldi {SPRITE}"
+  },
+  "gamelab_createNewSprite": {
+    "text": "búa til nýja veru \n nafn {NAME} \n búningur {COSTUME} \n staður {LOCATION}"
+  },
+  "gamelab_destroy": {
+    "text": "fjarlægja {THIS}"
+  },
+  "gamelab_draggable": {
+    "text": "er hægt að draga"
+  },
+  "gamelab_drawLine": {
+    "text": ""
+  },
+  "gamelab_edgesDisplace": {
+    "text": "brúnir hindra {SPRITE} að hreyfast"
+  },
+  "gamelab_everyInterval": {
+    "text": "á {N} {UNIT} fresti ",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "sekúndur",
+        "\"frames\"": "rammar"
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": ""
+  },
+  "gamelab_getAllSprites": {
+    "text": "allir kvikar"
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "x staða",
+        "\"y\"": "y staða",
+        "\"direction\"": "stefna hreyfingar",
+        "\"tint\"": "litur",
+        "\"speed\"": "hraða"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "{CHOICE} vera",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "þetta",
+        "\"other\"": "annað"
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "tíminn í {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "sekúndur",
+        "\"frames\"": "rammar"
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": ""
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "fela titilinn"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": "ef {NUM} ={VAL}\n{STATEMENT}"
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": "búningur {SPRITE} er {COSTUME}"
+  },
+  "gamelab_isKeyPressed": {
+    "text": "ýtt er á {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "upp",
+        "\"down\"": "niður",
+        "\"left\"": "vinstri",
+        "\"right\"": "hægri",
+        "\"space\"": "geimur",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} snertir brúnir"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": "{SPRITE} snertir {TARGET}"
+  },
+  "gamelab_jumpTo": {
+    "text": "{SPRITE} hoppa til {LOCATION}"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} {KEY} niðri",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "þegar",
+        "\"while\"": "meðan"
+      },
+      "KEY": {
+        "\"up\"": "upp",
+        "\"down\"": "niður",
+        "\"left\"": "vinstri",
+        "\"right\"": "hægri",
+        "\"space\"": "geimur",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "stilla {GROUP} upp sem {FORMAT}",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "rammi",
+        "\"circle\"": "hringur",
+        "\"grid\"": "fylking",
+        "\"top\"": "efri röð",
+        "\"row\"": "bekkur",
+        "\"bottom\"": "neðri röð",
+        "\"left\"": "vinstri röð",
+        "\"column\"": "í röð upp",
+        "\"right\"": "hægri röð"
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": "staður x: {X} y: {Y}"
+  },
+  "gamelab_locationModifier": {
+    "text": "{DISTANCE} dílar {DIRECTION} af {LOCATION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "norður",
+        "\"East\"": "austur",
+        "\"South\"": "suður",
+        "\"West\"": "vestur"
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "staður músar"
+  },
+  "gamelab_locationOf": {
+    "text": "staður {SPRITE}"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "springa",
+        "\"pop\"": "",
+        "\"rain\"": "regn",
+        "\"spiral\"": "spírall"
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "aalab búa til nýja {ANIMATION_NAME} veru á stað {LOCATION}"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "rammi",
+        "\"circle\"": "hringur",
+        "\"grid\"": "fylking",
+        "\"top\"": "efri röð",
+        "\"row\"": "bekkur",
+        "\"bottom\"": "neðri röð",
+        "\"left\"": "vinstri röð",
+        "\"column\"": "í röð upp",
+        "\"right\"": "hægri röð"
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": "búa til {NUM} nýja {ANIMATION_NAME} kvika"
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "270": "upp",
+        "90": "niður",
+        "180": "vinstri",
+        "0": "hægri"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "",
+        "50": "miðlungs",
+        "30": ""
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "{SPRITE} snýr {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "hægri",
+        "\"left\"": "vinstri"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "staður músar"
+  },
+  "gamelab_moveBackward": {
+    "text": "færa {SPRITE} {DISTANCE} díla aftur á bak"
+  },
+  "gamelab_moveForward": {
+    "text": "færa {SPRITE} {DISTANCE} díla áfram"
+  },
+  "gamelab_moveInDirection": {
+    "text": "færa {SPRITE} {DISTANCE} díla í {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "norður",
+        "\"East\"": "austur",
+        "\"South\"": "suður",
+        "\"West\"": "vestur"
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": "færa {SPRITE} vegalengd {DISTANCE} til {TARGET}"
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": "rásar upp og niður"
+  },
+  "gamelab_playSound": {
+    "text": "spilaHljóð {SOUND}"
+  },
+  "gamelab_playSoundOptions": {
+    "text": "spilaHljóð {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "",
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "",
+        "'sound://category_app/app_button_1.mp3'": "hnappur",
+        "'sound://category_collect/clicky_crunch.mp3'": "kremja",
+        "'sound://category_swish/quick_swing.mp3'": "",
+        "'sound://category_nature/summer_night_loop.mp3'": "",
+        "'sound://category_background/ocean_waves.mp3'": "",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "sápukúlur",
+        "'sound://category_animals/bear.mp3'": "Björn",
+        "'sound://category_animals/cat.mp3'": "köttur",
+        "'sound://category_animals/cow.mp3'": "kýr",
+        "'sound://category_animals/pig.mp3'": "svín",
+        "'sound://category_animals/sheep.mp3'": "kind",
+        "'sound://category_animals/goat.mp3'": "geit",
+        "'sound://category_animals/chicken.mp3'": "hænsn",
+        "'sound://category_animals/rooster.mp3'": "hani",
+        "'sound://category_animals/elephant.mp3'": "fíll",
+        "'sound://category_animals/dolphin.mp3'": "höfrungur",
+        "'sound://category_nature/thunderstorm_1.mp3'": "",
+        "'sound://category_animals/chick.mp3'": "ungi",
+        "'sound://category_animals/dog.mp3'": "hundur",
+        "'sound://category_animals/tiger.mp3'": "tígur",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "harpa",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "velja",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "",
+        "'sound://category_digital/jump_7.mp3'": "hoppa"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "spilaHljóð {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "loftlúður",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": "flauta"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "spilaHljóð {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "",
+        "'sound://category_space/Carina_SFX.mp3'": "",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "",
+        "'sound://category_space/Launch_SFX.mp3'": "",
+        "'sound://category_space/Lift_Off.mp3'": "",
+        "'sound://category_space/Pillars_SFX.mp3'": "",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "",
+        "'sound://category_space/Supernova_SFX.mp3'": "",
+        "'sound://category_space/Tycho_SFX.mp3'": "",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "",
+        "new Behavior(driving_with_arrow_keys, [])": "",
+        "draggable()": "er hægt að draga"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "beina {SPRITE} {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "norður",
+        "\"East\"": "austur",
+        "\"South\"": "suður",
+        "\"West\"": "vestur"
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "prenta {TEXT}"
+  },
+  "gamelab_randColor": {
+    "text": "einhver litur"
+  },
+  "gamelab_randomColor": {
+    "text": "einhver litur"
+  },
+  "gamelab_randomLocation": {
+    "text": "staður af handahófi"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "{SPRITE} hættir öllu"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "vera {SPRITE} hættir {BEHAVIOR}"
+  },
+  "gamelab_removeTint": {
+    "text": "fjarlægja lit af {THIS}"
+  },
+  "gamelab_repeatForever": {
+    "text": "endurtaka endalaust"
+  },
+  "gamelab_resetTimer": {
+    "text": ""
+  },
+  "gamelab_setAnimation": {
+    "text": "breyta búningi {THIS} í {ANIMATION}"
+  },
+  "gamelab_setBackground": {
+    "text": "stilla bakgrunnslitinn {COLOR}"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "stilla bakgrunn á {IMG}",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "hellir",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "borg",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "völlur",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "eyðimörk",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "vetrarbraut",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "fylking",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "hagi",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "regnbogi",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "vísindaskáldskapur",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "stig",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "stjörnur",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "jarðlest",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "neðanjarðar",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "neðansjávar",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "vetur",
+        "undefined": "ekkert"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "stilla bakgrunn á {IMG}"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "",
+        "75": "miðlungs",
+        "50": "",
+        "25": ""
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Sápukúlur",
+        "\"confetti\"": "Skraut",
+        "\"hearts\"": "hjörtu",
+        "\"emojis\"": "",
+        "\"rain\"": "regn",
+        "\"starburst\"": "Stjörnublossi",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": "biðja notanda {QUESTION} um breytu {VAR}"
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": ""
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": "biðja notanda {QUESTION} um breytu {VAR} með valkosti {A}{B}{C}"
+  },
+  "gamelab_setProp": {
+    "text": "stilla {SPRITE} {PROPERTY} á {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "x staða",
+        "\"y\"": "y staða",
+        "\"direction\"": "stefna hreyfingar",
+        "\"speed\"": "hraða"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "stilla {SPRITE} {PROPERTY} á {SIZE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "stærð"
+      },
+      "SIZE": {
+        "100": "",
+        "75": "miðlungs",
+        "50": "",
+        "25": ""
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "stilla {SPRITE} {PROPERTY} á {N}%",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"width\"": "breidd",
+        "\"height\"": "hæð"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "1": "",
+        "3": "hægt",
+        "5": "venjulegt",
+        "7": "hratt",
+        "9": ""
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "breyta lit {THIS} í {COLOR}"
+  },
+  "gamelab_setupScoreboard": {
+    "text": ""
+  },
+  "gamelab_setupSim": {
+    "text": "stilla upp hermi þar sem\n{SPRITE1N}{SPRITE1COSTUME}speed{SPRITE1SPEED}\n{SPRITE2N}{SPRITE2COSTUME}speed{SPRITE2SPEED}\neru að safna\n{SPRITE3N}{SPRITE3COSTUME}"
+  },
+  "gamelab_showTitleScreen": {
+    "text": "sýna titilskjá {BREAK} titill {TITLE} texti {SUBTITLE}"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION} {SPRITE} ef smellt",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "þegar",
+        "\"while\"": "meðan"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": "{SPRITE} segir {SPEECH}"
+  },
+  "gamelab_spriteSayTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink": {
+    "text": ""
+  },
+  "gamelab_spriteThinkTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"Time to make friends with the sheep.\"": "",
+        "\"She'll never recognize me now.\"": "",
+        "\"This costume keeps me warm.\"": "",
+        "\"I am actually a wolf.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm feeling sleepy.\"": "",
+        "\"No one could ever beat me.\"": "",
+        "\"I've done this race before.\"": "",
+        "\"My feet are bigger than Turtle's feet.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm so hungry.\"": "",
+        "\"I'm a visitor in this town.\"": "",
+        "\"If we share, we'll all have something to eat. \"": "",
+        "\"I'll trick everyone into giving me their food.\"": ""
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": ""
+  },
+  "gamelab_startFollowing": {
+    "text": ""
+  },
+  "gamelab_startGliding": {
+    "text": ""
+  },
+  "gamelab_stopAvoiding": {
+    "text": ""
+  },
+  "gamelab_stopCollectingData": {
+    "text": ""
+  },
+  "gamelab_stopFollowing": {
+    "text": ""
+  },
+  "gamelab_stopGliding": {
+    "text": ""
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": "veltist"
+  },
+  "gamelab_turn": {
+    "text": "{SPRITE} snýr {DIRECTION} {N} gráður",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "hægri",
+        "\"left\"": "vinstri"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": "sýna titilskjá {BREAK} titill {TITLE} litur {COLOR}"
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": ""
+  },
+  "gamelab_whenDownArrow": {
+    "text": "þegar ýtt er á ör niður"
+  },
+  "gamelab_whenKey": {
+    "text": "þegar ýtt er á {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "upp",
+        "\"down\"": "niður",
+        "\"left\"": "vinstri",
+        "\"right\"": "hægri",
+        "\"space\"": "geimur",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "þegar ýtt er á vinstri ör"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": "þegar {VAR} er svarað"
+  },
+  "gamelab_whenRightArrow": {
+    "text": "þegar ýtt er á hægri ör"
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": ""
+  },
+  "gamelab_whenTouching": {
+    "text": "þegar {SPRITE1} snertir {SPRITE2}"
+  },
+  "gamelab_whenUpArrow": {
+    "text": "þegar ýtt er á ör upp"
+  },
+  "gamelab_whileDownArrow": {
+    "text": "meðan ýtt er á ör niður"
+  },
+  "gamelab_whileKey": {
+    "text": "meðan ýtt er á {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "upp",
+        "\"down\"": "niður",
+        "\"left\"": "vinstri",
+        "\"right\"": "hægri",
+        "\"space\"": "geimur",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "meðan ýtt er á vinstri ör"
+  },
+  "gamelab_whileRightArrow": {
+    "text": "meðan ýtt er á hægri ör"
+  },
+  "gamelab_whileTouching": {
+    "text": "meðan {SPRITE1} snertir {SPRITE2}"
+  },
+  "gamelab_whileUpArrow": {
+    "text": "meðan ýtt er á ör upp"
+  },
+  "gamelab_withPercentChance": {
+    "text": "ef {NUM}% líkindi\n{STATEMENT}"
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": "",
+    "options": {
+      "NUM": {
+        "90": "",
+        "75": "",
+        "50": "",
+        "25": "",
+        "10": ""
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": "x hnit {SPRITE}"
+  },
+  "gamelab_yLocationOf": {
+    "text": "y hnit {SPRITE}"
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "{GROUP} skipta hverja {N} takta \nmilli {MOVE1} og {MOVE2}",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Hlykkja",
+        "MOVES.ClapHigh": "Háklappa",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dobla niður",
+        "MOVES.Drop": "Droppa",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Freska",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjarna",
+        "MOVES.ThisOrThat": "Þetta eða hitt",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ekkert"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Hlykkja",
+        "MOVES.ClapHigh": "Háklappa",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dobla niður",
+        "MOVES.Drop": "Droppa",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Freska",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjarna",
+        "MOVES.ThisOrThat": "Þetta eða hitt",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ekkert"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "(Næsti)",
+        "\"prev\"": "(Fyrri)",
+        "\"rand\"": "(Handahóf)",
+        "MOVES.Roll": "Hlykkja",
+        "MOVES.ClapHigh": "Háklappa",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dobla niður",
+        "MOVES.Drop": "Droppa",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Freska",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjarna",
+        "MOVES.ThisOrThat": "Þetta eða hitt",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ekkert"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "breyta {GROUP} {PROPERTY} um {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"width\"": "breidd",
+        "\"height\"": "hæð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "lárétt staða",
+        "\"y\"": "lóðrétt staða"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "í miðju",
+        "{x: 200, y: 100}": "efst",
+        "{x: 200, y: 300}": "neðst",
+        "{x: 100, y: 200}": "vinstri",
+        "{x: 300, y: 200}": "hægri",
+        "{x: 100, y: 100}": "efst til vinstri",
+        "{x: 300, y: 100}": "efst til hægri",
+        "{x: 100, y: 300}": "neðst til vinstri",
+        "{x: 300, y: 300}": "neðst til hægri",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "eitthvað"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "búa til {N} {COSTUME}\ní uppstillingu {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "rammi",
+        "\"inner\"": "ferningur",
+        "\"diamond\"": "demant",
+        "\"circle\"": "hringur",
+        "\"grid\"": "fylking",
+        "\"top\"": "efri röð",
+        "\"row\"": "bekkur",
+        "\"bottom\"": "neðri röð",
+        "\"left\"": "vinstri röð",
+        "\"column\"": "í röð upp",
+        "\"right\"": "hægri röð",
+        "\"x\"": "þvers-og-kruss",
+        "\"plus\"": "plús",
+        "\"spiral\"": "spírall",
+        "\"infinity\"": "",
+        "\"random\"": "eitthvað"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "stilla bakgrunn {PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ekkert",
+        "\"rand\"": "(Handahóf)",
+        "\"quads\"": "Horn",
+        "\"disco_ball\"": "Diskókúla",
+        "\"fireworks\"": "Flugeldar",
+        "\"growing_stars\"": "Vaxandi stjörnur",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Dáleiðsla",
+        "\"kaleidoscope\"": "Breytilegt mynstur",
+        "\"lasers\"": "Laser dansgólf",
+        "\"splatter\"": "Málningarslettur",
+        "\"snowflakes\"": "Snjór",
+        "\"squiggles\"": "Hrafnaspark",
+        "\"galaxy\"": "Geimur",
+        "\"sparkles\"": "Glitrandi",
+        "\"spiral\"": "Spírall",
+        "\"stars\"": "Stjörnur"
+      },
+      "PALETTE": {
+        "\"rave\"": "Svarthvítt",
+        "\"cool\"": "Svalt",
+        "\"electronic\"": "Rafmagnað",
+        "\"iceCream\"": "Rjómaís",
+        "\"default\"": "Ljós",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Hitabelti",
+        "\"vintage\"": "Klassískt",
+        "\"warm\"": "Hlýlegt"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "stilla {GROUP} {PROPERTY} á {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"width\"": "breidd",
+        "\"height\"": "hæð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "lárétt staða",
+        "\"y\"": "lóðrétt staða",
+        "\"tint\"": "litur"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "handahófsstilla {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"width\"": "breidd",
+        "\"height\"": "hæð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "lárétt staða",
+        "\"y\"": "lóðrétt staða",
+        "\"tint\"": "litur"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "vera {SPRITE} byrjar {BEHAVIOR}"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "x staða",
+        "\"y\"": "y staða",
+        "\"direction\"": "stefna hreyfingar"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "efst",
+        "{x: 200, y: 300}": "neðst",
+        "{x: 100, y: 200}": "vinstri",
+        "{x: 300, y: 200}": "hægri",
+        "{x: 200, y: 200}": "í miðju",
+        "{x: 100, y: 100}": "efst til vinstri",
+        "{x: 300, y: 100}": "efst til hægri",
+        "{x: 100, y: 300}": "neðst til vinstri",
+        "{x: 300, y: 300}": "neðst til hægri",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "x staða",
+        "\"y\"": "y staða",
+        "\"direction\"": "stefna hreyfingar"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": "hegðun {SPRITE} er nú {BEHAVIOR}"
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "einhver litur"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "vera {SPRITE} hættir {BEHAVIOR}"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "borg",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "hagi",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "stig",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "jarðlest",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "neðanjarðar"
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "stærð",
+        "\"rotation\"": "snúningur",
+        "\"x\"": "x staða",
+        "\"y\"": "y staða",
+        "\"direction\"": "stefna hreyfingar"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "hægri",
+        "\"left\"": "vinstri"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "",
+        "\"below\"": "fyrir neðan"
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "´ný {COSTUME} vera á stað {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "efst",
+        "{x: 200, y: 300}": "neðst",
+        "{x: 100, y: 200}": "vinstri",
+        "{x: 300, y: 200}": "hægri",
+        "{x: 200, y: 200}": "í miðju",
+        "{x: 100, y: 100}": "efst til vinstri",
+        "{x: 300, y: 100}": "efst til hægri",
+        "{x: 100, y: 300}": "neðst til vinstri",
+        "{x: 300, y: 300}": "neðst til hægri",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "þegar smellt á {SPRITE}"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "þegar ýtt er á {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "upp ör",
+        "\"down\"": "niður ör",
+        "\"left\"": "vinstri ör",
+        "\"right\"": "hægri ör",
+        "\"space\"": "bilslá",
+        "\"w\"": "V",
+        "\"a\"": "A",
+        "\"s\"": "S",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "upp ör",
+        "\"down\"": "niður ör",
+        "\"left\"": "vinstri ör",
+        "\"right\"": "hægri ör",
+        "\"space\"": "bilslá",
+        "\"w\"": "V",
+        "\"a\"": "A",
+        "\"s\"": "S",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": "þegar mús er smellt"
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "upp ör",
+        "\"down\"": "niður ör",
+        "\"left\"": "vinstri ör",
+        "\"right\"": "hægri ör",
+        "\"space\"": "bilslá"
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "",
+        "new Behavior(liquid, [])": "",
+        "new Behavior(wandering, [])": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "",
+        "\"liquid\"": "",
+        "\"gas\"": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "",
+        "\"liquid\"": "",
+        "\"gas\"": ""
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "",
+        "\"beaded\"": "",
+        "\"brick\"": "múrsteinn",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "skjóta",
+        "\"flowers\"": "blóm",
+        "\"gilded\"": "",
+        "\"hearts\"": "hjörtu",
+        "\"iceCream\"": "Rjómaís",
+        "\"leaves\"": "laufblöð",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "regnbogi",
+        "\"stars\"": "stjörnur",
+        "\"swirls\"": "",
+        "\"waves\"": "öldur",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": ""
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": ""
+  },
+  "Poetry_destroy": {
+    "text": ""
+  },
+  "Poetry_glideTo": {
+    "text": ""
+  },
+  "Poetry_hideText": {
+    "text": ""
+  },
+  "Poetry_makeBurst": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "springa",
+        "\"pop\"": "",
+        "\"rain\"": "regn",
+        "\"spiral\"": "spírall"
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "aalab búa til nýja {ANIMATION_NAME} veru á stað {LOCATION}"
+  },
+  "Poetry_makeNumSprites": {
+    "text": "búa til {NUM} nýja {ANIMATION_NAME} kvika"
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "varðeldur",
+        "\"sound://category_nature/rain_loop.mp3\"": "",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "skógur",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "",
+        "\"sound://category_background/inside_plane.mp3\"": "",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "nótt",
+        "\"sound://category_background/ocean_waves.mp3\"": "haf",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "regnskógur",
+        "\"sound://category_background/repitition.mp3\"": "",
+        "\"sound://category_background/wavering_wind.mp3\"": "syfjuleg/ur",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "hægt",
+        "\"sound://category_background/waterfall.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "spilaHljóð {SOUND}",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "bjalla",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "sápukúlur",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "hoppa",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "ljós",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "",
+        "\"sound://category_background/typewriter.mp3\"": "",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": ""
+  },
+  "Poetry_setBackground": {
+    "text": "stilla bakgrunnslitinn {COLOR}"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "",
+        "\"bubbles\"": "Sápukúlur",
+        "\"clouds\"": "skýjað",
+        "\"confetti\"": "Skraut",
+        "\"darkCircles\"": "",
+        "\"fadeColors\"": "",
+        "\"hearts\"": "hjörtu",
+        "\"space\"": "Geimur",
+        "\"rain\"": "regn",
+        "\"ripples\"": "Gárur",
+        "\"colors\"": "Litir",
+        "\"stars\"": "Stjörnur",
+        "\"squiggles\"": "Hrafnaspark"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"grayscale\"": "",
+        "\"ocean\"": "haf",
+        "\"rainbow\"": "regnbogi",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "gormur",
+        "\"summer\"": "",
+        "\"winter\"": "vetur"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "stilla bakgrunn á {IMG}"
+  },
+  "Poetry_setFont": {
+    "text": "",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "",
+        "\"Arial Black\"": "",
+        "\"Courier\"": "",
+        "\"Cursive\"": "",
+        "\"Impact\"": "",
+        "\"Georgia\"": "",
+        "\"Times\"": ""
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": ""
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Sápukúlur",
+        "\"confetti\"": "Skraut",
+        "\"hearts\"": "hjörtu",
+        "\"emojis\"": "",
+        "\"rain\"": "regn",
+        "\"starburst\"": "Stjörnublossi",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": ""
+  },
+  "Poetry_setTextEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "",
+        "\"flyLeft\"": "",
+        "\"flyRight\"": "",
+        "\"flyTop\"": "",
+        "\"flyBottom\"": "",
+        "\"typewriter\"": ""
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": ""
+  },
+  "Poetry_startBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "",
+        "\"jittering\"": "",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "",
+        "\"spinning_left\"": "",
+        "\"spinning_right\"": "",
+        "\"swimming_left_and_right\"": "syndandi",
+        "\"wandering\"": "",
+        "\"wobbling\"": ""
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "",
+        "\"jittering\"": "",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "",
+        "\"spinning_left\"": "",
+        "\"spinning_right\"": "",
+        "\"swimming_left_and_right\"": "syndandi",
+        "\"wandering\"": "",
+        "\"wobbling\"": "",
+        "\"all\"": ""
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "",
+    "options": {
+      "N": {
+        "0": "???",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "",
+        "new Behavior(spinning_left, [])": "",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "",
+        "new Behavior(patrolling, [])": ""
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": "teikna tvíund {BIN}"
+  },
+  "binary_drawBinScreen": {
+    "text": "teikna skjá\n{B1}\n{B2}\n{B3}\n{B4}\n{B5}\n{B6}\n{B7}\n{B8}"
+  },
+  "binary_drawDec": {
+    "text": "teikna tugatölu {DEC}"
+  },
+  "binary_drawPixelHere": {
+    "text": "stilla díl {VAL}",
+    "options": {
+      "VAL": {
+        "1": "á",
+        "0": "af",
+        "\"toggle\"": "víxla"
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": "teikna streng {STR}"
+  },
+  "binary_goTo": {
+    "text": "hoppa á {LOC}"
+  },
+  "binary_goToHome": {
+    "text": "hoppa efst vinstri"
+  },
+  "binary_gridSize": {
+    "text": "stilla stærð hnita {SIZE}"
+  },
+  "binary_move": {
+    "text": "færa {DIR}",
+    "options": {
+      "DIR": {
+        "\"up\"": "upp",
+        "\"down\"": "niður",
+        "\"left\"": "vinstri",
+        "\"right\"": "hægri"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "þegar ýtt er á {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "upp",
+        "\"down\"": "niður",
+        "\"left\"": "vinstri",
+        "\"right\"": "hægri",
+        "\"space\"": "geimur",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "ef slóð {DIR}\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "framfyrir",
+        "'right'": "til hægri",
+        "'left'": "til vinstri"
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "ef stendur á {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "blár kórall",
+        "'redCoralBlock'": "rauður kórall",
+        "'sand'": "sand",
+        "'wool_blue'": "djúpsjár",
+        "'planksOak'": "eikarplanka",
+        "'seaLantern'": "sælukt"
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "ef stendur á {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'sand'": "sand",
+        "'darkPrismarine'": "dökkt prismarín",
+        "'seaLantern'": "sælukt"
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "færa áfram"
+  },
+  "craft_placeBlock": {
+    "text": "setja {blockType}",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "afrifin eik",
+        "\"strippedDarkOak\"": "afrifin dökk eik",
+        "\"stoneBricks\"": "steinn",
+        "\"mossyStoneBricks\"": "mosavaxinn steinn",
+        "\"crackedStoneBricks\"": "sprunginn steinn",
+        "\"chiseledStoneBricks\"": "skrautskornir steinar",
+        "\"blueCoralBlock\"": "blár kórall",
+        "\"pinkCoralBlock\"": "bleikur kórall",
+        "\"magentaCoralBlock\"": "blárauður kórall",
+        "\"redCoralBlock\"": "rauður kórall",
+        "\"yellowCoralBlock\"": "gulur kórall",
+        "\"blueDeadCoralBlock\"": "dauður blár kórall",
+        "\"pinkDeadCoralBlock\"": "dauður bleikur kórall",
+        "\"magentaDeadCoralBlock\"": "dauður blárauður kórall",
+        "\"readDeadCoralBlock\"": "dauður rauður kórall",
+        "\"yellowDeadCoralBlock\"": "dauður gulur kórall",
+        "\"prismarine\"": "prismarín",
+        "\"darkPrismarine\"": "dökkt prismarín",
+        "\"seaLantern\"": "sælukt",
+        "\"packedIce\"": "ísklumpur",
+        "\"blueIce\"": "blár ís",
+        "\"blackConcrete\"": "svört steinsteypa",
+        "\"seaGrass\"": "sægras",
+        "\"kelp\"": "þang",
+        "\"polishedGranite\"": "slípað granít"
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "setja prísmarín"
+  },
+  "craft_placeTorch": {
+    "text": "setja kyndil"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "endurtaka þar til leiðsla fullgerð\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "endurtaka þar til marki náð\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "skapa {ENTITY}",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "þorskur",
+        "\"dolphin\"": "höfrungur",
+        "\"salmon\"": "lax",
+        "\"seaTurtle\"": "sæskjaldbaka",
+        "\"squid\"": "smokkfiskur",
+        "\"tropicalFish\"": "heitsjávarfiskur"
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "snúa {DIR}",
+    "options": {
+      "DIR": {
+        "right": "hægri ↻",
+        "left": "vinstri ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": ""
+  },
+  "ecosystems_eat": {
+    "text": ""
+  },
+  "ecosystems_goldilocks": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "",
+        "\"just right\"": "",
+        "\"too little\"": ""
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "",
+        "{x1:0, x2:400, y1:150, y2:250}": "",
+        "{x1:0, x2:400, y1:0, y2:200}": ""
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": "prenta {TEXT}"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Sápukúlur",
+        "\"confetti\"": "Skraut",
+        "\"hearts\"": "hjörtu",
+        "\"rain\"": "regn",
+        "\"starburst\"": "Stjörnublossi",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": ""
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": ""
+  },
+  "transformers_playSoundOptions": {
+    "text": "spilaHljóð {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": ""
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "miðlungs",
+        "1.00": "",
+        "2.00": "",
+        "0": "eitthvað"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "miðlungs",
+        "1.00": "",
+        "2.00": "",
+        "0": "eitthvað"
+      }
+    }
+  }
+}

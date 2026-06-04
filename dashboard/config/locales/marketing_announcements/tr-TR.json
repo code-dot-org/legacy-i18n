@@ -1,0 +1,25 @@
+{
+  "tr-TR": {
+    "data": {
+      "marketing_announcements": {
+        "banners": {
+          "curriculum-launch-2024": {
+            "body": "Gelecekteki teknoloji yenilikçilerini ilham almak için en son birimlerimizi ve profesyonel öğrenme kaynaklarımızı keşfedin.",
+            "buttonText": "Yeniliklere bakın",
+            "title": "Yeni ve güncellenmiş müfredatı keşfedin!"
+          },
+          "superhero": {
+            "body": "Ortaokul ve lise eğitimcilerine yönelik son derece destekleyici Profesyonel Öğrenme Programımıza katılın.",
+            "buttonText": "Daha Fazla Bilgi Edinin",
+            "title": "\nÖğrencilerinizin süper kahraman olmalarına yardımcı olun!"
+          },
+          "user-research-aug-2024": {
+            "body": "Sınıf deneyiminiz ve geri bildirimleriniz, tüm öğretmenler için Code.org'daki iyileştirmeleri şekillendirmeye yardımcı olabilir. İçgörülerinizi paylaşmak, yeni özellikleri denemek ve yeni kursları pilot olarak uygulamak için araştırma topluluğumuza katılın.",
+            "buttonText": "Araştırma topluluğumuza katılın",
+            "title": "Code.org'un geleceğini şekillendirmeye yardımcı olun"
+          }
+        }
+      }
+    }
+  }
+}

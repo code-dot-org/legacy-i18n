@@ -1,0 +1,2208 @@
+{
+  "20-hour": {
+    "display_name": "計算機科學速成課程",
+    "description": ""
+  },
+  "2018hoc-ab": {
+    "display_name": ""
+  },
+  "2021-cs-discoveries-deeper-learning-": {
+    "display_name": ""
+  },
+  "2021-cs-principles-deeper-learning": {
+    "display_name": ""
+  },
+  "2021drafting": {
+    "display_name": "CI 和 CSF 2021 的規劃腳本"
+  },
+  "2021drafting-1": {
+    "display_name": ""
+  },
+  "3-5gamedesign": {
+    "display_name": "",
+    "description": ""
+  },
+  "6-12-dev-playground": {
+    "display_name": ""
+  },
+  "ai-and-the-systems-that-power-it": {
+    "display_name": "",
+    "description": ""
+  },
+  "ai-classroom-test": {
+    "display_name": "AI 教室測試"
+  },
+  "ai-ethics": {
+    "display_name": "我們的 AI 道德守則",
+    "description": ""
+  },
+  "ai-lab": {
+    "display_name": ""
+  },
+  "ai-powered-threats-and-defenses": {
+    "display_name": ""
+  },
+  "ai-temp": {
+    "display_name": "艾溫度"
+  },
+  "ai-tutor-test": {
+    "display_name": ""
+  },
+  "ai-unit-pilot": {
+    "display_name": "人工智能單元試點"
+  },
+  "aichat": {
+    "display_name": ""
+  },
+  "aif-testing-modularity": {
+    "display_name": ""
+  },
+  "aiml": {
+    "display_name": "人工智慧與機器學習",
+    "description": ""
+  },
+  "algebra": {
+    "display_name": "代數裡的計算機科學"
+  },
+  "algebraa": {
+    "display_name": "代數裡的計算機科學：課程 A"
+  },
+  "algebrab": {
+    "display_name": "代數中的計算機科學：課程 B"
+  },
+  "algebrademo": {
+    "display_name": ""
+  },
+  "all-the-plc-things": {
+    "display_name": ""
+  },
+  "alloftheplaygrounds": {
+    "display_name": ""
+  },
+  "alltheblocklythings": {
+    "display_name": "全封鎖的"
+  },
+  "allthelessonplans": {
+    "display_name": ""
+  },
+  "alltheselfpacedplthings": {
+    "display_name": "所有自我進度 PL 的東西"
+  },
+  "allthesurveys": {
+    "display_name": "所有物流"
+  },
+  "allthethingscourse": {
+    "display_name": "所有項目課程"
+  },
+  "allthettsthings": {
+    "display_name": ""
+  },
+  "allthevalidation": {
+    "display_name": "無效驗證"
+  },
+  "amy-playground": {
+    "display_name": ""
+  },
+  "amys-playground": {
+    "display_name": ""
+  },
+  "andrea-test": {
+    "display_name": "andrea-test"
+  },
+  "andrea-test-dlp": {
+    "display_name": ""
+  },
+  "angelina-playground": {
+    "display_name": "安吉利娜遊樂場"
+  },
+  "applab-1hour": {
+    "display_name": ""
+  },
+  "applab-2hour": {
+    "display_name": ""
+  },
+  "applab-intro": {
+    "display_name": "App Lab 入門",
+    "description": ""
+  },
+  "applab-intro-staging": {
+    "display_name": ""
+  },
+  "apps-for-good": {
+    "display_name": ""
+  },
+  "aquatic": {
+    "display_name": "Minecraft: 水上巡航",
+    "description": ""
+  },
+  "artificial-intelligence-foundations": {
+    "display_name": "",
+    "description": ""
+  },
+  "artificial-intelligence-foundations-semester2": {
+    "display_name": ""
+  },
+  "artificial-intelligence-foundations-v2": {
+    "display_name": ""
+  },
+  "artist": {
+    "display_name": "藝術家",
+    "description": ""
+  },
+  "artist-and-bb8": {
+    "display_name": ""
+  },
+  "artistexemplar": {
+    "display_name": ""
+  },
+  "aryanna-sandbox": {
+    "display_name": ""
+  },
+  "asunplugged": {
+    "display_name": ""
+  },
+  "aws-demo": {
+    "display_name": ""
+  },
+  "baruch-pilot-v1": {
+    "display_name": ""
+  },
+  "basketball": {
+    "display_name": "",
+    "description": ""
+  },
+  "bingo": {
+    "display_name": ""
+  },
+  "blockchain": {
+    "display_name": "",
+    "description": ""
+  },
+  "career-journey-pilot-a": {
+    "display_name": ""
+  },
+  "career-journey-pilot-b": {
+    "display_name": ""
+  },
+  "career-journeys-for-elementary": {
+    "display_name": "",
+    "description": ""
+  },
+  "code-break": {
+    "display_name": "Code Break",
+    "description": ""
+  },
+  "code-break-staging": {
+    "display_name": ""
+  },
+  "code-break-younger": {
+    "display_name": "低年級學生的 Code Break",
+    "description": ""
+  },
+  "code-break-younger-staging": {
+    "display_name": ""
+  },
+  "codebridge-ascii": {
+    "display_name": ""
+  },
+  "codechella2025": {
+    "display_name": ""
+  },
+  "codestudiopuzzlechallenge": {
+    "display_name": ""
+  },
+  "coding-with-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "coding-with-music": {
+    "display_name": "",
+    "description": ""
+  },
+  "colehoc17": {
+    "display_name": ""
+  },
+  "colehoc2017": {
+    "display_name": ""
+  },
+  "computer-science-and-artificial-intelligence-foundations": {
+    "display_name": ""
+  },
+  "computer-systems-and-devices": {
+    "display_name": ""
+  },
+  "computer-systems-and-devices-no-device": {
+    "display_name": ""
+  },
+  "computer-systems-nondevice-playground": {
+    "display_name": ""
+  },
+  "computer-systems-playground": {
+    "display_name": ""
+  },
+  "computer-vision": {
+    "display_name": "計算機視覺",
+    "description": ""
+  },
+  "computer-vision-pilot": {
+    "display_name": ""
+  },
+  "computing-foundations-for-a-digital-age": {
+    "display_name": "",
+    "description": ""
+  },
+  "contagion-guided-practice": {
+    "display_name": "傳染指導練習 [只限教師]"
+  },
+  "contagion-guided-practice-1": {
+    "display_name": ""
+  },
+  "contagion-pilot": {
+    "display_name": ""
+  },
+  "contagion-pilot-1": {
+    "display_name": ""
+  },
+  "counting-csc": {
+    "display_name": "",
+    "description": ""
+  },
+  "course-e-2018": {
+    "display_name": ""
+  },
+  "course-f-2018": {
+    "display_name": ""
+  },
+  "course1": {
+    "display_name": "課程 1",
+    "description": ""
+  },
+  "course2": {
+    "display_name": "課程 2",
+    "description": ""
+  },
+  "course3": {
+    "display_name": "課程 3",
+    "description": ""
+  },
+  "course4": {
+    "display_name": "課程 4",
+    "description": ""
+  },
+  "course4pre": {
+    "display_name": ""
+  },
+  "coursea": {
+    "display_name": "CS 基本原理：課程 A",
+    "description": ""
+  },
+  "coursea-draft": {
+    "display_name": ""
+  },
+  "courseb": {
+    "display_name": "CS 基礎知識：B 課程",
+    "description": ""
+  },
+  "courseb-draft": {
+    "display_name": ""
+  },
+  "coursec": {
+    "display_name": "CS 基礎知識：C 課程",
+    "description": ""
+  },
+  "coursec-draft": {
+    "display_name": ""
+  },
+  "coursec-maker": {
+    "display_name": ""
+  },
+  "coursec-maker-2024-pilot": {
+    "display_name": ""
+  },
+  "coursec-maker-pilot": {
+    "display_name": ""
+  },
+  "coursed": {
+    "display_name": "CS 基本原理：課程 D",
+    "description": ""
+  },
+  "coursed-draft": {
+    "display_name": ""
+  },
+  "coursed-maker": {
+    "display_name": ""
+  },
+  "coursed-maker-2024-pilot": {
+    "display_name": ""
+  },
+  "coursed-maker-pilot": {
+    "display_name": ""
+  },
+  "coursed-ramp": {
+    "display_name": ""
+  },
+  "coursee": {
+    "display_name": "CS 基本原理：課程 E",
+    "description": ""
+  },
+  "coursee-draft": {
+    "display_name": ""
+  },
+  "coursee-maker": {
+    "display_name": ""
+  },
+  "coursee-ramp": {
+    "display_name": "coursee-ramp"
+  },
+  "coursef": {
+    "display_name": "CS 基本原理：課程 F",
+    "description": ""
+  },
+  "coursef-2022-pilot": {
+    "display_name": "第二十二期飛行員課程"
+  },
+  "coursef-draft": {
+    "display_name": ""
+  },
+  "coursef-maker": {
+    "display_name": ""
+  },
+  "coursef-ramp": {
+    "display_name": ""
+  },
+  "craft17": {
+    "display_name": ""
+  },
+  "craft17-kiki": {
+    "display_name": ""
+  },
+  "craft18": {
+    "display_name": ""
+  },
+  "creativity-with-ai": {
+    "display_name": ""
+  },
+  "creativity-with-ai-playground": {
+    "display_name": ""
+  },
+  "cs-discoveries-deeper-learning-2019---2020": {
+    "display_name": ""
+  },
+  "cs-discoveries-deeper-learning-2021": {
+    "display_name": ""
+  },
+  "cs-discoveries-facilitator-in-training": {
+    "display_name": ""
+  },
+  "cs-discoveries-facilitator-in-training-2018-2019": {
+    "display_name": ""
+  },
+  "cs-discoveries-facilitators-in-training-2018-2019": {
+    "display_name": ""
+  },
+  "cs-discoveries-teachercon-novice": {
+    "display_name": ""
+  },
+  "cs-discoviers-teachercon-novice": {
+    "display_name": ""
+  },
+  "cs-in-algebra-legacy": {
+    "display_name": ""
+  },
+  "cs-in-algebra-support": {
+    "display_name": ""
+  },
+  "cs-in-science": {
+    "display_name": ""
+  },
+  "cs-in-science-legacy": {
+    "display_name": ""
+  },
+  "cs-in-science-support": {
+    "display_name": ""
+  },
+  "cs-principles-curriculum-training-for-facilitators": {
+    "display_name": ""
+  },
+  "cs-principles-deeper-learning-2019---2020": {
+    "display_name": ""
+  },
+  "cs-principles-deeper-learning-2021": {
+    "display_name": ""
+  },
+  "cs-principles-facilitator-in-training": {
+    "display_name": ""
+  },
+  "cs-principles-facilitator-in-training-2018-2019": {
+    "display_name": ""
+  },
+  "cs-principles-facilitators-in-training-2018-2019": {
+    "display_name": ""
+  },
+  "cs-principles-support": {
+    "display_name": ""
+  },
+  "cs-principles-teachercon-novice": {
+    "display_name": ""
+  },
+  "cs4all-invasive-species": {
+    "display_name": ""
+  },
+  "csa": {
+    "display_name": "",
+    "description": ""
+  },
+  "csa-alt": {
+    "display_name": "",
+    "description": ""
+  },
+  "csa-async": {
+    "display_name": ""
+  },
+  "csa-backpack-2022": {
+    "display_name": "澳大利亞加拿大海民主教背包"
+  },
+  "csa-celebrity-lab": {
+    "display_name": "",
+    "description": ""
+  },
+  "csa-collegeboard-labs": {
+    "display_name": "",
+    "description": ""
+  },
+  "csa-data-lab": {
+    "display_name": "",
+    "description": ""
+  },
+  "csa-draft-pl": {
+    "display_name": ""
+  },
+  "csa-examples-21": {
+    "display_name": ""
+  },
+  "csa-examples-22": {
+    "display_name": ""
+  },
+  "csa-frq-practice": {
+    "display_name": ""
+  },
+  "csa-frq-practice-2019": {
+    "display_name": ""
+  },
+  "csa-frq-practice-2021": {
+    "display_name": ""
+  },
+  "csa-frq-practice-2022": {
+    "display_name": ""
+  },
+  "csa-frq-practice-2023": {
+    "display_name": ""
+  },
+  "csa-frq-practice-pre2019": {
+    "display_name": ""
+  },
+  "csa-labs": {
+    "display_name": ""
+  },
+  "csa-pilot": {
+    "display_name": ""
+  },
+  "csa-pilot-extra": {
+    "display_name": ""
+  },
+  "csa-pilot-facilitator": {
+    "display_name": ""
+  },
+  "csa-pl-standalone-code-2022": {
+    "display_name": ""
+  },
+  "csa-preview": {
+    "display_name": "CSA 預覽"
+  },
+  "csa-self-paced-pl": {
+    "display_name": "CSA領航教師Code.org導航"
+  },
+  "csa-software-engineering": {
+    "display_name": "",
+    "description": ""
+  },
+  "csa-u6-dev": {
+    "display_name": "CSA-開發"
+  },
+  "csa-u7-dev": {
+    "display_name": "加拿大開發"
+  },
+  "csa-u8-dev": {
+    "display_name": "csa-u8-dev"
+  },
+  "csa-validation-pilot": {
+    "display_name": ""
+  },
+  "csa-videos": {
+    "display_name": ""
+  },
+  "csa1-2022-exemplars": {
+    "display_name": ""
+  },
+  "csa1-exemplars": {
+    "display_name": "csa1-示例"
+  },
+  "csa2-2022-exemplars": {
+    "display_name": ""
+  },
+  "csa2-exemplars": {
+    "display_name": "CSA2-示例"
+  },
+  "csa3-exemplars": {
+    "display_name": ""
+  },
+  "csa4-exemplars": {
+    "display_name": ""
+  },
+  "csa5-exemplars": {
+    "display_name": "csa5-exemplars"
+  },
+  "csa6-exemplars": {
+    "display_name": "CS6-示例"
+  },
+  "csa7-exemplars": {
+    "display_name": "CSA7-示例"
+  },
+  "csa8-exemplars": {
+    "display_name": "CSA8-示例"
+  },
+  "csaif-preview": {
+    "display_name": ""
+  },
+  "csc-adaptations": {
+    "display_name": "",
+    "description": ""
+  },
+  "csc-bookcover": {
+    "display_name": ""
+  },
+  "csc-bookcovers": {
+    "display_name": "",
+    "description": ""
+  },
+  "csc-ecosystems": {
+    "display_name": "",
+    "description": ""
+  },
+  "csc-ecosystems-1": {
+    "display_name": ""
+  },
+  "csc-fables": {
+    "display_name": ""
+  },
+  "csc-function-machines-pilot": {
+    "display_name": ""
+  },
+  "csc-landmarks-pilot": {
+    "display_name": ""
+  },
+  "csc-mappinglandmarks": {
+    "display_name": "",
+    "description": ""
+  },
+  "csc-particles": {
+    "display_name": ""
+  },
+  "csc-pilot-2022-ecosystems": {
+    "display_name": ""
+  },
+  "csc-pilot-2022-fables": {
+    "display_name": ""
+  },
+  "csc-pilot-2022-starquilts": {
+    "display_name": ""
+  },
+  "csc-pilot-2022-timecapsule": {
+    "display_name": ""
+  },
+  "csc-pilot-fa2022-ecosystem": {
+    "display_name": "CSC-飛行員-生態系統"
+  },
+  "csc-pilot-fa2022-particles": {
+    "display_name": "中国科学飞行员-微粒"
+  },
+  "csc-pilot-fa2022-timecapsule": {
+    "display_name": "中國科學-皮洛特-F2022-時間膠囊"
+  },
+  "csc-starquilts": {
+    "display_name": "",
+    "description": ""
+  },
+  "csc-timecapsule": {
+    "display_name": "",
+    "description": ""
+  },
+  "csd": {
+    "display_name": "計算機科學探索",
+    "description": ""
+  },
+  "csd-ayw1-debugging": {
+    "display_name": ""
+  },
+  "csd-bugs": {
+    "display_name": ""
+  },
+  "csd-playground": {
+    "display_name": ""
+  },
+  "csd-post-survey": {
+    "display_name": "CSD 學生課後問卷調查 ('18-'19)"
+  },
+  "csd-programming-with-music-lab-2025-pilot": {
+    "display_name": ""
+  },
+  "csd-sample-online": {
+    "display_name": ""
+  },
+  "csd-summer-puertorico-2024": {
+    "display_name": ""
+  },
+  "csd-test-saving-state": {
+    "display_name": ""
+  },
+  "csd-tests": {
+    "display_name": ""
+  },
+  "csd-videos": {
+    "display_name": ""
+  },
+  "csd-web-dev-beta-2024": {
+    "display_name": ""
+  },
+  "csd1": {
+    "display_name": ""
+  },
+  "csd1-old": {
+    "display_name": ""
+  },
+  "csd2": {
+    "display_name": ""
+  },
+  "csd2-old": {
+    "display_name": ""
+  },
+  "csd2-projects-temp": {
+    "display_name": ""
+  },
+  "csd2-virtual": {
+    "display_name": ""
+  },
+  "csd3": {
+    "display_name": ""
+  },
+  "csd3-1819draft": {
+    "display_name": ""
+  },
+  "csd3-old": {
+    "display_name": ""
+  },
+  "csd3-virtual": {
+    "display_name": "遊戲實驗室自我進度簡介",
+    "description": ""
+  },
+  "csd4": {
+    "display_name": ""
+  },
+  "csd4-draft": {
+    "display_name": ""
+  },
+  "csd4-old": {
+    "display_name": ""
+  },
+  "csd4-preview-2021": {
+    "display_name": "懲教署第四單元-設計過程（「21」22 年度測試預覽版）"
+  },
+  "csd4-preview-2021-1": {
+    "display_name": ""
+  },
+  "csd5": {
+    "display_name": ""
+  },
+  "csd5-draft": {
+    "display_name": ""
+  },
+  "csd5-old": {
+    "display_name": ""
+  },
+  "csd5-preview-2021": {
+    "display_name": "懲教署第五單元-數據與社會（'21-'22 測試版預覽）"
+  },
+  "csd5-preview-2021-1": {
+    "display_name": ""
+  },
+  "csd6": {
+    "display_name": ""
+  },
+  "csd6-draft": {
+    "display_name": ""
+  },
+  "csd6-old": {
+    "display_name": ""
+  },
+  "csd6-pilot": {
+    "display_name": "物理計算試驗（2022 年）"
+  },
+  "csd6-projects": {
+    "display_name": ""
+  },
+  "csd7": {
+    "display_name": ""
+  },
+  "csdgraveyard": {
+    "display_name": ""
+  },
+  "csf-2021-pilot": {
+    "display_name": "CS 基礎知識 2021 年試點"
+  },
+  "csf-2021-pilot-1": {
+    "display_name": ""
+  },
+  "csf-pilot": {
+    "display_name": ""
+  },
+  "csf-sandbox": {
+    "display_name": ""
+  },
+  "csf-secret-sample": {
+    "display_name": ""
+  },
+  "csf-secret-sample-story": {
+    "display_name": ""
+  },
+  "csf2harvey": {
+    "display_name": ""
+  },
+  "csl-vn": {
+    "display_name": ""
+  },
+  "csp": {
+    "display_name": "計算機科學原理",
+    "description": ""
+  },
+  "csp-ap": {
+    "display_name": ""
+  },
+  "csp-ca-a": {
+    "display_name": ""
+  },
+  "csp-exam": {
+    "display_name": ""
+  },
+  "csp-mid-survey": {
+    "display_name": "CSP 學生年中問卷調查"
+  },
+  "csp-online-test": {
+    "display_name": ""
+  },
+  "csp-playground": {
+    "display_name": "CSL-遊樂場"
+  },
+  "csp-pre-survey": {
+    "display_name": ""
+  },
+  "csp-support": {
+    "display_name": ""
+  },
+  "csp3-recovery": {
+    "display_name": ""
+  },
+  "csp3-research-mxghyt": {
+    "display_name": ""
+  },
+  "csp3-staging": {
+    "display_name": ""
+  },
+  "csp3-virtual": {
+    "display_name": "自我進度介紹海龜編程在應用實驗室",
+    "description": ""
+  },
+  "csp5-virtual": {
+    "display_name": "應用實驗室中的事件驅動編程",
+    "description": ""
+  },
+  "csp5-virtual-part2": {
+    "display_name": ""
+  },
+  "csp6": {
+    "display_name": ""
+  },
+  "cspassessment": {
+    "display_name": ""
+  },
+  "cspexam1-mwu7ildym9": {
+    "display_name": ""
+  },
+  "cspexam2-akwgah1ac5": {
+    "display_name": ""
+  },
+  "csplessonsamples": {
+    "display_name": ""
+  },
+  "cspoptional": {
+    "display_name": ""
+  },
+  "cspunit1": {
+    "display_name": ""
+  },
+  "cspunit1-support": {
+    "display_name": ""
+  },
+  "cspunit1-support-test": {
+    "display_name": ""
+  },
+  "cspunit2": {
+    "display_name": ""
+  },
+  "cspunit3": {
+    "display_name": ""
+  },
+  "cspunit3temp": {
+    "display_name": ""
+  },
+  "cspunit4": {
+    "display_name": ""
+  },
+  "cspunit4draft": {
+    "display_name": ""
+  },
+  "cspunit5": {
+    "display_name": ""
+  },
+  "cspunit6": {
+    "display_name": ""
+  },
+  "cspunit6draft": {
+    "display_name": ""
+  },
+  "curriculum-sandbox-levels": {
+    "display_name": "課程沙箱級別"
+  },
+  "customizing-llms": {
+    "display_name": "",
+    "description": ""
+  },
+  "customizing-llms-latm-pilot": {
+    "display_name": ""
+  },
+  "cybersecurity-and-global-impacts": {
+    "display_name": "網路安全與全球影響",
+    "description": ""
+  },
+  "dan-test": {
+    "display_name": ""
+  },
+  "dance": {
+    "display_name": "舞蹈派對 2018",
+    "description": ""
+  },
+  "dance-2019": {
+    "display_name": "",
+    "description": ""
+  },
+  "dance-ai": {
+    "display_name": "舞蹈派對：AI版",
+    "description": ""
+  },
+  "dance-draft": {
+    "display_name": ""
+  },
+  "dance-extras": {
+    "display_name": "繼續跳舞 2018",
+    "description": ""
+  },
+  "dance-extras-2019": {
+    "display_name": "",
+    "description": ""
+  },
+  "dance-extras-gallery": {
+    "display_name": ""
+  },
+  "dance-low": {
+    "display_name": ""
+  },
+  "dance-unplugged": {
+    "display_name": "舞蹈派對不插電活動",
+    "description": ""
+  },
+  "dani-june-2020-test": {
+    "display_name": ""
+  },
+  "dani-test": {
+    "display_name": ""
+  },
+  "data-science": {
+    "display_name": "",
+    "description": ""
+  },
+  "data-science-2024-pilot": {
+    "display_name": ""
+  },
+  "data-science-beta": {
+    "display_name": ""
+  },
+  "data-science-playground": {
+    "display_name": ""
+  },
+  "data-science-with-python-pilot": {
+    "display_name": ""
+  },
+  "data-society": {
+    "display_name": "",
+    "description": ""
+  },
+  "deepdive-debugging": {
+    "display_name": "供教師使用的除錯課堂"
+  },
+  "default": {
+    "display_name": ""
+  },
+  "denny-science": {
+    "display_name": ""
+  },
+  "denny-science-8": {
+    "display_name": ""
+  },
+  "denny-science-copy": {
+    "display_name": ""
+  },
+  "design-process": {
+    "display_name": "設計流程",
+    "description": ""
+  },
+  "devices": {
+    "display_name": "使用設備創建應用程序（電路遊樂場）",
+    "description": ""
+  },
+  "dlp-core": {
+    "display_name": ""
+  },
+  "dlp-csd-mod4": {
+    "display_name": ""
+  },
+  "dlp-csp-mod4": {
+    "display_name": ""
+  },
+  "draft-hoc-dp": {
+    "display_name": ""
+  },
+  "draft-hoc-dp-2": {
+    "display_name": ""
+  },
+  "draft-hoc-dp-2-": {
+    "display_name": ""
+  },
+  "draft-hoc-dp-2-a": {
+    "display_name": ""
+  },
+  "draft-hoc-dp-2-b": {
+    "display_name": ""
+  },
+  "drafting": {
+    "display_name": ""
+  },
+  "duino": {
+    "display_name": ""
+  },
+  "e-f-ramp": {
+    "display_name": ""
+  },
+  "ecs-support": {
+    "display_name": ""
+  },
+  "ecs-support-legacy": {
+    "display_name": ""
+  },
+  "edit-code": {
+    "display_name": "編輯程式碼"
+  },
+  "edit-code-1": {
+    "display_name": ""
+  },
+  "elem-game-design": {
+    "display_name": ""
+  },
+  "elementaryai": {
+    "display_name": "",
+    "description": ""
+  },
+  "emma": {
+    "display_name": ""
+  },
+  "emmas-playground": {
+    "display_name": "艾瑪斯遊樂場"
+  },
+  "equity-support": {
+    "display_name": ""
+  },
+  "events": {
+    "display_name": ""
+  },
+  "explore-data-1": {
+    "display_name": "",
+    "description": ""
+  },
+  "exploring-gen-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "express": {
+    "display_name": "",
+    "description": ""
+  },
+  "ey-ecosystems": {
+    "display_name": ""
+  },
+  "faciliators-ea-pl-python": {
+    "display_name": ""
+  },
+  "facilitator-access-2-csaif": {
+    "display_name": ""
+  },
+  "facilitator-access-csaif": {
+    "display_name": ""
+  },
+  "facilitator-onboarding": {
+    "display_name": ""
+  },
+  "facilitator-training": {
+    "display_name": "",
+    "description": ""
+  },
+  "facilitators-in-training-summer-2019": {
+    "display_name": ""
+  },
+  "facilitators-in-training-summer-reflections-2019": {
+    "display_name": ""
+  },
+  "fancygeometry-pilot": {
+    "display_name": "花式幾何試點"
+  },
+  "fit-weekend-in-person": {
+    "display_name": ""
+  },
+  "fit2019-apprentice": {
+    "display_name": "夏日工作坊 2019 學徒反思"
+  },
+  "fit2019-apprentice-1": {
+    "display_name": ""
+  },
+  "fit2019-apprentice-old": {
+    "display_name": ""
+  },
+  "flappy": {
+    "display_name": "像素鳥程式",
+    "description": ""
+  },
+  "flappy-impact-study": {
+    "display_name": ""
+  },
+  "fmscsd3preview": {
+    "display_name": ""
+  },
+  "focus-on-coding": {
+    "display_name": "",
+    "description": ""
+  },
+  "focus-on-creativity": {
+    "display_name": "",
+    "description": ""
+  },
+  "focus-on-data": {
+    "display_name": "",
+    "description": ""
+  },
+  "focus-on-design-with-purpose": {
+    "display_name": "",
+    "description": ""
+  },
+  "focus-on-hardware": {
+    "display_name": "",
+    "description": ""
+  },
+  "focus-on-impact-in-society": {
+    "display_name": "",
+    "description": ""
+  },
+  "for-screenshots-only": {
+    "display_name": ""
+  },
+  "foundations-gen-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "foundations-generative-ai-unplugged": {
+    "display_name": "",
+    "description": ""
+  },
+  "foundations-of-ai-programming": {
+    "display_name": "",
+    "description": ""
+  },
+  "foundations-of-ai-programming-tutor-pilot": {
+    "display_name": ""
+  },
+  "foundations-of-cs-beta": {
+    "display_name": "",
+    "description": ""
+  },
+  "frequency-analysis": {
+    "display_name": ""
+  },
+  "frozen": {
+    "display_name": "與安娜與艾莎一同玩程式",
+    "description": ""
+  },
+  "frozen-2018": {
+    "display_name": ""
+  },
+  "frozen-2018-test": {
+    "display_name": ""
+  },
+  "frozen-2018-test-b": {
+    "display_name": ""
+  },
+  "gamelab": {
+    "display_name": ""
+  },
+  "gamelab-demo": {
+    "display_name": ""
+  },
+  "gamelab-hackathon": {
+    "display_name": ""
+  },
+  "gamelabprojects": {
+    "display_name": ""
+  },
+  "gen-ai-customizing-draft": {
+    "display_name": ""
+  },
+  "gen-ai-customizing-pilot-v1": {
+    "display_name": ""
+  },
+  "gen-ai-customizing-pilot-v2": {
+    "display_name": ""
+  },
+  "gen-ai-foudations-pilot-v1": {
+    "display_name": "",
+    "description": ""
+  },
+  "gen-ai-foundations-draft": {
+    "display_name": ""
+  },
+  "gen-ai-humanities": {
+    "display_name": "",
+    "description": ""
+  },
+  "gen-ai-spanish-test-a": {
+    "display_name": ""
+  },
+  "gen-ai-staging": {
+    "display_name": ""
+  },
+  "gen-ai-standalone": {
+    "display_name": ""
+  },
+  "genai-temp": {
+    "display_name": ""
+  },
+  "getting-started": {
+    "display_name": "",
+    "description": ""
+  },
+  "gettingstarted-k5": {
+    "display_name": ""
+  },
+  "glj-behavior-test": {
+    "display_name": ""
+  },
+  "grade2-maker": {
+    "display_name": ""
+  },
+  "grade3-maker": {
+    "display_name": ""
+  },
+  "grade4-maker": {
+    "display_name": ""
+  },
+  "grade5": {
+    "display_name": ""
+  },
+  "grade5-maker": {
+    "display_name": ""
+  },
+  "gumball": {
+    "display_name": "陶阿甘的 Play Lab",
+    "description": ""
+  },
+  "haikubot-pilot": {
+    "display_name": ""
+  },
+  "halloween": {
+    "display_name": "萬聖節"
+  },
+  "hello-world-animals": {
+    "display_name": "你好世界：動物",
+    "description": ""
+  },
+  "hello-world-batman": {
+    "display_name": ""
+  },
+  "hello-world-csc": {
+    "display_name": ""
+  },
+  "hello-world-emoji": {
+    "display_name": "你好世界：表情符號",
+    "description": ""
+  },
+  "hello-world-food": {
+    "display_name": "你好世界：食物",
+    "description": ""
+  },
+  "hello-world-retro": {
+    "display_name": "你好世界：復古",
+    "description": ""
+  },
+  "hello-world-soccer": {
+    "display_name": "你好世界：足球",
+    "description": ""
+  },
+  "hello-world-space": {
+    "display_name": "你好世界：太空",
+    "description": ""
+  },
+  "hello-world-transformers-one": {
+    "display_name": ""
+  },
+  "hero": {
+    "display_name": "Minecraft：英雄之旅",
+    "description": ""
+  },
+  "hoai-dance-5": {
+    "display_name": ""
+  },
+  "hoai-dance-pilot1": {
+    "display_name": ""
+  },
+  "hoai-dance-pilot2-course": {
+    "display_name": ""
+  },
+  "hoai-dance-pilot3": {
+    "display_name": ""
+  },
+  "hoai-dance-pilot4": {
+    "display_name": ""
+  },
+  "hoai-pilot-6": {
+    "display_name": ""
+  },
+  "hoai-pilot-7": {
+    "display_name": ""
+  },
+  "hoai2025-dev": {
+    "display_name": ""
+  },
+  "hoc-amazon-poc": {
+    "display_name": ""
+  },
+  "hoc-dp-oct-beta": {
+    "display_name": ""
+  },
+  "hoc-dp-oct-beta-b": {
+    "display_name": ""
+  },
+  "hoc-encryption": {
+    "display_name": "一小時玩程式：簡單加密",
+    "description": ""
+  },
+  "hoc-impact-study": {
+    "display_name": ""
+  },
+  "hoc-music-ai-pilot": {
+    "display_name": ""
+  },
+  "hoc-music-ai-pilot-1": {
+    "display_name": ""
+  },
+  "hoc-music-ai-pilot-2": {
+    "display_name": ""
+  },
+  "hoc-music-ai-pilot-3": {
+    "display_name": ""
+  },
+  "hoc-music-ai-pilot-4": {
+    "display_name": ""
+  },
+  "hour-of-code": {
+    "display_name": ""
+  },
+  "hourofcode": {
+    "display_name": "經典迷宮",
+    "description": "和來自憤怒鳥、植物大戰殭屍、冰原歷險記的角色一起學習計算機科學的基礎知識！"
+  },
+  "how-ai-works": {
+    "display_name": "人工智慧是如何運作的",
+    "description": ""
+  },
+  "iceage": {
+    "display_name": "冰原歷險記 Play Lab",
+    "description": ""
+  },
+  "idaho-digital-literacy": {
+    "display_name": "",
+    "description": ""
+  },
+  "infinity": {
+    "display_name": "迪士尼無限 Play Lab",
+    "description": ""
+  },
+  "insights-from-data-and-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "interactive-games-animations": {
+    "display_name": "",
+    "description": ""
+  },
+  "intro-to-programming-playground": {
+    "display_name": ""
+  },
+  "intro-to-programming-python": {
+    "display_name": ""
+  },
+  "introduction-to-programming-in-music-lab-for-elementary": {
+    "display_name": ""
+  },
+  "jamila-sandbox": {
+    "display_name": ""
+  },
+  "jess-test-script": {
+    "display_name": "傑西-測試腳本"
+  },
+  "jess-test-script-1": {
+    "display_name": ""
+  },
+  "jigsaw": {
+    "display_name": "拼圖",
+    "description": ""
+  },
+  "joi-sandbox": {
+    "display_name": ""
+  },
+  "jr-test": {
+    "display_name": ""
+  },
+  "k1hoc2017": {
+    "display_name": ""
+  },
+  "k5-ai-data": {
+    "display_name": ""
+  },
+  "k5-maker-pilot": {
+    "display_name": ""
+  },
+  "k5-onlinepd": {
+    "display_name": "",
+    "description": ""
+  },
+  "k5-support": {
+    "display_name": ""
+  },
+  "k5-unplugged": {
+    "display_name": ""
+  },
+  "k5aisandbox": {
+    "display_name": ""
+  },
+  "k5concepts": {
+    "display_name": ""
+  },
+  "k5gamedesignsandbox": {
+    "display_name": ""
+  },
+  "kaitie-test-script": {
+    "display_name": "凱蒂測試腳本"
+  },
+  "katie-practice": {
+    "display_name": ""
+  },
+  "katies-playground": {
+    "display_name": ""
+  },
+  "kindertest": {
+    "display_name": ""
+  },
+  "kodea-pd-2021": {
+    "display_name": "CSF 在線 PD-科迪亞"
+  },
+  "kt-test-1": {
+    "display_name": ""
+  },
+  "lesson-plan-feedback-v1": {
+    "display_name": ""
+  },
+  "lori-sandbox": {
+    "display_name": ""
+  },
+  "lorisandbox": {
+    "display_name": ""
+  },
+  "mc": {
+    "display_name": "Minecraft 探險家",
+    "description": ""
+  },
+  "melissa-cloning-sandbox": {
+    "display_name": ""
+  },
+  "melissasandbox": {
+    "display_name": ""
+  },
+  "microbit": {
+    "display_name": "",
+    "description": ""
+  },
+  "microbit-temp": {
+    "display_name": ""
+  },
+  "microbitmakermodule": {
+    "display_name": "",
+    "description": ""
+  },
+  "mike-test": {
+    "display_name": ""
+  },
+  "minecraft": {
+    "display_name": "Minecraft 設計師",
+    "description": ""
+  },
+  "mix-move-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "mix-move-ai-educators": {
+    "display_name": ""
+  },
+  "ml-playground": {
+    "display_name": "ml-playground"
+  },
+  "moneppo-1": {
+    "display_name": ""
+  },
+  "mt-playground": {
+    "display_name": ""
+  },
+  "music-accessibility": {
+    "display_name": ""
+  },
+  "music-ai-2024": {
+    "display_name": ""
+  },
+  "music-extras": {
+    "display_name": ""
+  },
+  "music-intro": {
+    "display_name": ""
+  },
+  "music-intro-elementary": {
+    "display_name": ""
+  },
+  "music-jam": {
+    "display_name": "Music Lab：即興音樂創作",
+    "description": ""
+  },
+  "music-keyboard-accessibility": {
+    "display_name": ""
+  },
+  "music-keyboard-navigation-onboarding": {
+    "display_name": ""
+  },
+  "music-lab-advanced-model-sandbox": {
+    "display_name": ""
+  },
+  "music-onboard": {
+    "display_name": ""
+  },
+  "music-pilot-gj": {
+    "display_name": ""
+  },
+  "music-tutorial-2024": {
+    "display_name": "Music Lab教程",
+    "description": "在這個引人入勝的課程中，學生使用Music Lab來發展編碼技能，撰寫歌曲，並將技術與創造力聯繫起來。"
+  },
+  "musiclab": {
+    "display_name": ""
+  },
+  "musiclab-instructions-bash": {
+    "display_name": ""
+  },
+  "musiclab-pdx-test": {
+    "display_name": ""
+  },
+  "musiclab-pilot": {
+    "display_name": ""
+  },
+  "net-int": {
+    "display_name": ""
+  },
+  "netsim": {
+    "display_name": ""
+  },
+  "networks-and-internet-playground": {
+    "display_name": ""
+  },
+  "networks-and-the-internet": {
+    "display_name": ""
+  },
+  "nevada-standards-aligned-fifth-grade": {
+    "display_name": ""
+  },
+  "nevada-standards-aligned-fifth-grade-2023": {
+    "display_name": ""
+  },
+  "nevada-standards-aligned-first-grade": {
+    "display_name": ""
+  },
+  "nevada-standards-aligned-fourth-grade": {
+    "display_name": ""
+  },
+  "nevada-standards-aligned-kindergarten": {
+    "display_name": ""
+  },
+  "nevada-standards-aligned-second-grade": {
+    "display_name": ""
+  },
+  "nevada-standards-aligned-third-grade": {
+    "display_name": ""
+  },
+  "new-d": {
+    "display_name": ""
+  },
+  "new-e": {
+    "display_name": ""
+  },
+  "new-express": {
+    "display_name": ""
+  },
+  "new-f": {
+    "display_name": ""
+  },
+  "new-stages-sept-2017": {
+    "display_name": ""
+  },
+  "none-none": {
+    "display_name": ""
+  },
+  "novice-view": {
+    "display_name": ""
+  },
+  "oceans": {
+    "display_name": "在海洋中使用的 AI",
+    "description": ""
+  },
+  "odometer": {
+    "display_name": ""
+  },
+  "original-allthelessonplans-course": {
+    "display_name": ""
+  },
+  "original-alltheselfpacedplthings-course": {
+    "display_name": ""
+  },
+  "original-allthethings-course": {
+    "display_name": ""
+  },
+  "original-allthettsthings-course": {
+    "display_name": ""
+  },
+  "other-plc-course": {
+    "display_name": ""
+  },
+  "outbreak": {
+    "display_name": "疫情爆發模擬",
+    "description": ""
+  },
+  "outbreak-csc": {
+    "display_name": "疫情爆發"
+  },
+  "outbreak-module": {
+    "display_name": "疫情爆發-模組"
+  },
+  "outbreakmodule": {
+    "display_name": "疫情爆發模組"
+  },
+  "peru": {
+    "display_name": ""
+  },
+  "petgame": {
+    "display_name": ""
+  },
+  "physcomp-temp": {
+    "display_name": ""
+  },
+  "pilot-coursec-maker-2024": {
+    "display_name": ""
+  },
+  "pilot-coursed-maker-2024": {
+    "display_name": ""
+  },
+  "pilot-coursee-maker-2024": {
+    "display_name": ""
+  },
+  "pilot-coursef-maker-2024": {
+    "display_name": ""
+  },
+  "pilot-elem-music-lab": {
+    "display_name": ""
+  },
+  "pilot-k5-ai": {
+    "display_name": ""
+  },
+  "pilot-k5-game-design": {
+    "display_name": ""
+  },
+  "pilot-pl-teaching-k5-music-lab": {
+    "display_name": ""
+  },
+  "pilot5": {
+    "display_name": ""
+  },
+  "pixelation": {
+    "display_name": "像素化",
+    "description": ""
+  },
+  "pl-csd-bugs": {
+    "display_name": ""
+  },
+  "pl-csd-summer": {
+    "display_name": ""
+  },
+  "pl-playground": {
+    "display_name": "PL-遊樂場"
+  },
+  "pl-sandbox-aif-sem-2": {
+    "display_name": ""
+  },
+  "pl-team-design-guide": {
+    "display_name": ""
+  },
+  "playground": {
+    "display_name": ""
+  },
+  "playlab": {
+    "display_name": "Play Lab",
+    "description": ""
+  },
+  "plc-bugbash-course": {
+    "display_name": ""
+  },
+  "pluralsight": {
+    "display_name": ""
+  },
+  "poem-art": {
+    "display_name": "詩歌藝術",
+    "description": ""
+  },
+  "poembot": {
+    "display_name": "波姆博特"
+  },
+  "poembot-hoc": {
+    "display_name": ""
+  },
+  "poembot-springforum21": {
+    "display_name": "POT-彈簧 -21"
+  },
+  "poemmaker": {
+    "display_name": ""
+  },
+  "poetry": {
+    "display_name": "用詩歌編碼",
+    "description": ""
+  },
+  "poetry-hoc3": {
+    "display_name": "poetry-hoc3"
+  },
+  "poster": {
+    "display_name": "海報"
+  },
+  "poster-1": {
+    "display_name": ""
+  },
+  "poster-draft": {
+    "display_name": "海報草案"
+  },
+  "poster-experiment": {
+    "display_name": ""
+  },
+  "pre-express": {
+    "display_name": "",
+    "description": ""
+  },
+  "problem-solving-computing": {
+    "display_name": "",
+    "description": ""
+  },
+  "problem-solving-with-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "programming-fundamentals": {
+    "display_name": ""
+  },
+  "programming-fundamentals-aitutor": {
+    "display_name": ""
+  },
+  "programming-with-music-lab": {
+    "display_name": "",
+    "description": ""
+  },
+  "programming-with-music-lab-playground": {
+    "display_name": ""
+  },
+  "public-key-cryptography": {
+    "display_name": ""
+  },
+  "pwc": {
+    "display_name": ""
+  },
+  "python-adlibs": {
+    "display_name": ""
+  },
+  "python-madlibs": {
+    "display_name": ""
+  },
+  "rbo-reference": {
+    "display_name": "rbo-reference"
+  },
+  "removed19": {
+    "display_name": ""
+  },
+  "sandbox-coding-with-ai": {
+    "display_name": ""
+  },
+  "sandbox-csaif-pl": {
+    "display_name": ""
+  },
+  "sandbox-csf": {
+    "display_name": ""
+  },
+  "sandbox-data-science-pl": {
+    "display_name": ""
+  },
+  "sandbox-hoai-pl": {
+    "display_name": ""
+  },
+  "sandbox-java-pl": {
+    "display_name": ""
+  },
+  "sandbox-pl-cv": {
+    "display_name": ""
+  },
+  "sb-chardev-v1": {
+    "display_name": ""
+  },
+  "sb-pt-cont": {
+    "display_name": ""
+  },
+  "sb-pt-exp": {
+    "display_name": ""
+  },
+  "sconyers": {
+    "display_name": ""
+  },
+  "seesaw-adaptations": {
+    "display_name": ""
+  },
+  "self-paced-exploring-gen-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-foundations-cs": {
+    "display_name": ""
+  },
+  "self-paced-gen-ai": {
+    "display_name": ""
+  },
+  "self-paced-pl-ai-101": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-ai-districts": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-ai-foundations": {
+    "display_name": ""
+  },
+  "self-paced-pl-aiml": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-coding-with-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-computer-vision": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-computer-vision-2024": {
+    "display_name": ""
+  },
+  "self-paced-pl-csa": {
+    "display_name": ""
+  },
+  "self-paced-pl-csc": {
+    "display_name": "CS 連接教學",
+    "description": ""
+  },
+  "self-paced-pl-csd": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-csd-2021": {
+    "display_name": ""
+  },
+  "self-paced-pl-csd-unit1": {
+    "display_name": "問題解決與計算教學"
+  },
+  "self-paced-pl-csd-unit2": {
+    "display_name": "Web開發教學"
+  },
+  "self-paced-pl-csd-unit3": {
+    "display_name": ""
+  },
+  "self-paced-pl-csd-unit4": {
+    "display_name": ""
+  },
+  "self-paced-pl-csd-unit5": {
+    "display_name": "數據教學與社會"
+  },
+  "self-paced-pl-csd5": {
+    "display_name": ""
+  },
+  "self-paced-pl-csd6-2021": {
+    "display_name": ""
+  },
+  "self-paced-pl-csd7-2021": {
+    "display_name": ""
+  },
+  "self-paced-pl-csd8-2021": {
+    "display_name": ""
+  },
+  "self-paced-pl-csp": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-csp-2021": {
+    "display_name": ""
+  },
+  "self-paced-pl-equitymodule": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-k5": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-microbit": {
+    "display_name": ""
+  },
+  "self-paced-pl-physical-computing": {
+    "display_name": ""
+  },
+  "self-paced-pl-teaching-computer-science-discoveries-music-lab": {
+    "display_name": "",
+    "description": ""
+  },
+  "soccer": {
+    "display_name": "足球"
+  },
+  "special-fun": {
+    "display_name": ""
+  },
+  "specialseries": {
+    "display_name": ""
+  },
+  "spelling-bee": {
+    "display_name": "",
+    "description": ""
+  },
+  "sports": {
+    "display_name": "編寫屬於你的運動遊戲程式",
+    "description": ""
+  },
+  "spritelab": {
+    "display_name": ""
+  },
+  "spritelab-ee": {
+    "display_name": ""
+  },
+  "spritelab-simple": {
+    "display_name": ""
+  },
+  "spritelab-validated": {
+    "display_name": ""
+  },
+  "starwars": {
+    "display_name": "星際大戰：用程式建立一個銀河系（JavaScript）",
+    "description": ""
+  },
+  "starwarsblocks": {
+    "display_name": "星際大戰：用程式碼建立銀河系（Blockly）",
+    "description": ""
+  },
+  "step": {
+    "display_name": "點"
+  },
+  "subgoal-labels-opt-in": {
+    "display_name": ""
+  },
+  "subgoals-assessment-staging": {
+    "display_name": ""
+  },
+  "teachercon": {
+    "display_name": ""
+  },
+  "teaching-ai-foundations": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-ai-foundations-semester2": {
+    "display_name": ""
+  },
+  "teaching-ai-powered-theats-and-defenses": {
+    "display_name": ""
+  },
+  "teaching-ai-systems-that-power-it": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-coding-with-music": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-csd-aiml": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-csd-microbit": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-csd-physical-computing": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-csd-unit1": {
+    "display_name": "問題解決與計算教學",
+    "description": ""
+  },
+  "teaching-csd-unit2": {
+    "display_name": "Web開發教學",
+    "description": ""
+  },
+  "teaching-csd-unit3": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-csd-unit4": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-csd-unit5": {
+    "display_name": "數據教學與社會",
+    "description": ""
+  },
+  "teaching-csf": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-cyber-and-global-impacts": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-data-science-pilot": {
+    "display_name": ""
+  },
+  "teaching-exp-gen-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-fabric-of-internet": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-foundations-ai-programming": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-insights-from-data-and-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-intro-java": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-k5-music-lab": {
+    "display_name": ""
+  },
+  "teaching-problem-solving-with-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "tess-modular": {
+    "display_name": ""
+  },
+  "tess-modularity": {
+    "display_name": ""
+  },
+  "tess-test-course": {
+    "display_name": ""
+  },
+  "tess-testing-coding-with-music": {
+    "display_name": ""
+  },
+  "tess-testing-focus-on-creativity": {
+    "display_name": ""
+  },
+  "tess-testing-problem-solving": {
+    "display_name": ""
+  },
+  "tesselementaryai": {
+    "display_name": ""
+  },
+  "tessnew": {
+    "display_name": ""
+  },
+  "tesspltest23": {
+    "display_name": ""
+  },
+  "tesstest921": {
+    "display_name": "tesstest921"
+  },
+  "tesstesting": {
+    "display_name": ""
+  },
+  "test--csp-online-teacher-support": {
+    "display_name": ""
+  },
+  "test-nv-coursea": {
+    "display_name": ""
+  },
+  "test-teaching-ap-cs-unit-1": {
+    "display_name": ""
+  },
+  "test-wednesday": {
+    "display_name": ""
+  },
+  "testing": {
+    "display_name": ""
+  },
+  "testing-digital-information": {
+    "display_name": ""
+  },
+  "testing-modular": {
+    "display_name": ""
+  },
+  "teststandard": {
+    "display_name": ""
+  },
+  "testtess": {
+    "display_name": "測試人"
+  },
+  "text-compression": {
+    "display_name": "文字壓縮",
+    "description": ""
+  },
+  "textbook": {
+    "display_name": ""
+  },
+  "the-fabric-of-the-internet-and-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "time4cs-control": {
+    "display_name": ""
+  },
+  "time4cs-experiment": {
+    "display_name": ""
+  },
+  "time4csdemo": {
+    "display_name": ""
+  },
+  "transferring-over": {
+    "display_name": ""
+  },
+  "tutorial-video---code-studio-puzzle-challenge": {
+    "display_name": ""
+  },
+  "ui-test-versioned-script": {
+    "display_name": ""
+  },
+  "usability": {
+    "display_name": ""
+  },
+  "valentine": {
+    "display_name": "情人節"
+  },
+  "vigenere": {
+    "display_name": ""
+  },
+  "virtual-holding-place": {
+    "display_name": ""
+  },
+  "virtual-pl-csa-summer": {
+    "display_name": ""
+  },
+  "virtual-pl-csd-summer": {
+    "display_name": ""
+  },
+  "virtual-pl-csp-summer": {
+    "display_name": ""
+  },
+  "virtual-pl-csp-summer-day1": {
+    "display_name": ""
+  },
+  "virustest": {
+    "display_name": ""
+  },
+  "vpl-csa": {
+    "display_name": ""
+  },
+  "vpl-csd": {
+    "display_name": ""
+  },
+  "vpl-csd-ayw-pilot": {
+    "display_name": ""
+  },
+  "vpl-csd-summer-ci": {
+    "display_name": ""
+  },
+  "vpl-csd-summer-pilot": {
+    "display_name": ""
+  },
+  "vpl-csd-summer-pilot-ci": {
+    "display_name": ""
+  },
+  "vpl-csp": {
+    "display_name": ""
+  },
+  "web-development": {
+    "display_name": "Web 開發",
+    "description": ""
+  },
+  "workshop-gamelab": {
+    "display_name": ""
+  },
+  "workshop-maker": {
+    "display_name": ""
+  },
+  "yaddayadda": {
+    "display_name": ""
+  }
+}

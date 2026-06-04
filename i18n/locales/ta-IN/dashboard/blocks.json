@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "புதியதாக்கு {ANIMATION_NAME}ஸ்பிரைட் மணிக்கு {LOCATION}"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "மிகச்சிறியது ",
+        "0.75": "சிறிய ",
+        "1.00": "ஊடகம்",
+        "2.00": "பெரிய",
+        "3.00": ""
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "மிகச்சிறியது ",
+        "0.75": "சிறிய ",
+        "1.00": "ஊடகம்",
+        "2.00": "பெரிய",
+        "3.00": ""
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": ""
+  },
+  "Dancelab_alternateMoves": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "எல்லாம்",
+        "\"ALIEN\"": "ஏலியன்கள்",
+        "\"BEAR\"": "கரடிகள்",
+        "\"CAT\"": "பூனைகள்",
+        "\"DOG\"": "நாய்கள்",
+        "\"DUCK\"": "வாத்துகள்",
+        "\"FROG\"": "தவளைகள்",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன் ஆப்பிள்கள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்கள்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "பாடி ரோல்",
+        "MOVES.ClapHigh": "உயரே கைதட்டுக",
+        "MOVES.Dab": "டாப்",
+        "MOVES.DoubleJam": "டபுள் டவுன்",
+        "MOVES.Drop": "ட்ராப்",
+        "MOVES.Floss": "ஃப்ளாஸ்",
+        "MOVES.Fresh": "ஃப்ரெஷ்",
+        "MOVES.Clown": "கங்கனம்",
+        "MOVES.Kick": "ஸ்டார்",
+        "MOVES.ThisOrThat": "இது அல்லது அது",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "எதுவுமில்லை"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "பாடி ரோல்",
+        "MOVES.ClapHigh": "உயரே கைதட்டுக",
+        "MOVES.Dab": "டாப்",
+        "MOVES.DoubleJam": "டபுள் டவுன்",
+        "MOVES.Drop": "ட்ராப்",
+        "MOVES.Floss": "ஃப்ளாஸ்",
+        "MOVES.Fresh": "ஃப்ரெஷ்",
+        "MOVES.Clown": "கங்கனம்",
+        "MOVES.Kick": "ஸ்டார்",
+        "MOVES.ThisOrThat": "இது அல்லது அது",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "எதுவுமில்லை"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "இதற்குப்பின் {TIMESTAMP} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "அளவீடுகள்",
+        "\"seconds\"": "விநாடிகள்"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "அளவீடுகள்",
+        "\"seconds\"": "விநாடிகள்"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "மாற்றுக {COLOR} {METHOD} இதனால் {AMOUNT}",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "ஹ்யூ",
+        "\"saturation\"": "சாச்சுரேஷன் (நிற ஆழம்)",
+        "\"brightness\"": "பிரைட்னஸ் (வெளிர்தன்மை)"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "{GROUP} செய்க {MOVE} {DIR} எப்போதும்",
+    "options": {
+      "GROUP": {
+        "sprites": "எல்லாம்",
+        "\"ALIEN\"": "ஏலியன்கள்",
+        "\"BEAR\"": "கரடிகள்",
+        "\"CAT\"": "பூனைகள்",
+        "\"DOG\"": "நாய்கள்",
+        "\"DUCK\"": "வாத்துகள்",
+        "\"FROG\"": "தவளைகள்",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன் ஆப்பிள்கள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்கள்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      },
+      "MOVE": {
+        "\"next\"": "(அடுத்த)",
+        "\"prev\"": "(முந்தைய)",
+        "\"rand\"": "(ரான்டம்)",
+        "MOVES.Roll": "பாடி ரோல்",
+        "MOVES.ClapHigh": "உயரே கைதட்டுக",
+        "MOVES.Dab": "டாப்",
+        "MOVES.DoubleJam": "டபுள் டவுன்",
+        "MOVES.Drop": "ட்ராப்",
+        "MOVES.Floss": "ஃப்ளாஸ்",
+        "MOVES.Fresh": "ஃப்ரெஷ்",
+        "MOVES.Clown": "கங்கனம்",
+        "MOVES.Kick": "ஸ்டார்",
+        "MOVES.ThisOrThat": "இது அல்லது அது",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "எதுவுமில்லை"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "{GROUP} செய்க {MOVE} {DIR} எப்போதும்",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "பூனைகள்",
+        "\"SLOTH\"": ""
+      },
+      "MOVE": {
+        "MOVES.Roll": "பாடி ரோல்",
+        "MOVES.ClapHigh": "உயரே கைதட்டுக",
+        "MOVES.Dab": "டாப்",
+        "MOVES.DoubleJam": "டபுள் டவுன்",
+        "MOVES.Drop": "ட்ராப்",
+        "MOVES.Floss": "ஃப்ளாஸ்",
+        "MOVES.Fresh": "ஃப்ரெஷ்",
+        "MOVES.Clown": "கங்கனம்",
+        "MOVES.Kick": "ஸ்டார்",
+        "MOVES.ThisOrThat": "இது அல்லது அது",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "எதுவுமில்லை",
+        "\"next\"": "(அடுத்த)",
+        "\"prev\"": "(முந்தைய)",
+        "\"rand\"": "(ரான்டம்)"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "{SPRITE} செய்க {MOVE} {DIR} எப்போதும்",
+    "options": {
+      "MOVE": {
+        "\"next\"": "(அடுத்த)",
+        "\"prev\"": "(முந்தைய)",
+        "\"rand\"": "(ரான்டம்)",
+        "MOVES.Roll": "பாடி ரோல்",
+        "MOVES.ClapHigh": "உயரே கைதட்டுக",
+        "MOVES.Dab": "டாப்",
+        "MOVES.DoubleJam": "டபுள் டவுன்",
+        "MOVES.Drop": "ட்ராப்",
+        "MOVES.Floss": "ஃப்ளாஸ்",
+        "MOVES.Fresh": "ஃப்ரெஷ்",
+        "MOVES.Clown": "கங்கனம்",
+        "MOVES.Kick": "ஸ்டார்",
+        "MOVES.ThisOrThat": "இது அல்லது அது",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "எதுவுமில்லை"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "மாற்றவும் {SPRITE} {PROPERTY} இந்த அளவிற்கு {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"width\"": "அகலம்",
+        "\"height\"": "உயரம்",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "கிடைமட்ட அமைவிடம்",
+        "\"y\"": "செங்குத்து அமைவிடம்"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "மாற்றவும் {GROUP} {PROPERTY} இந்த அளவிற்கு {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "எல்லாம்",
+        "\"ALIEN\"": "ஏலியன்கள்",
+        "\"BEAR\"": "கரடிகள்",
+        "\"CAT\"": "பூனைகள்",
+        "\"DOG\"": "நாய்கள்",
+        "\"DUCK\"": "வாத்துகள்",
+        "\"FROG\"": "தவளைகள்",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன் ஆப்பிள்கள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்கள்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      },
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"width\"": "அகலம்",
+        "\"height\"": "உயரம்",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "கிடைமட்ட அமைவிடம்",
+        "\"y\"": "செங்குத்து அமைவிடம்"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "{GROUP} ஒருமுறை {MOVE} {DIR} செய்யவும்",
+    "options": {
+      "GROUP": {
+        "sprites": "எல்லாம்",
+        "\"ALIEN\"": "ஏலியன்கள்",
+        "\"BEAR\"": "கரடிகள்",
+        "\"CAT\"": "பூனைகள்",
+        "\"DOG\"": "நாய்கள்",
+        "\"DUCK\"": "வாத்துகள்",
+        "\"FROG\"": "தவளைகள்",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன் ஆப்பிள்கள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்கள்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      },
+      "MOVE": {
+        "\"rand\"": "(ரான்டம்)",
+        "MOVES.XBend": "வளைக்கவும்",
+        "MOVES.Roll": "பாடி ரோல்",
+        "MOVES.XClapSide": "கைதட்டவும்",
+        "MOVES.ClapHigh": "உயரே கைதட்டுக",
+        "MOVES.Dab": "டாப்",
+        "MOVES.XFever": "டிஸ்கோ",
+        "MOVES.DoubleJam": "டபுள் டவுன்",
+        "MOVES.Drop": "ட்ராப்",
+        "MOVES.Floss": "ஃப்ளாஸ்",
+        "MOVES.Fresh": "ஃப்ரெஷ்",
+        "MOVES.Clown": "கங்கனம்",
+        "MOVES.XHeadHips": "தலை+ இடுப்பு",
+        "MOVES.XHop": "குதிக்கவும்",
+        "MOVES.XHighKick": "எத்தவும்",
+        "MOVES.XKnee": "மூட்டு",
+        "MOVES.XKneel": "மண்டியிடவும்",
+        "MOVES.XOle": "ஒலே",
+        "MOVES.XArmsSide": "ரீச்",
+        "MOVES.XSlide": "சறுக்கவும்",
+        "MOVES.Kick": "ஸ்டார்",
+        "MOVES.XArmsUp": "நீட்டவும்",
+        "MOVES.ThisOrThat": "இது அல்லது அது",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "எதுவுமில்லை"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "{SPRITE} ஒருமுறை {MOVE} {DIR} செய்யவும்",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "(ரான்டம்)",
+        "MOVES.XBend": "வளைக்கவும்",
+        "MOVES.Roll": "பாடி ரோல்",
+        "MOVES.XClapSide": "கைதட்டவும்",
+        "MOVES.ClapHigh": "உயரே கைதட்டுக",
+        "MOVES.Dab": "டாப்",
+        "MOVES.XFever": "டிஸ்கோ",
+        "MOVES.DoubleJam": "டபுள் டவுன்",
+        "MOVES.Drop": "ட்ராப்",
+        "MOVES.Floss": "ஃப்ளாஸ்",
+        "MOVES.Fresh": "ஃப்ரெஷ்",
+        "MOVES.Clown": "கங்கனம்",
+        "MOVES.XHeadHips": "தலை+ இடுப்பு",
+        "MOVES.XHop": "குதிக்கவும்",
+        "MOVES.XHighKick": "எத்தவும்",
+        "MOVES.XKnee": "மூட்டு",
+        "MOVES.XKneel": "மண்டியிடவும்",
+        "MOVES.XOle": "ஒலே",
+        "MOVES.XArmsSide": "ரீச்",
+        "MOVES.XSlide": "சறுக்கவும்",
+        "MOVES.Kick": "ஸ்டார்",
+        "MOVES.XArmsUp": "நீட்டவும்",
+        "MOVES.ThisOrThat": "இது அல்லது அது",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "எதுவுமில்லை"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "ஒவ்வொன்றையும் திரும்ப செய்யவும் {N} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "அளவீடுகள்",
+        "\"seconds\"": "விநாடிகள்"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "எடுக்க {RANGE}",
+    "options": {
+      "RANGE": {
+        "\"low\"": "பேஸ்",
+        "\"mid\"": "மிட்",
+        "\"high\"": "ட்ரெபில்"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "நடப்பு நேர அலகு {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "அளவீடுகள்",
+        "\"seconds\"": "விநாடிகள்"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "ஒருவேளை {SPRITE} {DANCE} செய்தால்\n{DO1} {DO2}",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "உயரே கைதட்டுக",
+        "MOVES.Clown": "கங்கனம்",
+        "MOVES.Dab": "டாப்",
+        "MOVES.DoubleJam": "டபுள் டவுன்",
+        "MOVES.Drop": "ட்ராப்",
+        "MOVES.Floss": "ஃப்ளாஸ்",
+        "MOVES.Fresh": "ஃப்ரெஷ்",
+        "MOVES.Roll": "பாடி ரோல்",
+        "MOVES.Kick": "ஸ்டார்",
+        "MOVES.ThisOrThat": "இது அல்லது அது",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "எதுவுமில்லை"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "{SPRITE} குதிக்கவும் {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "மேல்புறம்",
+        "{x: 200, y: 300}": "கீழ்புறம்",
+        "{x: 100, y: 200}": "இடது",
+        "{x: 300, y: 200}": "வலது",
+        "{x: 200, y: 200}": "மையம்",
+        "{x: 100, y: 100}": "மேல் இடது",
+        "{x: 300, y: 100}": "மேல் வலது\n",
+        "{x: 100, y: 300}": "கீழ் இடது\n",
+        "{x: 300, y: 300}": "கீழ் வலது\n",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "தொடர்பின்றி எடுக்கப்பட்ட"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "எல்லாம்",
+        "\"ALIEN\"": "ஏலியன்கள்",
+        "\"BEAR\"": "கரடிகள்",
+        "\"CAT\"": "பூனைகள்",
+        "\"DOG\"": "நாய்கள்",
+        "\"DUCK\"": "வாத்துகள்",
+        "\"FROG\"": "தவளைகள்",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன் ஆப்பிள்கள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்கள்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "மேல்புறம்",
+        "{x: 200, y: 300}": "கீழ்புறம்",
+        "{x: 100, y: 200}": "இடது",
+        "{x: 300, y: 200}": "வலது",
+        "{x: 200, y: 200}": "மையம்",
+        "{x: 100, y: 100}": "மேல் இடது",
+        "{x: 300, y: 100}": "மேல் வலது\n",
+        "{x: 100, y: 300}": "கீழ் இடது\n",
+        "{x: 300, y: 300}": "கீழ் வலது\n",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "தொடர்பின்றி எடுக்கப்பட்ட"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "{FORMAT} ஆக {GROUP}-ஐ தளவமைக்கவும்",
+    "options": {
+      "GROUP": {
+        "sprites": "எல்லாம்",
+        "\"ALIEN\"": "ஏலியன்கள்",
+        "\"BEAR\"": "கரடிகள்",
+        "\"CAT\"": "பூனைகள்",
+        "\"DOG\"": "நாய்கள்",
+        "\"DUCK\"": "வாத்துகள்",
+        "\"FROG\"": "தவளைகள்",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன் ஆப்பிள்கள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்கள்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      },
+      "FORMAT": {
+        "\"border\"": "பார்டர்",
+        "\"inner\"": "சதுரத்திற்குள்",
+        "\"diamond\"": "வைரம்",
+        "\"circle\"": "வட்டம்",
+        "\"grid\"": "கிரிட்",
+        "\"top\"": "",
+        "\"row\"": "வரிசை",
+        "\"bottom\"": "",
+        "\"left\"": "",
+        "\"column\"": "பத்தி",
+        "\"right\"": "",
+        "\"x\"": "கிரிஸ்-கிராஸ்",
+        "\"plus\"": "ப்ளஸ்",
+        "\"spiral\"": "சுருள்",
+        "\"infinity\"": "",
+        "\"random\"": "தொடர்பின்றி எடுக்கப்பட்ட"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "வேற்றுகிரகத்துவாசி",
+        "\"BEAR\"": "கரடி",
+        "\"CAT\"": "பூனை",
+        "\"DOG\"": "நாய்",
+        "\"DUCK\"": "வாத்து",
+        "\"FROG\"": "தவளை",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன்ஆப்பிள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "மேல்புறம்",
+        "{x: 200, y: 300}": "கீழ்புறம்",
+        "{x: 100, y: 200}": "இடது",
+        "{x: 300, y: 200}": "வலது",
+        "{x: 200, y: 200}": "மையம்",
+        "{x: 100, y: 100}": "மேல் இடது",
+        "{x: 300, y: 100}": "மேல் வலது\n",
+        "{x: 100, y: 300}": "கீழ் இடது\n",
+        "{x: 300, y: 300}": "கீழ் வலது\n",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "தொடர்பின்றி எடுக்கப்பட்ட"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "ஒரு புதிய {COSTUME} உருவாக்கவும்\n {NAME} ஐ {LOCATION} ல் அழைத்தேன்",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "வேற்றுகிரகத்துவாசி",
+        "\"BEAR\"": "கரடி",
+        "\"CAT\"": "பூனை",
+        "\"DOG\"": "நாய்",
+        "\"DUCK\"": "வாத்து",
+        "\"FROG\"": "தவளை",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன்ஆப்பிள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "மேல்புறம்",
+        "{x: 200, y: 300}": "கீழ்புறம்",
+        "{x: 100, y: 200}": "இடது",
+        "{x: 300, y: 200}": "வலது",
+        "{x: 200, y: 200}": "மையம்",
+        "{x: 100, y: 100}": "மேல் இடது",
+        "{x: 300, y: 100}": "மேல் வலது\n",
+        "{x: 100, y: 300}": "கீழ் இடது\n",
+        "{x: 300, y: 300}": "கீழ் வலது\n",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "தொடர்பின்றி எடுக்கப்பட்ட"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "{N} புதிய {COSTUME} உருவாக்கவும்\nஒரு {LAYOUT}-ல்",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "ஏலியன்கள்",
+        "\"BEAR\"": "கரடிகள்",
+        "\"CAT\"": "பூனைகள்",
+        "\"DOG\"": "நாய்கள்",
+        "\"DUCK\"": "வாத்துகள்",
+        "\"FROG\"": "தவளைகள்",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன் ஆப்பிள்கள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்கள்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      },
+      "LAYOUT": {
+        "\"border\"": "பார்டர்",
+        "\"inner\"": "சதுரத்திற்குள்",
+        "\"diamond\"": "வைரம்",
+        "\"circle\"": "வட்டம்",
+        "\"grid\"": "கிரிட்",
+        "\"top\"": "",
+        "\"row\"": "வரிசை",
+        "\"bottom\"": "",
+        "\"left\"": "",
+        "\"column\"": "பத்தி",
+        "\"right\"": "",
+        "\"x\"": "கிரிஸ்-கிராஸ்",
+        "\"plus\"": "ப்ளஸ்",
+        "\"spiral\"": "சுருள்",
+        "\"infinity\"": "",
+        "\"random\"": "தொடர்பின்றி எடுக்கப்பட்ட"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": "{COLOR1} மற்றும் {COLOR2} –ஐ கலக்கவும்"
+  },
+  "Dancelab_randomColor": {
+    "text": "ஏதாவது ஒரு நிறம்"
+  },
+  "Dancelab_setBackground": {
+    "text": "பின்னணி வண்ணத்தை மாற்றவும் {COLOR}"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "பின்னணி எஃபெக்டடை அமைக்கவும்\n{EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "எதுவுமில்லை",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "(ரான்டம்)",
+        "\"circles\"": "வட்டங்கள்",
+        "\"color_cycle\"": "வண்ணங்கள்",
+        "\"diamonds\"": "டயமன்ட்ஸ்",
+        "\"disco_ball\"": "டிஸ்கோ பால்",
+        "\"fireworks\"": "ஃபயர்ஒர்க்ஸ்",
+        "\"swirl\"": "ஹிப்னோ",
+        "\"kaleidoscope\"": "கெலைடோஸ்கோப்",
+        "\"lasers\"": "லேசர் டான்ஸ் தளம்",
+        "\"splatter\"": "பெயின்ட் ஸ்பலாட்டர்",
+        "\"rainbow\"": "வானவில்",
+        "\"snowflakes\"": "பனி",
+        "\"text\"": "பாடல் பெயர்கள்",
+        "\"galaxy\"": "ஸ்பேஸ்",
+        "\"sparkles\"": "ஜொலிப்புகள்",
+        "\"spiral\"": "ஸ்பைரல்",
+        "\"disco\"": "சதுரங்கள்",
+        "\"stars\"": "நட்சத்திரங்கள்"
+      },
+      "PALETTE": {
+        "\"rave\"": "கருப்பு வெள்ளை",
+        "\"cool\"": "கூல்",
+        "\"electronic\"": "எலக்ட்ரானிக்",
+        "\"iceCream\"": "ஐஸ்க்ரீம்",
+        "\"default\"": "லைட்",
+        "\"neon\"": "நியான்",
+        "\"tropical\"": "டிராபிகல்",
+        "\"vintage\"": "வின்டேஜ்",
+        "\"warm\"": "வ"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "பின்னணி எஃபெக்டடை அமைக்கவும்\n {PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "எதுவுமில்லை",
+        "\"rand\"": "(ரான்டம்)",
+        "\"circles\"": "வட்டங்கள்",
+        "\"quads\"": "கோணங்கள்",
+        "\"color_cycle\"": "வண்ணங்கள்",
+        "\"diamonds\"": "டயமன்ட்ஸ்",
+        "\"disco_ball\"": "டிஸ்கோ பால்",
+        "\"fireworks\"": "ஃபயர்ஒர்க்ஸ்",
+        "\"flowers\"": "மலர்கள்\n",
+        "\"growing_stars\"": "வளரும் நட்சத்திரங்கள்",
+        "\"higher_power\"": "",
+        "\"swirl\"": "ஹிப்னோ",
+        "\"kaleidoscope\"": "கெலைடோஸ்கோப்",
+        "\"lasers\"": "லேசர் டான்ஸ் தளம்",
+        "\"splatter\"": "பெயின்ட் ஸ்பலாட்டர்",
+        "\"rainbow\"": "வானவில்",
+        "\"ripples_random\"": "தொடர்பற்ற சிற்றலைகள்\n",
+        "\"ripples\"": "சிற்றலைகள்\n",
+        "\"snowflakes\"": "பனி",
+        "\"text\"": "பாடல் பெயர்கள்",
+        "\"squiggles\"": "சிறு வளை கோடுகள்\n",
+        "\"galaxy\"": "ஸ்பேஸ்",
+        "\"sparkles\"": "ஜொலிப்புகள்",
+        "\"spiral\"": "ஸ்பைரல்",
+        "\"disco\"": "சதுரங்கள்",
+        "\"stars\"": "நட்சத்திரங்கள்",
+        "\"music_wave\"": "அலைகள்"
+      },
+      "PALETTE": {
+        "\"rave\"": "கருப்பு வெள்ளை",
+        "\"cool\"": "கூல்",
+        "\"electronic\"": "எலக்ட்ரானிக்",
+        "\"iceCream\"": "ஐஸ்க்ரீம்",
+        "\"default\"": "லைட்",
+        "\"neon\"": "நியான்",
+        "\"tropical\"": "டிராபிகல்",
+        "\"vintage\"": "வின்டேஜ்",
+        "\"warm\"": "வ"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "பின்னணி எஃபெக்டடை அமைக்கவும்\n {PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "எதுவுமில்லை",
+        "\"rand\"": "(ரான்டம்)",
+        "\"quads\"": "கோணங்கள்",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "வட்டங்கள்",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "வண்ணங்கள்",
+        "\"diamonds\"": "டயமன்ட்ஸ்",
+        "\"disco_ball\"": "டிஸ்கோ பால்",
+        "\"fireworks\"": "ஃபயர்ஒர்க்ஸ்",
+        "\"flowers\"": "மலர்கள்\n",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "வளரும் நட்சத்திரங்கள்",
+        "\"higher_power\"": "",
+        "\"swirl\"": "ஹிப்னோ",
+        "\"kaleidoscope\"": "கெலைடோஸ்கோப்",
+        "\"lasers\"": "லேசர் டான்ஸ் தளம்",
+        "\"splatter\"": "பெயின்ட் ஸ்பலாட்டர்",
+        "\"rainbow\"": "வானவில்",
+        "\"ripples_random\"": "தொடர்பற்ற சிற்றலைகள்\n",
+        "\"ripples\"": "சிற்றலைகள்\n",
+        "\"snowflakes\"": "பனி",
+        "\"text\"": "பாடல் பெயர்கள்",
+        "\"galaxy\"": "ஸ்பேஸ்",
+        "\"sparkles\"": "ஜொலிப்புகள்",
+        "\"spiral\"": "ஸ்பைரல்",
+        "\"disco\"": "சதுரங்கள்",
+        "\"squiggles\"": "சிறு வளை கோடுகள்\n",
+        "\"starburst\"": "",
+        "\"stars\"": "நட்சத்திரங்கள்",
+        "\"music_wave\"": "அலைகள்"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "கருப்பு வெள்ளை",
+        "\"cool\"": "கூல்",
+        "\"electronic\"": "எலக்ட்ரானிக்",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "ஐஸ்க்ரீம்",
+        "\"default\"": "லைட்",
+        "\"neon\"": "நியான்",
+        "\"ocean\"": "கடல்",
+        "\"rainbow\"": "வானவில்",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "டிராபிகல்",
+        "\"twinkling\"": "",
+        "\"vintage\"": "வின்டேஜ்",
+        "\"warm\"": "வ",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "{SPRITE} ன் நடன வேகத்தை {SPEED} ஆக்கவும்",
+    "options": {
+      "SPEED": {
+        "4": "அதிக வேகம்",
+        "2": "வேகமாக",
+        "1": "வழக்கமான",
+        "0.5": "வேகக் குறைவு",
+        "0.25": "வேகம் மிகக்குறைவு"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "{GROUP} ன் நடன வேகத்தை {SPEED} ஆக்கவும்",
+    "options": {
+      "GROUP": {
+        "sprites": "எல்லாம்",
+        "\"ALIEN\"": "ஏலியன்கள்",
+        "\"BEAR\"": "கரடிகள்",
+        "\"CAT\"": "பூனைகள்",
+        "\"DOG\"": "நாய்கள்",
+        "\"DUCK\"": "வாத்துகள்",
+        "\"FROG\"": "தவளைகள்",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன் ஆப்பிள்கள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்கள்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      },
+      "SPEED": {
+        "4": "அதிக வேகம்",
+        "2": "வேகமாக",
+        "1": "வழக்கமான",
+        "0.5": "வேகக் குறைவு",
+        "0.25": "வேகம் மிகக்குறைவு"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "முன்னணி எஃபெக்டை அமைக்கவும் {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "எதுவுமில்லை",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "(ரான்டம்)",
+        "\"bubbles\"": "குமிழிகள்",
+        "\"confetti\"": "கான்ஃபெடி",
+        "\"hearts_red\"": "இதயங்கள்",
+        "\"music_notes\"": "இசைக் குறிப்புகள்",
+        "\"pineapples\"": "பைன் ஆப்பிள்கள்",
+        "\"pizzas\"": "பீட்சாக்கள்",
+        "\"smiling_poop\"": "பூப்",
+        "\"rain\"": "மழை",
+        "\"floating_rainbows\"": "வானவில்கள்",
+        "\"smile_face\"": "ஸ்மைல்ஸ்",
+        "\"spotlight\"": "ஸ்பாட்லைட்",
+        "\"color_lights\"": "மேடை லைட்கள்",
+        "\"raining_tacos\"": "டாகோஸ்"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "முன்னணி எஃபெக்டை அமைக்கவும் {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "எதுவுமில்லை",
+        "\"rand\"": "(ரான்டம்)",
+        "\"bubbles\"": "குமிழிகள்",
+        "\"hearts_colorful\"": "",
+        "\"confetti\"": "கான்ஃபெடி",
+        "\"emojis\"": "",
+        "\"hearts_red\"": "இதயங்கள்",
+        "\"music_notes\"": "இசைக் குறிப்புகள்",
+        "\"paint_drip\"": "",
+        "\"pineapples\"": "பைன் ஆப்பிள்கள்",
+        "\"pizzas\"": "பீட்சாக்கள்",
+        "\"smiling_poop\"": "பூப்",
+        "\"rain\"": "மழை",
+        "\"floating_rainbows\"": "வானவில்கள்",
+        "\"smile_face\"": "ஸ்மைல்ஸ்",
+        "\"spotlight\"": "ஸ்பாட்லைட்",
+        "\"color_lights\"": "மேடை லைட்கள்",
+        "\"exploding_stars\"": "",
+        "\"raining_tacos\"": "டாகோஸ்"
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "பாடி ரோல்",
+        "\"clap_high\"": "உயரே கைதட்டுக",
+        "\"dab\"": "டாப்",
+        "\"double_jam\"": "டபுள் டவுன்",
+        "\"drop\"": "ட்ராப்",
+        "\"floss\"": "ஃப்ளாஸ்",
+        "\"fresh\"": "ஃப்ரெஷ்",
+        "\"clown\"": "கங்கனம்",
+        "\"kick\"": "ஸ்டார்",
+        "\"this_or_that\"": "இது அல்லது அது",
+        "\"thriller\"": "",
+        "\"rest\"": "எதுவுமில்லை"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "{SPRITE} {PROPERTY} ஐ {VAL} ஆக்கவும் ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"width\"": "அகலம்",
+        "\"height\"": "உயரம்",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "கிடைமட்ட அமைவிடம்",
+        "\"y\"": "செங்குத்து அமைவிடம்"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "{GROUP} {PROPERTY} ஐ {VAL} ஆக்கவும்",
+    "options": {
+      "GROUP": {
+        "sprites": "எல்லாம்",
+        "\"ALIEN\"": "ஏலியன்கள்",
+        "\"BEAR\"": "கரடிகள்",
+        "\"CAT\"": "பூனைகள்",
+        "\"DOG\"": "நாய்கள்",
+        "\"DUCK\"": "வாத்துகள்",
+        "\"FROG\"": "தவளைகள்",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன் ஆப்பிள்கள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்கள்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      },
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"width\"": "அகலம்",
+        "\"height\"": "உயரம்",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "கிடைமட்ட அமைவிடம்",
+        "\"y\"": "செங்குத்து அமைவிடம்",
+        "\"tint\"": "டின்ட்"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "{SPRITE} {PROPERTY} ஐ ரேன்டம் ஆக்கவும்",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"width\"": "அகலம்",
+        "\"height\"": "உயரம்",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "கிடைமட்ட அமைவிடம்",
+        "\"y\"": "செங்குத்து அமைவிடம்",
+        "\"tint\"": "டின்ட்"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "{GROUP} {PROPERTY} ஐ ரேன்டம் ஆக்கவும்",
+    "options": {
+      "GROUP": {
+        "sprites": "எல்லாம்",
+        "\"ALIEN\"": "ஏலியன்கள்",
+        "\"BEAR\"": "கரடிகள்",
+        "\"CAT\"": "பூனைகள்",
+        "\"DOG\"": "நாய்கள்",
+        "\"DUCK\"": "வாத்துகள்",
+        "\"FROG\"": "தவளைகள்",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன் ஆப்பிள்கள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்கள்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      },
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"width\"": "அகலம்",
+        "\"height\"": "உயரம்",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "கிடைமட்ட அமைவிடம்",
+        "\"y\"": "செங்குத்து அமைவிடம்",
+        "\"tint\"": "டின்ட்"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "{SPRITE} ன் டின்ட்டை {VAL} ஆக்கவும்"
+  },
+  "Dancelab_setTintEach": {
+    "text": "{THIS} ன் டின்ட்டை {VAL} ஆக்கவும்",
+    "options": {
+      "THIS": {
+        "sprites": "எல்லாம்",
+        "\"ALIEN\"": "ஏலியன்கள்",
+        "\"BEAR\"": "கரடிகள்",
+        "\"CAT\"": "பூனைகள்",
+        "\"DOG\"": "நாய்கள்",
+        "\"DUCK\"": "வாத்துகள்",
+        "\"FROG\"": "தவளைகள்",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன் ஆப்பிள்கள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்கள்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "{THIS} ன் டின்ட்டை {VAL} ஆக்கவும்",
+    "options": {
+      "THIS": {
+        "sprites": "எல்லாம்",
+        "\"ALIEN\"": "ஏலியன்கள்",
+        "\"BEAR\"": "கரடிகள்",
+        "\"CAT\"": "பூனைகள்",
+        "\"DOG\"": "நாய்கள்",
+        "\"DUCK\"": "வாத்துகள்",
+        "\"FROG\"": "தவளைகள்",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன் ஆப்பிள்கள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்கள்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "{SPRITE} ன் டின்ட்டை {VAL} ஆக்கவும்"
+  },
+  "Dancelab_setVisible": {
+    "text": "{SPRITE} ஐ {VISIBILITY} க்கு தெரியும்படி செய்யவும்",
+    "options": {
+      "VISIBILITY": {
+        "true": "தெரியும்படி இருப்பது",
+        "false": "தெரியாமல் இருப்பது"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "{THIS} ன் தோற்றத்தை {VISIBILITY} க்கு தெரியும்படி செய்யவும்",
+    "options": {
+      "THIS": {
+        "sprites": "எல்லாம்",
+        "\"ALIEN\"": "ஏலியன்கள்",
+        "\"BEAR\"": "கரடிகள்",
+        "\"CAT\"": "பூனைகள்",
+        "\"DOG\"": "நாய்கள்",
+        "\"DUCK\"": "வாத்துகள்",
+        "\"FROG\"": "தவளைகள்",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன் ஆப்பிள்கள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்கள்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      },
+      "VISIBILITY": {
+        "true": "தெரியும்படி இருப்பது",
+        "false": "தெரியாமல் இருப்பது"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "{RANGE} ஐ தொடர்ந்து {PROPERTY} ஐ {SPRITE} தொடங்குக",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"width\"": "அகலம்",
+        "\"height\"": "உயரம்",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "கிடைமட்ட அமைவிடம்",
+        "\"y\"": "செங்குத்து அமைவிடம்",
+        "\"tint\"": "டின்ட்"
+      },
+      "RANGE": {
+        "\"bass\"": "பேஸ்",
+        "\"mid\"": "மிட்",
+        "\"treble\"": "ட்ரெபில்"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "எல்லாம்",
+        "\"ALIEN\"": "ஏலியன்கள்",
+        "\"BEAR\"": "கரடிகள்",
+        "\"CAT\"": "பூனைகள்",
+        "\"DOG\"": "நாய்கள்",
+        "\"DUCK\"": "வாத்துகள்",
+        "\"FROG\"": "தவளைகள்",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன் ஆப்பிள்கள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்கள்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      },
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"width\"": "அகலம்",
+        "\"height\"": "உயரம்",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "கிடைமட்ட அமைவிடம்",
+        "\"y\"": "செங்குத்து அமைவிடம்",
+        "\"tint\"": "டின்ட்"
+      },
+      "RANGE": {
+        "\"bass\"": "பேஸ்",
+        "\"mid\"": "மிட்",
+        "\"treble\"": "ட்ரெபில்"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "{RANGE} ஐ தொடர்ந்து {PROPERTY} ஐ {SPRITE} நிற்க",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"width\"": "அகலம்",
+        "\"height\"": "உயரம்",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "கிடைமட்ட அமைவிடம்",
+        "\"y\"": "செங்குத்து அமைவிடம்",
+        "\"direction\"": "நகர்வு திசை",
+        "\"tint\"": "டின்ட்"
+      },
+      "RANGE": {
+        "\"bass\"": "பேஸ்",
+        "\"mid\"": "மிட்",
+        "\"treble\"": "ட்ரெபில்"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "எல்லாம்",
+        "\"ALIEN\"": "ஏலியன்கள்",
+        "\"BEAR\"": "கரடிகள்",
+        "\"CAT\"": "பூனைகள்",
+        "\"DOG\"": "நாய்கள்",
+        "\"DUCK\"": "வாத்துகள்",
+        "\"FROG\"": "தவளைகள்",
+        "\"MOOSE\"": "மூஸ்",
+        "\"PINEAPPLE\"": "பைன் ஆப்பிள்கள்",
+        "\"ROBOT\"": "ரோபோக்கள்",
+        "\"SHARK\"": "சுறாமீன்கள்",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "யூனிகார்ன்கள்"
+      },
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"width\"": "அகலம்",
+        "\"height\"": "உயரம்",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "கிடைமட்ட அமைவிடம்",
+        "\"y\"": "செங்குத்து அமைவிடம்",
+        "\"direction\"": "நகர்வு திசை",
+        "\"tint\"": "டின்ட்"
+      },
+      "RANGE": {
+        "\"bass\"": "பேஸ்",
+        "\"mid\"": "மிட்",
+        "\"treble\"": "ட்ரெபில்"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "அலைகள்",
+        "\"ripples\"": "சிற்றலைகள்\n",
+        "\"ripples_random\"": "தொடர்பற்ற சிற்றலைகள்\n",
+        "\"quads\"": "கோணங்கள்",
+        "\"flowers\"": "மலர்கள்\n",
+        "\"popsicles\"": "",
+        "\"squiggles\"": "சிறு வளை கோடுகள்\n",
+        "\"growing_stars\"": "வளரும் நட்சத்திரங்கள்",
+        "\"emojis\"": "",
+        "\"hearts_colorful\"": "இதயங்கள்",
+        "\"paint_drio\"": "",
+        "\"exploding_stars\"": "",
+        "\"row_top\"": "",
+        "\"row_bottom\"": "",
+        "\"column_left\"": "",
+        "\"column_right\"": "",
+        "\"diamond\"": "வைரம்",
+        "\"mural\"": "",
+        "\"safari\"": "",
+        "\"network\"": "",
+        "\"highway\"": "",
+        "\"stream\"": "",
+        "\"tile\"": "",
+        "\"shadow\"": "",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "{KEY} அழுத்தப்படுகையில்",
+    "options": {
+      "KEY": {
+        "\"up\"": "மேலே",
+        "\"left\"": "இடது",
+        "\"down\"": "கீழே",
+        "\"right\"": "வலது",
+        "\"space\"": "வெளி",
+        "\"enter\"": "என்டர்",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "{RANGE} ஆகையில் பீக்",
+    "options": {
+      "RANGE": {
+        "0": "பேஸ்",
+        "1": "மிட்",
+        "2": "ட்ரெபில்"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "செட்அப்"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "செட்அப்"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "",
+        "\"hammer\"": "",
+        "\"peas\"": ""
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "நுண்ணோக்கி {INPUT1}உள்ளது",
+    "options": {
+      "INPUT1": {
+        "1": "எலுமிச்சை சாறு",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "விளைவு {EFFECT}செய்ய",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "குமிழிகள்",
+        "\"confetti\"": "கான்ஃபெடி",
+        "\"hearts\"": "இதயங்கள்",
+        "\"emojis\"": "மகிழ்ச்சியான எமோஜிகள் ",
+        "\"rain\"": "மழை",
+        "\"starburst\"": "",
+        "\"glass\"": "நொறுங்கும் கண்ணாடி ",
+        "\"twinkling\"": "மின்னும் "
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "எலுமிச்சை சாறு",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "பெரிய",
+        "\"small\"": "சிறிய "
+      },
+      "COLOR": {
+        "\"blue\"": "நீலம்",
+        "\"red\"": "சிவப்பு"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": "{SPRITE1COSTUME} உடன் {VAR1} தொடர்பு கொள்ளவும்"
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": "செய்ய {NUM} புதிய {ANIMATION_NAME} உருவங்களுக்கு  {BEHAVIOR}"
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": "பிரதிநிதித்துவம் {NUM} புதிய {ANIMATION_NAME} உருவங்களுக்கு [BEHAVIOR][2]"
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": "{SPRITE} சொல் {TEXT1}"
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "குறைவு",
+        "-0.5": "ஊடகம்",
+        "-1": "உயரமான"
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "ஒலி விளையாட்டு {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "போயிங்",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "நீர்க்குமிழி",
+        "'sound://category_collect/clicky_crunch.mp3'": "கிரஞ்ச்",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "யாழ் இசைகருவி",
+        "'sound://category_digital/jump_7.mp3'": "குதி",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "மந்திர எழுத்துப்பிழை",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "பாப் ",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "நட்சத்திர தூசி ",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "டோனல் ஹிட் ",
+        "'sound://category_collect/trill_stings.mp3'": "தில்லுமுல்லு ",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "மின்னும் "
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "சிறிய ",
+        "13": "ஊடகம்",
+        "17": "பெரிய "
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "ஆட்டகாரன்",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "ஆட்டகாரன்",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "ஆட்டகாரன்",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "ஸ்பிரைட்{SPRITE}தொடக்கம்{BEHAVIOR}"
+  },
+  "gamelab_addTarget": {
+    "text": "{SPRITE}இலக்கை அடைகிறது{TARGET}க்கு{OPT}",
+    "options": {
+      "OPT": {
+        "\"follow\"": "பின்பற்றவும் ",
+        "\"avoid\"": "தவிர்க்கவும்"
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "இல்{N} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "விநாடிகள்",
+        "\"frames\"": "சட்டங்கள் "
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": "இலக்குகளைத் தவிர்ப்பது "
+  },
+  "gamelab_beginCollectingData": {
+    "text": "begin collecting data {BREAK}மதிப்பு{VALUE}முத்திரையுடன்{LABEL}"
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": "{SPRITE}துள்ளுகிறது{TARGET}"
+  },
+  "gamelab_changePropBy": {
+    "text": "மாற்றவும் {SPRITE} {PROPERTY} இந்த அளவிற்கு {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "x பொசிஷன்",
+        "\"y\"": "y பொசிஷன்",
+        "\"direction\"": "நகர்வு திசை",
+        "\"speed\"": "வேகம்"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION}{SPRITE1}தொடுகிறது{SPRITE2}",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "எப்போது",
+        "\"while\"": "எப்பொழுது"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "பொழுது{SPRITE}கிளிக் செய்த"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "வலதுபுறம் சுழல்கிறது  ",
+        "new Behavior(spinning_left, [])": "இடதுபுறமாக சுழல்கிறது",
+        "new Behavior(fluttering, [])": "படபடக்கும் ",
+        "new Behavior(jittering, [])": "நடுக்கம் ",
+        "new Behavior(wobbling, [])": "தள்ளாட்டம்",
+        "new Behavior(wandering, [])": "அலைந்து திரிதல்",
+        "new Behavior(patrolling, [])": "ரோந்து",
+        "new Behavior(moving_west_and_looping, [])": "மேற்கு நோக்கி நகர்ந்து வளையும்",
+        "new Behavior(moving_east_and_looping, [])": "கிழக்கு நோக்கி நகர்ந்து வளையும் ",
+        "new Behavior(moving_north_and_looping, [])": "வடக்கே நகர்ந்து வளையும்",
+        "new Behavior(moving_south_and_looping, [])": "தெற்கே நகர்ந்து வளையும்"
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "கருத்து:{COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": "number of{SPRITE}"
+  },
+  "gamelab_createNewSprite": {
+    "text": "ஒரு புதிய மனிதனை உருவாக்குங்கள்\nஅழைக்கப்பட்டது{NAME}\nஆடையுடன்{COSTUME}\nஇல்{LOCATION}"
+  },
+  "gamelab_destroy": {
+    "text": "அகற்று {THIS}"
+  },
+  "gamelab_draggable": {
+    "text": "இழுக்கப்படக்கூடியது"
+  },
+  "gamelab_drawLine": {
+    "text": "கோடு வரைக {COLOR}  {LOC1}  {LOC2}"
+  },
+  "gamelab_edgesDisplace": {
+    "text": "விளிம்புகள் தொகுதி {SPRITE} நகரும் இருந்து"
+  },
+  "gamelab_everyInterval": {
+    "text": "ஒவ்வொன்றையும் திரும்ப செய்யவும் {N} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "விநாடிகள்",
+        "\"frames\"": "சட்டங்கள் "
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": "பின்வரும் இலக்குகள்"
+  },
+  "gamelab_getAllSprites": {
+    "text": "அனைத்து உருவங்கள்"
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "x பொசிஷன்",
+        "\"y\"": "y பொசிஷன்",
+        "\"direction\"": "நகர்வு திசை",
+        "\"tint\"": "டின்ட்",
+        "\"speed\"": "வேகம்"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "{CHOICE} ஸ்பிரைட்",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "இது",
+        "\"other\"": "மற்றவை"
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "நேரம் {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "விநாடிகள்",
+        "\"frames\"": "சட்டங்கள் "
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": "{SPRITE} சறுக்கி {LOCATION}"
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "தலைப்பு திரையை மறை "
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": "என்றால் {NUM} = {VAL}\n{STATEMENT}"
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": "{SPRITE} ஆடை என்பது {COSTUME}"
+  },
+  "gamelab_isKeyPressed": {
+    "text": "{KEY} அழுத்தப்படுகிறது",
+    "options": {
+      "KEY": {
+        "\"up\"": "மேலே",
+        "\"down\"": "கீழே",
+        "\"left\"": "இடது",
+        "\"right\"": "வலது",
+        "\"space\"": "வெளி",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} விளிம்புகளைத் தொடுகிறது"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": "{SPRITE} தொடுகிறது {TARGET} "
+  },
+  "gamelab_jumpTo": {
+    "text": "{SPRITE} குதிக்கவும் {LOCATION}"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} {KEY} அழுத்தினார்",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "எப்போது",
+        "\"while\"": "எப்பொழுது"
+      },
+      "KEY": {
+        "\"up\"": "மேலே",
+        "\"down\"": "கீழே",
+        "\"left\"": "இடது",
+        "\"right\"": "வலது",
+        "\"space\"": "வெளி",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "{FORMAT} ஆக {GROUP}-ஐ தளவமைக்கவும்",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "பார்டர்",
+        "\"circle\"": "வட்டம்",
+        "\"grid\"": "கிரிட்",
+        "\"top\"": "",
+        "\"row\"": "வரிசை",
+        "\"bottom\"": "",
+        "\"left\"": "",
+        "\"column\"": "பத்தி",
+        "\"right\"": ""
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": "இடம் x: {X} y: {Y}"
+  },
+  "gamelab_locationModifier": {
+    "text": "{DISTANCE} பிக்சல்கள் {DIRECTION} இருந்த {LOCATION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "வடக்கு ",
+        "\"East\"": "கிழக்கு ",
+        "\"South\"": "தெற்கு ",
+        "\"West\"": "மேற்கு "
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "சுட்டி இடம் "
+  },
+  "gamelab_locationOf": {
+    "text": "இடம் {SPRITE}"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "உருவாக்க {EFFECT} விளைவு {NUM} {ANIMATION_NAME} உருவங்கள்",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "வெடி சிதறல்",
+        "\"pop\"": "பாப் ",
+        "\"rain\"": "மழை",
+        "\"spiral\"": "சுருள்"
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "புதியதாக்கு {ANIMATION_NAME}ஸ்பிரைட் மணிக்கு {LOCATION}"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "பார்டர்",
+        "\"circle\"": "வட்டம்",
+        "\"grid\"": "கிரிட்",
+        "\"top\"": "",
+        "\"row\"": "வரிசை",
+        "\"bottom\"": "",
+        "\"left\"": "",
+        "\"column\"": "பத்தி",
+        "\"right\"": ""
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": "புதிய {ANIMATION_NAME}உருவங்களை உருவாக்குங்கள் {NUM}"
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "எறிபொருளை உருவாக்கவும் \n{ANIMATION_NAME}இருந்து{LOCATION}வேகத்துடன்{SPEED}திசையில்{DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "270": "மேலே",
+        "90": "கீழே",
+        "180": "இடது",
+        "0": "வலது"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "செய்ய{NUM}புதிய{SIZE}{COSTUME}உருவங்கள்",
+    "options": {
+      "SIZE": {
+        "100": "பெரிய",
+        "50": "ஊடகம்",
+        "30": "சிறிய "
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "{SPRITE} முகம் {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "வலது",
+        "\"left\"": "இடது"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "சுட்டி இடம் "
+  },
+  "gamelab_moveBackward": {
+    "text": "நகர்வு {SPRITE} {DISTANCE} பிக்சல்கள் பின்னோக்கி"
+  },
+  "gamelab_moveForward": {
+    "text": "பிக்சல்களை {SPRITE} {DISTANCE} நகர்த்தவும்"
+  },
+  "gamelab_moveInDirection": {
+    "text": "பிக்சல்களை {SPRITE} {DISTANCE} நகர்த்தவும் {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "வடக்கு ",
+        "\"East\"": "கிழக்கு ",
+        "\"South\"": "தெற்கு ",
+        "\"West\"": "மேற்கு "
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": "பிக்சல்களை {DISTANCE} நோக்கி {TARGET} நகர்த்தவும் {SPRITE}"
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": "மேலும் கீழும் ரோந்து"
+  },
+  "gamelab_playSound": {
+    "text": "ஒலி விளையாட்டு {SOUND}"
+  },
+  "gamelab_playSoundOptions": {
+    "text": "ஒலி விளையாட்டு {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "உச்சரிப்பு ",
+        "'sound://category_digital/boing_2.mp3'": "போயிங்",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "பாப் ",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "மின்னும் ",
+        "'sound://category_app/app_button_1.mp3'": "பொத்தான்",
+        "'sound://category_collect/clicky_crunch.mp3'": "கிரஞ்ச்",
+        "'sound://category_swish/quick_swing.mp3'": "சுழல்தள் ",
+        "'sound://category_nature/summer_night_loop.mp3'": "கோடை இரவு",
+        "'sound://category_background/ocean_waves.mp3'": "கடல் அலைகள்",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "கடற்கரை சிற்றலை ",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "நீர்க்குமிழி",
+        "'sound://category_animals/bear.mp3'": "கரடி",
+        "'sound://category_animals/cat.mp3'": "பூனை",
+        "'sound://category_animals/cow.mp3'": "மாடு",
+        "'sound://category_animals/pig.mp3'": "பன்றி",
+        "'sound://category_animals/sheep.mp3'": "ஆடு",
+        "'sound://category_animals/goat.mp3'": "ஆடு",
+        "'sound://category_animals/chicken.mp3'": "கோழி",
+        "'sound://category_animals/rooster.mp3'": "சேவல்",
+        "'sound://category_animals/elephant.mp3'": "யானை",
+        "'sound://category_animals/dolphin.mp3'": "டால்ஃபின்",
+        "'sound://category_nature/thunderstorm_1.mp3'": "இடியுடன் கூடிய மழை ",
+        "'sound://category_animals/chick.mp3'": "கோழிகுஞ்சு",
+        "'sound://category_animals/dog.mp3'": "நாய்",
+        "'sound://category_animals/tiger.mp3'": "புலி",
+        "'sound://category_collect/trill_stings.mp3'": "தில்லுமுல்லு ",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "யாழ் இசைகருவி",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "தட்டவும்",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "டோனல் ஹிட் ",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "ரோபோ மாற்றம் ",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "நட்சத்திர தூசி ",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "அன்னிய கப்பல் ",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "மந்திர எழுத்துப்பிழை",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "தேர்ந்தெடுப்பு",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "நகைச்சுவையான பாஸ்",
+        "'sound://category_digital/jump_7.mp3'": "குதி"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "ஒலி விளையாட்டு {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "காற்று ஒலிப்பான்",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "கைத்தட்டல்",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "கோஷமிடுங்கள்",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "ஆரவாரம்",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "உதை",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "இரண்டு விசில்",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": "விசில்"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "ஒலி விளையாட்டு {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "கருந்துளை",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "புல்லட் கிளஸ்ட்டர் ",
+        "'sound://category_space/Carina_SFX.mp3'": "கரினா",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "காசியோபியா",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "கிராப் நெபுலா",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "",
+        "'sound://category_space/Launch_SFX.mp3'": "ஏவுதல்",
+        "'sound://category_space/Lift_Off.mp3'": "தூக்கி எறியுங்கள்",
+        "'sound://category_space/Pillars_SFX.mp3'": "தூண்கள்",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "தெற்கு வளையம்",
+        "'sound://category_space/Supernova_SFX.mp3'": "சூப்பர்நோவா",
+        "'sound://category_space/Tycho_SFX.mp3'": "டைக்கோ",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "அம்பு விசைகளுடன் நகரும்",
+        "new Behavior(driving_with_arrow_keys, [])": "அம்புக்குறி விசைகளை ஓட்டுதல்",
+        "draggable()": "இழுக்கப்படக்கூடியது"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "புள்ளி {SPRITE} {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "வடக்கு ",
+        "\"East\"": "கிழக்கு ",
+        "\"South\"": "தெற்கு ",
+        "\"West\"": "மேற்கு "
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "அச்சு {TEXT}"
+  },
+  "gamelab_randColor": {
+    "text": "ஏதாவது ஒரு நிறம்"
+  },
+  "gamelab_randomColor": {
+    "text": "ஏதாவது ஒரு நிறம்"
+  },
+  "gamelab_randomLocation": {
+    "text": "சீரற்ற இடம் "
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "{SPRITE} எல்லாவற்றையும் நிறுத்துகிறது "
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "ஸ்பிரைட் {SPRITE} நிறுத்துகிறது {BEHAVIOR}"
+  },
+  "gamelab_removeTint": {
+    "text": "நிறத்தை அகற்று {THIS}"
+  },
+  "gamelab_repeatForever": {
+    "text": "மீண்டும் தொடர்ந்தபட இருக்கவும்"
+  },
+  "gamelab_resetTimer": {
+    "text": ""
+  },
+  "gamelab_setAnimation": {
+    "text": "ஆடையை {ANIMATION}மாற்று {THIS}"
+  },
+  "gamelab_setBackground": {
+    "text": "பின்னணி வண்ணத்தை மாற்றவும் {COLOR}"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "பின்னணி அமைக்க {IMG}",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "குகை",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "மாநகர்",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "தொடர்ச்சியான புல் ",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "நீதிமன்றம்",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "பாலைவனம்",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "பாலைவன சாலை ",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "விவசாய நிலம் ",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "மிதக்கும் புல் ",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "வீட்டுக்கு முன்னால் ",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "விண்வெளி மண்டலம்",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "கிரிட்",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "சமையலறை ",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "வாழ்க்கை அறை ",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "புல் வெளி",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "பூங்கா காட்சி ",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "பைன் மரங்கள் ",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "வானவில்",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "அறிவியல் புனைகதை ",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "கால்பந்து துறை",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "மேடை",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "நட்சத்திரங்கள்",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "சுரங்கப்பாதை",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "சூரியன் மற்றும் வானவில் ",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "சூரிய ஒளி மழை ",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "டென்னிஸ் மைதானம் ",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "மரத் தீவு ",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "நிலத்தடி",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "நீருக்கடியில்",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "குளிர்காலம்",
+        "undefined": "எதுவுமில்லை"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "பின்னணி அமைக்க {IMG}"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "புதிய ஸ்ப்ரைட் இயல்புநிலை அளவை {SIZE}",
+    "options": {
+      "SIZE": {
+        "100": "பெரிய",
+        "75": "ஊடகம்",
+        "50": "சிறிய ",
+        "25": "மிகச்சிறியது "
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "விளைவு {EFFECT}செய்ய",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "குமிழிகள்",
+        "\"confetti\"": "கான்ஃபெடி",
+        "\"hearts\"": "இதயங்கள்",
+        "\"emojis\"": "மகிழ்ச்சியான எமோஜிகள் ",
+        "\"rain\"": "மழை",
+        "\"starburst\"": "",
+        "\"glass\"": "நொறுங்கும் கண்ணாடி ",
+        "\"twinkling\"": "மின்னும் "
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": "மாறிக்கான {VAR} உடனடி பயனர் {QUESTION}"
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": ""
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": "{A}{B}{C} விருப்பங்களுடன் {VAR} மாறிக்கான பயனர் {QUESTION} ஐத் தூண்டவும்"
+  },
+  "gamelab_setProp": {
+    "text": "{SPRITE} {PROPERTY} ஐ {VAL} ஆக்கவும்",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "x பொசிஷன்",
+        "\"y\"": "y பொசிஷன்",
+        "\"direction\"": "நகர்வு திசை",
+        "\"speed\"": "வேகம்"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "{SPRITE} {PROPERTY} ஐ {SIZE} ஆக்கவும்",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "அளவு"
+      },
+      "SIZE": {
+        "100": "பெரிய",
+        "75": "ஊடகம்",
+        "50": "சிறிய ",
+        "25": "மிகச்சிறியது "
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "{SPRITE} {PROPERTY} க்கு{N}% என அமை",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"width\"": "அகலம்",
+        "\"height\"": "உயரம்"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "1": "",
+        "3": "வேகக் குறைவு",
+        "5": "வழக்கமான",
+        "7": "வேகமாக",
+        "9": ""
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "இந்த {THIS} இன் நிறத்தை {COLOR} ஆக மாற்றவும்"
+  },
+  "gamelab_setupScoreboard": {
+    "text": "ஸ்கோர்போர்டை வரையவும்\n{SPRITE1COSTUME}ஸ்கோர்{VAR1}{SPRITE2COSTUME}ஸ்கோர்{VAR2}இலக்கு{SPRITE3COSTUME}"
+  },
+  "gamelab_setupSim": {
+    "text": "உடன் அமைப்பு உருவகப்படுத்துதல்\n{SPRITE1N}{SPRITE1COSTUME}வேகம்{SPRITE1SPEED}\n{SPRITE2N}{SPRITE2COSTUME}வேகம்{SPRITE2SPEED}\nசேகரிக்கிறது\n{SPRITE3N}{SPRITE3COSTUME}"
+  },
+  "gamelab_showTitleScreen": {
+    "text": "தலைப்புத் திரையைக் காட்டு {BREAK} தலைப்பு {TITLE} துணைத் தலைப்பு {SUBTITLE}"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION} {SPRITE} கிளிக் செய்தார் ",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "எப்போது",
+        "\"while\"": "எப்பொழுது"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": "{SPRITE} சொல் {SPEECH}"
+  },
+  "gamelab_spriteSayTime": {
+    "text": "{SPRITE}சொல்லுங்கள்{TEXT1}{NUM}வினாடிகள்"
+  },
+  "gamelab_spriteThink": {
+    "text": "{SPRITE}நினைக்கிறார்கள்{SPEECH}"
+  },
+  "gamelab_spriteThinkTime": {
+    "text": "{SPRITE}நினைக்கிறார்கள்{TEXT1}க்கான{NUM}வினாடிகள்"
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "{SPRITE}நினைக்கிறார்கள்{THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "ம்ம்ம்...",
+        "\"Time to make friends with the sheep.\"": "ஆடுகளுடன் நட்பு கொள்ளும் நேரம்.",
+        "\"She'll never recognize me now.\"": "அவள் இப்போது என்னை அடையாளம் காண மாட்டாள்.",
+        "\"This costume keeps me warm.\"": "இந்த உடை என்னை சூடாக வைத்திருக்கிறது.",
+        "\"I am actually a wolf.\"": "நான் உண்மையில் ஒரு ஓநாய்."
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "{SPRITE}நினைக்கிறார்கள்{THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "ம்ம்ம்...",
+        "\"I'm feeling sleepy.\"": "எனக்கு தூக்கம் வருகிறது.",
+        "\"No one could ever beat me.\"": "யாராலும் என்னை வெல்ல முடியவில்லை.",
+        "\"I've done this race before.\"": "நான் இதற்கு முன்பு இந்த பந்தயத்தில் பங்கேற்றுள்ளேன்.",
+        "\"My feet are bigger than Turtle's feet.\"": "என் பாதங்கள் ஆமையின் பாதங்களை விட பெரியவை."
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "{SPRITE}நினைக்கிறார்கள்{THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "ம்ம்ம்...",
+        "\"I'm so hungry.\"": "எனக்கு பசிக்கிறது.",
+        "\"I'm a visitor in this town.\"": "நான் இந்த ஊருக்கு வந்தவன்.",
+        "\"If we share, we'll all have something to eat. \"": "நாம் பகிர்ந்து கொண்டால், நாம் அனைவரும் சாப்பிட ஏதாவது கிடைக்கும்.",
+        "\"I'll trick everyone into giving me their food.\"": "எல்லோரையும் ஏமாற்றி எனக்கு உணவு தருவேன்."
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": "{SPRITE}தவிர்க்க தொடங்குகிறது{TARGET}"
+  },
+  "gamelab_startFollowing": {
+    "text": "{SPRITE}தொடர்ந்து தொடங்குகிறது{TARGET}"
+  },
+  "gamelab_startGliding": {
+    "text": "{SPRITE} சறுக்க ஆரம்பிக்கிறது"
+  },
+  "gamelab_stopAvoiding": {
+    "text": "{SPRITE} மற்ற உருவங்களைத் தவிர்ப்பதை நிறுத்துகிறது"
+  },
+  "gamelab_stopCollectingData": {
+    "text": "தரவு சேகரிப்பதை நிறுத்துங்கள் "
+  },
+  "gamelab_stopFollowing": {
+    "text": "{SPRITE} மற்ற உருவங்களைப் பின்பற்றுவதை நிறுத்துகிறது"
+  },
+  "gamelab_stopGliding": {
+    "text": "{SPRITE}சறுக்குவதை நிறுத்துகிறது"
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": "உருளும்"
+  },
+  "gamelab_turn": {
+    "text": "திருப்பம் {SPRITE} {DIRECTION} {N} டிகிரி",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "வலது",
+        "\"left\"": "இடது"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": "தலைப்புத் திரையைக் காட்டு {BREAK} தலைப்பு {TITLE} நிறம் {COLOR}"
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": "அனைத்து தூண்டுதல்களும் பதிலளிக்கும் போது"
+  },
+  "gamelab_whenDownArrow": {
+    "text": "கீழ் அம்புக்குறியை அழுத்தும் போது "
+  },
+  "gamelab_whenKey": {
+    "text": "{KEY} அழுத்தப்படுகையில்",
+    "options": {
+      "KEY": {
+        "\"up\"": "மேலே",
+        "\"down\"": "கீழே",
+        "\"left\"": "இடது",
+        "\"right\"": "வலது",
+        "\"space\"": "வெளி",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "இடது அம்புக்குறியை அழுத்தும் போது"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": "{VAR} பதிலளித்த போது "
+  },
+  "gamelab_whenRightArrow": {
+    "text": "வலது அம்பு அழுத்தும் போது "
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": "{SPRITE} உருவாக்கிய போது"
+  },
+  "gamelab_whenTouching": {
+    "text": "{SPRITE1} {SPRITE2} ஐ தொடும் போது"
+  },
+  "gamelab_whenUpArrow": {
+    "text": "மேல் அம்புக்குறியை அழுத்தும் போது "
+  },
+  "gamelab_whileDownArrow": {
+    "text": "கீழ் அம்புக்குறி அழுத்தும் போது"
+  },
+  "gamelab_whileKey": {
+    "text": "{KEY} அழுத்தும் போது ",
+    "options": {
+      "KEY": {
+        "\"up\"": "மேலே",
+        "\"down\"": "கீழே",
+        "\"left\"": "இடது",
+        "\"right\"": "வலது",
+        "\"space\"": "வெளி",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "இடது அம்புக்குறி அழுத்தும் போது "
+  },
+  "gamelab_whileRightArrow": {
+    "text": "வலது அம்பு அழுத்தும் போது"
+  },
+  "gamelab_whileTouching": {
+    "text": "{SPRITE1} {SPRITE2} ஐத் தொடும் போது"
+  },
+  "gamelab_whileUpArrow": {
+    "text": "மேல் அம்புக்குறி அழுத்தும் போது"
+  },
+  "gamelab_withPercentChance": {
+    "text": "{NUM}% வாய்ப்பு இருந்தால்\n{STATEMENT}"
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": "{NUM} வாய்ப்பு\n{STATEMENT} ",
+    "options": {
+      "NUM": {
+        "90": "மிக அதிகம்",
+        "75": "உயரமான",
+        "50": "50/50",
+        "25": "குறைவு",
+        "10": "மிகக் குறைவு "
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": "x ஒருங்கிணைப்பு {SPRITE}"
+  },
+  "gamelab_yLocationOf": {
+    "text": "y ஒருங்கிணைப்பு {SPRITE}"
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "பாடி ரோல்",
+        "MOVES.ClapHigh": "உயரே கைதட்டுக",
+        "MOVES.Dab": "டாப்",
+        "MOVES.DoubleJam": "டபுள் டவுன்",
+        "MOVES.Drop": "ட்ராப்",
+        "MOVES.Floss": "ஃப்ளாஸ்",
+        "MOVES.Fresh": "ஃப்ரெஷ்",
+        "MOVES.Clown": "கங்கனம்",
+        "MOVES.Kick": "ஸ்டார்",
+        "MOVES.ThisOrThat": "இது அல்லது அது",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "எதுவுமில்லை"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "பாடி ரோல்",
+        "MOVES.ClapHigh": "உயரே கைதட்டுக",
+        "MOVES.Dab": "டாப்",
+        "MOVES.DoubleJam": "டபுள் டவுன்",
+        "MOVES.Drop": "ட்ராப்",
+        "MOVES.Floss": "ஃப்ளாஸ்",
+        "MOVES.Fresh": "ஃப்ரெஷ்",
+        "MOVES.Clown": "கங்கனம்",
+        "MOVES.Kick": "ஸ்டார்",
+        "MOVES.ThisOrThat": "இது அல்லது அது",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "எதுவுமில்லை"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "(அடுத்த)",
+        "\"prev\"": "(முந்தைய)",
+        "\"rand\"": "(ரான்டம்)",
+        "MOVES.Roll": "பாடி ரோல்",
+        "MOVES.ClapHigh": "உயரே கைதட்டுக",
+        "MOVES.Dab": "டாப்",
+        "MOVES.DoubleJam": "டபுள் டவுன்",
+        "MOVES.Drop": "ட்ராப்",
+        "MOVES.Floss": "ஃப்ளாஸ்",
+        "MOVES.Fresh": "ஃப்ரெஷ்",
+        "MOVES.Clown": "கங்கனம்",
+        "MOVES.Kick": "ஸ்டார்",
+        "MOVES.ThisOrThat": "இது அல்லது அது",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "எதுவுமில்லை"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "மாற்றவும் {GROUP} {PROPERTY} இந்த அளவிற்கு {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"width\"": "அகலம்",
+        "\"height\"": "உயரம்",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "கிடைமட்ட அமைவிடம்",
+        "\"y\"": "செங்குத்து அமைவிடம்"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "மையம்",
+        "{x: 200, y: 100}": "மேல்புறம்",
+        "{x: 200, y: 300}": "கீழ்புறம்",
+        "{x: 100, y: 200}": "இடது",
+        "{x: 300, y: 200}": "வலது",
+        "{x: 100, y: 100}": "மேல் இடது",
+        "{x: 300, y: 100}": "மேல் வலது\n",
+        "{x: 100, y: 300}": "கீழ் இடது\n",
+        "{x: 300, y: 300}": "கீழ் வலது\n",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "தொடர்பின்றி எடுக்கப்பட்ட"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "{N} புதிய {COSTUME} உருவாக்கவும்\nஒரு {LAYOUT}-ல்",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "பார்டர்",
+        "\"inner\"": "சதுரத்திற்குள்",
+        "\"diamond\"": "வைரம்",
+        "\"circle\"": "வட்டம்",
+        "\"grid\"": "கிரிட்",
+        "\"top\"": "",
+        "\"row\"": "வரிசை",
+        "\"bottom\"": "",
+        "\"left\"": "",
+        "\"column\"": "பத்தி",
+        "\"right\"": "",
+        "\"x\"": "கிரிஸ்-கிராஸ்",
+        "\"plus\"": "ப்ளஸ்",
+        "\"spiral\"": "சுருள்",
+        "\"infinity\"": "",
+        "\"random\"": "தொடர்பின்றி எடுக்கப்பட்ட"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "பின்னணி எஃபெக்டடை அமைக்கவும்\n {PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "எதுவுமில்லை",
+        "\"rand\"": "(ரான்டம்)",
+        "\"quads\"": "கோணங்கள்",
+        "\"disco_ball\"": "டிஸ்கோ பால்",
+        "\"fireworks\"": "ஃபயர்ஒர்க்ஸ்",
+        "\"growing_stars\"": "வளரும் நட்சத்திரங்கள்",
+        "\"higher_power\"": "",
+        "\"swirl\"": "ஹிப்னோ",
+        "\"kaleidoscope\"": "கெலைடோஸ்கோப்",
+        "\"lasers\"": "லேசர் டான்ஸ் தளம்",
+        "\"splatter\"": "பெயின்ட் ஸ்பலாட்டர்",
+        "\"snowflakes\"": "பனி",
+        "\"squiggles\"": "சிறு வளை கோடுகள்\n",
+        "\"galaxy\"": "ஸ்பேஸ்",
+        "\"sparkles\"": "ஜொலிப்புகள்",
+        "\"spiral\"": "ஸ்பைரல்",
+        "\"stars\"": "நட்சத்திரங்கள்"
+      },
+      "PALETTE": {
+        "\"rave\"": "கருப்பு வெள்ளை",
+        "\"cool\"": "கூல்",
+        "\"electronic\"": "எலக்ட்ரானிக்",
+        "\"iceCream\"": "ஐஸ்க்ரீம்",
+        "\"default\"": "லைட்",
+        "\"neon\"": "நியான்",
+        "\"tropical\"": "டிராபிகல்",
+        "\"vintage\"": "வின்டேஜ்",
+        "\"warm\"": "வ"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "{GROUP} {PROPERTY} ஐ {VAL} ஆக்கவும்",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"width\"": "அகலம்",
+        "\"height\"": "உயரம்",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "கிடைமட்ட அமைவிடம்",
+        "\"y\"": "செங்குத்து அமைவிடம்",
+        "\"tint\"": "டின்ட்"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "{GROUP} {PROPERTY} ஐ ரேன்டம் ஆக்கவும்",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"width\"": "அகலம்",
+        "\"height\"": "உயரம்",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "கிடைமட்ட அமைவிடம்",
+        "\"y\"": "செங்குத்து அமைவிடம்",
+        "\"tint\"": "டின்ட்"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "ஸ்பிரைட்{SPRITE}தொடக்கம்{BEHAVIOR}"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "x பொசிஷன்",
+        "\"y\"": "y பொசிஷன்",
+        "\"direction\"": "நகர்வு திசை"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "மேல்புறம்",
+        "{x: 200, y: 300}": "கீழ்புறம்",
+        "{x: 100, y: 200}": "இடது",
+        "{x: 300, y: 200}": "வலது",
+        "{x: 200, y: 200}": "மையம்",
+        "{x: 100, y: 100}": "மேல் இடது",
+        "{x: 300, y: 100}": "மேல் வலது\n",
+        "{x: 100, y: 300}": "கீழ் இடது\n",
+        "{x: 300, y: 300}": "கீழ் வலது\n",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "x பொசிஷன்",
+        "\"y\"": "y பொசிஷன்",
+        "\"direction\"": "நகர்வு திசை"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": ""
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "ஏதாவது ஒரு நிறம்"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "ஸ்பிரைட் {SPRITE} நிறுத்துகிறது {BEHAVIOR}"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "மாநகர்",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "தொடர்ச்சியான புல் ",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "பாலைவன சாலை ",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "விவசாய நிலம் ",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "மிதக்கும் புல் ",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "வீட்டுக்கு முன்னால் ",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "சமையலறை ",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "வாழ்க்கை அறை ",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "புல் வெளி",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "பூங்கா காட்சி ",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "பைன் மரங்கள் ",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "கால்பந்து துறை",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "மேடை",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "சுரங்கப்பாதை",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "சூரியன் மற்றும் வானவில் ",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "சூரிய ஒளி மழை ",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "டென்னிஸ் மைதானம் ",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "மரத் தீவு ",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "நிலத்தடி"
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "அளவு",
+        "\"rotation\"": "சுழற்சி",
+        "\"x\"": "x பொசிஷன்",
+        "\"y\"": "y பொசிஷன்",
+        "\"direction\"": "நகர்வு திசை"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "வலது",
+        "\"left\"": "இடது"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "",
+        "\"below\"": "கீழே"
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "மேல்புறம்",
+        "{x: 200, y: 300}": "கீழ்புறம்",
+        "{x: 100, y: 200}": "இடது",
+        "{x: 300, y: 200}": "வலது",
+        "{x: 200, y: 200}": "மையம்",
+        "{x: 100, y: 100}": "மேல் இடது",
+        "{x: 300, y: 100}": "மேல் வலது\n",
+        "{x: 100, y: 300}": "கீழ் இடது\n",
+        "{x: 300, y: 300}": "கீழ் வலது\n",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "பொழுது{SPRITE}கிளிக் செய்த"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "{KEY} அழுத்தப்படுகையில்",
+    "options": {
+      "KEY": {
+        "\"up\"": "மேல் அம்புக்குறி",
+        "\"down\"": "கீழ் அம்புக்குறி",
+        "\"left\"": "இடது அம்புக்குறி",
+        "\"right\"": "வலது அம்புக்குறி",
+        "\"space\"": "",
+        "\"w\"": "மேற்கு",
+        "\"a\"": "அ",
+        "\"s\"": "தெற்கு",
+        "\"d\"": "ஈ"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "மேல் அம்புக்குறி",
+        "\"down\"": "கீழ் அம்புக்குறி",
+        "\"left\"": "இடது அம்புக்குறி",
+        "\"right\"": "வலது அம்புக்குறி",
+        "\"space\"": "",
+        "\"w\"": "மேற்கு",
+        "\"a\"": "அ",
+        "\"s\"": "தெற்கு",
+        "\"d\"": "ஈ"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": ""
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "மேல் அம்புக்குறி",
+        "\"down\"": "கீழ் அம்புக்குறி",
+        "\"left\"": "இடது அம்புக்குறி",
+        "\"right\"": "வலது அம்புக்குறி",
+        "\"space\"": ""
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "நுண்ணோக்கி {INPUT1}உள்ளது",
+    "options": {
+      "INPUT1": {
+        "1": "எலுமிச்சை சாறு",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "எலுமிச்சை சாறு",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "திடமான",
+        "new Behavior(liquid, [])": "திரவம்",
+        "new Behavior(wandering, [])": "கேஸ் "
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "{COSTUME} முதல் {BEHAVIOR} நடத்தையை அமைக்கவும்",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "திடமான துகள்",
+        "\"liquid\"": "திரவ துகள்",
+        "\"gas\"": "வாயு துகள்"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "திடமான துகள்",
+        "\"liquid\"": "திரவ துகள்",
+        "\"gas\"": "வாயு துகள்"
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "",
+        "\"beaded\"": "",
+        "\"brick\"": "செங்கல்",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "நெருப்பு",
+        "\"flowers\"": "மலர்கள்",
+        "\"gilded\"": "",
+        "\"hearts\"": "இதயங்கள்",
+        "\"iceCream\"": "ஐஸ்க்ரீம்",
+        "\"leaves\"": "இலைகள்",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "வானவில்",
+        "\"stars\"": "நட்சத்திரங்கள்",
+        "\"swirls\"": "",
+        "\"waves\"": "அலைகள்",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": "வரி சேர்க்க {LINE}"
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": "உயிரூட்டு உரை "
+  },
+  "Poetry_destroy": {
+    "text": "அகற்று {ANIMATION_NAME}"
+  },
+  "Poetry_glideTo": {
+    "text": "{SPRITE} சறுக்கி {LOCATION}"
+  },
+  "Poetry_hideText": {
+    "text": "உரையை மறை "
+  },
+  "Poetry_makeBurst": {
+    "text": "உருவாக்க {EFFECT} விளைவு {NUM} {ANIMATION_NAME} உருவங்கள்",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "வெடி சிதறல்",
+        "\"pop\"": "பாப் ",
+        "\"rain\"": "மழை",
+        "\"spiral\"": "சுருள்"
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "புதியதாக்கு {ANIMATION_NAME}ஸ்பிரைட் மணிக்கு {LOCATION}"
+  },
+  "Poetry_makeNumSprites": {
+    "text": "புதிய {ANIMATION_NAME}உருவங்களை உருவாக்குங்கள் {NUM}"
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "அமைதி",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "நெருப்பு ",
+        "\"sound://category_nature/rain_loop.mp3\"": "தூறல்",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "காடு",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "பேய்",
+        "\"sound://category_background/inside_plane.mp3\"": "ஹம்",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "பணி",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "இரவு",
+        "\"sound://category_background/ocean_waves.mp3\"": "கடல்",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "மழைக்காடு",
+        "\"sound://category_background/repitition.mp3\"": "சவாரி",
+        "\"sound://category_background/wavering_wind.mp3\"": "தூக்க நிலை",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "வேகக் குறைவு",
+        "\"sound://category_background/waterfall.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "ஒலி விளையாட்டு {SOUND}",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "மணி",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "போயிங்",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "நீர்க்குமிழி",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "அரட்டை அடிப்பவர்",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "காற்றை வெளியேற்று",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "தோல்வி",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "படபடப்பு",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "குதி",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "ஒளி",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "பூஃப்",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "ஸ்கேன்",
+        "\"sound://category_background/typewriter.mp3\"": "தட்டச்சுப்பொறி ",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "உயிர்துடிப்பான",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "வெல்லுங்கள்",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "சுழல்",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": "காற்றின் மணியோசைகள்"
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": "தொகுப்பு ஆசிரியர் {AUTHOR}"
+  },
+  "Poetry_setBackground": {
+    "text": "பின்னணி வண்ணத்தை மாற்றவும் {COLOR}"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "பின்னணி அமைக்க {EFFECT}{PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "பூக்கும் ",
+        "\"bubbles\"": "குமிழிகள்",
+        "\"clouds\"": "மேகமூட்டம்",
+        "\"confetti\"": "கான்ஃபெடி",
+        "\"darkCircles\"": "மறைதல்",
+        "\"fadeColors\"": "இனிப்பான ",
+        "\"hearts\"": "இதயங்கள்",
+        "\"space\"": "ஸ்பேஸ்",
+        "\"rain\"": "மழை",
+        "\"ripples\"": "சிற்றலைகள்\n",
+        "\"colors\"": "வண்ணங்கள்",
+        "\"stars\"": "நட்சத்திரங்கள்",
+        "\"squiggles\"": "சிறு வளை கோடுகள்\n"
+      },
+      "PALETTE": {
+        "\"autumn\"": "இலையுதிர் காலம்",
+        "\"sunrise\"": "விடியல்",
+        "\"sunset\"": "அந்தி",
+        "\"grayscale\"": "சாம்பல் நிறங்கள் ",
+        "\"ocean\"": "கடல்",
+        "\"rainbow\"": "வானவில்",
+        "\"roses\"": "ரோஜாக்கள்",
+        "\"sky\"": "வானம்",
+        "\"spring\"": "வசந்தக்காலம்",
+        "\"summer\"": "கோடை",
+        "\"winter\"": "குளிர்காலம்"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "பின்னணி அமைக்க {IMG}"
+  },
+  "Poetry_setFont": {
+    "text": "எழுத்துருவை அமைக்கவும் {FONT}",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "ஏரியல் ",
+        "\"Arial Black\"": "ஏரியல் ப்ளாக்  ",
+        "\"Courier\"": "கூரியர் ",
+        "\"Cursive\"": "கையெழுத்து ",
+        "\"Impact\"": "தாக்கம் ",
+        "\"Georgia\"": "ஜார்ஜியா ",
+        "\"Times\"": "நேரங்கள்"
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": "உரை வண்ணத்தை அமைக்கவும் {FILL}"
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "விளைவு {EFFECT}செய்ய",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "குமிழிகள்",
+        "\"confetti\"": "கான்ஃபெடி",
+        "\"hearts\"": "இதயங்கள்",
+        "\"emojis\"": "மகிழ்ச்சியான எமோஜிகள் ",
+        "\"rain\"": "மழை",
+        "\"starburst\"": "",
+        "\"glass\"": "நொறுங்கும் கண்ணாடி ",
+        "\"twinkling\"": "மின்னும் "
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": "{SPRITE} அளவை {VAL} ஆக அமைக்கவும்"
+  },
+  "Poetry_setTextEffect": {
+    "text": "உரை விளைவை அமைக்கவும் {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "மங்கிவிடும்",
+        "\"flyLeft\"": "இடமிருந்து பறக்க ",
+        "\"flyRight\"": "வலமிருந்து பறக்க",
+        "\"flyTop\"": "மேலிருந்து பறக்க",
+        "\"flyBottom\"": "கீழே இருந்து பறக்க ",
+        "\"typewriter\"": "தட்டச்சுப்பொறி "
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": "தலைப்பு {TITLE} அமை"
+  },
+  "Poetry_startBehavior": {
+    "text": "ஸ்பிரைட் {ANIMATION_NAME} {BEHAVIOR} தொடங்குகிறது ",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "படபடக்கும் ",
+        "\"growing\"": "வளர்கிறது",
+        "\"jittering\"": "நடுக்கம் ",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "சுருங்குகிறது",
+        "\"spinning_left\"": "இடதுபுறமாக சுழல்கிறது",
+        "\"spinning_right\"": "வலதுபுறம் சுழல்கிறது  ",
+        "\"swimming_left_and_right\"": "நீச்சல்",
+        "\"wandering\"": "அலைந்து திரிதல்",
+        "\"wobbling\"": "தள்ளாட்டம்"
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "ஸ்பிரைட் {ANIMATION_NAME} {BEHAVIOR} நிறுத்துகிறது",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "படபடக்கும் ",
+        "\"growing\"": "வளர்கிறது",
+        "\"jittering\"": "நடுக்கம் ",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "சுருங்குகிறது",
+        "\"spinning_left\"": "இடதுபுறமாக சுழல்கிறது",
+        "\"spinning_right\"": "வலதுபுறம் சுழல்கிறது  ",
+        "\"swimming_left_and_right\"": "நீச்சல்",
+        "\"wandering\"": "அலைந்து திரிதல்",
+        "\"wobbling\"": "தள்ளாட்டம்",
+        "\"all\"": "--எல்லா நடத்தைகளும்-- "
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "வரி {N} காண்பிக்கும் போது",
+    "options": {
+      "N": {
+        "0": "",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "வலதுபுறம் சுழல்கிறது  ",
+        "new Behavior(spinning_left, [])": "இடதுபுறமாக சுழல்கிறது",
+        "new Behavior(fluttering, [])": "படபடக்கும் ",
+        "new Behavior(jittering, [])": "நடுக்கம் ",
+        "new Behavior(wobbling, [])": "தள்ளாட்டம்",
+        "new Behavior(wandering, [])": "அலைந்து திரிதல்",
+        "new Behavior(patrolling, [])": "ரோந்து"
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": ""
+  },
+  "binary_drawBinScreen": {
+    "text": ""
+  },
+  "binary_drawDec": {
+    "text": ""
+  },
+  "binary_drawPixelHere": {
+    "text": "",
+    "options": {
+      "VAL": {
+        "1": "",
+        "0": "",
+        "\"toggle\"": ""
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": ""
+  },
+  "binary_goTo": {
+    "text": ""
+  },
+  "binary_goToHome": {
+    "text": ""
+  },
+  "binary_gridSize": {
+    "text": ""
+  },
+  "binary_move": {
+    "text": "",
+    "options": {
+      "DIR": {
+        "\"up\"": "மேலே",
+        "\"down\"": "கீழே",
+        "\"left\"": "இடது",
+        "\"right\"": "வலது"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "{KEY} அழுத்தப்படுகையில்",
+    "options": {
+      "KEY": {
+        "\"up\"": "மேலே",
+        "\"down\"": "கீழே",
+        "\"left\"": "இடது",
+        "\"right\"": "வலது",
+        "\"space\"": "வெளி",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "பாதை என்றால் {DIR}\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "மாருதி",
+        "'right'": "",
+        "'left'": ""
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "நின்று கொண்டிருந்தால் {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "",
+        "'redCoralBlock'": "",
+        "'sand'": "மண்",
+        "'wool_blue'": "",
+        "'planksOak'": "ஓக் மரப்பலகை",
+        "'seaLantern'": ""
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "நின்று கொண்டிருந்தால் {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'sand'": "மண்",
+        "'darkPrismarine'": "",
+        "'seaLantern'": ""
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "முன்னோக்கி நகர்த்த"
+  },
+  "craft_placeBlock": {
+    "text": "இடம் {blockType}",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "",
+        "\"strippedDarkOak\"": "",
+        "\"stoneBricks\"": "",
+        "\"mossyStoneBricks\"": "",
+        "\"crackedStoneBricks\"": "",
+        "\"chiseledStoneBricks\"": "",
+        "\"blueCoralBlock\"": "",
+        "\"pinkCoralBlock\"": "",
+        "\"magentaCoralBlock\"": "",
+        "\"redCoralBlock\"": "",
+        "\"yellowCoralBlock\"": "",
+        "\"blueDeadCoralBlock\"": "",
+        "\"pinkDeadCoralBlock\"": "",
+        "\"magentaDeadCoralBlock\"": "",
+        "\"readDeadCoralBlock\"": "",
+        "\"yellowDeadCoralBlock\"": "",
+        "\"prismarine\"": "",
+        "\"darkPrismarine\"": "",
+        "\"seaLantern\"": "",
+        "\"packedIce\"": "",
+        "\"blueIce\"": "",
+        "\"blackConcrete\"": "",
+        "\"seaGrass\"": "",
+        "\"kelp\"": "",
+        "\"polishedGranite\"": ""
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "பிரிஸ்மரைன் வைக்கவும்"
+  },
+  "craft_placeTorch": {
+    "text": "இடம் மின்வளக்கு"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "வழித்தடம் முடியும் வரை மீண்டும் செய்யவும்\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "இலக்கு வரை மீண்டும் செய்யவும்\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "ஸ்பான் {ENTITY}",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "",
+        "\"dolphin\"": "டால்ஃபின்",
+        "\"salmon\"": "",
+        "\"seaTurtle\"": "",
+        "\"squid\"": "ஸ்க்விட், கடல் வாழ் உயிரினம்",
+        "\"tropicalFish\"": ""
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "திரும்பவும்{DIR}",
+    "options": {
+      "DIR": {
+        "right": "சரி ↻",
+        "left": "இடது  ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": ""
+  },
+  "ecosystems_eat": {
+    "text": ""
+  },
+  "ecosystems_goldilocks": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "",
+        "\"just right\"": "",
+        "\"too little\"": ""
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "",
+        "{x1:0, x2:400, y1:150, y2:250}": "",
+        "{x1:0, x2:400, y1:0, y2:200}": ""
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": "அச்சு {TEXT}"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "விளைவு {EFFECT}செய்ய",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "குமிழிகள்",
+        "\"confetti\"": "கான்ஃபெடி",
+        "\"hearts\"": "இதயங்கள்",
+        "\"rain\"": "மழை",
+        "\"starburst\"": "",
+        "\"twinkling\"": "மின்னும் "
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": "தலைப்பு அமைக்கவும் {HEADING}"
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": "துணைத்தலைப்பு அமைக்கவும் {SUBHEADING}"
+  },
+  "transformers_playSoundOptions": {
+    "text": "ஒலி விளையாட்டு {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": ""
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "சிறிய ",
+        "0.75": "ஊடகம்",
+        "1.00": "பெரிய",
+        "2.00": "",
+        "0": "தொடர்பின்றி எடுக்கப்பட்ட"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "சிறிய ",
+        "0.75": "ஊடகம்",
+        "1.00": "பெரிய",
+        "2.00": "",
+        "0": "தொடர்பின்றி எடுக்கப்பட்ட"
+      }
+    }
+  }
+}

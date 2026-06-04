@@ -1,0 +1,19 @@
+{
+  "banners": {
+    "superhero": {
+      "title": "¡Ayuda a tus estudiantes a convertirse en superhéroes!",
+      "body": "Únete a nuestro altamente solidario Programa de Aprendizaje Profesional para educadores de secundaria y preparatoria.",
+      "buttonText": "Aprenda más"
+    },
+    "curriculum-launch-2024": {
+      "title": "¡Descubre el nuevo y actualizado plan de estudios!",
+      "body": "Explora nuestras últimas unidades y recursos de aprendizaje profesional para inspirar a futuros innovadores tecnológicos.",
+      "buttonText": "Mira las novedades"
+    },
+    "user-research-aug-2024": {
+      "title": "",
+      "body": "",
+      "buttonText": ""
+    }
+  }
+}

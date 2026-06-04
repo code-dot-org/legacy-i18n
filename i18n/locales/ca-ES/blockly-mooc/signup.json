@@ -1,0 +1,11 @@
+{
+  "email_address": "Correu electrònic",
+  "password": "Contrasenya",
+  "parent": "pare/mare",
+  "other": "Altres",
+  "educator": "educador",
+  "admin": "Administrador",
+  "go_to_my_account": "Ves al meu compte",
+  "note": "Important:",
+  "female": "Dona"
+}

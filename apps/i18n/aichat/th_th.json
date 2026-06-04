@@ -1,0 +1,20 @@
+{
+  "addCustomizationButtonText": "เพิ่ม",
+  "addCustomizationCompletionText": "เพิ่มแล้ว",
+  "aria_flag": "ปักธง",
+  "aria_startOver": "เริ่มต้นใหม่",
+  "continue": "\nไปต่อ",
+  "editModeButtonText": "แก้ไข",
+  "modelCard_descriptionHeader": "รายละเอียด",
+  "modelComparisonCompletionButton": "เสร็จ",
+  "modelCustomizationSaveButtonText": "บันทึก",
+  "modelCustomizationTab_modelPublishText": "เผยแพร่",
+  "modelCustomization_updateButtonText": "อัพเดท",
+  "remove": "ลบ",
+  "saveChangesSucessAlert": "บันทึกแล้ว",
+  "startOverAichatModelCustomizations": "นี้จะรีเซ็ตระดับนี้ใหม่ไปยังสถานะเริ่มแรกและเอาออกการปรับเปลี่ยนโมเดลหรือข้อมูลการ์ดของโมเดลใดที่คุณเพิ่มหรือเปลี่ยนแปลงแล้ว",
+  "technicalInfoHeader_overview": "ภาพรวม",
+  "technicalInfoHeader_trainingData": "ข้อมูลการฝึกอบรม",
+  "upload": "อัปโหลด",
+  "waitingForChatResponse": "กำลังรอการตอบสนอง..."
+}

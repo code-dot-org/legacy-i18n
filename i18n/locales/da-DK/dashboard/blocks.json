@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "dan en ny {ANIMATION_NAME} figur på {LOCATION}"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "mellem",
+        "2.00": "",
+        "3.00": ""
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "mellem",
+        "2.00": "",
+        "3.00": ""
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": ""
+  },
+  "Dancelab_alternateMoves": {
+    "text": "\"{GROUP} skift hver {N} takter \nmellem {MOVE1} og {MOVE2}\"",
+    "options": {
+      "GROUP": {
+        "sprites": "alle",
+        "\"ALIEN\"": "en anden",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "katte",
+        "\"DOG\"": "hunde",
+        "\"DUCK\"": "ænder",
+        "\"FROG\"": "frøer",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "robotter",
+        "\"SHARK\"": "hajer",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Kropsrulning",
+        "MOVES.ClapHigh": "Højt klap",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Ned to gange",
+        "MOVES.Drop": "Slip",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Frisk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjerne",
+        "MOVES.ThisOrThat": "Dette eller denne",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Kropsrulning",
+        "MOVES.ClapHigh": "Højt klap",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Ned to gange",
+        "MOVES.Drop": "Slip",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Frisk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjerne",
+        "MOVES.ThisOrThat": "Dette eller denne",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "efter {TIMESTAMP} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "målt",
+        "\"seconds\"": "sekunder"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "målt",
+        "\"seconds\"": "sekunder"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "skift {COLOR} {METHOD} by {AMOUNT}",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "nuance",
+        "\"saturation\"": "mætning",
+        "\"brightness\"": "lysstyrke"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "{GROUP} udfør {MOVE} {DIR} forevigt",
+    "options": {
+      "GROUP": {
+        "sprites": "alle",
+        "\"ALIEN\"": "en anden",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "katte",
+        "\"DOG\"": "hunde",
+        "\"DUCK\"": "ænder",
+        "\"FROG\"": "frøer",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "robotter",
+        "\"SHARK\"": "hajer",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      },
+      "MOVE": {
+        "\"next\"": "(Næste)",
+        "\"prev\"": "(Forrige)",
+        "\"rand\"": "(Tilfældig)",
+        "MOVES.Roll": "Kropsrulning",
+        "MOVES.ClapHigh": "Højt klap",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Ned to gange",
+        "MOVES.Drop": "Slip",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Frisk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjerne",
+        "MOVES.ThisOrThat": "Dette eller denne",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "{GROUP} udfør {MOVE} {DIR} forevigt",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "katte",
+        "\"SLOTH\"": "plads"
+      },
+      "MOVE": {
+        "MOVES.Roll": "Kropsrulning",
+        "MOVES.ClapHigh": "Højt klap",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Ned to gange",
+        "MOVES.Drop": "Slip",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Frisk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjerne",
+        "MOVES.ThisOrThat": "Dette eller denne",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen",
+        "\"next\"": "(Næste)",
+        "\"prev\"": "(Forrige)",
+        "\"rand\"": "(Tilfældig)"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "{SPRITE} udfør {MOVE} {DIR} forevigt",
+    "options": {
+      "MOVE": {
+        "\"next\"": "(Næste)",
+        "\"prev\"": "(Forrige)",
+        "\"rand\"": "(Tilfældig)",
+        "MOVES.Roll": "Kropsrulning",
+        "MOVES.ClapHigh": "Højt klap",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Ned to gange",
+        "MOVES.Drop": "Slip",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Frisk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjerne",
+        "MOVES.ThisOrThat": "Dette eller denne",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "skift {SPRITE} {PROPERTY} med {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"width\"": "bredde",
+        "\"height\"": "højde",
+        "\"rotation\"": "rotation",
+        "\"x\"": "vandret position",
+        "\"y\"": "lodret position"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "skift {GROUP} {PROPERTY} ved {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "alle",
+        "\"ALIEN\"": "en anden",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "katte",
+        "\"DOG\"": "hunde",
+        "\"DUCK\"": "ænder",
+        "\"FROG\"": "frøer",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "robotter",
+        "\"SHARK\"": "hajer",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      },
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"width\"": "bredde",
+        "\"height\"": "højde",
+        "\"rotation\"": "rotation",
+        "\"x\"": "vandret position",
+        "\"y\"": "lodret position"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "{GROUP} udfør {MOVE} {DIR} en gang",
+    "options": {
+      "GROUP": {
+        "sprites": "alle",
+        "\"ALIEN\"": "en anden",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "katte",
+        "\"DOG\"": "hunde",
+        "\"DUCK\"": "ænder",
+        "\"FROG\"": "frøer",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "robotter",
+        "\"SHARK\"": "hajer",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      },
+      "MOVE": {
+        "\"rand\"": "(Tilfældig)",
+        "MOVES.XBend": "Buk",
+        "MOVES.Roll": "Kropsrulning",
+        "MOVES.XClapSide": "Klap",
+        "MOVES.ClapHigh": "Højt klap",
+        "MOVES.Dab": "Dab",
+        "MOVES.XFever": "Disco",
+        "MOVES.DoubleJam": "Ned to gange",
+        "MOVES.Drop": "Slip",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Frisk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.XHeadHips": "Hoved + Hofte",
+        "MOVES.XHop": "Hop",
+        "MOVES.XHighKick": "Spark",
+        "MOVES.XKnee": "Knæ",
+        "MOVES.XKneel": "Knæl",
+        "MOVES.XOle": "Ole",
+        "MOVES.XArmsSide": "Rækkevidde",
+        "MOVES.XSlide": "Træk fingeren hen over",
+        "MOVES.Kick": "Stjerne",
+        "MOVES.XArmsUp": "Stræk",
+        "MOVES.ThisOrThat": "Dette eller denne",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "{SPRITE} udfør {MOVE} {DIR} en gang",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "(Tilfældig)",
+        "MOVES.XBend": "Buk",
+        "MOVES.Roll": "Kropsrulning",
+        "MOVES.XClapSide": "Klap",
+        "MOVES.ClapHigh": "Højt klap",
+        "MOVES.Dab": "Dab",
+        "MOVES.XFever": "Disco",
+        "MOVES.DoubleJam": "Ned to gange",
+        "MOVES.Drop": "Slip",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Frisk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.XHeadHips": "Hoved + Hofte",
+        "MOVES.XHop": "Hop",
+        "MOVES.XHighKick": "Spark",
+        "MOVES.XKnee": "Knæ",
+        "MOVES.XKneel": "Knæl",
+        "MOVES.XOle": "Ole",
+        "MOVES.XArmsSide": "Rækkevidde",
+        "MOVES.XSlide": "Træk fingeren hen over",
+        "MOVES.Kick": "Stjerne",
+        "MOVES.XArmsUp": "Stræk",
+        "MOVES.ThisOrThat": "Dette eller denne",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "gentag hver {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "målt",
+        "\"seconds\"": "sekunder"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "få {RANGE}",
+    "options": {
+      "RANGE": {
+        "\"low\"": "bas",
+        "\"mid\"": "midt",
+        "\"high\"": "diskant"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "nuværende antal gange {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "målt",
+        "\"seconds\"": "sekunder"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "hvis {SPRITE} gør {DANCE}\n{DO1} {DO2}",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "Højt klap",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Ned to gange",
+        "MOVES.Drop": "Slip",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Frisk",
+        "MOVES.Roll": "Kropsrulning",
+        "MOVES.Kick": "Stjerne",
+        "MOVES.ThisOrThat": "Dette eller denne",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "{SPRITE} hopper til {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "top",
+        "{x: 200, y: 300}": "bund",
+        "{x: 100, y: 200}": "venstre",
+        "{x: 300, y: 200}": "højre",
+        "{x: 200, y: 200}": "midten",
+        "{x: 100, y: 100}": "øverst venstre",
+        "{x: 300, y: 100}": "øverst højre",
+        "{x: 100, y: 300}": "nederst venstre",
+        "{x: 300, y: 300}": "nederst højre",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "tilfældig"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "hop {GROUP} til {LOCATION}",
+    "options": {
+      "GROUP": {
+        "sprites": "alle",
+        "\"ALIEN\"": "en anden",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "katte",
+        "\"DOG\"": "hunde",
+        "\"DUCK\"": "ænder",
+        "\"FROG\"": "frøer",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "robotter",
+        "\"SHARK\"": "hajer",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "top",
+        "{x: 200, y: 300}": "bund",
+        "{x: 100, y: 200}": "venstre",
+        "{x: 300, y: 200}": "højre",
+        "{x: 200, y: 200}": "midten",
+        "{x: 100, y: 100}": "øverst venstre",
+        "{x: 300, y: 100}": "øverst højre",
+        "{x: 100, y: 300}": "nederst venstre",
+        "{x: 300, y: 300}": "nederst højre",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "tilfældig"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "formgiv {GROUP} som en {FORMAT}",
+    "options": {
+      "GROUP": {
+        "sprites": "alle",
+        "\"ALIEN\"": "en anden",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "katte",
+        "\"DOG\"": "hunde",
+        "\"DUCK\"": "ænder",
+        "\"FROG\"": "frøer",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "robotter",
+        "\"SHARK\"": "hajer",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      },
+      "FORMAT": {
+        "\"border\"": "grænse",
+        "\"inner\"": "indersiden af firkant",
+        "\"diamond\"": "diamant",
+        "\"circle\"": "cirkel",
+        "\"grid\"": "gitter",
+        "\"top\"": "øverste række",
+        "\"row\"": "række",
+        "\"bottom\"": "nederste række",
+        "\"left\"": "venstre kolonne",
+        "\"column\"": "kolonne",
+        "\"right\"": "højre kolonne",
+        "\"x\"": "kryds og tværs",
+        "\"plus\"": "plus",
+        "\"spiral\"": "",
+        "\"infinity\"": "",
+        "\"random\"": "tilfældig"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "lav et nyt {COSTUME} på {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "alien",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "kat",
+        "\"DOG\"": "hund",
+        "\"DUCK\"": "and",
+        "\"FROG\"": "frø",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "haj",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "top",
+        "{x: 200, y: 300}": "bund",
+        "{x: 100, y: 200}": "venstre",
+        "{x: 300, y: 200}": "højre",
+        "{x: 200, y: 200}": "midten",
+        "{x: 100, y: 100}": "øverst venstre",
+        "{x: 300, y: 100}": "øverst højre",
+        "{x: 100, y: 300}": "nederst venstre",
+        "{x: 300, y: 300}": "nederst højre",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "tilfældig"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "lav en ny {COSTUME}\nmed navnet {NAME} på {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "alien",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "kat",
+        "\"DOG\"": "hund",
+        "\"DUCK\"": "and",
+        "\"FROG\"": "frø",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "haj",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "top",
+        "{x: 200, y: 300}": "bund",
+        "{x: 100, y: 200}": "venstre",
+        "{x: 300, y: 200}": "højre",
+        "{x: 200, y: 200}": "midten",
+        "{x: 100, y: 100}": "øverst venstre",
+        "{x: 300, y: 100}": "øverst højre",
+        "{x: 100, y: 300}": "nederst venstre",
+        "{x: 300, y: 300}": "nederst højre",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "tilfældig"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "dan {N} en ny {COSTUME}\npå {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "en anden",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "katte",
+        "\"DOG\"": "hunde",
+        "\"DUCK\"": "ænder",
+        "\"FROG\"": "frøer",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "robotter",
+        "\"SHARK\"": "hajer",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      },
+      "LAYOUT": {
+        "\"border\"": "grænse",
+        "\"inner\"": "indersiden af firkant",
+        "\"diamond\"": "diamant",
+        "\"circle\"": "cirkel",
+        "\"grid\"": "gitter",
+        "\"top\"": "øverste række",
+        "\"row\"": "række",
+        "\"bottom\"": "nederste række",
+        "\"left\"": "venstre kolonne",
+        "\"column\"": "kolonne",
+        "\"right\"": "højre kolonne",
+        "\"x\"": "kryds og tværs",
+        "\"plus\"": "plus",
+        "\"spiral\"": "",
+        "\"infinity\"": "",
+        "\"random\"": "tilfældig"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": "bland {COLOR1} og {COLOR2}"
+  },
+  "Dancelab_randomColor": {
+    "text": "tilfældig farve"
+  },
+  "Dancelab_setBackground": {
+    "text": "indstil baggrundsfarve {COLOR}"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "indstil baggrundseffekt {EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ingen",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "(Tilfældig)",
+        "\"circles\"": "Tunnel",
+        "\"color_cycle\"": "Farver",
+        "\"diamonds\"": "Diamanter",
+        "\"disco_ball\"": "Diskokugle",
+        "\"fireworks\"": "Fyrværkeri",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kalejdoskop",
+        "\"lasers\"": "Laserdansegulv",
+        "\"splatter\"": "Sprøjt af maling",
+        "\"rainbow\"": "Regnbue",
+        "\"snowflakes\"": "Sne",
+        "\"text\"": "Sangtitel",
+        "\"galaxy\"": "Ydre rum",
+        "\"sparkles\"": "Glitter",
+        "\"spiral\"": "Spiral",
+        "\"disco\"": "Kvadrater",
+        "\"stars\"": "Stjerner"
+      },
+      "PALETTE": {
+        "\"rave\"": "Sort og hvid",
+        "\"cool\"": "Blå",
+        "\"electronic\"": "Elektronik",
+        "\"iceCream\"": "Soft Ice",
+        "\"default\"": "Lys",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropisk",
+        "\"vintage\"": "Vintage",
+        "\"warm\"": "Rød"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "\"indstil baggrundseffekt\n{PALETTE} {EFFECT}\"",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ingen",
+        "\"rand\"": "(Tilfældig)",
+        "\"circles\"": "Tunnel",
+        "\"quads\"": "Vinkler",
+        "\"color_cycle\"": "Farver",
+        "\"diamonds\"": "Diamanter",
+        "\"disco_ball\"": "Diskokugle",
+        "\"fireworks\"": "Fyrværkeri",
+        "\"flowers\"": "Blomster",
+        "\"growing_stars\"": "Voksende stjerner",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kalejdoskop",
+        "\"lasers\"": "Laserdansegulv",
+        "\"splatter\"": "Sprøjt af maling",
+        "\"rainbow\"": "Regnbue",
+        "\"ripples_random\"": "Tilfældige krusninger",
+        "\"ripples\"": "Krusninger",
+        "\"snowflakes\"": "Sne",
+        "\"text\"": "Sangtitel",
+        "\"squiggles\"": "Kruseduller",
+        "\"galaxy\"": "Ydre rum",
+        "\"sparkles\"": "Glitter",
+        "\"spiral\"": "Spiral",
+        "\"disco\"": "Kvadrater",
+        "\"stars\"": "Stjerner",
+        "\"music_wave\"": "Bølger"
+      },
+      "PALETTE": {
+        "\"rave\"": "Sort og hvid",
+        "\"cool\"": "Blå",
+        "\"electronic\"": "Elektronik",
+        "\"iceCream\"": "Soft Ice",
+        "\"default\"": "Lys",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropisk",
+        "\"vintage\"": "Vintage",
+        "\"warm\"": "Rød"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "\"indstil baggrundseffekt\n{PALETTE} {EFFECT}\"",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ingen",
+        "\"rand\"": "(Tilfældig)",
+        "\"quads\"": "Vinkler",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "Tunnel",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "Farver",
+        "\"diamonds\"": "Diamanter",
+        "\"disco_ball\"": "Diskokugle",
+        "\"fireworks\"": "Fyrværkeri",
+        "\"flowers\"": "Blomster",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "Voksende stjerner",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kalejdoskop",
+        "\"lasers\"": "Laserdansegulv",
+        "\"splatter\"": "Sprøjt af maling",
+        "\"rainbow\"": "Regnbue",
+        "\"ripples_random\"": "Tilfældige krusninger",
+        "\"ripples\"": "Krusninger",
+        "\"snowflakes\"": "Sne",
+        "\"text\"": "Sangtitel",
+        "\"galaxy\"": "Ydre rum",
+        "\"sparkles\"": "Glitter",
+        "\"spiral\"": "Spiral",
+        "\"disco\"": "Kvadrater",
+        "\"squiggles\"": "Kruseduller",
+        "\"starburst\"": "Starburst",
+        "\"stars\"": "Stjerner",
+        "\"music_wave\"": "Bølger"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "Sort og hvid",
+        "\"cool\"": "Blå",
+        "\"electronic\"": "Elektronik",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "Soft Ice",
+        "\"default\"": "Lys",
+        "\"neon\"": "Neon",
+        "\"ocean\"": "",
+        "\"rainbow\"": "Regnbue",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "Tropisk",
+        "\"twinkling\"": "",
+        "\"vintage\"": "Vintage",
+        "\"warm\"": "Rød",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "sæt {SPRITE} danse hastighed til {SPEED}",
+    "options": {
+      "SPEED": {
+        "4": "meget hurtig",
+        "2": "hurtig",
+        "1": "normal",
+        "0.5": "langsom",
+        "0.25": "meget langsom"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "sæt {GROUP} danse hastighed til {SPEED}",
+    "options": {
+      "GROUP": {
+        "sprites": "alle",
+        "\"ALIEN\"": "en anden",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "katte",
+        "\"DOG\"": "hunde",
+        "\"DUCK\"": "ænder",
+        "\"FROG\"": "frøer",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "robotter",
+        "\"SHARK\"": "hajer",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      },
+      "SPEED": {
+        "4": "meget hurtig",
+        "2": "hurtig",
+        "1": "normal",
+        "0.5": "langsom",
+        "0.25": "meget langsom"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "indstil baggrundseffekt {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ingen",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "(Tilfældig)",
+        "\"bubbles\"": "Bobler",
+        "\"confetti\"": "Konfetti",
+        "\"hearts_red\"": "Hjerter",
+        "\"music_notes\"": "Musiknoder",
+        "\"pineapples\"": "Ananaser",
+        "\"pizzas\"": "Pizzaer",
+        "\"smiling_poop\"": "Lort",
+        "\"rain\"": "Regn",
+        "\"floating_rainbows\"": "Regnbue",
+        "\"smile_face\"": "Smiles",
+        "\"spotlight\"": "Spotlys",
+        "\"color_lights\"": "Scenelys",
+        "\"raining_tacos\"": "Tacos"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "indstil baggrundseffekt {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ingen",
+        "\"rand\"": "(Tilfældig)",
+        "\"bubbles\"": "Bobler",
+        "\"hearts_colorful\"": "Farvede hjerter",
+        "\"confetti\"": "Konfetti",
+        "\"emojis\"": "Emojis",
+        "\"hearts_red\"": "Hjerter",
+        "\"music_notes\"": "Musiknoder",
+        "\"paint_drip\"": "Maling dråber",
+        "\"pineapples\"": "Ananaser",
+        "\"pizzas\"": "Pizzaer",
+        "\"smiling_poop\"": "Lort",
+        "\"rain\"": "Regn",
+        "\"floating_rainbows\"": "Regnbue",
+        "\"smile_face\"": "Smiles",
+        "\"spotlight\"": "Spotlys",
+        "\"color_lights\"": "Scenelys",
+        "\"exploding_stars\"": "Starburst",
+        "\"raining_tacos\"": "Tacos"
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "Kropsrulning",
+        "\"clap_high\"": "Højt klap",
+        "\"dab\"": "Dab",
+        "\"double_jam\"": "Ned to gange",
+        "\"drop\"": "Slip",
+        "\"floss\"": "Floss",
+        "\"fresh\"": "Frisk",
+        "\"clown\"": "Gangnam",
+        "\"kick\"": "Stjerne",
+        "\"this_or_that\"": "Dette eller denne",
+        "\"thriller\"": "",
+        "\"rest\"": "Ingen"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "skift {SPRITE} {PROPERTY} med {VAL} ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"width\"": "bredde",
+        "\"height\"": "højde",
+        "\"rotation\"": "rotation",
+        "\"x\"": "vandret position",
+        "\"y\"": "lodret position"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "skift {GROUP} {PROPERTY} med {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "alle",
+        "\"ALIEN\"": "en anden",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "katte",
+        "\"DOG\"": "hunde",
+        "\"DUCK\"": "ænder",
+        "\"FROG\"": "frøer",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "robotter",
+        "\"SHARK\"": "hajer",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      },
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"width\"": "bredde",
+        "\"height\"": "højde",
+        "\"rotation\"": "rotation",
+        "\"x\"": "vandret position",
+        "\"y\"": "lodret position",
+        "\"tint\"": "toning"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "tilfældig {SPRITE} {PROPERTY}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"width\"": "bredde",
+        "\"height\"": "højde",
+        "\"rotation\"": "rotation",
+        "\"x\"": "vandret position",
+        "\"y\"": "lodret position",
+        "\"tint\"": "toning"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "randomiser {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "sprites": "alle",
+        "\"ALIEN\"": "en anden",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "katte",
+        "\"DOG\"": "hunde",
+        "\"DUCK\"": "ænder",
+        "\"FROG\"": "frøer",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "robotter",
+        "\"SHARK\"": "hajer",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      },
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"width\"": "bredde",
+        "\"height\"": "højde",
+        "\"rotation\"": "rotation",
+        "\"x\"": "vandret position",
+        "\"y\"": "lodret position",
+        "\"tint\"": "toning"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "sæt {SPRITE} toningen til {VAL}"
+  },
+  "Dancelab_setTintEach": {
+    "text": "sæt {THIS} toningen til {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "alle",
+        "\"ALIEN\"": "en anden",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "katte",
+        "\"DOG\"": "hunde",
+        "\"DUCK\"": "ænder",
+        "\"FROG\"": "frøer",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "robotter",
+        "\"SHARK\"": "hajer",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "sæt {THIS} toningen til {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "alle",
+        "\"ALIEN\"": "en anden",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "katte",
+        "\"DOG\"": "hunde",
+        "\"DUCK\"": "ænder",
+        "\"FROG\"": "frøer",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "robotter",
+        "\"SHARK\"": "hajer",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "sæt {SPRITE} toningen til {VAL}"
+  },
+  "Dancelab_setVisible": {
+    "text": "indstil {SPRITE} synlighed til {VISIBILITY}",
+    "options": {
+      "VISIBILITY": {
+        "true": "synlig",
+        "false": "usynlig"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "indstil {THIS} synlighed til {VISIBILITY}",
+    "options": {
+      "THIS": {
+        "sprites": "alle",
+        "\"ALIEN\"": "en anden",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "katte",
+        "\"DOG\"": "hunde",
+        "\"DUCK\"": "ænder",
+        "\"FROG\"": "frøer",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "robotter",
+        "\"SHARK\"": "hajer",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      },
+      "VISIBILITY": {
+        "true": "synlig",
+        "false": "usynlig"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "{SPRITE} starter {PROPERTY} bagefter {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"width\"": "bredde",
+        "\"height\"": "højde",
+        "\"rotation\"": "rotation",
+        "\"x\"": "vandret position",
+        "\"y\"": "lodret position",
+        "\"tint\"": "toning"
+      },
+      "RANGE": {
+        "\"bass\"": "bas",
+        "\"mid\"": "midt",
+        "\"treble\"": "diskant"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "{GROUP} begynd {PROPERTY} efter {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "alle",
+        "\"ALIEN\"": "en anden",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "katte",
+        "\"DOG\"": "hunde",
+        "\"DUCK\"": "ænder",
+        "\"FROG\"": "frøer",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "robotter",
+        "\"SHARK\"": "hajer",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      },
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"width\"": "bredde",
+        "\"height\"": "højde",
+        "\"rotation\"": "rotation",
+        "\"x\"": "vandret position",
+        "\"y\"": "lodret position",
+        "\"tint\"": "toning"
+      },
+      "RANGE": {
+        "\"bass\"": "bas",
+        "\"mid\"": "midt",
+        "\"treble\"": "diskant"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "{SPRITE} stopper {PROPERTY} efter {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"width\"": "bredde",
+        "\"height\"": "højde",
+        "\"rotation\"": "rotation",
+        "\"x\"": "vandret position",
+        "\"y\"": "lodret position",
+        "\"direction\"": "bevægelses retning",
+        "\"tint\"": "toning"
+      },
+      "RANGE": {
+        "\"bass\"": "bas",
+        "\"mid\"": "midt",
+        "\"treble\"": "diskant"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "{GROUP} stopper {PROPERTY} efter {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "alle",
+        "\"ALIEN\"": "en anden",
+        "\"BEAR\"": "bjørne",
+        "\"CAT\"": "katte",
+        "\"DOG\"": "hunde",
+        "\"DUCK\"": "ænder",
+        "\"FROG\"": "frøer",
+        "\"MOOSE\"": "elge",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "robotter",
+        "\"SHARK\"": "hajer",
+        "\"SLOTH\"": "plads",
+        "\"UNICORN\"": "enhjørning"
+      },
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"width\"": "bredde",
+        "\"height\"": "højde",
+        "\"rotation\"": "rotation",
+        "\"x\"": "vandret position",
+        "\"y\"": "lodret position",
+        "\"direction\"": "bevægelses retning",
+        "\"tint\"": "toning"
+      },
+      "RANGE": {
+        "\"bass\"": "bas",
+        "\"mid\"": "midt",
+        "\"treble\"": "diskant"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "oversæt {STRING}",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "Bølger",
+        "\"ripples\"": "Krusninger",
+        "\"ripples_random\"": "Tilfældige krusninger",
+        "\"quads\"": "Vinkler",
+        "\"flowers\"": "Blomster",
+        "\"popsicles\"": "Slikkepinde",
+        "\"squiggles\"": "Kruseduller",
+        "\"growing_stars\"": "Voksende stjerner",
+        "\"emojis\"": "Emojis",
+        "\"hearts_colorful\"": "Hjerter",
+        "\"paint_drio\"": "Maling dråber",
+        "\"exploding_stars\"": "Starburst",
+        "\"row_top\"": "øverste række",
+        "\"row_bottom\"": "nederste række",
+        "\"column_left\"": "venstre kolonne",
+        "\"column_right\"": "højre kolonne",
+        "\"diamond\"": "diamant",
+        "\"mural\"": "Gavlmaleri",
+        "\"safari\"": "Safari",
+        "\"network\"": "Netværk",
+        "\"highway\"": "Motorvej",
+        "\"stream\"": "Stream",
+        "\"tile\"": "Flise",
+        "\"shadow\"": "Skygge",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "når {KEY} klikkes",
+    "options": {
+      "KEY": {
+        "\"up\"": "op",
+        "\"left\"": "venstre",
+        "\"down\"": "ned",
+        "\"right\"": "højre",
+        "\"space\"": "rummet",
+        "\"enter\"": "indtast",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "når {RANGE} topper",
+    "options": {
+      "RANGE": {
+        "0": "bas",
+        "1": "midt",
+        "2": "diskant"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "opret"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "opret"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "",
+        "\"hammer\"": "",
+        "\"peas\"": ""
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Bobler",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "hjerter",
+        "\"emojis\"": "",
+        "\"rain\"": "regn",
+        "\"starburst\"": "Starburst",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "",
+        "\"small\"": ""
+      },
+      "COLOR": {
+        "\"blue\"": "blå",
+        "\"red\"": "rød"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": ""
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": ""
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": ""
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": ""
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "",
+        "-0.5": "mellem",
+        "-1": ""
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "afspil lyd {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "",
+        "'sound://category_collect/clicky_crunch.mp3'": "kravle",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "",
+        "'sound://category_digital/jump_7.mp3'": "hop",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": ""
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "",
+        "13": "mellem",
+        "17": ""
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "spiller",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "spiller",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "spiller",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "figur {SPRITE} begynder {BEHAVIOR}"
+  },
+  "gamelab_addTarget": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"follow\"": "",
+        "\"avoid\"": "undgå"
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "sekunder",
+        "\"frames\"": ""
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": ""
+  },
+  "gamelab_beginCollectingData": {
+    "text": ""
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": ""
+  },
+  "gamelab_changePropBy": {
+    "text": "skift {SPRITE} {PROPERTY} med {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"rotation\"": "rotation",
+        "\"x\"": "x-position",
+        "\"y\"": "y-position",
+        "\"direction\"": "bevægelses retning",
+        "\"speed\"": "hastighed"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION} {SPRITE1} berører {SPRITE2}",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "når",
+        "\"while\"": "mens"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "når {SPRITE} klikkes"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "spinning til højre",
+        "new Behavior(spinning_left, [])": "spinning til venstre",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "rystende",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "vandrende",
+        "new Behavior(patrolling, [])": "patruljerer",
+        "new Behavior(moving_west_and_looping, [])": "",
+        "new Behavior(moving_east_and_looping, [])": "",
+        "new Behavior(moving_north_and_looping, [])": "",
+        "new Behavior(moving_south_and_looping, [])": ""
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "kommentar: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": ""
+  },
+  "gamelab_createNewSprite": {
+    "text": "opret en ny figur \nmed navnet {NAME} \nmed udseendet {COSTUME} \npå {LOCATION}"
+  },
+  "gamelab_destroy": {
+    "text": "slet {THIS}"
+  },
+  "gamelab_draggable": {
+    "text": "kan flyttes"
+  },
+  "gamelab_drawLine": {
+    "text": ""
+  },
+  "gamelab_edgesDisplace": {
+    "text": "kant brik {SPRITE} fra flytning"
+  },
+  "gamelab_everyInterval": {
+    "text": "gentag hver {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "sekunder",
+        "\"frames\"": ""
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": ""
+  },
+  "gamelab_getAllSprites": {
+    "text": ""
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"rotation\"": "rotation",
+        "\"x\"": "x-position",
+        "\"y\"": "y-position",
+        "\"direction\"": "bevægelses retning",
+        "\"tint\"": "toning",
+        "\"speed\"": "hastighed"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "{CHOICE} figur",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "",
+        "\"other\"": ""
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "sekunder",
+        "\"frames\"": ""
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": ""
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "skjul titelskærm"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": ""
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": ""
+  },
+  "gamelab_isKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "op",
+        "\"down\"": "ned",
+        "\"left\"": "venstre",
+        "\"right\"": "højre",
+        "\"space\"": "rummet",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} berører kanten"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": ""
+  },
+  "gamelab_jumpTo": {
+    "text": "{SPRITE} hopper til {LOCATION}"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} {KEY} trykket på",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "når",
+        "\"while\"": "mens"
+      },
+      "KEY": {
+        "\"up\"": "op",
+        "\"down\"": "ned",
+        "\"left\"": "venstre",
+        "\"right\"": "højre",
+        "\"space\"": "rummet",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "formgiv {GROUP} som en {FORMAT}",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "grænse",
+        "\"circle\"": "cirkel",
+        "\"grid\"": "gitter",
+        "\"top\"": "øverste række",
+        "\"row\"": "række",
+        "\"bottom\"": "nederste række",
+        "\"left\"": "venstre kolonne",
+        "\"column\"": "kolonne",
+        "\"right\"": "højre kolonne"
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": "placering x: {X} y: {Y}"
+  },
+  "gamelab_locationModifier": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Nord",
+        "\"East\"": "Øst",
+        "\"South\"": "Syd",
+        "\"West\"": "Vest"
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "musens placering"
+  },
+  "gamelab_locationOf": {
+    "text": "placeringen af {SPRITE}"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "",
+        "\"pop\"": "",
+        "\"rain\"": "regn",
+        "\"spiral\"": ""
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "dan en ny {ANIMATION_NAME} figur på {LOCATION}"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "grænse",
+        "\"circle\"": "cirkel",
+        "\"grid\"": "gitter",
+        "\"top\"": "øverste række",
+        "\"row\"": "række",
+        "\"bottom\"": "nederste række",
+        "\"left\"": "venstre kolonne",
+        "\"column\"": "kolonne",
+        "\"right\"": "højre kolonne"
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": ""
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "270": "op",
+        "90": "ned",
+        "180": "venstre",
+        "0": "højre"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "",
+        "50": "mellem",
+        "30": ""
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "{SPRITE} kigger i retning {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "højre",
+        "\"left\"": "venstre"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "musens placering"
+  },
+  "gamelab_moveBackward": {
+    "text": ""
+  },
+  "gamelab_moveForward": {
+    "text": "flyt {SPRITE} {DISTANCE} pixels fremad"
+  },
+  "gamelab_moveInDirection": {
+    "text": "flyt {SPRITE} {DISTANCE} pixels {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Nord",
+        "\"East\"": "Øst",
+        "\"South\"": "Syd",
+        "\"West\"": "Vest"
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": "flyt {SPRITE} pixels {DISTANCE} imod {TARGET}"
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": ""
+  },
+  "gamelab_playSound": {
+    "text": "afspil lyd {SOUND}"
+  },
+  "gamelab_playSoundOptions": {
+    "text": "afspil lyd {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "",
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "",
+        "'sound://category_app/app_button_1.mp3'": "",
+        "'sound://category_collect/clicky_crunch.mp3'": "kravle",
+        "'sound://category_swish/quick_swing.mp3'": "",
+        "'sound://category_nature/summer_night_loop.mp3'": "",
+        "'sound://category_background/ocean_waves.mp3'": "",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "",
+        "'sound://category_animals/bear.mp3'": "bjørne",
+        "'sound://category_animals/cat.mp3'": "kat",
+        "'sound://category_animals/cow.mp3'": "ko",
+        "'sound://category_animals/pig.mp3'": "",
+        "'sound://category_animals/sheep.mp3'": "får",
+        "'sound://category_animals/goat.mp3'": "",
+        "'sound://category_animals/chicken.mp3'": "kylling",
+        "'sound://category_animals/rooster.mp3'": "",
+        "'sound://category_animals/elephant.mp3'": "",
+        "'sound://category_animals/dolphin.mp3'": "delfin",
+        "'sound://category_nature/thunderstorm_1.mp3'": "",
+        "'sound://category_animals/chick.mp3'": "",
+        "'sound://category_animals/dog.mp3'": "hund",
+        "'sound://category_animals/tiger.mp3'": "",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "",
+        "'sound://category_digital/jump_7.mp3'": "hop"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "afspil lyd {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "afspil lyd {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "",
+        "'sound://category_space/Carina_SFX.mp3'": "",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "",
+        "'sound://category_space/Launch_SFX.mp3'": "",
+        "'sound://category_space/Lift_Off.mp3'": "",
+        "'sound://category_space/Pillars_SFX.mp3'": "",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "",
+        "'sound://category_space/Supernova_SFX.mp3'": "",
+        "'sound://category_space/Tycho_SFX.mp3'": "",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "bevæger sig med piletasterne",
+        "new Behavior(driving_with_arrow_keys, [])": "",
+        "draggable()": "kan flyttes"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "peg {SPRITE} {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Nord",
+        "\"East\"": "Øst",
+        "\"South\"": "Syd",
+        "\"West\"": "Vest"
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "udskriv {TEXT}"
+  },
+  "gamelab_randColor": {
+    "text": "tilfældig farve"
+  },
+  "gamelab_randomColor": {
+    "text": "tilfældig farve"
+  },
+  "gamelab_randomLocation": {
+    "text": "tilfældig placering"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "{SPRITE} stopper alt"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "figur {SPRITE} stopper {BEHAVIOR}"
+  },
+  "gamelab_removeTint": {
+    "text": "fjern farve fra {THIS}"
+  },
+  "gamelab_repeatForever": {
+    "text": "Gentag for evigt"
+  },
+  "gamelab_resetTimer": {
+    "text": ""
+  },
+  "gamelab_setAnimation": {
+    "text": "ændre {THIS} udseende til {ANIMATION}"
+  },
+  "gamelab_setBackground": {
+    "text": "indstil baggrundsfarve {COLOR}"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "sæt baggrund til {IMG}",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "grotte",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "by",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "ret",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "ørken",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "galakse",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "gitter",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "regnbue",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "sci-fi",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "stjerner",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "undervands",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "vinter",
+        "undefined": "ingen"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "sæt baggrund til {IMG}"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "",
+        "75": "mellem",
+        "50": "",
+        "25": ""
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Bobler",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "hjerter",
+        "\"emojis\"": "",
+        "\"rain\"": "regn",
+        "\"starburst\"": "Starburst",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": ""
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": ""
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": ""
+  },
+  "gamelab_setProp": {
+    "text": "skift {SPRITE} {PROPERTY} med {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"rotation\"": "rotation",
+        "\"x\"": "x-position",
+        "\"y\"": "y-position",
+        "\"direction\"": "bevægelses retning",
+        "\"speed\"": "hastighed"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "skift {SPRITE} {PROPERTY} med {SIZE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "størrelse"
+      },
+      "SIZE": {
+        "100": "",
+        "75": "mellem",
+        "50": "",
+        "25": ""
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "skift {SPRITE} {PROPERTY} med {N}%",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"width\"": "bredde",
+        "\"height\"": "højde"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "1": "",
+        "3": "langsom",
+        "5": "normal",
+        "7": "hurtig",
+        "9": ""
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": ""
+  },
+  "gamelab_setupScoreboard": {
+    "text": ""
+  },
+  "gamelab_setupSim": {
+    "text": ""
+  },
+  "gamelab_showTitleScreen": {
+    "text": ""
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "når",
+        "\"while\"": "mens"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": ""
+  },
+  "gamelab_spriteSayTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink": {
+    "text": ""
+  },
+  "gamelab_spriteThinkTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"Time to make friends with the sheep.\"": "",
+        "\"She'll never recognize me now.\"": "",
+        "\"This costume keeps me warm.\"": "",
+        "\"I am actually a wolf.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm feeling sleepy.\"": "",
+        "\"No one could ever beat me.\"": "",
+        "\"I've done this race before.\"": "",
+        "\"My feet are bigger than Turtle's feet.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm so hungry.\"": "",
+        "\"I'm a visitor in this town.\"": "",
+        "\"If we share, we'll all have something to eat. \"": "",
+        "\"I'll trick everyone into giving me their food.\"": ""
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": ""
+  },
+  "gamelab_startFollowing": {
+    "text": ""
+  },
+  "gamelab_startGliding": {
+    "text": ""
+  },
+  "gamelab_stopAvoiding": {
+    "text": ""
+  },
+  "gamelab_stopCollectingData": {
+    "text": ""
+  },
+  "gamelab_stopFollowing": {
+    "text": ""
+  },
+  "gamelab_stopGliding": {
+    "text": ""
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": ""
+  },
+  "gamelab_turn": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "højre",
+        "\"left\"": "venstre"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": ""
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": ""
+  },
+  "gamelab_whenDownArrow": {
+    "text": ""
+  },
+  "gamelab_whenKey": {
+    "text": "når {KEY} klikkes",
+    "options": {
+      "KEY": {
+        "\"up\"": "op",
+        "\"down\"": "ned",
+        "\"left\"": "venstre",
+        "\"right\"": "højre",
+        "\"space\"": "rummet",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": ""
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": ""
+  },
+  "gamelab_whenRightArrow": {
+    "text": ""
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": ""
+  },
+  "gamelab_whenTouching": {
+    "text": ""
+  },
+  "gamelab_whenUpArrow": {
+    "text": ""
+  },
+  "gamelab_whileDownArrow": {
+    "text": ""
+  },
+  "gamelab_whileKey": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "op",
+        "\"down\"": "ned",
+        "\"left\"": "venstre",
+        "\"right\"": "højre",
+        "\"space\"": "rummet",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": ""
+  },
+  "gamelab_whileRightArrow": {
+    "text": ""
+  },
+  "gamelab_whileTouching": {
+    "text": ""
+  },
+  "gamelab_whileUpArrow": {
+    "text": ""
+  },
+  "gamelab_withPercentChance": {
+    "text": ""
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": "",
+    "options": {
+      "NUM": {
+        "90": "",
+        "75": "",
+        "50": "",
+        "25": "",
+        "10": ""
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": ""
+  },
+  "gamelab_yLocationOf": {
+    "text": ""
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "\"{GROUP} skift hver {N} takter \nmellem {MOVE1} og {MOVE2}\"",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Kropsrulning",
+        "MOVES.ClapHigh": "Højt klap",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Ned to gange",
+        "MOVES.Drop": "Slip",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Frisk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjerne",
+        "MOVES.ThisOrThat": "Dette eller denne",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Kropsrulning",
+        "MOVES.ClapHigh": "Højt klap",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Ned to gange",
+        "MOVES.Drop": "Slip",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Frisk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjerne",
+        "MOVES.ThisOrThat": "Dette eller denne",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "(Næste)",
+        "\"prev\"": "(Forrige)",
+        "\"rand\"": "(Tilfældig)",
+        "MOVES.Roll": "Kropsrulning",
+        "MOVES.ClapHigh": "Højt klap",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "Ned to gange",
+        "MOVES.Drop": "Slip",
+        "MOVES.Floss": "Floss",
+        "MOVES.Fresh": "Frisk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjerne",
+        "MOVES.ThisOrThat": "Dette eller denne",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "skift {GROUP} {PROPERTY} ved {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"width\"": "bredde",
+        "\"height\"": "højde",
+        "\"rotation\"": "rotation",
+        "\"x\"": "vandret position",
+        "\"y\"": "lodret position"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "midten",
+        "{x: 200, y: 100}": "top",
+        "{x: 200, y: 300}": "bund",
+        "{x: 100, y: 200}": "venstre",
+        "{x: 300, y: 200}": "højre",
+        "{x: 100, y: 100}": "øverst venstre",
+        "{x: 300, y: 100}": "øverst højre",
+        "{x: 100, y: 300}": "nederst venstre",
+        "{x: 300, y: 300}": "nederst højre",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "tilfældig"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "dan {N} en ny {COSTUME}\npå {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "grænse",
+        "\"inner\"": "indersiden af firkant",
+        "\"diamond\"": "diamant",
+        "\"circle\"": "cirkel",
+        "\"grid\"": "gitter",
+        "\"top\"": "øverste række",
+        "\"row\"": "række",
+        "\"bottom\"": "nederste række",
+        "\"left\"": "venstre kolonne",
+        "\"column\"": "kolonne",
+        "\"right\"": "højre kolonne",
+        "\"x\"": "kryds og tværs",
+        "\"plus\"": "plus",
+        "\"spiral\"": "",
+        "\"infinity\"": "",
+        "\"random\"": "tilfældig"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "\"indstil baggrundseffekt\n{PALETTE} {EFFECT}\"",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ingen",
+        "\"rand\"": "(Tilfældig)",
+        "\"quads\"": "Vinkler",
+        "\"disco_ball\"": "Diskokugle",
+        "\"fireworks\"": "Fyrværkeri",
+        "\"growing_stars\"": "Voksende stjerner",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kalejdoskop",
+        "\"lasers\"": "Laserdansegulv",
+        "\"splatter\"": "Sprøjt af maling",
+        "\"snowflakes\"": "Sne",
+        "\"squiggles\"": "Kruseduller",
+        "\"galaxy\"": "Ydre rum",
+        "\"sparkles\"": "Glitter",
+        "\"spiral\"": "Spiral",
+        "\"stars\"": "Stjerner"
+      },
+      "PALETTE": {
+        "\"rave\"": "Sort og hvid",
+        "\"cool\"": "Blå",
+        "\"electronic\"": "Elektronik",
+        "\"iceCream\"": "Soft Ice",
+        "\"default\"": "Lys",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropisk",
+        "\"vintage\"": "Vintage",
+        "\"warm\"": "Rød"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "skift {GROUP} {PROPERTY} med {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"width\"": "bredde",
+        "\"height\"": "højde",
+        "\"rotation\"": "rotation",
+        "\"x\"": "vandret position",
+        "\"y\"": "lodret position",
+        "\"tint\"": "toning"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "randomiser {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"width\"": "bredde",
+        "\"height\"": "højde",
+        "\"rotation\"": "rotation",
+        "\"x\"": "vandret position",
+        "\"y\"": "lodret position",
+        "\"tint\"": "toning"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "figur {SPRITE} begynder {BEHAVIOR}"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"rotation\"": "rotation",
+        "\"x\"": "x-position",
+        "\"y\"": "y-position",
+        "\"direction\"": "bevægelses retning"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "top",
+        "{x: 200, y: 300}": "bund",
+        "{x: 100, y: 200}": "venstre",
+        "{x: 300, y: 200}": "højre",
+        "{x: 200, y: 200}": "midten",
+        "{x: 100, y: 100}": "øverst venstre",
+        "{x: 300, y: 100}": "øverst højre",
+        "{x: 100, y: 300}": "nederst venstre",
+        "{x: 300, y: 300}": "nederst højre",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"rotation\"": "rotation",
+        "\"x\"": "x-position",
+        "\"y\"": "y-position",
+        "\"direction\"": "bevægelses retning"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": ""
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "tilfældig farve"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "figur {SPRITE} stopper {BEHAVIOR}"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "by",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": ""
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "størrelse",
+        "\"rotation\"": "rotation",
+        "\"x\"": "x-position",
+        "\"y\"": "y-position",
+        "\"direction\"": "bevægelses retning"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "højre",
+        "\"left\"": "venstre"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "",
+        "\"below\"": "nedenfor"
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "nyt {COSTUME} figur på {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "top",
+        "{x: 200, y: 300}": "bund",
+        "{x: 100, y: 200}": "venstre",
+        "{x: 300, y: 200}": "højre",
+        "{x: 200, y: 200}": "midten",
+        "{x: 100, y: 100}": "øverst venstre",
+        "{x: 300, y: 100}": "øverst højre",
+        "{x: 100, y: 300}": "nederst venstre",
+        "{x: 300, y: 300}": "nederst højre",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "når {SPRITE} klikkes"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "når {KEY} klikkes",
+    "options": {
+      "KEY": {
+        "\"up\"": "pil op",
+        "\"down\"": "pil ned",
+        "\"left\"": "venstre pil",
+        "\"right\"": "højre pil",
+        "\"space\"": "",
+        "\"w\"": "V",
+        "\"a\"": "A",
+        "\"s\"": "S",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "pil op",
+        "\"down\"": "pil ned",
+        "\"left\"": "venstre pil",
+        "\"right\"": "højre pil",
+        "\"space\"": "",
+        "\"w\"": "V",
+        "\"a\"": "A",
+        "\"s\"": "S",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": "når der klikkes på mousen"
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "pil op",
+        "\"down\"": "pil ned",
+        "\"left\"": "venstre pil",
+        "\"right\"": "højre pil",
+        "\"space\"": ""
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "",
+        "new Behavior(liquid, [])": "",
+        "new Behavior(wandering, [])": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "",
+        "\"liquid\"": "",
+        "\"gas\"": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "",
+        "\"liquid\"": "",
+        "\"gas\"": ""
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "",
+        "\"beaded\"": "",
+        "\"brick\"": "",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "",
+        "\"flowers\"": "",
+        "\"gilded\"": "",
+        "\"hearts\"": "hjerter",
+        "\"iceCream\"": "Soft Ice",
+        "\"leaves\"": "",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "regnbue",
+        "\"stars\"": "stjerner",
+        "\"swirls\"": "",
+        "\"waves\"": "",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": ""
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": ""
+  },
+  "Poetry_destroy": {
+    "text": ""
+  },
+  "Poetry_glideTo": {
+    "text": ""
+  },
+  "Poetry_hideText": {
+    "text": ""
+  },
+  "Poetry_makeBurst": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "",
+        "\"pop\"": "",
+        "\"rain\"": "regn",
+        "\"spiral\"": ""
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "dan en ny {ANIMATION_NAME} figur på {LOCATION}"
+  },
+  "Poetry_makeNumSprites": {
+    "text": ""
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "",
+        "\"sound://category_nature/rain_loop.mp3\"": "",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "",
+        "\"sound://category_background/inside_plane.mp3\"": "",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "nat",
+        "\"sound://category_background/ocean_waves.mp3\"": "",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "",
+        "\"sound://category_background/repitition.mp3\"": "",
+        "\"sound://category_background/wavering_wind.mp3\"": "",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "langsom",
+        "\"sound://category_background/waterfall.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "afspil lyd {SOUND}",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "klokke",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "hop",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "",
+        "\"sound://category_background/typewriter.mp3\"": "",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": ""
+  },
+  "Poetry_setBackground": {
+    "text": "indstil baggrundsfarve {COLOR}"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "",
+        "\"bubbles\"": "Bobler",
+        "\"clouds\"": "overskyet",
+        "\"confetti\"": "Konfetti",
+        "\"darkCircles\"": "",
+        "\"fadeColors\"": "",
+        "\"hearts\"": "hjerter",
+        "\"space\"": "Ydre rum",
+        "\"rain\"": "regn",
+        "\"ripples\"": "Krusninger",
+        "\"colors\"": "Farver",
+        "\"stars\"": "Stjerner",
+        "\"squiggles\"": "Kruseduller"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"grayscale\"": "",
+        "\"ocean\"": "",
+        "\"rainbow\"": "regnbue",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"winter\"": "vinter"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "sæt baggrund til {IMG}"
+  },
+  "Poetry_setFont": {
+    "text": "",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "",
+        "\"Arial Black\"": "",
+        "\"Courier\"": "",
+        "\"Cursive\"": "",
+        "\"Impact\"": "",
+        "\"Georgia\"": "",
+        "\"Times\"": ""
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": ""
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Bobler",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "hjerter",
+        "\"emojis\"": "",
+        "\"rain\"": "regn",
+        "\"starburst\"": "Starburst",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": ""
+  },
+  "Poetry_setTextEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "",
+        "\"flyLeft\"": "",
+        "\"flyRight\"": "",
+        "\"flyTop\"": "",
+        "\"flyBottom\"": "",
+        "\"typewriter\"": ""
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": ""
+  },
+  "Poetry_startBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "vokser",
+        "\"jittering\"": "rystende",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "krymper",
+        "\"spinning_left\"": "spinning til venstre",
+        "\"spinning_right\"": "spinning til højre",
+        "\"swimming_left_and_right\"": "",
+        "\"wandering\"": "vandrende",
+        "\"wobbling\"": ""
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "vokser",
+        "\"jittering\"": "rystende",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "krymper",
+        "\"spinning_left\"": "spinning til venstre",
+        "\"spinning_right\"": "spinning til højre",
+        "\"swimming_left_and_right\"": "",
+        "\"wandering\"": "vandrende",
+        "\"wobbling\"": "",
+        "\"all\"": ""
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "",
+    "options": {
+      "N": {
+        "0": "",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "spinning til højre",
+        "new Behavior(spinning_left, [])": "spinning til venstre",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "rystende",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "vandrende",
+        "new Behavior(patrolling, [])": "patruljerer"
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": "tegn binært {BIN}"
+  },
+  "binary_drawBinScreen": {
+    "text": "tegn på skærmen\n{B1}\n{B2}\n{B3}\n{B4}\n{B5}\n{B6}\n{B7}\n{B8}"
+  },
+  "binary_drawDec": {
+    "text": "tegn decimal {DEC}"
+  },
+  "binary_drawPixelHere": {
+    "text": "sæt pixel {VAL}",
+    "options": {
+      "VAL": {
+        "1": "til",
+        "0": "fra",
+        "\"toggle\"": "skift"
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": "tegn teksten {STR}"
+  },
+  "binary_goTo": {
+    "text": "hop til {LOC}"
+  },
+  "binary_goToHome": {
+    "text": "hop op til højre"
+  },
+  "binary_gridSize": {
+    "text": "sæt gitter størrelse {SIZE}"
+  },
+  "binary_move": {
+    "text": "flyt {DIR}",
+    "options": {
+      "DIR": {
+        "\"up\"": "op",
+        "\"down\"": "ned",
+        "\"left\"": "venstre",
+        "\"right\"": "højre"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "når {KEY} klikkes",
+    "options": {
+      "KEY": {
+        "\"up\"": "op",
+        "\"down\"": "ned",
+        "\"left\"": "venstre",
+        "\"right\"": "højre",
+        "\"space\"": "rummet",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "hvis stien {DIR}\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "forude",
+        "'right'": "til højre",
+        "'left'": "til venstre"
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "hvis stående på {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "blå koral",
+        "'redCoralBlock'": "rød koral",
+        "'sand'": "sand",
+        "'wool_blue'": "dybt vand",
+        "'planksOak'": "egetræsplanker",
+        "'seaLantern'": "havlanterne"
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "hvis stående på {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'sand'": "sand",
+        "'darkPrismarine'": "mørk prismarine",
+        "'seaLantern'": "havlanterne"
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "flyt fremad"
+  },
+  "craft_placeBlock": {
+    "text": "sted {blockType}",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "afbarket eg",
+        "\"strippedDarkOak\"": "afbarket mørk eg",
+        "\"stoneBricks\"": "mursten",
+        "\"mossyStoneBricks\"": "mursten med mos",
+        "\"crackedStoneBricks\"": "knækkede mursten",
+        "\"chiseledStoneBricks\"": "dekorative mursten",
+        "\"blueCoralBlock\"": "blå koral-blok",
+        "\"pinkCoralBlock\"": "pink koral-blok",
+        "\"magentaCoralBlock\"": "magenta koral-blok",
+        "\"redCoralBlock\"": "rød koral-blok",
+        "\"yellowCoralBlock\"": "gul koral-blok",
+        "\"blueDeadCoralBlock\"": "død blå koral-blok",
+        "\"pinkDeadCoralBlock\"": "død pink koral-blok",
+        "\"magentaDeadCoralBlock\"": "død magenta koral-blok",
+        "\"readDeadCoralBlock\"": "død rød koral-blok",
+        "\"yellowDeadCoralBlock\"": "død gul koral-blok",
+        "\"prismarine\"": "prismarine",
+        "\"darkPrismarine\"": "mørk prismarine",
+        "\"seaLantern\"": "havlanterne",
+        "\"packedIce\"": "pakis",
+        "\"blueIce\"": "blå is",
+        "\"blackConcrete\"": "sort beton",
+        "\"seaGrass\"": "søgræs",
+        "\"kelp\"": "tang",
+        "\"polishedGranite\"": "poleret granit"
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "placer prismarine"
+  },
+  "craft_placeTorch": {
+    "text": "placér fakkel"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "gentag, indtil kanalen er færdig\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "gentag indtil, du er i mål\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "fiskeyngel {ENTITY}",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "torsk",
+        "\"dolphin\"": "delfin",
+        "\"salmon\"": "laks",
+        "\"seaTurtle\"": "havskildpadde",
+        "\"squid\"": "blæksprutte",
+        "\"tropicalFish\"": "tropisk fisk"
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "drej {DIR}",
+    "options": {
+      "DIR": {
+        "right": "til højre ↻",
+        "left": "til venstre ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": ""
+  },
+  "ecosystems_eat": {
+    "text": ""
+  },
+  "ecosystems_goldilocks": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "",
+        "\"just right\"": "",
+        "\"too little\"": ""
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "",
+        "{x1:0, x2:400, y1:150, y2:250}": "",
+        "{x1:0, x2:400, y1:0, y2:200}": ""
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": "udskriv {TEXT}"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Bobler",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "hjerter",
+        "\"rain\"": "regn",
+        "\"starburst\"": "Starburst",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": ""
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": ""
+  },
+  "transformers_playSoundOptions": {
+    "text": "afspil lyd {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": ""
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "mellem",
+        "1.00": "",
+        "2.00": "",
+        "0": "tilfældig"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "mellem",
+        "1.00": "",
+        "2.00": "",
+        "0": "tilfældig"
+      }
+    }
+  }
+}

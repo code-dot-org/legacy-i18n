@@ -1,0 +1,667 @@
+---
+bg:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: AP ® Принципи на компютърните науки
+          title: Принципи на Компютърните Науки ('17-'18)
+          version_title: "'17-'18"
+        csd-2017:
+          assignment_family_title: Открития в Компютърните Науки
+          title: Открития в Компютърните Науки ('17-'18)
+          version_title: "'17-'18"
+        allthethingscourse:
+          title: курс за всичко
+          description_short: Това е курс за всичко
+          description_student: Това е курс за всичко и има по-дълго описание за учениците
+          description_teacher: Това е курс за всичко и има по-дълго описание за учителите
+        csd-2018:
+          assignment_family_title: Открития в Компютърните Науки
+          title: Открития в Компютърните Науки ('18-'19)
+          version_title: "'18-'19"
+        csp-2018:
+          assignment_family_title: AP ® Принципи на компютърните науки
+          title: Принципи на Компютърните Науки ('18-'19)
+          version_title: "'18-'19"
+        csp-2019:
+          title: Принципи на Компютърните Науки ('19-'20)
+          version_title: "'19-'20"
+        csd-2019:
+          title: Открития в Компютърните Науки ('19-'20)
+          version_title: "'19-'20"
+        csp-2021:
+          version_title: "'21-'22"
+        csd-2021:
+          title: Открития в Компютърните Науки ('21-'22)
+          version_title: "'21-'22"
+        mike-test:
+          title: Основи на компютърните науки
+        self-paced-pl-csd-2021:
+          version_title: "'21 - '22"
+        self-paced-pl-csp-2021:
+          version_title: "'21-'22"
+        csp-2022:
+          title: Принципи на Компютърните Науки ('22-'23)
+          version_title: "'22-'23"
+        csa-2022:
+          title: Компютърни Науки А ('22-'23)
+          version_title: "'22-'23"
+        csa-async-2022:
+          version_title: "'22"
+        vpl-csd-summer-pilot-ci-2022:
+          version_title: "'21-'22"
+        self-paced-pl-csa-2022:
+          version_title: "'22-'23"
+        csd-2022:
+          title: Открития в Компютърните Науки ('22-'23)
+          version_title: "'22-'23"
+        self-paced-pl-csd-2022:
+          version_title: "'22-'23"
+        self-paced-pl-csp-2022:
+          version_title: "'22-'23"
+        csa-validation-pilot-2022:
+          version_title: "'22-'23"
+        csa-2023:
+          title: Компютърни Науки А ('23-'24)
+          version_title: "'23-'24"
+        self-paced-pl-physical-computing-2022:
+          version_title: "'22 - '23"
+        csp-2023:
+          title: Принципи на Компютърните Науки '23-'24
+          version_title: "'23-'24"
+        self-paced-pl-csa-2023:
+          version_title: '2023'
+        csd-2023:
+          title: Открития в Компютърните Науки
+          version_title: "'23-'24"
+        focus-on-creativity-2023:
+          version_title: "'23-24"
+        focus-on-hardware-2023:
+          title: Фокус на Хардуер (КН Открития)
+          version_title: "'23-'24"
+        focus-on-data-2023:
+          title: Фокус на Данни (КН Открития)
+          version_title: "'23-'24"
+        focus-on-design-with-purpose-2023:
+          title: Фокус на Дизайн с Цел (КН Открития)
+          version_title: "'23-'24"
+        focus-on-coding-2023:
+          title: Фокус на Кодиране (КН Открития)
+          version_title: "'23-'24"
+        focus-on-impact-in-society-2023:
+          version_title: "'23-'24"
+        vpl-csd-summer-ci-2023:
+          version_title: "'23-'24"
+        self-paced-pl-physical-computing-2023:
+          version_title: "'23 - '24"
+        self-paced-pl-csd-2023:
+          version_title: "'23-'24"
+        self-paced-pl-microbit-2023:
+          version_title: "'23-'24"
+        vpl-csp-2023:
+          version_title: '2023'
+        vpl-csa-2023:
+          version_title: '2023'
+        vpl-csd-2023:
+          version_title: '2023'
+        self-paced-pl-csd-unit1-2023:
+          version_title: "'23-'24"
+        self-paced-pl-csd-unit2-2023:
+          version_title: "'23-'24"
+        self-paced-pl-csd-unit3-2023:
+          version_title: "'23-'24"
+        self-paced-pl-csd-unit4-2023:
+          version_title: "'23-'24"
+        self-paced-pl-csd-unit5-2023:
+          version_title: "'23-'24"
+        self-paced-pl-csa-2024:
+          version_title: "'23-'24"
+        csp-2025:
+          title: AP ® Принципи на компютърните науки
+        step:
+          title: Стъпка
+          description_short: Стъпка от урока
+          description_student: Стъпка от урока
+          description_teacher: Стъпка от урока
+        course4pre:
+          title: Курс 4 предпоставка (необходимо условие)
+          description_short: Кратък курс за концепциите, предназначен за ученици, които не са взели курс 2 и 3.
+          description_student: Кратък курс за концепциите, предназначен за ученици, които не са взели курс 2 и 3.
+          description_teacher: Кратък курс за концепциите, предназначен за ученици, които не са взели курс 2 и 3.
+        usability:
+          title: Тест за приложимост
+          description_student: Селектирани нива от курс 4 нива за тестване на приложимостта.
+          description_teacher: Селектирани нива от курс 4 нива за тестване на приложимостта.
+        algebra:
+          title: Компютърни науки в алгебрата
+          description_short: Научете функционално програмиране чрез алгебра.
+          description_student: Научете функционално програмиране чрез алгебра.
+          description_teacher: Научете функционално програмиране чрез алгебра.
+        algebrademo:
+          title: 'Алгебра: демо'
+          description_short: Една шепа  пъзели, за демонстриране на  средата и езика за програмиране, които се използвт в Code.org CS и в алгебрата
+          description_student: Една шепа  пъзели, за демонстриране на  средата и езика за програмиране, които се използвт в Code.org CS и в алгебрата
+          description_teacher: Една шепа  пъзели, за демонстриране на  средата и езика за програмиране, които се използвт в Code.org CS и в алгебрата
+        tutorial-video---code-studio-puzzle-challenge:
+          title: 'Урок - Студио по кодиране: пъзел предизвикателство'
+          description_short: Предизвикай себе си!
+          description_student: Опитайте тези забавни пъзели за кодиране. Дайте най-доброто от себе си!
+          description_teacher: Опитайте тези забавни пъзели за кодиране. Дайте най-доброто от себе си!
+        csplessonsamples:
+          title: CSP пробни уроци
+        testing:
+          title: Тестване
+          description_short: Тестване
+          description_student: Тестване
+          description_teacher: Тестване
+        cspunit4draft:
+          description_short: Данни
+        cspunit3temp:
+          title: CSP блок 3 - програмиране
+          description_short: Програмиране
+          description_student: Тази част въвежда фундаменталните концепции за компютърно програмиране, което отключва възможността да се правят богати, интерактивни приложения. Този курс използва JavaScript като език за програмиране, както и Ап лабораторията като програмната среда за изграждане на приложения, но концепцията, която ще научите в тези уроци обхваща всички езици за програмиране и инструменти.
+          description_teacher: Тази част въвежда фундаменталните концепции за компютърно програмиране, което отключва възможността да се правят богати, интерактивни приложения. Този курс използва JavaScript като език за програмиране, както и Ап лабораторията като програмната среда за изграждане на приложения, но концепцията, която ще научите в тези уроци обхваща всички езици за програмиране и инструменти.
+        cspunit5:
+          description_short: Програмиране
+        algebraa:
+          description_short: Научете функционално програмиране чрез алгебра
+          description_student: Научете функционално програмиране чрез алгебра
+          description_teacher: Научете функционално програмиране чрез алгебра
+        algebrab:
+          description_short: Научете функционално програмиране чрез алгебра
+          description_student: Научете функционално програмиране чрез алгебра
+          description_teacher: Научете функционално програмиране чрез алгебра
+        hoc-impact-study:
+          description_short: Опитайте основите на програмирането с много забавни герои!
+        csd2-old:
+          description_short: Уеб Разработка
+        dance-low:
+          description_short: Кодирай свое танцово парти, за да споделиш с приятели! (Тази версия е за бавни връзки)
+        dance-extras-gallery:
+          title: Продължавай Да Танцуваш
+        grade5:
+          title: Клас 5
+        outbreak-module:
+          title: Епидемия
+        outbreak-csc:
+          title: Епидемия
+        csd6-2023:
+          version_title: '2023'
+        tess-testing-problem-solving-2023:
+          title: Разрешаване на Проблеми
+          version_title: '2023'
+        testing-digital-information-2023:
+          version_title: '2023'
+        poemmaker-2023:
+          version_title: '2023'
+        dlp-core-2023:
+          version_title: '2023'
+        csc-particles-2023:
+          version_title: '2023'
+        musiclab-2023:
+          version_title: '2023'
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          version_title: '2023'
+        test-nv-coursea-2023:
+          version_title: '2023'
+        ai-ethics-2023:
+          version_title: '2023'
+        edit-code:
+          title: Редактиране на кода
+          description_short: Редактиране на кода
+          description_student: Редактиране на кода
+          description_teacher: Редактиране на кода
+        gamelab:
+          title: Играта лаборатория
+        cspunit1:
+          title: CSP Част 1 - Дигитална информация
+          description_short: Програмиране
+        odometer:
+          title: Крачкомер
+        cspunit4:
+          description_short: Програмиране
+        cspunit2:
+          description_short: Програмиране
+        k5-onlinepd-2022:
+          version_title: "'22-'23"
+        design-process-2023:
+          version_title: '2023'
+        cspunit3:
+          title: CSP блок 3 - програмиране
+          description_short: Програмиране
+          description_student: Тази част въвежда фундаменталните концепции за компютърно програмиране, което отключва възможността да се правят богати, интерактивни приложения. Този курс използва JavaScript като език за програмиране, както и Ап лабораторията като програмната среда за изграждане на приложения, но концепцията, която ще научите в тези уроци обхваща всички езици за програмиране и инструменти.
+          description_teacher: Тази част въвежда фундаменталните концепции за компютърно програмиране, което отключва възможността да се правят богати, интерактивни приложения. Този курс използва JavaScript като език за програмиране, както и Ап лабораторията като програмната среда за изграждане на приложения, но концепцията, която ще научите в тези уроци обхваща всички езици за програмиране и инструменти.
+        data-society-2023:
+          version_title: '2023'
+        problem-solving-computing-2023:
+          version_title: '2023'
+        csp-bingo-2023:
+          version_title: '2023'
+        codestudiopuzzlechallenge:
+          title: 'Код студио: Пъзел предизвикателство'
+          description_short: Предизвикай себе си!
+          description_student: Опитайте тези забавни пъзели за кодиране. Дайте най-доброто от себе си!
+          description_teacher: Опитайте тези забавни пъзели за кодиране. Дайте най-доброто от себе си!
+        devices-2023:
+          version_title: '2023'
+        self-paced-pl-csc-2023:
+          version_title: '2023'
+        text-compression:
+          title: Компресия на текста
+          description_short: Компресиране на текст чрез идентифициране на повтарящи се модели.
+          description_student: Компресиране на текст чрез идентифициране на повтарящи се модели.
+          description_teacher: Компресиране на текст чрез идентифициране на повтарящи се модели.
+        netsim:
+          title: Интернет симулатор
+          description_short: Научете как работи Интернет.
+          description_student: Научете как работи Интернет.
+          description_teacher: Научете как работи Интернет.
+        explore-data-1-2021:
+          title: Визуализиране на Данни
+        events:
+          title: Събития
+          description_short: Събития
+          description_student: Събития
+          description_teacher: Събития
+        microbit-2023:
+          version_title: '2023'
+        blockchain-2023:
+          version_title: '2023'
+        aiml-2023:
+          title: AI и Машинно Обучение
+          version_title: '2023'
+        k5-onlinepd-2023:
+          version_title: '2023'
+        interactive-games-animations-2023:
+          version_title: '2023'
+        dance-extras-2019:
+          title: Продължавай Да Танцуваш
+        how-ai-works-2023:
+          version_title: '2023'
+        jigsaw:
+          title: Мозайка
+          description_short: Опитайте нашите уроци тип "мозайка"
+          description_student: Опитайте нашите уроци тип "мозайка"
+          description_teacher: Опитайте нашите уроци тип "мозайка"
+        poetry-2023:
+          version_title: '2023'
+        pixelation:
+          title: Пикселизация
+          description_short: Създаване на изображения с битове и байтове.
+          description_student: Създаване на изображения с битове и байтове.
+          description_teacher: Създаване на изображения с битове и байтове.
+        playlab:
+          title: Театрална лаборатория
+          description_short: Създайте история или направете игра с Театрална лаборатория!
+          description_student: Създайте история или направете игра с Театрална лаборатория!
+          description_teacher: Създайте история или направете игра с Театрална лаборатория!
+        csc-timecapsule-2023:
+          version_title: '2023'
+        outbreak:
+          title: Симулатор на Епидемия
+        web-development-2023:
+          version_title: '2023'
+        csp3-virtual:
+          description_short: Програмиране
+          description_student: Тази част въвежда фундаменталните концепции за компютърно програмиране, което отключва възможността да се правят богати, интерактивни приложения. Този курс използва JavaScript като език за програмиране, както и Ап лабораторията като програмната среда за изграждане на приложения, но концепцията, която ще научите в тези уроци обхваща всички езици за програмиране и инструменти.
+          description_teacher: Тази част въвежда фундаменталните концепции за компютърно програмиране, което отключва възможността да се правят богати, интерактивни приложения. Този курс използва JavaScript като език за програмиране, както и Ап лабораторията като програмната среда за изграждане на приложения, но концепцията, която ще научите в тези уроци обхваща всички езици за програмиране и инструменти.
+        hour-of-code:
+          title: Час на кодирането 2013
+          description_short: Опитайте основите на програмирането с много забавни герои!
+          description_student: Опитайте основите на компютърните науки с герои от Angry Birds и Plants vs. Zombies!
+          description_teacher: Опитайте основите на компютърните науки с герои от Angry Birds и Plants vs. Zombies!
+        iceage:
+          title: Ледена епоха Play Lab
+          description_short: Създай история или си направи игра с Ледена епоха игрална лаборатория!
+          description_student: Създай история или си направи игра с Ледена епоха игрална лаборатория!
+          description_teacher: Създай история или си направи игра с Ледена епоха игрална лаборатория!
+        coursed-2022:
+          description_short: Научете за условни твърдения. Създайте свои собствени творби, игри и дори танцови партита.
+        coursef-2023:
+          version_title: '2023'
+        gumball:
+          title: Гъмбол- игрална лаборатория
+          description_short: Създай история или си направи игра с Гъмбол в игралната лаборатория!
+          description_student: Създай история или си направи игра с Гъмбол в игралната лаборатория!
+          description_teacher: Създай история или си направи игра с Гъмбол в игралната лаборатория!
+        infinity:
+          title: Дисни Инфинити Игрална лаборатория
+          description_short: Използвайте "Игрална лаборатория", за да създадете история или игра с участието на героите от Дисни Инфинити.
+          description_student: Използвайте "Игрална лаборатория", за да създадете история или игра с участието на героите от Дисни Инфинити.
+          description_teacher: Използвайте "Игрална лаборатория", за да създадете история или игра с участието на героите от Дисни Инфинити.
+        coursef-2017:
+          title: Курс F
+        starwars:
+          title: 'Междузвездни войни: Изграждане на галактика с код (JavaScript)'
+          description_short: Научете се да програмирате дроиди и създайте своя собствена игра "Междузвездни войни" в галактиката далече, далече.
+          description_student: Научете се да програмирате дроиди и създайте своя собствена игра "Междузвездни войни" в галактиката далече, далече.
+          description_teacher: Научете се да програмирате дроиди и създайте своя собствена игра "Междузвездни войни" в галактиката далече, далече.
+        pre-express-2023:
+          version_title: '2023'
+        csc-adaptations-2023:
+          version_title: '2023'
+        dance:
+          title: Танцово Парти (2018)
+        csc-mappinglandmarks-2023:
+          version_title: '2023'
+        nevada-standards-aligned-fifth-grade-2023:
+          version_title: '2023'
+        csc-ecosystems-2023:
+          version_title: '2023'
+        nevada-standards-aligned-first-grade-2023:
+          version_title: '2023'
+        nevada-standards-aligned-second-grade-2023:
+          version_title: '2023'
+        csc-bookcovers-2023:
+          version_title: '2023'
+        nevada-standards-aligned-fourth-grade-2023:
+          version_title: '2023'
+        csc-starquilts-2023:
+          version_title: '2023'
+        nevada-standards-aligned-third-grade-2023:
+          description_short: Научете за условни твърдения. Създайте свои собствени творби, игри и дори танцови партита.
+          version_title: '2023'
+        sports:
+          title: Програмирай своя спортна игра
+          description_short: Програмирай свой собствен спорт
+          description_student: Програмирай свой собствен спорт
+          description_teacher: Програмирай свой собствен спорт
+        coursee-2023:
+          version_title: '2023'
+        basketball:
+          title: Направете баскетболна игра
+          description_short: Направете баскетболна игра
+          description_student: Направете баскетболна игра
+          description_teacher: Направете баскетболна игра
+        courseb-2023:
+          version_title: '2023'
+        coursec-2023:
+          version_title: '2023'
+        nevada-standards-aligned-kindergarten-2023:
+          version_title: '2023'
+        dance-2019:
+          title: Танцово Парти
+        coursed-2023:
+          description_short: Научете за условни твърдения. Създайте свои собствени творби, игри и дори танцови партита.
+          version_title: '2023'
+        artist:
+          title: Художник
+          description_short: Начертайте готини картинки и дизайни с художника!
+          description_student: Начертайте готини картинки и дизайни с художника!
+          description_teacher: Начертайте готини картинки и дизайни с художника!
+        starwarsblocks:
+          description_short: Научете се да програмирате дроиди и създайте своя собствена игра "Междузвездни войни" в галактиката далече, далече.
+          description_student: Научете се да програмирате дроиди и създайте своя собствена игра "Междузвездни войни" в галактиката далече, далече.
+          description_teacher: Научете се да програмирате дроиди и създайте своя собствена игра "Междузвездни войни" в галактиката далече, далече.
+        coursea-2023:
+          version_title: '2023'
+        express-2019:
+          title: Експресен Курс (2019)
+        minecraft:
+          title: Minecraft дизайнер
+          description_short: Програмирай животни и други Minecraft същества в своя собствена версия на Minecraft.
+          description_student: Програмирай животни и други Minecraft същества в своя собствена версия на Minecraft.
+          description_teacher: Програмирай животни и други Minecraft същества в своя собствена версия на Minecraft.
+        dance-ai-2023:
+          version_title: '2023'
+        coursef-2021:
+          title: Курс F (2021)
+        hero:
+          title: 'Minecraft: Пътуването на героя'
+          description_short: Minecraft се завръща с чисто нова дейност за часът на кода!
+          description_student: Minecraft се завръща за часът на кода с чисто нова дейност! Пътешествай през Minecraft с код.
+          description_teacher: Minecraft се завръща за часът на кода с чисто нова дейност! Пътешествай през Minecraft с код.
+        frozen:
+          title: Код с Анна и Елза
+          description_short: Нека да използваме кода, за да се присъединим към Анна и Елза и заедно  опознаем  магията и красотата на леда.
+          description_student: Нека да използваме кода, за да се присъединим към Анна и Елза, които опознават магията и красотата на леда. Вие ще създадете снежинки и модели в градината на своята зимна приказка, които след това можете да споделите с приятелите си!
+          description_teacher: Нека да използваме кода, за да се присъединим към Анна и Елза, които опознават магията и красотата на леда. Вие ще създадете снежинки и модели в градината на своята зимна приказка, които след това можете да споделите с приятелите си!
+        express-2023:
+          version_title: '2023'
+        aquatic:
+          title: 'Minecraft: Подводното пътешествие'
+          description_short: Използвай своята изобретателност и умения да решаваш проблеми, за да изследваш и построиш подводни светове с код!
+        course4:
+          title: Курс 4
+          description_short: Учениците, изучаващи курс 4 трябва да са взели вече курсове 2 и 3.
+          description_student: Курс 4 е предназначен за ученици, които са покрили курсове 2 и 3. Учениците ще научат как да се справят с пъзели с повишена сложност, тъй като ще се научат как да съчетават няколко концепции при решаване на предизвикателство. След завършване на този курс, учениците ще могат да създават програми, в които да покажат няколко умения, като цикли и функции с параметри. Препоръчва се за класове 4-8.
+          description_teacher: Курс 4 е предназначен за ученици, които са покрили курсове 2 и 3. Учениците ще научат как да се справят с пъзели с повишена сложност, тъй като ще се научат как да съчетават няколко концепции при решаване на предизвикателство. След завършване на този курс, учениците ще могат да създават програми, в които да покажат няколко умения, като цикли и функции с параметри. Препоръчва се за класове 4-8.
+        flappy:
+          title: Flappy код
+          description_short: Напишете своя собствена Flappy игра по-малко от 10 минути!
+          description_student: Искате ли да напишете своя собствена игра за по-малко от 10 минути? Опитайте нашите Flappy код уроци!
+          description_teacher: Искате ли да напишете своя собствена игра за по-малко от 10 минути? Опитайте нашите Flappy код уроци!
+        mc:
+          title: Minecraft авантюрист
+          description_short: Изследвайте Minecraft света чрез код.
+          description_student: Използвайте блокове с код, за да въведете Steve или Alex в приключението чрез този Minecraft свят.
+          description_teacher: Използвайте блокове с код, за да въведете Steve или Alex в приключението чрез този Minecraft свят.
+        course3:
+          title: Курс 3
+          description_short: Курс 3 е продължение на курс 2.
+          description_student: Курс 3 е предназначен за ученици, които са приключили курс 2. Учениците ще задълбочат знанията си в програмирането, за да могат да вземат гъвкави решения при по-сложни проблеми. До края на този курс учениците ще създават интерактивни истории и игри, които да споделят. Препоръчва се за 4-ти и 5-ти клас.
+          description_teacher: Курс 3 е предназначен за ученици, които са приключили курс 2. Учениците ще задълбочат знанията си в програмирането, за да могат да вземат гъвкави решения при по-сложни проблеми. До края на този курс учениците ще създават интерактивни истории и игри, които да споделят. Препоръчва се за 4-ти и 5-ти клас.
+        coursed-2021:
+          description_short: Научете за условни твърдения. Създайте свои собствени творби, игри и дори танцови партита.
+        courseb-2021:
+          title: Курс B (2021)
+        coursea-2021:
+          title: Курс А (2021)
+        coursec-2021:
+          title: Курс C (2021)
+        course2:
+          title: Курс 2
+          description_short: Курс 2 е предназначен за ученици, които могат да четат.
+          description_student: Курс 2 е предназначен за ученици, които могат да четат, но нямат предишен опит в програмирането. В този курс те ще създават програми, за да решават проблемни ситуации и ще разработват интерактивни игри или истории, които ще могат да споделят с приятели. Препоръчва се за 2-5 клас.
+          description_teacher: Курс 2 е предназначен за ученици, които могат да четат, но нямат предишен опит в програмирането. В този курс те ще създават програми, за да решават проблемни ситуации и ще разработват интерактивни игри или истории, които ще могат да споделят с приятели. Препоръчва се за 2-5 клас.
+        course1:
+          title: Курс 1 - за малките читатели
+          description_short: Курс 1 е предназначен за учещи се да четат деца.
+          description_student: Курс 1 е предназначен за децата, които се учат да четат, но искат и да създават компютърни програми. Курсът ще им помогне да се научат да си сътрудничат с други ученици, ще подпомогне развитието на умения за решаване на проблеми и взимане на решения при решаване на трудни ситуации. До края на този курс, учениците ще могат да създават собствени персонализирани игри или истории, които могат да споделят. Препоръчва се за K-1/I клас/.
+          description_teacher: Курс 1 е предназначен за децата, които се учат да четат, но искат и да създават компютърни програми. Курсът ще им помогне да се научат да си сътрудничат с други ученици, ще подпомогне развитието на умения за решаване на проблеми и взимане на решения при решаване на трудни ситуации. До края на този курс, учениците ще могат да създават собствени персонализирани игри или истории, които могат да споделят. Препоръчва се за K-1/I клас/.
+        20-hour:
+          title: 20-часов въвеждащ курс
+          description_short: Този 20-часов курс покрива основите на Компютърните Науки и концепциите за програмиране от курсове 2-3.
+          description_student: Този 20-часов курс покрива основите на Компютърните Науки и концепциите за програмиране от курсове 2-3. Курсът е предназначен най-вече за използване  от  учениците на възраст 10 -18 години. Проверете курсове 2-4 за по-задълбочено обучение.
+          description_teacher: Този 20-часов курс покрива основите на Компютърните Науки и концепциите за програмиране от курсове 2-3. Курсът е предназначен най-вече за използване  от  учениците на възраст 10 -18 години. Проверете курсове 2-4 за по-задълбочено обучение.
+        coursed-2024:
+          description_short: Научете за условни твърдения. Създайте свои собствени творби, игри и дори танцови партита.
+        hourofcode:
+          title: Класически лабиринт
+          description_short: Опитайте основите на програмирането с много забавни герои!
+          description_student: Опитайте основите на програмирането с героите отAngry Birds, Plants vs. Zombies и Scrat от Ледена епоха!
+          description_teacher: Опитайте основите на програмирането с героите отAngry Birds, Plants vs. Zombies и Scrat от Ледена епоха!
+        coursea-2018:
+          title: Курс A (2018)
+        coursee-2018:
+          title: Курс E (2018)
+        coursed-2018:
+          title: Курс D (2018)
+        coursef-2019:
+          title: Курс F (2019)
+        courseb-2019:
+          title: Курс B (2019)
+        coursec-2019:
+          title: Курс C (2019)
+        coursee-2019:
+          title: Курс E (2019)
+        coursef-2018:
+          title: Курс F (2018)
+        coursec-2018:
+          title: Курс C (2018)
+        coursed-2019:
+          title: Курс D (2019)
+          description_short: Научете за условни твърдения. Създайте свои собствени творби, игри и дори танцови партита.
+        coursef-2020:
+          title: Курс F (2020)
+        courseb-2018:
+          title: Курс B (2018)
+        coursea-2019:
+          title: Курс A (2019)
+        coursee-2020:
+          title: Курс E (2020)
+        coursed-2020:
+          title: Курс D (2020)
+          description_short: Научете за условни твърдения. Създайте свои собствени творби, игри и дори танцови партита.
+        coursea-2017:
+          title: Курс A
+        coursee-2017:
+          title: Курс E
+        courseb-2017:
+          title: Курс B
+        coursec-2017:
+          title: Курс C
+        coursed-2017:
+          title: Курс D
+        courseb-2020:
+          title: Курс B (2020)
+        coursec-2020:
+          title: Курс C (2020)
+        coursea-2020:
+          title: Курс A (2020)
+        coursea-2025:
+          title: Курс A
+        courseb-2025:
+          title: Курс B
+        coursec-2025:
+          title: Курс C
+        coursed-2025:
+          title: Курс D
+        coursee-2025:
+          title: Курс E
+        coursef-2025:
+          title: Курс F
+        express-2025:
+          title: Експрес
+        facilitator-onboarding-2025:
+          title: Включване на фасилитатор
+        csp3-research-mxghyt:
+          description_short: Програмиране
+          description_student: Тази част въвежда фундаменталните концепции за компютърно програмиране, което отключва възможността да се правят богати, интерактивни приложения. Този курс използва JavaScript като език за програмиране, както и Ап лабораторията като програмната среда за изграждане на приложения, но концепцията, която ще научите в тези уроци обхваща всички езици за програмиране и инструменти.
+          description_teacher: Тази част въвежда фундаменталните концепции за компютърно програмиране, което отключва възможността да се правят богати, интерактивни приложения. Този курс използва JavaScript като език за програмиране, както и Ап лабораторията като програмната среда за изграждане на приложения, но концепцията, която ще научите в тези уроци обхваща всички езици за програмиране и инструменти.
+    resources:
+      curriculum/csd/2017:
+        name: Учебна програма
+      teacher_forum_6/csd/2017:
+        name: Учителски форум
+      curriculum/csd/2018:
+        name: Учебна програма
+      teacher_forum_6/csd/2018:
+        name: Учителски форум
+      curriculum/csd/2019:
+        name: Учебна програма
+      teacher_forum/csd/2019:
+        name: Учителски форум
+      curriculum/csd/2020:
+        name: Учебна програма
+      teacher_forum/csd/2020:
+        name: Учителски форум
+      csd_curriculum_guide/csd/2021:
+        url: https://docs.google.com/document/d/1myJwrDyRlAjwVNDS3gs-3JaJNhogsGMt9Swo-bpySgE/preview
+      csd_guide_to_assessment/csd/2021:
+        url: https://docs.google.com/document/d/1PdGi9HCStRVDoIMKg2p5E4V4i_eN-CVqKgS-1VrZK18/preview
+      csd_guide_to_debugging/csd/2021:
+        url: https://docs.google.com/document/d/1-mXz53CAQ1dy3-RVGkoUnR0hfAwdWeza4kch6NAvLb8/preview
+      csd_guide_to_differentiation/csd/2021:
+        url: https://docs.google.com/document/d/15Y6Mo3fMUtHq16SSskABgcYE-5xfk-Ewv0z_o4uaLdI/preview
+      csd_guide_to_using_resources/csd/2021:
+        url: https://docs.google.com/document/d/1DUpyEfCI3AWk5YQ3CXIlP5WpWhydWE4hKUmOZMHnNRU/preview
+      csd_implementation_guide/csd/2021:
+        url: https://docs.google.com/document/d/1u-eIlB2cAwMuSckzbMWkteQIcsXgez7FTrbjP8PBB4o/preview
+      getting_started_with_csd/csd/2021:
+        url: https://docs.google.com/document/d/1dMdllds_bhoi-SgtLH7eDdpSHjV_mHOD0-gf9VIgwZk/preview
+      csd_changelog_22-_23/csd/2022:
+        url: https://docs.google.com/document/d/1GR3VaThoqXY6XBeVCHcYvZtaQFn47jPpmLNRQB4IK7Y/preview
+      csd_curriculum_guide/csd/2022:
+        url: https://docs.google.com/document/d/1VUbXHxXqHj5QCb4eSb756KKc7NDzbOLZUE5bPPQmJR8/preview
+      csd_guide_to_assessment/csd/2022:
+        url: https://docs.google.com/document/d/1PdGi9HCStRVDoIMKg2p5E4V4i_eN-CVqKgS-1VrZK18/preview
+      csd_guide_to_debugging/csd/2022:
+        url: https://docs.google.com/document/d/1-mXz53CAQ1dy3-RVGkoUnR0hfAwdWeza4kch6NAvLb8/preview
+      csd_guide_to_differentiation/csd/2022:
+        url: https://docs.google.com/document/d/15Y6Mo3fMUtHq16SSskABgcYE-5xfk-Ewv0z_o4uaLdI/preview
+      csd_guide_to_using_resources/csd/2022:
+        url: https://docs.google.com/document/d/1DUpyEfCI3AWk5YQ3CXIlP5WpWhydWE4hKUmOZMHnNRU/preview
+      csd_implementation_guide/csd/2022:
+        url: https://docs.google.com/document/d/112OA3_KbicOotqopqUyvXoWPWszz3_LHeMlg0ikCabk/preview
+      csd_learning_frameworks/csd/2022:
+        url: https://docs.google.com/document/d/1zA0qPfzSRZd8lQeJ5kmTNJVnTwrBgMyCKzt0nhC8oBg/preview
+      csd_programming_levels_guide/csd/2022:
+        url: https://docs.google.com/document/d/1WGywQ25khB6-FB20x6wO9dGVO9_qJlWkuLVLREJS4Jo/preview
+      all_code_2/csd/2023:
+        url: "/courses/csd-2023/code"
+      all_resources_2/csd/2023:
+        url: "/courses/csd-2023/resources"
+      all_standards_2/csd/2023:
+        url: "/courses/csd-2023/standards"
+      all_vocabulary_2/csd/2023:
+        url: "/courses/csd-2023/vocab"
+      csd_changelog_23-_24/csd/2023:
+        url: https://docs.google.com/document/d/1p5wN0AlEUoKZ0WpcBryjkxLyQKsAr4k6zWqI91faksI/view
+      csd_guide_to_assessment/csd/2023:
+        url: https://docs.google.com/document/d/1IO5XgPW_Apil_Uziq5hAMCBgilm8txZ3sp8atxiKiLU/view
+      csd_guide_to_code_org_values_and_philosophy/csd/2023:
+        url: https://docs.google.com/document/d/1Ql3w7D_cWFZVPzRA-2yjuxjCaRP-lneiRGZPpmg81tc/view
+      csd_guide_to_curriculum_videos/csd/2023:
+        url: https://docs.google.com/document/d/1c2hF3CaTJacvwDy4y_9-m1jSkSPmK__F6pDPetXVvy4/view
+      csd_guide_to_differentiation_1/csd/2023:
+        url: https://docs.google.com/document/d/10u5N7zCf52IZiSf4drQplEz3d3zS1iqWpegbBMDm0RQ/view
+      csd_guide_to_getting_started/csd/2023:
+        url: https://docs.google.com/document/d/1qRtKnXUl5G_FONrIsJ7Ql-aDYEaEwPOzLV_BhFa4O8A/view
+      csd_guide_to_learning_tools/csd/2023:
+        url: https://docs.google.com/document/d/1zp_bREstY53dyXoby8MCidBD1iVUoMMGbz5c-kTsL7E/view
+      csd_guide_to_teaching_and_learning_strategies/csd/2023:
+        url: https://docs.google.com/document/d/1Cg5iTwERoX25Y2DdLNmrPCbVB2d9FPGfUMUvcnVoN8Q/view
+      csd_guide_to_using_resources_1/csd/2023:
+        url: https://docs.google.com/document/d/1NYJMHZYnAZYNctehlQOImSstsu48sRGOMbi4It4ZjkI/view
+      csd_implementation_guide_1/csd/2023:
+        url: https://docs.google.com/document/d/1sM_1Oxb7TGp5gSfuMjs0X0_Tko9tm8QJ4N6L26NI_iE/view
+      csd_learning_frameworks_1/csd/2023:
+        url: https://docs.google.com/document/d/1WlmAr6CeU4NAQhPAa0YAO-ujVTls_12fOP3lbc2SLxo/view
+      csd_syllabus/csd/2023:
+        url: https://docs.google.com/document/d/1wqoDRuGVb8ZNoVjikkq1ZflA_C57r-YHmn3awpJmSJQ/view
+      csd_guide_to_assessment_1/csd/2024:
+        url: https://docs.google.com/document/d/1IO5XgPW_Apil_Uziq5hAMCBgilm8txZ3sp8atxiKiLU/view
+      csd_guide_to_code_org_values_and_philosophy/csd/2024:
+        url: https://docs.google.com/document/d/1Ql3w7D_cWFZVPzRA-2yjuxjCaRP-lneiRGZPpmg81tc/view
+      csd_guide_to_curriculum_videos_1/csd/2024:
+        url: https://docs.google.com/document/d/1c2hF3CaTJacvwDy4y_9-m1jSkSPmK__F6pDPetXVvy4/view
+      csd_guide_to_differentiation_1/csd/2024:
+        url: https://docs.google.com/document/d/10u5N7zCf52IZiSf4drQplEz3d3zS1iqWpegbBMDm0RQ/view
+      csd_guide_to_getting_started/csd/2024:
+        url: https://docs.google.com/document/d/1qRtKnXUl5G_FONrIsJ7Ql-aDYEaEwPOzLV_BhFa4O8A/view
+      csd_guide_to_learning_tools/csd/2024:
+        url: https://docs.google.com/document/d/1zp_bREstY53dyXoby8MCidBD1iVUoMMGbz5c-kTsL7E/view
+      csd_guide_to_teaching_and_learning_strategies_1/csd/2024:
+        url: https://docs.google.com/document/d/1Cg5iTwERoX25Y2DdLNmrPCbVB2d9FPGfUMUvcnVoN8Q/view
+      csd_guide_to_using_resources_1/csd/2024:
+        url: https://docs.google.com/document/d/1NYJMHZYnAZYNctehlQOImSstsu48sRGOMbi4It4ZjkI/view
+      csd_implementation_guide/csd/2024:
+        url: https://docs.google.com/document/d/1sM_1Oxb7TGp5gSfuMjs0X0_Tko9tm8QJ4N6L26NI_iE/view
+      csd_learning_frameworks/csd/2024:
+        url: https://docs.google.com/document/d/1WlmAr6CeU4NAQhPAa0YAO-ujVTls_12fOP3lbc2SLxo/view
+      csd_syllabus/csd/2024:
+        url: https://docs.google.com/document/d/1wqoDRuGVb8ZNoVjikkq1ZflA_C57r-YHmn3awpJmSJQ/view
+      csd_guide_to_assessment_1/csd/2025:
+        url: https://docs.google.com/document/d/1IO5XgPW_Apil_Uziq5hAMCBgilm8txZ3sp8atxiKiLU/view
+      csd_guide_to_code_org_values_and_philosophy/csd/2025:
+        url: https://docs.google.com/document/d/1Ql3w7D_cWFZVPzRA-2yjuxjCaRP-lneiRGZPpmg81tc/view
+      csd_guide_to_curriculum_videos_1/csd/2025:
+        url: https://docs.google.com/document/d/1c2hF3CaTJacvwDy4y_9-m1jSkSPmK__F6pDPetXVvy4/view
+      csd_guide_to_differentiation_1/csd/2025:
+        url: https://docs.google.com/document/d/10u5N7zCf52IZiSf4drQplEz3d3zS1iqWpegbBMDm0RQ/view
+      csd_guide_to_getting_started/csd/2025:
+        url: https://docs.google.com/document/d/1qRtKnXUl5G_FONrIsJ7Ql-aDYEaEwPOzLV_BhFa4O8A/view
+      csd_guide_to_learning_tools/csd/2025:
+        url: https://docs.google.com/document/d/1zp_bREstY53dyXoby8MCidBD1iVUoMMGbz5c-kTsL7E/view
+      csd_guide_to_teaching_and_learning_strategies_1/csd/2025:
+        url: https://docs.google.com/document/d/1Cg5iTwERoX25Y2DdLNmrPCbVB2d9FPGfUMUvcnVoN8Q/view
+      csd_guide_to_using_resources_1/csd/2025:
+        url: https://docs.google.com/document/d/1NYJMHZYnAZYNctehlQOImSstsu48sRGOMbi4It4ZjkI/view
+      csd_implementation_guide/csd/2025:
+        url: https://docs.google.com/document/d/1sM_1Oxb7TGp5gSfuMjs0X0_Tko9tm8QJ4N6L26NI_iE/view
+      csd_learning_frameworks/csd/2025:
+        url: https://docs.google.com/document/d/1WlmAr6CeU4NAQhPAa0YAO-ujVTls_12fOP3lbc2SLxo/view
+      csd_syllabus/csd/2025:
+        url: https://docs.google.com/document/d/1wqoDRuGVb8ZNoVjikkq1ZflA_C57r-YHmn3awpJmSJQ/view

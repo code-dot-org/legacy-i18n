@@ -1,0 +1,11 @@
+{
+  "email_address": "E-postadress",
+  "password": "Lösenord",
+  "parent": "Förälder",
+  "other": "Annat",
+  "educator": "Utbildare",
+  "admin": "Administratör",
+  "go_to_my_account": "Gå till mitt konto",
+  "coder": "Kodare",
+  "female": "Kvinna"
+}

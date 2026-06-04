@@ -1,0 +1,258 @@
+{
+  "id-ID": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Pengenalan Kursus 20 jam"
+        },
+        "ai-ethics": {
+          "display_name": "Kode Etik AI Kami"
+        },
+        "aiml": {
+          "display_name": "AI dan Machine Learning"
+        },
+        "algebra": {
+          "display_name": "Ilmu Komputer dalam Aljabar"
+        },
+        "allthethingscourse": {
+          "display_name": "kursussemuabidang"
+        },
+        "andrea-test": {
+          "display_name": "pengujian-andrea"
+        },
+        "applab-intro": {
+          "display_name": "Pengenalan App Lab"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Perjalanan Air"
+        },
+        "artist": {
+          "display_name": "Artis"
+        },
+        "code-break": {
+          "display_name": "Code Break"
+        },
+        "code-break-younger": {
+          "display_name": "Code Break untuk Murid-Murid yang Muda"
+        },
+        "computer-vision": {
+          "display_name": "Computer Vision"
+        },
+        "course1": {
+          "display_name": "Kursus 1"
+        },
+        "course2": {
+          "display_name": "Jalur 2"
+        },
+        "course3": {
+          "display_name": "Kursus 3"
+        },
+        "course4": {
+          "display_name": "Kursus 4"
+        },
+        "coursea": {
+          "display_name": "Dasar-dasar Ilmu Komputer: Kursus A"
+        },
+        "courseb": {
+          "display_name": "Dasar-dasar Ilmu Komputer: Kursus B"
+        },
+        "coursec": {
+          "display_name": "Dasar-dasar Ilmu Komputer: Kursus C"
+        },
+        "coursed": {
+          "display_name": "Dasar-dasar Ilmu Komputer: Kursus D"
+        },
+        "coursee": {
+          "display_name": "Dasar-dasar Ilmu Komputer: Kursus E"
+        },
+        "coursee-ramp": {
+          "display_name": "coursee-ramp"
+        },
+        "coursef": {
+          "display_name": "Dasar-dasar Ilmu Komputer: Kursus F"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "Menjelajahi Code.org untuk Guru Percontohan CSA"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csd": {
+          "display_name": "Computer Science Discoveries"
+        },
+        "csd-post-survey": {
+          "display_name": "Survei Pascakursus Murid CSD  ('18-'19)"
+        },
+        "csd3-virtual": {
+          "description": "Bergeraklah dengan kecepatan Anda sendiri dalam pengantar lingkungan Lab Game kami saat Anda memprogram animasi, seni interaktif, dan game.",
+          "display_name": "Pengenalan Game Lab sesuai Kecepatan Belajar Sendiri"
+        },
+        "csp": {
+          "display_name": "Computer Science Principles"
+        },
+        "csp-mid-survey": {
+          "display_name": "Survei Pertengahan tahun Murid CSP"
+        },
+        "csp3-virtual": {
+          "description": "Buka kemampuan untuk membuat aplikasi yang kaya dan interaktif dengan JavaScript di App Lab!",
+          "display_name": "Pengenalan Pemrograman Turtle di App Lab Sesuai Kemampuan Diri"
+        },
+        "csp5-virtual": {
+          "display_name": "Pemrograman Berdasarkan Event di App Lab"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "Cybersecurity dan Dampak Global"
+        },
+        "dance": {
+          "display_name": "Pesta Dansa (2018)"
+        },
+        "dance-ai": {
+          "display_name": "Pesta Dansa: Edisi AI"
+        },
+        "dance-extras": {
+          "display_name": "Tetaplah Berdansa (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Pesta tari dicabut"
+        },
+        "deepdive-debugging": {
+          "display_name": "Pelajaran Debugging untuk Pendidik"
+        },
+        "design-process": {
+          "display_name": "Proses Desain"
+        },
+        "devices": {
+          "display_name": "Membuat Aplikasi dengan Perangkat (Circuit Playground)"
+        },
+        "edit-code": {
+          "display_name": "Mengedit kode"
+        },
+        "facilitator-onboarding": {
+          "display_name": "Fasilitator Onboarding"
+        },
+        "fit2019-apprentice": {
+          "display_name": "Renungan Magang untuk Lokakarya Musim Panas 2019"
+        },
+        "flappy": {
+          "display_name": "Flappy Code"
+        },
+        "frozen": {
+          "display_name": "Koding dengan Anna dan Elsa"
+        },
+        "gumball": {
+          "display_name": "Laboratorium Bermain Gumball"
+        },
+        "halloween": {
+          "display_name": "halloween"
+        },
+        "hello-world-animals": {
+          "display_name": "Halo Dunia: Hewan"
+        },
+        "hello-world-retro": {
+          "display_name": "Hello World: Retro"
+        },
+        "hello-world-soccer": {
+          "display_name": "Halo Dunia: Sepak bola"
+        },
+        "hello-world-space": {
+          "display_name": "Halo Dunia: Ruang"
+        },
+        "hero": {
+          "display_name": "Minecraft: Perjalanan Pahlawan"
+        },
+        "hourofcode": {
+          "description": "Coba dasar-dasar ilmu komputer dengan karakter dari Angry Birds, Plants vs. Zombies, dan Scrat from Ice Age!",
+          "display_name": "Labirin Klasik"
+        },
+        "how-ai-works": {
+          "display_name": "Bagaimana AI bekerja"
+        },
+        "iceage": {
+          "display_name": "Laboratorium Bermain Ice Age"
+        },
+        "infinity": {
+          "display_name": "Disney Infinity Play Lab"
+        },
+        "jigsaw": {
+          "display_name": "Teka-teki"
+        },
+        "mc": {
+          "display_name": "Petualang Minecraft"
+        },
+        "minecraft": {
+          "display_name": "Perancang Minecraft"
+        },
+        "music-jam": {
+          "display_name": "Music Lab: Jam Session"
+        },
+        "music-tutorial-2024": {
+          "description": "Dalam pelajaran yang menarik ini, siswa menggunakan Music Lab untuk mengasah keterampilan coding, menggubah lagu, serta memadukan teknologi dengan kreativitas.",
+          "display_name": "Tutorial Music Lab"
+        },
+        "oceans": {
+          "display_name": "AI for Oceans"
+        },
+        "outbreak": {
+          "display_name": "Simulator Wabah"
+        },
+        "pixelation": {
+          "display_name": "Pixelation / pikselasi"
+        },
+        "playlab": {
+          "display_name": "Lab Permainan"
+        },
+        "poem-art": {
+          "display_name": "Seni Puisi"
+        },
+        "poetry": {
+          "display_name": "Coding dengan Puisi"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "self-paced-pl-aiml": {
+          "display_name": "self-paced-pl-csd5"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "Mengajarkan Pengembangan Web"
+        },
+        "soccer": {
+          "display_name": "sepak bola"
+        },
+        "sports": {
+          "display_name": "Buat Kode Game Olahragamu Sendiri"
+        },
+        "starwars": {
+          "display_name": "Star Wars: Membangun Galaxy Dengan Kode (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "Star Wars: Membangun Galaxy Dengan Kode (Blockly)"
+        },
+        "step": {
+          "display_name": "langkah"
+        },
+        "teaching-csd-aiml": {
+          "display_name": "self-paced-pl-csd5"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "Mengajarkan Pengembangan Web"
+        },
+        "tesstest921": {
+          "display_name": "tesstest921"
+        },
+        "text-compression": {
+          "display_name": "kompresi Teks"
+        },
+        "valentine": {
+          "display_name": "valentine"
+        },
+        "web-development": {
+          "display_name": "Pengembangan Web"
+        }
+      }
+    }
+  }
+}

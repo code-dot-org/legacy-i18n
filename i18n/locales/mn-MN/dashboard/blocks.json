@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "шинэ {ANIMATION_NAME} шидтэнг {LOCATION} руу аваачих"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "дундаж",
+        "2.00": "",
+        "3.00": ""
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "дундаж",
+        "2.00": "",
+        "3.00": ""
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": ""
+  },
+  "Dancelab_alternateMoves": {
+    "text": "{GROUP}-н төстэй бүр {N} арга хэмжээ \n{MOVE1} ба {MOVE2}-н хоорондох",
+    "options": {
+      "GROUP": {
+        "sprites": "бүгд",
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Биеийн эргэлт",
+        "MOVES.ClapHigh": "Чанга алга таших",
+        "MOVES.Dab": "Хатгах",
+        "MOVES.DoubleJam": "Хоёр давхар доошоо",
+        "MOVES.Drop": "Унах",
+        "MOVES.Floss": "Утас",
+        "MOVES.Fresh": "Цэвэр",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Kick": "Од",
+        "MOVES.ThisOrThat": "Энэ эсвэл тэр",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Байхгүй"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Биеийн эргэлт",
+        "MOVES.ClapHigh": "Чанга алга таших",
+        "MOVES.Dab": "Хатгах",
+        "MOVES.DoubleJam": "Хоёр давхар доошоо",
+        "MOVES.Drop": "Унах",
+        "MOVES.Floss": "Утас",
+        "MOVES.Fresh": "Цэвэр",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Kick": "Од",
+        "MOVES.ThisOrThat": "Энэ эсвэл тэр",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Байхгүй"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "{TIMESTAMP}-н дараа {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "арга хэмжээ",
+        "\"seconds\"": "секундууд"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "арга хэмжээ",
+        "\"seconds\"": "секундууд"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "{COLOR} {METHOD}-г {AMOUNT}-р солих",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "өнгө",
+        "\"saturation\"": "ханалт",
+        "\"brightness\"": "тод байдал"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "{GROUP} {MOVE} {DIR}-г үүрд хийх",
+    "options": {
+      "GROUP": {
+        "sprites": "бүгд",
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      },
+      "MOVE": {
+        "\"next\"": "(Дараагийнх)",
+        "\"prev\"": "(Өмнөх)",
+        "\"rand\"": "(Санамсаргүй)",
+        "MOVES.Roll": "Биеийн эргэлт",
+        "MOVES.ClapHigh": "Чанга алга таших",
+        "MOVES.Dab": "Хатгах",
+        "MOVES.DoubleJam": "Хоёр давхар доошоо",
+        "MOVES.Drop": "Унах",
+        "MOVES.Floss": "Утас",
+        "MOVES.Fresh": "Цэвэр",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Kick": "Од",
+        "MOVES.ThisOrThat": "Энэ эсвэл тэр",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Байхгүй"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "{GROUP} {MOVE} {DIR}-г үүрд хийх",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "муур",
+        "\"SLOTH\"": "зальхай"
+      },
+      "MOVE": {
+        "MOVES.Roll": "Биеийн эргэлт",
+        "MOVES.ClapHigh": "Чанга алга таших",
+        "MOVES.Dab": "Хатгах",
+        "MOVES.DoubleJam": "Хоёр давхар доошоо",
+        "MOVES.Drop": "Унах",
+        "MOVES.Floss": "Утас",
+        "MOVES.Fresh": "Цэвэр",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Kick": "Од",
+        "MOVES.ThisOrThat": "Энэ эсвэл тэр",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Байхгүй",
+        "\"next\"": "(Дараагийнх)",
+        "\"prev\"": "(Өмнөх)",
+        "\"rand\"": "(Санамсаргүй)"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "{SPRITE} нь {MOVE} {DIR}-г үүрд хийдэг",
+    "options": {
+      "MOVE": {
+        "\"next\"": "(Дараагийнх)",
+        "\"prev\"": "(Өмнөх)",
+        "\"rand\"": "(Санамсаргүй)",
+        "MOVES.Roll": "Биеийн эргэлт",
+        "MOVES.ClapHigh": "Чанга алга таших",
+        "MOVES.Dab": "Хатгах",
+        "MOVES.DoubleJam": "Хоёр давхар доошоо",
+        "MOVES.Drop": "Унах",
+        "MOVES.Floss": "Утас",
+        "MOVES.Fresh": "Цэвэр",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Kick": "Од",
+        "MOVES.ThisOrThat": "Энэ эсвэл тэр",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Байхгүй"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "{SPRITE} {PROPERTY}-г {VAL}-р өөрчлөх",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"width\"": "өргөн",
+        "\"height\"": "өндөр",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "хэвтээ байрлал",
+        "\"y\"": "босоо байрлал"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "{GROUP} {PROPERTY}-г {VAL}-р өөрчлөх",
+    "options": {
+      "GROUP": {
+        "sprites": "бүгд",
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      },
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"width\"": "өргөн",
+        "\"height\"": "өндөр",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "хэвтээ байрлал",
+        "\"y\"": "босоо байрлал"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "{GROUP} нь {MOVE} {DIR}-г нэг удаа хийх",
+    "options": {
+      "GROUP": {
+        "sprites": "бүгд",
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      },
+      "MOVE": {
+        "\"rand\"": "(Санамсаргүй)",
+        "MOVES.XBend": "Нугалах",
+        "MOVES.Roll": "Биеийн эргэлт",
+        "MOVES.XClapSide": "Алга таших",
+        "MOVES.ClapHigh": "Чанга алга таших",
+        "MOVES.Dab": "Хатгах",
+        "MOVES.XFever": "Диско",
+        "MOVES.DoubleJam": "Хоёр давхар доошоо",
+        "MOVES.Drop": "Унах",
+        "MOVES.Floss": "Утас",
+        "MOVES.Fresh": "Цэвэр",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.XHeadHips": "Толгой + Хонго",
+        "MOVES.XHop": "Үсрэх",
+        "MOVES.XHighKick": "Өшиглөх",
+        "MOVES.XKnee": "Өвдөг",
+        "MOVES.XKneel": "Өвдөглөх",
+        "MOVES.XOle": "Ole",
+        "MOVES.XArmsSide": "Хүрэх",
+        "MOVES.XSlide": "Гулгах",
+        "MOVES.Kick": "Од",
+        "MOVES.XArmsUp": "Сунгах",
+        "MOVES.ThisOrThat": "Энэ эсвэл тэр",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Байхгүй"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "{SPRITE} нь {MOVE} {DIR}-г нэг удаа хийдэг",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "(Санамсаргүй)",
+        "MOVES.XBend": "Нугалах",
+        "MOVES.Roll": "Биеийн эргэлт",
+        "MOVES.XClapSide": "Алга таших",
+        "MOVES.ClapHigh": "Чанга алга таших",
+        "MOVES.Dab": "Хатгах",
+        "MOVES.XFever": "Диско",
+        "MOVES.DoubleJam": "Хоёр давхар доошоо",
+        "MOVES.Drop": "Унах",
+        "MOVES.Floss": "Утас",
+        "MOVES.Fresh": "Цэвэр",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.XHeadHips": "Толгой + Хонго",
+        "MOVES.XHop": "Үсрэх",
+        "MOVES.XHighKick": "Өшиглөх",
+        "MOVES.XKnee": "Өвдөг",
+        "MOVES.XKneel": "Өвдөглөх",
+        "MOVES.XOle": "Ole",
+        "MOVES.XArmsSide": "Хүрэх",
+        "MOVES.XSlide": "Гулгах",
+        "MOVES.Kick": "Од",
+        "MOVES.XArmsUp": "Сунгах",
+        "MOVES.ThisOrThat": "Энэ эсвэл тэр",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Байхгүй"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "{N} {UNIT} бүрийг давтах ",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "арга хэмжээ",
+        "\"seconds\"": "секундууд"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "{RANGE}-г авах",
+    "options": {
+      "RANGE": {
+        "\"low\"": "басс",
+        "\"mid\"": "дунд",
+        "\"high\"": "чирэх"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "{UNIT} дээрх одоогийн цаг",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "арга хэмжээ",
+        "\"seconds\"": "секундууд"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "{SPRITE} нь {DANCE}-г хийж байвал\n{DO1} {DO2}",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "Чанга алга таших",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Dab": "Хатгах",
+        "MOVES.DoubleJam": "Хоёр давхар доошоо",
+        "MOVES.Drop": "Унах",
+        "MOVES.Floss": "Утас",
+        "MOVES.Fresh": "Цэвэр",
+        "MOVES.Roll": "Биеийн эргэлт",
+        "MOVES.Kick": "Од",
+        "MOVES.ThisOrThat": "Энэ эсвэл тэр",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Байхгүй"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "{SPRITE} нь {LOCATION} руу үсрэх",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "дээд",
+        "{x: 200, y: 300}": "доод",
+        "{x: 100, y: 200}": "зүүн",
+        "{x: 300, y: 200}": "баруун",
+        "{x: 200, y: 200}": "төв",
+        "{x: 100, y: 100}": "зүүн дээд",
+        "{x: 300, y: 100}": "баруун дээд",
+        "{x: 100, y: 300}": "зүүн доод",
+        "{x: 300, y: 300}": "баруун доод",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "санамсаргүй"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "{GROUP}-г {LOCATION} руу үсрүүлэх",
+    "options": {
+      "GROUP": {
+        "sprites": "бүгд",
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "дээд",
+        "{x: 200, y: 300}": "доод",
+        "{x: 100, y: 200}": "зүүн",
+        "{x: 300, y: 200}": "баруун",
+        "{x: 200, y: 200}": "төв",
+        "{x: 100, y: 100}": "зүүн дээд",
+        "{x: 300, y: 100}": "баруун дээд",
+        "{x: 100, y: 300}": "зүүн доод",
+        "{x: 300, y: 300}": "баруун доод",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "санамсаргүй"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "{GROUP} маягт нь {FORMAT} шиг байна",
+    "options": {
+      "GROUP": {
+        "sprites": "бүгд",
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      },
+      "FORMAT": {
+        "\"border\"": "хил",
+        "\"inner\"": "дотоод квадрат",
+        "\"diamond\"": "алмааз",
+        "\"circle\"": "тойрог",
+        "\"grid\"": "сүлжээ",
+        "\"top\"": "дээд эгнээ",
+        "\"row\"": "мөр",
+        "\"bottom\"": "доод эгнээ",
+        "\"left\"": "зүүн багана",
+        "\"column\"": "багана",
+        "\"right\"": "баруун багана",
+        "\"x\"": "хөндлөн загалмай",
+        "\"plus\"": "нэмэх",
+        "\"spiral\"": "спираль",
+        "\"infinity\"": "",
+        "\"random\"": "санамсаргүй"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "{LOCATION} дээр шинэ {COSTUME}-г хийх",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "дээд",
+        "{x: 200, y: 300}": "доод",
+        "{x: 100, y: 200}": "зүүн",
+        "{x: 300, y: 200}": "баруун",
+        "{x: 200, y: 200}": "төв",
+        "{x: 100, y: 100}": "зүүн дээд",
+        "{x: 300, y: 100}": "баруун дээд",
+        "{x: 100, y: 300}": "зүүн доод",
+        "{x: 300, y: 300}": "баруун доод",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "санамсаргүй"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "шинэ {COSTUME}-г бүтээх\n{LOCATION} дээр {NAME} нэртэй",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "дээд",
+        "{x: 200, y: 300}": "доод",
+        "{x: 100, y: 200}": "зүүн",
+        "{x: 300, y: 200}": "баруун",
+        "{x: 200, y: 200}": "төв",
+        "{x: 100, y: 100}": "зүүн дээд",
+        "{x: 300, y: 100}": "баруун дээд",
+        "{x: 100, y: 300}": "зүүн доод",
+        "{x: 300, y: 300}": "баруун доод",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "санамсаргүй"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "{N}-г шинэ {COSTUME} болгох\n{LAYOUT} дээр",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      },
+      "LAYOUT": {
+        "\"border\"": "хил",
+        "\"inner\"": "дотоод квадрат",
+        "\"diamond\"": "алмааз",
+        "\"circle\"": "тойрог",
+        "\"grid\"": "сүлжээ",
+        "\"top\"": "дээд эгнээ",
+        "\"row\"": "мөр",
+        "\"bottom\"": "доод эгнээ",
+        "\"left\"": "зүүн багана",
+        "\"column\"": "багана",
+        "\"right\"": "баруун багана",
+        "\"x\"": "хөндлөн загалмай",
+        "\"plus\"": "нэмэх",
+        "\"spiral\"": "спираль",
+        "\"infinity\"": "",
+        "\"random\"": "санамсаргүй"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": "холимог {COLOR1} ба {COLOR2}"
+  },
+  "Dancelab_randomColor": {
+    "text": "тохиолдолын өнгө"
+  },
+  "Dancelab_setBackground": {
+    "text": "суурь өнгийг тохируулах {COLOR}"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "суурь нөлөөг тохируулах\n{EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Байхгүй",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "(Санамсаргүй)",
+        "\"circles\"": "Тойргууд",
+        "\"color_cycle\"": "Өнгөнүүд",
+        "\"diamonds\"": "Алмааз",
+        "\"disco_ball\"": "Дисконы бөмбөг",
+        "\"fireworks\"": "Салют",
+        "\"swirl\"": "Гипно",
+        "\"kaleidoscope\"": "Калейдоскоп",
+        "\"lasers\"": "Бүжгийн лазер шал",
+        "\"splatter\"": "Будаг тараагч",
+        "\"rainbow\"": "Солонго",
+        "\"snowflakes\"": "Цас",
+        "\"text\"": "Дууны нэрнүүд",
+        "\"galaxy\"": "Сансар",
+        "\"sparkles\"": "Гялалзах",
+        "\"spiral\"": "Спираль",
+        "\"disco\"": "Квадратууд",
+        "\"stars\"": "Одод"
+      },
+      "PALETTE": {
+        "\"rave\"": "Хар ба цагаан",
+        "\"cool\"": "Гайхалтай",
+        "\"electronic\"": "Электрон",
+        "\"iceCream\"": "Зайрмаг",
+        "\"default\"": "Гэрэл",
+        "\"neon\"": "Неон",
+        "\"tropical\"": "Тропикийн",
+        "\"vintage\"": "Усан үзэм",
+        "\"warm\"": "Дулаан"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "суурь нөлөөг тохируулах\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Байхгүй",
+        "\"rand\"": "(Санамсаргүй)",
+        "\"circles\"": "Тойргууд",
+        "\"quads\"": "Өнцөг",
+        "\"color_cycle\"": "Өнгөнүүд",
+        "\"diamonds\"": "Алмааз",
+        "\"disco_ball\"": "Дисконы бөмбөг",
+        "\"fireworks\"": "Салют",
+        "\"flowers\"": "Цэцэг",
+        "\"growing_stars\"": "Томорч буй од",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Гипно",
+        "\"kaleidoscope\"": "Калейдоскоп",
+        "\"lasers\"": "Бүжгийн лазер шал",
+        "\"splatter\"": "Будаг тараагч",
+        "\"rainbow\"": "Солонго",
+        "\"ripples_random\"": "Санамсаргүй долгио",
+        "\"ripples\"": "Долгионууд",
+        "\"snowflakes\"": "Цас",
+        "\"text\"": "Дууны нэрнүүд",
+        "\"squiggles\"": "Жижиг долгио",
+        "\"galaxy\"": "Сансар",
+        "\"sparkles\"": "Гялалзах",
+        "\"spiral\"": "Спираль",
+        "\"disco\"": "Квадратууд",
+        "\"stars\"": "Одод",
+        "\"music_wave\"": "Давалгаа"
+      },
+      "PALETTE": {
+        "\"rave\"": "Хар ба цагаан",
+        "\"cool\"": "Гайхалтай",
+        "\"electronic\"": "Электрон",
+        "\"iceCream\"": "Зайрмаг",
+        "\"default\"": "Гэрэл",
+        "\"neon\"": "Неон",
+        "\"tropical\"": "Тропикийн",
+        "\"vintage\"": "Усан үзэм",
+        "\"warm\"": "Дулаан"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "суурь нөлөөг тохируулах\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Байхгүй",
+        "\"rand\"": "(Санамсаргүй)",
+        "\"quads\"": "Өнцөг",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "Тойргууд",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "Өнгөнүүд",
+        "\"diamonds\"": "Алмааз",
+        "\"disco_ball\"": "Дисконы бөмбөг",
+        "\"fireworks\"": "Салют",
+        "\"flowers\"": "Цэцэг",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "Томорч буй од",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Гипно",
+        "\"kaleidoscope\"": "Калейдоскоп",
+        "\"lasers\"": "Бүжгийн лазер шал",
+        "\"splatter\"": "Будаг тараагч",
+        "\"rainbow\"": "Солонго",
+        "\"ripples_random\"": "Санамсаргүй долгио",
+        "\"ripples\"": "Долгионууд",
+        "\"snowflakes\"": "Цас",
+        "\"text\"": "Дууны нэрнүүд",
+        "\"galaxy\"": "Сансар",
+        "\"sparkles\"": "Гялалзах",
+        "\"spiral\"": "Спираль",
+        "\"disco\"": "Квадратууд",
+        "\"squiggles\"": "Жижиг долгио",
+        "\"starburst\"": "Оддын тэсрэлт",
+        "\"stars\"": "Одод",
+        "\"music_wave\"": "Давалгаа"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "Хар ба цагаан",
+        "\"cool\"": "Гайхалтай",
+        "\"electronic\"": "Электрон",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "Зайрмаг",
+        "\"default\"": "Гэрэл",
+        "\"neon\"": "Неон",
+        "\"ocean\"": "",
+        "\"rainbow\"": "Солонго",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "Тропикийн",
+        "\"twinkling\"": "",
+        "\"vintage\"": "Усан үзэм",
+        "\"warm\"": "Дулаан",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "{SPRITE}-н бүжгийн хурдыг{SPEED} руу тохируулах",
+    "options": {
+      "SPEED": {
+        "4": "маш хурдан",
+        "2": "хурдан",
+        "1": "хэвийн",
+        "0.5": "удаан",
+        "0.25": "маш удаан"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "{GROUP}-н бүжгийн хурдыг {SPEED} рүү тохируулах",
+    "options": {
+      "GROUP": {
+        "sprites": "бүгд",
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      },
+      "SPEED": {
+        "4": "маш хурдан",
+        "2": "хурдан",
+        "1": "хэвийн",
+        "0.5": "удаан",
+        "0.25": "маш удаан"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "урд газрын нөлөөг {EFFECT}-р тохируулах",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Байхгүй",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "(Санамсаргүй)",
+        "\"bubbles\"": "Хөөс",
+        "\"confetti\"": "Конфетти",
+        "\"hearts_red\"": "Зүрхнүүд",
+        "\"music_notes\"": "Хөгжмийн тэмдэглэл",
+        "\"pineapples\"": "Ханборгоцой",
+        "\"pizzas\"": "Пицца",
+        "\"smiling_poop\"": "Мангар",
+        "\"rain\"": "Бороо",
+        "\"floating_rainbows\"": "Солонго",
+        "\"smile_face\"": "Инээмсэглэл",
+        "\"spotlight\"": "Онцгой гэрэл",
+        "\"color_lights\"": "Тайзны гэрэл",
+        "\"raining_tacos\"": "Тако"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "урд газрын нөлөөг {EFFECT}-р тохируулах",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Байхгүй",
+        "\"rand\"": "(Санамсаргүй)",
+        "\"bubbles\"": "Хөөс",
+        "\"hearts_colorful\"": "Өнгөлөг зүрх",
+        "\"confetti\"": "Конфетти",
+        "\"emojis\"": "Инээмсэглэл",
+        "\"hearts_red\"": "Зүрхнүүд",
+        "\"music_notes\"": "Хөгжмийн тэмдэглэл",
+        "\"paint_drip\"": "Будагны дусал",
+        "\"pineapples\"": "Ханборгоцой",
+        "\"pizzas\"": "Пицца",
+        "\"smiling_poop\"": "Мангар",
+        "\"rain\"": "Бороо",
+        "\"floating_rainbows\"": "Солонго",
+        "\"smile_face\"": "Инээмсэглэл",
+        "\"spotlight\"": "Онцгой гэрэл",
+        "\"color_lights\"": "Тайзны гэрэл",
+        "\"exploding_stars\"": "Оддын тэсрэлт",
+        "\"raining_tacos\"": "Тако"
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "Биеийн эргэлт",
+        "\"clap_high\"": "Чанга алга таших",
+        "\"dab\"": "Хатгах",
+        "\"double_jam\"": "Хоёр давхар доошоо",
+        "\"drop\"": "Унах",
+        "\"floss\"": "Утас",
+        "\"fresh\"": "Цэвэр",
+        "\"clown\"": "Гангнам",
+        "\"kick\"": "Од",
+        "\"this_or_that\"": "Энэ эсвэл тэр",
+        "\"thriller\"": "",
+        "\"rest\"": "Байхгүй"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "{SPRITE} {PROPERTY}-г [VAL] [2] руу тохируулах ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"width\"": "өргөн",
+        "\"height\"": "өндөр",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "хэвтээ байрлал",
+        "\"y\"": "босоо байрлал"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "{GROUP} {PROPERTY}-г {VAL} руу тохируулах",
+    "options": {
+      "GROUP": {
+        "sprites": "бүгд",
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      },
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"width\"": "өргөн",
+        "\"height\"": "өндөр",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "хэвтээ байрлал",
+        "\"y\"": "босоо байрлал",
+        "\"tint\"": "тод"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "{SPRITE} {PROPERTY}-г санамсаргүй болгох",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"width\"": "өргөн",
+        "\"height\"": "өндөр",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "хэвтээ байрлал",
+        "\"y\"": "босоо байрлал",
+        "\"tint\"": "тод"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "{GROUP} {PROPERTY}-г санамсаргүй болгох",
+    "options": {
+      "GROUP": {
+        "sprites": "бүгд",
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      },
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"width\"": "өргөн",
+        "\"height\"": "өндөр",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "хэвтээ байрлал",
+        "\"y\"": "босоо байрлал",
+        "\"tint\"": "тод"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "{SPRITE}-н будгийг {VAL} руу тохируулах"
+  },
+  "Dancelab_setTintEach": {
+    "text": "{THIS} будгийг {VAL} руу тохируулах",
+    "options": {
+      "THIS": {
+        "sprites": "бүгд",
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "{THIS} будгийг {VAL} руу тохируулах",
+    "options": {
+      "THIS": {
+        "sprites": "бүгд",
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "{SPRITE}-н будгийг {VAL} руу тохируулах"
+  },
+  "Dancelab_setVisible": {
+    "text": "[SPRITE]-г {VISIBILITY}-д харагдах болгох",
+    "options": {
+      "VISIBILITY": {
+        "true": "харагдах",
+        "false": "харагдахгүй"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "{THIS}-г {VISIBILITY}-д харагдах болгох",
+    "options": {
+      "THIS": {
+        "sprites": "бүгд",
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      },
+      "VISIBILITY": {
+        "true": "харагдах",
+        "false": "харагдахгүй"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "{SPRITE} нь {RANGE}-г дагуулах {PROPERTY}-г эхлүүлдэг",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"width\"": "өргөн",
+        "\"height\"": "өндөр",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "хэвтээ байрлал",
+        "\"y\"": "босоо байрлал",
+        "\"tint\"": "тод"
+      },
+      "RANGE": {
+        "\"bass\"": "басс",
+        "\"mid\"": "дунд",
+        "\"treble\"": "чирэх"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "{GROUP} нь {RANGE}-г дагуулан {PROPERTY}-г эхлүүлдэг",
+    "options": {
+      "GROUP": {
+        "sprites": "бүгд",
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      },
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"width\"": "өргөн",
+        "\"height\"": "өндөр",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "хэвтээ байрлал",
+        "\"y\"": "босоо байрлал",
+        "\"tint\"": "тод"
+      },
+      "RANGE": {
+        "\"bass\"": "басс",
+        "\"mid\"": "дунд",
+        "\"treble\"": "чирэх"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "{SPRITE} нь {RANGE}-д дагадаг {PROPERTY}-г зогсоодог",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"width\"": "өргөн",
+        "\"height\"": "өндөр",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "хэвтээ байрлал",
+        "\"y\"": "босоо байрлал",
+        "\"direction\"": "хөдөлгөөний чиглэл",
+        "\"tint\"": "тод"
+      },
+      "RANGE": {
+        "\"bass\"": "басс",
+        "\"mid\"": "дунд",
+        "\"treble\"": "чирэх"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "{GROUP} нь {RANGE}-г дагадаг {PROPERTY}-г зогсооно",
+    "options": {
+      "GROUP": {
+        "sprites": "бүгд",
+        "\"ALIEN\"": "харийнхан",
+        "\"BEAR\"": "баавгай",
+        "\"CAT\"": "муур",
+        "\"DOG\"": "нохой",
+        "\"DUCK\"": "нугас",
+        "\"FROG\"": "мэлхий",
+        "\"MOOSE\"": "хандгай",
+        "\"PINEAPPLE\"": "ханборгоцой",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "аварга загас",
+        "\"SLOTH\"": "зальхай",
+        "\"UNICORN\"": "нэг эвэрт"
+      },
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"width\"": "өргөн",
+        "\"height\"": "өндөр",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "хэвтээ байрлал",
+        "\"y\"": "босоо байрлал",
+        "\"direction\"": "хөдөлгөөний чиглэл",
+        "\"tint\"": "тод"
+      },
+      "RANGE": {
+        "\"bass\"": "басс",
+        "\"mid\"": "дунд",
+        "\"treble\"": "чирэх"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "орчуулах{STRING}",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "Давалгаа",
+        "\"ripples\"": "Долгионууд",
+        "\"ripples_random\"": "Санамсаргүй долгио",
+        "\"quads\"": "Өнцөг",
+        "\"flowers\"": "Цэцэг",
+        "\"popsicles\"": "Модон чихэр",
+        "\"squiggles\"": "Жижиг долгио",
+        "\"growing_stars\"": "Томорч буй од",
+        "\"emojis\"": "Инээмсэглэл",
+        "\"hearts_colorful\"": "Зүрхнүүд",
+        "\"paint_drio\"": "Будагны дусал",
+        "\"exploding_stars\"": "Оддын тэсрэлт",
+        "\"row_top\"": "дээд эгнээ",
+        "\"row_bottom\"": "доод эгнээ",
+        "\"column_left\"": "зүүн багана",
+        "\"column_right\"": "баруун багана",
+        "\"diamond\"": "алмааз",
+        "\"mural\"": "Ханын зураг",
+        "\"safari\"": "Сафари",
+        "\"network\"": "Сүлжээ",
+        "\"highway\"": "Хурдны зам",
+        "\"stream\"": "Урсгал",
+        "\"tile\"": "Хавтан",
+        "\"shadow\"": "Сүүдэр",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "{KEY}-г дарсан үед",
+    "options": {
+      "KEY": {
+        "\"up\"": "дээшээ",
+        "\"left\"": "зүүн",
+        "\"down\"": "доошоо",
+        "\"right\"": "баруун",
+        "\"space\"": "сансар",
+        "\"enter\"": "enter товч",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "{RANGE} оргил байх үед",
+    "options": {
+      "RANGE": {
+        "0": "басс",
+        "1": "дунд",
+        "2": "чирэх"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "тохиргоо"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "тохиргоо"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "",
+        "\"hammer\"": "",
+        "\"peas\"": ""
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Хөөс",
+        "\"confetti\"": "Конфетти",
+        "\"hearts\"": "зүрхнүүд",
+        "\"emojis\"": "",
+        "\"rain\"": "бороотой",
+        "\"starburst\"": "Оддын тэсрэлт",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "",
+        "\"small\"": ""
+      },
+      "COLOR": {
+        "\"blue\"": "цэнхэр",
+        "\"red\"": "улаан"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": ""
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": ""
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": ""
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": ""
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "",
+        "-0.5": "дундаж",
+        "-1": ""
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "хөгжимтоглох {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "хөөс",
+        "'sound://category_collect/clicky_crunch.mp3'": "хямрах",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "ятга",
+        "'sound://category_digital/jump_7.mp3'": "үсрэх",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": ""
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "",
+        "13": "дундаж",
+        "17": "том"
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "тоглогч",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "тоглогч",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "тоглогч",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "шидтэн {SPRITE} нь {BEHAVIOR}-г эхлүүлнэ"
+  },
+  "gamelab_addTarget": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"follow\"": "",
+        "\"avoid\"": ""
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "секундууд",
+        "\"frames\"": ""
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": ""
+  },
+  "gamelab_beginCollectingData": {
+    "text": ""
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": ""
+  },
+  "gamelab_changePropBy": {
+    "text": "{SPRITE} {PROPERTY}-г {VAL}-р өөрчлөх",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "х байрлал",
+        "\"y\"": "у байрлал",
+        "\"direction\"": "хөдөлгөөний чиглэл",
+        "\"speed\"": "хурд"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION} {SPRITE1} нь {SPRITE2}-д хүрэх",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "хэзээ",
+        "\"while\"": "байхад"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "{SPRITE} дээр дарах үед"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "",
+        "new Behavior(spinning_left, [])": "",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "",
+        "new Behavior(patrolling, [])": "",
+        "new Behavior(moving_west_and_looping, [])": "",
+        "new Behavior(moving_east_and_looping, [])": "",
+        "new Behavior(moving_north_and_looping, [])": "",
+        "new Behavior(moving_south_and_looping, [])": ""
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "сэтгэгдэл: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": ""
+  },
+  "gamelab_createNewSprite": {
+    "text": "шинэ шидтэнг \n {NAME} нэртэй\n {COSTUME} хувцастай\n {LOCATION} дээр болгоорой"
+  },
+  "gamelab_destroy": {
+    "text": "{THIS}-г устгах"
+  },
+  "gamelab_draggable": {
+    "text": "татаж болохуйц"
+  },
+  "gamelab_drawLine": {
+    "text": ""
+  },
+  "gamelab_edgesDisplace": {
+    "text": "захууд {SPRITE}-г хөдлөхөөс сэргийлж байна"
+  },
+  "gamelab_everyInterval": {
+    "text": "{N} {UNIT} бүрийг давтах ",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "секундууд",
+        "\"frames\"": ""
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": ""
+  },
+  "gamelab_getAllSprites": {
+    "text": ""
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "х байрлал",
+        "\"y\"": "у байрлал",
+        "\"direction\"": "хөдөлгөөний чиглэл",
+        "\"tint\"": "тод",
+        "\"speed\"": "хурд"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "{CHOICE} шидтэн",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "энэ",
+        "\"other\"": "бусад"
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "секундууд",
+        "\"frames\"": ""
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": ""
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "гарчигны дэлгэцийг нуух"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": ""
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": ""
+  },
+  "gamelab_isKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "дээшээ",
+        "\"down\"": "доошоо",
+        "\"left\"": "зүүн",
+        "\"right\"": "баруун",
+        "\"space\"": "сансар",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} нь зах дээр хүрч байна"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": ""
+  },
+  "gamelab_jumpTo": {
+    "text": "{SPRITE} нь {LOCATION} руу үсрэх"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} {KEY}-г дарсан",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "хэзээ",
+        "\"while\"": "байхад"
+      },
+      "KEY": {
+        "\"up\"": "дээшээ",
+        "\"down\"": "доошоо",
+        "\"left\"": "зүүн",
+        "\"right\"": "баруун",
+        "\"space\"": "сансар",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "{GROUP} маягт нь {FORMAT} шиг байна",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "хил",
+        "\"circle\"": "тойрог",
+        "\"grid\"": "сүлжээ",
+        "\"top\"": "дээд эгнээ",
+        "\"row\"": "мөр",
+        "\"bottom\"": "доод эгнээ",
+        "\"left\"": "зүүн багана",
+        "\"column\"": "багана",
+        "\"right\"": "баруун багана"
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": "байршил х: {X} y: {Y}"
+  },
+  "gamelab_locationModifier": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Хойд",
+        "\"East\"": "Дорнод",
+        "\"South\"": "Өмнөд",
+        "\"West\"": "Өрнөд"
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "хулганы байршил"
+  },
+  "gamelab_locationOf": {
+    "text": "{SPRITE}-н байршил"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "тэсрэлт",
+        "\"pop\"": "",
+        "\"rain\"": "бороотой",
+        "\"spiral\"": "спираль"
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "шинэ {ANIMATION_NAME} шидтэнг {LOCATION} руу аваачих"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "хил",
+        "\"circle\"": "тойрог",
+        "\"grid\"": "сүлжээ",
+        "\"top\"": "дээд эгнээ",
+        "\"row\"": "мөр",
+        "\"bottom\"": "доод эгнээ",
+        "\"left\"": "зүүн багана",
+        "\"column\"": "багана",
+        "\"right\"": "баруун багана"
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": ""
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "270": "дээшээ",
+        "90": "доошоо",
+        "180": "зүүн",
+        "0": "баруун"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "",
+        "50": "дундаж",
+        "30": ""
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "{SPRITE} нь {DIRECTION} руу харж байна",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "баруун",
+        "\"left\"": "зүүн"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "хулганы байршил"
+  },
+  "gamelab_moveBackward": {
+    "text": ""
+  },
+  "gamelab_moveForward": {
+    "text": "{SPRITE}-г {DISTANCE} пикселээр урагш хөдөлгөх"
+  },
+  "gamelab_moveInDirection": {
+    "text": "{SPRITE}-г {DISTANCE} пикселээр {DIRECTION}-д хөдөлгөх",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Хойд",
+        "\"East\"": "Дорнод",
+        "\"South\"": "Өмнөд",
+        "\"West\"": "Өрнөд"
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": "{SPRITE}-г {DISTANCE} пикселээр {TARGET} руу хөдөлгөх"
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": ""
+  },
+  "gamelab_playSound": {
+    "text": "хөгжимтоглох {SOUND}"
+  },
+  "gamelab_playSoundOptions": {
+    "text": "хөгжимтоглох {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "",
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "",
+        "'sound://category_app/app_button_1.mp3'": "товч",
+        "'sound://category_collect/clicky_crunch.mp3'": "хямрах",
+        "'sound://category_swish/quick_swing.mp3'": "",
+        "'sound://category_nature/summer_night_loop.mp3'": "",
+        "'sound://category_background/ocean_waves.mp3'": "",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "хөөс",
+        "'sound://category_animals/bear.mp3'": "баавгай",
+        "'sound://category_animals/cat.mp3'": "муур",
+        "'sound://category_animals/cow.mp3'": "үхэр",
+        "'sound://category_animals/pig.mp3'": "Гахайн",
+        "'sound://category_animals/sheep.mp3'": "хонь",
+        "'sound://category_animals/goat.mp3'": "ямаа",
+        "'sound://category_animals/chicken.mp3'": "тахиа",
+        "'sound://category_animals/rooster.mp3'": "азарган тахиа",
+        "'sound://category_animals/elephant.mp3'": "заан",
+        "'sound://category_animals/dolphin.mp3'": "далайн гахай",
+        "'sound://category_nature/thunderstorm_1.mp3'": "",
+        "'sound://category_animals/chick.mp3'": "дэгдээхэйн",
+        "'sound://category_animals/dog.mp3'": "нохой",
+        "'sound://category_animals/tiger.mp3'": "Бар",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "ятга",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "сонго",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "",
+        "'sound://category_digital/jump_7.mp3'": "үсрэх"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "хөгжимтоглох {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "дуут дохио",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": "шүгэл"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "хөгжимтоглох {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "",
+        "'sound://category_space/Carina_SFX.mp3'": "",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "",
+        "'sound://category_space/Launch_SFX.mp3'": "",
+        "'sound://category_space/Lift_Off.mp3'": "",
+        "'sound://category_space/Pillars_SFX.mp3'": "",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "",
+        "'sound://category_space/Supernova_SFX.mp3'": "",
+        "'sound://category_space/Tycho_SFX.mp3'": "",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "",
+        "new Behavior(driving_with_arrow_keys, [])": "",
+        "draggable()": "татаж болохуйц"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "{SPRITE} {DIRECTION}-г заах",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Хойд",
+        "\"East\"": "Дорнод",
+        "\"South\"": "Өмнөд",
+        "\"West\"": "Өрнөд"
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "{TEXT}-г хэвлэх"
+  },
+  "gamelab_randColor": {
+    "text": "тохиолдолын өнгө"
+  },
+  "gamelab_randomColor": {
+    "text": "тохиолдолын өнгө"
+  },
+  "gamelab_randomLocation": {
+    "text": "санамсаргүй байршил"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "{SPRITE} нь бүхнийг зогсооно"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "шидтэн {SPRITE} нь {BEHAVIOR}-г зогсооно"
+  },
+  "gamelab_removeTint": {
+    "text": "{THIS}-с өнгийг устгах"
+  },
+  "gamelab_repeatForever": {
+    "text": "үүрд давтах"
+  },
+  "gamelab_resetTimer": {
+    "text": ""
+  },
+  "gamelab_setAnimation": {
+    "text": "{THIS} хувцсыг {ANIMATION} руу өөрчлөх"
+  },
+  "gamelab_setBackground": {
+    "text": "суурь өнгийг тохируулах {COLOR}"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "суурь өнгийг {IMG} руу тохируулах",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "агуй",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "хот",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "хашаа",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "элсэн цөл",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "галакси",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "сүлжээ",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "нуга",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "солонго",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "шинжлэх ухааны зөгнөлт",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "үе шат",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "одод",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "метроны",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "далд",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "усан доор",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "өвөл",
+        "undefined": "байхгүй"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "суурь өнгийг {IMG} руу тохируулах"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "",
+        "75": "дундаж",
+        "50": "",
+        "25": ""
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Хөөс",
+        "\"confetti\"": "Конфетти",
+        "\"hearts\"": "зүрхнүүд",
+        "\"emojis\"": "",
+        "\"rain\"": "бороотой",
+        "\"starburst\"": "Оддын тэсрэлт",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": ""
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": ""
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": ""
+  },
+  "gamelab_setProp": {
+    "text": "{SPRITE} {PROPERTY}-г {VAL} руу тохируулах",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "х байрлал",
+        "\"y\"": "у байрлал",
+        "\"direction\"": "хөдөлгөөний чиглэл",
+        "\"speed\"": "хурд"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "{SPRITE} {PROPERTY}-г {SIZE} руу тохируулах",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ"
+      },
+      "SIZE": {
+        "100": "",
+        "75": "дундаж",
+        "50": "",
+        "25": ""
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "{SPRITE} {PROPERTY}-г {N}% руу тохируулах",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"width\"": "өргөн",
+        "\"height\"": "өндөр"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "1": "",
+        "3": "удаан",
+        "5": "хэвийн",
+        "7": "хурдан",
+        "9": ""
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "{THIS}-г {COLOR} руу өөрчлөх"
+  },
+  "gamelab_setupScoreboard": {
+    "text": ""
+  },
+  "gamelab_setupSim": {
+    "text": "тохиргооны симуляци дараахтай хамт\n{SPRITE1N}{SPRITE1COSTUME}хурд[SPRITE1SPEED]\n{SPRITE2N}{SPRITE2COSTUME}хурд[SPRITE2SPEED]\nцуглуулж буй\n{SPRITE3N}{SPRITE3COSTUME}"
+  },
+  "gamelab_showTitleScreen": {
+    "text": "{BREAK} гарчиг {TITLE} текст {SUBTITLE} бүхий гарчгийн дэлгэцийг үзүүлэх"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION}{SPRITE} дээр дарсан",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "хэзээ",
+        "\"while\"": "байхад"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": ""
+  },
+  "gamelab_spriteSayTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink": {
+    "text": ""
+  },
+  "gamelab_spriteThinkTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"Time to make friends with the sheep.\"": "",
+        "\"She'll never recognize me now.\"": "",
+        "\"This costume keeps me warm.\"": "",
+        "\"I am actually a wolf.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm feeling sleepy.\"": "",
+        "\"No one could ever beat me.\"": "",
+        "\"I've done this race before.\"": "",
+        "\"My feet are bigger than Turtle's feet.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm so hungry.\"": "",
+        "\"I'm a visitor in this town.\"": "",
+        "\"If we share, we'll all have something to eat. \"": "",
+        "\"I'll trick everyone into giving me their food.\"": ""
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": ""
+  },
+  "gamelab_startFollowing": {
+    "text": ""
+  },
+  "gamelab_startGliding": {
+    "text": ""
+  },
+  "gamelab_stopAvoiding": {
+    "text": ""
+  },
+  "gamelab_stopCollectingData": {
+    "text": ""
+  },
+  "gamelab_stopFollowing": {
+    "text": ""
+  },
+  "gamelab_stopGliding": {
+    "text": ""
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": ""
+  },
+  "gamelab_turn": {
+    "text": "{SPRITE}-г {DIRECTION} рүү {N} хэмээ эргүүлэх",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "баруун",
+        "\"left\"": "зүүн"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": ""
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": ""
+  },
+  "gamelab_whenDownArrow": {
+    "text": "доошоо сум дарагдсан үед"
+  },
+  "gamelab_whenKey": {
+    "text": "{KEY}-г дарсан үед",
+    "options": {
+      "KEY": {
+        "\"up\"": "дээшээ",
+        "\"down\"": "доошоо",
+        "\"left\"": "зүүн",
+        "\"right\"": "баруун",
+        "\"space\"": "сансар",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "зүүн сум дарагдсан үед"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": ""
+  },
+  "gamelab_whenRightArrow": {
+    "text": "баруун сум дарагдсан үед"
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": ""
+  },
+  "gamelab_whenTouching": {
+    "text": "{SPRITE1} нь {SPRITE2}-д хүрсэн үед"
+  },
+  "gamelab_whenUpArrow": {
+    "text": "дээшээ сум дарагдсан үед"
+  },
+  "gamelab_whileDownArrow": {
+    "text": "доошоо сум дарагдсан байхад"
+  },
+  "gamelab_whileKey": {
+    "text": "{KEY} дарагдсан байхад",
+    "options": {
+      "KEY": {
+        "\"up\"": "дээшээ",
+        "\"down\"": "доошоо",
+        "\"left\"": "зүүн",
+        "\"right\"": "баруун",
+        "\"space\"": "сансар",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "зүүн сум дарагдсан байхад"
+  },
+  "gamelab_whileRightArrow": {
+    "text": "баруун сум дарагдсан байхад"
+  },
+  "gamelab_whileTouching": {
+    "text": "{SPRITE1} нь {SPRITE2}-нд хүрч байхад"
+  },
+  "gamelab_whileUpArrow": {
+    "text": "дээшээ сум дарагдсан байхад"
+  },
+  "gamelab_withPercentChance": {
+    "text": ""
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": "",
+    "options": {
+      "NUM": {
+        "90": "",
+        "75": "",
+        "50": "",
+        "25": "",
+        "10": ""
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": "{SPRITE}-н х тэнхлэг"
+  },
+  "gamelab_yLocationOf": {
+    "text": "{SPRITE}-н у тэнхлэг"
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "{GROUP}-н төстэй бүр {N} арга хэмжээ \n{MOVE1} ба {MOVE2}-н хоорондох",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Биеийн эргэлт",
+        "MOVES.ClapHigh": "Чанга алга таших",
+        "MOVES.Dab": "Хатгах",
+        "MOVES.DoubleJam": "Хоёр давхар доошоо",
+        "MOVES.Drop": "Унах",
+        "MOVES.Floss": "Утас",
+        "MOVES.Fresh": "Цэвэр",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Kick": "Од",
+        "MOVES.ThisOrThat": "Энэ эсвэл тэр",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Байхгүй"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Биеийн эргэлт",
+        "MOVES.ClapHigh": "Чанга алга таших",
+        "MOVES.Dab": "Хатгах",
+        "MOVES.DoubleJam": "Хоёр давхар доошоо",
+        "MOVES.Drop": "Унах",
+        "MOVES.Floss": "Утас",
+        "MOVES.Fresh": "Цэвэр",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Kick": "Од",
+        "MOVES.ThisOrThat": "Энэ эсвэл тэр",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Байхгүй"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "(Дараагийнх)",
+        "\"prev\"": "(Өмнөх)",
+        "\"rand\"": "(Санамсаргүй)",
+        "MOVES.Roll": "Биеийн эргэлт",
+        "MOVES.ClapHigh": "Чанга алга таших",
+        "MOVES.Dab": "Хатгах",
+        "MOVES.DoubleJam": "Хоёр давхар доошоо",
+        "MOVES.Drop": "Унах",
+        "MOVES.Floss": "Утас",
+        "MOVES.Fresh": "Цэвэр",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Kick": "Од",
+        "MOVES.ThisOrThat": "Энэ эсвэл тэр",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Байхгүй"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "{GROUP} {PROPERTY}-г {VAL}-р өөрчлөх",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"width\"": "өргөн",
+        "\"height\"": "өндөр",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "хэвтээ байрлал",
+        "\"y\"": "босоо байрлал"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "төв",
+        "{x: 200, y: 100}": "дээд",
+        "{x: 200, y: 300}": "доод",
+        "{x: 100, y: 200}": "зүүн",
+        "{x: 300, y: 200}": "баруун",
+        "{x: 100, y: 100}": "зүүн дээд",
+        "{x: 300, y: 100}": "баруун дээд",
+        "{x: 100, y: 300}": "зүүн доод",
+        "{x: 300, y: 300}": "баруун доод",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "санамсаргүй"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "{N}-г шинэ {COSTUME} болгох\n{LAYOUT} дээр",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "хил",
+        "\"inner\"": "дотоод квадрат",
+        "\"diamond\"": "алмааз",
+        "\"circle\"": "тойрог",
+        "\"grid\"": "сүлжээ",
+        "\"top\"": "дээд эгнээ",
+        "\"row\"": "мөр",
+        "\"bottom\"": "доод эгнээ",
+        "\"left\"": "зүүн багана",
+        "\"column\"": "багана",
+        "\"right\"": "баруун багана",
+        "\"x\"": "хөндлөн загалмай",
+        "\"plus\"": "нэмэх",
+        "\"spiral\"": "спираль",
+        "\"infinity\"": "",
+        "\"random\"": "санамсаргүй"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "суурь нөлөөг тохируулах\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Байхгүй",
+        "\"rand\"": "(Санамсаргүй)",
+        "\"quads\"": "Өнцөг",
+        "\"disco_ball\"": "Дисконы бөмбөг",
+        "\"fireworks\"": "Салют",
+        "\"growing_stars\"": "Томорч буй од",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Гипно",
+        "\"kaleidoscope\"": "Калейдоскоп",
+        "\"lasers\"": "Бүжгийн лазер шал",
+        "\"splatter\"": "Будаг тараагч",
+        "\"snowflakes\"": "Цас",
+        "\"squiggles\"": "Жижиг долгио",
+        "\"galaxy\"": "Сансар",
+        "\"sparkles\"": "Гялалзах",
+        "\"spiral\"": "Спираль",
+        "\"stars\"": "Одод"
+      },
+      "PALETTE": {
+        "\"rave\"": "Хар ба цагаан",
+        "\"cool\"": "Гайхалтай",
+        "\"electronic\"": "Электрон",
+        "\"iceCream\"": "Зайрмаг",
+        "\"default\"": "Гэрэл",
+        "\"neon\"": "Неон",
+        "\"tropical\"": "Тропикийн",
+        "\"vintage\"": "Усан үзэм",
+        "\"warm\"": "Дулаан"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "{GROUP} {PROPERTY}-г {VAL} руу тохируулах",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"width\"": "өргөн",
+        "\"height\"": "өндөр",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "хэвтээ байрлал",
+        "\"y\"": "босоо байрлал",
+        "\"tint\"": "тод"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "{GROUP} {PROPERTY}-г санамсаргүй болгох",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"width\"": "өргөн",
+        "\"height\"": "өндөр",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "хэвтээ байрлал",
+        "\"y\"": "босоо байрлал",
+        "\"tint\"": "тод"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "шидтэн {SPRITE} нь {BEHAVIOR}-г эхлүүлнэ"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "х байрлал",
+        "\"y\"": "у байрлал",
+        "\"direction\"": "хөдөлгөөний чиглэл"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "дээд",
+        "{x: 200, y: 300}": "доод",
+        "{x: 100, y: 200}": "зүүн",
+        "{x: 300, y: 200}": "баруун",
+        "{x: 200, y: 200}": "төв",
+        "{x: 100, y: 100}": "зүүн дээд",
+        "{x: 300, y: 100}": "баруун дээд",
+        "{x: 100, y: 300}": "зүүн доод",
+        "{x: 300, y: 300}": "баруун доод",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "х байрлал",
+        "\"y\"": "у байрлал",
+        "\"direction\"": "хөдөлгөөний чиглэл"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": "{SPRITE} нь одоогоор {BEHAVIOR}-тай байна"
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "тохиолдолын өнгө"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "шидтэн {SPRITE} нь {BEHAVIOR}-г зогсооно"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "хот",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "нуга",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "үе шат",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "метроны",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "далд"
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "хэмжээ",
+        "\"rotation\"": "эргэлт",
+        "\"x\"": "х байрлал",
+        "\"y\"": "у байрлал",
+        "\"direction\"": "хөдөлгөөний чиглэл"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "баруун",
+        "\"left\"": "зүүн"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "",
+        "\"below\"": ""
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "шинэ {COSTUME}-тай шидтэн {LOCATION} дээр байна",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "дээд",
+        "{x: 200, y: 300}": "доод",
+        "{x: 100, y: 200}": "зүүн",
+        "{x: 300, y: 200}": "баруун",
+        "{x: 200, y: 200}": "төв",
+        "{x: 100, y: 100}": "зүүн дээд",
+        "{x: 300, y: 100}": "баруун дээд",
+        "{x: 100, y: 300}": "зүүн доод",
+        "{x: 300, y: 300}": "баруун доод",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "{SPRITE} дээр дарах үед"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "{KEY}-г дарсан үед",
+    "options": {
+      "KEY": {
+        "\"up\"": "дээш сум",
+        "\"down\"": "доошоо сум",
+        "\"left\"": "зүүн сум",
+        "\"right\"": "баруун сум",
+        "\"space\"": "",
+        "\"w\"": "Б",
+        "\"a\"": "A",
+        "\"s\"": "Ө",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "дээш сум",
+        "\"down\"": "доошоо сум",
+        "\"left\"": "зүүн сум",
+        "\"right\"": "баруун сум",
+        "\"space\"": "",
+        "\"w\"": "Б",
+        "\"a\"": "A",
+        "\"s\"": "Ө",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": "хулгана дээр дарах үед"
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "дээш сум",
+        "\"down\"": "доошоо сум",
+        "\"left\"": "зүүн сум",
+        "\"right\"": "баруун сум",
+        "\"space\"": ""
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "",
+        "new Behavior(liquid, [])": "",
+        "new Behavior(wandering, [])": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "",
+        "\"liquid\"": "",
+        "\"gas\"": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "",
+        "\"liquid\"": "",
+        "\"gas\"": ""
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "",
+        "\"beaded\"": "",
+        "\"brick\"": "тоосго",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "гал",
+        "\"flowers\"": "цэцэг",
+        "\"gilded\"": "",
+        "\"hearts\"": "зүрхнүүд",
+        "\"iceCream\"": "Зайрмаг",
+        "\"leaves\"": "навч",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "солонго",
+        "\"stars\"": "одод",
+        "\"swirls\"": "",
+        "\"waves\"": "долгион",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": ""
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": ""
+  },
+  "Poetry_destroy": {
+    "text": ""
+  },
+  "Poetry_glideTo": {
+    "text": ""
+  },
+  "Poetry_hideText": {
+    "text": ""
+  },
+  "Poetry_makeBurst": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "тэсрэлт",
+        "\"pop\"": "",
+        "\"rain\"": "бороотой",
+        "\"spiral\"": "спираль"
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "шинэ {ANIMATION_NAME} шидтэнг {LOCATION} руу аваачих"
+  },
+  "Poetry_makeNumSprites": {
+    "text": ""
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "тулгын",
+        "\"sound://category_nature/rain_loop.mp3\"": "",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "ойн",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "",
+        "\"sound://category_background/inside_plane.mp3\"": "",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "шөнө",
+        "\"sound://category_background/ocean_waves.mp3\"": "далайн",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "ширэнгэн ой",
+        "\"sound://category_background/repitition.mp3\"": "",
+        "\"sound://category_background/wavering_wind.mp3\"": "нойрмог",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "удаан",
+        "\"sound://category_background/waterfall.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "хөгжимтоглох {SOUND}",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "хонх",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "хөөс",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "үсрэх",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "гэрэл",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "",
+        "\"sound://category_background/typewriter.mp3\"": "",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": ""
+  },
+  "Poetry_setBackground": {
+    "text": "суурь өнгийг тохируулах {COLOR}"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "",
+        "\"bubbles\"": "Хөөс",
+        "\"clouds\"": "үүлэрхэг",
+        "\"confetti\"": "Конфетти",
+        "\"darkCircles\"": "",
+        "\"fadeColors\"": "",
+        "\"hearts\"": "зүрхнүүд",
+        "\"space\"": "Сансар",
+        "\"rain\"": "бороотой",
+        "\"ripples\"": "Долгионууд",
+        "\"colors\"": "Өнгөнүүд",
+        "\"stars\"": "Одод",
+        "\"squiggles\"": "Жижиг долгио"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"grayscale\"": "",
+        "\"ocean\"": "далайн",
+        "\"rainbow\"": "солонго",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "хавар",
+        "\"summer\"": "",
+        "\"winter\"": "өвөл"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "суурь өнгийг {IMG} руу тохируулах"
+  },
+  "Poetry_setFont": {
+    "text": "",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "",
+        "\"Arial Black\"": "",
+        "\"Courier\"": "",
+        "\"Cursive\"": "",
+        "\"Impact\"": "",
+        "\"Georgia\"": "",
+        "\"Times\"": ""
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": ""
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Хөөс",
+        "\"confetti\"": "Конфетти",
+        "\"hearts\"": "зүрхнүүд",
+        "\"emojis\"": "",
+        "\"rain\"": "бороотой",
+        "\"starburst\"": "Оддын тэсрэлт",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": ""
+  },
+  "Poetry_setTextEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "",
+        "\"flyLeft\"": "",
+        "\"flyRight\"": "",
+        "\"flyTop\"": "",
+        "\"flyBottom\"": "",
+        "\"typewriter\"": ""
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": ""
+  },
+  "Poetry_startBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "",
+        "\"jittering\"": "",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "",
+        "\"spinning_left\"": "",
+        "\"spinning_right\"": "",
+        "\"swimming_left_and_right\"": "усан",
+        "\"wandering\"": "",
+        "\"wobbling\"": ""
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "",
+        "\"jittering\"": "",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "",
+        "\"spinning_left\"": "",
+        "\"spinning_right\"": "",
+        "\"swimming_left_and_right\"": "усан",
+        "\"wandering\"": "",
+        "\"wobbling\"": "",
+        "\"all\"": ""
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "",
+    "options": {
+      "N": {
+        "0": "",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "",
+        "new Behavior(spinning_left, [])": "",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "",
+        "new Behavior(patrolling, [])": ""
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": "хоёртыг зурах {BIN}"
+  },
+  "binary_drawBinScreen": {
+    "text": "дэлгэц зурах\n{B1}\n{B2}\n{B3}\n{B4}\n{B5}\n{B6}\n{B7}\n{B8}"
+  },
+  "binary_drawDec": {
+    "text": "аравтын орныг зурах {DEC}"
+  },
+  "binary_drawPixelHere": {
+    "text": "пикселийг тохируулах {VAL}",
+    "options": {
+      "VAL": {
+        "1": "асах",
+        "0": "унтрах",
+        "\"toggle\"": "сэлгэх"
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": "мөр зурах {STR}"
+  },
+  "binary_goTo": {
+    "text": "{LOC} руу үсрэх"
+  },
+  "binary_goToHome": {
+    "text": "зүүн дээш үсрэх"
+  },
+  "binary_gridSize": {
+    "text": "сүлжээний хэмжээг тохируулах {SIZE}"
+  },
+  "binary_move": {
+    "text": "шилжих {DIR}",
+    "options": {
+      "DIR": {
+        "\"up\"": "дээшээ",
+        "\"down\"": "доошоо",
+        "\"left\"": "зүүн",
+        "\"right\"": "баруун"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "{KEY}-г дарсан үед",
+    "options": {
+      "KEY": {
+        "\"up\"": "дээшээ",
+        "\"down\"": "доошоо",
+        "\"left\"": "зүүн",
+        "\"right\"": "баруун",
+        "\"space\"": "сансар",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "хэрэв зам {DIR} бол\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "урд",
+        "'right'": "баруун гар руу",
+        "'left'": "зүүн гар руу"
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "{TYPE} дээр зогсож байвал\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "хөх шүр",
+        "'redCoralBlock'": "улаан шүр",
+        "'sand'": "элс",
+        "'wool_blue'": "гүн ус",
+        "'planksOak'": "царсны банз",
+        "'seaLantern'": "далайн дэнлүү"
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "{TYPE} дээр зогсож байвал\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'sand'": "элс",
+        "'darkPrismarine'": "хар присмарин",
+        "'seaLantern'": "далайн дэнлүү"
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "урагш хөдлөх"
+  },
+  "craft_placeBlock": {
+    "text": "{blockType}-г байрлуулах",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "хуулсан царс",
+        "\"strippedDarkOak\"": "хуулсан хар царс",
+        "\"stoneBricks\"": "чулуун тоосго",
+        "\"mossyStoneBricks\"": "хөвдтэй чулаан тоосго",
+        "\"crackedStoneBricks\"": "хагарсан чулуун тоосго",
+        "\"chiseledStoneBricks\"": "чимэглэгч чулуун тоосго",
+        "\"blueCoralBlock\"": "хөх шүрэн блок",
+        "\"pinkCoralBlock\"": "ялгаан шүрэн блок",
+        "\"magentaCoralBlock\"": "цайвар шүрэн блок",
+        "\"redCoralBlock\"": "улаан шүрэн блок",
+        "\"yellowCoralBlock\"": "шар шүрэн блок",
+        "\"blueDeadCoralBlock\"": "хөх үхмэл шүрэн блок",
+        "\"pinkDeadCoralBlock\"": "ягаан үхмэл шүрэн блок",
+        "\"magentaDeadCoralBlock\"": "цайвар үхмэл шүрэн блок",
+        "\"readDeadCoralBlock\"": "улаан үхмэл шүрэн блок",
+        "\"yellowDeadCoralBlock\"": "шар үхмэл шүрэн блок",
+        "\"prismarine\"": "присмарин",
+        "\"darkPrismarine\"": "хар присмарин",
+        "\"seaLantern\"": "далайн дэнлүү",
+        "\"packedIce\"": "боосон мөс",
+        "\"blueIce\"": "хөх мөс",
+        "\"blackConcrete\"": "хар бетон",
+        "\"seaGrass\"": "далайн өвс",
+        "\"kelp\"": "замаг",
+        "\"polishedGranite\"": "өнгөлсөн боржин чулуу"
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "присмариныг байрлуулах"
+  },
+  "craft_placeTorch": {
+    "text": "бамбар байрлуулах"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "суваг дуусах хүртэл давтах\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "зорилго хүртэл давтах\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "нуруу {ENTITY}",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "сагамхай",
+        "\"dolphin\"": "далайн гахай",
+        "\"salmon\"": "яргай",
+        "\"seaTurtle\"": "далайн яст мэлхий",
+        "\"squid\"": "өгөөш",
+        "\"tropicalFish\"": "тропикийн загас"
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "эргэлт {DIR}",
+    "options": {
+      "DIR": {
+        "right": "баруун гар тийш ↻",
+        "left": "зүүн гар тийш ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": ""
+  },
+  "ecosystems_eat": {
+    "text": ""
+  },
+  "ecosystems_goldilocks": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "",
+        "\"just right\"": "",
+        "\"too little\"": ""
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "",
+        "{x1:0, x2:400, y1:150, y2:250}": "",
+        "{x1:0, x2:400, y1:0, y2:200}": ""
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": "{TEXT}-г хэвлэх"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Хөөс",
+        "\"confetti\"": "Конфетти",
+        "\"hearts\"": "зүрхнүүд",
+        "\"rain\"": "бороотой",
+        "\"starburst\"": "Оддын тэсрэлт",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": ""
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": ""
+  },
+  "transformers_playSoundOptions": {
+    "text": "хөгжимтоглох {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": ""
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "дундаж",
+        "1.00": "",
+        "2.00": "",
+        "0": "санамсаргүй"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "дундаж",
+        "1.00": "",
+        "2.00": "",
+        "0": "санамсаргүй"
+      }
+    }
+  }
+}

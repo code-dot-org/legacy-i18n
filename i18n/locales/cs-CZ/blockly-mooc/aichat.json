@@ -1,0 +1,21 @@
+{
+  "addCustomizationButtonText": "Přidej",
+  "addCustomizationCompletionText": "Přidáno",
+  "aria_flag": "vlajka",
+  "aria_startOver": "Začít znovu",
+  "continue": "Pokračovat",
+  "editModeButtonText": "Upravit",
+  "modelCard_descriptionHeader": "Popis",
+  "modelComparisonCompletionButton": "Dokončit",
+  "modelCustomization_updateButtonText": "Aktualizovat",
+  "modelCustomizationTab_modelPublishText": "Publikovat",
+  "modelCustomizationSaveButtonText": "Uložit",
+  "remove": "Odstranit",
+  "saveChangesSucessAlert": "Uloženo",
+  "startOverAichatModelCustomizations": "Tímto se tato úroveň vrátí do svého původního stavu a odstraní veškeré úpravy modelů či informace o modelu karty, které jste přidali nebo změnili.",
+  "technicalInfoHeader_overview": "Přehled",
+  "technicalInfoHeader_trainingData": "Údaje o školení",
+  "upload": "Nahrát",
+  "waitingForChatResponse": "Čekání na odpověď...",
+  "whatIsPersonalInformation": "Co je považováno jako osobní údaje?"
+}

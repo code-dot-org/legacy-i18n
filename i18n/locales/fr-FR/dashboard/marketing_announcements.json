@@ -1,0 +1,19 @@
+{
+  "banners": {
+    "superhero": {
+      "title": "Aidez vos élèves à devenir des superhéros ! ",
+      "body": "Rejoignez notre Programme de Formation Professionnelle qui propose un soutien important aux enseignants du secondaire. ",
+      "buttonText": "En savoir plus"
+    },
+    "curriculum-launch-2024": {
+      "title": "Découvrir le nouveau programme et les mises à jour!",
+      "body": "Explorez nos dernières unités et ressources d'apprentissage professionnel pour inspirer les futurs innovateurs technologiques.",
+      "buttonText": "Découvrir les nouveautés"
+    },
+    "user-research-aug-2024": {
+      "title": "",
+      "body": "",
+      "buttonText": ""
+    }
+  }
+}

@@ -1,0 +1,11 @@
+---
+mk:
+  data:
+    course:
+      name:
+        mike-test:
+          title: Компјутерски науки Основи
+        cspunit4draft:
+          description_short: Податоци
+        gamelab:
+          title: Работилница за апликации

@@ -1,0 +1,201 @@
+{
+  "mr-IN": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "संगणक शास्त्राचा वेगवान परिचय"
+        },
+        "ai-ethics": {
+          "display_name": "आमची एआय आचारसंहिता"
+        },
+        "aiml": {
+          "display_name": "एआय आणि मशीन लर्निंग"
+        },
+        "algebra": {
+          "display_name": "बीजगणित मध्ये संगणक शास्त्र"
+        },
+        "applab-intro": {
+          "display_name": "अॅप लॅबची ओळख"
+        },
+        "aquatic": {
+          "display_name": "माइनक्राफ्ट: व्हॉयेज एक्वाटिक"
+        },
+        "artist": {
+          "display_name": "आर्टीस्ट"
+        },
+        "course1": {
+          "display_name": "कोर्स 1"
+        },
+        "course2": {
+          "display_name": "कोर्स 2"
+        },
+        "course3": {
+          "display_name": "कोर्स 3"
+        },
+        "course4": {
+          "display_name": "कोर्स 4"
+        },
+        "coursea": {
+          "display_name": "CS फंडामेंटल्स: कोर्स A"
+        },
+        "courseb": {
+          "display_name": "CS फंडामेंटल्स: कोर्स B"
+        },
+        "coursec": {
+          "display_name": "CS फंडामेंटल्स: कोर्स C"
+        },
+        "coursed": {
+          "display_name": "CS फंडामेंटल्स: कोर्स D"
+        },
+        "coursee": {
+          "display_name": "CS फंडामेंटल्स: कोर्स E"
+        },
+        "coursef": {
+          "display_name": "CS फंडामेंटल्स: कोर्स F"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "CSA पायलट शिक्षकांसाठी Code.org नेव्हिगेट करणे"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-उदाहरणे"
+        },
+        "csd": {
+          "display_name": "संगणक विज्ञान शोध"
+        },
+        "csd3-virtual": {
+          "display_name": "गेम लॅबचा सेल्फ-पेस्ड परिचय"
+        },
+        "csp": {
+          "display_name": "संगणक विज्ञान तत्त्वे:"
+        },
+        "csp5-virtual": {
+          "display_name": "अॅप लॅबमध्ये इव्हेंट-ड्रीव्हन प्रोग्रामिंग"
+        },
+        "dance": {
+          "display_name": "डान्स पार्टी (2018)"
+        },
+        "dance-extras": {
+          "display_name": "नाचत राहा (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "डान्स पार्टी अनप्लग्ड"
+        },
+        "design-process": {
+          "display_name": "डिझाईन प्रक्रिया"
+        },
+        "devices": {
+          "display_name": "उपकरणांसह अॅप्स तयार करणे (सर्किट प्लेग्राउंड)"
+        },
+        "flappy": {
+          "display_name": "फ्लॅपी कोड"
+        },
+        "frozen": {
+          "display_name": "अॅना आणि एल्साबरोबर कोड लिहा"
+        },
+        "gumball": {
+          "display_name": "Gumball प्ले लॅब"
+        },
+        "halloween": {
+          "display_name": "हॅलोविन"
+        },
+        "hello-world-animals": {
+          "display_name": "हॅलो वर्ल्ड: प्राणी"
+        },
+        "hello-world-retro": {
+          "display_name": "हॅलो वर्ल्ड: रेट्रो"
+        },
+        "hello-world-soccer": {
+          "display_name": "हॅलो वर्ल्ड: फुटबॉल"
+        },
+        "hello-world-space": {
+          "display_name": "हॅलो वर्ल्ड: जागा"
+        },
+        "hero": {
+          "display_name": "माईनक्राफ्ट हिरोचा प्रवास"
+        },
+        "hourofcode": {
+          "description": "अँग्री बर्ड्स, प्लँट्स व्हर्सेस झोम्बीज यातील पात्रे आणि आईस एजमधील स्क्रॅट यांच्याबरोबर संगणक शास्त्रातील मूलभूत गोष्टी करून पहा!",
+          "display_name": "क्लासिक मेझ"
+        },
+        "how-ai-works": {
+          "display_name": "AI कसे कार्य करते"
+        },
+        "infinity": {
+          "display_name": "डिस्ने इन्फिनिटी प्ले लॅब"
+        },
+        "jigsaw": {
+          "display_name": "जिगसॉ"
+        },
+        "mc": {
+          "display_name": "माईनक्राफ्ट साहस"
+        },
+        "minecraft": {
+          "display_name": "माईनक्राफ्ट  आरेखक"
+        },
+        "oceans": {
+          "display_name": "महासागरांसाठी कृत्रिम बुद्धिमत्ता"
+        },
+        "outbreak": {
+          "display_name": "आऊटब्रेक सिम्युलेटर "
+        },
+        "outbreak-csc": {
+          "display_name": "उद्रेक"
+        },
+        "outbreak-module": {
+          "display_name": "आऊटब्रेक-मोड्यूल"
+        },
+        "outbreakmodule": {
+          "display_name": "आऊटब्रेक मोड्यूल "
+        },
+        "pixelation": {
+          "display_name": "पिक्सेलेशन"
+        },
+        "playlab": {
+          "display_name": "प्ले लॅब"
+        },
+        "poem-art": {
+          "display_name": "कविता कला "
+        },
+        "poetry": {
+          "display_name": "कवितेसह कोडींग"
+        },
+        "poetry-hoc3": {
+          "display_name": "कविता-hoc3"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "वेब डेव्हलपमेंट शिकविणे"
+        },
+        "soccer": {
+          "display_name": "फुटबॉल"
+        },
+        "sports": {
+          "display_name": "तुमचा स्वतःचा स्पोर्ट्स गेम कोड करा"
+        },
+        "starwars": {
+          "display_name": "स्टार वॉर्स: कोड वापरून आकाशगंगा तयार करणे (जावास्क्रिप्ट)"
+        },
+        "starwarsblocks": {
+          "display_name": "स्टार वॉर्स: कोड वापरून आकाशगंगा तयार करणे (ब्लॉकली)"
+        },
+        "step": {
+          "display_name": "पायरी"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "वेब डेव्हलपमेंट शिकविणे"
+        },
+        "text-compression": {
+          "display_name": "टेक्स्ट कॉम्प्रेशन "
+        },
+        "valentine": {
+          "display_name": "निश्चित प्रेम"
+        },
+        "web-development": {
+          "display_name": "वेब डेव्हलपमेंट"
+        }
+      }
+    }
+  }
+}

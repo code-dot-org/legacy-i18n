@@ -1,0 +1,134 @@
+{
+  "te-IN": {
+    "data": {
+      "course_offerings": {
+        "ai-ethics": {
+          "display_name": "మా నైతికతల యొక్క AI కోడ్"
+        },
+        "aiml": {
+          "display_name": "AI మరియు మెషీన్ లెర్నింగ్"
+        },
+        "applab-intro": {
+          "display_name": "యాప్ ల్యాబ్ కు పరిచయం"
+        },
+        "artist": {
+          "display_name": "కళాకారుడు"
+        },
+        "coursea": {
+          "display_name": "CS ప్రాథమిక పాఠాంశాలు: కోర్సు A"
+        },
+        "courseb": {
+          "display_name": "CS ప్రాథమిక పాఠాంశాలు: కోర్సు B."
+        },
+        "coursec": {
+          "display_name": "CS ప్రాథమిక పాఠాంశాలు: కోర్సు C"
+        },
+        "coursed": {
+          "display_name": "CS ప్రాథమిక పాఠాంశాలు: కోర్సు D"
+        },
+        "coursee": {
+          "display_name": "CS ప్రాథమిక పాఠాంశాలు: కోర్సు E"
+        },
+        "coursef": {
+          "display_name": "CS ప్రాథమిక పాఠాంశాలు: కోర్సు F"
+        },
+        "csd": {
+          "display_name": "కంప్యూటర్ సైన్స్ అన్వేషణలు"
+        },
+        "csd3-virtual": {
+          "display_name": "గేమ్ ల్యాబ్ కు స్వీయ ఒరవడి పరిచయము"
+        },
+        "csp": {
+          "display_name": "కంప్యూటర్ సైన్స్ సూత్రాలు"
+        },
+        "csp5-virtual": {
+          "display_name": "యాప్ ల్యాబ్‌లో ఈవెంట్‌చే-నడపబడే ప్రోగ్రామింగ్"
+        },
+        "dance": {
+          "display_name": "డాన్స్ పార్టీ (2018)"
+        },
+        "dance-extras": {
+          "display_name": "డ్యాన్స్ చేస్తూనే ఉండండి (2018)"
+        },
+        "design-process": {
+          "display_name": "రూపకల్పన ప్రక్రియ"
+        },
+        "devices": {
+          "display_name": "ఉపరికరణాలతో అనువర్తనాలను సృష్టించుట (సర్క్యూట్ ప్లేగ్రౌండ్)"
+        },
+        "flappy": {
+          "display_name": "ఫ్లాపీ కోడ్"
+        },
+        "frozen": {
+          "display_name": "అన్నా మరియు ఎల్సాతో కోడ్"
+        },
+        "gumball": {
+          "display_name": "గమ్‌బాల్ ప్లే ల్యాబ్"
+        },
+        "halloween": {
+          "display_name": "హాలోవీన్"
+        },
+        "hello-world-animals": {
+          "display_name": "హలో వరల్డ్: జంతువులు"
+        },
+        "hello-world-retro": {
+          "display_name": "హలో వరల్డ్: రెట్రో"
+        },
+        "hello-world-soccer": {
+          "display_name": "హలో వరల్డ్: సాకర్"
+        },
+        "hello-world-space": {
+          "display_name": "హలో వరల్డ్: స్పేస్"
+        },
+        "hourofcode": {
+          "display_name": "క్లాసిక్ మేజ్"
+        },
+        "infinity": {
+          "display_name": "డిస్నీ ఇన్‌ఫినిటీ ప్లే ల్యాబ్"
+        },
+        "jigsaw": {
+          "display_name": "అడ్డదిడ్డంగా"
+        },
+        "oceans": {
+          "display_name": "AI ఫర్ ఓషన్స్"
+        },
+        "outbreak": {
+          "display_name": "ఔట్‌బ్రేక్ సిమ్యులేటర్ "
+        },
+        "pixelation": {
+          "display_name": "పిక్సెలేషన్"
+        },
+        "playlab": {
+          "display_name": "ల్యాబ్ ప్లే"
+        },
+        "poem-art": {
+          "display_name": "పద్య కళ "
+        },
+        "poetry": {
+          "display_name": "కవిత్వముతో కోడింగ్"
+        },
+        "soccer": {
+          "display_name": "సాకర్"
+        },
+        "sports": {
+          "display_name": "మీ స్వంత క్రీడల ఆటను కోడ్ చేయండి"
+        },
+        "starwars": {
+          "display_name": "స్టార్ వార్స్: కోడ్తో గెలాక్సీని నిర్మించడం (జావాస్క్రిప్ట్)"
+        },
+        "starwarsblocks": {
+          "display_name": "స్టార్ వార్స్: కోడ్ తో ఒక గెలాక్సీని నిర్మించడం (బ్లాక్‌లీ)"
+        },
+        "text-compression": {
+          "display_name": "వచనం కుదింపు "
+        },
+        "valentine": {
+          "display_name": "వాలెంటైన్"
+        },
+        "web-development": {
+          "display_name": "వెబ్ అభివృద్ధి"
+        }
+      }
+    }
+  }
+}

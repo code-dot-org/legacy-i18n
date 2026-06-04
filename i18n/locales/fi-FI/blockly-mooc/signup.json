@@ -1,0 +1,10 @@
+{
+  "email_address": "Sähköpostiosoite",
+  "password": "Salasana",
+  "parent": "Vanhempi",
+  "other": "Muut",
+  "educator": "Opettaja",
+  "admin": "Järjestelmänvalvoja",
+  "go_to_my_account": "Siirry tililleni",
+  "female": "Nainen"
+}

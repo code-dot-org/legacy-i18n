@@ -1,0 +1,25 @@
+---
+sm:
+  data:
+    course:
+      name:
+        mike-test:
+          title: vaega tauamata a le komepiuta faasaienisi
+        step:
+          title: sitepu
+        cspunit4draft:
+          description_short: Faamaumauga
+        events:
+          title: events
+          description_short: events
+          description_student: events
+          description_teacher: events
+    resources:
+      teacher_forum_6/csd/2017:
+        name: Talanoaga a Faiaoga
+      teacher_forum_6/csd/2018:
+        name: Talanoaga a Faiaoga
+      teacher_forum/csd/2019:
+        name: Talanoaga a Faiaoga
+      teacher_forum/csd/2020:
+        name: Talanoaga a Faiaoga

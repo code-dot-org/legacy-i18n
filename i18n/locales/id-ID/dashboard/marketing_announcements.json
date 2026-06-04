@@ -1,0 +1,19 @@
+{
+  "banners": {
+    "superhero": {
+      "title": "Bantu siswa-siswa Anda menjadi superhero!",
+      "body": "Bergabunglah dengan Program Pembelajaran Profesional yang sangat mendukung kami untuk para pendidik sekolah menengah dan atas.",
+      "buttonText": "Pelajari lebih banyak"
+    },
+    "curriculum-launch-2024": {
+      "title": "Temukan kurikulum baru dan diperbarui!",
+      "body": "Jelajahi unit-unit terbaru kami dan sumber daya pembelajaran profesional untuk menginspirasi para inovator teknologi masa depan.",
+      "buttonText": "Lihat yang baru"
+    },
+    "user-research-aug-2024": {
+      "title": "",
+      "body": "",
+      "buttonText": ""
+    }
+  }
+}

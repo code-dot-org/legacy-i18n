@@ -1,0 +1,63 @@
+{
+  "nl-NL": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "noun1": "bos",
+            "noun11": "potlood",
+            "noun17": "ridder",
+            "noun21": "kasteel",
+            "noun25": "woestijn",
+            "noun26": "boeken",
+            "noun28": "kaars",
+            "noun29": "robot",
+            "noun30": "boek",
+            "noun33": "tuin",
+            "noun37": "oceaan",
+            "noun43": "cactus",
+            "noun45": "steen",
+            "noun46": "Ananas",
+            "noun48": "Vallei",
+            "noun5": "vos",
+            "noun52": "draak",
+            "noun64": "piraat",
+            "noun71": "bubbel",
+            "noun8": "broodje",
+            "noun9": "grot",
+            "probabilityContinueButton_24": "Doorgaan"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Terug"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Eten",
+            "PEOPLE": "Mensen",
+            "allButtonText": "Alle"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Eten",
+            "PEOPLE": "Mensen",
+            "allButtonText": "Alle"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Herstellen"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "probabilityContinueButton_24": "Doorgaan"
+          }
+        }
+      }
+    }
+  }
+}

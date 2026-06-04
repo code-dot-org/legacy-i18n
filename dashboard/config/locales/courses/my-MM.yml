@@ -1,0 +1,46 @@
+---
+my:
+  data:
+    course:
+      name:
+        events:
+          description_short: ဖြစ်စဥ်များ
+          description_student: ဖြစ်စဥ်များ
+          description_teacher: ဖြစ်စဥ်များ
+          title: ဖြစ်စဥ်များ
+        flappy:
+          description_student: သင့်ကိုယ်ပိုင်ဂိမ်းကို 10 မိနစ်အောက်သာရေးလိုပါသလား။
+            ကျွန်ုပ်တို့၏ ဖလပ်ပီ ကုပ် သင်ခန်းစာကို စမ်းသုံးကြည့်ပါ။
+          description_teacher: သင့်ကိုယ်ပိုင်ဂိမ်းကို 10 မိနစ်အောက်သာရေးလိုပါသလား။
+            ကျွန်ုပ်တို့၏ ဖလပ်ပီ ကုပ် သင်ခန်းစာကို စမ်းသုံးကြည့်ပါ။
+          title: ဖလပ်ပီ ကုပ်
+        hero:
+          description_short: Hour of Code အတွက် အစီအစဥ်သစ်နဲွ Minecraft ပြန်လည်​ရောက်ရှိလာပါပြီ!
+          description_student: Minecraftက လုပ်ရှားမှုအသစ်များနဲ့အတူ Hour of Codeအတွက်ပြန်လာပါပြီ။
+            Minecraftနှင့်code မှတစ်ဆင့်ခရီးစဉ်
+          description_teacher: Minecraftက လုပ်ရှားမှုအသစ်များနဲ့အတူ Hour of Codeအတွက်ပြန်လာပါပြီ။
+            Minecraftနှင့်code မှတစ်ဆင့်ခရီးစဉ်
+          title: 'Minecraft: လူစွမ်းကောင်း၏ ခရီးစဉ်'
+        hourofcode:
+          title: ဂန္တဝင် ဝင်္ကပါ
+        mc:
+          description_student: ဤ Minecraft ကမ္ဘာကိုဖြတ်၍ Steve နှင့် Alexကို ခေါ်ကာ
+            စွန့်စားခန်းသွားရန် ကုတ်နံပါတ် blockများကို သုံးပါ
+          description_teacher: ဤ Minecraft ကမ္ဘာကိုဖြတ်၍ Steve နှင့် Alexကို ခေါ်ကာ
+            စွန့်စားခန်းသွားရန် ကုတ်နံပါတ် blockများကို သုံးပါ
+          title: Minecraft စွန့်စားခန်း
+        mike-test:
+          title: ကွန်ပျူတာသိပ္ပံအခြေခံ။
+        minecraft:
+          title: Minecraft ဒီဇိုင်းနာ
+        starwars:
+          title: 'Star Wars : ကုဒ် (JavaScript) ဖြင့် Galaxy တစ်ခုကို တည်ဆောက်ခြင်း'
+    resources:
+      teacher_forum/csd/2019:
+        name: ဆရာဖိုရမ်
+      teacher_forum/csd/2020:
+        name: ဆရာဖိုရမ်
+      teacher_forum_6/csd/2017:
+        name: ဆရာဖိုရမ်
+      teacher_forum_6/csd/2018:
+        name: ဆရာဖိုရမ်

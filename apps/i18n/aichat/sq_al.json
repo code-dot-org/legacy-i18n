@@ -1,0 +1,22 @@
+{
+  "aboutAichatLab": "Rreth AI Chat lab\n",
+  "addCustomizationButtonText": "Shto",
+  "aiCustomizations_temperature": "Temperaturë",
+  "aichatWorkspaceHeader": "Bisedë me AI",
+  "aria_flag": "flamur",
+  "continue": "Vazhdo ",
+  "editModeButtonText": "Modifiko",
+  "modelCard_descriptionHeader": "Përshkrimi",
+  "modelCard_intendedUseHeader": "Përdorimi i synuar",
+  "modelCard_limitationsHeaader": "Kufizimet dhe paralajmërimet",
+  "modelComparisonCompletionButton": "Përfundo",
+  "modelCustomizationSaveButtonText": "Ruaj",
+  "modelCustomizationTab_modelPublishText": "Publiko",
+  "modelCustomization_updateButtonText": "Përditëso",
+  "remove": "Largo",
+  "saveChangesSucessAlert": "E ruajtur",
+  "technicalInfoHeader_overview": "Përmbledhje",
+  "technicalInfoHeader_temperature": "Temperaturë",
+  "technicalInfoHeader_trainingData": "Të dhënat e trajnimit",
+  "waitingForChatResponse": "Në pritje të një përgjigjeje..."
+}

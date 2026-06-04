@@ -1,0 +1,19 @@
+{
+  "addCustomizationButtonText": "ಸೇರಿಸಿ",
+  "addCustomizationCompletionText": "ಸೇರಿಸಿದೆ",
+  "aria_flag": "ಧ್ವಜ",
+  "aria_startOver": "ಪ್ರಾರಂಭಿಸಿ",
+  "continue": "ಮುಂದುವರೆಯಿರಿ",
+  "editModeButtonText": "ತಿದ್ದಿ",
+  "modelCard_descriptionHeader": "ವಿವರಣೆ",
+  "modelComparisonCompletionButton": "ಪೂರ್ಣಗೊಳಿಸು",
+  "modelCustomizationSaveButtonText": "ಉಳಿಸಿ",
+  "modelCustomizationTab_modelPublishText": "ಪ್ರಕಟಿಸಿ",
+  "modelCustomization_updateButtonText": "ನವೀಕರಿಸಿ",
+  "remove": "ತೆಗೆದುಹಾಕಿ",
+  "saveChangesSucessAlert": "ಉಳಿಸಲಾಗಿದೆ",
+  "technicalInfoHeader_overview": "ಮುನ್ನೋಟ",
+  "technicalInfoHeader_trainingData": "ತರಬೇತಿ ಡೇಟಾ",
+  "upload": "ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+  "waitingForChatResponse": "ಪ್ರತಿಕ್ರಿಯೆಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ..."
+}

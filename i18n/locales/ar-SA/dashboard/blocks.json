@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "جعل جديده {ANIMATION_NAME} العفريت في {LOCATION}"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "صغير جدًا",
+        "0.75": "صغير",
+        "1.00": "متوسط",
+        "2.00": "كبير",
+        "3.00": ""
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "صغير جدًا",
+        "0.75": "صغير",
+        "1.00": "متوسط",
+        "2.00": "كبير",
+        "3.00": ""
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": "يترتب على{IMAGE} تأثير {VALUE} "
+  },
+  "Dancelab_alternateMoves": {
+    "text": "{GROUP} بدل كل {N} مقياس\nبين {MOVE1} و {MOVE2}",
+    "options": {
+      "GROUP": {
+        "sprites": "الكل",
+        "\"ALIEN\"": "كل الكائنات الفضائية",
+        "\"BEAR\"": "كل الدببة",
+        "\"CAT\"": "كل القطط",
+        "\"DOG\"": "كل الكلاب",
+        "\"DUCK\"": "كل البط",
+        "\"FROG\"": "كل الضفادع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "كل الأناناس",
+        "\"ROBOT\"": "كل الروبوتات",
+        "\"SHARK\"": "كل أسماك القرش",
+        "\"SLOTH\"": "الكسلان",
+        "\"UNICORN\"": "كل وحيدات القرن"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "الدحرجة",
+        "MOVES.ClapHigh": "التصفيق بصوت عالٍ",
+        "MOVES.Dab": "التربيت",
+        "MOVES.DoubleJam": "الحفلة الموسيقية المزدوجة",
+        "MOVES.Drop": "السقوط",
+        "MOVES.Floss": "أرجحة اليدين",
+        "MOVES.Fresh": "جديد",
+        "MOVES.Clown": "غانغنام",
+        "MOVES.Kick": "الركل",
+        "MOVES.ThisOrThat": "هذا أو ذاك",
+        "MOVES.Thriller": "تايلر",
+        "MOVES.Rest": "لا شيء"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "الدحرجة",
+        "MOVES.ClapHigh": "التصفيق بصوت عالٍ",
+        "MOVES.Dab": "التربيت",
+        "MOVES.DoubleJam": "الحفلة الموسيقية المزدوجة",
+        "MOVES.Drop": "السقوط",
+        "MOVES.Floss": "أرجحة اليدين",
+        "MOVES.Fresh": "جديد",
+        "MOVES.Clown": "غانغنام",
+        "MOVES.Kick": "الركل",
+        "MOVES.ThisOrThat": "هذا أو ذاك",
+        "MOVES.Thriller": "تايلر",
+        "MOVES.Rest": "لا شيء"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "بعد {TIMESTAMP} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "اجرائات",
+        "\"seconds\"": "ثوان"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "اجرائات",
+        "\"seconds\"": "ثوان"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "غيّر {COLOR} {METHOD} بمقدار {AMOUNT}",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "درجة اللون",
+        "\"saturation\"": "التشبّع اللوني",
+        "\"brightness\"": "السطوع"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "{GROUP} تجري {MOVE} {DIR} للأبد",
+    "options": {
+      "GROUP": {
+        "sprites": "الكل",
+        "\"ALIEN\"": "كل الكائنات الفضائية",
+        "\"BEAR\"": "كل الدببة",
+        "\"CAT\"": "كل القطط",
+        "\"DOG\"": "كل الكلاب",
+        "\"DUCK\"": "كل البط",
+        "\"FROG\"": "كل الضفادع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "كل الأناناس",
+        "\"ROBOT\"": "كل الروبوتات",
+        "\"SHARK\"": "كل أسماك القرش",
+        "\"SLOTH\"": "الكسلان",
+        "\"UNICORN\"": "كل وحيدات القرن"
+      },
+      "MOVE": {
+        "\"next\"": "(التالي)",
+        "\"prev\"": "(السابق)",
+        "\"rand\"": "(عشوائي)",
+        "MOVES.Roll": "الدحرجة",
+        "MOVES.ClapHigh": "التصفيق بصوت عالٍ",
+        "MOVES.Dab": "التربيت",
+        "MOVES.DoubleJam": "الحفلة الموسيقية المزدوجة",
+        "MOVES.Drop": "السقوط",
+        "MOVES.Floss": "أرجحة اليدين",
+        "MOVES.Fresh": "جديد",
+        "MOVES.Clown": "غانغنام",
+        "MOVES.Kick": "الركل",
+        "MOVES.ThisOrThat": "هذا أو ذاك",
+        "MOVES.Thriller": "تايلر",
+        "MOVES.Rest": "لا شيء"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "{GROUP} تجري {MOVE} {DIR} للأبد",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "كل القطط",
+        "\"SLOTH\"": "الكسلان"
+      },
+      "MOVE": {
+        "MOVES.Roll": "الدحرجة",
+        "MOVES.ClapHigh": "التصفيق بصوت عالٍ",
+        "MOVES.Dab": "التربيت",
+        "MOVES.DoubleJam": "الحفلة الموسيقية المزدوجة",
+        "MOVES.Drop": "السقوط",
+        "MOVES.Floss": "أرجحة اليدين",
+        "MOVES.Fresh": "جديد",
+        "MOVES.Clown": "غانغنام",
+        "MOVES.Kick": "الركل",
+        "MOVES.ThisOrThat": "هذا أو ذاك",
+        "MOVES.Thriller": "تايلر",
+        "MOVES.Rest": "لا شيء",
+        "\"next\"": "(التالي)",
+        "\"prev\"": "(السابق)",
+        "\"rand\"": "(عشوائي)"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "{SPRITE} تجري {MOVE} {DIR} للأبد",
+    "options": {
+      "MOVE": {
+        "\"next\"": "(التالي)",
+        "\"prev\"": "(السابق)",
+        "\"rand\"": "(عشوائي)",
+        "MOVES.Roll": "الدحرجة",
+        "MOVES.ClapHigh": "التصفيق بصوت عالٍ",
+        "MOVES.Dab": "التربيت",
+        "MOVES.DoubleJam": "الحفلة الموسيقية المزدوجة",
+        "MOVES.Drop": "السقوط",
+        "MOVES.Floss": "أرجحة اليدين",
+        "MOVES.Fresh": "جديد",
+        "MOVES.Clown": "غانغنام",
+        "MOVES.Kick": "الركل",
+        "MOVES.ThisOrThat": "هذا أو ذاك",
+        "MOVES.Thriller": "تايلر",
+        "MOVES.Rest": "لا شيء"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "غيّر {SPRITE} {PROPERTY} بمقدار {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"width\"": "العرض",
+        "\"height\"": "الارتفاع",
+        "\"rotation\"": "دوران",
+        "\"x\"": "بشكل أفقي",
+        "\"y\"": "بشكل عمودي"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "تغيير {GROUP} {PROPERTY} من قبل {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "الكل",
+        "\"ALIEN\"": "كل الكائنات الفضائية",
+        "\"BEAR\"": "كل الدببة",
+        "\"CAT\"": "كل القطط",
+        "\"DOG\"": "كل الكلاب",
+        "\"DUCK\"": "كل البط",
+        "\"FROG\"": "كل الضفادع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "كل الأناناس",
+        "\"ROBOT\"": "كل الروبوتات",
+        "\"SHARK\"": "كل أسماك القرش",
+        "\"SLOTH\"": "الكسلان",
+        "\"UNICORN\"": "كل وحيدات القرن"
+      },
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"width\"": "العرض",
+        "\"height\"": "الارتفاع",
+        "\"rotation\"": "دوران",
+        "\"x\"": "بشكل أفقي",
+        "\"y\"": "بشكل عمودي"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "{GROUP} تجري {MOVE} {DIR} مرة واحدة",
+    "options": {
+      "GROUP": {
+        "sprites": "الكل",
+        "\"ALIEN\"": "كل الكائنات الفضائية",
+        "\"BEAR\"": "كل الدببة",
+        "\"CAT\"": "كل القطط",
+        "\"DOG\"": "كل الكلاب",
+        "\"DUCK\"": "كل البط",
+        "\"FROG\"": "كل الضفادع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "كل الأناناس",
+        "\"ROBOT\"": "كل الروبوتات",
+        "\"SHARK\"": "كل أسماك القرش",
+        "\"SLOTH\"": "الكسلان",
+        "\"UNICORN\"": "كل وحيدات القرن"
+      },
+      "MOVE": {
+        "\"rand\"": "(عشوائي)",
+        "MOVES.XBend": "ثنى",
+        "MOVES.Roll": "الدحرجة",
+        "MOVES.XClapSide": "صفق",
+        "MOVES.ClapHigh": "التصفيق بصوت عالٍ",
+        "MOVES.Dab": "التربيت",
+        "MOVES.XFever": "ديسكو",
+        "MOVES.DoubleJam": "الحفلة الموسيقية المزدوجة",
+        "MOVES.Drop": "السقوط",
+        "MOVES.Floss": "أرجحة اليدين",
+        "MOVES.Fresh": "جديد",
+        "MOVES.Clown": "غانغنام",
+        "MOVES.XHeadHips": "الرأس +الوركين",
+        "MOVES.XHop": "هوب",
+        "MOVES.XHighKick": "ركلة",
+        "MOVES.XKnee": "ركبة",
+        "MOVES.XKneel": "ركع",
+        "MOVES.XOle": "أولي",
+        "MOVES.XArmsSide": "بلغ",
+        "MOVES.XSlide": "انزلق",
+        "MOVES.Kick": "الركل",
+        "MOVES.XArmsUp": "تمدد",
+        "MOVES.ThisOrThat": "هذا أو ذاك",
+        "MOVES.Thriller": "تايلر",
+        "MOVES.Rest": "لا شيء"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "{SPRITE} تجري {MOVE} {DIR} مرة واحدة",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "(عشوائي)",
+        "MOVES.XBend": "ثنى",
+        "MOVES.Roll": "الدحرجة",
+        "MOVES.XClapSide": "صفق",
+        "MOVES.ClapHigh": "التصفيق بصوت عالٍ",
+        "MOVES.Dab": "التربيت",
+        "MOVES.XFever": "ديسكو",
+        "MOVES.DoubleJam": "الحفلة الموسيقية المزدوجة",
+        "MOVES.Drop": "السقوط",
+        "MOVES.Floss": "أرجحة اليدين",
+        "MOVES.Fresh": "جديد",
+        "MOVES.Clown": "غانغنام",
+        "MOVES.XHeadHips": "الرأس +الوركين",
+        "MOVES.XHop": "هوب",
+        "MOVES.XHighKick": "ركلة",
+        "MOVES.XKnee": "ركبة",
+        "MOVES.XKneel": "ركع",
+        "MOVES.XOle": "أولي",
+        "MOVES.XArmsSide": "بلغ",
+        "MOVES.XSlide": "انزلق",
+        "MOVES.Kick": "الركل",
+        "MOVES.XArmsUp": "تمدد",
+        "MOVES.ThisOrThat": "هذا أو ذاك",
+        "MOVES.Thriller": "تايلر",
+        "MOVES.Rest": "لا شيء"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "كرر كل {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "اجرائات",
+        "\"seconds\"": "ثوان"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "احصل على {RANGE}",
+    "options": {
+      "RANGE": {
+        "\"low\"": "جهير",
+        "\"mid\"": "أوسط",
+        "\"high\"": "طنين ثلاثي"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "{UNIT} المنقضي",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "اجرائات",
+        "\"seconds\"": "ثوان"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "في حالة أداء {SPRITE} لـ {DANCE}\n{DO1} {DO2}",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "التصفيق بصوت عالٍ",
+        "MOVES.Clown": "غانغنام",
+        "MOVES.Dab": "التربيت",
+        "MOVES.DoubleJam": "الحفلة الموسيقية المزدوجة",
+        "MOVES.Drop": "السقوط",
+        "MOVES.Floss": "أرجحة اليدين",
+        "MOVES.Fresh": "جديد",
+        "MOVES.Roll": "الدحرجة",
+        "MOVES.Kick": "الركل",
+        "MOVES.ThisOrThat": "هذا أو ذاك",
+        "MOVES.Thriller": "تايلر",
+        "MOVES.Rest": "لا شيء"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "{SPRITE} انتقل إلى {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "أعلى",
+        "{x: 200, y: 300}": "أسفل",
+        "{x: 100, y: 200}": "اليسار",
+        "{x: 300, y: 200}": "اليمين",
+        "{x: 200, y: 200}": "المنتصف",
+        "{x: 100, y: 100}": "أعلى اليسار",
+        "{x: 300, y: 100}": "أعلى اليمين",
+        "{x: 100, y: 300}": "أسفل اليسار",
+        "{x: 300, y: 300}": "أسفل اليمين",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "عشوائي"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "القفز {GROUP} ل {LOCATION}",
+    "options": {
+      "GROUP": {
+        "sprites": "الكل",
+        "\"ALIEN\"": "كل الكائنات الفضائية",
+        "\"BEAR\"": "كل الدببة",
+        "\"CAT\"": "كل القطط",
+        "\"DOG\"": "كل الكلاب",
+        "\"DUCK\"": "كل البط",
+        "\"FROG\"": "كل الضفادع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "كل الأناناس",
+        "\"ROBOT\"": "كل الروبوتات",
+        "\"SHARK\"": "كل أسماك القرش",
+        "\"SLOTH\"": "الكسلان",
+        "\"UNICORN\"": "كل وحيدات القرن"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "أعلى",
+        "{x: 200, y: 300}": "أسفل",
+        "{x: 100, y: 200}": "اليسار",
+        "{x: 300, y: 200}": "اليمين",
+        "{x: 200, y: 200}": "المنتصف",
+        "{x: 100, y: 100}": "أعلى اليسار",
+        "{x: 300, y: 100}": "أعلى اليمين",
+        "{x: 100, y: 300}": "أسفل اليسار",
+        "{x: 300, y: 300}": "أسفل اليمين",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "عشوائي"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "تخطيط {GROUP} كـ {FORMAT}",
+    "options": {
+      "GROUP": {
+        "sprites": "الكل",
+        "\"ALIEN\"": "كل الكائنات الفضائية",
+        "\"BEAR\"": "كل الدببة",
+        "\"CAT\"": "كل القطط",
+        "\"DOG\"": "كل الكلاب",
+        "\"DUCK\"": "كل البط",
+        "\"FROG\"": "كل الضفادع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "كل الأناناس",
+        "\"ROBOT\"": "كل الروبوتات",
+        "\"SHARK\"": "كل أسماك القرش",
+        "\"SLOTH\"": "الكسلان",
+        "\"UNICORN\"": "كل وحيدات القرن"
+      },
+      "FORMAT": {
+        "\"border\"": "الحدود",
+        "\"inner\"": "مربع داخلي",
+        "\"diamond\"": "ماسة",
+        "\"circle\"": "دائرة",
+        "\"grid\"": "شبكة",
+        "\"top\"": "الصف العلوي",
+        "\"row\"": "صف",
+        "\"bottom\"": "الصف السفلي",
+        "\"left\"": "العمود الأيسر",
+        "\"column\"": "عمود",
+        "\"right\"": "العمود الأيمن",
+        "\"x\"": "متقاطع",
+        "\"plus\"": "زائد",
+        "\"spiral\"": "لولبي",
+        "\"infinity\"": "خط لانهائي",
+        "\"random\"": "عشوائي"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "قم بإنشاء {COSTUME} جديد في {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "كائن فضائى",
+        "\"BEAR\"": "دب",
+        "\"CAT\"": "قطه",
+        "\"DOG\"": "كلب",
+        "\"DUCK\"": "بطة",
+        "\"FROG\"": "ضفدع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "أناناس",
+        "\"ROBOT\"": "روبوت",
+        "\"SHARK\"": "سمكة قرش",
+        "\"SLOTH\"": "كسلان",
+        "\"UNICORN\"": "وحيد القرن"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "أعلى",
+        "{x: 200, y: 300}": "أسفل",
+        "{x: 100, y: 200}": "اليسار",
+        "{x: 300, y: 200}": "اليمين",
+        "{x: 200, y: 200}": "المنتصف",
+        "{x: 100, y: 100}": "أعلى اليسار",
+        "{x: 300, y: 100}": "أعلى اليمين",
+        "{x: 100, y: 300}": "أسفل اليسار",
+        "{x: 300, y: 300}": "أسفل اليمين",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "عشوائي"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "أجرِ {COSTUME} جديد\nيُسمى {NAME} في {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "كائن فضائى",
+        "\"BEAR\"": "دب",
+        "\"CAT\"": "قطه",
+        "\"DOG\"": "كلب",
+        "\"DUCK\"": "بطة",
+        "\"FROG\"": "ضفدع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "أناناس",
+        "\"ROBOT\"": "روبوت",
+        "\"SHARK\"": "سمكة قرش",
+        "\"SLOTH\"": "كسلان",
+        "\"UNICORN\"": "وحيد القرن"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "أعلى",
+        "{x: 200, y: 300}": "أسفل",
+        "{x: 100, y: 200}": "اليسار",
+        "{x: 300, y: 200}": "اليمين",
+        "{x: 200, y: 200}": "المنتصف",
+        "{x: 100, y: 100}": "أعلى اليسار",
+        "{x: 300, y: 100}": "أعلى اليمين",
+        "{x: 100, y: 300}": "أسفل اليسار",
+        "{x: 300, y: 300}": "أسفل اليمين",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "عشوائي"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "أجرِ {N} {COSTUME} جديدًا\nفي {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "كل الكائنات الفضائية",
+        "\"BEAR\"": "كل الدببة",
+        "\"CAT\"": "كل القطط",
+        "\"DOG\"": "كل الكلاب",
+        "\"DUCK\"": "كل البط",
+        "\"FROG\"": "كل الضفادع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "كل الأناناس",
+        "\"ROBOT\"": "كل الروبوتات",
+        "\"SHARK\"": "كل أسماك القرش",
+        "\"SLOTH\"": "الكسلان",
+        "\"UNICORN\"": "كل وحيدات القرن"
+      },
+      "LAYOUT": {
+        "\"border\"": "الحدود",
+        "\"inner\"": "مربع داخلي",
+        "\"diamond\"": "ماسة",
+        "\"circle\"": "دائرة",
+        "\"grid\"": "شبكة",
+        "\"top\"": "الصف العلوي",
+        "\"row\"": "صف",
+        "\"bottom\"": "الصف السفلي",
+        "\"left\"": "العمود الأيسر",
+        "\"column\"": "عمود",
+        "\"right\"": "العمود الأيمن",
+        "\"x\"": "متقاطع",
+        "\"plus\"": "زائد",
+        "\"spiral\"": "لولبي",
+        "\"infinity\"": "خط لانهائي",
+        "\"random\"": "عشوائي"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": "امزج {COLOR1} و{COLOR2}"
+  },
+  "Dancelab_randomColor": {
+    "text": "لون عشوائي"
+  },
+  "Dancelab_setBackground": {
+    "text": "عيّن لون الخلفية {COLOR}"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "ضبط تأثيرات الخلفية\n{EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "لا شيء",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "(عشوائي)",
+        "\"circles\"": "نفق",
+        "\"color_cycle\"": "ألوان",
+        "\"diamonds\"": "الماس",
+        "\"disco_ball\"": "كرة ديسكو",
+        "\"fireworks\"": "مفرقعات",
+        "\"swirl\"": "هيبنو",
+        "\"kaleidoscope\"": "منظار النماذج المتغيرة «مشكال",
+        "\"lasers\"": "أرضية رقص بالليزر",
+        "\"splatter\"": "رشاش الطلاء",
+        "\"rainbow\"": "ألوان",
+        "\"snowflakes\"": "ثلج",
+        "\"text\"": "عنوان الأغنية",
+        "\"galaxy\"": "الفضاء",
+        "\"sparkles\"": "بريق",
+        "\"spiral\"": "حلزوني",
+        "\"disco\"": "مربعات",
+        "\"stars\"": "نجوم"
+      },
+      "PALETTE": {
+        "\"rave\"": "أسود وأبيض",
+        "\"cool\"": "الأزرق بدرجاته",
+        "\"electronic\"": "إلكتروني",
+        "\"iceCream\"": "آيس كريم",
+        "\"default\"": "ضوء",
+        "\"neon\"": "نيون",
+        "\"tropical\"": "استوائي",
+        "\"vintage\"": "عتيق",
+        "\"warm\"": "الأحمر بدرجاته"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "عيّن تأثيرات الخلفية {PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "لا شيء",
+        "\"rand\"": "(عشوائي)",
+        "\"circles\"": "نفق",
+        "\"quads\"": "زوايا",
+        "\"color_cycle\"": "ألوان",
+        "\"diamonds\"": "الماس",
+        "\"disco_ball\"": "كرة ديسكو",
+        "\"fireworks\"": "مفرقعات",
+        "\"flowers\"": "زهور",
+        "\"growing_stars\"": "النجوم المتنامية",
+        "\"higher_power\"": "قوة أعلى",
+        "\"swirl\"": "هيبنو",
+        "\"kaleidoscope\"": "منظار النماذج المتغيرة «مشكال",
+        "\"lasers\"": "أرضية رقص بالليزر",
+        "\"splatter\"": "رشاش الطلاء",
+        "\"rainbow\"": "ألوان",
+        "\"ripples_random\"": "تموجات عشوائية",
+        "\"ripples\"": "تموجات",
+        "\"snowflakes\"": "ثلج",
+        "\"text\"": "عنوان الأغنية",
+        "\"squiggles\"": "سكويغلز",
+        "\"galaxy\"": "الفضاء",
+        "\"sparkles\"": "بريق",
+        "\"spiral\"": "حلزوني",
+        "\"disco\"": "مربعات",
+        "\"stars\"": "نجوم",
+        "\"music_wave\"": "أمواج"
+      },
+      "PALETTE": {
+        "\"rave\"": "أسود وأبيض",
+        "\"cool\"": "الأزرق بدرجاته",
+        "\"electronic\"": "إلكتروني",
+        "\"iceCream\"": "آيس كريم",
+        "\"default\"": "ضوء",
+        "\"neon\"": "نيون",
+        "\"tropical\"": "استوائي",
+        "\"vintage\"": "عتيق",
+        "\"warm\"": "الأحمر بدرجاته"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "عيّن تأثيرات الخلفية {PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "لا شيء",
+        "\"rand\"": "(عشوائي)",
+        "\"quads\"": "زوايا",
+        "\"blooming_petals\"": "بتلات مزهرة",
+        "\"circles\"": "نفق",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "ألوان",
+        "\"diamonds\"": "الماس",
+        "\"disco_ball\"": "كرة ديسكو",
+        "\"fireworks\"": "مفرقعات",
+        "\"flowers\"": "زهور",
+        "\"frosted_grid\"": "شبكة مجمدة",
+        "\"growing_stars\"": "النجوم المتنامية",
+        "\"higher_power\"": "قوة أعلى",
+        "\"swirl\"": "هيبنو",
+        "\"kaleidoscope\"": "منظار النماذج المتغيرة «مشكال",
+        "\"lasers\"": "أرضية رقص بالليزر",
+        "\"splatter\"": "رشاش الطلاء",
+        "\"rainbow\"": "ألوان",
+        "\"ripples_random\"": "تموجات عشوائية",
+        "\"ripples\"": "تموجات",
+        "\"snowflakes\"": "ثلج",
+        "\"text\"": "عنوان الأغنية",
+        "\"galaxy\"": "الفضاء",
+        "\"sparkles\"": "بريق",
+        "\"spiral\"": "حلزوني",
+        "\"disco\"": "مربعات",
+        "\"squiggles\"": "سكويغلز",
+        "\"starburst\"": "النجمي",
+        "\"stars\"": "نجوم",
+        "\"music_wave\"": "أمواج"
+      },
+      "PALETTE": {
+        "\"autumn\"": "الخريف",
+        "\"rave\"": "أسود وأبيض",
+        "\"cool\"": "الأزرق بدرجاته",
+        "\"electronic\"": "إلكتروني",
+        "\"grayscale\"": "تدرّج رمادي",
+        "\"iceCream\"": "آيس كريم",
+        "\"default\"": "ضوء",
+        "\"neon\"": "نيون",
+        "\"ocean\"": "المحيط",
+        "\"rainbow\"": "ألوان",
+        "\"roses\"": "الورود",
+        "\"sky\"": "سماوي",
+        "\"spring\"": "الربيع",
+        "\"summer\"": "الصيف",
+        "\"sunrise\"": "الشروق",
+        "\"sunset\"": "الغروب",
+        "\"tropical\"": "استوائي",
+        "\"twinkling\"": "متلألئ",
+        "\"vintage\"": "عتيق",
+        "\"warm\"": "الأحمر بدرجاته",
+        "\"winter\"": "الشتاء"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "غيّر سرعة الرقص {SPRITE} إلى {SPEED}",
+    "options": {
+      "SPEED": {
+        "4": "سريع جدًا",
+        "2": "سريع",
+        "1": "عادي",
+        "0.5": "بطيء",
+        "0.25": "بطيء جدًا"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "تعيين {GROUP} الرقص السرعة ل {SPEED}",
+    "options": {
+      "GROUP": {
+        "sprites": "الكل",
+        "\"ALIEN\"": "كل الكائنات الفضائية",
+        "\"BEAR\"": "كل الدببة",
+        "\"CAT\"": "كل القطط",
+        "\"DOG\"": "كل الكلاب",
+        "\"DUCK\"": "كل البط",
+        "\"FROG\"": "كل الضفادع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "كل الأناناس",
+        "\"ROBOT\"": "كل الروبوتات",
+        "\"SHARK\"": "كل أسماك القرش",
+        "\"SLOTH\"": "الكسلان",
+        "\"UNICORN\"": "كل وحيدات القرن"
+      },
+      "SPEED": {
+        "4": "سريع جدًا",
+        "2": "سريع",
+        "1": "عادي",
+        "0.5": "بطيء",
+        "0.25": "بطيء جدًا"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "عيّن التأثيرات الأمامية {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "لا شيء",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "(عشوائي)",
+        "\"bubbles\"": "فقاعات",
+        "\"confetti\"": "قصاصات من الورق",
+        "\"hearts_red\"": "قلوب",
+        "\"music_notes\"": "نوتات موسيقية",
+        "\"pineapples\"": "أناناس",
+        "\"pizzas\"": "بيتزا",
+        "\"smiling_poop\"": "مؤخرة السفينة",
+        "\"rain\"": "مطر",
+        "\"floating_rainbows\"": "قوس قزح",
+        "\"smile_face\"": "ابتسامات",
+        "\"spotlight\"": "ضوء كشاف",
+        "\"color_lights\"": "أضواء المسرح",
+        "\"raining_tacos\"": "شطائر التاكو"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "عيّن التأثيرات الأمامية {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "لا شيء",
+        "\"rand\"": "(عشوائي)",
+        "\"bubbles\"": "فقاعات",
+        "\"hearts_colorful\"": "قلوب ملونة",
+        "\"confetti\"": "قصاصات من الورق",
+        "\"emojis\"": "الرموز التعبيرية",
+        "\"hearts_red\"": "قلوب",
+        "\"music_notes\"": "نوتات موسيقية",
+        "\"paint_drip\"": "الطلاء بالتنقيط",
+        "\"pineapples\"": "أناناس",
+        "\"pizzas\"": "بيتزا",
+        "\"smiling_poop\"": "مؤخرة السفينة",
+        "\"rain\"": "مطر",
+        "\"floating_rainbows\"": "قوس قزح",
+        "\"smile_face\"": "ابتسامات",
+        "\"spotlight\"": "ضوء كشاف",
+        "\"color_lights\"": "أضواء المسرح",
+        "\"exploding_stars\"": "النجمي",
+        "\"raining_tacos\"": "شطائر التاكو"
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "الدحرجة",
+        "\"clap_high\"": "التصفيق بصوت عالٍ",
+        "\"dab\"": "التربيت",
+        "\"double_jam\"": "الحفلة الموسيقية المزدوجة",
+        "\"drop\"": "السقوط",
+        "\"floss\"": "أرجحة اليدين",
+        "\"fresh\"": "جديد",
+        "\"clown\"": "غانغنام",
+        "\"kick\"": "الركل",
+        "\"this_or_that\"": "هذا أو ذاك",
+        "\"thriller\"": "تايلر",
+        "\"rest\"": "لا شيء"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "قم بتعيين {SPRITE} {PROPERTY} إلى {VAL} ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"width\"": "العرض",
+        "\"height\"": "الارتفاع",
+        "\"rotation\"": "دوران",
+        "\"x\"": "بشكل أفقي",
+        "\"y\"": "بشكل عمودي"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "عيّن {GROUP} {PROPERTY} على {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "الكل",
+        "\"ALIEN\"": "كل الكائنات الفضائية",
+        "\"BEAR\"": "كل الدببة",
+        "\"CAT\"": "كل القطط",
+        "\"DOG\"": "كل الكلاب",
+        "\"DUCK\"": "كل البط",
+        "\"FROG\"": "كل الضفادع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "كل الأناناس",
+        "\"ROBOT\"": "كل الروبوتات",
+        "\"SHARK\"": "كل أسماك القرش",
+        "\"SLOTH\"": "الكسلان",
+        "\"UNICORN\"": "كل وحيدات القرن"
+      },
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"width\"": "العرض",
+        "\"height\"": "الارتفاع",
+        "\"rotation\"": "دوران",
+        "\"x\"": "بشكل أفقي",
+        "\"y\"": "بشكل عمودي",
+        "\"tint\"": "لون"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "رتّب {SPRITE} {PROPERTY} عشوائيًا",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"width\"": "العرض",
+        "\"height\"": "الارتفاع",
+        "\"rotation\"": "دوران",
+        "\"x\"": "بشكل أفقي",
+        "\"y\"": "بشكل عمودي",
+        "\"tint\"": "لون"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "قم بالترتيب العشوائي {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "sprites": "الكل",
+        "\"ALIEN\"": "كل الكائنات الفضائية",
+        "\"BEAR\"": "كل الدببة",
+        "\"CAT\"": "كل القطط",
+        "\"DOG\"": "كل الكلاب",
+        "\"DUCK\"": "كل البط",
+        "\"FROG\"": "كل الضفادع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "كل الأناناس",
+        "\"ROBOT\"": "كل الروبوتات",
+        "\"SHARK\"": "كل أسماك القرش",
+        "\"SLOTH\"": "الكسلان",
+        "\"UNICORN\"": "كل وحيدات القرن"
+      },
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"width\"": "العرض",
+        "\"height\"": "الارتفاع",
+        "\"rotation\"": "دوران",
+        "\"x\"": "بشكل أفقي",
+        "\"y\"": "بشكل عمودي",
+        "\"tint\"": "لون"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "عيّن اللون الخفيف {SPRITE} على {VAL}"
+  },
+  "Dancelab_setTintEach": {
+    "text": "تعيين {THIS} لون {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "الكل",
+        "\"ALIEN\"": "كل الكائنات الفضائية",
+        "\"BEAR\"": "كل الدببة",
+        "\"CAT\"": "كل القطط",
+        "\"DOG\"": "كل الكلاب",
+        "\"DUCK\"": "كل البط",
+        "\"FROG\"": "كل الضفادع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "كل الأناناس",
+        "\"ROBOT\"": "كل الروبوتات",
+        "\"SHARK\"": "كل أسماك القرش",
+        "\"SLOTH\"": "الكسلان",
+        "\"UNICORN\"": "كل وحيدات القرن"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "تعيين {THIS} لون {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "الكل",
+        "\"ALIEN\"": "كل الكائنات الفضائية",
+        "\"BEAR\"": "كل الدببة",
+        "\"CAT\"": "كل القطط",
+        "\"DOG\"": "كل الكلاب",
+        "\"DUCK\"": "كل البط",
+        "\"FROG\"": "كل الضفادع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "كل الأناناس",
+        "\"ROBOT\"": "كل الروبوتات",
+        "\"SHARK\"": "كل أسماك القرش",
+        "\"SLOTH\"": "الكسلان",
+        "\"UNICORN\"": "كل وحيدات القرن"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "عيّن اللون الخفيف {SPRITE} على {VAL}"
+  },
+  "Dancelab_setVisible": {
+    "text": "اضبط {SPRITE} على مرئي لـ {VISIBILITY}",
+    "options": {
+      "VISIBILITY": {
+        "true": "مرئى",
+        "false": "غير مرئي"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "عيّن الظهور {THIS} على {VISIBILITY}",
+    "options": {
+      "THIS": {
+        "sprites": "الكل",
+        "\"ALIEN\"": "كل الكائنات الفضائية",
+        "\"BEAR\"": "كل الدببة",
+        "\"CAT\"": "كل القطط",
+        "\"DOG\"": "كل الكلاب",
+        "\"DUCK\"": "كل البط",
+        "\"FROG\"": "كل الضفادع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "كل الأناناس",
+        "\"ROBOT\"": "كل الروبوتات",
+        "\"SHARK\"": "كل أسماك القرش",
+        "\"SLOTH\"": "الكسلان",
+        "\"UNICORN\"": "كل وحيدات القرن"
+      },
+      "VISIBILITY": {
+        "true": "مرئى",
+        "false": "غير مرئي"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "{SPRITE} يبدأ {PROPERTY} بعد {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"width\"": "العرض",
+        "\"height\"": "الارتفاع",
+        "\"rotation\"": "دوران",
+        "\"x\"": "بشكل أفقي",
+        "\"y\"": "بشكل عمودي",
+        "\"tint\"": "لون"
+      },
+      "RANGE": {
+        "\"bass\"": "جهير",
+        "\"mid\"": "أوسط",
+        "\"treble\"": "طنين ثلاثي"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "{GROUP} تبدا {PROPERTY} التاليه {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "الكل",
+        "\"ALIEN\"": "كل الكائنات الفضائية",
+        "\"BEAR\"": "كل الدببة",
+        "\"CAT\"": "كل القطط",
+        "\"DOG\"": "كل الكلاب",
+        "\"DUCK\"": "كل البط",
+        "\"FROG\"": "كل الضفادع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "كل الأناناس",
+        "\"ROBOT\"": "كل الروبوتات",
+        "\"SHARK\"": "كل أسماك القرش",
+        "\"SLOTH\"": "الكسلان",
+        "\"UNICORN\"": "كل وحيدات القرن"
+      },
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"width\"": "العرض",
+        "\"height\"": "الارتفاع",
+        "\"rotation\"": "دوران",
+        "\"x\"": "بشكل أفقي",
+        "\"y\"": "بشكل عمودي",
+        "\"tint\"": "لون"
+      },
+      "RANGE": {
+        "\"bass\"": "جهير",
+        "\"mid\"": "أوسط",
+        "\"treble\"": "طنين ثلاثي"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "{SPRITE} يتوقف {PROPERTY} بعد {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"width\"": "العرض",
+        "\"height\"": "الارتفاع",
+        "\"rotation\"": "دوران",
+        "\"x\"": "بشكل أفقي",
+        "\"y\"": "بشكل عمودي",
+        "\"direction\"": "اتجاه الحركة",
+        "\"tint\"": "لون"
+      },
+      "RANGE": {
+        "\"bass\"": "جهير",
+        "\"mid\"": "أوسط",
+        "\"treble\"": "طنين ثلاثي"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "{GROUP} توقف {PROPERTY} التاليه {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "الكل",
+        "\"ALIEN\"": "كل الكائنات الفضائية",
+        "\"BEAR\"": "كل الدببة",
+        "\"CAT\"": "كل القطط",
+        "\"DOG\"": "كل الكلاب",
+        "\"DUCK\"": "كل البط",
+        "\"FROG\"": "كل الضفادع",
+        "\"MOOSE\"": "كل الغزلان",
+        "\"PINEAPPLE\"": "كل الأناناس",
+        "\"ROBOT\"": "كل الروبوتات",
+        "\"SHARK\"": "كل أسماك القرش",
+        "\"SLOTH\"": "الكسلان",
+        "\"UNICORN\"": "كل وحيدات القرن"
+      },
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"width\"": "العرض",
+        "\"height\"": "الارتفاع",
+        "\"rotation\"": "دوران",
+        "\"x\"": "بشكل أفقي",
+        "\"y\"": "بشكل عمودي",
+        "\"direction\"": "اتجاه الحركة",
+        "\"tint\"": "لون"
+      },
+      "RANGE": {
+        "\"bass\"": "جهير",
+        "\"mid\"": "أوسط",
+        "\"treble\"": "طنين ثلاثي"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "ترجمة {STRING}",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "أمواج",
+        "\"ripples\"": "تموجات",
+        "\"ripples_random\"": "تموجات عشوائية",
+        "\"quads\"": "زوايا",
+        "\"flowers\"": "زهور",
+        "\"popsicles\"": "المصاصات",
+        "\"squiggles\"": "سكويغلز",
+        "\"growing_stars\"": "النجوم المتنامية",
+        "\"emojis\"": "الرموز التعبيرية",
+        "\"hearts_colorful\"": "قلوب",
+        "\"paint_drio\"": "الطلاء بالتنقيط",
+        "\"exploding_stars\"": "النجمي",
+        "\"row_top\"": "الصف العلوي",
+        "\"row_bottom\"": "الصف السفلي",
+        "\"column_left\"": "العمود الأيسر",
+        "\"column_right\"": "العمود الأيمن",
+        "\"diamond\"": "ماسة",
+        "\"mural\"": "جدارية",
+        "\"safari\"": "سفاري",
+        "\"network\"": "شبكة",
+        "\"highway\"": "طريق",
+        "\"stream\"": "جدول",
+        "\"tile\"": "قرميدة",
+        "\"shadow\"": "ظل",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "ص",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "عند الضغط على {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "الأعلى",
+        "\"left\"": "اليسار",
+        "\"down\"": "الأسفل",
+        "\"right\"": "اليمين",
+        "\"space\"": "الفضاء",
+        "\"enter\"": "يدخل",
+        "\"a\"": "أ",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "ي",
+        "\"k\"": "ك",
+        "\"l\"": "أنا",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "ف",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "ص",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "عند ذروة {RANGE}",
+    "options": {
+      "RANGE": {
+        "0": "جهير",
+        "1": "أوسط",
+        "2": "طنين ثلاثي"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "الإعداد"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "الإعداد"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "Macklemore - Can't Hold Us",
+        "\"hammer\"": "MC Hammer - U Can't Touch This",
+        "\"peas\"": "The Black Eyed Peas - I Got a Feeling"
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "يحتوي المجهر على {INPUT1}",
+    "options": {
+      "INPUT1": {
+        "1": "عصير ليمون",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "عمل {EFFECT} تأثير",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "فقاعات",
+        "\"confetti\"": "قصاصات من الورق",
+        "\"hearts\"": "قلوب",
+        "\"emojis\"": "رموز تعبيرية سعيدة",
+        "\"rain\"": "مطر",
+        "\"starburst\"": "النجمي",
+        "\"glass\"": "زجاج محطم",
+        "\"twinkling\"": "وميض"
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "عصير ليمون",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "كبير",
+        "\"small\"": "صغير"
+      },
+      "COLOR": {
+        "\"blue\"": "أزرق",
+        "\"red\"": "أحمر"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": "التواصل {VAR1} مع {SPRITE1COSTUME}"
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": "اصنع {NUM} كائنات متحركة {ANIMATION_NAME} جديدة {BEHAVIOR}"
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": "قم بتمثيل {NUM} النقوش المتحركة {ANIMATION_NAME} الجديدة [BEHAVIOR][2]"
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": "{SPRITE}قُل{TEXT1}"
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "منخفض",
+        "-0.5": "متوسط",
+        "-1": "مرتفع"
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "بلاي ساوند {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "صوت البوينج",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "فقاعة",
+        "'sound://category_collect/clicky_crunch.mp3'": "سحق",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "قيثارة",
+        "'sound://category_digital/jump_7.mp3'": "قفز",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "تعويذة سحرية",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "منبثقة",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "غبار نجمي",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "ضرب نغمي",
+        "'sound://category_collect/trill_stings.mp3'": "ارتعاش",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "طرفة العين"
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "صغير",
+        "13": "متوسط",
+        "17": "كبير"
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "لاعب",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "لاعب",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "لاعب",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "الكائن {SPRITE} يبدأ {BEHAVIOR}"
+  },
+  "gamelab_addTarget": {
+    "text": "{SPRITE} يحصل على الهدف {TARGET} إلى {OPT}",
+    "options": {
+      "OPT": {
+        "\"follow\"": "متابعة",
+        "\"avoid\"": "تجنب"
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "في {N} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "ثوان",
+        "\"frames\"": "الإطارات"
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": "تجنب الأهداف"
+  },
+  "gamelab_beginCollectingData": {
+    "text": "البدء في جمع قيمة {BREAK} البيانات  {VALUE} مع تسمية {LABEL}"
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": "[SPRITE] [0] يرتد عن [TARGET] [1]"
+  },
+  "gamelab_changePropBy": {
+    "text": "غيّر {SPRITE} {PROPERTY} بمقدار {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"rotation\"": "دوران",
+        "\"x\"": "الموقع س",
+        "\"y\"": "الموقع ص",
+        "\"direction\"": "اتجاه الحركة",
+        "\"speed\"": "السرعة"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION} {SPRITE1} يلمس {SPRITE2}",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "عندما",
+        "\"while\"": "بينما"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "عند النقر على {SPRITE}"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "الدوران ناحية اليمين",
+        "new Behavior(spinning_left, [])": "الدوران ناحية اليسار",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "الاهتزاز",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "التحرك",
+        "new Behavior(patrolling, [])": "التجوُّل",
+        "new Behavior(moving_west_and_looping, [])": "",
+        "new Behavior(moving_east_and_looping, [])": "",
+        "new Behavior(moving_north_and_looping, [])": "تحريك إلى الشمال والدوران",
+        "new Behavior(moving_south_and_looping, [])": "تحريك إلى الجنوب والدوران"
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "التعليق: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": "عدد {SPRITE}"
+  },
+  "gamelab_createNewSprite": {
+    "text": "جعل شبح جديد \n دعا {NAME} \n مع زي {COSTUME} \n في {LOCATION}"
+  },
+  "gamelab_destroy": {
+    "text": "إزالة {THIS}"
+  },
+  "gamelab_draggable": {
+    "text": "كونها قابلة للسحب"
+  },
+  "gamelab_drawLine": {
+    "text": "رسم خط {COLOR}  {LOC1}  {LOC2}"
+  },
+  "gamelab_edgesDisplace": {
+    "text": "حواف كتلة {SPRITE} من التحرك"
+  },
+  "gamelab_everyInterval": {
+    "text": "كرر كل {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "ثوان",
+        "\"frames\"": "الإطارات"
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": "الأهداف التالية"
+  },
+  "gamelab_getAllSprites": {
+    "text": "جميع النقوش المتحركة"
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"rotation\"": "دوران",
+        "\"x\"": "الموقع س",
+        "\"y\"": "الموقع ص",
+        "\"direction\"": "اتجاه الحركة",
+        "\"tint\"": "لون",
+        "\"speed\"": "السرعة"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "{CHOICE} العفريت",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "هذا",
+        "\"other\"": "أخرى"
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "الوقت في {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "ثوان",
+        "\"frames\"": "الإطارات"
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": "{SPRITE} الانتقال إلى {LOCATION}"
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "إخفاء شاشة العنوان"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": "إذا {NUM} ={VAL}\n{STATEMENT}"
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": "[SPRITE] [0] الزي هو [COSTUME] [1]"
+  },
+  "gamelab_isKeyPressed": {
+    "text": "{KEY} مضغوط",
+    "options": {
+      "KEY": {
+        "\"up\"": "الأعلى",
+        "\"down\"": "الأسفل",
+        "\"left\"": "اليسار",
+        "\"right\"": "اليمين",
+        "\"space\"": "الفضاء",
+        "\"a\"": "أ",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "ي",
+        "\"k\"": "ك",
+        "\"l\"": "أنا",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "ف",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "ص",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} هو لمس الحواف"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": "{SPRITE} يلمس {TARGET}"
+  },
+  "gamelab_jumpTo": {
+    "text": "{SPRITE} انتقل إلى {LOCATION}"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} {KEY} الضغط",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "عندما",
+        "\"while\"": "بينما"
+      },
+      "KEY": {
+        "\"up\"": "الأعلى",
+        "\"down\"": "الأسفل",
+        "\"left\"": "اليسار",
+        "\"right\"": "اليمين",
+        "\"space\"": "الفضاء",
+        "\"a\"": "أ",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "ي",
+        "\"k\"": "ك",
+        "\"l\"": "أنا",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "ف",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "ص",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "تخطيط {GROUP} كـ {FORMAT}",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "الحدود",
+        "\"circle\"": "دائرة",
+        "\"grid\"": "شبكة",
+        "\"top\"": "الصف العلوي",
+        "\"row\"": "صف",
+        "\"bottom\"": "الصف السفلي",
+        "\"left\"": "العمود الأيسر",
+        "\"column\"": "عمود",
+        "\"right\"": "العمود الأيمن"
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": "الموقع x: {X} Y: {Y}"
+  },
+  "gamelab_locationModifier": {
+    "text": "{DISTANCE} بكسلات {DIRECTION}  {LOCATION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "شمال",
+        "\"East\"": "شرق",
+        "\"South\"": "جنوب",
+        "\"West\"": "غرب"
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "موقع الماوس"
+  },
+  "gamelab_locationOf": {
+    "text": "موقع {SPRITE}"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "إنشاء {EFFECT} تأثير مع {NUM} {ANIMATION_NAME} النقوش المتحركة",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "تدفق",
+        "\"pop\"": "منبثقة",
+        "\"rain\"": "مطر",
+        "\"spiral\"": "لولبي"
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "جعل جديده {ANIMATION_NAME} العفريت في {LOCATION}"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "الحدود",
+        "\"circle\"": "دائرة",
+        "\"grid\"": "شبكة",
+        "\"top\"": "الصف العلوي",
+        "\"row\"": "صف",
+        "\"bottom\"": "الصف السفلي",
+        "\"left\"": "العمود الأيسر",
+        "\"column\"": "عمود",
+        "\"right\"": "العمود الأيمن"
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": "صنع {NUM} نقوش متحركة {ANIMATION_NAME} جديدة"
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "إنشاء قذيفة \n{ANIMATION_NAME} من {LOCATION} بسرعة {SPEED}اتجاه {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "270": "الأعلى",
+        "90": "الأسفل",
+        "180": "اليسار",
+        "0": "اليمين"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "كبير",
+        "50": "متوسط",
+        "30": "صغير"
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "{SPRITE} وجه {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "اليمين",
+        "\"left\"": "اليسار"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "موقع الماوس"
+  },
+  "gamelab_moveBackward": {
+    "text": "تحريك {SPRITE} {DISTANCE} البكسلات إلى الخلف"
+  },
+  "gamelab_moveForward": {
+    "text": "نقل {SPRITE} {DISTANCE} بكسل إلى الامام"
+  },
+  "gamelab_moveInDirection": {
+    "text": "نقل {SPRITE} {DISTANCE} العنصورات {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "شمال",
+        "\"East\"": "شرق",
+        "\"South\"": "جنوب",
+        "\"West\"": "غرب"
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": "نقل {SPRITE} العنصورات {DISTANCE} نحو {TARGET}"
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": "التحرك صعودًا وهبوطًا"
+  },
+  "gamelab_playSound": {
+    "text": "بلاي ساوند {SOUND}"
+  },
+  "gamelab_playSoundOptions": {
+    "text": "بلاي ساوند {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "اللكنة",
+        "'sound://category_digital/boing_2.mp3'": "صوت البوينج",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "منبثقة",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "طرفة العين",
+        "'sound://category_app/app_button_1.mp3'": "زر",
+        "'sound://category_collect/clicky_crunch.mp3'": "سحق",
+        "'sound://category_swish/quick_swing.mp3'": "التأرجح",
+        "'sound://category_nature/summer_night_loop.mp3'": "ليلة صيفية",
+        "'sound://category_background/ocean_waves.mp3'": "موجات المحيط",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "موج الشاطئ",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "فقاعة",
+        "'sound://category_animals/bear.mp3'": "دب",
+        "'sound://category_animals/cat.mp3'": "قطه",
+        "'sound://category_animals/cow.mp3'": "بقرة",
+        "'sound://category_animals/pig.mp3'": "خنزير",
+        "'sound://category_animals/sheep.mp3'": "خروف",
+        "'sound://category_animals/goat.mp3'": "ماعز",
+        "'sound://category_animals/chicken.mp3'": "دجاجة",
+        "'sound://category_animals/rooster.mp3'": "ديك",
+        "'sound://category_animals/elephant.mp3'": "فيل",
+        "'sound://category_animals/dolphin.mp3'": "الدولفين",
+        "'sound://category_nature/thunderstorm_1.mp3'": "عاصفة رعدية",
+        "'sound://category_animals/chick.mp3'": "فرخ ",
+        "'sound://category_animals/dog.mp3'": "كلب",
+        "'sound://category_animals/tiger.mp3'": "نمر",
+        "'sound://category_collect/trill_stings.mp3'": "ارتعاش",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "قيثارة",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "نقر",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "ضرب نغمي",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "انتقال آلي",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "غبار نجمي",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "سفينة فضائيين",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "تعويذة سحرية",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "تحديد",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "باس ملتوي",
+        "'sound://category_digital/jump_7.mp3'": "قفز"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "بلاي ساوند {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "بوق هوائي",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "تصفيق",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "نشيد",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "ابتهاج",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "ركلة",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "صافرتان",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": "صافرة"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "بلاي ساوند {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "ثقب أسود",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "كتلة رصاص",
+        "'sound://category_space/Carina_SFX.mp3'": "كارينا",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "كاسيوبيا",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "كراب نيبولا",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "",
+        "'sound://category_space/Launch_SFX.mp3'": "إطلاق",
+        "'sound://category_space/Lift_Off.mp3'": "انطلاق",
+        "'sound://category_space/Pillars_SFX.mp3'": "ركائز",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "الحلقة الجنوبية",
+        "'sound://category_space/Supernova_SFX.mp3'": "سوبرنوفا",
+        "'sound://category_space/Tycho_SFX.mp3'": "تايكو",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "التحرك من خلال الأسهم",
+        "new Behavior(driving_with_arrow_keys, [])": "",
+        "draggable()": "كونها قابلة للسحب"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "نقطه {SPRITE} {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "شمال",
+        "\"East\"": "شرق",
+        "\"South\"": "جنوب",
+        "\"West\"": "غرب"
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "طباعة {TEXT}"
+  },
+  "gamelab_randColor": {
+    "text": "لون عشوائي"
+  },
+  "gamelab_randomColor": {
+    "text": "لون عشوائي"
+  },
+  "gamelab_randomLocation": {
+    "text": "موقع عشوائي"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "{SPRITE} توقف كل شيء"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "العفريت {SPRITE} توقف {BEHAVIOR}"
+  },
+  "gamelab_removeTint": {
+    "text": "إزالة اللون من {THIS}"
+  },
+  "gamelab_repeatForever": {
+    "text": "التكرار للأبد"
+  },
+  "gamelab_resetTimer": {
+    "text": "مؤقت إعادة الضبط"
+  },
+  "gamelab_setAnimation": {
+    "text": "تغيير {THIS} الزي ل {ANIMATION}"
+  },
+  "gamelab_setBackground": {
+    "text": "عيّن لون الخلفية {COLOR}"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "تعيين الخلفية إلى {IMG}",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "كهف",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "مدينة",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "عشب دائم",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "محكمة",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "صحراء",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "طريق صحراوي",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "أرض زراعية",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "عشب عائم",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "أمام المنزل",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "مجرة",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "شبكة",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "المطبخ",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "غرفة المعيشة",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "مرج",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "إطلالة الحديقة",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "أشجار الصنوبر",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "قوس قزح",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "الخيال العلمي",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "ملعب كرة القدم",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "مرحلة",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "نجوم",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "نفق",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "الشمس وقوس قزح",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "شروق الشمس",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "ملعب التنس",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "جزيرة أشجار",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "تحت الأرض",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "تحت الماء",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "الشتاء",
+        "undefined": "لا شيء"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "تعيين الخلفية إلى {IMG}"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "تعيين الحجم الافتراضي للنقش المتحرك الجديد إلى {SIZE}",
+    "options": {
+      "SIZE": {
+        "100": "كبير",
+        "75": "متوسط",
+        "50": "صغير",
+        "25": "صغير جدًا"
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "عمل {EFFECT} تأثير",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "فقاعات",
+        "\"confetti\"": "قصاصات من الورق",
+        "\"hearts\"": "قلوب",
+        "\"emojis\"": "رموز تعبيرية سعيدة",
+        "\"rain\"": "مطر",
+        "\"starburst\"": "النجمي",
+        "\"glass\"": "زجاج محطم",
+        "\"twinkling\"": "وميض"
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": "مستخدم فوري {QUESTION} للمتغير {VAR}"
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": ""
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": "مستخدم فوري {QUESTION} للمتغير {VAR} مع خيارات {A}{B}{C}"
+  },
+  "gamelab_setProp": {
+    "text": "تعيين {SPRITE} {PROPERTY} ل {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"rotation\"": "دوران",
+        "\"x\"": "الموقع س",
+        "\"y\"": "الموقع ص",
+        "\"direction\"": "اتجاه الحركة",
+        "\"speed\"": "السرعة"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "تعيين {SPRITE} {PROPERTY} ل {SIZE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "الحجم"
+      },
+      "SIZE": {
+        "100": "كبير",
+        "75": "متوسط",
+        "50": "صغير",
+        "25": "صغير جدًا"
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "عيّن {SPRITE} {PROPERTY} على {N}%",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"width\"": "العرض",
+        "\"height\"": "الارتفاع"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "1": "",
+        "3": "بطيء",
+        "5": "عادي",
+        "7": "سريع",
+        "9": ""
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "تغيير لون {THIS} ل {COLOR}"
+  },
+  "gamelab_setupScoreboard": {
+    "text": "رسم لوحة النتائج \n{SPRITE1COSTUME}score{VAR1}{SPRITE2COSTUME}score{VAR2}target{SPRITE3COSTUME}"
+  },
+  "gamelab_setupSim": {
+    "text": "محاكاة الاعداد مع\n{SPRITE1N}{SPRITE1COSTUME}سرعه{SPRITE1SPEED}\n{SPRITE2N}{SPRITE2COSTUME}سرعه{SPRITE2SPEED}\nجمع\n{SPRITE3N}{SPRITE3COSTUME}"
+  },
+  "gamelab_showTitleScreen": {
+    "text": "إظهار شاشه العنوان {BREAK} عنوان {TITLE} النص {SUBTITLE}"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION} {SPRITE} النقر",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "عندما",
+        "\"while\"": "بينما"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": "{SPRITE} قُل {SPEECH}"
+  },
+  "gamelab_spriteSayTime": {
+    "text": "{SPRITE}قُل{TEXT1}لمدة{NUM}ثوانٍ"
+  },
+  "gamelab_spriteThink": {
+    "text": ""
+  },
+  "gamelab_spriteThinkTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "{SPRITE} يفكر {THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"Time to make friends with the sheep.\"": "",
+        "\"She'll never recognize me now.\"": "",
+        "\"This costume keeps me warm.\"": "",
+        "\"I am actually a wolf.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "{SPRITE} يفكر {THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm feeling sleepy.\"": "",
+        "\"No one could ever beat me.\"": "",
+        "\"I've done this race before.\"": "",
+        "\"My feet are bigger than Turtle's feet.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "{SPRITE} يفكر {THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm so hungry.\"": "",
+        "\"I'm a visitor in this town.\"": "",
+        "\"If we share, we'll all have something to eat. \"": "",
+        "\"I'll trick everyone into giving me their food.\"": ""
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": "{SPRITE} يبدأ في تجنب {TARGET}"
+  },
+  "gamelab_startFollowing": {
+    "text": "{SPRITE} يبدأ في متابعة {TARGET}"
+  },
+  "gamelab_startGliding": {
+    "text": "{SPRITE} يبدأ في الانزلاق"
+  },
+  "gamelab_stopAvoiding": {
+    "text": "{SPRITE} يتوقف عن تجنب النقوش المتحركة الأخرى"
+  },
+  "gamelab_stopCollectingData": {
+    "text": "التوقف عن جمع البيانات"
+  },
+  "gamelab_stopFollowing": {
+    "text": "{SPRITE} يتوقف عن متابعة النقوش المتحركة الأخرى"
+  },
+  "gamelab_stopGliding": {
+    "text": "{SPRITE} يتوقف عن الانزلاق"
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": "الشقلبة"
+  },
+  "gamelab_turn": {
+    "text": "دوره {SPRITE} {DIRECTION} {N} درجه",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "اليمين",
+        "\"left\"": "اليسار"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": "إظهار شاشة العنوان {BREAK} عنوان {TITLE} اللون{COLOR}"
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": "عندما يتم الرد على جميع الأوامر"
+  },
+  "gamelab_whenDownArrow": {
+    "text": "عند الضغط على السهم لأسفل"
+  },
+  "gamelab_whenKey": {
+    "text": "عند الضغط على {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "الأعلى",
+        "\"down\"": "الأسفل",
+        "\"left\"": "اليسار",
+        "\"right\"": "اليمين",
+        "\"space\"": "الفضاء",
+        "\"a\"": "أ",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "عند الضغط على السهم الأيسر"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": "عند الإجابة على {VAR}"
+  },
+  "gamelab_whenRightArrow": {
+    "text": "عند الضغط على السهم الأيمن"
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": "عند إنشاء {SPRITE}"
+  },
+  "gamelab_whenTouching": {
+    "text": "عندما {SPRITE1} اللمسات {SPRITE2}"
+  },
+  "gamelab_whenUpArrow": {
+    "text": "عند الضغط على السهم لأعلى"
+  },
+  "gamelab_whileDownArrow": {
+    "text": "طالما السهم لأسفل مضغوط"
+  },
+  "gamelab_whileKey": {
+    "text": "طالما تم الضغط على {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "الأعلى",
+        "\"down\"": "الأسفل",
+        "\"left\"": "اليسار",
+        "\"right\"": "اليمين",
+        "\"space\"": "الفضاء",
+        "\"a\"": "أ",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "طالما السهم لليسار مضغوط"
+  },
+  "gamelab_whileRightArrow": {
+    "text": "طالما السهم لليمين مضغوط"
+  },
+  "gamelab_whileTouching": {
+    "text": "طالما {SPRITE1} يلمس {SPRITE2}"
+  },
+  "gamelab_whileUpArrow": {
+    "text": "طالما السهم لأعلى مضغوط"
+  },
+  "gamelab_withPercentChance": {
+    "text": "إذا {NUM}% فرصة\n{STATEMENT}"
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": " {NUM} فرصة\n {STATEMENT}",
+    "options": {
+      "NUM": {
+        "90": "مرتفع للغاية",
+        "75": "مرتفع",
+        "50": "50/50",
+        "25": "منخفض",
+        "10": "منخفض جدًا"
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": "x إحداثيات {SPRITE}"
+  },
+  "gamelab_yLocationOf": {
+    "text": "إحداثيات Y من {SPRITE}"
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "{GROUP} بدل كل {N} مقياس\nبين {MOVE1} و {MOVE2}",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "الدحرجة",
+        "MOVES.ClapHigh": "التصفيق بصوت عالٍ",
+        "MOVES.Dab": "التربيت",
+        "MOVES.DoubleJam": "الحفلة الموسيقية المزدوجة",
+        "MOVES.Drop": "السقوط",
+        "MOVES.Floss": "أرجحة اليدين",
+        "MOVES.Fresh": "جديد",
+        "MOVES.Clown": "غانغنام",
+        "MOVES.Kick": "الركل",
+        "MOVES.ThisOrThat": "هذا أو ذاك",
+        "MOVES.Thriller": "تايلر",
+        "MOVES.Rest": "لا شيء"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "الدحرجة",
+        "MOVES.ClapHigh": "التصفيق بصوت عالٍ",
+        "MOVES.Dab": "التربيت",
+        "MOVES.DoubleJam": "الحفلة الموسيقية المزدوجة",
+        "MOVES.Drop": "السقوط",
+        "MOVES.Floss": "أرجحة اليدين",
+        "MOVES.Fresh": "جديد",
+        "MOVES.Clown": "غانغنام",
+        "MOVES.Kick": "الركل",
+        "MOVES.ThisOrThat": "هذا أو ذاك",
+        "MOVES.Thriller": "تايلر",
+        "MOVES.Rest": "لا شيء"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "(التالي)",
+        "\"prev\"": "(السابق)",
+        "\"rand\"": "(عشوائي)",
+        "MOVES.Roll": "الدحرجة",
+        "MOVES.ClapHigh": "التصفيق بصوت عالٍ",
+        "MOVES.Dab": "التربيت",
+        "MOVES.DoubleJam": "الحفلة الموسيقية المزدوجة",
+        "MOVES.Drop": "السقوط",
+        "MOVES.Floss": "أرجحة اليدين",
+        "MOVES.Fresh": "جديد",
+        "MOVES.Clown": "غانغنام",
+        "MOVES.Kick": "الركل",
+        "MOVES.ThisOrThat": "هذا أو ذاك",
+        "MOVES.Thriller": "تايلر",
+        "MOVES.Rest": "لا شيء"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "تغيير {GROUP} {PROPERTY} من قبل {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"width\"": "العرض",
+        "\"height\"": "الارتفاع",
+        "\"rotation\"": "دوران",
+        "\"x\"": "بشكل أفقي",
+        "\"y\"": "بشكل عمودي"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "المنتصف",
+        "{x: 200, y: 100}": "أعلى",
+        "{x: 200, y: 300}": "أسفل",
+        "{x: 100, y: 200}": "اليسار",
+        "{x: 300, y: 200}": "اليمين",
+        "{x: 100, y: 100}": "أعلى اليسار",
+        "{x: 300, y: 100}": "أعلى اليمين",
+        "{x: 100, y: 300}": "أسفل اليسار",
+        "{x: 300, y: 300}": "أسفل اليمين",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "عشوائي"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "أجرِ {N} {COSTUME} جديدًا\nفي {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "الحدود",
+        "\"inner\"": "مربع داخلي",
+        "\"diamond\"": "ماسة",
+        "\"circle\"": "دائرة",
+        "\"grid\"": "شبكة",
+        "\"top\"": "الصف العلوي",
+        "\"row\"": "صف",
+        "\"bottom\"": "الصف السفلي",
+        "\"left\"": "العمود الأيسر",
+        "\"column\"": "عمود",
+        "\"right\"": "العمود الأيمن",
+        "\"x\"": "متقاطع",
+        "\"plus\"": "زائد",
+        "\"spiral\"": "لولبي",
+        "\"infinity\"": "خط لانهائي",
+        "\"random\"": "عشوائي"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "عيّن تأثيرات الخلفية {PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "لا شيء",
+        "\"rand\"": "(عشوائي)",
+        "\"quads\"": "زوايا",
+        "\"disco_ball\"": "كرة ديسكو",
+        "\"fireworks\"": "مفرقعات",
+        "\"growing_stars\"": "النجوم المتنامية",
+        "\"higher_power\"": "قوة أعلى",
+        "\"swirl\"": "هيبنو",
+        "\"kaleidoscope\"": "منظار النماذج المتغيرة «مشكال",
+        "\"lasers\"": "أرضية رقص بالليزر",
+        "\"splatter\"": "رشاش الطلاء",
+        "\"snowflakes\"": "ثلج",
+        "\"squiggles\"": "سكويغلز",
+        "\"galaxy\"": "الفضاء",
+        "\"sparkles\"": "بريق",
+        "\"spiral\"": "حلزوني",
+        "\"stars\"": "نجوم"
+      },
+      "PALETTE": {
+        "\"rave\"": "أسود وأبيض",
+        "\"cool\"": "الأزرق بدرجاته",
+        "\"electronic\"": "إلكتروني",
+        "\"iceCream\"": "آيس كريم",
+        "\"default\"": "ضوء",
+        "\"neon\"": "نيون",
+        "\"tropical\"": "استوائي",
+        "\"vintage\"": "عتيق",
+        "\"warm\"": "الأحمر بدرجاته"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "عيّن {GROUP} {PROPERTY} على {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"width\"": "العرض",
+        "\"height\"": "الارتفاع",
+        "\"rotation\"": "دوران",
+        "\"x\"": "بشكل أفقي",
+        "\"y\"": "بشكل عمودي",
+        "\"tint\"": "لون"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "قم بالترتيب العشوائي {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"width\"": "العرض",
+        "\"height\"": "الارتفاع",
+        "\"rotation\"": "دوران",
+        "\"x\"": "بشكل أفقي",
+        "\"y\"": "بشكل عمودي",
+        "\"tint\"": "لون"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "الكائن {SPRITE} يبدأ {BEHAVIOR}"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"rotation\"": "دوران",
+        "\"x\"": "الموقع س",
+        "\"y\"": "الموقع ص",
+        "\"direction\"": "اتجاه الحركة"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "أعلى",
+        "{x: 200, y: 300}": "أسفل",
+        "{x: 100, y: 200}": "اليسار",
+        "{x: 300, y: 200}": "اليمين",
+        "{x: 200, y: 200}": "المنتصف",
+        "{x: 100, y: 100}": "أعلى اليسار",
+        "{x: 300, y: 100}": "أعلى اليمين",
+        "{x: 100, y: 300}": "أسفل اليسار",
+        "{x: 300, y: 300}": "أسفل اليمين",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": "إزالة {SPRITE}"
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"rotation\"": "دوران",
+        "\"x\"": "الموقع س",
+        "\"y\"": "الموقع ص",
+        "\"direction\"": "اتجاه الحركة"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": "{SPRITE} حاليا {BEHAVIOR}"
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "لون عشوائي"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "العفريت {SPRITE} توقف {BEHAVIOR}"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "مدينة",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "عشب دائم",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "طريق صحراوي",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "أرض زراعية",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "عشب عائم",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "أمام المنزل",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "المطبخ",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "غرفة المعيشة",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "مرج",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "إطلالة الحديقة",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "أشجار الصنوبر",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "ملعب كرة القدم",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "مرحلة",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "نفق",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "الشمس وقوس قزح",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "شروق الشمس",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "ملعب التنس",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "جزيرة أشجار",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "تحت الأرض"
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "الحجم",
+        "\"rotation\"": "دوران",
+        "\"x\"": "الموقع س",
+        "\"y\"": "الموقع ص",
+        "\"direction\"": "اتجاه الحركة"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "اليمين",
+        "\"left\"": "اليسار"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "فوق",
+        "\"below\"": "تحت"
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "الجديد {COSTUME} العفريت في {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "أعلى",
+        "{x: 200, y: 300}": "أسفل",
+        "{x: 100, y: 200}": "اليسار",
+        "{x: 300, y: 200}": "اليمين",
+        "{x: 200, y: 200}": "المنتصف",
+        "{x: 100, y: 100}": "أعلى اليسار",
+        "{x: 300, y: 100}": "أعلى اليمين",
+        "{x: 100, y: 300}": "أسفل اليسار",
+        "{x: 300, y: 300}": "أسفل اليمين",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "عند النقر على {SPRITE}"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "عند الضغط على {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "سهم لأعلى",
+        "\"down\"": "السهم أسفل",
+        "\"left\"": "سهم لليسار",
+        "\"right\"": "سهم لليمين",
+        "\"space\"": "",
+        "\"w\"": "W",
+        "\"a\"": "A",
+        "\"s\"": "S",
+        "\"d\"": "د\n"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "سهم لأعلى",
+        "\"down\"": "السهم أسفل",
+        "\"left\"": "سهم لليسار",
+        "\"right\"": "سهم لليمين",
+        "\"space\"": "",
+        "\"w\"": "W",
+        "\"a\"": "A",
+        "\"s\"": "S",
+        "\"d\"": "د\n"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": "عند النقر على الماوس"
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "سهم لأعلى",
+        "\"down\"": "السهم أسفل",
+        "\"left\"": "سهم لليسار",
+        "\"right\"": "سهم لليمين",
+        "\"space\"": ""
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "يحتوي المجهر على {INPUT1}",
+    "options": {
+      "INPUT1": {
+        "1": "عصير ليمون",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "عصير ليمون",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "صلب",
+        "new Behavior(liquid, [])": "سائل",
+        "new Behavior(wandering, [])": "غاز"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "اضبط {COSTUME} إلى سلوك {BEHAVIOR}",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "جسيم صلب",
+        "\"liquid\"": "جسيم سائل",
+        "\"gas\"": "جسيم غاز"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "جسيم صلب",
+        "\"liquid\"": "جسيم سائل",
+        "\"gas\"": "جسيم غاز"
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "",
+        "\"beaded\"": "",
+        "\"brick\"": "لبنة",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "نار",
+        "\"flowers\"": "زهور",
+        "\"gilded\"": "",
+        "\"hearts\"": "قلوب",
+        "\"iceCream\"": "آيس كريم",
+        "\"leaves\"": "أوراق",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "قوس قزح",
+        "\"stars\"": "نجوم",
+        "\"swirls\"": "",
+        "\"waves\"": "أمواج",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": "إضافة سطر {LINE}"
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": "تحريك النص"
+  },
+  "Poetry_destroy": {
+    "text": "إزالة {ANIMATION_NAME}"
+  },
+  "Poetry_glideTo": {
+    "text": "{SPRITE} الانتقال إلى {LOCATION}"
+  },
+  "Poetry_hideText": {
+    "text": "إخفاء النص"
+  },
+  "Poetry_makeBurst": {
+    "text": "إنشاء {EFFECT} تأثير مع {NUM} {ANIMATION_NAME} النقوش المتحركة",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "تدفق",
+        "\"pop\"": "منبثقة",
+        "\"rain\"": "مطر",
+        "\"spiral\"": "لولبي"
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "جعل جديده {ANIMATION_NAME} العفريت في {LOCATION}"
+  },
+  "Poetry_makeNumSprites": {
+    "text": "صنع {NUM} نقوش متحركة {ANIMATION_NAME} جديدة"
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "اهدأ",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "نار المخيم",
+        "\"sound://category_nature/rain_loop.mp3\"": "رذاذ",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "غابة",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "مسكون بالأشباح",
+        "\"sound://category_background/inside_plane.mp3\"": "دندنة",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "المهمة",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "ليل",
+        "\"sound://category_background/ocean_waves.mp3\"": "محيط",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "الغابات المطيرة",
+        "\"sound://category_background/repitition.mp3\"": "ركوب",
+        "\"sound://category_background/wavering_wind.mp3\"": "نائم",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "بطيء",
+        "\"sound://category_background/waterfall.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "بلاي ساوند {SOUND}",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "جرس",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "صوت البوينج",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "فقاعة",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "ثرثرة",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "انكماش",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "فشل",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "رفرفة",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "قفز",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "ضوء",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "بوف",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "فحص",
+        "\"sound://category_background/typewriter.mp3\"": "آلة كاتبة",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "مهتز",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "فوز",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "دوامة",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": "نغمات الرياح"
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": "تحديد المنشيء{AUTHOR}"
+  },
+  "Poetry_setBackground": {
+    "text": "عيّن لون الخلفية {COLOR}"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "ضبط الخلفية {EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "مزهر",
+        "\"bubbles\"": "فقاعات",
+        "\"clouds\"": "غائم",
+        "\"confetti\"": "قصاصات من الورق",
+        "\"darkCircles\"": "خافت",
+        "\"fadeColors\"": "ثلجي",
+        "\"hearts\"": "قلوب",
+        "\"space\"": "الفضاء",
+        "\"rain\"": "مطر",
+        "\"ripples\"": "تموجات",
+        "\"colors\"": "ألوان",
+        "\"stars\"": "نجوم",
+        "\"squiggles\"": "سكويغلز"
+      },
+      "PALETTE": {
+        "\"autumn\"": "الخريف",
+        "\"sunrise\"": "الفجر",
+        "\"sunset\"": "الغسق",
+        "\"grayscale\"": "رمادي",
+        "\"ocean\"": "محيط",
+        "\"rainbow\"": "قوس قزح",
+        "\"roses\"": "الورود",
+        "\"sky\"": "سماوي",
+        "\"spring\"": "ربيع",
+        "\"summer\"": "الصيف",
+        "\"winter\"": "الشتاء"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "تعيين الخلفية إلى {IMG}"
+  },
+  "Poetry_setFont": {
+    "text": "تحديد نمط الخط {FONT}",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "هوائي",
+        "\"Arial Black\"": "هوائي أسود",
+        "\"Courier\"": "الساعي",
+        "\"Cursive\"": "الكتابة اليدوية",
+        "\"Impact\"": "التأثير",
+        "\"Georgia\"": "جورجيا",
+        "\"Times\"": "المرات"
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": "ضبط لون النص {FILL}"
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "عمل {EFFECT} تأثير",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "فقاعات",
+        "\"confetti\"": "قصاصات من الورق",
+        "\"hearts\"": "قلوب",
+        "\"emojis\"": "رموز تعبيرية سعيدة",
+        "\"rain\"": "مطر",
+        "\"starburst\"": "النجمي",
+        "\"glass\"": "زجاج محطم",
+        "\"twinkling\"": "وميض"
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": "تحديد {SPRITE} حجم إلى {VAL}"
+  },
+  "Poetry_setTextEffect": {
+    "text": "ضبط تأثيرات النص {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "باهت",
+        "\"flyLeft\"": "تحليق من اليسار",
+        "\"flyRight\"": "تحليق من اليمين",
+        "\"flyTop\"": "تحليق من الأعلى",
+        "\"flyBottom\"": "تحليق من الأسفل",
+        "\"typewriter\"": "آلة كاتبة"
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": "تحديد العنوان {TITLE}"
+  },
+  "Poetry_startBehavior": {
+    "text": "النقش المتحرك {ANIMATION_NAME} يبدا {BEHAVIOR} ",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "النمو",
+        "\"jittering\"": "الاهتزاز",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "الانقباض",
+        "\"spinning_left\"": "الدوران ناحية اليسار",
+        "\"spinning_right\"": "الدوران ناحية اليمين",
+        "\"swimming_left_and_right\"": "السباحة",
+        "\"wandering\"": "التحرك",
+        "\"wobbling\"": ""
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "النقش المتحرك {ANIMATION_NAME} يتوقف {BEHAVIOR} ",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "النمو",
+        "\"jittering\"": "الاهتزاز",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "الانقباض",
+        "\"spinning_left\"": "الدوران ناحية اليسار",
+        "\"spinning_right\"": "الدوران ناحية اليمين",
+        "\"swimming_left_and_right\"": "السباحة",
+        "\"wandering\"": "التحرك",
+        "\"wobbling\"": "",
+        "\"all\"": "--جميع السلوكيات--"
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "عندما يظهر {N} سطر",
+    "options": {
+      "N": {
+        "0": "",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "الدوران ناحية اليمين",
+        "new Behavior(spinning_left, [])": "الدوران ناحية اليسار",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "الاهتزاز",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "التحرك",
+        "new Behavior(patrolling, [])": "التجوُّل"
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": "رسم ثنائي {BIN}"
+  },
+  "binary_drawBinScreen": {
+    "text": "رسم الشاشة\n{B1}\n{B2}\n{B3}\n{B4}\n{B5}\n{B6}\n{B7}\n{B8}"
+  },
+  "binary_drawDec": {
+    "text": "رسم عشري {DEC}"
+  },
+  "binary_drawPixelHere": {
+    "text": "مجموعة بكسل {VAL}",
+    "options": {
+      "VAL": {
+        "1": "على",
+        "0": "إيقاف",
+        "\"toggle\"": "تبديل"
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": "رسم سلسلة {STR}"
+  },
+  "binary_goTo": {
+    "text": "الانتقال إلى {LOC}"
+  },
+  "binary_goToHome": {
+    "text": "الانتقال إلى أعلى اليسار"
+  },
+  "binary_gridSize": {
+    "text": "مجموعة حجم الشبكة {SIZE}"
+  },
+  "binary_move": {
+    "text": "نقل {DIR}",
+    "options": {
+      "DIR": {
+        "\"up\"": "الأعلى",
+        "\"down\"": "الأسفل",
+        "\"left\"": "اليسار",
+        "\"right\"": "اليمين"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "عند الضغط على {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "الأعلى",
+        "\"down\"": "الأسفل",
+        "\"left\"": "اليسار",
+        "\"right\"": "اليمين",
+        "\"space\"": "الفضاء",
+        "\"a\"": "أ",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "إذا كان المسار {DIR}\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "في الأمام",
+        "'right'": "إلى اليمين",
+        "'left'": "إلى اليسار"
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "إذا كنت تقف فوق {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "المرجان الأزرق",
+        "'redCoralBlock'": "المرجان الأحمر",
+        "'sand'": "رمل",
+        "'wool_blue'": "المياه العميقة",
+        "'planksOak'": "ألواح خشب البلوط",
+        "'seaLantern'": "فانوس البحر"
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "إذا كنت تقف فوق {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'sand'": "رمل",
+        "'darkPrismarine'": "كتلة prismarine الداكنة",
+        "'seaLantern'": "فانوس البحر"
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "تحريك إلى الأمام"
+  },
+  "craft_placeBlock": {
+    "text": "ضع {blockType}",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "البلوط المُعرّى",
+        "\"strippedDarkOak\"": "البلوط الداكن المُعرّى",
+        "\"stoneBricks\"": "أحجار الطوب",
+        "\"mossyStoneBricks\"": "أحجار الطوب المطحلبة",
+        "\"crackedStoneBricks\"": "أحجار الطوب المتصدعة",
+        "\"chiseledStoneBricks\"": "أحجار الطوب التزيينية",
+        "\"blueCoralBlock\"": "كتلة المرجان الأزرق",
+        "\"pinkCoralBlock\"": "كتلة المرجان الوردي",
+        "\"magentaCoralBlock\"": "كتلة المرجان الأرجواني",
+        "\"redCoralBlock\"": "كتلة المرجان الأحمر",
+        "\"yellowCoralBlock\"": "كتلة المرجان الأصفر",
+        "\"blueDeadCoralBlock\"": "كتلة المرجان الأزرق الميت",
+        "\"pinkDeadCoralBlock\"": "كتلة المرجان الوردي الميت",
+        "\"magentaDeadCoralBlock\"": "كتلة المرجان الأرجواني الميت",
+        "\"readDeadCoralBlock\"": "كتلة المرجان الأحمر الميت",
+        "\"yellowDeadCoralBlock\"": "كتلة المرجان الأصفر الميت",
+        "\"prismarine\"": "كتلة prismarine",
+        "\"darkPrismarine\"": "كتلة prismarine الداكنة",
+        "\"seaLantern\"": "فانوس البحر",
+        "\"packedIce\"": "الجليد المكدّس",
+        "\"blueIce\"": "الجليد الأزرق",
+        "\"blackConcrete\"": "الخرسان الأسود",
+        "\"seaGrass\"": "عشب البحر",
+        "\"kelp\"": "قشّ البحر",
+        "\"polishedGranite\"": "الجرانيت المصقول"
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "ضع كتلة prismarine"
+  },
+  "craft_placeTorch": {
+    "text": "ضع المصباح"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "كرر حتى اكتمال القناة\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "كرّر حتى تحقق الهدف\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "بيض السمك {ENTITY}",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "سمك القد",
+        "\"dolphin\"": "الدولفين",
+        "\"salmon\"": "السلمون",
+        "\"seaTurtle\"": "سلحفاة البحر",
+        "\"squid\"": "الحبار",
+        "\"tropicalFish\"": "الأسماك الاستوائية"
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "دوّر {DIR}",
+    "options": {
+      "DIR": {
+        "right": "إلى اليمين ↻",
+        "left": "إلى اليسار ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": "يصطاد {THIS}"
+  },
+  "ecosystems_eat": {
+    "text": "يأكل {THIS}"
+  },
+  "ecosystems_goldilocks": {
+    "text": "إذا {CONDITION}{SPRITE}\n{STATEMENT}",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "أكثر من اللازم",
+        "\"just right\"": "مناسب تمامًا",
+        "\"too little\"": "أقل من اللازم"
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "اصنع {NUM} كائنات {ANIMATION_NAME} جديدة في {RANGE}",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "الأعلى",
+        "{x1:0, x2:400, y1:150, y2:250}": "المنتصف",
+        "{x1:0, x2:400, y1:0, y2:200}": "الأسفل"
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": "طباعة {TEXT}"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "عمل {EFFECT} تأثير",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "فقاعات",
+        "\"confetti\"": "قصاصات من الورق",
+        "\"hearts\"": "قلوب",
+        "\"rain\"": "مطر",
+        "\"starburst\"": "النجمي",
+        "\"twinkling\"": "وميض"
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": "ضبط عنوان {HEADING}"
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": "ضبط عنوان فرعي  {SUBHEADING}"
+  },
+  "transformers_playSoundOptions": {
+    "text": "بلاي ساوند {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "تأثير التقطيع",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": "تحطم"
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "صغير",
+        "0.75": "متوسط",
+        "1.00": "كبير",
+        "2.00": "",
+        "0": "عشوائي"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "صغير",
+        "0.75": "متوسط",
+        "1.00": "كبير",
+        "2.00": "",
+        "0": "عشوائي"
+      }
+    }
+  }
+}

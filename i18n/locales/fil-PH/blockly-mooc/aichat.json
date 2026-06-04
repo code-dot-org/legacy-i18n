@@ -1,0 +1,19 @@
+{
+  "addCustomizationButtonText": "Magdagdag",
+  "addCustomizationCompletionText": "Idinagdag",
+  "aria_flag": "watawat",
+  "aria_startOver": "Magsimula sa umpisa",
+  "continue": "Magpatuloy",
+  "editModeButtonText": "Mag-Edit",
+  "modelCard_descriptionHeader": "Deskripsyon",
+  "modelComparisonCompletionButton": "Tapusin",
+  "modelCustomization_updateButtonText": "I-update",
+  "modelCustomizationTab_modelPublishText": "Ilathala",
+  "modelCustomizationSaveButtonText": "I-save",
+  "remove": "Alisin",
+  "saveChangesSucessAlert": "Na-save sa gallery!",
+  "startOverAichatModelCustomizations": "Ireset nito ang antas na ito sa kanyang simula at alisin ang anumang pag-customize sa modelo o impormasyon ng kard ng modelo na idinagdag o binago mo.",
+  "technicalInfoHeader_overview": "Buod",
+  "technicalInfoHeader_trainingData": "Data Ng Pagsasanay",
+  "upload": "I-upload"
+}

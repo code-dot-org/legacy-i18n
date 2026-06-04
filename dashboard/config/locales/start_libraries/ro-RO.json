@@ -1,0 +1,95 @@
+{
+  "ro-RO": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataLabelMouseover": "Vizualizați datele + Random Mad Lib - acest lucru vă va permite să vizualizați datele brute de la 1000 de persoane care au finalizat și acest lib nebun. De asemenea, puteți vizualiza la întâmplare unul dintre lib-urile nebune din acest set de date",
+            "dataTitle_16": "Vizualizare date",
+            "dataViewButton_25": "Vizualizare date",
+            "detailsLabelMouseover": "Generați un Mad Lib - acest lucru vă va permite să introduceți 6 cuvinte pentru a genera un lib nebun care se potrivește cu exemplul folosit în clasă.",
+            "madlibnumber": "Mad Lib #",
+            "madlibsentence1": "A fost odată, într-o vastă și mistică ",
+            "madlibsentence2": ", a trăit un mic, dar aventuros ",
+            "madlibsentence3": ". În fiecare dimineață, se îndrepta spre explorarea ",
+            "madlibsentence4": ", căutând comori ascunse și secrete ",
+            "madlibsentence5": ". Într-o zi, în timpul călătoriilor sale, s-a împiedicat de un străvechi ",
+            "madlibsentence6": ", acoperit de viță de vie și mister. În interior era un magic ",
+            "madlibsentence7": " care a promis că îi va împlini căutătorului cea mai profundă dorință a inimii lor.",
+            "noun1": "pădure",
+            "noun10": "sabie",
+            "noun11": "creion",
+            "noun17": "cavaler",
+            "noun2": "căi de trecere",
+            "noun21": "castel",
+            "noun25": "deșert",
+            "noun26": "cărți",
+            "noun27": "telescop",
+            "noun28": "lumânare",
+            "noun29": "robot",
+            "noun3": "clătită",
+            "noun30": "carte",
+            "noun32": "autocolant",
+            "noun33": "grădină",
+            "noun37": "ocean",
+            "noun4": "periuțădedinți",
+            "noun43": "cactus",
+            "noun45": "piatra",
+            "noun46": "ananași",
+            "noun47": "fursec",
+            "noun48": "vale",
+            "noun5": "vulpe",
+            "noun50": "umbrelă",
+            "noun52": "dragon",
+            "noun6": "hartă",
+            "noun60": "insulă",
+            "noun63": "tastatură",
+            "noun64": "pirat",
+            "noun66": "ceainic",
+            "noun67": "ochelaridesoare",
+            "noun68": "râu",
+            "noun69": "poțiune",
+            "noun7": "spatulă",
+            "noun71": "balon",
+            "noun8": "sandviş",
+            "noun9": "peșteră",
+            "nounLabel": "Substantiv",
+            "probabilityContinueButton_24": "Continuă",
+            "probabilityLabelMouseover": "Probability Mad Lib - acest lucru vă va permite să introduceți mai multe posibilități pentru un singur gol, iar apoi programul va alege cuvântul cel mai popular dintre răspunsurile de la cei 1000 de persoane care au completat același lib mad."
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Înapoi"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Alimente",
+            "PEOPLE": "Oameni",
+            "allButtonText": "Tot"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Alimente",
+            "PEOPLE": "Oameni",
+            "allButtonText": "Tot"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Resetează"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Vizualizare date",
+            "dataViewButton_25": "Vizualizare date",
+            "probabilityContinueButton_24": "Continuă"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,230 @@
+---
+hy:
+  data:
+    course:
+      name:
+        20-hour:
+          description_short: This 20-hour course covers the core computer science
+            and programming concepts in courses 2-4.
+          description_student: This 20-hour course covers the core computer science
+            and programming concepts in courses 2-4. The course is designed for use
+            with ages 10-18. Check out courses 2-4 for a more complete experience!
+          description_teacher: This 20-hour course covers the core computer science
+            and programming concepts in courses 2-4. The course is designed for use
+            with ages 10-18. Check out courses 2-4 for a more complete experience!
+          title: Accelerated Intro to CS Course
+        algebra:
+          title: Computer Science in Algebra
+        artist:
+          description_short: Draw cool pictures and designs with the Artist!
+          description_student: Draw cool pictures and designs with the Artist!
+          description_teacher: Draw cool pictures and designs with the Artist!
+          title: Արտիստ
+        course1:
+          description_short: Start with Course 1 for early readers.
+          description_student: Start with Course 1 for early readers. Students will
+            create computer programs that will help them learn to collaborate with
+            others, develop problem-solving skills, and persist through difficult
+            tasks. By the end of this course, students create their very own custom
+            game or story that they can share. Recommended for grades K-1.
+          description_teacher: Start with Course 1 for early readers. Students will
+            create computer programs that will help them learn to collaborate with
+            others, develop problem-solving skills, and persist through difficult
+            tasks. By the end of this course, students create their very own custom
+            game or story that they can share. Recommended for grades K-1.
+          title: Course 1
+        course2:
+          description_short: Start with Course 2 for students who can read.
+          description_student: 'Դասընթաց 2-ը այն ուսանողների համար է, ովքեր կարող
+            են կարդալ և նախկինում ունեն ծրագրավորման փորձ: Այս դասընթացի շրջանականերում
+            ուսանողները ծրագրեր կստեղծեն, խնդիրներ կլուծեն և ինտերակտիվ խաղեր կամ
+            պատմություններ կզարգացնեն: Խուրհուրդ է տրվում 2-5-րդ դասարանների համար:'
+          description_teacher: 'Դասընթաց 2-ը այն ուսանողների համար է, ովքեր կարող
+            են կարդալ և նախկինում ունեն ծրագրավորման փորձ: Այս դասընթացի շրջանականերում
+            ուսանողները ծրագրեր կստեղծեն, խնդիրներ կլուծեն և ինտերակտիվ խաղեր կամ
+            պատմություններ կզարգացնեն: Խուրհուրդ է տրվում 2-5-րդ դասարանների համար:'
+          title: Course 2
+        course3:
+          description_short: Course 3 is a follow-up to Course 2.
+          description_student: 'Դասընթաց 3-ը նախատեսված է դասընթաց 2-ը ավարտած ուսանողների
+            համար: Ուսանողները նախորդ դասընթացից էլ ավելի խորը պատկերացում կկազմեն
+            ծրագրավորման թեմաների վերաբերյալ՝ բարդ խնդիրներին տալով հեշտ լուծումներ:
+            Դասընթացը ավարտելուց հետո կկարողանան ստեղծել ինտերակտիվ պատմություններ
+            և խաղեր, որոնցով և կիսվել բոլորի հետ: Խորհուրդ է տրվում 4-5-րդ դասարանների
+            համար: '
+          description_teacher: 'Դասընթաց 3-ը նախատեսված է դասընթաց 2-ը ավարտած ուսանողների
+            համար: Ուսանողները նախորդ դասընթացից էլ ավելի խորը պատկերացում կկազմեն
+            ծրագրավորման թեմաների վերաբերյալ՝ բարդ խնդիրներին տալով հեշտ լուծումներ:
+            Դասընթացը ավարտելուց հետո կկարողանան ստեղծել ինտերակտիվ պատմություններ
+            և խաղեր, որոնցով և կիսվել բոլորի հետ: Խորհուրդ է տրվում 4-5-րդ դասարանների
+            համար: '
+          title: Course 3
+        course4:
+          description_short: Students taking Course 4 should have already taken Courses
+            2 and 3.
+          description_student: Course 4 is designed for students who have taken Courses
+            2 and 3. Students will learn how to tackle puzzles with increased complexity
+            as they learn how to combine several concepts when solving each challenge.
+            By the time this Course is completed, students will be creating programs
+            that let them showcase multiple skills, including for loops and functions
+            with parameters. Recommended for grades 4-8.
+          description_teacher: Course 4 is designed for students who have taken Courses
+            2 and 3. Students will learn how to tackle puzzles with increased complexity
+            as they learn how to combine several concepts when solving each challenge.
+            By the time this Course is completed, students will be creating programs
+            that let them showcase multiple skills, including for loops and functions
+            with parameters. Recommended for grades 4-8.
+          title: Course 4
+        course4pre:
+          description_short: A brief rampup of concepts for students who have not
+            taken Course 2 and 3.
+          description_student: A brief rampup of concepts for students who have not
+            taken Course 2 and 3.
+          description_teacher: A brief rampup of concepts for students who have not
+            taken Course 2 and 3.
+          title: Course 4 Prerequisite
+        coursea-2017:
+          title: Կուրս A
+        coursea-2025:
+          title: Կուրս A
+        courseb-2017:
+          title: Կուրս B
+        courseb-2025:
+          title: Կուրս B
+        coursec-2017:
+          title: Կուրս C
+        coursec-2025:
+          title: Կուրս C
+        coursed-2017:
+          title: Կուրս D
+        coursed-2025:
+          title: Կուրս D
+        coursee-2017:
+          title: Կուրս E
+        coursee-2025:
+          title: Կուրս E
+        coursef-2017:
+          title: Կուրս F
+        coursef-2025:
+          title: Կուրս F
+        csp-2017:
+          assignment_family_title: AP® Computer Science Principles
+        csp-2018:
+          assignment_family_title: AP® Computer Science Principles
+        csp-2025:
+          title: AP® Computer Science Principles
+        edit-code:
+          description_short: Խմբագրել Code
+          description_student: Խմբագրել Code
+          description_teacher: Խմբագրել Code
+          title: Խմբագրել Code
+        events:
+          description_short: Իրադարձություններ
+          description_student: Իրադարձություններ
+          description_teacher: Իրադարձություններ
+          title: Իրադարձություններ
+        flappy:
+          description_short: Write your own Flappy game in less than 10 minutes!
+          description_student: 'Wanna գրեք ձեր սեփական խաղը ավելի քիչ, քան 10 րոպե:
+            Փորձեք մեր Flappy Code խնամակալական!'
+          description_teacher: 'Wanna գրեք ձեր սեփական խաղը ավելի քիչ, քան 10 րոպե:
+            Փորձեք մեր Flappy Code խնամակալական!'
+          title: Flappy-ի կոդը
+        frozen:
+          description_short: Let's use code to join Anna and Elsa as they explore
+            the magic and beauty of ice.
+          description_student: Let's use code to join Anna and Elsa as they explore
+            the magic and beauty of ice. You will create snowflakes and patterns as
+            you ice-skate and make a winter wonderland that you can then share with
+            your friends!
+          description_teacher: Let's use code to join Anna and Elsa as they explore
+            the magic and beauty of ice. You will create snowflakes and patterns as
+            you ice-skate and make a winter wonderland that you can then share with
+            your friends!
+          title: Code with Anna and Elsa
+        grade5:
+          title: Grade 5
+        gumball:
+          description_short: Create a story or make a game with Gumball Play Lab!
+          description_student: Create a story or make a game with Gumball Play Lab!
+          description_teacher: Create a story or make a game with Gumball Play Lab!
+          title: Gumball Play Lab
+        hoc-impact-study:
+          description_short: Try the basics of computer science with many fun characters!
+        hour-of-code:
+          description_short: Try the basics of computer science with many fun characters!
+          description_student: Try the basics of computer science with characters
+            from Angry Birds and Plants vs. Zombies!
+          description_teacher: Try the basics of computer science with characters
+            from Angry Birds and Plants vs. Zombies!
+          title: Ժամ օրենսգրքի 2013-
+        hourofcode:
+          description_short: Try the basics of computer science with many fun characters!
+          description_student: Try the basics of computer science with characters
+            from Angry Birds, Plants vs. Zombies, and Scrat from Ice Age!
+          description_teacher: Try the basics of computer science with characters
+            from Angry Birds, Plants vs. Zombies, and Scrat from Ice Age!
+          title: Classic Maze
+        iceage:
+          description_short: Create a story or make a game with Ice Age Play Lab!
+          description_student: Create a story or make a game with Ice Age Play Lab!
+          description_teacher: Create a story or make a game with Ice Age Play Lab!
+          title: Ice Age Play Lab
+        infinity:
+          description_short: Use Play Lab to create a story or game starring Disney
+            Infinity characters.
+          description_student: Use Play Lab to create a story or game starring Disney
+            Infinity characters.
+          description_teacher: Use Play Lab to create a story or game starring Disney
+            Infinity characters.
+          title: Disney Infinity Play Lab
+        jigsaw:
+          description_short: Try our Jigsaw tutorial.
+          description_student: Try our Jigsaw tutorial.
+          description_teacher: Try our Jigsaw tutorial.
+          title: ոլորահատ սղոց
+        mc:
+          description_short: Explore a Minecraft world through code
+          description_student: Use blocks of code to take Steve or Alex on an adventure
+            through this Minecraft world
+          description_teacher: Use blocks of code to take Steve or Alex on an adventure
+            through this Minecraft world
+          title: Արկածներ Minecraft-ի հետ
+        minecraft:
+          title: Minecraft Ոճաբան
+        netsim:
+          title: Ինտերնետ Simulator
+        playlab:
+          description_short: Create a story or make a game with Play Lab!
+          description_student: Create a story or make a game with Play Lab!
+          description_teacher: Create a story or make a game with Play Lab!
+          title: Play Lab
+        starwars:
+          description_short: Learn to program droids, and create your own Star Wars
+            game in a galaxy far, far away.
+          description_student: Learn to program droids, and create your own Star Wars
+            game in a galaxy far, far away.
+          description_teacher: Learn to program droids, and create your own Star Wars
+            game in a galaxy far, far away.
+          title: 'Star Wars: Building a Galaxy With Code (JavaScript)'
+        starwarsblocks:
+          description_short: Learn to program droids, and create your own Star Wars
+            game in a galaxy far, far away.
+          description_student: Learn to program droids, and create your own Star Wars
+            game in a galaxy far, far away.
+          description_teacher: Learn to program droids, and create your own Star Wars
+            game in a galaxy far, far away.
+        step:
+          description_short: Step tutorial
+          description_student: Step tutorial
+          description_teacher: Step tutorial
+          title: քայլ
+    resources:
+      curriculum/csd/2017:
+        name: Curriculum
+      curriculum/csd/2018:
+        name: Curriculum
+      curriculum/csd/2019:
+        name: Curriculum
+      curriculum/csd/2020:
+        name: Curriculum

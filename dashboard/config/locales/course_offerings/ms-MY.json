@@ -1,0 +1,204 @@
+{
+  "ms-MY": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Pengenalan Dipercepatkan kepada Kursus CS"
+        },
+        "ai-ethics": {
+          "display_name": "Kod Etika AI kami"
+        },
+        "aiml": {
+          "display_name": "  AI dan Pembelajaran Mesin  "
+        },
+        "algebra": {
+          "display_name": "Sains Komputer dalam Algebra"
+        },
+        "applab-intro": {
+          "display_name": "Pengenalan kepada Makmal Aplikasi"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Voyage Aquatic"
+        },
+        "artist": {
+          "display_name": "Artis"
+        },
+        "course1": {
+          "display_name": "Kursus 1"
+        },
+        "course2": {
+          "display_name": "Kursus 2"
+        },
+        "course3": {
+          "display_name": "Kursus 3"
+        },
+        "course4": {
+          "display_name": "Kursus 4"
+        },
+        "coursea": {
+          "display_name": "Asas CS: Kursus A"
+        },
+        "courseb": {
+          "display_name": "Asas CS: Kursus B"
+        },
+        "coursec": {
+          "display_name": "Asas CS: Kursus C"
+        },
+        "coursed": {
+          "display_name": "Asas CS: Kursus D"
+        },
+        "coursee": {
+          "display_name": "Asas CS: Kursus E"
+        },
+        "coursee-ramp": {
+          "display_name": "kursuse-tanjakan"
+        },
+        "coursef": {
+          "display_name": "Asas CS: Kursus F"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "Menavigasi Code.org untuk Guru Perintis CSA"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csd": {
+          "display_name": "Penemuan Sains Komputer"
+        },
+        "csd3-virtual": {
+          "display_name": "Pengenalan Diri kepada Makmal Permainan"
+        },
+        "csp": {
+          "display_name": "Prinsip Sains Komputer"
+        },
+        "csp5-virtual": {
+          "display_name": "Pengaturcaraan Pacuan Peristiwa di dalam Makmal Aplikasi"
+        },
+        "dance": {
+          "display_name": "Majlis Tari-Menari (2018)"
+        },
+        "dance-extras": {
+          "display_name": "Teruskan Menari (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Nirplag Majlis Tari-Menari"
+        },
+        "design-process": {
+          "display_name": "Proses Reka Bentuk"
+        },
+        "devices": {
+          "display_name": "Mewujudkan Apl dengan Peranti (Circuit Playground)"
+        },
+        "edit-code": {
+          "display_name": "Mengedit kod"
+        },
+        "flappy": {
+          "display_name": "Kod Flappy"
+        },
+        "frozen": {
+          "display_name": "Kod dengan Anna dan Elsa"
+        },
+        "gumball": {
+          "display_name": "Makmal Permainan Gumball"
+        },
+        "halloween": {
+          "display_name": "halloween"
+        },
+        "hello-world-animals": {
+          "display_name": "Hello World: Haiwan"
+        },
+        "hello-world-retro": {
+          "display_name": "Hello World: Retro"
+        },
+        "hello-world-soccer": {
+          "display_name": "Helo Dunia: Bola Sepak"
+        },
+        "hello-world-space": {
+          "display_name": "Helo Dunia: Ruang"
+        },
+        "hero": {
+          "display_name": "Minecraft: Hero's Journey"
+        },
+        "hourofcode": {
+          "description": "Cuba asas sains komputer dengan watak daripada Angry Birds, Tumbuhan lwn. Zombi dan Scrat daripada Ice Age!",
+          "display_name": "Pagar Sesat Klasik"
+        },
+        "how-ai-works": {
+          "display_name": "Cara AI Berfungsi"
+        },
+        "infinity": {
+          "display_name": "Makmal Permainan Disney Infinity"
+        },
+        "jigsaw": {
+          "display_name": "Gergaji jig"
+        },
+        "mc": {
+          "display_name": "Pengembara Minecraft"
+        },
+        "minecraft": {
+          "display_name": "Pereka Minecraft"
+        },
+        "oceans": {
+          "display_name": "Kecerdasan Buatan (AI) untuk Lautan"
+        },
+        "outbreak": {
+          "display_name": "Simulator Wabak"
+        },
+        "outbreak-csc": {
+          "display_name": "Wabak"
+        },
+        "pixelation": {
+          "display_name": "Pixelation"
+        },
+        "playlab": {
+          "display_name": "Main Makmal"
+        },
+        "poem-art": {
+          "display_name": "Seni Puisi"
+        },
+        "poetry": {
+          "display_name": "Pengekodan dengan Puisi"
+        },
+        "poetry-hoc3": {
+          "display_name": "puisi-hoc3"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "Pengajaran Pembangunan Web"
+        },
+        "soccer": {
+          "display_name": "bola sepak"
+        },
+        "sports": {
+          "display_name": "Mengekod Permainan Sukan Anda Sendiri"
+        },
+        "starwars": {
+          "display_name": "Star Wars: Membina Galaksi Dengan Menggunakan Kod (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "Star Wars: Membina Galaksi Dengan Menggunakan Kod (Blokly)"
+        },
+        "step": {
+          "display_name": "langkah"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "Pengajaran Pembangunan Web"
+        },
+        "tesstest921": {
+          "display_name": "tesstest921"
+        },
+        "text-compression": {
+          "display_name": "Pemampatan Teks"
+        },
+        "valentine": {
+          "display_name": "valentine"
+        },
+        "web-development": {
+          "display_name": "Pembangunan Web"
+        }
+      }
+    }
+  }
+}

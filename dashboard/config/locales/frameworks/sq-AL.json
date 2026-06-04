@@ -1,0 +1,20 @@
+{
+  "sq-AL": {
+    "data": {
+      "frameworks": {
+        "ccela": {
+          "name": "Standardet kryesore të artit në gjuhën Angleze"
+        },
+        "ccmath": {
+          "name": "Standardet kryesore të përbashkëta matematikore"
+        },
+        "csta2011": {
+          "name": "Standardet e Shkencave Kompjuterike CSTA K-12 (2011)"
+        },
+        "ngss": {
+          "name": "Standardet shkencore të gjeneratës së ardhshme"
+        }
+      }
+    }
+  }
+}

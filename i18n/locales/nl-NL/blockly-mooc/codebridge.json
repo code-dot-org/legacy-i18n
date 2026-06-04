@@ -1,0 +1,19 @@
+{
+  "areYouSure": "Weet je het zeker?",
+  "consoleHeader": "Console",
+  "delete": "Verwijderen",
+  "deleteFile": "Verwijderen",
+  "deleteFolder": "Verwijderen",
+  "downloadFile": "Downloaden",
+  "fontSizeMedium": "Middelgroot",
+  "forTeachersOnlyHeader": "Alleen Voor Leraren",
+  "instructionsHeader": "Instructies",
+  "newFile": "Nieuw bestand",
+  "preview": "Voorbeeld",
+  "renameFile": "Hernoemen",
+  "renameFolder": "Hernoemen",
+  "replace": "Vervangen",
+  "run": "Start",
+  "saveToBackpackTitle": "Opslaan in de backpack",
+  "uploadFile": "Uploaden"
+}

@@ -1,0 +1,20 @@
+{
+  "cancel": "Annulla",
+  "closeVersionHistory": "Chiudi la cronologia delle versioni",
+  "error": "Errore",
+  "expand": "Espandi",
+  "forTeachersOnly": "Per gli insegnanti",
+  "initialVersion": "Versione iniziale",
+  "instructions": "Istruzioni",
+  "learnMore": "Ulteriori informazioni",
+  "library": "Libreria",
+  "lightTheme": "Chiaro",
+  "result": "Risultato",
+  "skip": "Ignora",
+  "theme": "Tema",
+  "test": "Test",
+  "versionHistoryList": "Elenco della Cronologia delle versioni",
+  "versionHistoryLoadFailure": "Siamo spiacenti, non è stato possibile caricare la cronologia delle versioni. Per favore riprova.",
+  "versionHistoryLoading": "Caricamento della cronologia delle versioni...",
+  "versionLoadFailure": "Siamo spiacenti, non è stato possibile caricare quella versione. Per favore riprova."
+}

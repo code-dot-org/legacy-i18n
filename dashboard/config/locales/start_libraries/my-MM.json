@@ -1,0 +1,35 @@
+{
+  "my-MM": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "ဒေတာများကို ကြည့်မယ်။",
+            "dataViewButton_25": "ဒေတာများကို ကြည့်မယ်။",
+            "noun17": "သူရဲကောင်း",
+            "noun25": "သဲကန္တာရ",
+            "noun29": "စက်ရုပ်",
+            "noun45": "ကျောက်တုံး",
+            "noun52": "နဂါး",
+            "noun64": "ပင်လယ်ဓါးပြ",
+            "noun8": "ပေါင်မုန့်အစာသွပ်",
+            "noun9": "လှိုဏ်ဂူပုံစံ",
+            "probabilityContinueButton_24": "ဆက်လုပ်ပါ"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "ပြန်လည်စတင်မယ်"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "ဒေတာများကို ကြည့်မယ်။",
+            "dataViewButton_25": "ဒေတာများကို ကြည့်မယ်။",
+            "probabilityContinueButton_24": "ဆက်လုပ်ပါ"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "fil-PH": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Pinabilis na Panimulang Kurso sa CS na Kurso"
+        },
+        "ai-ethics": {
+          "display_name": "Ang aming Kodigo ng Etika sa AI."
+        },
+        "aiml": {
+          "display_name": "AI at Machine Learning"
+        },
+        "algebra": {
+          "display_name": "Computer Science sa Algebra"
+        },
+        "applab-intro": {
+          "display_name": "Panimula sa App Lab"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Paglalakbay sa Aquatic"
+        },
+        "artist": {
+          "display_name": "Artista"
+        },
+        "course1": {
+          "display_name": "Kurso 1"
+        },
+        "course2": {
+          "display_name": "Kursong 2"
+        },
+        "course3": {
+          "display_name": "Kursong 3"
+        },
+        "course4": {
+          "display_name": "Kursong 4"
+        },
+        "coursea": {
+          "display_name": "Mga Batayan sa CS: Kurso A"
+        },
+        "courseb": {
+          "display_name": "Mga Batayan sa CS: Kurso B"
+        },
+        "coursec": {
+          "display_name": "Mga Batayan sa CS: Kurso C"
+        },
+        "coursed": {
+          "display_name": "Mga Pundamental sa CS: Kursong D"
+        },
+        "coursee": {
+          "display_name": "Mga Batayan sa CS: Kurso E"
+        },
+        "coursee-ramp": {
+          "display_name": "coursee-ramp"
+        },
+        "coursef": {
+          "display_name": "Mga Batayan sa CS: Kurso F"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "Paggamit sa Code.org para sa CSA na Mga Pilot na Guro"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csd": {
+          "display_name": "Mga Natuklasan sa Computer Science"
+        },
+        "csd3-virtual": {
+          "display_name": "Sariling Bilis na Introduksiyon sa Game Lab"
+        },
+        "csp": {
+          "display_name": "AP® na mga Prinsipyo ng Computer Science"
+        },
+        "csp5-virtual": {
+          "display_name": "Programming na Batay sa Kaganapan sa App Lab"
+        },
+        "dance": {
+          "display_name": "Dance Party (2018)"
+        },
+        "dance-extras": {
+          "display_name": "Patuloy Na Sumayaw (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Dance Party na Hindi Naka-plug"
+        },
+        "design-process": {
+          "display_name": "Ang Proseso ng Pag-Disenyo"
+        },
+        "devices": {
+          "display_name": "Paglikha ng mga App gamit ang Mga Device (Circuit Playground)"
+        },
+        "flappy": {
+          "display_name": "Flappy Code"
+        },
+        "frozen": {
+          "display_name": "Mag-code kasama sina Anna at Elsa"
+        },
+        "gumball": {
+          "display_name": "Gumball na Play Lab"
+        },
+        "halloween": {
+          "display_name": "halloween"
+        },
+        "hello-world-animals": {
+          "display_name": "Hello World: Mga Hayop"
+        },
+        "hello-world-retro": {
+          "display_name": "Hello World: Retro"
+        },
+        "hello-world-soccer": {
+          "display_name": "Hello World: Putbol"
+        },
+        "hello-world-space": {
+          "display_name": "Hello World: Puwang"
+        },
+        "hero": {
+          "display_name": "Minecraft: Ang Paglalakbay ng Bayani"
+        },
+        "hourofcode": {
+          "description": "Subukan ang mga pangunahing kaalaman ng computer science gamit ang mga karakter mula sa Angry Birds, Plants vs. Zombies, at Scrat mula sa Ice Age!",
+          "display_name": "Klasiko na Maze"
+        },
+        "how-ai-works": {
+          "display_name": "Paano Gumagana ang AI"
+        },
+        "iceage": {
+          "display_name": "Ice Age na Play Lab"
+        },
+        "infinity": {
+          "display_name": "Disney Infinity na Play Lab"
+        },
+        "jigsaw": {
+          "display_name": "Jigsaw"
+        },
+        "mc": {
+          "display_name": "Tagapaglakbay sa Minecraft"
+        },
+        "minecraft": {
+          "display_name": "Designer ng Minecraft"
+        },
+        "music-jam": {
+          "display_name": "Music Lab: Jam Session"
+        },
+        "music-tutorial-2024": {
+          "description": "Sa kapana-panabik na araling ito, ginagamit ng mga mag-aaral ang Music Lab upang mapaunlad ang kasanayan sa coding, magsulat ng mga kanta, at ikonekta ang teknolohiya sa pagkamalikhain.",
+          "display_name": "Tutorial ng Music Lab"
+        },
+        "oceans": {
+          "display_name": "AI para sa mga Karagatan  "
+        },
+        "outbreak": {
+          "display_name": "Simulator ng Pagsiklab"
+        },
+        "outbreak-csc": {
+          "display_name": "Pagsiklab"
+        },
+        "pixelation": {
+          "display_name": "Pixelation"
+        },
+        "playlab": {
+          "display_name": "Play Lab"
+        },
+        "poem-art": {
+          "display_name": "Sining ng Tula"
+        },
+        "poetry": {
+          "display_name": "Coding gamit ang Tula"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "soccer": {
+          "display_name": "soccer"
+        },
+        "sports": {
+          "display_name": "I-code ang Sarili Mong Laro sa Isport"
+        },
+        "starwars": {
+          "display_name": "Star Wars: Paglikha ng Galaksiya Gamit ang Code (Javascript)"
+        },
+        "starwarsblocks": {
+          "display_name": "Star Wars: Paglikha ng Galaksiya Gamit ang Code (Blockly)"
+        },
+        "step": {
+          "display_name": "hakbang"
+        },
+        "text-compression": {
+          "display_name": "Compression ng Text"
+        },
+        "valentine": {
+          "display_name": "valentine"
+        },
+        "web-development": {
+          "display_name": "Pagbuo ng Web"
+        }
+      }
+    }
+  }
+}

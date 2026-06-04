@@ -1,0 +1,896 @@
+---
+uz:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: Informatika tamoyillari
+          title: Informatika tamoyillari ('17-'18)
+          version_title: "'17-'18"
+          description_student: 2016 yil kuzida Kollej kengashi o‘zining eng yangi AP® kursi - AP Informatika tamoyillarini boshladi. Kurs talabalarni informatika fanining asosiy tushunchalari bilan tanishtiradi va ularni hisoblash va texnologiyalar dunyoga qanday ta'sir qilishi mumkinligini o‘rganishga chorlaydi. AP dasturi informatika sohalarida yetakchilarni yetishtirish va an'anaviy hisoblash vositalari va ko‘p tarmoqli imkoniyatlar bilan kam ta'minlanganlarni sohaga jalb qilish va ilhomlashtirish maqsadida AP kInformatika tamoyillarini ishlab chiqdi.
+          description_teacher: 2016 yil kuzida Kollej kengashi o‘zining eng yangi AP® kursi - AP Informatika tamoyillarini boshladi. Kurs talabalarni informatika fanining asosiy tushunchalari bilan tanishtiradi va ularni hisoblash va texnologiyalar dunyoga qanday ta'sir qilishi mumkinligini o‘rganishga chorlaydi. AP dasturi informatika sohalarida yetakchilarni yetishtirish va an'anaviy hisoblash vositalari va ko‘p tarmoqli imkoniyatlar bilan kam ta'minlanganlarni sohaga jalb qilish va ilhomlashtirish maqsadida AP kInformatika tamoyillarini ishlab chiqdi.
+          description_short: Informatikaning asosiy tushunchalarini o‘rganing.
+        csd-2017:
+          assignment_family_title: Informatika kashfiyotlari
+          title: Informatika fani kashfiyotlari ('17-'18)
+          version_title: "'17-'18"
+          description_student: Informatika kashfiyotlari (CS Discoveries) - bu o'quvchilarga haqiqiy artefaktlar yaratish va ijodkorlik, muloqot, muammolarni hal qilish va o'yin-kulgi vositasi sifatida kompyuter fanlari bilan shug'ullanish imkoniyatini beradigan kirish kursidir.
+          description_teacher: Informatika kashfiyotlari (CS Discoveries) - bu o'quvchilarga haqiqiy artefaktlar yaratish va ijodkorlik, muloqot, muammolarni hal qilish va o'yin-kulgi vositasi sifatida kompyuter fanlari bilan shug'ullanish imkoniyatini beradigan kirish kursidir.
+          description_short: O'quvchilarga haqiqiy artefaktlar yaratish imkoniyatini beradigan kirish fanlari kursi.
+        allthethingscourse:
+          title: Barcha narsalar kursi
+          description_short: Bu kurs barcha narsalar uchun
+          description_student: Bu kurs barcha narsalar haqida va talabalar uchun uzunroq tavsifga ega.
+          description_teacher: Bu kurs barcha narsalar haqida va o‘qituvchilar uchun uzunroq tavsifga ega.
+        csd-2018:
+          assignment_family_title: Informatika kashfiyotlari
+          title: Informatika kashfiyotlari ('18-'19)
+          version_title: "'18-'19"
+          description_short: O'quvchilarga haqiqiy artefaktlar yaratish imkoniyatini beradigan kirish fanlari kursi.
+          description_student: Informatika kashfiyotlari (CS Discoveries) - bu o'quvchilarga haqiqiy artefaktlar yaratish va ijodkorlik, muloqot, muammolarni hal qilish va o'yin-kulgi vositasi sifatida kompyuter fanlari bilan shug'ullanish imkoniyatini beradigan kirish kursidir.
+          description_teacher: Informatika kashfiyotlari (CS Discoveries) - bu o'quvchilarga haqiqiy artefaktlar yaratish va ijodkorlik, muloqot, muammolarni hal qilish va o'yin-kulgi vositasi sifatida kompyuter fanlari bilan shug'ullanish imkoniyatini beradigan kirish kursidir.
+        csp-2018:
+          assignment_family_title: Informatika tamoyillari
+          title: Informatika tamoyillari ('18-'19)
+          version_title: "'18-'19"
+          description_short: Informatikaning asosiy tushunchalarini o‘rganing.
+          description_student: 2016 yil kuzida Kollej kengashi o‘zining eng yangi AP® kursi - AP Informatika tamoyillarini boshladi. Kurs talabalarni informatika fanining asosiy tushunchalari bilan tanishtiradi va ularni hisoblash va texnologiyalar dunyoga qanday ta'sir qilishi mumkinligini o‘rganishga chorlaydi. AP dasturi informatika sohalarida yetakchilarni yetishtirish va an'anaviy hisoblash vositalari va ko‘p tarmoqli imkoniyatlar bilan kam ta'minlanganlarni sohaga jalb qilish va ilhomlashtirish maqsadida AP kInformatika tamoyillarini ishlab chiqdi.
+          description_teacher: 2016 yil kuzida Kollej kengashi o‘zining eng yangi AP® kursi - AP Informatika tamoyillarini boshladi. Kurs talabalarni informatika fanining asosiy tushunchalari bilan tanishtiradi va ularni hisoblash va texnologiyalar dunyoga qanday ta'sir qilishi mumkinligini o‘rganishga chorlaydi. AP dasturi informatika sohalarida yetakchilarni yetishtirish va an'anaviy hisoblash vositalari va ko‘p tarmoqli imkoniyatlar bilan kam ta'minlanganlarni sohaga jalb qilish va ilhomlashtirish maqsadida AP kInformatika tamoyillarini ishlab chiqdi.
+        csp-2019:
+          title: Informatika tamoyillari ('19-'20)
+          version_title: "'19-'20"
+          description_short: Informatikaning asosiy tushunchalarini o‘rganing.
+          description_student: 2016 yil kuzida Kollej kengashi o‘zining eng yangi AP® kursi - AP Informatika tamoyillarini boshladi. Kurs talabalarni informatika fanining asosiy tushunchalari bilan tanishtiradi va ularni hisoblash va texnologiyalar dunyoga qanday ta'sir qilishi mumkinligini o‘rganishga chorlaydi. AP dasturi informatika sohalarida yetakchilarni yetishtirish va an'anaviy hisoblash vositalari va ko‘p tarmoqli imkoniyatlar bilan kam ta'minlanganlarni sohaga jalb qilish va ilhomlashtirish maqsadida AP kInformatika tamoyillarini ishlab chiqdi.
+          description_teacher: 2016 yil kuzida Kollej kengashi o‘zining eng yangi AP® kursi - AP Informatika tamoyillarini boshladi. Kurs talabalarni informatika fanining asosiy tushunchalari bilan tanishtiradi va ularni hisoblash va texnologiyalar dunyoga qanday ta'sir qilishi mumkinligini o‘rganishga chorlaydi. AP dasturi informatika sohalarida yetakchilarni yetishtirish va an'anaviy hisoblash vositalari va ko‘p tarmoqli imkoniyatlar bilan kam ta'minlanganlarni sohaga jalb qilish va ilhomlashtirish maqsadida AP kInformatika tamoyillarini ishlab chiqdi.
+        csd-2019:
+          title: Informatika kashfiyotlari ('19-'20)
+          version_title: "'19-'20"
+          description_short: O'quvchilarga haqiqiy artefaktlar yaratish imkoniyatini beradigan kirish fanlari kursi.
+          description_student: Informatika kashfiyotlari (CS Discoveries) - bu o'quvchilarga haqiqiy artefaktlar yaratish va ijodkorlik, muloqot, muammolarni hal qilish va o'yin-kulgi vositasi sifatida kompyuter fanlari bilan shug'ullanish imkoniyatini beradigan kirish kursidir.
+          description_teacher: Informatika kashfiyotlari (CS Discoveries) - bu o'quvchilarga haqiqiy artefaktlar yaratish va ijodkorlik, muloqot, muammolarni hal qilish va o'yin-kulgi vositasi sifatida kompyuter fanlari bilan shug'ullanish imkoniyatini beradigan kirish kursidir.
+        csd-pilot:
+          description_student: Informatika kashfiyotlari (CS Discoveries) - bu o'quvchilarga haqiqiy artefaktlar yaratish va ijodkorlik, muloqot, muammolarni hal qilish va o'yin-kulgi vositasi sifatida kompyuter fanlari bilan shug'ullanish imkoniyatini beradigan kirish kursidir.
+        csp-2020:
+          description_short: Informatikaning asosiy tushunchalarini o‘rganing.
+        csd-2020:
+          description_short: O'quvchilarga haqiqiy artefaktlar yaratish imkoniyatini beradigan kirish fanlari kursi.
+          description_student: Informatika kashfiyotlari (CS Discoveries) - bu o'quvchilarga haqiqiy artefaktlar yaratish va ijodkorlik, muloqot, muammolarni hal qilish va o'yin-kulgi vositasi sifatida kompyuter fanlari bilan shug'ullanish imkoniyatini beradigan kirish kursidir.
+          description_teacher: Informatika kashfiyotlari (CS Discoveries) - bu o'quvchilarga haqiqiy artefaktlar yaratish va ijodkorlik, muloqot, muammolarni hal qilish va o'yin-kulgi vositasi sifatida kompyuter fanlari bilan shug'ullanish imkoniyatini beradigan kirish kursidir.
+        csp-2021:
+          description_short: Informatikaning asosiy tushunchalarini o‘rganing.
+        mike-test:
+          title: Kompyuter fanlari asoslari
+        csp-2022:
+          description_short: Informatikaning asosiy tushunchalarini o‘rganing.
+        csp-2023:
+          description_short: Informatikaning asosiy tushunchalarini o‘rganing.
+        csd-2023:
+          title: Informatika kashfiyotlari
+        csp-2024:
+          description_short: Informatikaning asosiy tushunchalarini o‘rganing.
+        csp-2025:
+          title: Informatika tamoyillari
+          description_short: Informatikaning asosiy tushunchalarini o‘rganing.
+        step:
+          title: qadam
+          description_short: Qadamli qo‘llanma
+          description_student: Qadamli qo‘llanma
+          description_teacher: Qadamli qo‘llanma
+        course4pre:
+          title: Kurs 4 talablari
+          description_short: 2- va 3-kurslardan xabari yo‘q o‘quvchilar uchun tushunchalarning qisqacha qisqartirilishi.
+          description_student: 2- va 3-kurslardan xabari yo‘q o‘quvchilar uchun tushunchalarning qisqacha qisqartirilishi.
+          description_teacher: 2- va 3-kurslardan xabari yo‘q o‘quvchilar uchun tushunchalarning qisqacha qisqartirilishi.
+        algebra:
+          title: Computer Science in Algebra
+          description_short: Learn Functional Programming through Algebra.
+          description_student: Learn Functional Programming through Algebra.
+          description_teacher: Learn Functional Programming through Algebra.
+        cspunit4draft:
+          description_short: Maʼlumotlar
+        algebraa:
+          description_short: Learn Functional Programming through Algebra
+          description_student: Learn Functional Programming through Algebra
+          description_teacher: Learn Functional Programming through Algebra
+        algebrab:
+          title: 'Computer Science in Algebra: Course B'
+          description_short: Learn Functional Programming through Algebra
+          description_student: Learn Functional Programming through Algebra
+          description_teacher: Learn Functional Programming through Algebra
+        hoc-impact-study:
+          description_short: Ko‘plab ajoyib personajlar bilan kompyuter savodxonligi asoslarini sinab ko‘ring!
+        csd5-draft:
+          title: Draft of CSD5
+        applab-2hour:
+          title: App Lab 2 Hour Workshop
+          description_student: This workshop is designed to give students a basic introduction to app lab in 2 hours. Students should be able to come in with different backgrounds in computer science and have fun creating something.
+          description_teacher: This workshop is designed to give students a basic introduction to app lab in 2 hours. Students should be able to come in with different backgrounds in computer science and have fun creating something.
+        workshop-maker:
+          title: Maker Toolkit Workshop
+          description_short: Level progression to accompany an in-person Maker Toolkit Workshop
+          description_student: Ushbu bosqichdagi mashg‘ulot person Maker Toolkit Workshop (personaj yaratuvchi uskunalar ishchi maydoni) uchun mo‘ljallangan. Bu vosita yoki kompyuter ilmi tushunchalarini o‘rgatish uchun emas, balki seminar rahbarini App Lab va Maker Toolkit bilan tanishtirishda qo‘llab-quvvatlash uchun mo‘ljallangan.
+          description_teacher: Ushbu bosqichdagi mashg‘ulot person Maker Toolkit Workshop (personaj yaratuvchi uskunalar ishchi maydoni) uchun mo‘ljallangan. Bu vosita yoki kompyuter ilmi tushunchalarini o‘rgatish uchun emas, balki seminar rahbarini App Lab va Maker Toolkit bilan tanishtirishda qo‘llab-quvvatlash uchun mo‘ljallangan.
+        csd1-old:
+          title: CSD Unit 1 (DEPRECATED)
+          description_short: 2016/2017 Draft of CSD Unit 1
+          description_student: This is the original draft of CSD Unit 1, originally published in the fall of 2016. This version has been replaced with an updated unit at studio.code.org/s/csd1-2019 and will only remain available until July 1, 2017.
+          description_teacher: This is the original draft of CSD Unit 1, originally published in the fall of 2016. This version has been replaced with an updated unit at studio.code.org/s/csd1-2019 and will only remain available until July 1, 2017.
+        csd3-old:
+          title: CSD Unit 3 (DEPRECATED)
+          description_short: 2016/2017 Draft of CSD Unit 3
+          description_student: This is the original draft of CSD Unit 3, released in the fall of 2016. Unless you have students currently using this course, you should instead use the updated version of this unit at studio.code.org/s/csd3-2019 - this original draft will remain available until July 1, 2017.
+          description_teacher: This is the original draft of CSD Unit 3, released in the fall of 2016. Unless you have students currently using this course, you should instead use the updated version of this unit at studio.code.org/s/csd3-2019 - this original draft will remain available until July 1, 2017.
+        fmscsd3preview:
+          title: CSD - Drawing in Game Lab
+        csd2-old:
+          title: CSD Unit 2 (DEPRECATED)
+          description_short: Web dasturlash
+        novice-view:
+          title: view novice responses
+          description_short: NA
+          description_student: NA
+          description_teacher: NA
+        subgoal-labels-opt-in:
+          title: Subgoal Labels Study Opt-in
+        craft17:
+          title: Craft17 Development Script
+        e-f-ramp:
+          title: Course E & F Ramp
+        new-d:
+          title: New Course D Script
+        new-express:
+          title: New Express Script
+        new-stages-sept-2017:
+          title: New stages for 9/17
+        new-e:
+          title: New Script for E
+        new-f:
+          title: New Script for F
+        csd5-old:
+          title: CSD Unit 5 - Data and Society
+          description_short: Learn how people use computers to solve data problems.
+          description_student: 5-bo‘lim ma'lumotlarning muammolarni hal qilishdagi ahamiyati haqida va bu jarayonda kompyuterlarning qanday yordam berishini ko‘rsatib beradi. Birinchi bobda kompyuterda ma'lumotlarni aks ettirish uchun foydalaniladigan turli xil tizimlar va ulardan foydalanish natijasida yuzaga keladigan qiyinchiliklar va almashinuvlar ko‘rib chiqilgan. Ikkinchi bobda siz ma'lumotlar to‘plamlari muammolarni hal qilishda qanday foydalanilishini va kompyuterlar ushbu jarayonning bosqichlarini avtomatlashtirishda qanday yordam berishini bilib olasiz. Ma'lumotlar muammosini hal qilish jarayonini siz tanlagan sohaga qanday tatbiq etish mumkinligini ko‘rib chiqish bilan bob yakunlanadi.
+          description_teacher: 5-bo‘lim ma'lumotlarning muammolarni hal qilishdagi ahamiyati haqida va bu jarayonda kompyuterlarning qanday yordam berishini ko‘rsatib beradi. Birinchi bobda kompyuterda ma'lumotlarni aks ettirish uchun foydalaniladigan turli xil tizimlar va ulardan foydalanish natijasida yuzaga keladigan qiyinchiliklar va almashinuvlar ko‘rib chiqilgan. Ikkinchi bobda siz ma'lumotlar to‘plamlari muammolarni hal qilishda qanday foydalanilishini va kompyuterlar ushbu jarayonning bosqichlarini avtomatlashtirishda qanday yordam berishini bilib olasiz. Ma'lumotlar muammosini hal qilish jarayonini siz tanlagan sohaga qanday tatbiq etish mumkinligini ko‘rib chiqish bilan bob yakunlanadi.
+        colehoc2017:
+          title: 'HoC 17 - Cole '
+        csd4-old:
+          title: "(DEPRECATED) CSD Unit 4 - The Design Process"
+          description_short: 2016/17 Beta version of CSD Unit 4
+        csp3-staging:
+          title: CSP 3 Proposed Changes Temporary Staging Ground
+          description_short: Temporary staging ground for Oct. changes to csp3
+        allthesurveys:
+          title: All the surveys
+          description_short: Place to stage and test Code.org surveys
+        k1hoc2017:
+          title: K-1 Hour of Code 2017
+        applab-intro-staging:
+          title: Intro to App Lab Staging
+        csp3-recovery:
+          title: 'CSP3 under the sea student work recovery '
+        aws-demo:
+          title: AWS Demo
+        valentine:
+          title: Valentine Special
+          description_short: Have fun creating valentines
+        csd6-old:
+          title: "(DEPRECATED) CSD Unit 6 - Physical Computing"
+        csd3-1819draft:
+          title: CSD Unit 3 - Animations and Games
+          description_short: " Learn to program animations, interactive art, and games in Game Lab."
+          description_student: Unit 3 bo'limida siz Game Labda animatsiyalar, interaktiv san'at va o‘yinlarni dasturlashtirasiz. Oddiy shakllardan boshlang va kompyuter olimlari har kuni foydalanadigan dizayn dasturlari bilan bir xil dasturiy tushunchalardan foydalanib, spraytga asoslangan yanada murakkab animatsiyalar va o‘yinlarni yarating. Yakuniy loyihada siz shaxsiylashtirilgan, interaktiv dasturni ishlab chiqasiz.
+          description_teacher: Unit 3 bo'limida siz Game Labda animatsiyalar, interaktiv san'at va o‘yinlarni dasturlashtirasiz. Oddiy shakllardan boshlang va kompyuter olimlari har kuni foydalanadigan dizayn dasturlari bilan bir xil dasturiy tushunchalardan foydalanib, spraytga asoslangan yanada murakkab animatsiyalar va o‘yinlarni yarating. Yakuniy loyihada siz shaxsiylashtirilgan, interaktiv dasturni ishlab chiqasiz.
+        textbook:
+          title: CSF Textbook Pages
+        glj-behavior-test:
+          title: Game Lab Jr. Test - Behavior
+        csp-exam:
+          title: CS Principles AP Exam Prep
+          description_short: CS Principles AP Exam Prep
+          description_student: 'This page contains copies of all the multiple choice assessment questions that appeared in Units 1-5 in the course.  Students may want to practice for the multiple choice exam by re-taking these little tests.  '
+          description_teacher: 'This page contains copies of all the multiple choice assessment questions that appeared in Units 1-5 in the course.  Students may want to practice for the multiple choice exam by re-taking these little tests.  '
+        csd-post-survey:
+          title: CSD Student Post-Course Survey ('18-'19)
+          description_short: CSD Student Post-Course Survey
+          description_student: Welcome to the Code.org CS Discoveries Post-Course Survey.  This survey takes about 15 minutes to complete.  Your responses are private and anonymous -- your teacher can see anonymous aggregate results for the whole class.  The results are vital for your teacher and for Code.org to sustain and improve the course.  Thanks for your time and consideration.
+          description_teacher: Welcome to the Code.org CS Discoveries Post-Course Survey.  This survey takes about 15 minutes to complete.  Your responses are private and anonymous -- your teacher can see anonymous aggregate results for the whole class.  The results are vital for your teacher and for Code.org to sustain and improve the course.  Thanks for your time and consideration.
+        spritelab-simple:
+          title: Introduction to Sprite Lab (EE)
+          description_short: This is a pilot course for Code.org's new Sprite Lab tool for Courses E and F
+          description_student: This is a pilot course for Code.org's new Sprite Lab tool for Courses E and F
+          description_teacher: This is a pilot course for Code.org's new Sprite Lab tool for Courses E and F
+        spritelab-ee:
+          title: Introduction to Sprite Lab (EE)
+        craft18:
+          title: craft18 test script
+        frozen-2018-test:
+          title: New Frozen Script
+        frozen-2018:
+          title: New Frozen Script
+        frozen-2018-test-b:
+          title: New Frozen Script
+        dance-draft:
+          title: ISHLATMANG
+        sconyers:
+          title: Tracey's Playground
+        dance-low:
+          title: Dance Party (Low Bandwidth)
+          description_short: Code your own dance party to share with your friends! (This version is for slow connections)
+        dance-extras-gallery:
+          title: Raqsni davom eting
+          description_short: Go beyond the Hour of Code with this follow-up activity to Code.org's Dance Party tutorial.
+          description_student: Kengaytirilgan loyiha g‘oyalari bilan Dasturlash soatidan keyin davom eting.
+          description_teacher: Kengaytirilgan loyiha g‘oyalari bilan Dasturlash soatidan keyin davom eting.
+        removed19:
+          title: CSF 2019 olib tashlangan
+        csd-videos:
+          title: Kompyuter fanlari ixtirolari. Videolar
+          description_short: Kompyuter fanlari ixtirolari barcha videolari
+          description_student: Kompyuter fanlari ixtirolari barcha videolari
+          description_teacher: Kompyuter fanlari ixtirolari barcha videolari
+        time4csdemo:
+          description_short: Ushbu modul 4-sinfning ilm-fan va ijtimoiy o‘rganish standartlariga qaratilgan. Ilm-fan sohasida ular yashash joylari, ekotizimlar, mahalliy turlar va egallovchi turlarni qamrab oladigan hayot standartlarini ko‘rib chiqadilar. Ijtimoiy tadqiqotlar davomida o‘quvchilar Florida hukumatining filiallari va kundalik fuqarolar mahalliy va davlat siyosatiga qanday ta'sir qilishi mumkinligi haqida fikr yuritishadi.
+          description_student: Ushbu modul 4-sinfning ilm-fan va ijtimoiy o‘rganish standartlariga qaratilgan. Ilm-fan sohasida ular yashash joylari, ekotizimlar, mahalliy turlar va egallovchi turlarni qamrab oladigan hayot standartlarini ko‘rib chiqadilar. Ijtimoiy tadqiqotlar davomida o‘quvchilar Florida hukumatining filiallari va kundalik fuqarolar mahalliy va davlat siyosatiga qanday ta'sir qilishi mumkinligi haqida fikr yuritishadi.
+          description_teacher: Ushbu modul 4-sinfning ilm-fan va ijtimoiy o‘rganish standartlariga qaratilgan. Ilm-fan sohasida ular yashash joylari, ekotizimlar, mahalliy turlar va egallovchi turlarni qamrab oladigan hayot standartlarini ko‘rib chiqadilar. Ijtimoiy tadqiqotlar davomida o‘quvchilar Florida hukumatining filiallari va kundalik fuqarolar mahalliy va davlat siyosatiga qanday ta'sir qilishi mumkinligi haqida fikr yuritishadi.
+        fit2019-apprentice-course:
+          description_short: Malaka oshiruvchi o‘qituvchilar uchun 2019-yil uchun o‘quvchilarni aks ettiruvchi materiallar
+          description_student: Bu Code.org o‘qituvchilari uchun 5 kunlik yozgi seminar davomida mashg‘ulotlarda shogirdlarning fikrlari to‘plami. Bu yerda siz o‘zingizning shaxsiy 5 kunlik yozgi seminaringizning har bir kunini aks ettirish ko‘rsatmalarini topasiz. Ushbu savollar biz shogirdlarni tayyorlash bo‘yicha seminarda olib boradigan ishimizning asosi bo‘ladi.
+          description_teacher: Bu Code.org o‘qituvchilari uchun 5 kunlik yozgi seminar davomida mashg‘ulotlarda shogirdlarning fikrlari to‘plami. Bu yerda siz o‘zingizning shaxsiy 5 kunlik yozgi seminaringizning har bir kunini aks ettirish ko‘rsatmalarini topasiz. Ushbu savollar biz shogirdlarni tayyorlash bo‘yicha seminarda olib boradigan ishimizning asosi bo‘ladi.
+        csd2-virtual:
+          description_short: Learn to build your own web site in Web Lab.
+          description_student: O‘zingizning veb-sahifalaringizda kontentni yaratish va almashishni o‘rganasiz. Dunyo bilan qanday tarkibni baham ko‘rishni xohlaganingizdan so‘ng, siz HTML va CSSdan foydalangan holda sahifalaringizni qanday tuzish va stil berishni o‘rganasiz. Shuningdek, siz debug va izoh berish kabi qimmatli dasturiy ko‘nikmalar bilan ishlaysiz. Bo‘limning oxiriga kelib siz Internetda nashr etishingiz mumkin bo‘lgan shaxsiy veb-saytingizga ega bo‘lasiz.
+          description_teacher: O‘zingizning veb-sahifalaringizda kontentni yaratish va almashishni o‘rganasiz. Dunyo bilan qanday tarkibni baham ko‘rishni xohlaganingizdan so‘ng, siz HTML va CSSdan foydalangan holda sahifalaringizni qanday tuzish va stil berishni o‘rganasiz. Shuningdek, siz debug va izoh berish kabi qimmatli dasturiy ko‘nikmalar bilan ishlaysiz. Bo‘limning oxiriga kelib siz Internetda nashr etishingiz mumkin bo‘lgan shaxsiy veb-saytingizga ega bo‘lasiz.
+        jess-test-script:
+          title: Jess skripti
+        csp5-virtual-part2:
+          description_short: Keng qamrovli, interaktiv dasturlar yaratish orqali JavaScriptda kompyuter dasturlashning asosiy tushunchalarini o‘rganasiz.
+          description_student: Ushbu bo‘lim kompyuter dasturlashning asosiy tushunchalarini taqdim etadi, bu esa keng qamrovli, interaktiv dasturlarni yaratish qobiliyatini ochib beradi. Ushbu bo‘lim dasturlash tili sifatida JavaScript tilini, dasturlash laboratoriyasini uchun esa App Lab dasturlash muhitini ishlatadi, ammo ushbu darslarda o‘rganilgan tushunchalar barcha dasturlash tillari va vositalarini qamrab oladi.
+          description_teacher: Ushbu bo‘lim kompyuter dasturlashning asosiy tushunchalarini taqdim etadi, bu esa keng qamrovli, interaktiv dasturlarni yaratish qobiliyatini ochib beradi. Ushbu bo‘lim dasturlash tili sifatida JavaScript tilini, dasturlash laboratoriyasini uchun esa App Lab dasturlash muhitini ishlatadi, ammo ushbu darslarda o‘rganilgan tushunchalar barcha dasturlash tillari va vositalarini qamrab oladi.
+        ml-playground:
+          description_student: CSD uchun ML/AI birligini rivojlantirish uchun aqliy hujum/o‘yin maydonchasi. Kelgusi savollarni Dan Shnayderdan so‘rang.
+          description_teacher: CSD uchun ML/AI birligini rivojlantirish uchun aqliy hujum/o‘yin maydonchasi. Kelgusi savollarni Dan Shnayderdan so‘rang.
+        apps-for-good:
+          title: Foydali ilovalar
+        csd4-preview-2021:
+          description_short: "  Learn how to design a program that meets the needs of your users."
+          description_student: Unit 4 introduces the broader social impacts of computing. Through a series of design challenges, you will learn how to better understand the needs of others while developing a solution to a problem. The second half of the unit consists of an iterative team project, during which teams have the opportunity to identify a need that they care about, prototype solutions both on paper and in App Lab, and test solutions with real users to get feedback and drive further iteration.
+          description_teacher: Unit 4 introduces the broader social impacts of computing. Through a series of design challenges, you will learn how to better understand the needs of others while developing a solution to a problem. The second half of the unit consists of an iterative team project, during which teams have the opportunity to identify a need that they care about, prototype solutions both on paper and in App Lab, and test solutions with real users to get feedback and drive further iteration.
+        csd5-preview-2021:
+          description_short: Learn how people use computers to solve data problems.
+          description_student: 5-bo‘lim ma'lumotlarning muammolarni hal qilishdagi ahamiyati haqida va bu jarayonda kompyuterlarning qanday yordam berishini ko‘rsatib beradi. Birinchi bobda kompyuterda ma'lumotlarni aks ettirish uchun foydalaniladigan turli xil tizimlar va ulardan foydalanish natijasida yuzaga keladigan qiyinchiliklar va almashinuvlar ko‘rib chiqilgan. Ikkinchi bobda siz ma'lumotlar to‘plamlari muammolarni hal qilishda qanday foydalanilishini va kompyuterlar ushbu jarayonning bosqichlarini avtomatlashtirishda qanday yordam berishini bilib olasiz. Ma'lumotlar muammosini hal qilish jarayonini siz tanlagan sohaga qanday tatbiq etish mumkinligini ko‘rib chiqish bilan bob yakunlanadi.
+          description_teacher: 5-bo‘lim ma'lumotlarning muammolarni hal qilishdagi ahamiyati haqida va bu jarayonda kompyuterlarning qanday yordam berishini ko‘rsatib beradi. Birinchi bobda kompyuterda ma'lumotlarni aks ettirish uchun foydalaniladigan turli xil tizimlar va ulardan foydalanish natijasida yuzaga keladigan qiyinchiliklar va almashinuvlar ko‘rib chiqilgan. Ikkinchi bobda siz ma'lumotlar to‘plamlari muammolarni hal qilishda qanday foydalanilishini va kompyuterlar ushbu jarayonning bosqichlarini avtomatlashtirishda qanday yordam berishini bilib olasiz. Ma'lumotlar muammosini hal qilish jarayonini siz tanlagan sohaga qanday tatbiq etish mumkinligini ko‘rib chiqish bilan bob yakunlanadi.
+        contagion-pilot:
+          title: Kasallik yuqishi. Simulyator
+        contagion-guided-practice:
+          description_short: Ushbu bosqichlar o‘qituvchilarning kompyuter savodxonligi va fan tushunchalarini Contagion Simulator bosqichlarida namoyish qilishda foydalanishi mumkin.
+          description_teacher: Ushbu bosqichlar o‘qituvchilarning kompyuter savodxonligi va fan tushunchalarini Contagion Simulator bosqichlarida namoyish qilishda foydalanishi mumkin.
+        ai-unit-pilot:
+          title: Sun'iy Intellekt (Pilot versiya)
+          description_short: CSD kursining Sun'iy Intellekt uniti uchun pilot versiya
+        hello-world-draft:
+          title: '"Salom, dunyo!"'
+        dance-unplugged:
+          title: 'Raqs Bazmi: Kompyutersiz'
+        csf-2022-pilot:
+          title: Kompyuter fanlari asoslari 2019-2020 (Pilot)
+        soccer:
+          title: O'z futbol o'yiningizni dasturlang
+          description_short: Futbol o'yinini yasang
+          description_teacher: Futbol o'yinini yasang
+        csd6-2023:
+          description_short: Learn to program with physical devices.
+        csp-playground:
+          title: CSP Playground
+        ai-temp:
+          title: SI (AI) qanday ishlaydi
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: Informatika asoslari kursidan barcha tushunchalarni o'rganing va o'z san'at asari, hikoya yoki o'yiningizni yarating.
+        cspoptional:
+          description_short: Ixtiyoriy
+        coursee-ramp:
+          title: coursee-ramp
+        csp-ap:
+          title: CSP AP Exam and Performance Tasks
+          description_short: Lessons guide students to prepare for and complete the AP exam and Performance Tasks.
+          description_student: Lessons guide students to prepare for and complete the AP exam and Performance Tasks.
+          description_teacher: Lessons guide students to prepare for and complete the AP exam and Performance Tasks.
+        gamelab:
+          title: O‘yin laboratoriyasi
+          description_student: Teacher-facing tutorials for development in Game Lab.  These tutorials go beyond the concepts covered in CSD.
+          description_teacher: Teacher-facing tutorials for development in Game Lab.  These tutorials go beyond the concepts covered in CSD.
+        coursef-draft:
+          title: 'Kompyuter fanlari asoslari: F Kursi'
+          description_short: Informatika asoslarini o‘rganing va o‘z san'at asari, hikoya va o‘yinlaringizni yarating.
+        coursed-ramp:
+          title: 'Kompyuter fanlari asoslari: D Kursi'
+        csf-2021-pilot:
+          title: Kompyuter fanlari asoslari 2019-2020 (Pilot)
+          description_student: |-
+            Sprite Labda dasturlash orqali hodisalardan foydalanishni o‘rganing. Turli xil dizayn texnikalarini o‘rganing va hisoblashning ijtimoiy ta'sirini muhokama qiling.
+
+            \*\* Pilot 2021 \*\*: Ushbu yangi darslarni sinab ko‘rganingiz uchun tashakkur. Biz har qanday mulohazalarni qadrlaymiz. Ushbu tajribaviy kurs faqat 2021-yil iyungacha mavjud bo‘ladi.
+          description_teacher: |-
+            Sprite Labda dasturlash orqali hodisalardan foydalanishni o‘rganing. Turli xil dizayn texnikalarini o‘rganing va hisoblashning ijtimoiy ta'sirini muhokama qiling.
+
+            \*\* Pilot 2021 \*\*: Ushbu yangi darslarni sinab ko‘rganingiz uchun tashakkur. Biz har qanday mulohazalarni qadrlaymiz. Ushbu tajribaviy kurs faqat 2021-yil iyungacha mavjud bo‘ladi.
+        k5-onlinepd-2019:
+          description_short: Ushbu bepul, o‘z-o‘zini rivojlantirish kursi bilan Code.org ning "Kompyuter savodxonligi asoslari" dan foydalangan holda kompyuter fanlarini qanday o‘qitishni o‘rganing.
+          description_student: Ushbu bepul, o‘z-o‘zini rivojlantirish kursi bilan Code.org ning "Kompyuter savodxonligi asoslari" dan foydalangan holda kompyuter fanlarini qanday o‘qitishni o‘rganing!
+          description_teacher: Ushbu bepul, o‘z-o‘zini rivojlantirish kursi bilan Code.org ning "Kompyuter savodxonligi asoslari" dan foydalangan holda kompyuter fanlarini qanday o‘qitishni o‘rganing!
+        ai-lab:
+          title: AI Lab
+        deepdive-debugging:
+          title: Debugging Lessons for Educators
+        coursee-draft:
+          title: 'Kompyuter fanlari asoslari: E Kursi'
+          description_short: Informatika asoslarini o‘rganing va o‘z san'at asari, hikoya va o‘yinlaringizni yarating.
+        csd6-draft:
+          title: CSD Unit 6 Revisions Draft
+        kodea-pd-2021:
+          description_short: Ushbu bepul, o‘z-o‘zini rivojlantirish kursi bilan Code.org ning "Kompyuter savodxonligi asoslari" dan foydalangan holda kompyuter fanlarini qanday o‘qitishni o‘rganing.
+          description_student: Ushbu bepul, o‘z-o‘zini rivojlantirish kursi bilan Code.org ning "Kompyuter savodxonligi asoslari" dan foydalangan holda kompyuter fanlarini qanday o‘qitishni o‘rganing.
+          description_teacher: Ushbu bepul, o‘z-o‘zini rivojlantirish kursi bilan Code.org ning "Kompyuter savodxonligi asoslari" dan foydalangan holda kompyuter fanlarini qanday o‘qitishni o‘rganing.
+        courseb-draft:
+          title: 'Kompyuter fanlari asoslari: B Kursi'
+          description_short: An introduction to computer science for early readers.
+        csd4-draft:
+          title: CSD Unit 4 Revisions Draft
+        spritelab:
+          title: Introduction to Sprite Lab (PILOT)
+          description_short: This is a pilot course for Code.org's new Sprite Lab tool for Courses E and F
+          description_student: This is a pilot course for Code.org's new Sprite Lab tool for Courses E and F
+          description_teacher: This is a pilot course for Code.org's new Sprite Lab tool for Courses E and F
+        vigenere:
+          description_short: Use the Vigenere Cipher Widget to explore encrypting and decrypting messages using a Vigenere Cipher.
+          description_student: Use the Vigenere Cipher Widget to explore encrypting and decrypting messages using a Vigenere Cipher.
+          description_teacher: Use the Vigenere Cipher Widget to explore encrypting and decrypting messages using a Vigenere Cipher.
+        csp-mid-survey:
+          title: CSP Student Mid-year Survey
+          description_short: CSP Student Mid-year Survey
+          description_student: Code.org Kompyuter savodxonligi asoslarining yil o‘rtasida o‘tkaziladigan so‘rovnomasiga xush kelibsiz. Ushbu so‘rovnomani bajarish uchun taxminan 15 daqiqa vaqt ketadi. Sizning javoblaringiz yopiq va anonim - o‘qituvchingiz butun sinf uchun anonim umumiy natijalarni ko‘rishi mumkin. Natijalar o‘qituvchingiz va kursni davom ettirish va takomillashtirish uchun Code.org uchun juda muhimdir. Vaqtingiz va e'tiboringiz uchun tashakkur.
+          description_teacher: Code.org Kompyuter savodxonligi asoslarining yil o‘rtasida o‘tkaziladigan so‘rovnomasiga xush kelibsiz. Ushbu so‘rovnomani bajarish uchun taxminan 15 daqiqa vaqt ketadi. Sizning javoblaringiz yopiq va anonim - o‘qituvchingiz butun sinf uchun anonim umumiy natijalarni ko‘rishi mumkin. Natijalar o‘qituvchingiz va kursni davom ettirish va takomillashtirish uchun Code.org uchun juda muhimdir. Vaqtingiz va e'tiboringiz uchun tashakkur.
+        public-key-cryptography:
+          title: Public Key Cryptography Widgets
+        coursed-draft:
+          title: 'Kompyuter fanlari asoslari: D Kursi'
+          description_short: Informatika asoslarini o‘rganing va o‘z san'at asari, hikoya va o‘yinlaringizni yarating.
+        k5-onlinepd-2020:
+          description_short: Ushbu bepul, o‘z-o‘zini rivojlantirish kursi bilan Code.org ning "Kompyuter savodxonligi asoslari" dan foydalangan holda kompyuter fanlarini qanday o‘qitishni o‘rganing.
+          description_student: Ushbu bepul, o‘z-o‘zini rivojlantirish kursi bilan Code.org ning "Kompyuter savodxonligi asoslari" dan foydalangan holda kompyuter fanlarini qanday o‘qitishni o‘rganing!
+          description_teacher: Ushbu bepul, o‘z-o‘zini rivojlantirish kursi bilan Code.org ning "Kompyuter savodxonligi asoslari" dan foydalangan holda kompyuter fanlarini qanday o‘qitishni o‘rganing!
+        design-process-2023:
+          description_student: Unit 4 introduces the broader social impacts of computing. Through a series of design challenges, you will learn how to better understand the needs of others while developing a solution to a problem. The second half of the unit consists of an iterative team project, during which teams have the opportunity to identify a need that they care about, prototype solutions both on paper and in App Lab, and test solutions with real users to get feedback and drive further iteration.
+        coursea-draft:
+          title: 'Kompyuter fanlari asoslari: A Kursi'
+          description_short: An introduction to computer science for early readers.
+        cspunit6:
+          description_short: Learn to collect and use data in App Lab apps.
+        applab-1hour:
+          title: App Lab 1 Hour Workshop
+          description_student: Ushbu seminar o‘quvchilarga 1 soat ichida amaliy laboratoriya haqida asosiy ma'lumot berish uchun mo‘ljallangan. O‘quvchilar kompyuter fanlari bo‘yicha turli xil ma'lumotlarga ega bo‘lishlari va biror narsa yaratishda zavqlanishlari kerak.
+          description_teacher: Ushbu seminar o‘quvchilarga 1 soat ichida amaliy laboratoriya haqida asosiy ma'lumot berish uchun mo‘ljallangan. O‘quvchilar kompyuter fanlari bo‘yicha turli xil ma'lumotlarga ega bo‘lishlari va biror narsa yaratishda zavqlanishlari kerak.
+        data-society-2023:
+          description_short: Learn how people use computers to solve data problems.
+          description_student: 5-bo‘lim ma'lumotlarning muammolarni hal qilishdagi ahamiyati haqida va bu jarayonda kompyuterlarning qanday yordam berishini ko‘rsatib beradi. Birinchi bobda kompyuterda ma'lumotlarni aks ettirish uchun foydalaniladigan turli xil tizimlar va ulardan foydalanish natijasida yuzaga keladigan qiyinchiliklar va almashinuvlar ko‘rib chiqilgan. Ikkinchi bobda siz ma'lumotlar to‘plamlari muammolarni hal qilishda qanday foydalanilishini va kompyuterlar ushbu jarayonning bosqichlarini avtomatlashtirishda qanday yordam berishini bilib olasiz. Ma'lumotlar muammosini hal qilish jarayonini siz tanlagan sohaga qanday tatbiq etish mumkinligini ko‘rib chiqish bilan bob yakunlanadi.
+        coursec-draft:
+          title: 'Kompyuter fanlari asoslari: C Kursi'
+          description_short: Informatika asoslarini o‘rganing va o‘z san'at asari, hikoya va o‘yinlaringizni yarating.
+        k5-onlinepd:
+          description_short: Ushbu bepul, o‘z-o‘zini rivojlantirish kursi bilan Code.org ning "Kompyuter savodxonligi asoslari" dan foydalangan holda kompyuter fanlarini qanday o‘qitishni o‘rganing.
+          description_student: Ushbu bepul, o‘z-o‘zini rivojlantirish kursi bilan Code.org ning "Kompyuter savodxonligi asoslari" dan foydalangan holda kompyuter fanlarini qanday o‘qitishni o‘rganing.
+          description_teacher: Ushbu bepul, o‘z-o‘zini rivojlantirish kursi bilan Code.org ning "Kompyuter savodxonligi asoslari" dan foydalangan holda kompyuter fanlarini qanday o‘qitishni o‘rganing.
+        poetry-2021:
+          title: She'riyat bilan dasturlash
+        pwc:
+          title: PwC's Access Your Potential curriculum
+          description_student: PwC da biz barcha o‘quvchilar ertangi kunning yetakchilari va texnologiyalarga asoslangan ishchi kuchi bo‘lish qobiliyatiga ega deb hisoblaymiz. O‘zingizning potensialingizga ega bo‘lishingiz - bu yoshlarni, ayniqsa, kam ta'minlangan jamoalardan bo‘lgan odamlarni o‘z hayot yo‘nalishini o‘zgartirish uchun zarur bo‘lgan moliyaviy, texnologiya va kasb tanlash qobiliyatlari bilan ta'minlash orqali imkoniyatlar oralig‘ini bartaraf etishga yordam berish hamda bu bizning majburiyatimiz hisoblanadi. Bizning majburiyatimiz doirasida biz sizning potensialingiz uchun o‘rta maktab texnologiyasi va kasb qo‘llanmasini amalga oshirganimzidan mamnunmiz.
+          description_teacher: PwC da biz barcha o‘quvchilar ertangi kunning yetakchilari va texnologiyalarga asoslangan ishchi kuchi bo‘lish qobiliyatiga ega deb hisoblaymiz. O‘zingizning potensialingizga ega bo‘lishingiz - bu yoshlarni, ayniqsa, kam ta'minlangan jamoalardan bo‘lgan odamlarni o‘z hayot yo‘nalishini o‘zgartirish uchun zarur bo‘lgan moliyaviy, texnologiya va kasb tanlash qobiliyatlari bilan ta'minlash orqali imkoniyatlar oralig‘ini bartaraf etishga yordam berish hamda bu bizning majburiyatimiz hisoblanadi. Bizning majburiyatimiz doirasida biz sizning potensialingiz uchun o‘rta maktab texnologiyasi va kasb qo‘llanmasini amalga oshirganimzidan mamnunmiz.
+        devices-2022:
+          title: Vositalar (Circuit Playground) yordamida ilovalarni yaratish
+        text-compression:
+          title: Matnni Zichlash
+        netsim:
+          title: Internet simulyator
+        explore-data-1-2021:
+          title: Ma'lumotlar Vizualizatsiyasi
+        aiml-2022:
+          title: SI va Mashinaviy o'rganish Moduli
+        aiml-2021:
+          title: SI va Mashinaviy o'rganish Moduli
+        events:
+          title: Hodisalar
+          description_short: Hodisalar
+          description_student: Hodisalar
+          description_teacher: Hodisalar
+        dance-extras:
+          title: Keep On Dancing (2018)
+          description_short: Go beyond the Hour of Code with this follow-up activity to Code.org's Dance Party tutorial.
+          description_student: Kengaytirilgan loyiha g‘oyalari bilan Dasturlash soatidan keyin davom eting.
+          description_teacher: Kengaytirilgan loyiha g‘oyalari bilan Dasturlash soatidan keyin davom eting.
+        csd-web-dev-beta-2024:
+          description_student: 'Unit 2 bo‘limida siz o‘zingizning veb-sahifalaringizda kontentni yaratish va almashishni o‘rganasiz. Dunyo bilan qanday tarkibni baham ko‘rishni xohlaganingizdan so‘ng, siz HTML va CSSdan foydalangan holda sahifalaringizni qanday tuzish va stil berishni o‘rganasiz. Shuningdek, siz debug va izoh berish kabi qimmatli dasturiy ko‘nikmalar bilan ishlaysiz. '
+        data-society-2024:
+          description_short: Learn how people use computers to solve data problems.
+          description_student: 5-bo‘lim ma'lumotlarning muammolarni hal qilishdagi ahamiyati haqida va bu jarayonda kompyuterlarning qanday yordam berishini ko‘rsatib beradi. Birinchi bobda kompyuterda ma'lumotlarni aks ettirish uchun foydalaniladigan turli xil tizimlar va ulardan foydalanish natijasida yuzaga keladigan qiyinchiliklar va almashinuvlar ko‘rib chiqilgan. Ikkinchi bobda siz ma'lumotlar to‘plamlari muammolarni hal qilishda qanday foydalanilishini va kompyuterlar ushbu jarayonning bosqichlarini avtomatlashtirishda qanday yordam berishini bilib olasiz. Ma'lumotlar muammosini hal qilish jarayonini siz tanlagan sohaga qanday tatbiq etish mumkinligini ko‘rib chiqish bilan bob yakunlanadi.
+        poem-art-2021:
+          title: She'r San'ati
+        interactive-games-animations-2023:
+          description_student: Unit 3 bo'limida siz Game Labda animatsiyalar, interaktiv san'at va o‘yinlarni dasturlashtirasiz. Oddiy shakllardan boshlang va kompyuter olimlari har kuni foydalanadigan dizayn dasturlari bilan bir xil dasturiy tushunchalardan foydalanib, spraytga asoslangan yanada murakkab animatsiyalar va o‘yinlarni yarating. Yakuniy loyihada siz shaxsiylashtirilgan, interaktiv dasturni ishlab chiqasiz.
+        dance-extras-2019:
+          title: Raqsni davom eting
+          description_short: Go beyond the Hour of Code with this follow-up activity to Code.org's Dance Party tutorial.
+          description_student: Kengaytirilgan loyiha g‘oyalari bilan Dasturlash soatidan keyin davom eting.
+          description_teacher: Kengaytirilgan loyiha g‘oyalari bilan Dasturlash soatidan keyin davom eting.
+        how-ai-works-2023:
+          title: SI (AI) qanday ishlaydi
+        jigsaw:
+          title: Topishmoq
+          description_short: Puzl qo‘llanmasini sinab ko‘ring.
+          description_student: Puzl qo‘llanmasini sinab ko‘ring.
+          description_teacher: Puzl qo‘llanmasini sinab ko‘ring.
+        design-process-2024:
+          description_student: Unit 4 introduces the broader social impacts of computing. Through a series of design challenges, you will learn how to better understand the needs of others while developing a solution to a problem. The second half of the unit consists of an iterative team project, during which teams have the opportunity to identify a need that they care about, prototype solutions both on paper and in App Lab, and test solutions with real users to get feedback and drive further iteration.
+        poetry-2023:
+          title: She'riyat bilan dasturlash
+        pixelation:
+          title: Piksellash
+        playlab:
+          title: Play Lab - O‘yin laboratoriyasi
+          description_short: Play Lab yordamida hikoya yoki o‘yin yarating!
+          description_student: Play Lab yordamida hikoya yoki o‘yin yarating!
+          description_teacher: Play Lab yordamida hikoya yoki o‘yin yarating!
+        hello-world-soccer-2022:
+          title: 'Salom Dunyo: Futbol'
+        code-break-younger:
+          description_student: Maktablar yopilganda va o‘n millionlab o‘quvchilar uyda bo‘lganida, Code.org sayti Code Break - haftada jonli interaktiv sinfni ishga tushirmoqda, u yerda jamoamiz sizning bolalaringizga maktab yopiq paytda dars beradi va har hafta barcha qobiliyatli o‘quvchilarni jalb qilish uchun chaqiradi, hatto kompyutersizlarni ham. Qo‘shimcha ma'lumot Code.org/break. 6-12 yoshlar uchun.
+          description_teacher: Maktablar yopilganda va o‘n millionlab o‘quvchilar uyda bo‘lganida, Code.org sayti Code Break - haftada jonli interaktiv sinfni ishga tushirmoqda, u yerda jamoamiz sizning bolalaringizga maktab yopiq paytda dars beradi va har hafta barcha qobiliyatli o‘quvchilarni jalb qilish uchun chaqiradi, hatto kompyutersizlarni ham. Qo‘shimcha ma'lumot Code.org/break. 6-12 yoshlar uchun.
+        hello-world-animals-2021:
+          title: 'Salom dunyo: Hayvonlar'
+        outbreak:
+          title: Yoyilish Simulyatori
+        web-development-2023:
+          description_student: 'Unit 2 bo‘limida siz o‘zingizning veb-sahifalaringizda kontentni yaratish va almashishni o‘rganasiz. Dunyo bilan qanday tarkibni baham ko‘rishni xohlaganingizdan so‘ng, siz HTML va CSSdan foydalangan holda sahifalaringizni qanday tuzish va stil berishni o‘rganasiz. Shuningdek, siz debug va izoh berish kabi qimmatli dasturiy ko‘nikmalar bilan ishlaysiz. '
+        hello-world-space-2022:
+          title: 'Salom Dunyo: Kosmik'
+        csp3-virtual:
+          description_short: Learn the basics of programming in JavaScript through a top-down design approach using classic turtle drawing.
+        hour-of-code:
+          title: Dasturlash soati - 2013
+          description_short: Ko‘plab ajoyib personajlar bilan kompyuter savodxonligi asoslarini sinab ko‘ring!
+          description_student: '"Angry Birds" va "Plants vs Zombies" personajlari bilan kompyuter savodxonligi asoslarini sinab ko‘ring!'
+          description_teacher: '"Angry Birds" va "Plants vs Zombies" personajlari bilan kompyuter savodxonligi asoslarini sinab ko‘ring!'
+        iceage:
+          title: Ice Age Play Lab
+          description_short: Muzlik Davri Play Lab yordamida hikoya yoki o‘yin yarating!
+          description_student: Muzlik Davri Play Lab yordamida hikoya yoki o‘yin yarating!
+          description_teacher: Muzlik Davri Play Lab yordamida hikoya yoki o‘yin yarating!
+        coursed-2022:
+          title: Kurs D (2021)
+          description_short: Learn about conditional statements. Create your own art, games, and even a dance party.
+        coursef-2023:
+          description_short: Informatika asoslari kursidan barcha tushunchalarni o'rganing va o'z san'at asari, hikoya yoki o'yiningizni yarating.
+        gumball:
+          title: Gumball Play Lab
+          description_short: Gumball Davri Play Lab yordamida hikoya yoki o‘yin yarating!
+          description_student: Gumball Davri Play Lab yordamida hikoya yoki o‘yin yarating!
+          description_teacher: Gumball Davri Play Lab yordamida hikoya yoki o‘yin yarating!
+        infinity:
+          title: Disney Cheksiz O‘yin laboratoriyasi
+          description_short: Disney Infinity qahramonlari ishtirokidagi hikoya yoki o‘yin yaratish uchun Play Lab-dan foydalaning.
+          description_student: Disney Infinity qahramonlari ishtirokidagi hikoya yoki o‘yin yaratish uchun Play Lab-dan foydalaning.
+          description_teacher: Disney Infinity qahramonlari ishtirokidagi hikoya yoki o‘yin yaratish uchun Play Lab-dan foydalaning.
+        coursef-2017:
+          title: Kurs F
+          description_short: Informatika asoslari kursidan barcha tushunchalarni o'rganing va o'z san'at asari, hikoya yoki o'yiningizni yarating.
+          description_student: Learn to use different kinds of loops, events, functions, and conditionals. Investigate different problem-solving techniques and discuss societal impacts of computing and the internet. In the second part of this course, design and create a capstone project you can share with friends and family.
+          description_teacher: Learn to use different kinds of loops, events, functions, and conditionals. Investigate different problem-solving techniques and discuss societal impacts of computing and the internet. In the second part of this course, design and create a capstone project you can share with friends and family.
+        starwars:
+          title: 'Yulduzlar Jangi: Kod bilan Galaktika qurish (JavaScript)'
+          description_short: Droidlarni dasturlashni o‘rganing va olis-olis galaktikada o‘z Star Wars o‘yiningizni yarating.
+          description_student: Droidlarni dasturlashni o‘rganing va olis-olis galaktikada o‘z Star Wars o‘yiningizni yarating.
+          description_teacher: Droidlarni dasturlashni o‘rganing va olis-olis galaktikada o‘z Star Wars o‘yiningizni yarating.
+        pre-express-2023:
+          description_short: 'Kichik yoshdagi o''quvchilar uchun informatika faniga kirish: bolalar bog''chasi va birinchi sinf uchun o''quv kurslarimizning eng saralarini birlashtiradi.'
+          description_student: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+          description_teacher: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+        dance:
+          title: Raqs bazmi (2018)
+          description_short: Keti Perri, Madonna, J. Balvin, Sia, Kit Urban, Siyara va yana 25 dan ziyod yulduzlar ishtiroki bilan!
+          description_student: Do‘stlaringiz bilan ulashish uchun o‘z Raqs bazmingizni dasturlang!
+          description_teacher: Do‘stlaringiz bilan ulashish uchun o‘z Raqs bazmingizni dasturlang!
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: Informatika asoslari kursidan barcha tushunchalarni o'rganing va o'z san'at asari, hikoya yoki o'yiningizni yarating.
+        nevada-standards-aligned-first-grade-2023:
+          description_short: Maktabgacha yoshdagi o‘quvchilar uchun kompyuter fanlariga kirish. (A kursiga o‘xshash, ammo tushunchalar chuqurroq o‘rganilgan).
+        code-break:
+          description_student: Maktablar yopilganda va o‘n millionlab o‘quvchilar uyda bo‘lganida, Code.org sayti Code Break - haftada jonli interaktiv sinfni ishga tushirmoqda, u yerda jamoamiz sizning bolalaringizga maktab yopiq paytda dars beradi va har hafta barcha qobiliyatli o‘quvchilarni jalb qilish uchun chaqiradi, hatto kompyutersizlarni ham. Qo‘shimcha ma'lumot Code.org/break. 13+ yoshlar uchun.
+          description_teacher: Maktablar yopilganda va o‘n millionlab o‘quvchilar uyda bo‘lganida, Code.org sayti Code Break - haftada jonli interaktiv sinfni ishga tushirmoqda, u yerda jamoamiz sizning bolalaringizga maktab yopiq paytda dars beradi va har hafta barcha qobiliyatli o‘quvchilarni jalb qilish uchun chaqiradi, hatto kompyutersizlarni ham. Qo‘shimcha ma'lumot Code.org/break. 13+ yoshlar uchun.
+        nevada-standards-aligned-third-grade-2023:
+          description_short: Learn about conditional statements. Create your own art, games, and even a dance party.
+        sports:
+          title: Code your own sports game
+          description_short: Mix and match across sports
+          description_student: Mix and match across sports
+          description_teacher: Mix and match across sports
+        basketball:
+          title: Choose your team and make a basketball game
+          description_short: Choose your team and make a basketball game
+          description_student: Choose your team and make a basketball game
+          description_teacher: Choose your team and make a basketball game
+        courseb-2023:
+          description_short: Maktabgacha yoshdagi o‘quvchilar uchun kompyuter fanlariga kirish. (A kursiga o‘xshash, ammo tushunchalar chuqurroq o‘rganilgan).
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        coursec-2023:
+          description_short: Informatika asoslarini o‘rganing va o‘z san'at asari, hikoya va o‘yinlaringizni yarating.
+          description_student: Create programs with sequencing, loops, and events. Translate your initials into binary, investigate different problem-solving techniques, and learn how to respond to cyberbullying. At the end of the course, create your very own game or story you can share!
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: Maktabgacha yoshdagilarni kompyuter fanlari bilan tanishtirish
+        dance-2019:
+          title: Dance Party
+          description_student: Do‘stlaringiz bilan ulashish uchun o‘z Raqs bazmingizni dasturlang!
+          description_teacher: Do‘stlaringiz bilan ulashish uchun o‘z Raqs bazmingizni dasturlang!
+        coursed-2023:
+          title: Kurs D (2021)
+          description_short: Learn about conditional statements. Create your own art, games, and even a dance party.
+        artist:
+          title: Rassom
+          description_short: Rassom bilan ajoyib rasmlar va dizayn chizing!
+          description_student: Rassom bilan ajoyib rasmlar va dizayn chizing!
+          description_teacher: Rassom bilan ajoyib rasmlar va dizayn chizing!
+        starwarsblocks:
+          title: 'Star Wars: Building a Galaxy With Code (Blockly)'
+          description_short: Droidlarni dasturlashni o‘rganing va olis-olis galaktikada o‘z Star Wars o‘yiningizni yarating.
+          description_student: Droidlarni dasturlashni o‘rganing va olis-olis galaktikada o‘z Star Wars o‘yiningizni yarating.
+          description_teacher: Droidlarni dasturlashni o‘rganing va olis-olis galaktikada o‘z Star Wars o‘yiningizni yarating.
+        coursea-2023:
+          description_short: Maktabgacha yoshdagilarni kompyuter fanlari bilan tanishtirish
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        coursea-2022:
+          description_short: Maktabgacha yoshdagilarni kompyuter fanlari bilan tanishtirish
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        express-2019:
+          title: Ekspress Kurs (2019)
+          description_short: 'Kompyuter fanlariga kirish: boshlang''ich o''quv dasturlarining eng saralarini birlashtiradi.'
+          description_student: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+          description_teacher: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+        minecraft:
+          title: Minecraft Dizayner
+          description_short: Minecraft-ning o'z versiyangizda hayvonlarni va boshqa Minecraft jonzotlarini dasturlab yarating.
+          description_student: Minecraft-ning o'z versiyangizda hayvonlarni va boshqa Minecraft jonzotlarini dasturlab yarating.
+          description_teacher: Minecraft-ning o'z versiyangizda hayvonlarni va boshqa Minecraft jonzotlarini dasturlab yarating.
+        coursef-2021:
+          description_short: Informatika asoslari kursidan barcha tushunchalarni o'rganing va o'z san'at asari, hikoya yoki o'yiningizni yarating.
+        hero:
+          title: 'Minecraft: Hero''s Journey'
+          description_short: Minecraft is back with a brand new activity for Hour of Code!
+          description_student: Minecraft Dasturlash soatiga yangi mashg‘ulotlar bilan qaytdi! Minecraft bo‘yicha kod bilan sayohat.
+          description_teacher: Minecraft Dasturlash soatiga yangi mashg‘ulotlar bilan qaytdi! Minecraft bo‘yicha kod bilan sayohat.
+        applab-intro:
+          title: Intro to App Lab
+          description_short: Create your own app in JavaScript using either block based programming or text. If you've already done some programming with blocks, take your skills to the next level.
+          description_student: Create your own app in JavaScript using either block based programming or text. If you've already done some programming with blocks, take your skills to the next level.
+          description_teacher: Create your own app in JavaScript using either block based programming or text. If you've already done some programming with blocks, take your skills to the next level.
+        oceans:
+          title: AI for Oceans
+        express-2022:
+          title: Ekspress Kurs (2020)
+          description_short: 'Kompyuter fanlariga kirish: boshlang''ich o''quv dasturlarining eng saralarini birlashtiradi.'
+          description_student: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+          description_teacher: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+        frozen:
+          title: Anna va Elza bilan kod yozing
+          description_short: Anna va Elza muzning sehri va go‘zalligini o‘rganayapti, ularga koddan foydalanib qo‘shilaylik.
+          description_student: Anna va Elza muzning sehrlari va go‘zalligini o‘rganayotganda ularga qo‘shilish uchun koddan foydalanamiz. Siz muzda uchish paytida qor parchalari va naqshlarini yaratasiz va qishning ajoyib joyini yaratasiz, so‘ngra do‘stlaringiz bilan baham ko‘rishingiz mumkin!
+          description_teacher: Anna va Elza muzning sehrlari va go‘zalligini o‘rganayotganda ularga qo‘shilish uchun koddan foydalanamiz. Siz muzda uchish paytida qor parchalari va naqshlarini yaratasiz va qishning ajoyib joyini yaratasiz, so‘ngra do‘stlaringiz bilan baham ko‘rishingiz mumkin!
+        express-2023:
+          title: Ekspress Kurs (2020)
+          description_short: 'Kompyuter fanlariga kirish: boshlang''ich o''quv dasturlarining eng saralarini birlashtiradi.'
+          description_student: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+          description_teacher: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+        aquatic:
+          title: 'Minecraft: Suvga sayohat'
+          description_short: Suv osti dunyosini kod bilan o‘rganish va qurish uchun ijodkorlik va muammolarni hal qilish qobiliyatingizdan foydalaning!
+          description_student: Minecraft is back with a brand new activity! Use your creativity and problem solving skills to explore and build underwater worlds with code.
+          description_teacher: Minecraft is back with a brand new activity! Use your creativity and problem solving skills to explore and build underwater worlds with code.
+        course4:
+          title: Kurs 4
+          description_short: Sikllar va parametrli funksiyalar kabi murakkab konsepsiyalar bilan dasturlarni yarating. Bu "Kurs 3"ning davomi.
+          description_student: 4-kurs 2- va 3-kurslarni o‘qib tugatgan o‘quvchilar uchun mo‘ljallangan. O‘quvchilar har bir muammoni hal qilishda bir nechta tushunchalarni birlashtirishni o‘rganib, murakkab masalalarni qanday yechishni o‘rganadilar. Ushbu kurs tugaguniga qadar o‘quvchilar bir nechta ko‘nikmalarni namoyish etishga imkon beradigan, jumladan, for sikllari va parametrli funksiyalar uchun dasturlarni yaratadilar. 4-8 sinflar uchun tavsiya etiladi.
+          description_teacher: 4-kurs 2- va 3-kurslarni o‘qib tugatgan o‘quvchilar uchun mo‘ljallangan. O‘quvchilar har bir muammoni hal qilishda bir nechta tushunchalarni birlashtirishni o‘rganib, murakkab masalalarni qanday yechishni o‘rganadilar. Ushbu kurs tugaguniga qadar o‘quvchilar bir nechta ko‘nikmalarni namoyish etishga imkon beradigan, jumladan, for sikllari va parametrli funksiyalar uchun dasturlarni yaratadilar. 4-8 sinflar uchun tavsiya etiladi.
+        csp5-virtual:
+          title: App Labda hodisalarga asoslangan holda dasturlash
+          description_short: Keng qamrovli, interaktiv dasturlar yaratish orqali JavaScriptda kompyuter dasturlashning asosiy tushunchalarini o‘rganasiz.
+          description_student: O‘zi ishlaydigan ushbu modul kompyuter dasturlashning asosiy tushunchalarini taqdim etadi, bu esa boy, interaktiv dasturlarni yaratish qobiliyatini ochib beradi. Ushbu bo‘lim JavaScriptni dasturlash tili sifatida, App Lab dasturlarni yaratish uchun dasturlash muhiti sifatida ishlatadi, ammo ushbu darslarda o‘rganilgan tushunchalar barcha dasturlash tillari va vositalarini qamrab oladi.
+          description_teacher: O‘zi ishlaydigan ushbu modul kompyuter dasturlashning asosiy tushunchalarini taqdim etadi, bu esa boy, interaktiv dasturlarni yaratish qobiliyatini ochib beradi. Ushbu bo‘lim JavaScriptni dasturlash tili sifatida, App Lab dasturlarni yaratish uchun dasturlash muhiti sifatida ishlatadi, ammo ushbu darslarda o‘rganilgan tushunchalar barcha dasturlash tillari va vositalarini qamrab oladi.
+        flappy:
+          title: Flappy o‘yinini dasturlash
+          description_short: O‘zingizning Flappy o‘yiningizni yarating!
+          description_student: O‘z o‘yiningizni 10 daqiqa ichida yaratishni xohlaysizmi? Flappy Code darsimizni sinab ko‘ring!
+          description_teacher: O‘z o‘yiningizni 10 daqiqa ichida yaratishni xohlaysizmi? Flappy Code darsimizni sinab ko‘ring!
+        mc:
+          title: Minecraft Sarguzashtchi
+          description_short: Minecraft dunyosini kod orqali o'rganing.
+          description_student: Stiv va Aleks Maynkraft olamida sayohat qilishlari uchun kod bloklaridan foydalaning.
+          description_teacher: Stiv va Aleks Maynkraft olamida sayohat qilishlari uchun kod bloklaridan foydalaning.
+        pre-express-2021:
+          description_short: 'Kichik yoshdagi o''quvchilar uchun informatika faniga kirish: bolalar bog''chasi va birinchi sinf uchun o''quv kurslarimizning eng saralarini birlashtiradi.'
+          description_student: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+          description_teacher: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+        course3:
+          title: Kurs 3
+          description_short: O‘yinlar va interaktiv hikoyalar dasturlashga yanada chuqurroq kirish. Bu "Kurs 2"ning davomi.
+          description_student: 3-kurs 2-kursni tugatgan talabalar uchun mo'ljallangan. Talabalar avvalgi kurslarda kiritilgan dasturlash mavzulariga yanada chuqurroq kirib, yanada murakkab muammolarga moslashuvchan yechimlar yaratadilar. Ushbu kurs oxirida talabalar boshqalarga ulashishi mumkin bo‘lgan interaktiv hikoyalar va o‘yinlar yaratadilar. 4-5-sinflar uchun tavsiya etiladi.
+          description_teacher: 3-kurs 2-kursni tugatgan talabalar uchun mo'ljallangan. Talabalar avvalgi kurslarda kiritilgan dasturlash mavzulariga yanada chuqurroq kirib, yanada murakkab muammolarga moslashuvchan yechimlar yaratadilar. Ushbu kurs oxirida talabalar boshqalarga ulashishi mumkin bo‘lgan interaktiv hikoyalar va o‘yinlar yaratadilar. 4-5-sinflar uchun tavsiya etiladi.
+        coursed-2021:
+          title: Kurs D (2021)
+          description_short: Learn about conditional statements. Create your own art, games, and even a dance party.
+        courseb-2021:
+          description_short: Maktabgacha yoshdagi o‘quvchilar uchun kompyuter fanlariga kirish. (A kursiga o‘xshash, ammo tushunchalar chuqurroq o‘rganilgan).
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        coursea-2021:
+          description_short: Maktabgacha yoshdagilarni kompyuter fanlari bilan tanishtirish
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        coursec-2021:
+          description_short: Informatika asoslarini o‘rganing va o‘z san'at asari, hikoya va o‘yinlaringizni yarating.
+          description_student: Create programs with sequencing, loops, and events. Translate your initials into binary, investigate different problem-solving techniques, and learn how to respond to cyberbullying. At the end of the course, create your very own game or story you can share!
+        course2:
+          title: Kurs 2
+          description_short: O‘qishni biladiganlar uchun kompyuter fanlariga kirish
+          description_student: Dastlab dasturlash tajribasiga ega bo‘lmagan va o‘qishni biladigan o‘quvchilar uchun 2-kursdan boshlang. Ushbu kursda o‘quvchilar muammolarni hal qilish uchun dasturlar tuzadilar va ular bilan baham ko‘rishlari mumkin bo‘lgan interaktiv o‘yinlar yaratishadi yoki shaxsiy tajriba orttirishadi. 2-5 sinflar uchun mo‘ljallangan.
+          description_teacher: Dastlab dasturlash tajribasiga ega bo‘lmagan va o‘qishni biladigan o‘quvchilar uchun 2-kursdan boshlang. Ushbu kursda o‘quvchilar muammolarni hal qilish uchun dasturlar tuzadilar va ular bilan baham ko‘rishlari mumkin bo‘lgan interaktiv o‘yinlar yaratishadi yoki shaxsiy tajriba orttirishadi. 2-5 sinflar uchun mo‘ljallangan.
+        csd3-virtual:
+          title: Game Lab (O'yin laboratoriyasi)ga erkin grafik asosida kirish
+          description_short: " Learn to program animations, interactive art, and games in Game Lab."
+          description_student: Game Labda animatsiyalar, interaktiv san'at va o‘yinlarni dasturlashtirasiz. Oddiy shakllardan boshlang va kompyuter olimlari har kuni foydalanadigan dizayn dasturlari bilan bir xil dasturiy tushunchalardan foydalanib, spraytga asoslangan yanada murakkab animatsiyalar va o‘yinlarni yarating. Yakuniy loyihada siz shaxsiylashtirilgan, interaktiv dasturni ishlab chiqasiz.
+          description_teacher: Game Labda animatsiyalar, interaktiv san'at va o‘yinlarni dasturlashtirasiz. Oddiy shakllardan boshlang va kompyuter olimlari har kuni foydalanadigan dizayn dasturlari bilan bir xil dasturiy tushunchalardan foydalanib, spraytga asoslangan yanada murakkab animatsiyalar va o‘yinlarni yarating. Yakuniy loyihada siz shaxsiylashtirilgan, interaktiv dasturni ishlab chiqasiz.
+        interactive-games-animations-2024:
+          description_student: Unit 3 bo'limida siz Game Labda animatsiyalar, interaktiv san'at va o‘yinlarni dasturlashtirasiz. Oddiy shakllardan boshlang va kompyuter olimlari har kuni foydalanadigan dizayn dasturlari bilan bir xil dasturiy tushunchalardan foydalanib, spraytga asoslangan yanada murakkab animatsiyalar va o‘yinlarni yarating. Yakuniy loyihada siz shaxsiylashtirilgan, interaktiv dasturni ishlab chiqasiz.
+        course1:
+          title: Kurs 1
+          description_short: Kichik yoshdagilarni kompyuter fanlari bilan tanishtirish
+          description_student: Endi boshlayotganlar uchun 1-kursdan boshlang. O‘quvchilar boshqalar bilan aloqa qilishga, muammolarni hal qilish ko‘nikmalarini rivojlantirishga va qiyin vazifalarni bajarishda davom etishni o‘rganishga yordam beradigan kompyuter dasturlarini yaratadilar. Ushbu kurs oxirida o‘quvchilar boshqalar bilan baham ko‘rishlari mumkin bo‘lgan o‘zlarining o‘yinlari yoki shaxsiy tajribalariga ega bo‘ladilar. K-1 sinflari uchun mo‘ljallangan.
+          description_teacher: Endi boshlayotganlar uchun 1-kursdan boshlang. O‘quvchilar boshqalar bilan aloqa qilishga, muammolarni hal qilish ko‘nikmalarini rivojlantirishga va qiyin vazifalarni bajarishda davom etishni o‘rganishga yordam beradigan kompyuter dasturlarini yaratadilar. Ushbu kurs oxirida o‘quvchilar boshqalar bilan baham ko‘rishlari mumkin bo‘lgan o‘zlarining o‘yinlari yoki shaxsiy tajribalariga ega bo‘ladilar. K-1 sinflari uchun mo‘ljallangan.
+        coursef-2024:
+          description_short: Informatika asoslari kursidan barcha tushunchalarni o'rganing va o'z san'at asari, hikoya yoki o'yiningizni yarating.
+        pre-express-2024:
+          description_short: 'Kichik yoshdagi o''quvchilar uchun informatika faniga kirish: bolalar bog''chasi va birinchi sinf uchun o''quv kurslarimizning eng saralarini birlashtiradi.'
+          description_student: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+          description_teacher: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+        20-hour:
+          title: Accelerated Intro to CS Course
+          description_short: Ushbu 20 soatlik kurs 2-4 kurslarda o‘tiladigan asosiy kompyuter fanlari va dasturlash tushunchalarini qamrab oladi.
+          description_student: Ushbu 20 soatlik kurs 2-4 kurslarda o‘tiladigan asosiy kompyuter fanlari va dasturlash tushunchalarini qamrab oladi. Kurs 10-18 yoshlilar uchun mo'ljallangan. To‘liq tajriba uchun 2-4 kurslarni o‘ting!
+          description_teacher: Ushbu 20 soatlik kurs 2-4 kurslarda o‘tiladigan asosiy kompyuter fanlari va dasturlash tushunchalarini qamrab oladi. Kurs 10-18 yoshlilar uchun mo'ljallangan. To‘liq tajriba uchun 2-4 kurslarni o‘ting!
+        express-2021:
+          title: Ekspress Kurs (2020)
+          description_short: 'Kompyuter fanlariga kirish: boshlang''ich o''quv dasturlarining eng saralarini birlashtiradi.'
+          description_student: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+          description_teacher: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+        coursec-2024:
+          description_short: Informatika asoslarini o‘rganing va o‘z san'at asari, hikoya va o‘yinlaringizni yarating.
+          description_student: Create programs with sequencing, loops, and events. Translate your initials into binary, investigate different problem-solving techniques, and learn how to respond to cyberbullying. At the end of the course, create your very own game or story you can share!
+        courseb-2024:
+          description_short: Maktabgacha yoshdagi o‘quvchilar uchun kompyuter fanlariga kirish. (A kursiga o‘xshash, ammo tushunchalar chuqurroq o‘rganilgan).
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        coursed-2024:
+          description_short: Learn about conditional statements. Create your own art, games, and even a dance party.
+        coursea-2024:
+          description_short: Maktabgacha yoshdagilarni kompyuter fanlari bilan tanishtirish
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        express-2024:
+          description_short: 'Kompyuter fanlariga kirish: boshlang''ich o''quv dasturlarining eng saralarini birlashtiradi.'
+          description_student: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+          description_teacher: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+        hourofcode:
+          title: Klassik labirint
+          description_short: Ko‘plab ajoyib personajlar bilan kompyuter savodxonligi asoslarini sinab ko‘ring!
+          description_student: '"Angry Birds", "Plants vs Zombies" va "Ice Age" o‘yinidagi Skrat personajlari bilan kompyuter savodxonligi asoslarini sinab ko‘ring!'
+          description_teacher: '"Angry Birds", "Plants vs Zombies" va "Ice Age" o‘yinidagi Skrat personajlari bilan kompyuter savodxonligi asoslarini sinab ko‘ring!'
+        coursea-2018:
+          title: Kurs A (2018)
+          description_short: Maktabgacha yoshdagilarni kompyuter fanlari bilan tanishtirish
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+          description_teacher: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        coursee-2018:
+          title: Course E (2018)
+          description_short: Review concepts in Courses C & D, then go further by learning functions.
+          description_student: Start coding with algorithms, loops, conditionals, and events and then you’ll move on functions. In the second part of this course, design and create a capstone project you can share with your friends and family.
+          description_teacher: Start coding with algorithms, loops, conditionals, and events and then you’ll move on functions. In the second part of this course, design and create a capstone project you can share with your friends and family.
+        coursed-2018:
+          title: Kurs D (2018)
+          description_short: Learn about conditional statements and create your own art, story or game.
+          description_student: O‘quvchilar ichma-ich sikllar, while sikllari, shart operatorlari va hodisalar haqida tushunchalarni rivojlantiradi. Kodlashdan tashqari, o‘quvchilar raqamli fuqarolik to‘g‘risida ma'lumot olishadi.
+          description_teacher: O‘quvchilar ichma-ich sikllar, while sikllari, shart operatorlari va hodisalar haqida tushunchalarni rivojlantiradi. Kodlashdan tashqari, o‘quvchilar raqamli fuqarolik to‘g‘risida ma'lumot olishadi.
+        coursef-2019:
+          title: Kurs F (2019)
+          description_short: Informatika asoslari kursidan barcha tushunchalarni o'rganing va o'z san'at asari, hikoya yoki o'yiningizni yarating.
+          description_student: Learn to use different kinds of loops, events, functions, and conditionals. Investigate different problem-solving techniques and discuss societal impacts of computing and the internet. In the second part of this course, design and create a capstone project you can share with friends and family.
+          description_teacher: Learn to use different kinds of loops, events, functions, and conditionals. Investigate different problem-solving techniques and discuss societal impacts of computing and the internet. In the second part of this course, design and create a capstone project you can share with friends and family.
+        courseb-2019:
+          title: Kurs B (2019)
+          description_short: Maktabgacha yoshdagi o‘quvchilar uchun kompyuter fanlariga kirish. (A kursiga o‘xshash, ammo tushunchalar chuqurroq o‘rganilgan).
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+          description_teacher: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        coursec-2019:
+          title: Kurs C (2019)
+          description_short: Informatika asoslarini o‘rganing va o‘z san'at asari, hikoya va o‘yinlaringizni yarating.
+          description_student: Create programs with sequencing, loops, and events. Translate your initials into binary, investigate different problem-solving techniques, and learn how to respond to cyberbullying. At the end of the course, create your very own game or story you can share!
+          description_teacher: Create programs with sequencing, loops, and events. Translate your initials into binary, investigate different problem-solving techniques, and learn how to respond to cyberbullying. At the end of the course, create your very own game or story you can share!
+        coursee-2019:
+          title: Kurs E (2019)
+          description_short: Review concepts in Courses C & D, then go further by learning functions.
+          description_student: Start coding with algorithms, loops, conditionals, and events and then you’ll move on functions. In the second part of this course, design and create a capstone project you can share with your friends and family.
+          description_teacher: Start coding with algorithms, loops, conditionals, and events and then you’ll move on functions. In the second part of this course, design and create a capstone project you can share with your friends and family.
+        coursef-2018:
+          title: Kurs F (2018)
+          description_short: Informatika asoslari kursidan barcha tushunchalarni o'rganing va o'z san'at asari, hikoya yoki o'yiningizni yarating.
+          description_student: Learn to use different kinds of loops, events, functions, and conditionals. Investigate different problem-solving techniques and discuss societal impacts of computing and the internet. In the second part of this course, design and create a capstone project you can share with friends and family.
+          description_teacher: Learn to use different kinds of loops, events, functions, and conditionals. Investigate different problem-solving techniques and discuss societal impacts of computing and the internet. In the second part of this course, design and create a capstone project you can share with friends and family.
+        coursec-2018:
+          title: Kurs C (2018)
+          description_short: Informatika asoslarini o‘rganing va o‘z san'at asari, hikoya va o‘yinlaringizni yarating.
+          description_student: Create programs with sequencing, loops, and events. Translate your initials into binary, investigate different problem-solving techniques, and learn how to respond to cyberbullying. At the end of the course, create your very own game or story you can share!
+          description_teacher: Create programs with sequencing, loops, and events. Translate your initials into binary, investigate different problem-solving techniques, and learn how to respond to cyberbullying. At the end of the course, create your very own game or story you can share!
+        coursed-2019:
+          title: Kurs D (2019)
+          description_short: Learn about conditional statements. Create your own art, games, and even a dance party.
+          description_student: Talabalar sikllar, shartli operatorlar va hodisalar to'g'risida tushunchalarini rivojlantiradilar. Kodlashdan tashqari talabalar raqamli fuqarolik to'g'risida ma'lumot olishadi.
+          description_teacher: Talabalar sikllar, shartli operatorlar va hodisalar to'g'risida tushunchalarini rivojlantiradilar. Kodlashdan tashqari talabalar raqamli fuqarolik to'g'risida ma'lumot olishadi.
+        coursef-2020:
+          title: Kurs F (2020)
+          description_short: Informatika asoslari kursidan barcha tushunchalarni o'rganing va o'z san'at asari, hikoya yoki o'yiningizni yarating.
+          description_student: Learn to use different kinds of loops, events, functions, and conditionals. Investigate different problem-solving techniques and discuss societal impacts of computing and the internet. In the second part of this course, design and create a capstone project you can share with friends and family.
+          description_teacher: Learn to use different kinds of loops, events, functions, and conditionals. Investigate different problem-solving techniques and discuss societal impacts of computing and the internet. In the second part of this course, design and create a capstone project you can share with friends and family.
+        courseb-2018:
+          title: Kurs B (2018)
+          description_short: Maktabgacha yoshdagi o‘quvchilar uchun kompyuter fanlariga kirish. (A kursiga o‘xshash, ammo tushunchalar chuqurroq o‘rganilgan).
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+          description_teacher: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        coursea-2019:
+          title: Kurs A (2019)
+          description_short: Maktabgacha yoshdagilarni kompyuter fanlari bilan tanishtirish
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+          description_teacher: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        coursee-2020:
+          title: Kurs E (2020)
+          description_short: Review concepts in Courses C & D, then go further by learning functions.
+          description_student: Start coding with algorithms, loops, conditionals, and events and then you’ll move on functions. In the second part of this course, design and create a capstone project you can share with your friends and family.
+          description_teacher: Start coding with algorithms, loops, conditionals, and events and then you’ll move on functions. In the second part of this course, design and create a capstone project you can share with your friends and family.
+        coursed-2020:
+          title: Kurs D (2020)
+          description_short: Learn about conditional statements. Create your own art, games, and even a dance party.
+          description_student: Talabalar sikllar, shartli operatorlar va hodisalar to'g'risida tushunchalarini rivojlantiradilar. Kodlashdan tashqari talabalar raqamli fuqarolik to'g'risida ma'lumot olishadi.
+          description_teacher: Talabalar sikllar, shartli operatorlar va hodisalar to'g'risida tushunchalarini rivojlantiradilar. Kodlashdan tashqari talabalar raqamli fuqarolik to'g'risida ma'lumot olishadi.
+        coursea-2017:
+          title: Kurs A
+          description_short: Maktabgacha yoshdagilarni kompyuter fanlari bilan tanishtirish
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+          description_teacher: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        coursee-2017:
+          title: Kurs E
+          description_short: C va D kurslaridagi tushunchalarni tezkor o‘ting, so‘ng funksiyalar bilan davom eting.
+          description_student: Start coding with algorithms, loops, conditionals, and events and then you’ll move on functions. In the second part of this course, design and create a capstone project you can share with your friends and family.
+          description_teacher: Start coding with algorithms, loops, conditionals, and events and then you’ll move on functions. In the second part of this course, design and create a capstone project you can share with your friends and family.
+        coursef-2022:
+          description_short: Informatika asoslari kursidan barcha tushunchalarni o'rganing va o'z san'at asari, hikoya yoki o'yiningizni yarating.
+        courseb-2017:
+          title: Kurs B
+          description_short: Maktabgacha yoshdagi o'quvchilar uchun kompyuter fanlariga kirish. (A kursiga o'xshash, ammo kattaroq yoshdagi o'quvchilar uchun xilma-xillik bilan).
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+          description_teacher: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        coursec-2017:
+          title: Kurs C
+          description_short: Informatika asoslarini o‘rganing va o‘z san'at asari, hikoya va o‘yinlaringizni yarating.
+          description_student: Create programs with sequencing, loops, and events. Translate your initials into binary, investigate different problem-solving techniques, and learn how to respond to cyberbullying. At the end of the course, create your very own game or story you can share!
+          description_teacher: Create programs with sequencing, loops, and events. Translate your initials into binary, investigate different problem-solving techniques, and learn how to respond to cyberbullying. At the end of the course, create your very own game or story you can share!
+        coursed-2017:
+          title: Kurs D
+          description_short: C kursidan tushunchalarni tezkor o‘rganib oling, so‘ngra algoritmlar, ichma-ich sikllar, shartli bayonotlar va boshqalar bilan o‘rganishni davom eting.
+          description_student: Algoritmlarni, jamlangan sikllarni, while siklini, shart operatorlari va hodisalarni o‘z ichiga olgan yangi kodlash tushunchalarini o‘rganing. Taqdim qilishingiz mumkin bo‘lgan o‘zingizning o‘yiningiz yoki hikoyangizni yaratishdan oldin raqamli fuqarolik haqida ma'lumot oling.
+          description_teacher: Algoritmlarni, jamlangan sikllarni, while siklini, shart operatorlari va hodisalarni o‘z ichiga olgan yangi kodlash tushunchalarini o‘rganing. Taqdim qilishingiz mumkin bo‘lgan o‘zingizning o‘yiningiz yoki hikoyangizni yaratishdan oldin raqamli fuqarolik haqida ma'lumot oling.
+        courseb-2022:
+          description_short: Maktabgacha yoshdagi o‘quvchilar uchun kompyuter fanlariga kirish. (A kursiga o‘xshash, ammo tushunchalar chuqurroq o‘rganilgan).
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        courseb-2020:
+          title: Kurs B (2020)
+          description_short: Maktabgacha yoshdagi o‘quvchilar uchun kompyuter fanlariga kirish. (A kursiga o‘xshash, ammo tushunchalar chuqurroq o‘rganilgan).
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+          description_teacher: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        coursec-2020:
+          title: Kurs C (2020)
+          description_short: Informatika asoslarini o‘rganing va o‘z san'at asari, hikoya va o‘yinlaringizni yarating.
+          description_student: Create programs with sequencing, loops, and events. Translate your initials into binary, investigate different problem-solving techniques, and learn how to respond to cyberbullying. At the end of the course, create your very own game or story you can share!
+          description_teacher: Create programs with sequencing, loops, and events. Translate your initials into binary, investigate different problem-solving techniques, and learn how to respond to cyberbullying. At the end of the course, create your very own game or story you can share!
+        coursec-2022:
+          description_short: Informatika asoslarini o‘rganing va o‘z san'at asari, hikoya va o‘yinlaringizni yarating.
+          description_student: Create programs with sequencing, loops, and events. Translate your initials into binary, investigate different problem-solving techniques, and learn how to respond to cyberbullying. At the end of the course, create your very own game or story you can share!
+        coursea-2020:
+          title: Kurs A (2020)
+          description_short: Maktabgacha yoshdagilarni kompyuter fanlari bilan tanishtirish
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+          description_teacher: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        course-e-2018:
+          title: Course E 2018 (Outdated!)
+        course-f-2018:
+          title: Course F 2018 (Outdated)
+        coursef-2022-pilot:
+          description_short: Informatika asoslari kursidan barcha tushunchalarni o'rganing va o'z san'at asari, hikoya yoki o'yiningizni yarating.
+        pre-express-2017:
+          title: Maktabgacha yoshdagilar uchun tezkor kurs
+          description_short: 'Kichik yoshdagi o''quvchilar uchun informatika faniga kirish: bolalar bog''chasi va birinchi sinf uchun o''quv kurslarimizning eng saralarini birlashtiradi.'
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+          description_teacher: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        pre-express-2018:
+          title: Pre-reader Express (2018)
+          description_short: 'Kichik yoshdagi o''quvchilar uchun informatika faniga kirish: bolalar bog''chasi va birinchi sinf uchun o''quv kurslarimizning eng saralarini birlashtiradi.'
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+          description_teacher: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        pre-express-2020:
+          description_short: 'Kichik yoshdagi o''quvchilar uchun informatika faniga kirish: bolalar bog''chasi va birinchi sinf uchun o''quv kurslarimizning eng saralarini birlashtiradi.'
+          description_student: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+          description_teacher: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+        express-2017:
+          title: Ekspress Kurs
+          description_short: 'Kompyuter fanlariga kirish: boshlang''ich o''quv dasturlarining eng saralarini birlashtiradi.'
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+          description_teacher: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        express-2018:
+          title: Ekspress Kurs
+          description_short: 'Kompyuter fanlariga kirish: boshlang''ich o''quv dasturlarining eng saralarini birlashtiradi.'
+          description_student: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+          description_teacher: Kompyuter fanlari va Internet xavfsizligi asoslarini o‘rganing. Kurs oxirida ulashish mumkin bo‘lgan o‘z o‘yin yoki hikoyangizni yarating.
+        pre-express-2022:
+          description_short: 'Kichik yoshdagi o''quvchilar uchun informatika faniga kirish: bolalar bog''chasi va birinchi sinf uchun o''quv kurslarimizning eng saralarini birlashtiradi.'
+          description_student: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+          description_teacher: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+        pre-express-2019:
+          title: Pre-reader Express (2019)
+          description_short: 'Kichik yoshdagi o''quvchilar uchun informatika faniga kirish: bolalar bog''chasi va birinchi sinf uchun o''quv kurslarimizning eng saralarini birlashtiradi.'
+          description_student: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+          description_teacher: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+        express-2020:
+          title: Ekspress Kurs (2020)
+          description_short: 'Kompyuter fanlariga kirish: boshlang''ich o''quv dasturlarining eng saralarini birlashtiradi.'
+          description_student: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+          description_teacher: Quyidagi darslarni bor g‘ayratingiz bilan uringan holda kompyuter fanini o‘rganing! Kompyuter dasturlarini yaratishni, muammolarni hal qilish ko‘nikmalarini rivojlantirishni va qiziqarli muammolarni hal qilishni o‘rganing! Do‘stlaringiz, oilangiz va o‘qituvchilaringiz bilan ulashish uchun o‘yinlar va ijodiy loyihalar qiling.
+        coursea-2025:
+          title: Kurs A
+        courseb-2025:
+          title: Kurs B
+        coursec-2025:
+          title: Kurs C
+        coursed-2025:
+          title: Kurs D
+        coursee-2025:
+          title: Kurs E
+        coursef-2025:
+          title: Kurs F
+        express-2025:
+          title: Ekspress
+        interactive-games-animations-2025:
+          description_student: Unit 3 bo'limida siz Game Labda animatsiyalar, interaktiv san'at va o‘yinlarni dasturlashtirasiz. Oddiy shakllardan boshlang va kompyuter olimlari har kuni foydalanadigan dizayn dasturlari bilan bir xil dasturiy tushunchalardan foydalanib, spraytga asoslangan yanada murakkab animatsiyalar va o‘yinlarni yarating. Yakuniy loyihada siz shaxsiylashtirilgan, interaktiv dasturni ishlab chiqasiz.
+        design-process-2025:
+          description_teacher: Unit 4 introduces the broader social impacts of computing. Through a series of design challenges, you will learn how to better understand the needs of others while developing a solution to a problem. The second half of the unit consists of an iterative team project, during which teams have the opportunity to identify a need that they care about, prototype solutions both on paper and in App Lab, and test solutions with real users to get feedback and drive further iteration.
+        data-society-2025:
+          description_short: Learn how people use computers to solve data problems.
+          description_student: 5-bo‘lim ma'lumotlarning muammolarni hal qilishdagi ahamiyati haqida va bu jarayonda kompyuterlarning qanday yordam berishini ko‘rsatib beradi. Birinchi bobda kompyuterda ma'lumotlarni aks ettirish uchun foydalaniladigan turli xil tizimlar va ulardan foydalanish natijasida yuzaga keladigan qiyinchiliklar va almashinuvlar ko‘rib chiqilgan. Ikkinchi bobda siz ma'lumotlar to‘plamlari muammolarni hal qilishda qanday foydalanilishini va kompyuterlar ushbu jarayonning bosqichlarini avtomatlashtirishda qanday yordam berishini bilib olasiz. Ma'lumotlar muammosini hal qilish jarayonini siz tanlagan sohaga qanday tatbiq etish mumkinligini ko‘rib chiqish bilan bob yakunlanadi.
+        csp3-research-mxghyt:
+          title: CSP Unit 3 - Intro to Programming (subgoals)
+          description_short: Learn the basics of programming in JavaScript through a top-down design approach using classic turtle drawing.
+    resources:
+      curriculum/csd/2017:
+        name: Curriculum
+      teacher_forum_6/csd/2017:
+        name: O‘qituvchilar forumi
+      curriculum/csd/2018:
+        name: Curriculum
+      teacher_forum_6/csd/2018:
+        name: O‘qituvchilar forumi
+      curriculum/csd/2019:
+        name: Curriculum
+      teacher_forum/csd/2019:
+        name: O‘qituvchilar forumi
+      curriculum/csd/2020:
+        name: Curriculum
+      teacher_forum/csd/2020:
+        name: O‘qituvchilar forumi

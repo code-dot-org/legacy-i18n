@@ -1,0 +1,79 @@
+{
+  "fa-IR": {
+    "data": {
+      "panels": {
+        "music-jam-panels-ai": {
+          "music_ai_panels_aibeatblock-2590f59d-fc81-460c-8499-036f2a1f5b60": "با اضافه کردن چهار ضرب شروع کنید. ",
+          "music_ai_panels_aibeatblock-6678c7d9-3f09-4960-9113-548c9cfb156e": "با استفاده از هوش مصنوعی، ضرب خودتان را بسازید. ",
+          "music_ai_panels_aibeatblock-dbb9516c-1147-4f1e-951a-4ef7e00c129f": "هوش مصنوعی بر اساس انتخاب‌های آغازین شما، ضرب‌های بیشتری ایجاد می‌کند. ",
+          "music_ai_panels_aibeatblock_1-c7b18f33-4cd4-40e8-8904-42ec59b8c427": "چطور کار می‌کند؟\n\nهوش مصنوعی با الگوهای درام مختلفی آموزش دیده و می‌تواند پیش‌بینی کند که در ادامه، چه چیزی خواهد آمد. ",
+          "music_ai_panels_function-973d8506-2906-4bdf-96c6-e08d64b1e677": "می‌توانید از هوش مصنوعی برای تولید ضرب‌های جدید استفاده کنید!"
+        },
+        "music-jam-panels-ai-temperature": {
+          "music_ai_panels_aibeatblock-d2ba442b-68e2-47f1-abd5-15c49f5d243c": "دمای بالا باعث می‌شود که هوش مصنوعی، صداهای شگفت‌انگیزتری تولید کند.",
+          "music_ai_panels_aibeatblock_temperature_1-10253ec1-46f6-4286-a421-f54b336a2489": "دمای‌های مختلف را امتحان کنید و ببینید چه اتفاقی می‌افتد!",
+          "music_ai_panels_aibeatblock_temperature_1-217131e9-522c-4f14-8fd4-0873ac2c1c75": "الان می‌توانید دمای هوش مصنوعی را تغییر دهید تا پیش‌بینی‌های آن خلاقانه‌تر شود. ",
+          "music_ai_panels_aibeatblock_temperature_3-4a5ea7cb-f73e-4ee8-9cf0-7c6681166f71": "دمای پایین باعث می‌شود هوش مصنوعی نزدیک به چیزی که شما شروع کرده‌اید، باقی بماند. "
+        },
+        "music-jam-panels-functions": {
+          "music_ai_panels_function_2-4c0067c6-4389-4f22-9bb1-9e80df2d3cf6": "برای استفاده از تابع، آن را از بلوک «هنگام اجرا» فراخوانی کنید.",
+          "music_ai_panels_function_2-c8877cb4-6e4a-4df6-8f35-d07d428a37ed": "در مرحله بعد، یک **تابع** خواهید دید. تابع، یک قطعه کد با هدفی مشخص است.\n\nبه تفاوت آن با «هنگام اجرا» توجه کنید. "
+        },
+        "music-jam-panels-outro": {
+          "music_ai_panels_function-973d8506-2906-4bdf-96c6-e08d64b1e677": "وای! شما الان از توابع در کد خود استفاده کردید.\nاکنون شبیه به یک کدنویس حرفه‌ای هستید!",
+          "music_ai_panels_function-f164a0ad-f4a0-4fb7-a4a4-a0269980b587": "در دانشگاه، علوم رایانه خواندم و در مسابقات کدنویسی شرکت کردم.",
+          "music_ai_panels_function_orlando_1-3f60bf55-4eee-4e42-ac18-3250154cb9ad": "آنها فرایند خلاقانه من را تقویت می‌کنند!",
+          "music_ai_panels_function_orlando_1-6aa299b0-1069-49c8-817f-b450316e3ce7": "اگر به کدنویسی ادامه دهید، ممکن است روزی شما هم چیزی بسازید که به دست میلیون‌ها نفر برسد!",
+          "music_ai_panels_function_orlando_1-f035b103-9b30-4dfa-a757-f2a2c37c61bc": "امروز، کد من موسیقی را به گوش میلیون‌ها شنونده در سراسر جهان می‌رساند.",
+          "music_ai_panels_function_orlando_3-2ab47291-490a-409a-87e7-22b140c0a9f3": "در نوجوانی عاشق گوش‌دادن به موسیقی بودم.",
+          "music_ai_panels_function_orlando_3-37c593a7-2cf3-44e3-9b22-f8a2de64646f": "توابع به من این امکان را می‌دهند با بلوک‌های کوچک کد، پروژه‌های بزرگی بسازم.",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "من هم به‌عنوان یک مهندس نرم‌افزار، همیشه از توابع استفاده می‌کنم."
+        },
+        "music-jam-panels-playtogether": {
+          "music_ai_panels_playtogether_1-91e352ba-fc4d-4157-96c8-ed0141f3387d": "الان، درباره شنوندگان موسیقی مطالعه‌ می‌کنم تا درباره‌ چیزهایی که دوست دارند و چیزهایی که دوست ندارند، یاد بگیرم.",
+          "music_ai_panels_playtogether_1-c6032955-4743-4312-b604-df28a462dd77": "من از این دانش، و نیز تخیلم، برای ارائه راه‌حل‌های خلاقانه استفاده می‌کنم.",
+          "music_ai_panels_playtogether_3-3f141e1d-8f98-458f-ab5e-d64387c3b87e": "در دانشگاه، تاریخ خواندم تا مردم را بهتر درک کنم.",
+          "music_ai_panels_playtogether_3-b01a9362-2f56-4898-b3d6-983fe3eb598b": "من با کدنویس‌ها برای ساخت محصولات جالب همکاری می‌کنم. من مدیر محصول هستم.",
+          "music_ai_panels_playtogether_3-fa7e7e9c-4ae6-45a7-8248-bef386648cff": "آفرین! شما الان اولین خطوط کد خود را نوشتید.",
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "در مرحله بعد، با ترکیب صداهای مختلف، خلاقیت به خرج خواهید داد. "
+        },
+        "music_lab_intro_panels_start2": {
+          "musiclab_intro_panels_start_v2-415ec56a-f841-421b-adff-b680e8d4ca35": "#### ✨ به Music Lab خوش آمدید ✨\n\nبرای آهنگسازی با کد آماده شوید! ",
+          "musiclab_intro_panels_start_v2-623c36d1-b475-414b-8e2f-da7d27012391": "### تغییر صدا\n\nبرای دسترسی به کتابخانه صداها روی بلوک صدا کلیک کن . \n\nهر صدایی را که دوست داری انتخاب کن!",
+          "musiclab_intro_panels_start_v2-d2e2064a-8f39-452f-81f5-aab175d5a165": "#### استفاده از دوره آموزشی\n\n<p style=\"color: black;\"><span style=\"color: #009EB0;\">→</span> 1. دستورالعمل ها را بخوانید.</p>\n\n<p style=\"color: black;\"><span style=\"color: #ED6060;\">→</span> 2. بلوک ها را به فضای کاری بکشید.</p>\n\n<p style=\"color: black;\"><span style=\"color: #FFA400;\">→</span> 3. ▶ اجرا را برای شروع آهنگتان بزنید.</p>\n\n<p style=\"color: black;\"><span style=\"color: #9660BF;\">→</span>  4. برای سطح بعدی ادامه بزنید.</p>"
+        },
+        "musiclab_intro_panels_end_2": {
+          "musiclab_intro_panels_end-70b08fdd-abbf-42bb-bdc9-d406bb513faf": "#### نوبت شما است!\n\nچیزهای جدید بیشتری را در جعبه‌ابزار خواهید دید، از جمله:\n\n-   بلوک بیت‌‌ساز\n-   جلوه‌های صوتی مانند ریورب و فیلتر\n-   یک بلوک سینتسایزر\n-   یک بلوک برای تصادفی‌کردن آهنگ‌های نواخته شده\n\n بزنید بریم!"
+        },
+        "musiclab_intro_panels_function_2": {
+          "musiclab_intro_panels_function-b2da9c67-9c99-42b2-9c72-c2e576663899": "یک ویژگی جالب در Music Lab این است که می‌توانید مجموعه‌ای از بلوک‌ها را برداری و آنها را در بلوک خود قرار دهی. در کدنویسی به این کار ساخت _تابع_ گفته می‌شود.",
+          "musiclab_intro_panels_function-e62e1783-6e0c-4dfb-9300-5dd081a80614": "می‌توانی با استفاده از بلوکی که نام مشابه دارد، تابع جدید خود را «فراخوانی» کنی، مثل این."
+        },
+        "musiclab_intro_panels_start_2": {
+          "musiclab_intro_panels_start-421d64b2-c4db-42cb-ac1f-de66a4d22fa7": "#### به Music Lab خوش آمدی!\n\nMusic Lab به تو امکان میکس، ریمیکس و حتی اجرای موسیقی را با استفاده از کد می‌دهد. اگر در مورد کد یا حتی موسیقی اطلاعات زیادی نداری نگران نباش! تنها چیزی که نیاز داری کمی زمان و کنجکاوی برای بروز خلاقیت‌هایت است."
+        },
+        "musiclab_tutorial_panels_function": {
+          "musiclab_intro_panels_function_pdx-952b5575-5487-40c6-8a7e-4e37339d81d3": "### از تابع جدیدت استفاده کن!\n\nاکنون می‌توانی هر زمان که خواستی از تابع جدیدت استفاده کنی، تنها کافیست بلوک را با نام تابع خود انتخاب کنی.\n\nزمانی که دکمه اجرا را فشار دهی این بلوک جدید تابع را **فراخوانی** می‌کند.",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "### توابع\n\nیک **تابع** برای پخش یک قطعه کد خاص در زمانی که فراخوانی می‌شود درست کن. \n\n**اولین** تابع خودت را با استفاده از صداهای مورد علاقه‌ات بساز."
+        },
+        "musiclab_tutorial_panels_notes": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### ملودی خودت را بساز!\n\nاز بلوک **پخش نت‌ها** استفاده کنید برای درست کردن ملودی استفاده کن.",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "### ضرب‌های خودت را بساز!\n\nاز بلوک **پخش درام‌ها** برای ترکیب ضرب‌ها استفاده کن.\n\nخوش بگذرد!"
+        },
+        "musiclab_tutorial_panels_playtogether": {
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "### همزمان پخش کن\n\nصداها را همزمان پخش کن! دو صدا یا بیشتر را به طرف بلوک **play together** بکش."
+        },
+        "musiclab_tutorial_panels_repeat": {
+          "musiclab_intro_panels_playtogether_pdx-a0d88b4a-e9a8-4641-8ec9-3ce98e7a1cc4": "### تکرار یک صدا\n\nیک صدا را انتخاب و تعداد دفعات پخش آن را با استفاده از بلوک تکرار تنظیم کن."
+        },
+        "musiclab_tutorial_panels_trigger": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### پخش موسیقی زنده!\n\nمی‌توانی از تریگرها برای پخش موسیقی زنده استفاده کنی. \n\nاولین بلوک **تریگر** خود را با صدایی که می‌خواهی پخش شود بنویس.",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "سپس، هنگام پخش آهنگ، صداهای جدیدت را **تریگر** کن."
+        },
+        "usiclab_tutorial_panels_end": {
+          "musiclab_intro_panels_end_pdx-88ca8817-6cb7-4c5b-a08a-69fc2267eb0b": "#### 🎶آماده‌ی همنوازی هستی؟ 🎶\n\nاصول اولیه را یاد گرفته‌ای و حالا آماده‌ای تا آهنگ خودت را بسازی! \n\nتمام صداها و تنظیم‌های دلخواه جدید را در جعبه ابزار بررسی کن. \n\nبرای شروع روی ادامه کلیک کن."
+        }
+      }
+    }
+  }
+}

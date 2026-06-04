@@ -1,0 +1,521 @@
+{
+  "columnDetailsMaximumValue": "max",
+  "columnDetailsMinimumValue": "min",
+  "columnInspectorDescription": "Beskrivning",
+  "correctAnswer": "Rätt",
+  "dataCardLastUpdated": "Senast uppdaterad",
+  "datasets": {
+    "abalone": {
+      "fields": {
+        "Height": {
+          "id": "Höjd"
+        },
+        "Length": {
+          "id": "Längd"
+        },
+        "Rings": {
+          "id": "Ringar"
+        }
+      }
+    },
+    "bike_sharing": {
+      "fields": {
+        "Date": {
+          "id": "Datum"
+        },
+        "Month": {
+          "id": "Månad"
+        },
+        "Year": {
+          "id": "År"
+        }
+      }
+    },
+    "billionaires": {
+      "fields": {
+        "Age": {
+          "id": "Ålder"
+        },
+        "Gender": {
+          "id": "Kön"
+        },
+        "Year": {
+          "id": "År"
+        }
+      }
+    },
+    "boba_toy": {
+      "fields": {
+        "banana": {
+          "id": "banan"
+        }
+      }
+    },
+    "census_part": {
+      "fields": {
+        "age": {
+          "id": "ålder"
+        }
+      }
+    },
+    "club_biased_toy": {
+      "fields": {
+        "club": {
+          "id": "klubb"
+        }
+      }
+    },
+    "club_random_toy": {
+      "fields": {
+        "club": {
+          "id": "klubb"
+        },
+        "color": {
+          "id": "färg"
+        },
+        "food": {
+          "id": "mat"
+        },
+        "music": {
+          "id": "musik"
+        }
+      }
+    },
+    "club_sparse_toy": {
+      "fields": {
+        "club": {
+          "id": "klubb"
+        }
+      }
+    },
+    "club_specific_toy": {
+      "fields": {
+        "club": {
+          "id": "klubb"
+        }
+      }
+    },
+    "global_happiness_raw": {
+      "fields": {
+        "Year": {
+          "id": "År"
+        }
+      }
+    },
+    "heart": {
+      "fields": {
+        "Age": {
+          "id": "Ålder"
+        }
+      }
+    },
+    "insurance_cost": {
+      "fields": {
+        "age": {
+          "id": "ålder"
+        }
+      }
+    },
+    "jeans": {
+      "fields": {
+        "Style": {
+          "id": "Stil"
+        }
+      }
+    },
+    "loneliness_interests": {
+      "fields": {
+        "Cars": {
+          "id": "Bilar"
+        },
+        "Internet": {
+          "id": "Internet"
+        },
+        "Pets": {
+          "id": "Husdjur"
+        }
+      }
+    },
+    "loneliness_music": {
+      "fields": {
+        "Country": {
+          "id": "Land"
+        },
+        "Music": {
+          "id": "Musik"
+        },
+        "Opera": {
+          "id": "Opera"
+        },
+        "Punk": {
+          "id": "Punk"
+        },
+        "Rock": {
+          "id": "Rock"
+        }
+      }
+    },
+    "loneliness_phobias": {
+      "fields": {
+        "Rats": {
+          "id": "Råttor"
+        },
+        "Storm": {
+          "id": "Storm"
+        }
+      }
+    },
+    "medical_priority": {
+      "fields": {
+        "age": {
+          "id": "ålder"
+        }
+      }
+    },
+    "movies": {
+      "fields": {
+        "Country": {
+          "id": "Land"
+        },
+        "Genre": {
+          "id": "Genre"
+        },
+        "Name": {
+          "id": "Namn"
+        },
+        "Score": {
+          "id": "Poäng"
+        },
+        "Star": {
+          "id": "Stjärna"
+        },
+        "Votes": {
+          "id": "Röster"
+        },
+        "Year": {
+          "id": "År"
+        }
+      }
+    },
+    "naan_toy": {
+      "fields": {
+        "cheese": {
+          "id": "ost"
+        },
+        "chicken": {
+          "id": "höna"
+        },
+        "lamb": {
+          "id": "lamm"
+        },
+        "nuts": {
+          "id": "nötter"
+        },
+        "onion": {
+          "id": "lök"
+        }
+      }
+    },
+    "nutrition": {
+      "fields": {
+        "Category": {
+          "id": "Kategori"
+        },
+        "Description": {
+          "id": "Beskrivning"
+        },
+        "Water": {
+          "id": "Vatten"
+        }
+      }
+    },
+    "pizza_toppings_toy": {
+      "fields": {
+        "Bacon": {
+          "id": "Bacon"
+        }
+      }
+    },
+    "poke_toy": {
+      "fields": {
+        "avocado": {
+          "id": "Avokado"
+        },
+        "onion": {
+          "id": "lök"
+        }
+      }
+    },
+    "poutine_toy": {
+      "fields": {
+        "bacon": {
+          "id": "Bacon"
+        },
+        "cheese": {
+          "id": "ost"
+        },
+        "lobster": {
+          "id": "hummer"
+        },
+        "meat": {
+          "id": "kött"
+        },
+        "pork": {
+          "id": "fläsk"
+        }
+      }
+    },
+    "raspado_toy": {
+      "fields": {
+        "lime": {
+          "id": "lime"
+        },
+        "mango": {
+          "id": "mango"
+        }
+      }
+    },
+    "safari_toy": {
+      "fields": {
+        "alligator": {
+          "id": "Alligator"
+        },
+        "elephant": {
+          "id": "elefant"
+        },
+        "lions": {
+          "id": "lejon"
+        },
+        "rhino": {
+          "id": "noshörning"
+        },
+        "trees": {
+          "id": "träd"
+        }
+      },
+      "name": "Safari"
+    },
+    "salad_toy": {
+      "fields": {
+        "avocado": {
+          "id": "Avokado"
+        },
+        "beans": {
+          "id": "bönor"
+        },
+        "cheese": {
+          "id": "ost"
+        },
+        "chicken": {
+          "id": "höna"
+        },
+        "fruit": {
+          "id": "frukt"
+        },
+        "seeds": {
+          "id": "frön"
+        },
+        "tomato": {
+          "id": "tomat"
+        }
+      },
+      "name": "Sallad"
+    },
+    "salsa_toy": {
+      "fields": {
+        "avocado": {
+          "id": "Avokado"
+        },
+        "beans": {
+          "id": "bönor"
+        },
+        "corn": {
+          "id": "majs"
+        },
+        "lime": {
+          "id": "lime"
+        },
+        "onion": {
+          "id": "lök"
+        }
+      },
+      "name": "Salsa"
+    },
+    "shapes_v1_toy": {
+      "fields": {
+        "shape": {
+          "id": "form"
+        },
+        "sides": {
+          "id": "sidor"
+        },
+        "size": {
+          "id": "storlek"
+        }
+      }
+    },
+    "shapes_v2_toy": {
+      "fields": {
+        "shape": {
+          "id": "form"
+        },
+        "sides": {
+          "id": "sidor"
+        },
+        "size": {
+          "id": "storlek"
+        }
+      }
+    },
+    "shoe_survey_toy": {
+      "fields": {
+        "day": {
+          "id": "dag"
+        },
+        "shoe": {
+          "id": "sko"
+        },
+        "socks": {
+          "id": "strumpor"
+        },
+        "weather": {
+          "id": "väder"
+        }
+      }
+    },
+    "songs": {
+      "fields": {
+        "Artist": {
+          "id": "Konstnären"
+        },
+        "Genre": {
+          "id": "Genre"
+        },
+        "Title": {
+          "id": "Titel"
+        },
+        "Year": {
+          "id": "År"
+        }
+      }
+    },
+    "student_alcohol_consumption": {
+      "fields": {
+        "G1": {
+          "id": "G1"
+        },
+        "G2": {
+          "id": "G2"
+        },
+        "G3": {
+          "id": "G3"
+        },
+        "age": {
+          "id": "ålder"
+        },
+        "health": {
+          "id": "hälsa"
+        },
+        "paid": {
+          "id": "betald"
+        },
+        "school": {
+          "id": "skola"
+        }
+      }
+    },
+    "student_survey": {
+      "fields": {
+        "Achievements": {
+          "id": "Prestationer"
+        },
+        "Age": {
+          "description": "Ålder",
+          "id": "Ålder"
+        },
+        "Cars": {
+          "id": "Bilar"
+        },
+        "Country": {
+          "id": "Land"
+        },
+        "Gender": {
+          "description": "Kön",
+          "id": "Kön"
+        },
+        "Height": {
+          "description": "Höjd",
+          "id": "Höjd"
+        },
+        "Internet": {
+          "id": "Internet"
+        },
+        "Music": {
+          "id": "Musik"
+        },
+        "Opera": {
+          "id": "Opera"
+        },
+        "Pets": {
+          "id": "Husdjur"
+        },
+        "Punk": {
+          "id": "Punk"
+        },
+        "Rats": {
+          "id": "Råttor"
+        },
+        "Rock": {
+          "id": "Rock"
+        },
+        "Storm": {
+          "id": "Storm"
+        }
+      }
+    },
+    "zoo": {
+      "fields": {
+        "Aquatic": {
+          "id": "Vatten"
+        },
+        "Class": {
+          "id": "Klass"
+        },
+        "Eggs": {
+          "id": "Ägg"
+        },
+        "Fins": {
+          "id": "Fenor"
+        },
+        "Hair": {
+          "id": "Hår"
+        },
+        "Legs": {
+          "id": "Ben"
+        },
+        "Milk": {
+          "id": "Mjölk"
+        },
+        "Tail": {
+          "id": "Svans"
+        }
+      },
+      "name": "Zoo"
+    }
+  },
+  "incorrectAnswer": "Fel",
+  "modelCardDatasetDetailsSizeCount": "{rowCount} rader",
+  "modelCardFeatures": "Funktioner",
+  "modelCardLabel": "Etikett",
+  "modelCardPossibleValuesMaximum": "max",
+  "modelCardPossibleValuesMinimum": "min",
+  "navigateBack": "Tillbaka",
+  "navigateDone": "Avsluta",
+  "navigateForward": "Fortsätt",
+  "resultsTableFeatureHeader": "Funktioner",
+  "saveProgress": "Spara",
+  "selectDatasetUploadFileButton": "Ladda upp {fileType}",
+  "trainModelButtonText": "Tåg",
+  "trainModelHeading": "Träning",
+  "tryAgain": "Försök igen"
+}

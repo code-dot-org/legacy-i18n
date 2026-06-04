@@ -1,0 +1,75 @@
+{
+  "hu-HU": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "noun1": "erdő",
+            "noun11": "ceruza",
+            "noun17": "lovag",
+            "noun21": "kastély",
+            "noun25": "sivatag",
+            "noun26": "könyvek",
+            "noun27": "teleszkóp",
+            "noun28": "gyertya",
+            "noun29": "robot",
+            "noun30": "könyv",
+            "noun32": "matrica",
+            "noun33": "kert",
+            "noun37": "óceán",
+            "noun4": "Fogkefe",
+            "noun43": "kaktusz",
+            "noun45": "kő",
+            "noun46": "ananász",
+            "noun47": "süti",
+            "noun48": "völgy",
+            "noun5": "róka",
+            "noun50": "esernyő",
+            "noun52": "sárkány",
+            "noun60": "sziget",
+            "noun63": "billentyűzet",
+            "noun64": "kalóz",
+            "noun66": "Teáskanna",
+            "noun67": "napszemüveg",
+            "noun68": "folyó",
+            "noun69": "főzet",
+            "noun7": "spatula",
+            "noun71": "buborék",
+            "noun8": "szendvics",
+            "noun9": "barlang",
+            "probabilityContinueButton_24": "Tovább"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Vissza"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Étel",
+            "PEOPLE": " Emberek",
+            "allButtonText": "Összes"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Étel",
+            "PEOPLE": " Emberek",
+            "allButtonText": "Összes"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Visszaállítás"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "probabilityContinueButton_24": "Tovább"
+          }
+        }
+      }
+    }
+  }
+}

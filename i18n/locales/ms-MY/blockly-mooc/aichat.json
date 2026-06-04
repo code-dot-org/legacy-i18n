@@ -1,0 +1,19 @@
+{
+  "addCustomizationButtonText": "Tambah",
+  "addCustomizationCompletionText": "Ditambah",
+  "aria_flag": "bendera",
+  "aria_startOver": "Mula semula",
+  "continue": "Teruskan",
+  "editModeButtonText": "Edit",
+  "modelCard_descriptionHeader": "Keterangan",
+  "modelComparisonCompletionButton": "Selesai",
+  "modelCustomization_updateButtonText": "Kemas kini",
+  "modelCustomizationTab_modelPublishText": "Menerbitkan",
+  "modelCustomizationSaveButtonText": "Simpan",
+  "remove": "Alih keluar",
+  "saveChangesSucessAlert": "Disimpan di dalam galeri!",
+  "technicalInfoHeader_overview": "Gambaran Keseluruhan",
+  "technicalInfoHeader_trainingData": "Data Latihan",
+  "upload": "Muat naik",
+  "waitingForChatResponse": "Menunggu jawapan..."
+}

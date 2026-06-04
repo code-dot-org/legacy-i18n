@@ -1,0 +1,93 @@
+{
+  "sq-AL": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Shiko të dhënat",
+            "dataViewButton_25": "Shiko të dhënat",
+            "noun1": "pyll",
+            "noun11": "laps",
+            "noun17": "kalorës",
+            "noun21": "kështjellë",
+            "noun25": "shkretëtirë",
+            "noun26": "librat",
+            "noun27": "teleskop",
+            "noun28": "qiri",
+            "noun29": "Roboti",
+            "noun30": "libër",
+            "noun32": "afishe",
+            "noun33": "oborr",
+            "noun37": "oqean",
+            "noun4": "furçë dhëmbësh",
+            "noun43": "kaktus",
+            "noun45": "gur",
+            "noun46": "pineapple",
+            "noun47": "biskotë",
+            "noun48": "luginë",
+            "noun5": "dhelpra",
+            "noun50": "ombrellë",
+            "noun52": "dragua",
+            "noun60": "ishull",
+            "noun63": "tastierë",
+            "noun64": "pirat",
+            "noun66": "ibrik çaji",
+            "noun67": "syze dielli",
+            "noun68": "lumi",
+            "noun69": "ilaç",
+            "noun7": "shpatull",
+            "noun71": "flluskë",
+            "noun8": "sanduiç",
+            "noun9": "shpellë",
+            "probabilityContinueButton_24": "Vazhdo ",
+            "probabilityNoun1Score_14": "100",
+            "probabilityNoun2Score_9": "100",
+            "probabilityNoun3Score_10": "100",
+            "probabilityNoun4Score_11": "100",
+            "probabilityNoun5Score_12": "100",
+            "probabilityNoun6Score_13": "100"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Kthehu"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Ushqimi",
+            "PEOPLE": "Njerëzit",
+            "allButtonText": "Të gjitha",
+            "text_area3_10": "Këto janë videot që ju janë rekomanduar bazuar në atë që keni zgjedhur në ekranin e fundit. Vetëm 3 video shfaqen në të njëjtën kohë - përdorni butonat Scroll për të parë më shumë. Përdorni butonat në të majtë për të filtruar sipas kategorive të caktuara."
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Ushqimi",
+            "PEOPLE": "Njerëzit",
+            "allButtonText": "Të gjitha",
+            "text_area3_10": "Këto janë videot që ju janë rekomanduar bazuar në atë që keni zgjedhur në ekranin e fundit. Vetëm 3 video shfaqen në të njëjtën kohë - përdorni butonat Scroll për të parë më shumë. Përdorni butonat në të majtë për të filtruar sipas kategorive të caktuara."
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Reseto"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Shiko të dhënat",
+            "dataViewButton_25": "Shiko të dhënat",
+            "probabilityContinueButton_24": "Vazhdo ",
+            "probabilityNoun1Score_14": "100",
+            "probabilityNoun2Score_9": "100",
+            "probabilityNoun3Score_10": "100",
+            "probabilityNoun4Score_11": "100",
+            "probabilityNoun5Score_12": "100",
+            "probabilityNoun6Score_13": "100"
+          }
+        }
+      }
+    }
+  }
+}

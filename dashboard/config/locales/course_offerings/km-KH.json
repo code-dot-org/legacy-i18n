@@ -1,0 +1,32 @@
+{
+  "km-KH": {
+    "data": {
+      "course_offerings": {
+        "artist": {
+          "display_name": "វិចិត្រករ"
+        },
+        "dance-unplugged": {
+          "display_name": "Dance Party Unplugged"
+        },
+        "flappy": {
+          "display_name": "Flappy កូដ"
+        },
+        "hero": {
+          "display_name": "Minecraft: ដំណើរផ្សងព្រេងរបស់វារៈបុរស"
+        },
+        "mc": {
+          "display_name": "Minecraft Adventurer"
+        },
+        "minecraft": {
+          "display_name": "Minecraft Designer"
+        },
+        "soccer": {
+          "display_name": "បាល់ទាត់"
+        },
+        "step": {
+          "display_name": "ជំហាន"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "ka-GE": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "დაჩქარებული შესავალი CS კურსში"
+        },
+        "2021drafting": {
+          "display_name": "დაგეგმვის სკრიპტი CI და CSF 2021-ისთვის"
+        },
+        "algebra": {
+          "display_name": "ინფორმატიკა ალგებრაში"
+        },
+        "algebraa": {
+          "display_name": "კომპიუტერული მეცნიერება ალგებრაში: კურსი A"
+        },
+        "algebrab": {
+          "display_name": "კომპიუტერული მეცნიერება ალგებრაში: კურსი B"
+        },
+        "allthethingscourse": {
+          "display_name": "ყველაფრისკურსი"
+        },
+        "andrea-test": {
+          "display_name": "ანდრეა-ტესტი"
+        },
+        "applab-intro": {
+          "display_name": "შესავალი აპლიკაციების ლაბორატორიაში"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: მოგზაურობა წყლის"
+        },
+        "artist": {
+          "display_name": "მხატვარი"
+        },
+        "code-break": {
+          "display_name": "კოდის შესვენება"
+        },
+        "code-break-younger": {
+          "display_name": "კოდის შესვენება ახალგაზრდა სტუდენტებისთვის"
+        },
+        "course1": {
+          "display_name": "კურსი 1"
+        },
+        "course2": {
+          "display_name": "კურსი 2"
+        },
+        "course3": {
+          "display_name": "კურსი 3"
+        },
+        "course4": {
+          "display_name": "კურსი 4"
+        },
+        "coursea": {
+          "display_name": "CS საფუძვლები: კურსი A"
+        },
+        "courseb": {
+          "display_name": "CS საფუძვლები: კურსი B"
+        },
+        "coursec": {
+          "display_name": "CS საფუძვლები: კურსი C"
+        },
+        "coursed": {
+          "display_name": "CS საფუძვლები: კურსი D"
+        },
+        "coursee": {
+          "display_name": "CS საფუძვლები: კურსი E"
+        },
+        "coursee-ramp": {
+          "display_name": "კურსი-პანდუსი"
+        },
+        "coursef": {
+          "display_name": "CS საფუძვლები: კურსი F"
+        },
+        "csd": {
+          "display_name": "კომპიუტერული მეცნიერების აღმოჩენები"
+        },
+        "csd-post-survey": {
+          "display_name": "CSD სტუდენტური პოსტ-კურსის კვლევა ('18-'19)"
+        },
+        "csd3-virtual": {
+          "display_name": "Self Paced შესავალი თამაშის ლაბორატორიაში"
+        },
+        "csp": {
+          "display_name": "კომპიუტერული მეცნიერების პრინციპები"
+        },
+        "csp-mid-survey": {
+          "display_name": "CSP სტუდენტური საშუალო წლის კვლევა"
+        },
+        "csp3-virtual": {
+          "display_name": "თვითმმართველობის paced შესავალი კუს პროგრამირების App Lab"
+        },
+        "csp5-virtual": {
+          "display_name": "ღონისძიებაზე ორიენტირებული პროგრამირება App Lab- ში"
+        },
+        "curriculum-sandbox-levels": {
+          "display_name": "სასწავლო გეგმი-sandbox დონეზე"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "კიბერუსაფრთხოება და გლობალური ზემოქმედება"
+        },
+        "dance": {
+          "display_name": "საცეკვაო წვეულება (2018)"
+        },
+        "dance-extras": {
+          "display_name": "გააგრძელე ცეკვა (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "ცეკვის პარტია unplugged"
+        },
+        "deepdive-debugging": {
+          "display_name": "გამართვის გაკვეთილები პედაგოგებისთვის"
+        },
+        "design-process": {
+          "display_name": "დიზაინის პროცესი"
+        },
+        "edit-code": {
+          "display_name": "კოდის რედაქტირება"
+        },
+        "fit2019-apprentice": {
+          "display_name": "შეგირდის ანარეკლები 2019 წლის საზაფხულო სემინარისთვის"
+        },
+        "flappy": {
+          "display_name": "ფლაპი კოდი"
+        },
+        "frozen": {
+          "display_name": "წერეთ კოდი ანასა და ელზასთან ერთად"
+        },
+        "gumball": {
+          "display_name": "გამბოლი - თამაშების ლაბორატორია"
+        },
+        "halloween": {
+          "display_name": "ჰელოუინი"
+        },
+        "hello-world-soccer": {
+          "display_name": "გამარჯობა მსოფლიო: ფეხბურთი"
+        },
+        "hero": {
+          "display_name": "Minecraft: გმირის მოგზაურობა"
+        },
+        "hoc-encryption": {
+          "display_name": "კოდის საათი: მარტივი დაშიფვრა"
+        },
+        "hourofcode": {
+          "description": "სცადეთ კომპიუტერული მეცნიერების საფუძვლები Angry Birds-ის და Plants vs. Zombies-ის პერსონაჟებსა და Ice Age-ის Scrat-თან ერთად!",
+          "display_name": "ლაბირინთი"
+        },
+        "how-ai-works": {
+          "display_name": "როგორ მუშაობს AI"
+        },
+        "iceage": {
+          "display_name": "გამყინვარების პერიოდი - თამაშების ლაბორატორია"
+        },
+        "infinity": {
+          "display_name": "დისნეის უსასრულობის თამაშების ლაბორატორია"
+        },
+        "jess-test-script": {
+          "display_name": "jess-ტესტი-სკრიპტი"
+        },
+        "jigsaw": {
+          "display_name": "ფაზლი"
+        },
+        "kaitie-test-script": {
+          "display_name": "კაიტი-ტესტი-სკრიპტი"
+        },
+        "mc": {
+          "display_name": "Minecraft თავგადასავალი"
+        },
+        "minecraft": {
+          "display_name": "Minecraft დიზაინერი"
+        },
+        "ml-playground": {
+          "display_name": "ml-სათამაშო მოედანი"
+        },
+        "oceans": {
+          "display_name": "AI ოკეანეებისთვის"
+        },
+        "outbreak": {
+          "display_name": "ეპიდემიის სიმულატორი"
+        },
+        "pixelation": {
+          "display_name": "პიქსელაცია"
+        },
+        "playlab": {
+          "display_name": "თამაშების ლაბი"
+        },
+        "rbo-reference": {
+          "display_name": "rbo მინიშნება"
+        },
+        "soccer": {
+          "display_name": "ფეხბურთი"
+        },
+        "starwars": {
+          "display_name": "ვარსკვლავური ომები: გალაქტიკის შექმნა კოდით - (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "ვარსკვლავური ომები: გალაქტიკის შექმნა კოდით (Blockly)"
+        },
+        "step": {
+          "display_name": "ნაბიჯი"
+        },
+        "text-compression": {
+          "display_name": "ტექსტის შეკუმშვა"
+        },
+        "valentine": {
+          "display_name": "ვალენტინი"
+        },
+        "web-development": {
+          "display_name": "ვებ დეველოპმენტი"
+        }
+      }
+    }
+  }
+}

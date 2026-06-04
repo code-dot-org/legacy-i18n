@@ -1,0 +1,95 @@
+{
+  "th-TH": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataLabelMouseover": "ดูข้อมูล+ Random Mad Lib - สิ่งนี้จะช่วยให้คุณดูข้อมูลดิบจากคน 1,000 คนที่ทำเสร็จสิ้น mad lib นี้ด้วยคุณยังสามารถสุ่มดู libs ที่บ้าคลั่งจากชุดข้อมูลนี้",
+            "dataTitle_16": "ดูข้อมูล",
+            "dataViewButton_25": "ดูข้อมูล",
+            "detailsLabelMouseover": "สร้าง Mad Lib - สิ่งนี้จะช่วยให้คุณป้อน 6 คำเพื่อสร้าง mad lib ที่ตรงกับตัวอย่างที่ใช้ในคลาส",
+            "madlibnumber": "มาด ลิบ #",
+            "madlibsentence1": "กาลครั้งหนึ่งในที่กว้างขวางและลึกลับ ",
+            "madlibsentence2": "มีชีวิตอยู่คนเล็ก ๆ แต่เต็มไปด้วยผจญภัย ",
+            "madlibsentence3": ".ทุกเช้าจะออกเดินทางไปสำรวจ ",
+            "madlibsentence4": "ค้นหาสมบัติที่ซ่อนอยู่และความลับ ",
+            "madlibsentence5": ".วันหนึ่งระหว่างการเดินทางมันเจอโบราณโบราณ ",
+            "madlibsentence6": "ปกคลุมไปด้วยเถาวัลย์และความลึกลับภายในมีมหัศจรรย์ ",
+            "madlibsentence7": " ที่สัญญาว่าจะตอบสนองความปรารถนาที่ลึกที่สุดของหัวใจของผู้ค้นหา",
+            "noun1": "ป่า",
+            "noun10": "ดาบ",
+            "noun11": "ดินสอ",
+            "noun17": "อัศวิน",
+            "noun2": "เฉลียง",
+            "noun21": "ปราสาท",
+            "noun25": "ทะเลทราย",
+            "noun26": "หนังสือ",
+            "noun27": "กล้องโทรทรรศน์",
+            "noun28": "เทียน",
+            "noun29": "หุ่นยนต์",
+            "noun3": "แพนเค้ก",
+            "noun30": "หนังสือ",
+            "noun32": "สติ๊กเกอร์",
+            "noun33": "สวน",
+            "noun37": "มหาสมุทร",
+            "noun4": "แปรงสีฟัน",
+            "noun43": "กระบองเพชร",
+            "noun45": "หิน",
+            "noun46": "สับปะรด",
+            "noun47": "คุกกี้",
+            "noun48": "หุบเขา",
+            "noun5": "จิ้งจอก",
+            "noun50": "ร่ม",
+            "noun52": "มังกร",
+            "noun6": "แผนที่",
+            "noun60": "เกาะ",
+            "noun63": "แป้นพิมพ์",
+            "noun64": "โจรสลัด",
+            "noun66": "กาน้ำชา",
+            "noun67": "แว่นกันแดด",
+            "noun68": "แม่น้ำ",
+            "noun69": "โพชั่น",
+            "noun7": "ไม้พาย",
+            "noun71": "ฟองสบู่",
+            "noun8": "แซนด์วิช",
+            "noun9": "ถ้ำ",
+            "nounLabel": "คำนาม",
+            "probabilityContinueButton_24": "\nไปต่อ",
+            "probabilityLabelMouseover": "ความน่าจะเป็นของ Mad Lib - สิ่งนี้จะช่วยให้คุณป้อนความเป็นไปได้หลายอย่างสำหรับช่องว่างเดียว จากนั้นโปรแกรมจะเลือกคำที่นิยมมากที่สุดในบรรดาคำตอบจาก 1,000 คนที่ทำเสร็จสิ้น mad lib เดียวกัน"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "กลับ"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "อาหาร",
+            "PEOPLE": "ผู้คน",
+            "allButtonText": "ทั้งหมด"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "อาหาร",
+            "PEOPLE": "ผู้คน",
+            "allButtonText": "ทั้งหมด"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "ตั้งค่าใหม่"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "ดูข้อมูล",
+            "dataViewButton_25": "ดูข้อมูล",
+            "probabilityContinueButton_24": "\nไปต่อ"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "el-GR": {
+    "data": {
+      "marketing_announcements": {
+        "banners": {
+          "superhero": {
+            "buttonText": "Μάθετε περισσότερα"
+          }
+        }
+      }
+    }
+  }
+}

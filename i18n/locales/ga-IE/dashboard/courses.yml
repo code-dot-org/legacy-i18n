@@ -1,0 +1,428 @@
+---
+ga:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: Foras Feasa ar an Ríomheolaíocht
+          title: Foras Feasa ar an Ríomheolaíocht ('17-'18)
+          version_title: "'17-'18"
+          description_student: I bhfómhar na bliana 2016, sheol an College Board a chúrsa AP® is nuaí, AP Computer Science Principles (Foras Feasa ar an Ríomheolaíocht). Tugann an cúrsa seo buneolas ar choincheapa tábhachtacha sa ríomheolaíocht do na daltaí, agus tugann sé orthu machnamh a dhéanamh ar na bealaí a imríonn ríomhairí agus teicneolaíocht tionchar ar an domhan. Dearadh AP Computer Science Principles chun an chéad ghlúin eile de cheannródaithe sa ríomhaireacht a chothú, agus daoine ó ghúpaí gannionadaíochta a spreagadh le huirlisí ríthábhachtacha ríomhaireachta agus le deiseanna ildisciplíneacha.
+          description_teacher: I bhfómhar na bliana 2016, sheol an College Board a chúrsa AP® is nuaí, AP Computer Science Principles (Foras Feasa ar an Ríomheolaíocht). Tugann an cúrsa seo buneolas ar choincheapa tábhachtacha sa ríomheolaíocht do na daltaí, agus tugann sé orthu machnamh a dhéanamh ar na bealaí a imríonn ríomhairí agus teicneolaíocht tionchar ar an domhan. Dearadh AP Computer Science Principles chun an chéad ghlúin eile de cheannródaithe sa ríomhaireacht a chothú, agus daoine ó ghúpaí gannionadaíochta a spreagadh le huirlisí ríthábhachtacha ríomhaireachta agus le deiseanna ildisciplíneacha.
+          description_short: Foghlaim bunchoincheapa sa ríomheolaíocht.
+        csd-2017:
+          assignment_family_title: Fionnachtana sa Ríomheolaíocht
+          title: Fionnachtana sa Ríomheolaíocht ('17-'18)
+          version_title: "'17-'18"
+          description_student: Is éard atá i bhFionnachtana sa Ríomheolaíocht (CS Discoveries) ná bunchúrsa ríomheolaíochta a chabhraíonn le daltaí a ndéantús féin a chruthú, agus an ríomheolaíocht a úsáid mar mhodh féinléirithe, cumarsáide, réitithe fadhbanna, agus spraoi.
+          description_teacher: Is éard atá i bhFionnachtana sa Ríomheolaíocht (CS Discoveries) ná bunchúrsa ríomheolaíochta a chabhraíonn le daltaí a ndéantús féin a chruthú, agus an ríomheolaíocht a úsáid mar mhodh féinléirithe, cumarsáide, réitithe fadhbanna, agus spraoi.
+          description_short: Bunchúrsa ríomheolaíochta a chabhraíonn le daltaí a ndéantús féin a chruthú.
+        allthethingscourse:
+          title: cúrsauilechuimsitheach
+          description_short: Seo é cúrsa ina bhfuil chuile rud
+          description_student: Seo é cúrsa ina bhfuil chuile rud agus a bhfuil cur síos níos faide air do na daltaí
+          description_teacher: Seo é cúrsa ina bhfuil chuile rud agus a bhfuil cur síos níos faide air do na múinteoirí
+        csd-2018:
+          assignment_family_title: Fionnachtana sa Ríomheolaíocht
+          title: Fionnachtana sa Ríomheolaíocht ('18-'19)
+          version_title: "'18-'19"
+          description_short: Bunchúrsa ríomheolaíochta a chabhraíonn le daltaí a ndéantús féin a chruthú.
+          description_student: Is éard atá i bhFionnachtana sa Ríomheolaíocht (CS Discoveries) ná bunchúrsa ríomheolaíochta a chabhraíonn le daltaí a ndéantús féin a chruthú, agus an ríomheolaíocht a úsáid mar mhodh féinléirithe, cumarsáide, réitithe fadhbanna, agus spraoi.
+          description_teacher: Is éard atá i bhFionnachtana sa Ríomheolaíocht (CS Discoveries) ná bunchúrsa ríomheolaíochta a chabhraíonn le daltaí a ndéantús féin a chruthú, agus an ríomheolaíocht a úsáid mar mhodh féinléirithe, cumarsáide, réitithe fadhbanna, agus spraoi.
+        csp-2018:
+          assignment_family_title: Foras Feasa ar an Ríomheolaíocht
+          title: Foras Feasa ar an Ríomheolaíocht ('18-'19)
+          version_title: "'18-'19"
+          description_short: Foghlaim bunchoincheapa sa ríomheolaíocht.
+          description_student: I bhfómhar na bliana 2016, sheol an College Board a chúrsa AP® is nuaí, AP Computer Science Principles (Foras Feasa ar an Ríomheolaíocht). Tugann an cúrsa seo buneolas ar choincheapa tábhachtacha sa ríomheolaíocht do na daltaí, agus tugann sé orthu machnamh a dhéanamh ar na bealaí a imríonn ríomhairí agus teicneolaíocht tionchar ar an domhan. Dearadh AP Computer Science Principles chun an chéad ghlúin eile de cheannródaithe sa ríomhaireacht a chothú, agus daoine ó ghúpaí gannionadaíochta a spreagadh le huirlisí ríthábhachtacha ríomhaireachta agus le deiseanna ildisciplíneacha.
+          description_teacher: I bhfómhar na bliana 2016, sheol an College Board a chúrsa AP® is nuaí, AP Computer Science Principles (Foras Feasa ar an Ríomheolaíocht). Tugann an cúrsa seo buneolas ar choincheapa tábhachtacha sa ríomheolaíocht do na daltaí, agus tugann sé orthu machnamh a dhéanamh ar na bealaí a imríonn ríomhairí agus teicneolaíocht tionchar ar an domhan. Dearadh AP Computer Science Principles chun an chéad ghlúin eile de cheannródaithe sa ríomhaireacht a chothú, agus daoine ó ghúpaí gannionadaíochta a spreagadh le huirlisí ríthábhachtacha ríomhaireachta agus le deiseanna ildisciplíneacha.
+        csp-2019:
+          title: Foras Feasa ar an Ríomheolaíocht ('19-'20)
+          version_title: "'19-'20"
+          description_short: Foghlaim bunchoincheapa sa ríomheolaíocht.
+          description_student: I bhfómhar na bliana 2016, sheol an College Board a chúrsa AP® is nuaí, AP Computer Science Principles (Foras Feasa ar an Ríomheolaíocht). Tugann an cúrsa seo buneolas ar choincheapa tábhachtacha sa ríomheolaíocht do na daltaí, agus tugann sé orthu machnamh a dhéanamh ar na bealaí a imríonn ríomhairí agus teicneolaíocht tionchar ar an domhan. Dearadh AP Computer Science Principles chun an chéad ghlúin eile de cheannródaithe sa ríomhaireacht a chothú, agus daoine ó ghúpaí gannionadaíochta a spreagadh le huirlisí ríthábhachtacha ríomhaireachta agus le deiseanna ildisciplíneacha.
+          description_teacher: I bhfómhar na bliana 2016, sheol an College Board a chúrsa AP® is nuaí, AP Computer Science Principles (Foras Feasa ar an Ríomheolaíocht). Tugann an cúrsa seo buneolas ar choincheapa tábhachtacha sa ríomheolaíocht do na daltaí, agus tugann sé orthu machnamh a dhéanamh ar na bealaí a imríonn ríomhairí agus teicneolaíocht tionchar ar an domhan. Dearadh AP Computer Science Principles chun an chéad ghlúin eile de cheannródaithe sa ríomhaireacht a chothú, agus daoine ó ghúpaí gannionadaíochta a spreagadh le huirlisí ríthábhachtacha ríomhaireachta agus le deiseanna ildisciplíneacha.
+        csd-2019:
+          title: Fionnachtana sa Ríomheolaíocht ('19-'20)
+          version_title: "'19-'20"
+          description_short: Bunchúrsa ríomheolaíochta a chabhraíonn le daltaí a ndéantús féin a chruthú.
+          description_student: Is éard atá i bhFionnachtana sa Ríomheolaíocht (CS Discoveries) ná bunchúrsa ríomheolaíochta a chabhraíonn le daltaí a ndéantús féin a chruthú, agus an ríomheolaíocht a úsáid mar mhodh féinléirithe, cumarsáide, réitithe fadhbanna, agus spraoi.
+          description_teacher: Is éard atá i bhFionnachtana sa Ríomheolaíocht (CS Discoveries) ná bunchúrsa ríomheolaíochta a chabhraíonn le daltaí a ndéantús féin a chruthú, agus an ríomheolaíocht a úsáid mar mhodh féinléirithe, cumarsáide, réitithe fadhbanna, agus spraoi.
+        csd-pilot:
+          description_student: Is éard atá i bhFionnachtana sa Ríomheolaíocht (CS Discoveries) ná bunchúrsa ríomheolaíochta a chabhraíonn le daltaí a ndéantús féin a chruthú, agus an ríomheolaíocht a úsáid mar mhodh féinléirithe, cumarsáide, réitithe fadhbanna, agus spraoi.
+        csp-2020:
+          description_short: Foghlaim bunchoincheapa sa ríomheolaíocht.
+        csd-2020:
+          description_short: Bunchúrsa ríomheolaíochta a chabhraíonn le daltaí a ndéantús féin a chruthú.
+          description_student: Is éard atá i bhFionnachtana sa Ríomheolaíocht (CS Discoveries) ná bunchúrsa ríomheolaíochta a chabhraíonn le daltaí a ndéantús féin a chruthú, agus an ríomheolaíocht a úsáid mar mhodh féinléirithe, cumarsáide, réitithe fadhbanna, agus spraoi.
+          description_teacher: Is éard atá i bhFionnachtana sa Ríomheolaíocht (CS Discoveries) ná bunchúrsa ríomheolaíochta a chabhraíonn le daltaí a ndéantús féin a chruthú, agus an ríomheolaíocht a úsáid mar mhodh féinléirithe, cumarsáide, réitithe fadhbanna, agus spraoi.
+        csp-2021:
+          description_short: Foghlaim bunchoincheapa sa ríomheolaíocht.
+        mike-test:
+          title: Buntús na Ríomheolaíochta
+        csp-2022:
+          description_short: Foghlaim bunchoincheapa sa ríomheolaíocht.
+        csp-2023:
+          description_short: Foghlaim bunchoincheapa sa ríomheolaíocht.
+        csd-2023:
+          title: Fionnachtana sa Ríomheolaíocht
+        csp-2024:
+          description_short: Foghlaim bunchoincheapa sa ríomheolaíocht.
+        csp-2025:
+          title: Foras Feasa ar an Ríomheolaíocht
+          description_short: Foghlaim bunchoincheapa sa ríomheolaíocht.
+        step:
+          title: Céim
+          description_short: Bunchúrsa céimeanna
+          description_student: Bunchúrsa céimeanna
+          description_teacher: Bunchúrsa céimeanna
+        course4pre:
+          title: Réamhriachtanas do Chúrsa 4
+          description_short: Achoimre ar choincheapa tábhachtacha, dírithe ar dhaltaí nach ndearna Cúrsaí 2 nó 3.
+          description_student: Achoimre ar choincheapa tábhachtacha, dírithe ar dhaltaí nach ndearna Cúrsaí 2 nó 3.
+          description_teacher: Achoimre ar choincheapa tábhachtacha, dírithe ar dhaltaí nach ndearna Cúrsaí 2 nó 3.
+        algebra:
+          title: An Ríomheolaíocht san Ailgéabar
+        testing:
+          title: Tástáil
+          description_short: Tástáil
+          description_student: Tástáil
+          description_teacher: Tástáil
+        hoc-impact-study:
+          description_short: Foghlaim buntús na ríomheolaíochta le go leor carachtar spraoiúil!
+        dance-low:
+          title: Cóisir Dhamhsa (Ceangal Mall)
+        dance-extras-gallery:
+          title: Lean ort ag damhsa
+          description_short: Téigh thar an Uair Chódála leis an ngníomhaíocht seo a leanann Cóisir Dhamhsa Code.org.
+          description_student: Thar an uair chódála le tionscadail níos uaillmhianaí.
+          description_teacher: Thar an uair chódála le tionscadail níos uaillmhianaí.
+        grade5:
+          title: Aois 10
+        dance-unplugged:
+          title: Cóisir Dhamhsa Dhíphlugáilte
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: Foghlaim na coincheapa go léir i mBuntús na Ríomheolaíochta agus cruthaigh ealaín, scéal, nó cluiche.
+        edit-code:
+          title: Cuir an Cód in Eagar
+          description_short: Cuir an Cód in Eagar
+          description_student: Cuir an Cód in Eagar
+          description_teacher: Cuir an Cód in Eagar
+        gamelab:
+          title: An tSaotharlann Cluichíochta
+        coursef-draft:
+          description_short: Foghlaim buntús na ríomheolaíochta agus cruthaigh ealaín, scéalta, agus cluichí.
+        coursee-draft:
+          description_short: Foghlaim buntús na ríomheolaíochta agus cruthaigh ealaín, scéalta, agus cluichí.
+        coursed-draft:
+          description_short: Foghlaim buntús na ríomheolaíochta agus cruthaigh ealaín, scéalta, agus cluichí.
+        coursec-draft:
+          description_short: Foghlaim buntús na ríomheolaíochta agus cruthaigh ealaín, scéalta, agus cluichí.
+        netsim:
+          title: Ionsamhlóir an Idirlín
+        events:
+          title: Teagmhais
+          description_short: Teagmhais
+          description_student: Teagmhais
+          description_teacher: Teagmhais
+        dance-extras:
+          title: Lean ort a damhsa (2018)
+          description_short: Téigh thar an Uair Chódála leis an ngníomhaíocht seo a leanann Cóisir Dhamhsa Code.org.
+          description_student: Thar an uair chódála le tionscadail níos uaillmhianaí.
+          description_teacher: Thar an uair chódála le tionscadail níos uaillmhianaí.
+        hoc-encryption:
+          title: 'An Uair Chódála: Criptiú Simplí'
+        dance-extras-2019:
+          title: Lean ort ag damhsa
+          description_short: Téigh thar an Uair Chódála leis an ngníomhaíocht seo a leanann Cóisir Dhamhsa Code.org.
+          description_student: Thar an uair chódála le tionscadail níos uaillmhianaí.
+          description_teacher: Thar an uair chódála le tionscadail níos uaillmhianaí.
+        jigsaw:
+          title: Míreanna Mearaí
+          description_short: Bain triail as na míreanna mearaí.
+          description_student: Bain triail as na míreanna mearaí.
+          description_teacher: Bain triail as na míreanna mearaí.
+        playlab:
+          title: Spraotharlann
+          description_short: Cruthaigh scéal nó cluiche sa Spraotharlann!
+          description_student: Cruthaigh scéal nó cluiche sa Spraotharlann!
+          description_teacher: Cruthaigh scéal nó cluiche sa Spraotharlann!
+        csp3-virtual:
+          description_short: Foghlaim bunphrionsabail an ríomhchláraithe in JavaScript trí dhearadh ó bharr anuas agus líníocht "turtair".
+        hour-of-code:
+          title: An Uair Chódála 2013
+          description_short: Foghlaim buntús na ríomheolaíochta le go leor carachtar spraoiúil!
+          description_student: Foghlaim buntús na ríomheolaíochta le carachtair ó Angry Birds agus Plants vs. Zombies!
+          description_teacher: Foghlaim buntús na ríomheolaíochta le carachtair ó Angry Birds agus Plants vs. Zombies!
+        iceage:
+          title: 'Spraotharlann: Ice Age'
+          description_short: Cruthaigh scéal nó cluiche sa Spraotharlann Ice Age!
+          description_student: Cruthaigh scéal nó cluiche sa Spraotharlann Ice Age!
+          description_teacher: Cruthaigh scéal nó cluiche sa Spraotharlann Ice Age!
+        coursed-2022:
+          title: Cúrsa D (2021)
+        coursef-2023:
+          description_short: Foghlaim na coincheapa go léir i mBuntús na Ríomheolaíochta agus cruthaigh ealaín, scéal, nó cluiche.
+        gumball:
+          title: 'Spraotharlann: Gumball'
+          description_short: Cruthaigh scéal nó cluiche sa Spraotharlann Gumball!
+          description_student: Cruthaigh scéal nó cluiche sa Spraotharlann Gumball!
+          description_teacher: Cruthaigh scéal nó cluiche sa Spraotharlann Gumball!
+        infinity:
+          title: Spraotharlann Disney Infinity
+          description_short: Úsáid an Spraotharlann chun scéal nó cluiche a chruthú ina bhfuil carachtair Disney Infinity.
+          description_student: Úsáid an Spraotharlann chun scéal nó cluiche a chruthú ina bhfuil carachtair Disney Infinity.
+          description_teacher: Úsáid an Spraotharlann chun scéal nó cluiche a chruthú ina bhfuil carachtair Disney Infinity.
+        coursef-2017:
+          title: Cúrsa F
+          description_short: Foghlaim na coincheapa go léir i mBuntús na Ríomheolaíochta agus cruthaigh ealaín, scéal, nó cluiche.
+        starwars:
+          title: 'Star Wars: Tóg do Réaltra Féin le Cód (JavaScript)'
+          description_short: Foghlaim le dróidigh a chódáil, agus cruthaigh do chluiche Star Wars féin i réaltra i bhfad i bhfad ó bhaile.
+          description_student: Foghlaim le dróidigh a chódáil, agus cruthaigh do chluiche Star Wars féin i réaltra i bhfad i bhfad ó bhaile.
+          description_teacher: Foghlaim le dróidigh a chódáil, agus cruthaigh do chluiche Star Wars féin i réaltra i bhfad i bhfad ó bhaile.
+        pre-express-2023:
+          description_short: 'Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí: scoth an ábhair ónár gcúrsaí do ghasúir sa chiondargairdín agus sa chéad bhliain.'
+        dance:
+          title: Cóisir Dhamhsa (2018)
+          description_short: Ina bhfuil Katy Perry, Madonna, J. Balvin, Sia, Keith Urban, Ciara, agus 25 réalta eile!
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: Foghlaim na coincheapa go léir i mBuntús na Ríomheolaíochta agus cruthaigh ealaín, scéal, nó cluiche.
+        nevada-standards-aligned-first-grade-2023:
+          description_short: Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí. Cosúil le Cúrsa A, ach le coincheapa níos doimhne.
+        sports:
+          title: Códáil do chluiche spóirt féin
+          description_short: Cumaisc na rialacha ó spóirt éagsúla
+          description_student: Cumaisc na rialacha ó spóirt éagsúla
+          description_teacher: Cumaisc na rialacha ó spóirt éagsúla
+        basketball:
+          title: Roghnaigh d'fhoireann agus cruthaigh cluiche cispheile
+          description_short: Roghnaigh d'fhoireann agus cruthaigh cluiche cispheile
+          description_student: Roghnaigh d'fhoireann agus cruthaigh cluiche cispheile
+          description_teacher: Roghnaigh d'fhoireann agus cruthaigh cluiche cispheile
+        courseb-2023:
+          description_short: Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí. Cosúil le Cúrsa A, ach le coincheapa níos doimhne.
+        coursec-2023:
+          description_short: Foghlaim buntús na ríomheolaíochta agus cruthaigh ealaín, scéalta, agus cluichí.
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: Buntús na ríomheolaíochta do réamhléitheoirí.
+        dance-2019:
+          title: Cóisir Dhamhsa
+          description_short: Ina bhfuil Katy Perry, Shawn Mendes, Panic! At The Disco, Lil Nas X, Jonas Brothers, Nicki Minaj, agus 34 réalta eile!
+        coursed-2023:
+          title: Cúrsa D (2021)
+        artist:
+          title: Ealaíontóir
+          description_short: Tarraing pictiúir iontacha leis an Ealaíontóir!
+          description_student: Tarraing pictiúir iontacha leis an Ealaíontóir!
+          description_teacher: Tarraing pictiúir iontacha leis an Ealaíontóir!
+        starwarsblocks:
+          description_short: Foghlaim le dróidigh a chódáil, agus cruthaigh do chluiche Star Wars féin i réaltra i bhfad i bhfad ó bhaile.
+          description_student: Foghlaim le dróidigh a chódáil, agus cruthaigh do chluiche Star Wars féin i réaltra i bhfad i bhfad ó bhaile.
+          description_teacher: Foghlaim le dróidigh a chódáil, agus cruthaigh do chluiche Star Wars féin i réaltra i bhfad i bhfad ó bhaile.
+        coursea-2023:
+          description_short: Buntús na ríomheolaíochta do réamhléitheoirí.
+        coursea-2022:
+          description_short: Buntús na ríomheolaíochta do réamhléitheoirí.
+        express-2019:
+          title: Luaschúrsa (2019)
+        minecraft:
+          title: Dearthóir Minecraft
+          description_short: Códáil ainmhithe agus créatúir eile i do leagan féin de Minecraft.
+          description_student: Códáil ainmhithe agus créatúir eile i do leagan féin de Minecraft.
+          description_teacher: Códáil ainmhithe agus créatúir eile i do leagan féin de Minecraft.
+        coursef-2021:
+          description_short: Foghlaim na coincheapa go léir i mBuntús na Ríomheolaíochta agus cruthaigh ealaín, scéal, nó cluiche.
+        hero:
+          description_short: Tá Minecraft ar ais le gníomhaíocht úrnua ar an Uair Chódála!
+          description_student: Tá Minecraft ar ais le gníomhaíocht úrnua ar an Uair Chódála! Téigh ar aistear trí Minecraft le cód.
+          description_teacher: Tá Minecraft ar ais le gníomhaíocht úrnua ar an Uair Chódála! Téigh ar aistear trí Minecraft le cód.
+        applab-intro:
+          title: Buneolas ar an tSaotharlann Aipeanna
+          description_short: Cruthaigh aip de do chuid féin in JavaScript le ríomhchlár bunaithe ar bhlocanna nó ar théacs. Má tá taithí agat ar ríomhchlárú le blocanna cheana, is féidir leat cur le do chuid scileanna.
+          description_student: Cruthaigh aip de do chuid féin in JavaScript le ríomhchlár bunaithe ar bhlocanna nó ar théacs. Má tá taithí agat ar ríomhchlárú le blocanna cheana, is féidir leat cur le do chuid scileanna.
+          description_teacher: Cruthaigh aip de do chuid féin in JavaScript le ríomhchlár bunaithe ar bhlocanna nó ar théacs. Má tá taithí agat ar ríomhchlárú le blocanna cheana, is féidir leat cur le do chuid scileanna.
+        oceans:
+          title: AI ar son an Aigéin
+          description_short: Foghlaim conas is féidir intleacht shaorga agus meaisínfhoghlaim a úsáid chun dul i ngleic le fadhbanna domhanda.
+          description_student: Foghlaim conas is féidir intleacht shaorga agus meaisínfhoghlaim a úsáid chun dul i ngleic le fadhbanna domhanda.
+          description_teacher: Foghlaim conas is féidir intleacht shaorga agus meaisínfhoghlaim a úsáid chun dul i ngleic le fadhbanna domhanda.
+        frozen:
+          title: Códáil in éindí le hAnna agus Elsa
+          description_short: Gabh le hAnna agus Elsa mar a thaiscéalann siad draíocht agus áilleacht an oighir.
+          description_student: Gabh le hAnna agus Elsa mar a thaiscéalann siad draíocht agus áilleacht an oighir. Cruthóidh tú calóga sneachta agus patrúin le do scátaí oighir agus déanfaidh tú tírdhreach álainn geimhridh is féidir a chomhroinnt le cairde!
+          description_teacher: Gabh le hAnna agus Elsa mar a thaiscéalann siad draíocht agus áilleacht an oighir. Cruthóidh tú calóga sneachta agus patrúin le do scátaí oighir agus déanfaidh tú tírdhreach álainn geimhridh is féidir a chomhroinnt le cairde!
+        aquatic:
+          description_short: Úsáid cruthaitheacht agus scileanna réitithe fadhbanna chun domhan faoi uisce a thógáil agus a thaiscéaladh le cód!
+          description_student: Tá Minecraft ar ais le gníomhaíocht úrnua! Úsáid cruthaitheacht agus scileanna réitithe fadhbanna chun domhan faoi uisce a thógáil agus a thaiscéaladh le cód.
+          description_teacher: Tá Minecraft ar ais le gníomhaíocht úrnua! Úsáid cruthaitheacht agus scileanna réitithe fadhbanna chun domhan faoi uisce a thógáil agus a thaiscéaladh le cód.
+        course4:
+          title: Cúrsa 4
+          description_short: Scríobh ríomhchláir níos casta, ag baint úsáide as coincheapa nua, mar shampla lúba agus feidhmeanna le paraiméadair. Ba chóir an cúrsa seo a dhéanamh go díreach tar éis Cúrsa 3.
+          description_student: Tá Cúrsa 4 dírithe ar dhaltaí a rinne Cúrsaí 2 agus 3 cheana. Réiteoidh na daltaí fadhbanna níos casta trí choincheapa éagsúla a tharraingt le chéile. Nuair a bheidh an cúrsa seo críochnaithe acu, beidh siad in ann cláir a scríobh a thaispeánann scileanna éagsúla, mar shampla lúba "for" agus feidhmeanna a ghlacann le paraiméadair. Dírithe ar aois 9-13.
+          description_teacher: Tá Cúrsa 4 dírithe ar dhaltaí a rinne Cúrsaí 2 agus 3 cheana. Réiteoidh na daltaí fadhbanna níos casta trí choincheapa éagsúla a tharraingt le chéile. Nuair a bheidh an cúrsa seo críochnaithe acu, beidh siad in ann cláir a scríobh a thaispeánann scileanna éagsúla, mar shampla lúba "for" agus feidhmeanna a ghlacann le paraiméadair. Dírithe ar aois 9-13.
+        flappy:
+          title: Cód Flappy
+          description_short: Scríobh do chluiche Flappy féin!
+          description_student: Ar mhaith leat do chluiche féin a scríobh i gceann 10 nóiméad? Bain triail as ár gcúrsa Flappy Code!
+          description_teacher: Ar mhaith leat do chluiche féin a scríobh i gceann 10 nóiméad? Bain triail as ár gcúrsa Flappy Code!
+        mc:
+          title: Eachtránaí Minecraft
+          description_short: Taiscéal domhan Minecraft le cód.
+          description_student: Úsáid blocanna cóid le dul ar eachtra le Steve nó Alex sa domhan Minecraft seo.
+          description_teacher: Úsáid blocanna cóid le dul ar eachtra le Steve nó Alex sa domhan Minecraft seo.
+        pre-express-2021:
+          description_short: 'Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí: scoth an ábhair ónár gcúrsaí do ghasúir sa chiondargairdín agus sa chéad bhliain.'
+        course3:
+          title: Cúrsa 3
+          description_short: Téigh níos doimhne sa chódáil trí chluichí agus scéalta idirghníomhachta a thógáil. Ba chóir an cúrsa seo a dhéanamh go díreach tar éis Cúrsa 2.
+          description_student: Tá Cúrsa 3 dírithe ar dhaltaí a rinne Cúrsa 2 cheana. Déanfaidh na daltaí staidéar níos doimhe ar thopaicí a d'fhoghlaim siad i gCúrsaí 1 agus 2, chun réitigh níos solúbtha a thabhairt ar fadhbanna níos casta. Ag deireadh an chúrsa, cruthóidh na daltaí scéalta agus cluichí idirghníomhacha is féidir a chomhroinnt le héinne. Dírithe ar aois 9-10.
+          description_teacher: Tá Cúrsa 3 dírithe ar dhaltaí a rinne Cúrsa 2 cheana. Déanfaidh na daltaí staidéar níos doimhe ar thopaicí a d'fhoghlaim siad i gCúrsaí 1 agus 2, chun réitigh níos solúbtha a thabhairt ar fadhbanna níos casta. Ag deireadh an chúrsa, cruthóidh na daltaí scéalta agus cluichí idirghníomhacha is féidir a chomhroinnt le héinne. Dírithe ar aois 9-10.
+        coursed-2021:
+          title: Cúrsa D (2021)
+        courseb-2021:
+          description_short: Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí. Cosúil le Cúrsa A, ach le coincheapa níos doimhne.
+        coursea-2021:
+          description_short: Buntús na ríomheolaíochta do réamhléitheoirí.
+        coursec-2021:
+          description_short: Foghlaim buntús na ríomheolaíochta agus cruthaigh ealaín, scéalta, agus cluichí.
+        course2:
+          title: Cúrsa 2
+          description_short: Buntús na ríomheolaíochta dírithe ar dhaltaí a bhfuil léamh acu.
+          description_student: Tá Cúrsa 2 dírithe ar dhaltaí a bhfuil léamh acu, ach nach bhfuil aon taithí acu ar an ríomhchlárú. Sa chúrsa seo, cruthóidh na daltaí ríomhchláir chun fadhbanna a réiteach, agus forbróidh siad cluichí idirghníomhacha is féidir a chomhroinnt. Dírithe ar aois 7-10.
+          description_teacher: Tá Cúrsa 2 dírithe ar dhaltaí a bhfuil léamh acu, ach nach bhfuil aon taithí acu ar an ríomhchlárú. Sa chúrsa seo, cruthóidh na daltaí ríomhchláir chun fadhbanna a réiteach, agus forbróidh siad cluichí idirghníomhacha is féidir a chomhroinnt. Dírithe ar aois 7-10.
+        course1:
+          title: Cúrsa 1
+          description_short: Buntús na ríomheolaíochta dírithe ar pháistí atá ag foghlaim an léimh.
+          description_student: Tá Cúrsa 1 dírithe ar pháistí atá ag foghlaim an léimh. Cruthóidh na daltaí ríomhchláir, déanfaidh siad comhoibriú le daltaí eile, forbróidh siad scileanna réitigh fadhbanna, agus leanfaidh siad ar aghaidh in ainneoin deacrachtaí. Ag deireadh an chúrsa, cruthóidh gach dalta a chluiche féin nó a scéal féin is féidir a chomhroinnt. Dírithe ar aois 5-6.
+          description_teacher: Tá Cúrsa 1 dírithe ar pháistí atá ag foghlaim an léimh. Cruthóidh na daltaí ríomhchláir, déanfaidh siad comhoibriú le daltaí eile, forbróidh siad scileanna réitigh fadhbanna, agus leanfaidh siad ar aghaidh in ainneoin deacrachtaí. Ag deireadh an chúrsa, cruthóidh gach dalta a chluiche féin nó a scéal féin is féidir a chomhroinnt. Dírithe ar aois 5-6.
+        coursef-2024:
+          description_short: Foghlaim na coincheapa go léir i mBuntús na Ríomheolaíochta agus cruthaigh ealaín, scéal, nó cluiche.
+        pre-express-2024:
+          description_short: 'Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí: scoth an ábhair ónár gcúrsaí do ghasúir sa chiondargairdín agus sa chéad bhliain.'
+        20-hour:
+          title: Bunchúrsa Luathaithe Ríomheolaíochta
+          description_short: Is cúrsa 20 uair an chloig é seo a chlúdaíonn bunchoincheapa ríomheolaíochta agus ríomhchláraithe ó chúrsaí 2-4.
+          description_student: Is cúrsa 20 uair an chloig é seo a chlúdaíonn bunchoincheapa ríomheolaíochta agus ríomhchláraithe ó chúrsaí 2-4. Tá sé dírithe ar dhaltaí idir 10 agus 18 bliain d'aois. Féach ar chúrsaí 2-4 chun eolas níos cuimsithí a fháil!
+          description_teacher: Is cúrsa 20 uair an chloig é seo a chlúdaíonn bunchoincheapa ríomheolaíochta agus ríomhchláraithe ó chúrsaí 2-4. Tá sé dírithe ar dhaltaí idir 10 agus 18 bliain d'aois. Féach ar chúrsaí 2-4 chun eolas níos cuimsithí a fháil!
+        coursec-2024:
+          description_short: Foghlaim buntús na ríomheolaíochta agus cruthaigh ealaín, scéalta, agus cluichí.
+        courseb-2024:
+          description_short: Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí. Cosúil le Cúrsa A, ach le coincheapa níos doimhne.
+        coursea-2024:
+          description_short: Buntús na ríomheolaíochta do réamhléitheoirí.
+        hourofcode:
+          title: Cathair Ghríobháin Chlasaiceach
+          description_short: Foghlaim buntús na ríomheolaíochta le go leor carachtar spraoiúil!
+          description_student: Foghlaim buntús na ríomheolaíochta le carachtair ó Angry Birds, Plants vs. Zombies, agus Scrat ó Ice Age!
+          description_teacher: Foghlaim buntús na ríomheolaíochta le carachtair ó Angry Birds, Plants vs. Zombies, agus Scrat ó Ice Age!
+        coursea-2018:
+          description_short: Buntús na ríomheolaíochta do réamhléitheoirí.
+        coursef-2019:
+          title: Cúrsa F (2019)
+          description_short: Foghlaim na coincheapa go léir i mBuntús na Ríomheolaíochta agus cruthaigh ealaín, scéal, nó cluiche.
+        courseb-2019:
+          title: Cúrsa B (2019)
+          description_short: Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí. Cosúil le Cúrsa A, ach le coincheapa níos doimhne.
+        coursec-2019:
+          title: Cúrsa C (2019)
+          description_short: Foghlaim buntús na ríomheolaíochta agus cruthaigh ealaín, scéalta, agus cluichí.
+        coursee-2019:
+          title: Cúrsa E (2019)
+        coursef-2018:
+          description_short: Foghlaim na coincheapa go léir i mBuntús na Ríomheolaíochta agus cruthaigh ealaín, scéal, nó cluiche.
+        coursec-2018:
+          description_short: Foghlaim buntús na ríomheolaíochta agus cruthaigh ealaín, scéalta, agus cluichí.
+        coursed-2019:
+          title: Cúrsa D (2019)
+        coursef-2020:
+          title: Cúrsa F (2020)
+          description_short: Foghlaim na coincheapa go léir i mBuntús na Ríomheolaíochta agus cruthaigh ealaín, scéal, nó cluiche.
+        courseb-2018:
+          description_short: Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí. Cosúil le Cúrsa A, ach le coincheapa níos doimhne.
+        coursea-2019:
+          title: Cúrsa A (2019)
+          description_short: Buntús na ríomheolaíochta do réamhléitheoirí.
+        coursee-2020:
+          title: Cúrsa E (2020)
+        coursed-2020:
+          title: Cúrsa D (2020)
+        coursea-2017:
+          title: Cúrsa A
+          description_short: Buntús na ríomheolaíochta do réamhléitheoirí.
+        coursee-2017:
+          title: Cúrsa E
+          description_short: Iniúchadh sciobtha ar na coincheapa i gCúrsaí C agus D, ansin tuilleadh ábhair a bhaineann le feidhmeanna.
+        coursef-2022:
+          description_short: Foghlaim na coincheapa go léir i mBuntús na Ríomheolaíochta agus cruthaigh ealaín, scéal, nó cluiche.
+        courseb-2017:
+          title: Cúrsa B
+          description_short: Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí. (Cosúil le Cúrsa A, ach le tuilleadh éagsúlachta le haghaidh daltaí níos sine.)
+        coursec-2017:
+          title: Cúrsa C
+          description_short: Foghlaim buntús na ríomheolaíochta agus cruthaigh ealaín, scéalta, agus cluichí.
+        coursed-2017:
+          title: Cúrsa D
+          description_short: Foghlaim na coincheapa ó Chúrsa C go tapaidh, ansin téigh ar aghaidh le halgartaim, lúba neadaithe, ráitis choinníollacha, agus tuilleadh.
+        courseb-2022:
+          description_short: Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí. Cosúil le Cúrsa A, ach le coincheapa níos doimhne.
+        courseb-2020:
+          title: Cúrsa B (2020)
+          description_short: Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí. Cosúil le Cúrsa A, ach le coincheapa níos doimhne.
+        coursec-2020:
+          title: Cúrsa C (2020)
+          description_short: Foghlaim buntús na ríomheolaíochta agus cruthaigh ealaín, scéalta, agus cluichí.
+        coursec-2022:
+          description_short: Foghlaim buntús na ríomheolaíochta agus cruthaigh ealaín, scéalta, agus cluichí.
+        coursea-2020:
+          title: Cúrsa A (2020)
+          description_short: Buntús na ríomheolaíochta do réamhléitheoirí.
+        coursef-2022-pilot:
+          description_short: Foghlaim na coincheapa go léir i mBuntús na Ríomheolaíochta agus cruthaigh ealaín, scéal, nó cluiche.
+        pre-express-2017:
+          description_short: 'Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí: scoth an ábhair ónár gcúrsaí do ghasúir sa chiondargairdín agus sa chéad bhliain.'
+        pre-express-2018:
+          description_short: 'Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí: scoth an ábhair ónár gcúrsaí do ghasúir sa chiondargairdín agus sa chéad bhliain.'
+        pre-express-2020:
+          description_short: 'Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí: scoth an ábhair ónár gcúrsaí do ghasúir sa chiondargairdín agus sa chéad bhliain.'
+        express-2017:
+          title: Luaschúrsa
+        express-2018:
+          title: Luaschúrsa
+        pre-express-2022:
+          description_short: 'Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí: scoth an ábhair ónár gcúrsaí do ghasúir sa chiondargairdín agus sa chéad bhliain.'
+        pre-express-2019:
+          description_short: 'Bunchúrsa ríomheolaíochta dírithe ar réamhléitheoirí: scoth an ábhair ónár gcúrsaí do ghasúir sa chiondargairdín agus sa chéad bhliain.'
+        express-2020:
+          title: Luaschúrsa (2020)
+        coursea-2025:
+          title: Cúrsa A
+        courseb-2025:
+          title: Cúrsa B
+        coursec-2025:
+          title: Cúrsa C
+        coursed-2025:
+          title: Cúrsa D
+        coursee-2025:
+          title: Cúrsa E
+        coursef-2025:
+          title: Cúrsa F
+        csp3-research-mxghyt:
+          description_short: Foghlaim bunphrionsabail an ríomhchláraithe in JavaScript trí dhearadh ó bharr anuas agus líníocht "turtair".
+    resources:
+      curriculum/csd/2017:
+        name: Curaclam
+      teacher_forum_6/csd/2017:
+        name: Fóram do Mhúinteoirí
+      curriculum/csd/2018:
+        name: Curaclam
+      teacher_forum_6/csd/2018:
+        name: Fóram do Mhúinteoirí
+      curriculum/csd/2019:
+        name: Curaclam
+      teacher_forum/csd/2019:
+        name: Fóram do Mhúinteoirí
+      curriculum/csd/2020:
+        name: Curaclam
+      teacher_forum/csd/2020:
+        name: Fóram do Mhúinteoirí

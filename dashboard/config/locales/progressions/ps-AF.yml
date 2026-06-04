@@ -1,0 +1,73 @@
+---
+ps-AF:
+  data:
+    course:
+      name:
+        algebra:
+          description_short: Išmokite programuoti funkcijas panaudojant algebrą.
+          description_student: Išmokite programuoti funkcijas panaudojant algebrą.
+          description_teacher: Išmokite programuoti funkcijas panaudojant algebrą.
+          title: Informatika algebroje
+        algebraa:
+          description_short: Išmokite programuoti funkcijas panaudojant algebrą
+          description_student: Išmokite programuoti funkcijas panaudojant algebrą
+          description_teacher: Išmokite programuoti funkcijas panaudojant algebrą
+        algebrab:
+          description_short: Išmokite programuoti funkcijas panaudojant algebrą
+          description_student: Išmokite programuoti funkcijas panaudojant algebrą
+          description_teacher: Išmokite programuoti funkcijas panaudojant algebrą
+        codestudiopuzzlechallenge:
+          description_short: Iššūkis tau!
+          description_student: Išbandyk šiuos smagius kodavimo galvosūkius. Sėkmės!
+          description_teacher: Išbandyk šiuos smagius kodavimo galvosūkius. Sėkmės!
+          title: Kodavimo studijos galvosūkiai
+        course4pre:
+          description_short: Trumpas įvadas moksleiviams, kurie nebandė 2 ir 3 kursų.
+          description_student: Trumpas įvadas moksleiviams, kurie nebandė 2 ir 3 kursų.
+          description_teacher: Trumpas įvadas moksleiviams, kurie nebandė 2 ir 3 kursų.
+          title: 4 kursas - Prielaidos
+        edit-code:
+          description_short: Redaguoti kodą
+          description_student: Redaguoti kodą
+          description_teacher: Redaguoti kodą
+          title: Redaguoti kodą
+        events:
+          description_short: Įvykiai
+          description_student: Įvykiai
+          description_teacher: Įvykiai
+          title: Įvykiai
+        gamelab:
+          title: Žaidimų laboratorija
+        hoc-impact-study:
+          description_short: Išmėginkite programavimo pradmenis su daug smagių personažų!
+        hour-of-code:
+          description_short: Išmėginkite programavimo pradmenis su daug smagių personažų!
+          description_student: Išmėginkite programavimo pradmenis su personažais iš
+            Angry Birds ir Plants vs. Zombies!
+          description_teacher: Išmėginkite programavimo pradmenis su personažais iš
+            Angry Birds ir Plants vs. Zombies!
+          title: Programavimo valanda 2013
+        jigsaw:
+          description_short: Išbandykite Dėlionės pamokėlę.
+          description_student: Išbandykite Dėlionės pamokėlę.
+          description_teacher: Išbandykite Dėlionės pamokėlę.
+          title: Dėlionės
+        netsim:
+          title: Interneto simuliatorius
+        pixelation:
+          title: Pikseliavimas
+        playlab:
+          description_short: Sukurk istoriją arba žaidimą!
+          description_student: Sukurk istoriją arba žaidimą!
+          description_teacher: Sukurk istoriją arba žaidimą!
+          title: Laboratorija
+        step:
+          description_short: Žingsnio pamoka
+          description_student: Žingsnio pamoka
+          description_teacher: Žingsnio pamoka
+          title: Žingsnis
+        tutorial-video---code-studio-puzzle-challenge:
+          description_short: Iššūkis tau!
+          description_student: Išbandyk šiuos smagius kodavimo galvosūkius. Sėkmės!
+          description_teacher: Išbandyk šiuos smagius kodavimo galvosūkius. Sėkmės!
+          title: Pamoka – Kodavimo studijos galvosūkiai

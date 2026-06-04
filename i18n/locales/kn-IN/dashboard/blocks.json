@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "{LOCATION} ನಲ್ಲಿ ಹೊಸ {ANIMATION_NAME} ಸ್ಪ್ರೈಟ್‌ಗಳನ್ನು ಮಾಡಿ"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "ಹೆಚ್ಚುವರಿ ಸಣ್ಣ",
+        "0.75": "ಸಣ್ಣ",
+        "1.00": "ಮಧ್ಯಮ",
+        "2.00": "ದೊಡ್ಡ",
+        "3.00": ""
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "ಹೆಚ್ಚುವರಿ ಸಣ್ಣ",
+        "0.75": "ಸಣ್ಣ",
+        "1.00": "ಮಧ್ಯಮ",
+        "2.00": "ದೊಡ್ಡ",
+        "3.00": ""
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": ""
+  },
+  "Dancelab_alternateMoves": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ಎಲ್ಲ",
+        "\"ALIEN\"": "ಏಲಿಯನ್ಸ್‌",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "ರೋಬೋಟಗ್‌ಗಳು",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "ಯಾವುದೂ ಅಲ್ಲ"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "ಯಾವುದೂ ಅಲ್ಲ"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "",
+        "\"seconds\"": "ಸೆಕೆಂಡುಗಳು"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "",
+        "\"seconds\"": "ಸೆಕೆಂಡುಗಳು"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "",
+        "\"saturation\"": "",
+        "\"brightness\"": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ಎಲ್ಲ",
+        "\"ALIEN\"": "ಏಲಿಯನ್ಸ್‌",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "ರೋಬೋಟಗ್‌ಗಳು",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "",
+        "\"prev\"": "",
+        "\"rand\"": "",
+        "MOVES.Roll": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "ಯಾವುದೂ ಅಲ್ಲ"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "",
+        "\"SLOTH\"": ""
+      },
+      "MOVE": {
+        "MOVES.Roll": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "ಯಾವುದೂ ಅಲ್ಲ",
+        "\"next\"": "",
+        "\"prev\"": "",
+        "\"rand\"": ""
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "",
+    "options": {
+      "MOVE": {
+        "\"next\"": "",
+        "\"prev\"": "",
+        "\"rand\"": "",
+        "MOVES.Roll": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "ಯಾವುದೂ ಅಲ್ಲ"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"width\"": "",
+        "\"height\"": "ಎತ್ತರ",
+        "\"rotation\"": "",
+        "\"x\"": "",
+        "\"y\"": ""
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ಎಲ್ಲ",
+        "\"ALIEN\"": "ಏಲಿಯನ್ಸ್‌",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "ರೋಬೋಟಗ್‌ಗಳು",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"width\"": "",
+        "\"height\"": "ಎತ್ತರ",
+        "\"rotation\"": "",
+        "\"x\"": "",
+        "\"y\"": ""
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ಎಲ್ಲ",
+        "\"ALIEN\"": "ಏಲಿಯನ್ಸ್‌",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "ರೋಬೋಟಗ್‌ಗಳು",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "MOVE": {
+        "\"rand\"": "",
+        "MOVES.XBend": "",
+        "MOVES.Roll": "",
+        "MOVES.XClapSide": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.XFever": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.XHeadHips": "",
+        "MOVES.XHop": "",
+        "MOVES.XHighKick": "",
+        "MOVES.XKnee": "",
+        "MOVES.XKneel": "",
+        "MOVES.XOle": "",
+        "MOVES.XArmsSide": "",
+        "MOVES.XSlide": "",
+        "MOVES.Kick": "",
+        "MOVES.XArmsUp": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "ಯಾವುದೂ ಅಲ್ಲ"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "",
+        "MOVES.XBend": "",
+        "MOVES.Roll": "",
+        "MOVES.XClapSide": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.XFever": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.XHeadHips": "",
+        "MOVES.XHop": "",
+        "MOVES.XHighKick": "",
+        "MOVES.XKnee": "",
+        "MOVES.XKneel": "",
+        "MOVES.XOle": "",
+        "MOVES.XArmsSide": "",
+        "MOVES.XSlide": "",
+        "MOVES.Kick": "",
+        "MOVES.XArmsUp": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "ಯಾವುದೂ ಅಲ್ಲ"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "",
+        "\"seconds\"": "ಸೆಕೆಂಡುಗಳು"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "\"low\"": "",
+        "\"mid\"": "",
+        "\"high\"": ""
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "",
+        "\"seconds\"": "ಸೆಕೆಂಡುಗಳು"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "",
+        "MOVES.Clown": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Roll": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "ಯಾವುದೂ ಅಲ್ಲ"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "",
+        "{x: 200, y: 300}": "",
+        "{x: 100, y: 200}": "ಎಡಕ್ಕೆ",
+        "{x: 300, y: 200}": "ಬಲಕ್ಕೆ",
+        "{x: 200, y: 200}": "",
+        "{x: 100, y: 100}": "",
+        "{x: 300, y: 100}": "",
+        "{x: 100, y: 300}": "",
+        "{x: 300, y: 300}": "",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "ಯಾದೃಚ್ಛಿಕ"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ಎಲ್ಲ",
+        "\"ALIEN\"": "ಏಲಿಯನ್ಸ್‌",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "ರೋಬೋಟಗ್‌ಗಳು",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "",
+        "{x: 200, y: 300}": "",
+        "{x: 100, y: 200}": "ಎಡಕ್ಕೆ",
+        "{x: 300, y: 200}": "ಬಲಕ್ಕೆ",
+        "{x: 200, y: 200}": "",
+        "{x: 100, y: 100}": "",
+        "{x: 300, y: 100}": "",
+        "{x: 100, y: 300}": "",
+        "{x: 300, y: 300}": "",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "ಯಾದೃಚ್ಛಿಕ"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ಎಲ್ಲ",
+        "\"ALIEN\"": "ಏಲಿಯನ್ಸ್‌",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "ರೋಬೋಟಗ್‌ಗಳು",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "FORMAT": {
+        "\"border\"": "",
+        "\"inner\"": "",
+        "\"diamond\"": "ವಜ್ರ",
+        "\"circle\"": "",
+        "\"grid\"": "ಗ್ರಿಡ್",
+        "\"top\"": "",
+        "\"row\"": "",
+        "\"bottom\"": "",
+        "\"left\"": "",
+        "\"column\"": "",
+        "\"right\"": "",
+        "\"x\"": "",
+        "\"plus\"": "",
+        "\"spiral\"": "ಸ್ಪೈರಲ್",
+        "\"infinity\"": "",
+        "\"random\"": "ಯಾದೃಚ್ಛಿಕ"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "ಏಲಿಯನ್",
+        "\"BEAR\"": "ಕರಡಿ",
+        "\"CAT\"": "ಬೆಕ್ಕು",
+        "\"DOG\"": "ನಾಯಿ",
+        "\"DUCK\"": "ಡಕ್",
+        "\"FROG\"": "ಕಪ್ಪೆ",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "ಪೈನಾಪಲ್",
+        "\"ROBOT\"": "ರೋಬೋಟ್",
+        "\"SHARK\"": "ಶಾರ್ಕ್",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "ಯುನಿಕಾರ್ನ್"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "",
+        "{x: 200, y: 300}": "",
+        "{x: 100, y: 200}": "ಎಡಕ್ಕೆ",
+        "{x: 300, y: 200}": "ಬಲಕ್ಕೆ",
+        "{x: 200, y: 200}": "",
+        "{x: 100, y: 100}": "",
+        "{x: 300, y: 100}": "",
+        "{x: 100, y: 300}": "",
+        "{x: 300, y: 300}": "",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "ಯಾದೃಚ್ಛಿಕ"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "ಏಲಿಯನ್",
+        "\"BEAR\"": "ಕರಡಿ",
+        "\"CAT\"": "ಬೆಕ್ಕು",
+        "\"DOG\"": "ನಾಯಿ",
+        "\"DUCK\"": "ಡಕ್",
+        "\"FROG\"": "ಕಪ್ಪೆ",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "ಪೈನಾಪಲ್",
+        "\"ROBOT\"": "ರೋಬೋಟ್",
+        "\"SHARK\"": "ಶಾರ್ಕ್",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "ಯುನಿಕಾರ್ನ್"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "",
+        "{x: 200, y: 300}": "",
+        "{x: 100, y: 200}": "ಎಡಕ್ಕೆ",
+        "{x: 300, y: 200}": "ಬಲಕ್ಕೆ",
+        "{x: 200, y: 200}": "",
+        "{x: 100, y: 100}": "",
+        "{x: 300, y: 100}": "",
+        "{x: 100, y: 300}": "",
+        "{x: 300, y: 300}": "",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "ಯಾದೃಚ್ಛಿಕ"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "",
+    "options": {
+      "N": {
+        "2": "",
+        "3": "",
+        "4": "",
+        "5": "",
+        "6": "",
+        "7": "",
+        "8": "",
+        "9": "",
+        "10": "",
+        "11": "",
+        "12": "",
+        "13": "",
+        "14": "",
+        "15": "",
+        "16": "",
+        "17": "",
+        "18": "",
+        "19": "",
+        "20": "",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "ಏಲಿಯನ್ಸ್‌",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "ರೋಬೋಟಗ್‌ಗಳು",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "",
+        "\"inner\"": "",
+        "\"diamond\"": "ವಜ್ರ",
+        "\"circle\"": "",
+        "\"grid\"": "ಗ್ರಿಡ್",
+        "\"top\"": "",
+        "\"row\"": "",
+        "\"bottom\"": "",
+        "\"left\"": "",
+        "\"column\"": "",
+        "\"right\"": "",
+        "\"x\"": "",
+        "\"plus\"": "",
+        "\"spiral\"": "ಸ್ಪೈರಲ್",
+        "\"infinity\"": "",
+        "\"random\"": "ಯಾದೃಚ್ಛಿಕ"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": ""
+  },
+  "Dancelab_randomColor": {
+    "text": "ಯಾದೃಚ್ಛಿಕ ಬಣ್ಣ"
+  },
+  "Dancelab_setBackground": {
+    "text": ""
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "ಯಾವುದೂ ಅಲ್ಲ",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "",
+        "\"circles\"": "",
+        "\"color_cycle\"": "",
+        "\"diamonds\"": "",
+        "\"disco_ball\"": "",
+        "\"fireworks\"": "",
+        "\"swirl\"": "",
+        "\"kaleidoscope\"": "",
+        "\"lasers\"": "",
+        "\"splatter\"": "",
+        "\"rainbow\"": "",
+        "\"snowflakes\"": "",
+        "\"text\"": "",
+        "\"galaxy\"": "",
+        "\"sparkles\"": "",
+        "\"spiral\"": "",
+        "\"disco\"": "",
+        "\"stars\"": ""
+      },
+      "PALETTE": {
+        "\"rave\"": "",
+        "\"cool\"": "",
+        "\"electronic\"": "",
+        "\"iceCream\"": "",
+        "\"default\"": "",
+        "\"neon\"": "",
+        "\"tropical\"": "",
+        "\"vintage\"": "",
+        "\"warm\"": ""
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "ಯಾವುದೂ ಅಲ್ಲ",
+        "\"rand\"": "",
+        "\"circles\"": "",
+        "\"quads\"": "",
+        "\"color_cycle\"": "",
+        "\"diamonds\"": "",
+        "\"disco_ball\"": "",
+        "\"fireworks\"": "",
+        "\"flowers\"": "",
+        "\"growing_stars\"": "",
+        "\"higher_power\"": "",
+        "\"swirl\"": "",
+        "\"kaleidoscope\"": "",
+        "\"lasers\"": "",
+        "\"splatter\"": "",
+        "\"rainbow\"": "",
+        "\"ripples_random\"": "",
+        "\"ripples\"": "",
+        "\"snowflakes\"": "",
+        "\"text\"": "",
+        "\"squiggles\"": "",
+        "\"galaxy\"": "",
+        "\"sparkles\"": "",
+        "\"spiral\"": "",
+        "\"disco\"": "",
+        "\"stars\"": "",
+        "\"music_wave\"": ""
+      },
+      "PALETTE": {
+        "\"rave\"": "",
+        "\"cool\"": "",
+        "\"electronic\"": "",
+        "\"iceCream\"": "",
+        "\"default\"": "",
+        "\"neon\"": "",
+        "\"tropical\"": "",
+        "\"vintage\"": "",
+        "\"warm\"": ""
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "ಯಾವುದೂ ಅಲ್ಲ",
+        "\"rand\"": "",
+        "\"quads\"": "",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "",
+        "\"diamonds\"": "",
+        "\"disco_ball\"": "",
+        "\"fireworks\"": "",
+        "\"flowers\"": "",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "",
+        "\"higher_power\"": "",
+        "\"swirl\"": "",
+        "\"kaleidoscope\"": "",
+        "\"lasers\"": "",
+        "\"splatter\"": "",
+        "\"rainbow\"": "",
+        "\"ripples_random\"": "",
+        "\"ripples\"": "",
+        "\"snowflakes\"": "",
+        "\"text\"": "",
+        "\"galaxy\"": "",
+        "\"sparkles\"": "",
+        "\"spiral\"": "",
+        "\"disco\"": "",
+        "\"squiggles\"": "",
+        "\"starburst\"": "",
+        "\"stars\"": "",
+        "\"music_wave\"": ""
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "",
+        "\"cool\"": "",
+        "\"electronic\"": "",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "",
+        "\"default\"": "",
+        "\"neon\"": "",
+        "\"ocean\"": "ಸಮುದ್ರ",
+        "\"rainbow\"": "",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "",
+        "\"twinkling\"": "",
+        "\"vintage\"": "",
+        "\"warm\"": "",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "",
+    "options": {
+      "SPEED": {
+        "4": "",
+        "2": "ತ್ವರಿತ",
+        "1": "ಸಾಮಾನ್ಯ",
+        "0.5": "",
+        "0.25": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ಎಲ್ಲ",
+        "\"ALIEN\"": "ಏಲಿಯನ್ಸ್‌",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "ರೋಬೋಟಗ್‌ಗಳು",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "SPEED": {
+        "4": "",
+        "2": "ತ್ವರಿತ",
+        "1": "ಸಾಮಾನ್ಯ",
+        "0.5": "",
+        "0.25": ""
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "ಯಾವುದೂ ಅಲ್ಲ",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "",
+        "\"bubbles\"": "",
+        "\"confetti\"": "",
+        "\"hearts_red\"": "",
+        "\"music_notes\"": "",
+        "\"pineapples\"": "",
+        "\"pizzas\"": "",
+        "\"smiling_poop\"": "",
+        "\"rain\"": "",
+        "\"floating_rainbows\"": "",
+        "\"smile_face\"": "",
+        "\"spotlight\"": "",
+        "\"color_lights\"": "",
+        "\"raining_tacos\"": ""
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "ಯಾವುದೂ ಅಲ್ಲ",
+        "\"rand\"": "",
+        "\"bubbles\"": "",
+        "\"hearts_colorful\"": "",
+        "\"confetti\"": "",
+        "\"emojis\"": "",
+        "\"hearts_red\"": "",
+        "\"music_notes\"": "",
+        "\"paint_drip\"": "",
+        "\"pineapples\"": "",
+        "\"pizzas\"": "",
+        "\"smiling_poop\"": "",
+        "\"rain\"": "",
+        "\"floating_rainbows\"": "",
+        "\"smile_face\"": "",
+        "\"spotlight\"": "",
+        "\"color_lights\"": "",
+        "\"exploding_stars\"": "",
+        "\"raining_tacos\"": ""
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "",
+        "\"clap_high\"": "",
+        "\"dab\"": "",
+        "\"double_jam\"": "",
+        "\"drop\"": "",
+        "\"floss\"": "",
+        "\"fresh\"": "",
+        "\"clown\"": "",
+        "\"kick\"": "",
+        "\"this_or_that\"": "",
+        "\"thriller\"": "",
+        "\"rest\"": "ಯಾವುದೂ ಅಲ್ಲ"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"width\"": "",
+        "\"height\"": "ಎತ್ತರ",
+        "\"rotation\"": "",
+        "\"x\"": "",
+        "\"y\"": ""
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ಎಲ್ಲ",
+        "\"ALIEN\"": "ಏಲಿಯನ್ಸ್‌",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "ರೋಬೋಟಗ್‌ಗಳು",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"width\"": "",
+        "\"height\"": "ಎತ್ತರ",
+        "\"rotation\"": "",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"tint\"": ""
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"width\"": "",
+        "\"height\"": "ಎತ್ತರ",
+        "\"rotation\"": "",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"tint\"": ""
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ಎಲ್ಲ",
+        "\"ALIEN\"": "ಏಲಿಯನ್ಸ್‌",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "ರೋಬೋಟಗ್‌ಗಳು",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"width\"": "",
+        "\"height\"": "ಎತ್ತರ",
+        "\"rotation\"": "",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"tint\"": ""
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": ""
+  },
+  "Dancelab_setTintEach": {
+    "text": "",
+    "options": {
+      "THIS": {
+        "sprites": "ಎಲ್ಲ",
+        "\"ALIEN\"": "ಏಲಿಯನ್ಸ್‌",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "ರೋಬೋಟಗ್‌ಗಳು",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "",
+    "options": {
+      "THIS": {
+        "sprites": "ಎಲ್ಲ",
+        "\"ALIEN\"": "ಏಲಿಯನ್ಸ್‌",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "ರೋಬೋಟಗ್‌ಗಳು",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": ""
+  },
+  "Dancelab_setVisible": {
+    "text": "",
+    "options": {
+      "VISIBILITY": {
+        "true": "",
+        "false": ""
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "",
+    "options": {
+      "THIS": {
+        "sprites": "ಎಲ್ಲ",
+        "\"ALIEN\"": "ಏಲಿಯನ್ಸ್‌",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "ರೋಬೋಟಗ್‌ಗಳು",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "VISIBILITY": {
+        "true": "",
+        "false": ""
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"width\"": "",
+        "\"height\"": "ಎತ್ತರ",
+        "\"rotation\"": "",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"tint\"": ""
+      },
+      "RANGE": {
+        "\"bass\"": "",
+        "\"mid\"": "",
+        "\"treble\"": ""
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ಎಲ್ಲ",
+        "\"ALIEN\"": "ಏಲಿಯನ್ಸ್‌",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "ರೋಬೋಟಗ್‌ಗಳು",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"width\"": "",
+        "\"height\"": "ಎತ್ತರ",
+        "\"rotation\"": "",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"tint\"": ""
+      },
+      "RANGE": {
+        "\"bass\"": "",
+        "\"mid\"": "",
+        "\"treble\"": ""
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"width\"": "",
+        "\"height\"": "ಎತ್ತರ",
+        "\"rotation\"": "",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"direction\"": "",
+        "\"tint\"": ""
+      },
+      "RANGE": {
+        "\"bass\"": "",
+        "\"mid\"": "",
+        "\"treble\"": ""
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ಎಲ್ಲ",
+        "\"ALIEN\"": "ಏಲಿಯನ್ಸ್‌",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "ಮೂಸ್",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "ರೋಬೋಟಗ್‌ಗಳು",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"width\"": "",
+        "\"height\"": "ಎತ್ತರ",
+        "\"rotation\"": "",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"direction\"": "",
+        "\"tint\"": ""
+      },
+      "RANGE": {
+        "\"bass\"": "",
+        "\"mid\"": "",
+        "\"treble\"": ""
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "",
+        "\"ripples\"": "",
+        "\"ripples_random\"": "",
+        "\"quads\"": "",
+        "\"flowers\"": "",
+        "\"popsicles\"": "",
+        "\"squiggles\"": "",
+        "\"growing_stars\"": "",
+        "\"emojis\"": "",
+        "\"hearts_colorful\"": "",
+        "\"paint_drio\"": "",
+        "\"exploding_stars\"": "",
+        "\"row_top\"": "",
+        "\"row_bottom\"": "",
+        "\"column_left\"": "",
+        "\"column_right\"": "",
+        "\"diamond\"": "ವಜ್ರ",
+        "\"mural\"": "",
+        "\"safari\"": "",
+        "\"network\"": "",
+        "\"highway\"": "",
+        "\"stream\"": "",
+        "\"tile\"": "",
+        "\"shadow\"": "",
+        "\"s\"": "",
+        "\"t\"": "",
+        "\"u\"": "",
+        "\"v\"": "",
+        "\"w\"": "",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "",
+        "\"0\"": "",
+        "\"1\"": "1",
+        "\"2\"": "",
+        "\"3\"": "",
+        "\"4\"": "",
+        "\"5\"": "",
+        "\"6\"": "",
+        "\"7\"": "",
+        "\"8\"": "",
+        "\"9\"": ""
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "ಮೇಲಕ್ಕೆ",
+        "\"left\"": "ಎಡಕ್ಕೆ",
+        "\"down\"": "ಕೆಳಕ್ಕೆ",
+        "\"right\"": "ಬಲಕ್ಕೆ",
+        "\"space\"": "ಸ್ಪೇಸ್",
+        "\"enter\"": "",
+        "\"a\"": "",
+        "\"b\"": "",
+        "\"c\"": "",
+        "\"d\"": "",
+        "\"e\"": "",
+        "\"f\"": "",
+        "\"g\"": "",
+        "\"h\"": "",
+        "\"i\"": "",
+        "\"j\"": "",
+        "\"k\"": "",
+        "\"l\"": "",
+        "\"m\"": "",
+        "\"n\"": "",
+        "\"o\"": "",
+        "\"p\"": "",
+        "\"q\"": "",
+        "\"r\"": "",
+        "\"s\"": "",
+        "\"t\"": "",
+        "\"u\"": "",
+        "\"v\"": "",
+        "\"w\"": "",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "",
+        "\"0\"": "",
+        "\"1\"": "1",
+        "\"2\"": "",
+        "\"3\"": "",
+        "\"4\"": "",
+        "\"5\"": "",
+        "\"6\"": "",
+        "\"7\"": "",
+        "\"8\"": "",
+        "\"9\"": ""
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "0": "",
+        "1": "",
+        "2": ""
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": ""
+  },
+  "Dancelab_whenSetup2": {
+    "text": ""
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "",
+        "\"hammer\"": "",
+        "\"peas\"": ""
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "ಸೂಕ್ಷ್ಮದರ್ಶಕದ {INPUT1} ಹೊಂದಿದೆ",
+    "options": {
+      "INPUT1": {
+        "1": "ನಿಂಬೆ ರಸ",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "{EFFECT} ಎಫೆಕ್ಟ್ ಮಾಡಿ",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "",
+        "\"confetti\"": "",
+        "\"hearts\"": "ಹೃದಯಗಳು",
+        "\"emojis\"": "ಖುಷಿಯ ಎಮೋಜಿಗಳು",
+        "\"rain\"": "ಮಳೆ",
+        "\"starburst\"": "",
+        "\"glass\"": "ಗ್ಲಾಸ್ ಒಡೆಯುವುದು",
+        "\"twinkling\"": "ಟ್ವಿಂಕಲ್ ಆಗುವುದು"
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "ನಿಂಬೆ ರಸ",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "ದೊಡ್ಡ",
+        "\"small\"": "ಸಣ್ಣ"
+      },
+      "COLOR": {
+        "\"blue\"": "ನೀಲಿ",
+        "\"red\"": "ಕೆಂಪು"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": "{VAR1} ಅನ್ನು {SPRITE1COSTUME} ಜೊತೆ ಸಂವಹನ ಮಾಡಿ"
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": "{NUM} ಹೊಸ {ANIMATION_NAME} ಸ್ಪ್ರೈಟ್‌ಗಳನ್ನು {BEHAVIOR} ಮಾಡಿ"
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": "{NUM} ಹೊಸ {ANIMATION_NAME} ಸ್ಪ್ರೈಟ್‌ಗಳನ್ನು [BEHAVIOR][2] ಪ್ರತಿನಿಧಿಸಿ"
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": "{SPRITE}ಹೇಳಿ{TEXT1}"
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "ಕಡಿಮೆ",
+        "-0.5": "ಮಧ್ಯಮ",
+        "-1": "ಅಧಿಕ"
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "{SOUND} ಧ್ವನಿ ಪ್ಲೇ ಮಾಡಿ",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "ಬೋಯಿಂಗ್",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "ಬಬಲ್",
+        "'sound://category_collect/clicky_crunch.mp3'": "ಕ್ರಂಚ್",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "ಹಾರ್ಪ್‌",
+        "'sound://category_digital/jump_7.mp3'": "ಜಂಪ್",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "ಮ್ಯಾಜಿಕ್ ಸ್ಪೆಲ್",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "ಪಾಪ್",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "ಸ್ಟಾರ್‌ ಡಸ್ಟ್",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "ಟೋನಲ್ ಹಿಟ್",
+        "'sound://category_collect/trill_stings.mp3'": "ಟ್ರಿಲ್",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "ಟ್ವಿಂಕಲ್"
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "ಸಣ್ಣ",
+        "13": "ಮಧ್ಯಮ",
+        "17": "ದೊಡ್ಡ"
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "ಪ್ಲೇಯರ್",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "ಪ್ಲೇಯರ್",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "ಪ್ಲೇಯರ್",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "ಸ್ಪ್ರೈಟ್ {SPRITE} ಆರಂಭ {BEHAVIOR}"
+  },
+  "gamelab_addTarget": {
+    "text": "{SPRITE} ಇದು {TARGET} ಅನ್ನು {OPT} ಗೆ ಕರೆದೊಯ್ಯುತ್ತದೆ",
+    "options": {
+      "OPT": {
+        "\"follow\"": "ಹಿಂಬಾಲಿಸಿ",
+        "\"avoid\"": "ದೂರವಿಡಿ"
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "{N} {UNIT} ನಲ್ಲಿ",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "ಸೆಕೆಂಡುಗಳು",
+        "\"frames\"": "ಫ್ರೇಮ್‌ಗಳು"
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": "ಟಾರ್ಗೆಟ್‌ಗಳನ್ನು ದೂರವಿಡುವುದು"
+  },
+  "gamelab_beginCollectingData": {
+    "text": "{BREAK} ಮೌಲ್ಯ {VALUE} ಅನ್ನು {LABEL} ಲೇಬಲ್‌ ಜೊತೆಗೆ ಸಂಗ್ರಹಿಸುವುದನ್ನು ಆರಂಭಿಸಿ"
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": "{SPRITE} {TARGET} ಗೆ ಬೌನ್ಸ್ ಆಗುತ್ತದೆ"
+  },
+  "gamelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"rotation\"": "",
+        "\"x\"": "X ಸ್ಥಾನ",
+        "\"y\"": "Y ಸ್ಥಾನ",
+        "\"direction\"": "",
+        "\"speed\"": "ವೇಗ"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION} {SPRITE1} ಇದು {SPRITE2} ಅನ್ನು ಸ್ಪರ್ಶಿಸುತ್ತದೆ",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "ಯಾವಾಗ",
+        "\"while\"": "ಅದೇ ಸಮಯದಲ್ಲಿ"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "{SPRITE} ಕ್ಲಿಕ್ ಮಾಡಿದಾಗ"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "ಬಲಕ್ಕೆ ತಿರುಗುತ್ತಿದೆ",
+        "new Behavior(spinning_left, [])": "ಎಡಕ್ಕೆ ತಿರುಗುತ್ತಿದೆ",
+        "new Behavior(fluttering, [])": "ಬೀಸುತ್ತಿದೆ",
+        "new Behavior(jittering, [])": "ನಡುಗುತ್ತಿದೆ",
+        "new Behavior(wobbling, [])": "ಒದ್ದಾಡುವುದು",
+        "new Behavior(wandering, [])": "ಅಲೆದಾಡುವುದು",
+        "new Behavior(patrolling, [])": "ಗಸ್ತು ತಿರುಗುತ್ತಿದೆ",
+        "new Behavior(moving_west_and_looping, [])": "ಪಶ್ಚಿಮಕ್ಕೆ ಚಲಿಸುವುದು ಮತ್ತು ಲೂಪ್ ಮಾಡುವುದು",
+        "new Behavior(moving_east_and_looping, [])": "ಪೂರ್ವಕ್ಕೆ ಚಲಿಸುವ ಮತ್ತು ಲೂಪ್ ಮಾಡುವ",
+        "new Behavior(moving_north_and_looping, [])": "ಉತ್ತರಕ್ಕೆ ಚಲಿಸುತ್ತಿದೆ ಮತ್ತು ಲೂಪ್ ಆಗುತ್ತಿದೆ",
+        "new Behavior(moving_south_and_looping, [])": "ದಕ್ಷಿಣಕ್ಕೆ ಚಲಿಸುತ್ತಿದೆ ಮತ್ತು ಲೂಪ್ ಆಗುತ್ತಿದೆ"
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "ಕಾಮೆಂಟ್: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": "{SPRITE} ಸಂಖ್ಯೆ"
+  },
+  "gamelab_createNewSprite": {
+    "text": "ಹೊಸ ಸ್ಪ್ರೈಟ್ ಮಾಡಿ\n ಹೆಸರು {NAME} \nಈ ಕಾಸ್ಟ್ಯೂಮ್ ಸಹಿ {COSTUME} \nಈ ಸ್ಥಳದಲ್ಲಿ {LOCATION}"
+  },
+  "gamelab_destroy": {
+    "text": "ತೆಗೆದುಹಾಕಿ {THIS}"
+  },
+  "gamelab_draggable": {
+    "text": "ಡ್ರ್ಯಾಗ್ ಮಾಡಬಹುದಾದ"
+  },
+  "gamelab_drawLine": {
+    "text": "ಈ ಸಾಲು ಎಳೆಯಿರಿ {COLOR}  {LOC1}  {LOC2}"
+  },
+  "gamelab_edgesDisplace": {
+    "text": "{SPRITE} ಇಂದ ಸಾಗುವ ಬ್ಲಾಕ್ ಅಂಚುಗಳು"
+  },
+  "gamelab_everyInterval": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "ಸೆಕೆಂಡುಗಳು",
+        "\"frames\"": "ಫ್ರೇಮ್‌ಗಳು"
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": "ಟಾರ್ಗೆಟ್‌ಗಳನ್ನು ಹಿಂಬಾಲಿಸುವುದು"
+  },
+  "gamelab_getAllSprites": {
+    "text": "ಎಲ್ಲ ಸ್ಪ್ರೈಟ್‌ಗಳು"
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"rotation\"": "",
+        "\"x\"": "X ಸ್ಥಾನ",
+        "\"y\"": "Y ಸ್ಥಾನ",
+        "\"direction\"": "",
+        "\"tint\"": "",
+        "\"speed\"": "ವೇಗ"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "{CHOICE} ಸ್ಪ್ರೈಟ್",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "ಈ",
+        "\"other\"": "ಇತರೆ"
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "{UNIT} ನಲ್ಲಿ ಸಮಯ",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "ಸೆಕೆಂಡುಗಳು",
+        "\"frames\"": "ಫ್ರೇಮ್‌ಗಳು"
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": "{SPRITE} ಇದು {LOCATION} ಗ್ಲೈಡ್ ಮಾಡಿ"
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "ಶೀರ್ಷಿಕೆ ಸ್ಕ್ರೀನ್ ಮರೆ ಮಾಡಿ"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": "ಇದ್ದರೆ {NUM} ={VAL}\n{STATEMENT}"
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "1",
+        "2": "",
+        "3": "",
+        "4": "",
+        "5": "",
+        "6": "",
+        "7": "",
+        "8": "",
+        "9": "",
+        "10": ""
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": "{SPRITE} ಕಾಸ್ಟ್ಯೂಮ್‌ {COSTUME}"
+  },
+  "gamelab_isKeyPressed": {
+    "text": "{KEY} ಅನ್ನು ಒತ್ತಲಾಗಿದೆ",
+    "options": {
+      "KEY": {
+        "\"up\"": "ಮೇಲಕ್ಕೆ",
+        "\"down\"": "ಕೆಳಕ್ಕೆ",
+        "\"left\"": "ಎಡಕ್ಕೆ",
+        "\"right\"": "ಬಲಕ್ಕೆ",
+        "\"space\"": "ಸ್ಪೇಸ್",
+        "\"a\"": "",
+        "\"b\"": "",
+        "\"c\"": "",
+        "\"d\"": "",
+        "\"e\"": "",
+        "\"f\"": "",
+        "\"g\"": "",
+        "\"h\"": "",
+        "\"i\"": "",
+        "\"j\"": "",
+        "\"k\"": "",
+        "\"l\"": "",
+        "\"m\"": "",
+        "\"n\"": "",
+        "\"o\"": "",
+        "\"p\"": "",
+        "\"q\"": "",
+        "\"r\"": "",
+        "\"s\"": "",
+        "\"t\"": "",
+        "\"u\"": "",
+        "\"v\"": "",
+        "\"w\"": "",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": ""
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} ಅಂಚುಗಳನ್ನು ಸ್ಪರ್ಶಿಸುತ್ತಿದೆ"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": "{SPRITE} ಇದು {TARGET} ಅನ್ನು ಸ್ಪರ್ಶಿಸುತ್ತಿದೆ"
+  },
+  "gamelab_jumpTo": {
+    "text": ""
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} {KEY} ಒತ್ತಲಾಗಿದೆ",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "ಯಾವಾಗ",
+        "\"while\"": "ಅದೇ ಸಮಯದಲ್ಲಿ"
+      },
+      "KEY": {
+        "\"up\"": "ಮೇಲಕ್ಕೆ",
+        "\"down\"": "ಕೆಳಕ್ಕೆ",
+        "\"left\"": "ಎಡಕ್ಕೆ",
+        "\"right\"": "ಬಲಕ್ಕೆ",
+        "\"space\"": "ಸ್ಪೇಸ್",
+        "\"a\"": "",
+        "\"b\"": "",
+        "\"c\"": "",
+        "\"d\"": "",
+        "\"e\"": "",
+        "\"f\"": "",
+        "\"g\"": "",
+        "\"h\"": "",
+        "\"i\"": "",
+        "\"j\"": "",
+        "\"k\"": "",
+        "\"l\"": "",
+        "\"m\"": "",
+        "\"n\"": "",
+        "\"o\"": "",
+        "\"p\"": "",
+        "\"q\"": "",
+        "\"r\"": "",
+        "\"s\"": "",
+        "\"t\"": "",
+        "\"u\"": "",
+        "\"v\"": "",
+        "\"w\"": "",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": ""
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "",
+        "\"circle\"": "",
+        "\"grid\"": "ಗ್ರಿಡ್",
+        "\"top\"": "",
+        "\"row\"": "",
+        "\"bottom\"": "",
+        "\"left\"": "",
+        "\"column\"": "",
+        "\"right\"": ""
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": "ಸ್ಥಳ x: {X} y: {Y}"
+  },
+  "gamelab_locationModifier": {
+    "text": "{DISTANCE} ಪಿಕ್ಸೆಲ್‌ಗಳು {DIRECTION} of {LOCATION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "ಉತ್ತರ",
+        "\"East\"": "ಪೂರ್ವ",
+        "\"South\"": "ದಕ್ಷಿಣ",
+        "\"West\"": "ಪಶ್ಚಿಮ"
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "ಮೌಸ್ ಸ್ಥಳ"
+  },
+  "gamelab_locationOf": {
+    "text": "{SPRITE} ಸ್ಥಳ"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "{NUM} {ANIMATION_NAME} ಸ್ಪ್ರೈಟ್‌ಗಳ ಜೊತೆಗೆ {EFFECT} ಎಫೆಕ್ಟ್ ರಚಿಸಿ",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "ಬರ್ಸ್ಟ್‌",
+        "\"pop\"": "ಪಾಪ್",
+        "\"rain\"": "ಮಳೆ",
+        "\"spiral\"": "ಸ್ಪೈರಲ್"
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "{LOCATION} ನಲ್ಲಿ ಹೊಸ {ANIMATION_NAME} ಸ್ಪ್ರೈಟ್‌ಗಳನ್ನು ಮಾಡಿ"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "",
+        "\"circle\"": "",
+        "\"grid\"": "ಗ್ರಿಡ್",
+        "\"top\"": "",
+        "\"row\"": "",
+        "\"bottom\"": "",
+        "\"left\"": "",
+        "\"column\"": "",
+        "\"right\"": ""
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": "{NUM} ಹೊಸ {ANIMATION_NAME} ಸ್ಪ್ರೈಟ್‌ಗಳನ್ನು ಮಾಡಿ"
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "{SPEED} ವೇಗದಲ್ಲಿ {DIRECTION} ದಿಕ್ಕಿನಲ್ಲಿ {LOCATION} ಇಂದ {ANIMATION_NAME} ಪ್ರಾಜೆಕ್ಟೈಲ್ ರಚಿಸಿ",
+    "options": {
+      "DIRECTION": {
+        "270": "ಮೇಲಕ್ಕೆ",
+        "90": "ಕೆಳಕ್ಕೆ",
+        "180": "ಎಡಕ್ಕೆ",
+        "0": "ಬಲಕ್ಕೆ"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "{NUM} ಹೊಸ {SIZE} {COSTUME} ಸ್ಪ್ರೈಟ್‌ಗಳನ್ನು ಮಾಡಿ",
+    "options": {
+      "SIZE": {
+        "100": "ದೊಡ್ಡ",
+        "50": "ಮಧ್ಯಮ",
+        "30": "ಸಣ್ಣ"
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "{SPRITE} {DIRECTION} ಕಡೆಗೆ",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "ಬಲಕ್ಕೆ",
+        "\"left\"": "ಎಡಕ್ಕೆ"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "ಮೌಸ್ ಸ್ಥಳ"
+  },
+  "gamelab_moveBackward": {
+    "text": "{SPRITE} {DISTANCE} ಪಿಕ್ಸೆಲ್‌ಗಳನ್ನು ಹಿಂದಕ್ಕೆ ಸರಿಸಿ"
+  },
+  "gamelab_moveForward": {
+    "text": "{SPRITE} {DISTANCE} ಪಿಕ್ಸೆಲ್‌ಗಳನ್ನು ಮುಂದಕ್ಕೆ ಸರಿಸಿ"
+  },
+  "gamelab_moveInDirection": {
+    "text": "{SPRITE} {DISTANCE} ಪಿಕ್ಸೆಲ್‌ಗಳನ್ನು {DIRECTION} ಗೆ ಸರಿಸಿ",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "ಉತ್ತರ",
+        "\"East\"": "ಪೂರ್ವ",
+        "\"South\"": "ದಕ್ಷಿಣ",
+        "\"West\"": "ಪಶ್ಚಿಮ"
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": "{SPRITE} ಪಿಕ್ಸೆಲ್‌ಗಳನ್ನು {DISTANCE} {TARGET} ಕಡೆಗೆ ಸರಿಸಿ"
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": "ಮೇಲೆ ಮತ್ತು ಕೆಳಗೆ ಗಸ್ತು ತಿರುಗುವುದು"
+  },
+  "gamelab_playSound": {
+    "text": "{SOUND} ಧ್ವನಿ ಪ್ಲೇ ಮಾಡಿ"
+  },
+  "gamelab_playSoundOptions": {
+    "text": "{SOUND} ಧ್ವನಿ ಪ್ಲೇ ಮಾಡಿ",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "ಅಸೆಂಟ್",
+        "'sound://category_digital/boing_2.mp3'": "ಬೋಯಿಂಗ್",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "ಪಾಪ್",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "ಟ್ವಿಂಕಲ್",
+        "'sound://category_app/app_button_1.mp3'": "ಬಟನ್",
+        "'sound://category_collect/clicky_crunch.mp3'": "ಕ್ರಂಚ್",
+        "'sound://category_swish/quick_swing.mp3'": "ಸ್ವಿಂಗ್",
+        "'sound://category_nature/summer_night_loop.mp3'": "ಬೇಸಿಗೆಯ ರಾತ್ರಿ",
+        "'sound://category_background/ocean_waves.mp3'": "ಸಮುದ್ರದ ಅಲೆಗಳು",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "ಬೀಚ್ ರಿಪಲ್",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "ಬಬಲ್",
+        "'sound://category_animals/bear.mp3'": "ಕರಡಿ",
+        "'sound://category_animals/cat.mp3'": "ಬೆಕ್ಕು",
+        "'sound://category_animals/cow.mp3'": "ಆಕಳು",
+        "'sound://category_animals/pig.mp3'": "ಹಂದಿ",
+        "'sound://category_animals/sheep.mp3'": "ಶೀಪ್",
+        "'sound://category_animals/goat.mp3'": "ಕುರಿ",
+        "'sound://category_animals/chicken.mp3'": "ಚಿಕನ್",
+        "'sound://category_animals/rooster.mp3'": "ರೂಸ್ಟರ್",
+        "'sound://category_animals/elephant.mp3'": "ಆನೆ",
+        "'sound://category_animals/dolphin.mp3'": "ಡಾಲ್ಫಿನ್",
+        "'sound://category_nature/thunderstorm_1.mp3'": "ಗುಡುಗು",
+        "'sound://category_animals/chick.mp3'": "ಚಿಕ್",
+        "'sound://category_animals/dog.mp3'": "ನಾಯಿ",
+        "'sound://category_animals/tiger.mp3'": "ಹುಲಿ",
+        "'sound://category_collect/trill_stings.mp3'": "ಟ್ರಿಲ್",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "ಹಾರ್ಪ್‌",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "ಟ್ಯಾಪ್",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "ಟೋನಲ್ ಹಿಟ್",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "ರೋಬೋಟಿಕ್ ಪರಿವರ್ತನೆ",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "ಸ್ಟಾರ್‌ ಡಸ್ಟ್",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "ಏಲಿಯನ್ ಶಿಪ್",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "ಮ್ಯಾಜಿಕ್ ಸ್ಪೆಲ್",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "ಆಯ್ದ",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "ಕ್ವಿರ್ಕಿ ಬಾಸ್",
+        "'sound://category_digital/jump_7.mp3'": "ಜಂಪ್"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "{SOUND} ಧ್ವನಿ ಪ್ಲೇ ಮಾಡಿ",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "ಏರ್‌ಹಾರ್ನ್‌",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "ಮೆಚ್ಚುಗೆ",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "ಚಾಂಟ್",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "ಉತ್ಸಾಹ",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "ಕಿಕ್",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "ಎರಡು ಸಿಳ್ಳೆಗಳು",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": "ಶಿಳ್ಳೆ"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "{SOUND} ಧ್ವನಿ ಪ್ಲೇ ಮಾಡಿ",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "ಬ್ಲ್ಯಾಕ್‌ ಹೋಲ್",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "ಬುಲೆಟ್ ಕ್ಲಸ್ಟರ್",
+        "'sound://category_space/Carina_SFX.mp3'": "ಕರಿನಾ",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "ಕ್ಯಾಸಿಯೋಪಿಯಾ",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "ಕ್ರ್ಯಾಬ್‌ ನೆಬ್ಯುಲಾ",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "",
+        "'sound://category_space/Launch_SFX.mp3'": "ಬಿಡುಗಡೆ",
+        "'sound://category_space/Lift_Off.mp3'": "ಎತ್ತುವುದು",
+        "'sound://category_space/Pillars_SFX.mp3'": "ಸ್ತಂಭಗಳು",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "ಸದರ್ನ್ ರಿಂಗ್",
+        "'sound://category_space/Supernova_SFX.mp3'": "ಸೂಪರ್‌ನೋವಾ",
+        "'sound://category_space/Tycho_SFX.mp3'": "ಟೈಕೋ",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "ಬಾಣದ ಕೀಲಿಗಳೊಂದಿಗೆ ಚಲಿಸುತ್ತದೆ",
+        "new Behavior(driving_with_arrow_keys, [])": "ಬಾಣದ ಕೀಲಿಗಳೊಂದಿಗೆ ಚಾಲನೆ",
+        "draggable()": "ಡ್ರ್ಯಾಗ್ ಮಾಡಬಹುದಾದ"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "{SPRITE} {DIRECTION} ಪಾಯಿಂಟ್",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "ಉತ್ತರ",
+        "\"East\"": "ಪೂರ್ವ",
+        "\"South\"": "ದಕ್ಷಿಣ",
+        "\"West\"": "ಪಶ್ಚಿಮ"
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "{TEXT} ಪ್ರಿಂಟ್"
+  },
+  "gamelab_randColor": {
+    "text": "ಯಾದೃಚ್ಛಿಕ ಬಣ್ಣ"
+  },
+  "gamelab_randomColor": {
+    "text": "ಯಾದೃಚ್ಛಿಕ ಬಣ್ಣ"
+  },
+  "gamelab_randomLocation": {
+    "text": "ಯಾದೃಚ್ಛಿಕ ಸ್ಥಳ"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "{SPRITE} ಎಲ್ಲವನ್ನೂ ನಿಲ್ಲಿಸುತ್ತದೆ"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "ಸ್ಪ್ರೈಟ್ {SPRITE} {BEHAVIOR}  ನಿಲ್ಲಿಸುತ್ತದೆ"
+  },
+  "gamelab_removeTint": {
+    "text": "{THIS} ಇಂದ ಬಣ್ಣವನ್ನು ತೆಗೆದುಹಾಕಿ"
+  },
+  "gamelab_repeatForever": {
+    "text": "ಎಂದಿಗೂ ರಿಪೀಟ್ ಮಾಡಿ"
+  },
+  "gamelab_resetTimer": {
+    "text": ""
+  },
+  "gamelab_setAnimation": {
+    "text": "{THIS} ಕಾಸ್ಟ್ಯೂಮ್ ಅನ್ನು {ANIMATION} ಗೆ ಬದಲಿಸಿ"
+  },
+  "gamelab_setBackground": {
+    "text": ""
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "{IMG} ಗೆ ಹಿನ್ನೆಲೆಯನ್ನು ನಿಗದಿಸಿ",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "ಗುಹೆ",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "ನಗರ",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "ನಿರಂತರ ಗ್ರಾಸ್",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "ಕೋರ್ಟ್‌",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "ಮರುಭೂಮಿ",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "ಡೆಸರ್ಟ್ ರಸ್ತೆ",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "ಕೃಷಿ ಭೂಮಿ",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "ತೇಲುವ ಗ್ರಾಸ್",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "ಮನೆಯ ಮುಂಭಾಗ",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "ಗ್ಯಾಲಕ್ಸಿ",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "ಗ್ರಿಡ್",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "ಅಡುಗೆಮನೆ",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "ಹಜಾರ",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "ಮೀಡೋ",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "ಪಾರ್ಕ್ ನೋಟ",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "ಪೈನ್ ಮರಗಳು",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "ರೇನ್‌ಬೋ",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "ಸೈಫೈ",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "ಸಾಕರ್ ಫೀಲ್ಡ್",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "ಸ್ಟೇಜ್",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "ನಕ್ಷತ್ರಗಳು",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "ಸಬ್‌ವೇ",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "ಸೂರ್ಯ ಮತ್ತು ಕಾಮನಬಿಲ್ಲು",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "ಸನ್‌ಶೈನ್ ಶೋವರ್‌ಗಳು",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "ಟೆನಿಸ್ ಕೋರ್ಟ್",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "ಮರದ ದ್ವೀಪ",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "ಅಂಡರ್‌ಗ್ರೌಂಡ್",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "ನೀರೊಳಗಿನ",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "ಚಳಿಗಾಲ",
+        "undefined": "ಇಲ್ಲ"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "{IMG} ಗೆ ಹಿನ್ನೆಲೆಯನ್ನು ನಿಗದಿಸಿ"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "{SIZE} ಗೆ ಹೊಸ ಸ್ಪ್ರೈಟ್ ಡೀಫಾಲ್ಟ್ ಗಾತ್ರವನ್ನು ನಿಗದಿಸಿ",
+    "options": {
+      "SIZE": {
+        "100": "ದೊಡ್ಡ",
+        "75": "ಮಧ್ಯಮ",
+        "50": "ಸಣ್ಣ",
+        "25": "ಹೆಚ್ಚುವರಿ ಸಣ್ಣ"
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "{EFFECT} ಎಫೆಕ್ಟ್ ಮಾಡಿ",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "",
+        "\"confetti\"": "",
+        "\"hearts\"": "ಹೃದಯಗಳು",
+        "\"emojis\"": "ಖುಷಿಯ ಎಮೋಜಿಗಳು",
+        "\"rain\"": "ಮಳೆ",
+        "\"starburst\"": "",
+        "\"glass\"": "ಗ್ಲಾಸ್ ಒಡೆಯುವುದು",
+        "\"twinkling\"": "ಟ್ವಿಂಕಲ್ ಆಗುವುದು"
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": "{VAR} ವೇರಿಯಬಲ್‌ಗೆ {QUESTION}  ಬಳಕೆದಾರರನ್ನು ಪ್ರಾಂಪ್ಟ್ ಮಾಡಿ"
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": ""
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": "{A}{B}{C} ಆಯ್ಕೆಗಳೊಂದಿಗೆ {VAR} ವೇರಿಯಬಲ್‌ಗೆ {QUESTION} ಬಳಕೆದಾರರನ್ನು ಪ್ರಾಂಪ್ಟ್ ಮಾಡಿ"
+  },
+  "gamelab_setProp": {
+    "text": "{SPRITE} {PROPERTY} ಅನ್ನು {VAL} ಗೆ ನಿಗದಿಸಿ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"rotation\"": "",
+        "\"x\"": "X ಸ್ಥಾನ",
+        "\"y\"": "Y ಸ್ಥಾನ",
+        "\"direction\"": "",
+        "\"speed\"": "ವೇಗ"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "{SPRITE} {PROPERTY} ಅನ್ನು {SIZE} ಗೆ ನಿಗದಿಸಿ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ"
+      },
+      "SIZE": {
+        "100": "ದೊಡ್ಡ",
+        "75": "ಮಧ್ಯಮ",
+        "50": "ಸಣ್ಣ",
+        "25": "ಹೆಚ್ಚುವರಿ ಸಣ್ಣ"
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "{SPRITE} {PROPERTY} ಅನ್ನು {N}% ಗೆ ನಿಗದಿಸಿ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"width\"": "",
+        "\"height\"": "ಎತ್ತರ"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "1": "",
+        "3": "",
+        "5": "ಸಾಮಾನ್ಯ",
+        "7": "ತ್ವರಿತ",
+        "9": ""
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "{THIS} ಬಣ್ಣವನ್ನು {COLOR} ಗೆ ಬದಲಿಸಿ"
+  },
+  "gamelab_setupScoreboard": {
+    "text": "ಸ್ಕೋರ್‌ಬೋರ್ಡ್‌ ಡ್ರಾ ಮಾಡಿ\n{SPRITE1COSTUME}ಸ್ಕೋರ್{VAR1}{SPRITE2COSTUME}ಸ್ಕೋರ್{VAR2}ಟಾರ್ಗೆಟ್{SPRITE3COSTUME}"
+  },
+  "gamelab_setupSim": {
+    "text": "ಇದರೊಂದಿಗೆ ಸಿಮ್ಯುಲೇಶನ್ ಸೆಟಪ್ ಮಾಡಿ\n{SPRITE1N}{SPRITE1COSTUME}ವೇಗ{SPRITE1SPEED}\n{SPRITE2N}{SPRITE2COSTUME}ವೇಗ{SPRITE2SPEED}\nಸಂಗ್ರಹಿಸಲಾಗುತ್ತಿದೆ\n{SPRITE3N}{SPRITE3COSTUME}"
+  },
+  "gamelab_showTitleScreen": {
+    "text": "ಟೈಟಲ್ ಸ್ಕ್ರೀನ್ ತೋರಿಸಿ {BREAK} ಟೈಟಲ್‌ {TITLE} ಸಬ್‌ಟೈಟಲ್ {SUBTITLE}"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION} {SPRITE} ಕ್ಲಿಕ್ ಮಾಡಲಾಗಿದೆ",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "ಯಾವಾಗ",
+        "\"while\"": "ಅದೇ ಸಮಯದಲ್ಲಿ"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": "{SPRITE} ಹೇಳಿ {SPEECH}"
+  },
+  "gamelab_spriteSayTime": {
+    "text": "{SPRITE}ಹೇಳಿ{TEXT1}{NUM}ಸೆಕೆಂಡುಗಳವರೆಗೆ"
+  },
+  "gamelab_spriteThink": {
+    "text": "{SPRITE} ಯೋಚಿಸಿ {SPEECH}"
+  },
+  "gamelab_spriteThinkTime": {
+    "text": "{SPRITE}ಯೋಚಿಸಿ{TEXT1}{NUM}ಸೆಕೆಂಡುಗಳಿಗೆ"
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "{SPRITE} ಯೋಚಿಸಿ {THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "ಹಂ...",
+        "\"Time to make friends with the sheep.\"": "ಕುರಿಗಳೊಂದಿಗೆ ಸ್ನೇಹ ಬೆಳೆಸುವ ಸಮಯ.",
+        "\"She'll never recognize me now.\"": "ಅವಳು ಈಗ ನನ್ನನ್ನು ಗುರುತಿಸುವುದಿಲ್ಲ.",
+        "\"This costume keeps me warm.\"": "ಈ ವೇಷಭೂಷಣ ನನ್ನನ್ನು ಬೆಚ್ಚಗಾಗಿಸುತ್ತದೆ.",
+        "\"I am actually a wolf.\"": "ನಾನು ನಿಜವಾಗಿಯೂ ತೋಳ."
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "{SPRITE} ಯೋಚಿಸಿ {THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "ಹಂ...",
+        "\"I'm feeling sleepy.\"": "I'm feeling sleepy.",
+        "\"No one could ever beat me.\"": "ಯಾರೂ ನನ್ನನ್ನು ಸೋಲಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
+        "\"I've done this race before.\"": "ನಾನು ಮೊದಲು ಈ ರೇಸ್ ಮಾಡಿದ್ದೇನೆ.",
+        "\"My feet are bigger than Turtle's feet.\"": "ನನ್ನ ಪಾದಗಳು ಆಮೆಯ ಪಾದಗಳಿಗಿಂತ ದೊಡ್ಡದಾಗಿದೆ."
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "{SPRITE} ಯೋಚಿಸಿ {THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "ಹಂ...",
+        "\"I'm so hungry.\"": "ನನಗೆ ತುಂಬಾ ಹಸಿವಾಗಿದೆ.",
+        "\"I'm a visitor in this town.\"": "ನಾನು ಈ ಊರಿಗೆ ಸಂದರ್ಶಕ.",
+        "\"If we share, we'll all have something to eat. \"": "ನಾವು ಹಂಚಿಕೊಂಡರೆ, ನಮಗೆಲ್ಲರಿಗೂ ತಿನ್ನಲು ಏನಾದರೂ ಇರುತ್ತದೆ.",
+        "\"I'll trick everyone into giving me their food.\"": "ನಾನು ಎಲ್ಲರಿಗೂ ಅವರವರ ಆಹಾರವನ್ನು ಕೊಡುವಂತೆ ಮೋಸಗೊಳಿಸುತ್ತೇನೆ."
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": "{SPRITE} ಇದು {TARGET} ಅನ್ನು ದೂರವಿಡಲು ಆರಂಭಿಸುತ್ತದೆ"
+  },
+  "gamelab_startFollowing": {
+    "text": "{SPRITE}  {TARGET} ಅನ್ನು ಫಾಲೋ ಮಾಡುವುದನ್ನು ಆರಂಭಿಸಿದೆ"
+  },
+  "gamelab_startGliding": {
+    "text": "{SPRITE} ಗ್ಲೈಡ್ ಮಾಡಲು ಆರಂಭಿಸಿದೆ"
+  },
+  "gamelab_stopAvoiding": {
+    "text": "{SPRITE} ಇತರ ಸ್ಪ್ರೈಟ್‌ಗಳನ್ನು ದೂರವಿಡುವುದನ್ನು ನಿಲ್ಲಿಸುತ್ತದೆ"
+  },
+  "gamelab_stopCollectingData": {
+    "text": "ಡೇಟಾ ಸಂಗ್ರಹ ನಿಲ್ಲಿಸಿ"
+  },
+  "gamelab_stopFollowing": {
+    "text": "{SPRITE} ಇತರ ಸ್ಪ್ರೈಟ್‌ಗಳ ಫಾಲೋ ಮಾಡುವುದನ್ನು ನಿಲ್ಲಿಸುತ್ತದೆ"
+  },
+  "gamelab_stopGliding": {
+    "text": "{SPRITE} ಗ್ಲೈಡ್ ಮಾಡುವುದನ್ನು ನಿಲ್ಲಿಸುತ್ತದೆ"
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": "ಟಂಬ್ಲಿಂಗ್"
+  },
+  "gamelab_turn": {
+    "text": "{SPRITE} {DIRECTION} {N} ಡಿಗ್ರಿಗಳನ್ನು ತಿರುಗಿಸುತ್ತದೆ",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "ಬಲಕ್ಕೆ",
+        "\"left\"": "ಎಡಕ್ಕೆ"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": "ಟೈಟಲ್ ಸ್ಕ್ರೀನ್ ತೋರಿಸಿ {BREAK} ಟೈಟಲ್ {TITLE} ಕಲರ್ {COLOR}"
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": "ಎಲ್ಲ ಪ್ರಾಂಪ್ಟ್‌ಗಳಿಗೆ ಉತ್ತರಿಸಿದಾಗ"
+  },
+  "gamelab_whenDownArrow": {
+    "text": "ಕೆಳ ಬಾಣದ ಗುರುತನ್ನು ಒತ್ತಿದಾಗ"
+  },
+  "gamelab_whenKey": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "ಮೇಲಕ್ಕೆ",
+        "\"down\"": "ಕೆಳಕ್ಕೆ",
+        "\"left\"": "ಎಡಕ್ಕೆ",
+        "\"right\"": "ಬಲಕ್ಕೆ",
+        "\"space\"": "ಸ್ಪೇಸ್",
+        "\"a\"": "",
+        "\"w\"": "",
+        "\"s\"": "",
+        "\"d\"": ""
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "ಎಡ ಬಾಣದ ಗುರುತು ಒತ್ತಿದಾಗ"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": "{VAR} ಉತ್ತರಿಸಿದಾಗ"
+  },
+  "gamelab_whenRightArrow": {
+    "text": "ಬಲ ಬಾಣದ ಗುರುತು ಒತ್ತಿದಾಗ"
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": "{SPRITE} ರಚಿಸಿದಾಗ"
+  },
+  "gamelab_whenTouching": {
+    "text": "{SPRITE1} ಸ್ಪರ್ಶಿಸಿದಾಗ {SPRITE2}"
+  },
+  "gamelab_whenUpArrow": {
+    "text": "ಮೇಲಿನ ಬಾಣದ ಗುರುತು ಒತ್ತಿದಾಗ"
+  },
+  "gamelab_whileDownArrow": {
+    "text": "ಕೆಳ ಬಾಣದ ಗುರುತು ಒತ್ತಿದಾಗ"
+  },
+  "gamelab_whileKey": {
+    "text": "{KEY} ಒತ್ತಿದಾಗ",
+    "options": {
+      "KEY": {
+        "\"up\"": "ಮೇಲಕ್ಕೆ",
+        "\"down\"": "ಕೆಳಕ್ಕೆ",
+        "\"left\"": "ಎಡಕ್ಕೆ",
+        "\"right\"": "ಬಲಕ್ಕೆ",
+        "\"space\"": "ಸ್ಪೇಸ್",
+        "\"a\"": "",
+        "\"w\"": "",
+        "\"s\"": "",
+        "\"d\"": ""
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "ಎಡ ಬಾಣದ ಗುರುತು ಒತ್ತಿದಾಗ"
+  },
+  "gamelab_whileRightArrow": {
+    "text": "ಬಲ ಬಾಣದ ಗುರುತು ಒತ್ತಿದಾಗ"
+  },
+  "gamelab_whileTouching": {
+    "text": "{SPRITE1} ಇದು {SPRITE2} ಅನ್ನು ಸ್ಪರ್ಶಿಸಿದಾಗ"
+  },
+  "gamelab_whileUpArrow": {
+    "text": "ಮೇಲಿನ ಬಾಣದ ಗುರುತು ಒತ್ತಿದಾಗ"
+  },
+  "gamelab_withPercentChance": {
+    "text": "{NUM}% ಅವಕಾಶವಿದ್ದರೆ\n{STATEMENT}"
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": " {NUM} ಅವಕಾಶ\n {STATEMENT}",
+    "options": {
+      "NUM": {
+        "90": "ಅತ್ಯಂತ ಹೆಚ್ಚು",
+        "75": "ಅಧಿಕ",
+        "50": "50/50",
+        "25": "ಕಡಿಮೆ",
+        "10": "ತುಂಬಾ ಕಡಿಮೆ"
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": "x {SPRITE} ನ ಕೋಆರ್ಡಿನೇಟ್"
+  },
+  "gamelab_yLocationOf": {
+    "text": "y {SPRITE} ನ ಕೋಆರ್ಡಿನೇಟ್"
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "ಯಾವುದೂ ಅಲ್ಲ"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "ಯಾವುದೂ ಅಲ್ಲ"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "",
+        "\"prev\"": "",
+        "\"rand\"": "",
+        "MOVES.Roll": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "ಯಾವುದೂ ಅಲ್ಲ"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": ""
+      },
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"width\"": "",
+        "\"height\"": "ಎತ್ತರ",
+        "\"rotation\"": "",
+        "\"x\"": "",
+        "\"y\"": ""
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "",
+        "{x: 200, y: 100}": "",
+        "{x: 200, y: 300}": "",
+        "{x: 100, y: 200}": "ಎಡಕ್ಕೆ",
+        "{x: 300, y: 200}": "ಬಲಕ್ಕೆ",
+        "{x: 100, y: 100}": "",
+        "{x: 300, y: 100}": "",
+        "{x: 100, y: 300}": "",
+        "{x: 300, y: 300}": "",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "ಯಾದೃಚ್ಛಿಕ"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "",
+    "options": {
+      "N": {
+        "2": "",
+        "3": "",
+        "4": "",
+        "5": "",
+        "6": "",
+        "7": "",
+        "8": "",
+        "9": "",
+        "10": "",
+        "11": "",
+        "12": "",
+        "13": "",
+        "14": "",
+        "15": "",
+        "16": "",
+        "17": "",
+        "18": "",
+        "19": "",
+        "20": "",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "",
+        "\"inner\"": "",
+        "\"diamond\"": "ವಜ್ರ",
+        "\"circle\"": "",
+        "\"grid\"": "ಗ್ರಿಡ್",
+        "\"top\"": "",
+        "\"row\"": "",
+        "\"bottom\"": "",
+        "\"left\"": "",
+        "\"column\"": "",
+        "\"right\"": "",
+        "\"x\"": "",
+        "\"plus\"": "",
+        "\"spiral\"": "ಸ್ಪೈರಲ್",
+        "\"infinity\"": "",
+        "\"random\"": "ಯಾದೃಚ್ಛಿಕ"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "ಯಾವುದೂ ಅಲ್ಲ",
+        "\"rand\"": "",
+        "\"quads\"": "",
+        "\"disco_ball\"": "",
+        "\"fireworks\"": "",
+        "\"growing_stars\"": "",
+        "\"higher_power\"": "",
+        "\"swirl\"": "",
+        "\"kaleidoscope\"": "",
+        "\"lasers\"": "",
+        "\"splatter\"": "",
+        "\"snowflakes\"": "",
+        "\"squiggles\"": "",
+        "\"galaxy\"": "",
+        "\"sparkles\"": "",
+        "\"spiral\"": "",
+        "\"stars\"": ""
+      },
+      "PALETTE": {
+        "\"rave\"": "",
+        "\"cool\"": "",
+        "\"electronic\"": "",
+        "\"iceCream\"": "",
+        "\"default\"": "",
+        "\"neon\"": "",
+        "\"tropical\"": "",
+        "\"vintage\"": "",
+        "\"warm\"": ""
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": ""
+      },
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"width\"": "",
+        "\"height\"": "ಎತ್ತರ",
+        "\"rotation\"": "",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"tint\"": ""
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": ""
+      },
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"width\"": "",
+        "\"height\"": "ಎತ್ತರ",
+        "\"rotation\"": "",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"tint\"": ""
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "ಸ್ಪ್ರೈಟ್ {SPRITE} ಆರಂಭ {BEHAVIOR}"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"rotation\"": "",
+        "\"x\"": "X ಸ್ಥಾನ",
+        "\"y\"": "Y ಸ್ಥಾನ",
+        "\"direction\"": ""
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "",
+        "{x: 200, y: 300}": "",
+        "{x: 100, y: 200}": "ಎಡಕ್ಕೆ",
+        "{x: 300, y: 200}": "ಬಲಕ್ಕೆ",
+        "{x: 200, y: 200}": "",
+        "{x: 100, y: 100}": "",
+        "{x: 300, y: 100}": "",
+        "{x: 100, y: 300}": "",
+        "{x: 300, y: 300}": "",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"rotation\"": "",
+        "\"x\"": "X ಸ್ಥಾನ",
+        "\"y\"": "Y ಸ್ಥಾನ",
+        "\"direction\"": ""
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": ""
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "ಯಾದೃಚ್ಛಿಕ ಬಣ್ಣ"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "ಸ್ಪ್ರೈಟ್ {SPRITE} {BEHAVIOR}  ನಿಲ್ಲಿಸುತ್ತದೆ"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "ನಗರ",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "ನಿರಂತರ ಗ್ರಾಸ್",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "ಡೆಸರ್ಟ್ ರಸ್ತೆ",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "ಕೃಷಿ ಭೂಮಿ",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "ತೇಲುವ ಗ್ರಾಸ್",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "ಮನೆಯ ಮುಂಭಾಗ",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "ಅಡುಗೆಮನೆ",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "ಹಜಾರ",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "ಮೀಡೋ",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "ಪಾರ್ಕ್ ನೋಟ",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "ಪೈನ್ ಮರಗಳು",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "ಸಾಕರ್ ಫೀಲ್ಡ್",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "ಸ್ಟೇಜ್",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "ಸಬ್‌ವೇ",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "ಸೂರ್ಯ ಮತ್ತು ಕಾಮನಬಿಲ್ಲು",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "ಸನ್‌ಶೈನ್ ಶೋವರ್‌ಗಳು",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "ಟೆನಿಸ್ ಕೋರ್ಟ್",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "ಮರದ ದ್ವೀಪ",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "ಅಂಡರ್‌ಗ್ರೌಂಡ್"
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ಗಾತ್ರ",
+        "\"rotation\"": "",
+        "\"x\"": "X ಸ್ಥಾನ",
+        "\"y\"": "Y ಸ್ಥಾನ",
+        "\"direction\"": ""
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "ಬಲಕ್ಕೆ",
+        "\"left\"": "ಎಡಕ್ಕೆ"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "",
+        "\"below\"": ""
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "",
+        "{x: 200, y: 300}": "",
+        "{x: 100, y: 200}": "ಎಡಕ್ಕೆ",
+        "{x: 300, y: 200}": "ಬಲಕ್ಕೆ",
+        "{x: 200, y: 200}": "",
+        "{x: 100, y: 100}": "",
+        "{x: 300, y: 100}": "",
+        "{x: 100, y: 300}": "",
+        "{x: 300, y: 300}": "",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "{SPRITE} ಕ್ಲಿಕ್ ಮಾಡಿದಾಗ"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "ಮೇಲಿನ ಬಾಣ",
+        "\"down\"": "ಕೆಳಮುಖ ಬಾಣ",
+        "\"left\"": "ಎಡ ಬಾಣ",
+        "\"right\"": "ಬಲ ಬಾಣ",
+        "\"space\"": "",
+        "\"w\"": "ದ",
+        "\"a\"": "A",
+        "\"s\"": "ಪ",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "ಮೇಲಿನ ಬಾಣ",
+        "\"down\"": "ಕೆಳಮುಖ ಬಾಣ",
+        "\"left\"": "ಎಡ ಬಾಣ",
+        "\"right\"": "ಬಲ ಬಾಣ",
+        "\"space\"": "",
+        "\"w\"": "ದ",
+        "\"a\"": "A",
+        "\"s\"": "ಪ",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": ""
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "ಮೇಲಿನ ಬಾಣ",
+        "\"down\"": "ಕೆಳಮುಖ ಬಾಣ",
+        "\"left\"": "ಎಡ ಬಾಣ",
+        "\"right\"": "ಬಲ ಬಾಣ",
+        "\"space\"": ""
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "ಸೂಕ್ಷ್ಮದರ್ಶಕದ {INPUT1} ಹೊಂದಿದೆ",
+    "options": {
+      "INPUT1": {
+        "1": "ನಿಂಬೆ ರಸ",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "ನಿಂಬೆ ರಸ",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "ಸಾಲಿಡ್",
+        "new Behavior(liquid, [])": "ಲಿಕ್ವಿಡ್",
+        "new Behavior(wandering, [])": "ಅನಿಲ"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "{COSTUME} ಅನ್ನು {BEHAVIOR} ವರ್ತನೆಗೆ ನಿಗದಿಸಿ",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "ಘನ ಕಣ ",
+        "\"liquid\"": "ದ್ರವ ಕಣ",
+        "\"gas\"": "ಅನಿಲ ಕಣ"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "ಘನ ಕಣ ",
+        "\"liquid\"": "ದ್ರವ ಕಣ",
+        "\"gas\"": "ಅನಿಲ ಕಣ"
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "",
+        "\"beaded\"": "",
+        "\"brick\"": "ಬ್ರಿಕ್",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "ಅಗ್ನಿ",
+        "\"flowers\"": "ಹೂವುಗಳು",
+        "\"gilded\"": "",
+        "\"hearts\"": "ಹೃದಯಗಳು",
+        "\"iceCream\"": "",
+        "\"leaves\"": "ಎಲೆಗಳು",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "ರೇನ್‌ಬೋ",
+        "\"stars\"": "ನಕ್ಷತ್ರಗಳು",
+        "\"swirls\"": "",
+        "\"waves\"": "ಅಲೆಗಳು",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": "{LINE} ಸಾಲು ಸೇರಿಸಿ"
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": "ಪಠ್ಯ ಆನಿಮೇಟ್ ಮಾಡಿ"
+  },
+  "Poetry_destroy": {
+    "text": "ತೆಗೆದುಹಾಕಿ {ANIMATION_NAME}"
+  },
+  "Poetry_glideTo": {
+    "text": "{SPRITE} ಇದು {LOCATION} ಗ್ಲೈಡ್ ಮಾಡಿ"
+  },
+  "Poetry_hideText": {
+    "text": "ಪಠ್ಯ ಮರೆ ಮಾಡಿ"
+  },
+  "Poetry_makeBurst": {
+    "text": "{NUM} {ANIMATION_NAME} ಸ್ಪ್ರೈಟ್‌ಗಳ ಜೊತೆಗೆ {EFFECT} ಎಫೆಕ್ಟ್ ರಚಿಸಿ",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "ಬರ್ಸ್ಟ್‌",
+        "\"pop\"": "ಪಾಪ್",
+        "\"rain\"": "ಮಳೆ",
+        "\"spiral\"": "ಸ್ಪೈರಲ್"
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "{LOCATION} ನಲ್ಲಿ ಹೊಸ {ANIMATION_NAME} ಸ್ಪ್ರೈಟ್‌ಗಳನ್ನು ಮಾಡಿ"
+  },
+  "Poetry_makeNumSprites": {
+    "text": "{NUM} ಹೊಸ {ANIMATION_NAME} ಸ್ಪ್ರೈಟ್‌ಗಳನ್ನು ಮಾಡಿ"
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "ಶಾಂತ",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "ಕ್ಯಾಂಪ್‌ಫೈರ್",
+        "\"sound://category_nature/rain_loop.mp3\"": "ಡ್ರಿಝಲ್",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "ಅರಣ್ಯ",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "ಹಾಂಟೆಡ್",
+        "\"sound://category_background/inside_plane.mp3\"": "ಹಮ್",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "ಧ್ಯೇಯ",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "ರಾತ್ರಿ",
+        "\"sound://category_background/ocean_waves.mp3\"": "ಸಮುದ್ರ",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "ಮಳೆಕಾಡು",
+        "\"sound://category_background/repitition.mp3\"": "ರೈಡಿಂಗ್",
+        "\"sound://category_background/wavering_wind.mp3\"": "ನಿದ್ರಾಭಾವ",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "",
+        "\"sound://category_background/waterfall.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "{SOUND} ಧ್ವನಿ ಪ್ಲೇ ಮಾಡಿ",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "ಬೆಲ್‌",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "ಬೋಯಿಂಗ್",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "ಬಬಲ್",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "ಚಾಟರ್",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "ಡಿಫ್ಲೇಟ್",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "ಫೇಲ್‌",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "ಫ್ಲಟರ್",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "ಜಂಪ್",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "ಬೆಳಕು",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "ಪೂಫ್",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "ಸ್ಕ್ಯಾನ್",
+        "\"sound://category_background/typewriter.mp3\"": "ಟೈಪ್‌ರೈಟರ್",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "ವೈಬ್ರಂಟ್",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "ವಿನ್",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "ವರ್ಲ್‌",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": "ವಿಂಡ್ ಚೈಮ್ಸ್"
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": "ಲೇಖಕರನ್ನು ಸೇರಿಸಿ {AUTHOR}"
+  },
+  "Poetry_setBackground": {
+    "text": ""
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "{EFFECT} {PALETTE} ಗೆ ಹಿನ್ನೆಲೆ ನಿಗದಿಸಿ",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "ಅರಳುತ್ತಿದೆ",
+        "\"bubbles\"": "",
+        "\"clouds\"": "ಕ್ಲೌಡ್‌",
+        "\"confetti\"": "",
+        "\"darkCircles\"": "ಫೇಡಿಂಗ್",
+        "\"fadeColors\"": "ಫ್ರಾಸ್ಟೆಡ್",
+        "\"hearts\"": "ಹೃದಯಗಳು",
+        "\"space\"": "",
+        "\"rain\"": "ಮಳೆ",
+        "\"ripples\"": "",
+        "\"colors\"": "",
+        "\"stars\"": "",
+        "\"squiggles\"": ""
+      },
+      "PALETTE": {
+        "\"autumn\"": "ಶರತ್ಕಾಲ",
+        "\"sunrise\"": "ಇಳಿಸಂಜೆ",
+        "\"sunset\"": "ಮುಸ್ಸಂಜೆ",
+        "\"grayscale\"": "ಗ್ರೇಗಳು",
+        "\"ocean\"": "ಸಮುದ್ರ",
+        "\"rainbow\"": "ರೇನ್‌ಬೋ",
+        "\"roses\"": "ಗುಲಾಬಿ",
+        "\"sky\"": "ಆಕಾಶ",
+        "\"spring\"": "ಸ್ಪ್ರಿಂಗ್",
+        "\"summer\"": "ಬೇಸಿಗೆ",
+        "\"winter\"": "ಚಳಿಗಾಲ"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "{IMG} ಗೆ ಹಿನ್ನೆಲೆಯನ್ನು ನಿಗದಿಸಿ"
+  },
+  "Poetry_setFont": {
+    "text": "ಫಾಂಟ್ ನಿಗದಿಸಿ {FONT}",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "ಏರಿಯಲ್",
+        "\"Arial Black\"": "ಏರಿಯಲ್ ಬ್ಲಾಕ್",
+        "\"Courier\"": "ಕೊರಿಯರ್",
+        "\"Cursive\"": "",
+        "\"Impact\"": "ಪರಿಣಾಮ",
+        "\"Georgia\"": "ಜಾರ್ಜಿಯಾ",
+        "\"Times\"": "ಟೈಮ್ಸ್"
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": "{FILL} ಪಠ್ಯ ಬಣ್ಣ ನಿಗದಿಸಿ"
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "{EFFECT} ಎಫೆಕ್ಟ್ ಮಾಡಿ",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "",
+        "\"confetti\"": "",
+        "\"hearts\"": "ಹೃದಯಗಳು",
+        "\"emojis\"": "ಖುಷಿಯ ಎಮೋಜಿಗಳು",
+        "\"rain\"": "ಮಳೆ",
+        "\"starburst\"": "",
+        "\"glass\"": "ಗ್ಲಾಸ್ ಒಡೆಯುವುದು",
+        "\"twinkling\"": "ಟ್ವಿಂಕಲ್ ಆಗುವುದು"
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": "{SPRITE} ಗಾತ್ರವನ್ನು {VAL} ಗೆ ನಿಗದಿಸಿ"
+  },
+  "Poetry_setTextEffect": {
+    "text": "{EFFECT} ಪಠ್ಯ ಪರಿಣಾಮವನ್ನು ನಿಗದಿಸಿ",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "ಫೇಡ್",
+        "\"flyLeft\"": "ಎಡದಿಂದ ಹಾರಾಟ",
+        "\"flyRight\"": "ಬಲದಿಂದ ಹಾರಾಟ",
+        "\"flyTop\"": "ಮೇಲಿನಿಂದ ಹಾರಾಟ",
+        "\"flyBottom\"": "ಕೆಳಗಿನಿಂದ ಹಾರಾಟ",
+        "\"typewriter\"": "ಟೈಪ್‌ರೈಟರ್"
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": "{TITLE} ಶೀರ್ಷಿಕೆ ನಿಗದಿಸಿ"
+  },
+  "Poetry_startBehavior": {
+    "text": "{ANIMATION_NAME} ಸ್ಪ್ರೈಟ್ {BEHAVIOR}  ಆರಂಭವಾಗುತ್ತದೆ",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "ಬೀಸುತ್ತಿದೆ",
+        "\"growing\"": "ಬೆಳೆಯುತ್ತಿದೆ",
+        "\"jittering\"": "ನಡುಗುತ್ತಿದೆ",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "ಕುಗ್ಗುತ್ತಿರುವ",
+        "\"spinning_left\"": "ಎಡಕ್ಕೆ ತಿರುಗುತ್ತಿದೆ",
+        "\"spinning_right\"": "ಬಲಕ್ಕೆ ತಿರುಗುತ್ತಿದೆ",
+        "\"swimming_left_and_right\"": "ಈಜುವುದು",
+        "\"wandering\"": "ಅಲೆದಾಡುವುದು",
+        "\"wobbling\"": "ಒದ್ದಾಡುವುದು"
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "{ANIMATION_NAME} ಸ್ಪ್ರೈಟ್ {BEHAVIOR} ನಿಲ್ಲಿಸುತ್ತದೆ",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "ಬೀಸುತ್ತಿದೆ",
+        "\"growing\"": "ಬೆಳೆಯುತ್ತಿದೆ",
+        "\"jittering\"": "ನಡುಗುತ್ತಿದೆ",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "ಕುಗ್ಗುತ್ತಿರುವ",
+        "\"spinning_left\"": "ಎಡಕ್ಕೆ ತಿರುಗುತ್ತಿದೆ",
+        "\"spinning_right\"": "ಬಲಕ್ಕೆ ತಿರುಗುತ್ತಿದೆ",
+        "\"swimming_left_and_right\"": "ಈಜುವುದು",
+        "\"wandering\"": "ಅಲೆದಾಡುವುದು",
+        "\"wobbling\"": "ಒದ್ದಾಡುವುದು",
+        "\"all\"": "--ಎಲ್ಲ ವರ್ತನೆಗಳು--"
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "ಸಾಲು {N} ತೋರಿಸಿದಾಗ",
+    "options": {
+      "N": {
+        "0": "",
+        "1": "1",
+        "2": "",
+        "3": "",
+        "4": "",
+        "5": "",
+        "6": "",
+        "7": "",
+        "8": "",
+        "9": "",
+        "10": "",
+        "11": "",
+        "12": "",
+        "13": "",
+        "14": "",
+        "15": ""
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "ಬಲಕ್ಕೆ ತಿರುಗುತ್ತಿದೆ",
+        "new Behavior(spinning_left, [])": "ಎಡಕ್ಕೆ ತಿರುಗುತ್ತಿದೆ",
+        "new Behavior(fluttering, [])": "ಬೀಸುತ್ತಿದೆ",
+        "new Behavior(jittering, [])": "ನಡುಗುತ್ತಿದೆ",
+        "new Behavior(wobbling, [])": "ಒದ್ದಾಡುವುದು",
+        "new Behavior(wandering, [])": "ಅಲೆದಾಡುವುದು",
+        "new Behavior(patrolling, [])": "ಗಸ್ತು ತಿರುಗುತ್ತಿದೆ"
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": ""
+  },
+  "binary_drawBinScreen": {
+    "text": ""
+  },
+  "binary_drawDec": {
+    "text": ""
+  },
+  "binary_drawPixelHere": {
+    "text": "",
+    "options": {
+      "VAL": {
+        "1": "",
+        "0": "",
+        "\"toggle\"": ""
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": ""
+  },
+  "binary_goTo": {
+    "text": ""
+  },
+  "binary_goToHome": {
+    "text": ""
+  },
+  "binary_gridSize": {
+    "text": ""
+  },
+  "binary_move": {
+    "text": "",
+    "options": {
+      "DIR": {
+        "\"up\"": "ಮೇಲಕ್ಕೆ",
+        "\"down\"": "ಕೆಳಕ್ಕೆ",
+        "\"left\"": "ಎಡಕ್ಕೆ",
+        "\"right\"": "ಬಲಕ್ಕೆ"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "ಮೇಲಕ್ಕೆ",
+        "\"down\"": "ಕೆಳಕ್ಕೆ",
+        "\"left\"": "ಎಡಕ್ಕೆ",
+        "\"right\"": "ಬಲಕ್ಕೆ",
+        "\"space\"": "ಸ್ಪೇಸ್",
+        "\"a\"": "",
+        "\"w\"": "",
+        "\"s\"": "",
+        "\"d\"": ""
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "ಪಾಥ್‌ ಇದಾಗಿದ್ದರೆ {DIR}\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "ಮುಂದೆ",
+        "'right'": "",
+        "'left'": ""
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "ಮೇಲೆ ನಿಂತಿದ್ದರೆ {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "",
+        "'redCoralBlock'": "",
+        "'sand'": "ಮರಳು",
+        "'wool_blue'": "",
+        "'planksOak'": "ಓಕ್‌ ಪ್ಲಾಂಕ್‌ಗಳು",
+        "'seaLantern'": ""
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "ಮೇಲೆ ನಿಂತಿದ್ದರೆ {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'sand'": "ಮರಳು",
+        "'darkPrismarine'": "",
+        "'seaLantern'": ""
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "ಮುಂದೆ ಸಾಗಿ"
+  },
+  "craft_placeBlock": {
+    "text": "ಸ್ಥಳ {blockType}",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "",
+        "\"strippedDarkOak\"": "",
+        "\"stoneBricks\"": "",
+        "\"mossyStoneBricks\"": "",
+        "\"crackedStoneBricks\"": "",
+        "\"chiseledStoneBricks\"": "",
+        "\"blueCoralBlock\"": "",
+        "\"pinkCoralBlock\"": "",
+        "\"magentaCoralBlock\"": "",
+        "\"redCoralBlock\"": "",
+        "\"yellowCoralBlock\"": "",
+        "\"blueDeadCoralBlock\"": "",
+        "\"pinkDeadCoralBlock\"": "",
+        "\"magentaDeadCoralBlock\"": "",
+        "\"readDeadCoralBlock\"": "",
+        "\"yellowDeadCoralBlock\"": "",
+        "\"prismarine\"": "",
+        "\"darkPrismarine\"": "",
+        "\"seaLantern\"": "",
+        "\"packedIce\"": "",
+        "\"blueIce\"": "",
+        "\"blackConcrete\"": "",
+        "\"seaGrass\"": "",
+        "\"kelp\"": "",
+        "\"polishedGranite\"": ""
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "ಸ್ಥಳ ಪ್ರಿಸ್ಮರಿನ್"
+  },
+  "craft_placeTorch": {
+    "text": "ಟಾರ್ಚ್ ಇಡಿ"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "ಕಂಡ್ಯೂಟ್ ಪೂರ್ಣಗೊಳ್ಳುವವರೆಗೆ ಪುನರಾವರ್ತಿಸಿ\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "ಗುರಿಯವರೆಗೆ ಪುನರಾವರ್ತಿಸಿ\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "ಸ್ಪಾನ್ {ENTITY}",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "",
+        "\"dolphin\"": "ಡಾಲ್ಫಿನ್",
+        "\"salmon\"": "",
+        "\"seaTurtle\"": "",
+        "\"squid\"": "ಸ್ಕ್ವಿಡ್",
+        "\"tropicalFish\"": ""
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "ತಿರುಗಿ {DIR}",
+    "options": {
+      "DIR": {
+        "right": "ಬಲ ↻",
+        "left": "ಎಡ ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": ""
+  },
+  "ecosystems_eat": {
+    "text": ""
+  },
+  "ecosystems_goldilocks": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "",
+        "\"just right\"": "",
+        "\"too little\"": ""
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "",
+        "1": "1",
+        "2": "",
+        "3": "",
+        "4": "",
+        "5": "",
+        "6": "",
+        "7": "",
+        "8": "",
+        "9": "",
+        "10": ""
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "",
+        "{x1:0, x2:400, y1:150, y2:250}": "",
+        "{x1:0, x2:400, y1:0, y2:200}": ""
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": "{TEXT} ಪ್ರಿಂಟ್"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "{EFFECT} ಎಫೆಕ್ಟ್ ಮಾಡಿ",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "",
+        "\"confetti\"": "",
+        "\"hearts\"": "ಹೃದಯಗಳು",
+        "\"rain\"": "ಮಳೆ",
+        "\"starburst\"": "",
+        "\"twinkling\"": "ಟ್ವಿಂಕಲ್ ಆಗುವುದು"
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": "ಶೀರ್ಷಿಕೆ ನಿಗದಿಸಿ {HEADING}"
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": "ಸಬ್‌ಹೆಡಿಂಗ್‌ ಸೆಟ್ ಮಾಡಿ {SUBHEADING}"
+  },
+  "transformers_playSoundOptions": {
+    "text": "{SOUND} ಧ್ವನಿ ಪ್ಲೇ ಮಾಡಿ",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": ""
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "ಸಣ್ಣ",
+        "0.75": "ಮಧ್ಯಮ",
+        "1.00": "ದೊಡ್ಡ",
+        "2.00": "",
+        "0": "ಯಾದೃಚ್ಛಿಕ"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "ಸಣ್ಣ",
+        "0.75": "ಮಧ್ಯಮ",
+        "1.00": "ದೊಡ್ಡ",
+        "2.00": "",
+        "0": "ಯಾದೃಚ್ಛಿಕ"
+      }
+    }
+  }
+}

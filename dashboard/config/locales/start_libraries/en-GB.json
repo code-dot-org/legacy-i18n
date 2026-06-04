@@ -1,0 +1,26 @@
+{
+  "en-GB": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "noun25": "desert",
+            "noun45": "stone",
+            "noun9": "cave",
+            "probabilityContinueButton_24": "Continue"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Reset"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "probabilityContinueButton_24": "Continue"
+          }
+        }
+      }
+    }
+  }
+}

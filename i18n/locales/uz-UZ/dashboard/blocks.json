@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": " {LOCATION} da yangi {ANIMATION_NAME} sprayt yaratish"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "o‘rta",
+        "2.00": "",
+        "3.00": ""
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "o‘rta",
+        "2.00": "",
+        "3.00": ""
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": ""
+  },
+  "Dancelab_alternateMoves": {
+    "text": " {MOVE1} va {MOVE2} orasida {GROUP} harakatlar guruhi har {N} o'lchovda almashadi",
+    "options": {
+      "GROUP": {
+        "sprites": "hamma",
+        "\"ALIEN\"": "kelgindilar",
+        "\"BEAR\"": "ayiqlar",
+        "\"CAT\"": "mushuklar",
+        "\"DOG\"": "itlar",
+        "\"DUCK\"": "o‘rdaklar",
+        "\"FROG\"": "qurbaqalar",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananaslar",
+        "\"ROBOT\"": "robotlar",
+        "\"SHARK\"": "akulalar",
+        "\"SLOTH\"": "yalqovlar",
+        "\"UNICORN\"": "yakkashoxlar"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "dumalash",
+        "MOVES.ClapHigh": "yuqori qarsak",
+        "MOVES.Dab": "Dab (qirmoq)",
+        "MOVES.DoubleJam": "Ikki marta pastga",
+        "MOVES.Drop": "Tashlash",
+        "MOVES.Floss": "Ip",
+        "MOVES.Fresh": "Fresh raqsi",
+        "MOVES.Clown": "Gangnam raqsi",
+        "MOVES.Kick": "Yulduz raqsi",
+        "MOVES.ThisOrThat": "U yoki bu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Hech biri"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "dumalash",
+        "MOVES.ClapHigh": "yuqori qarsak",
+        "MOVES.Dab": "Dab (qirmoq)",
+        "MOVES.DoubleJam": "Ikki marta pastga",
+        "MOVES.Drop": "Tashlash",
+        "MOVES.Floss": "Ip",
+        "MOVES.Fresh": "Fresh raqsi",
+        "MOVES.Clown": "Gangnam raqsi",
+        "MOVES.Kick": "Yulduz raqsi",
+        "MOVES.ThisOrThat": "U yoki bu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Hech biri"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": " {TIMESTAMP} {UNIT} dan keyin",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "o'lchovlar",
+        "\"seconds\"": "soniyalar"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "o'lchovlar",
+        "\"seconds\"": "soniyalar"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": " {COLOR} {METHOD} almashtirish {AMOUNT} ",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "tus (hue)",
+        "\"saturation\"": "to'yinganlik",
+        "\"brightness\"": "yorqinlik"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "{GROUP} buni {MOVE} {DIR} doimiy qiladi",
+    "options": {
+      "GROUP": {
+        "sprites": "hamma",
+        "\"ALIEN\"": "kelgindilar",
+        "\"BEAR\"": "ayiqlar",
+        "\"CAT\"": "mushuklar",
+        "\"DOG\"": "itlar",
+        "\"DUCK\"": "o‘rdaklar",
+        "\"FROG\"": "qurbaqalar",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananaslar",
+        "\"ROBOT\"": "robotlar",
+        "\"SHARK\"": "akulalar",
+        "\"SLOTH\"": "yalqovlar",
+        "\"UNICORN\"": "yakkashoxlar"
+      },
+      "MOVE": {
+        "\"next\"": "(Keyingi)",
+        "\"prev\"": "(Oldingi)",
+        "\"rand\"": "(Tasodifiy)",
+        "MOVES.Roll": "dumalash",
+        "MOVES.ClapHigh": "yuqori qarsak",
+        "MOVES.Dab": "Dab (qirmoq)",
+        "MOVES.DoubleJam": "Ikki marta pastga",
+        "MOVES.Drop": "Tashlash",
+        "MOVES.Floss": "Ip",
+        "MOVES.Fresh": "Fresh raqsi",
+        "MOVES.Clown": "Gangnam raqsi",
+        "MOVES.Kick": "Yulduz raqsi",
+        "MOVES.ThisOrThat": "U yoki bu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Hech biri"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "{GROUP} buni {MOVE} {DIR} doimiy qiladi",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "mushuklar",
+        "\"SLOTH\"": "yalqovlar"
+      },
+      "MOVE": {
+        "MOVES.Roll": "dumalash",
+        "MOVES.ClapHigh": "yuqori qarsak",
+        "MOVES.Dab": "Dab (qirmoq)",
+        "MOVES.DoubleJam": "Ikki marta pastga",
+        "MOVES.Drop": "Tashlash",
+        "MOVES.Floss": "Ip",
+        "MOVES.Fresh": "Fresh raqsi",
+        "MOVES.Clown": "Gangnam raqsi",
+        "MOVES.Kick": "Yulduz raqsi",
+        "MOVES.ThisOrThat": "U yoki bu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Hech biri",
+        "\"next\"": "(Keyingi)",
+        "\"prev\"": "(Oldingi)",
+        "\"rand\"": "(Tasodifiy)"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "{SPRITE} doimo {MOVE} {DIR} qiladi",
+    "options": {
+      "MOVE": {
+        "\"next\"": "(Keyingi)",
+        "\"prev\"": "(Oldingi)",
+        "\"rand\"": "(Tasodifiy)",
+        "MOVES.Roll": "dumalash",
+        "MOVES.ClapHigh": "yuqori qarsak",
+        "MOVES.Dab": "Dab (qirmoq)",
+        "MOVES.DoubleJam": "Ikki marta pastga",
+        "MOVES.Drop": "Tashlash",
+        "MOVES.Floss": "Ip",
+        "MOVES.Fresh": "Fresh raqsi",
+        "MOVES.Clown": "Gangnam raqsi",
+        "MOVES.Kick": "Yulduz raqsi",
+        "MOVES.ThisOrThat": "U yoki bu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Hech biri"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": " {SPRITE} {PROPERTY} ni {VAL} ga o‘zgartirish",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"width\"": "kenglik",
+        "\"height\"": "balandlik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "gorizontal joylashuv",
+        "\"y\"": "vertikal pozitsiya"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "{GROUP} {PROPERTY} ni {VAL} ga o‘zgartirish",
+    "options": {
+      "GROUP": {
+        "sprites": "hamma",
+        "\"ALIEN\"": "kelgindilar",
+        "\"BEAR\"": "ayiqlar",
+        "\"CAT\"": "mushuklar",
+        "\"DOG\"": "itlar",
+        "\"DUCK\"": "o‘rdaklar",
+        "\"FROG\"": "qurbaqalar",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananaslar",
+        "\"ROBOT\"": "robotlar",
+        "\"SHARK\"": "akulalar",
+        "\"SLOTH\"": "yalqovlar",
+        "\"UNICORN\"": "yakkashoxlar"
+      },
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"width\"": "kenglik",
+        "\"height\"": "balandlik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "gorizontal joylashuv",
+        "\"y\"": "vertikal pozitsiya"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "{GROUP} bir marta {MOVE} {DIR} qiladi",
+    "options": {
+      "GROUP": {
+        "sprites": "hamma",
+        "\"ALIEN\"": "kelgindilar",
+        "\"BEAR\"": "ayiqlar",
+        "\"CAT\"": "mushuklar",
+        "\"DOG\"": "itlar",
+        "\"DUCK\"": "o‘rdaklar",
+        "\"FROG\"": "qurbaqalar",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananaslar",
+        "\"ROBOT\"": "robotlar",
+        "\"SHARK\"": "akulalar",
+        "\"SLOTH\"": "yalqovlar",
+        "\"UNICORN\"": "yakkashoxlar"
+      },
+      "MOVE": {
+        "\"rand\"": "(Tasodifiy)",
+        "MOVES.XBend": "Egilish",
+        "MOVES.Roll": "dumalash",
+        "MOVES.XClapSide": "Qarsak",
+        "MOVES.ClapHigh": "yuqori qarsak",
+        "MOVES.Dab": "Dab (qirmoq)",
+        "MOVES.XFever": "Disko",
+        "MOVES.DoubleJam": "Ikki marta pastga",
+        "MOVES.Drop": "Tashlash",
+        "MOVES.Floss": "Ip",
+        "MOVES.Fresh": "Fresh raqsi",
+        "MOVES.Clown": "Gangnam raqsi",
+        "MOVES.XHeadHips": "Bosh + sonlar",
+        "MOVES.XHop": "xmel (o'simlik)",
+        "MOVES.XHighKick": "Zarba",
+        "MOVES.XKnee": "Tizza",
+        "MOVES.XKneel": "Tiz cho‘kmoq",
+        "MOVES.XOle": "Ole ",
+        "MOVES.XArmsSide": "Yetib bormoq",
+        "MOVES.XSlide": "Slayd",
+        "MOVES.Kick": "Yulduz raqsi",
+        "MOVES.XArmsUp": "Cho'zilmoq",
+        "MOVES.ThisOrThat": "U yoki bu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Hech biri"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "{SPRITE} bir marta {MOVE} {DIR} qiladi",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "(Tasodifiy)",
+        "MOVES.XBend": "Egilish",
+        "MOVES.Roll": "dumalash",
+        "MOVES.XClapSide": "Qarsak",
+        "MOVES.ClapHigh": "yuqori qarsak",
+        "MOVES.Dab": "Dab (qirmoq)",
+        "MOVES.XFever": "Disko",
+        "MOVES.DoubleJam": "Ikki marta pastga",
+        "MOVES.Drop": "Tashlash",
+        "MOVES.Floss": "Ip",
+        "MOVES.Fresh": "Fresh raqsi",
+        "MOVES.Clown": "Gangnam raqsi",
+        "MOVES.XHeadHips": "Bosh + sonlar",
+        "MOVES.XHop": "xmel (o'simlik)",
+        "MOVES.XHighKick": "Zarba",
+        "MOVES.XKnee": "Tizza",
+        "MOVES.XKneel": "Tiz cho‘kmoq",
+        "MOVES.XOle": "Ole ",
+        "MOVES.XArmsSide": "Yetib bormoq",
+        "MOVES.XSlide": "Slayd",
+        "MOVES.Kick": "Yulduz raqsi",
+        "MOVES.XArmsUp": "Cho'zilmoq",
+        "MOVES.ThisOrThat": "U yoki bu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Hech biri"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "har {N} {UNIT} takrorlash",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "o'lchovlar",
+        "\"seconds\"": "soniyalar"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "{RANGE} olish",
+    "options": {
+      "RANGE": {
+        "\"low\"": "bas",
+        "\"mid\"": "o'rta",
+        "\"high\"": "uch barobar"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "joriy vaqt {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "o'lchovlar",
+        "\"seconds\"": "soniyalar"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "agar {SPRITE} buni {DANCE}\n{DO1} {DO2} qilsa",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "yuqori qarsak",
+        "MOVES.Clown": "Gangnam raqsi",
+        "MOVES.Dab": "Dab (qirmoq)",
+        "MOVES.DoubleJam": "Ikki marta pastga",
+        "MOVES.Drop": "Tashlash",
+        "MOVES.Floss": "Ip",
+        "MOVES.Fresh": "Fresh raqsi",
+        "MOVES.Roll": "dumalash",
+        "MOVES.Kick": "Yulduz raqsi",
+        "MOVES.ThisOrThat": "U yoki bu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Hech biri"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "{SPRITE} {LOCATION} ga sakraydi",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "tepa",
+        "{x: 200, y: 300}": "past",
+        "{x: 100, y: 200}": "chap",
+        "{x: 300, y: 200}": "o‘ng",
+        "{x: 200, y: 200}": "markaz",
+        "{x: 100, y: 100}": "tepa chao",
+        "{x: 300, y: 100}": "tepa o‘ng",
+        "{x: 100, y: 300}": "past chap",
+        "{x: 300, y: 300}": "past o‘ng",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "tasodifiy"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "{GROUP}  {LOCATION} ga sakratish",
+    "options": {
+      "GROUP": {
+        "sprites": "hamma",
+        "\"ALIEN\"": "kelgindilar",
+        "\"BEAR\"": "ayiqlar",
+        "\"CAT\"": "mushuklar",
+        "\"DOG\"": "itlar",
+        "\"DUCK\"": "o‘rdaklar",
+        "\"FROG\"": "qurbaqalar",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananaslar",
+        "\"ROBOT\"": "robotlar",
+        "\"SHARK\"": "akulalar",
+        "\"SLOTH\"": "yalqovlar",
+        "\"UNICORN\"": "yakkashoxlar"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "tepa",
+        "{x: 200, y: 300}": "past",
+        "{x: 100, y: 200}": "chap",
+        "{x: 300, y: 200}": "o‘ng",
+        "{x: 200, y: 200}": "markaz",
+        "{x: 100, y: 100}": "tepa chao",
+        "{x: 300, y: 100}": "tepa o‘ng",
+        "{x: 100, y: 300}": "past chap",
+        "{x: 300, y: 300}": "past o‘ng",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "tasodifiy"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "{GROUP}  {FORMAT} sifatida tartiblash",
+    "options": {
+      "GROUP": {
+        "sprites": "hamma",
+        "\"ALIEN\"": "kelgindilar",
+        "\"BEAR\"": "ayiqlar",
+        "\"CAT\"": "mushuklar",
+        "\"DOG\"": "itlar",
+        "\"DUCK\"": "o‘rdaklar",
+        "\"FROG\"": "qurbaqalar",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananaslar",
+        "\"ROBOT\"": "robotlar",
+        "\"SHARK\"": "akulalar",
+        "\"SLOTH\"": "yalqovlar",
+        "\"UNICORN\"": "yakkashoxlar"
+      },
+      "FORMAT": {
+        "\"border\"": "chegara",
+        "\"inner\"": "kvadrat ichida",
+        "\"diamond\"": "olmos",
+        "\"circle\"": "aylana",
+        "\"grid\"": "panjara",
+        "\"top\"": "tepa satr",
+        "\"row\"": "satr",
+        "\"bottom\"": "past satr",
+        "\"left\"": "chap ustun",
+        "\"column\"": "ustun",
+        "\"right\"": "o‘ng ustun",
+        "\"x\"": "xoch-xoch",
+        "\"plus\"": "plus",
+        "\"spiral\"": "burama",
+        "\"infinity\"": "",
+        "\"random\"": "tasodifiy"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "yangi {COSTUME} ni {LOCATION} da yaratish",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "O‘zga sayyoralik",
+        "\"BEAR\"": "ayiq",
+        "\"CAT\"": "mushuk",
+        "\"DOG\"": "it",
+        "\"DUCK\"": "o‘rdak",
+        "\"FROG\"": "qurbaqa",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "akula",
+        "\"SLOTH\"": "yalqov",
+        "\"UNICORN\"": "yakkashox"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "tepa",
+        "{x: 200, y: 300}": "past",
+        "{x: 100, y: 200}": "chap",
+        "{x: 300, y: 200}": "o‘ng",
+        "{x: 200, y: 200}": "markaz",
+        "{x: 100, y: 100}": "tepa chao",
+        "{x: 300, y: 100}": "tepa o‘ng",
+        "{x: 100, y: 300}": "past chap",
+        "{x: 300, y: 300}": "past o‘ng",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "tasodifiy"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "yangi {COSTUME}\n {NAME} nom bilan {LOCATION} da yaratish",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "O‘zga sayyoralik",
+        "\"BEAR\"": "ayiq",
+        "\"CAT\"": "mushuk",
+        "\"DOG\"": "it",
+        "\"DUCK\"": "o‘rdak",
+        "\"FROG\"": "qurbaqa",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "akula",
+        "\"SLOTH\"": "yalqov",
+        "\"UNICORN\"": "yakkashox"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "tepa",
+        "{x: 200, y: 300}": "past",
+        "{x: 100, y: 200}": "chap",
+        "{x: 300, y: 200}": "o‘ng",
+        "{x: 200, y: 200}": "markaz",
+        "{x: 100, y: 100}": "tepa chao",
+        "{x: 300, y: 100}": "tepa o‘ng",
+        "{x: 100, y: 300}": "past chap",
+        "{x: 300, y: 300}": "past o‘ng",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "tasodifiy"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "{LAYOUT} da {N} ta yangi {COSTUME}\nyaratish",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "kelgindilar",
+        "\"BEAR\"": "ayiqlar",
+        "\"CAT\"": "mushuklar",
+        "\"DOG\"": "itlar",
+        "\"DUCK\"": "o‘rdaklar",
+        "\"FROG\"": "qurbaqalar",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananaslar",
+        "\"ROBOT\"": "robotlar",
+        "\"SHARK\"": "akulalar",
+        "\"SLOTH\"": "yalqovlar",
+        "\"UNICORN\"": "yakkashoxlar"
+      },
+      "LAYOUT": {
+        "\"border\"": "chegara",
+        "\"inner\"": "kvadrat ichida",
+        "\"diamond\"": "olmos",
+        "\"circle\"": "aylana",
+        "\"grid\"": "panjara",
+        "\"top\"": "tepa satr",
+        "\"row\"": "satr",
+        "\"bottom\"": "past satr",
+        "\"left\"": "chap ustun",
+        "\"column\"": "ustun",
+        "\"right\"": "o‘ng ustun",
+        "\"x\"": "xoch-xoch",
+        "\"plus\"": "plus",
+        "\"spiral\"": "burama",
+        "\"infinity\"": "",
+        "\"random\"": "tasodifiy"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": " {COLOR1} bilan {COLOR2} ni aralashtirish"
+  },
+  "Dancelab_randomColor": {
+    "text": "tasodifiy rang"
+  },
+  "Dancelab_setBackground": {
+    "text": "orqa fonni {COLOR} ga o'rnatish"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "orqa fon effektini\n{EFFECT} {PALETTE} ga sozlash",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Hech biri",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "(Tasodifiy)",
+        "\"circles\"": "Aylanalar",
+        "\"color_cycle\"": "Ranglar",
+        "\"diamonds\"": "Brilliantlar",
+        "\"disco_ball\"": "Disko to'p",
+        "\"fireworks\"": "Feyerverklar",
+        "\"swirl\"": "Gipno",
+        "\"kaleidoscope\"": "Kaleydoskop",
+        "\"lasers\"": "Lazerli raqs maydonchasi",
+        "\"splatter\"": "Bo'yoq sachratmalari",
+        "\"rainbow\"": "Kamalak",
+        "\"snowflakes\"": "Qor",
+        "\"text\"": "Qo'shiq nomlari",
+        "\"galaxy\"": "Qoinot",
+        "\"sparkles\"": "Uchqunlar",
+        "\"spiral\"": "Spiral",
+        "\"disco\"": "Kvadratlar",
+        "\"stars\"": "Yulduzlar"
+      },
+      "PALETTE": {
+        "\"rave\"": "Qora va oq",
+        "\"cool\"": "Zo'r",
+        "\"electronic\"": "Elektronik",
+        "\"iceCream\"": "Muzqaymoq",
+        "\"default\"": "Chiroq",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropik",
+        "\"vintage\"": "Vintaj",
+        "\"warm\"": "Iliq"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "orqa fon effektini\n{PALETTE} {EFFECT} ga sozlash",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Hech biri",
+        "\"rand\"": "(Tasodifiy)",
+        "\"circles\"": "Aylanalar",
+        "\"quads\"": "Burchaklar",
+        "\"color_cycle\"": "Ranglar",
+        "\"diamonds\"": "Brilliantlar",
+        "\"disco_ball\"": "Disko to'p",
+        "\"fireworks\"": "Feyerverklar",
+        "\"flowers\"": "Gullar",
+        "\"growing_stars\"": "O'sib borayotgan yulduzlar",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Gipno",
+        "\"kaleidoscope\"": "Kaleydoskop",
+        "\"lasers\"": "Lazerli raqs maydonchasi",
+        "\"splatter\"": "Bo'yoq sachratmalari",
+        "\"rainbow\"": "Kamalak",
+        "\"ripples_random\"": "Tasodifiy to‘lqinlar",
+        "\"ripples\"": "To‘lqinlar",
+        "\"snowflakes\"": "Qor",
+        "\"text\"": "Qo'shiq nomlari",
+        "\"squiggles\"": "Siqilish (burmalar)",
+        "\"galaxy\"": "Qoinot",
+        "\"sparkles\"": "Uchqunlar",
+        "\"spiral\"": "Spiral",
+        "\"disco\"": "Kvadratlar",
+        "\"stars\"": "Yulduzlar",
+        "\"music_wave\"": "Toʻlqinlar"
+      },
+      "PALETTE": {
+        "\"rave\"": "Qora va oq",
+        "\"cool\"": "Zo'r",
+        "\"electronic\"": "Elektronik",
+        "\"iceCream\"": "Muzqaymoq",
+        "\"default\"": "Chiroq",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropik",
+        "\"vintage\"": "Vintaj",
+        "\"warm\"": "Iliq"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "orqa fon effektini\n{PALETTE} {EFFECT} ga sozlash",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Hech biri",
+        "\"rand\"": "(Tasodifiy)",
+        "\"quads\"": "Burchaklar",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "Aylanalar",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "Ranglar",
+        "\"diamonds\"": "Brilliantlar",
+        "\"disco_ball\"": "Disko to'p",
+        "\"fireworks\"": "Feyerverklar",
+        "\"flowers\"": "Gullar",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "O'sib borayotgan yulduzlar",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Gipno",
+        "\"kaleidoscope\"": "Kaleydoskop",
+        "\"lasers\"": "Lazerli raqs maydonchasi",
+        "\"splatter\"": "Bo'yoq sachratmalari",
+        "\"rainbow\"": "Kamalak",
+        "\"ripples_random\"": "Tasodifiy to‘lqinlar",
+        "\"ripples\"": "To‘lqinlar",
+        "\"snowflakes\"": "Qor",
+        "\"text\"": "Qo'shiq nomlari",
+        "\"galaxy\"": "Qoinot",
+        "\"sparkles\"": "Uchqunlar",
+        "\"spiral\"": "Spiral",
+        "\"disco\"": "Kvadratlar",
+        "\"squiggles\"": "Siqilish (burmalar)",
+        "\"starburst\"": "Yulduzlar to'plami",
+        "\"stars\"": "Yulduzlar",
+        "\"music_wave\"": "Toʻlqinlar"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "Qora va oq",
+        "\"cool\"": "Zo'r",
+        "\"electronic\"": "Elektronik",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "Muzqaymoq",
+        "\"default\"": "Chiroq",
+        "\"neon\"": "Neon",
+        "\"ocean\"": "",
+        "\"rainbow\"": "Kamalak",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "Tropik",
+        "\"twinkling\"": "",
+        "\"vintage\"": "Vintaj",
+        "\"warm\"": "Iliq",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "{SPRITE} raqs tezligini {SPEED} belgilash",
+    "options": {
+      "SPEED": {
+        "4": "juda tez",
+        "2": "tez",
+        "1": "normada",
+        "0.5": "sekin",
+        "0.25": "juda sekin"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": " {GROUP} raqs tezligini {SPEED} ga o'rnatish",
+    "options": {
+      "GROUP": {
+        "sprites": "hamma",
+        "\"ALIEN\"": "kelgindilar",
+        "\"BEAR\"": "ayiqlar",
+        "\"CAT\"": "mushuklar",
+        "\"DOG\"": "itlar",
+        "\"DUCK\"": "o‘rdaklar",
+        "\"FROG\"": "qurbaqalar",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananaslar",
+        "\"ROBOT\"": "robotlar",
+        "\"SHARK\"": "akulalar",
+        "\"SLOTH\"": "yalqovlar",
+        "\"UNICORN\"": "yakkashoxlar"
+      },
+      "SPEED": {
+        "4": "juda tez",
+        "2": "tez",
+        "1": "normada",
+        "0.5": "sekin",
+        "0.25": "juda sekin"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "old plan effektini {EFFECT} o'rnatish",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Hech biri",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "(Tasodifiy)",
+        "\"bubbles\"": "Pufakchalar",
+        "\"confetti\"": "Konfetti",
+        "\"hearts_red\"": "Yuraklar",
+        "\"music_notes\"": "Musiqa notalari",
+        "\"pineapples\"": "Ananaslar",
+        "\"pizzas\"": "Pitssalar",
+        "\"smiling_poop\"": "Kaka",
+        "\"rain\"": "Yomg'ir",
+        "\"floating_rainbows\"": "Kamalak",
+        "\"smile_face\"": "Tabassumlar",
+        "\"spotlight\"": "Projektor",
+        "\"color_lights\"": "Sahna chiroqlari",
+        "\"raining_tacos\"": "Tako"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "old plan effektini {EFFECT} o'rnatish",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Hech biri",
+        "\"rand\"": "(Tasodifiy)",
+        "\"bubbles\"": "Pufakchalar",
+        "\"hearts_colorful\"": "Rangli yuraklar",
+        "\"confetti\"": "Konfetti",
+        "\"emojis\"": "Emojilar",
+        "\"hearts_red\"": "Yuraklar",
+        "\"music_notes\"": "Musiqa notalari",
+        "\"paint_drip\"": "Bo'yoq tomchisi",
+        "\"pineapples\"": "Ananaslar",
+        "\"pizzas\"": "Pitssalar",
+        "\"smiling_poop\"": "Kaka",
+        "\"rain\"": "Yomg'ir",
+        "\"floating_rainbows\"": "Kamalak",
+        "\"smile_face\"": "Tabassumlar",
+        "\"spotlight\"": "Projektor",
+        "\"color_lights\"": "Sahna chiroqlari",
+        "\"exploding_stars\"": "Yulduzlar to'plami",
+        "\"raining_tacos\"": "Tako"
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "dumalash",
+        "\"clap_high\"": "yuqori qarsak",
+        "\"dab\"": "Dab (qirmoq)",
+        "\"double_jam\"": "Ikki marta pastga",
+        "\"drop\"": "Tashlash",
+        "\"floss\"": "Ip",
+        "\"fresh\"": "Fresh raqsi",
+        "\"clown\"": "Gangnam raqsi",
+        "\"kick\"": "Yulduz raqsi",
+        "\"this_or_that\"": "U yoki bu",
+        "\"thriller\"": "",
+        "\"rest\"": "Hech biri"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": " {SPRITE} {PROPERTY} qiymatini {VAL} ga o'rnatish",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"width\"": "kenglik",
+        "\"height\"": "balandlik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "gorizontal joylashuv",
+        "\"y\"": "vertikal pozitsiya"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": " {GROUP} {PROPERTY} qiymatini {VAL} ga o'rnatish",
+    "options": {
+      "GROUP": {
+        "sprites": "hamma",
+        "\"ALIEN\"": "kelgindilar",
+        "\"BEAR\"": "ayiqlar",
+        "\"CAT\"": "mushuklar",
+        "\"DOG\"": "itlar",
+        "\"DUCK\"": "o‘rdaklar",
+        "\"FROG\"": "qurbaqalar",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananaslar",
+        "\"ROBOT\"": "robotlar",
+        "\"SHARK\"": "akulalar",
+        "\"SLOTH\"": "yalqovlar",
+        "\"UNICORN\"": "yakkashoxlar"
+      },
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"width\"": "kenglik",
+        "\"height\"": "balandlik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "gorizontal joylashuv",
+        "\"y\"": "vertikal pozitsiya",
+        "\"tint\"": "rang tusi"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": " {SPRITE} {PROPERTY} tasodifiy qilish",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"width\"": "kenglik",
+        "\"height\"": "balandlik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "gorizontal joylashuv",
+        "\"y\"": "vertikal pozitsiya",
+        "\"tint\"": "rang tusi"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": " {GROUP} {PROPERTY} tasodifiy qilish",
+    "options": {
+      "GROUP": {
+        "sprites": "hamma",
+        "\"ALIEN\"": "kelgindilar",
+        "\"BEAR\"": "ayiqlar",
+        "\"CAT\"": "mushuklar",
+        "\"DOG\"": "itlar",
+        "\"DUCK\"": "o‘rdaklar",
+        "\"FROG\"": "qurbaqalar",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananaslar",
+        "\"ROBOT\"": "robotlar",
+        "\"SHARK\"": "akulalar",
+        "\"SLOTH\"": "yalqovlar",
+        "\"UNICORN\"": "yakkashoxlar"
+      },
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"width\"": "kenglik",
+        "\"height\"": "balandlik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "gorizontal joylashuv",
+        "\"y\"": "vertikal pozitsiya",
+        "\"tint\"": "rang tusi"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "{SPRITE} rang tusini {VAL} ga o'rnatish"
+  },
+  "Dancelab_setTintEach": {
+    "text": "{THIS} rang tusini {VAL} ga o'rnatish",
+    "options": {
+      "THIS": {
+        "sprites": "hamma",
+        "\"ALIEN\"": "kelgindilar",
+        "\"BEAR\"": "ayiqlar",
+        "\"CAT\"": "mushuklar",
+        "\"DOG\"": "itlar",
+        "\"DUCK\"": "o‘rdaklar",
+        "\"FROG\"": "qurbaqalar",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananaslar",
+        "\"ROBOT\"": "robotlar",
+        "\"SHARK\"": "akulalar",
+        "\"SLOTH\"": "yalqovlar",
+        "\"UNICORN\"": "yakkashoxlar"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "{THIS} rang tusini {VAL} ga o'rnatish",
+    "options": {
+      "THIS": {
+        "sprites": "hamma",
+        "\"ALIEN\"": "kelgindilar",
+        "\"BEAR\"": "ayiqlar",
+        "\"CAT\"": "mushuklar",
+        "\"DOG\"": "itlar",
+        "\"DUCK\"": "o‘rdaklar",
+        "\"FROG\"": "qurbaqalar",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananaslar",
+        "\"ROBOT\"": "robotlar",
+        "\"SHARK\"": "akulalar",
+        "\"SLOTH\"": "yalqovlar",
+        "\"UNICORN\"": "yakkashoxlar"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "{SPRITE} rang tusini {VAL} ga o'rnatish"
+  },
+  "Dancelab_setVisible": {
+    "text": "{SPRITE} ko'rinuvchanligini {VISIBILITY} ga o'rnatish",
+    "options": {
+      "VISIBILITY": {
+        "true": "ko'rinuvchan",
+        "false": "ko'rinmas"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "{THIS} ko'rinuvchanligini {VISIBILITY} ga o'rnatish",
+    "options": {
+      "THIS": {
+        "sprites": "hamma",
+        "\"ALIEN\"": "kelgindilar",
+        "\"BEAR\"": "ayiqlar",
+        "\"CAT\"": "mushuklar",
+        "\"DOG\"": "itlar",
+        "\"DUCK\"": "o‘rdaklar",
+        "\"FROG\"": "qurbaqalar",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananaslar",
+        "\"ROBOT\"": "robotlar",
+        "\"SHARK\"": "akulalar",
+        "\"SLOTH\"": "yalqovlar",
+        "\"UNICORN\"": "yakkashoxlar"
+      },
+      "VISIBILITY": {
+        "true": "ko'rinuvchan",
+        "false": "ko'rinmas"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "{SPRITE} {RANGE} ga ergashib {PROPERTY} ni boshlaydi ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"width\"": "kenglik",
+        "\"height\"": "balandlik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "gorizontal joylashuv",
+        "\"y\"": "vertikal pozitsiya",
+        "\"tint\"": "rang tusi"
+      },
+      "RANGE": {
+        "\"bass\"": "bas",
+        "\"mid\"": "o'rta",
+        "\"treble\"": "uch barobar"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "{GROUP} {RANGE} ga ergashib {PROPERTY} ni boshlaydi ",
+    "options": {
+      "GROUP": {
+        "sprites": "hamma",
+        "\"ALIEN\"": "kelgindilar",
+        "\"BEAR\"": "ayiqlar",
+        "\"CAT\"": "mushuklar",
+        "\"DOG\"": "itlar",
+        "\"DUCK\"": "o‘rdaklar",
+        "\"FROG\"": "qurbaqalar",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananaslar",
+        "\"ROBOT\"": "robotlar",
+        "\"SHARK\"": "akulalar",
+        "\"SLOTH\"": "yalqovlar",
+        "\"UNICORN\"": "yakkashoxlar"
+      },
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"width\"": "kenglik",
+        "\"height\"": "balandlik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "gorizontal joylashuv",
+        "\"y\"": "vertikal pozitsiya",
+        "\"tint\"": "rang tusi"
+      },
+      "RANGE": {
+        "\"bass\"": "bas",
+        "\"mid\"": "o'rta",
+        "\"treble\"": "uch barobar"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "{SPRITE} {RANGE} ga ergashib {PROPERTY} ni to'xtatadi",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"width\"": "kenglik",
+        "\"height\"": "balandlik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "gorizontal joylashuv",
+        "\"y\"": "vertikal pozitsiya",
+        "\"direction\"": "harakatlanish yo‘nalishi",
+        "\"tint\"": "rang tusi"
+      },
+      "RANGE": {
+        "\"bass\"": "bas",
+        "\"mid\"": "o'rta",
+        "\"treble\"": "uch barobar"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "{GROUP} {RANGE} ga ergashib {PROPERTY} ni to'xtatadi",
+    "options": {
+      "GROUP": {
+        "sprites": "hamma",
+        "\"ALIEN\"": "kelgindilar",
+        "\"BEAR\"": "ayiqlar",
+        "\"CAT\"": "mushuklar",
+        "\"DOG\"": "itlar",
+        "\"DUCK\"": "o‘rdaklar",
+        "\"FROG\"": "qurbaqalar",
+        "\"MOOSE\"": "los (hayvon)",
+        "\"PINEAPPLE\"": "ananaslar",
+        "\"ROBOT\"": "robotlar",
+        "\"SHARK\"": "akulalar",
+        "\"SLOTH\"": "yalqovlar",
+        "\"UNICORN\"": "yakkashoxlar"
+      },
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"width\"": "kenglik",
+        "\"height\"": "balandlik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "gorizontal joylashuv",
+        "\"y\"": "vertikal pozitsiya",
+        "\"direction\"": "harakatlanish yo‘nalishi",
+        "\"tint\"": "rang tusi"
+      },
+      "RANGE": {
+        "\"bass\"": "bas",
+        "\"mid\"": "o'rta",
+        "\"treble\"": "uch barobar"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "{STRING} tarjima qilish",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "Toʻlqinlar",
+        "\"ripples\"": "To‘lqinlar",
+        "\"ripples_random\"": "Tasodifiy to‘lqinlar",
+        "\"quads\"": "Burchaklar",
+        "\"flowers\"": "Gullar",
+        "\"popsicles\"": "Mevali muzqaymoq",
+        "\"squiggles\"": "Siqilish (burmalar)",
+        "\"growing_stars\"": "O'sib borayotgan yulduzlar",
+        "\"emojis\"": "Emojilar",
+        "\"hearts_colorful\"": "Yuraklar",
+        "\"paint_drio\"": "Bo'yoq tomchisi",
+        "\"exploding_stars\"": "Yulduzlar to'plami",
+        "\"row_top\"": "tepa satr",
+        "\"row_bottom\"": "past satr",
+        "\"column_left\"": "chap ustun",
+        "\"column_right\"": "o‘ng ustun",
+        "\"diamond\"": "olmos",
+        "\"mural\"": "Freska",
+        "\"safari\"": "Safari",
+        "\"network\"": "Tarmoq",
+        "\"highway\"": "Magistral yo'l",
+        "\"stream\"": "Oqim",
+        "\"tile\"": "Plitka",
+        "\"shadow\"": "Soya",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": " {KEY} bosilganda",
+    "options": {
+      "KEY": {
+        "\"up\"": "yuqoriga",
+        "\"left\"": "chap",
+        "\"down\"": "pastga",
+        "\"right\"": "o‘ng",
+        "\"space\"": "koinot",
+        "\"enter\"": "kiritish",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "{RANGE} avjga chiqqanda",
+    "options": {
+      "RANGE": {
+        "0": "bas",
+        "1": "o'rta",
+        "2": "uch barobar"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "o'rnatish"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "o'rnatish"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "",
+        "\"hammer\"": "",
+        "\"peas\"": ""
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "Mikroskopda {INPUT1} bor",
+    "options": {
+      "INPUT1": {
+        "1": "Limon sharbati",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Pufakchalar",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "yurak",
+        "\"emojis\"": "",
+        "\"rain\"": "yomg‘ir",
+        "\"starburst\"": "Yulduzlar to'plami",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "Limon sharbati",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "",
+        "\"small\"": ""
+      },
+      "COLOR": {
+        "\"blue\"": "ko‘k",
+        "\"red\"": "qizil"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": "{VAR1} bilan {SPRITE1COSTUME} o'rtasida aloqa bogʻlash"
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": "{NUM} ta yangi {ANIMATION_NAME} animatsiya yarating {BEHAVIOR}"
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": "{NUM} ta yangi {ANIMATION_NAME} animatsiya [BEHAVIOR][2] ifodalang"
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": "{SPRITE}{TEXT1} deydi"
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "",
+        "-0.5": "o‘rta",
+        "-1": ""
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": " {SOUND} ijro etish",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "pufakchalar",
+        "'sound://category_collect/clicky_crunch.mp3'": "siqilish",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "arfa",
+        "'sound://category_digital/jump_7.mp3'": "sakramoq",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": ""
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "",
+        "13": "o‘rta",
+        "17": "katta"
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "o‘yinchi",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "o‘yinchi",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "o‘yinchi",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": " {SPRITE}  {BEHAVIOR} harakatini boshlaydi"
+  },
+  "gamelab_addTarget": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"follow\"": "",
+        "\"avoid\"": ""
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": " {N} {UNIT} da",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "soniyalar",
+        "\"frames\"": "freymlar"
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": ""
+  },
+  "gamelab_beginCollectingData": {
+    "text": ""
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": "{SPRITE} {TARGET} dan sakraydi "
+  },
+  "gamelab_changePropBy": {
+    "text": " {SPRITE} {PROPERTY} ni {VAL} ga o‘zgartirish",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "x holati",
+        "\"y\"": "y pozitsiyasi",
+        "\"direction\"": "harakatlanish yo‘nalishi",
+        "\"speed\"": "tezlik"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION} {SPRITE1}{SPRITE2} ga tegadi ",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "qachon",
+        "\"while\"": "while"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "{SPRITE} bosilganda"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "o'ng tarafga aylanish",
+        "new Behavior(spinning_left, [])": "chap tarafga aylanish",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "titrash",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "daydish",
+        "new Behavior(patrolling, [])": "patrullash",
+        "new Behavior(moving_west_and_looping, [])": "",
+        "new Behavior(moving_east_and_looping, [])": "",
+        "new Behavior(moving_north_and_looping, [])": "",
+        "new Behavior(moving_south_and_looping, [])": ""
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "izoh: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": "{SPRITE} soni"
+  },
+  "gamelab_createNewSprite": {
+    "text": " {LOCATION} da \n {COSTUME} kostyum bilan \n{NAME} nomli \nsprayt yaratish"
+  },
+  "gamelab_destroy": {
+    "text": "{THIS} o'chirish"
+  },
+  "gamelab_draggable": {
+    "text": "sudranuvchan"
+  },
+  "gamelab_drawLine": {
+    "text": ""
+  },
+  "gamelab_edgesDisplace": {
+    "text": "chegaralar {SPRITE} harakatini bloklagan"
+  },
+  "gamelab_everyInterval": {
+    "text": "har {N} {UNIT} takrorlash",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "soniyalar",
+        "\"frames\"": "freymlar"
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": ""
+  },
+  "gamelab_getAllSprites": {
+    "text": "barcha spraytlar"
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "x holati",
+        "\"y\"": "y pozitsiyasi",
+        "\"direction\"": "harakatlanish yo‘nalishi",
+        "\"tint\"": "rang tusi",
+        "\"speed\"": "tezlik"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "{CHOICE} sprayt",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "bu",
+        "\"other\"": "boshqa"
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": " {UNIT} da vaqt",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "soniyalar",
+        "\"frames\"": "freymlar"
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": ""
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "sarlavha ekranini yashirish"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": "agar {NUM} ={VAL}\n{STATEMENT}"
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": "{SPRITE} ning kostyumi {COSTUME}"
+  },
+  "gamelab_isKeyPressed": {
+    "text": "{KEY} bosildi",
+    "options": {
+      "KEY": {
+        "\"up\"": "yuqoriga",
+        "\"down\"": "pastga",
+        "\"left\"": "chap",
+        "\"right\"": "o‘ng",
+        "\"space\"": "koinot",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} chegaralarga tegmoqda"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": "{SPRITE} {TARGET} ga tegmoqda"
+  },
+  "gamelab_jumpTo": {
+    "text": "{SPRITE} {LOCATION} ga sakraydi"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} {KEY} bosildi",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "qachon",
+        "\"while\"": "while"
+      },
+      "KEY": {
+        "\"up\"": "yuqoriga",
+        "\"down\"": "pastga",
+        "\"left\"": "chap",
+        "\"right\"": "o‘ng",
+        "\"space\"": "koinot",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "{GROUP}  {FORMAT} sifatida tartiblash",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "chegara",
+        "\"circle\"": "aylana",
+        "\"grid\"": "panjara",
+        "\"top\"": "tepa satr",
+        "\"row\"": "satr",
+        "\"bottom\"": "past satr",
+        "\"left\"": "chap ustun",
+        "\"column\"": "ustun",
+        "\"right\"": "o‘ng ustun"
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": " x: {X} y: {Y} lokatsiya"
+  },
+  "gamelab_locationModifier": {
+    "text": " {LOCATION} dan  {DIRECTION} yo'nalishda {DISTANCE} piksel masofada",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Shimol",
+        "\"East\"": "Sharq",
+        "\"South\"": "Janub",
+        "\"West\"": "G'arb"
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "sichqoncha lokatsiyasi"
+  },
+  "gamelab_locationOf": {
+    "text": "{SPRITE} lokatsiyasi"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "portlash",
+        "\"pop\"": "",
+        "\"rain\"": "yomg‘ir",
+        "\"spiral\"": "burama"
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": " {LOCATION} da yangi {ANIMATION_NAME} sprayt yaratish"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "chegara",
+        "\"circle\"": "aylana",
+        "\"grid\"": "panjara",
+        "\"top\"": "tepa satr",
+        "\"row\"": "satr",
+        "\"bottom\"": "past satr",
+        "\"left\"": "chap ustun",
+        "\"column\"": "ustun",
+        "\"right\"": "o‘ng ustun"
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": "{NUM} ta yangi {ANIMATION_NAME} sprayt yaratish"
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "270": "yuqoriga",
+        "90": "pastga",
+        "180": "chap",
+        "0": "o‘ng"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "",
+        "50": "o‘rta",
+        "30": ""
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "{SPRITE} {DIRECTION} ga yuzlangan",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "o‘ng",
+        "\"left\"": "chap"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "sichqoncha lokatsiyasi"
+  },
+  "gamelab_moveBackward": {
+    "text": "{SPRITE} {DISTANCE} piksel masofaga orqaga siljitish"
+  },
+  "gamelab_moveForward": {
+    "text": "{SPRITE} {DISTANCE} piksel masofaga oldinga siljitish"
+  },
+  "gamelab_moveInDirection": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Shimol",
+        "\"East\"": "Sharq",
+        "\"South\"": "Janub",
+        "\"West\"": "G'arb"
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": " {SPRITE} ni {TARGET} tomon {DISTANCE} piksel masofaga siljitish"
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": "yuqoriga va pastga qarab patrul qilish"
+  },
+  "gamelab_playSound": {
+    "text": " {SOUND} ijro etish"
+  },
+  "gamelab_playSoundOptions": {
+    "text": " {SOUND} ijro etish",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "",
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "",
+        "'sound://category_app/app_button_1.mp3'": "tugma",
+        "'sound://category_collect/clicky_crunch.mp3'": "siqilish",
+        "'sound://category_swish/quick_swing.mp3'": "",
+        "'sound://category_nature/summer_night_loop.mp3'": "",
+        "'sound://category_background/ocean_waves.mp3'": "",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "pufakchalar",
+        "'sound://category_animals/bear.mp3'": "ayiq",
+        "'sound://category_animals/cat.mp3'": "mushuk",
+        "'sound://category_animals/cow.mp3'": "sigir",
+        "'sound://category_animals/pig.mp3'": "cho‘chqa",
+        "'sound://category_animals/sheep.mp3'": "qo‘ylar",
+        "'sound://category_animals/goat.mp3'": "echki",
+        "'sound://category_animals/chicken.mp3'": "tovuq",
+        "'sound://category_animals/rooster.mp3'": "xo'roz",
+        "'sound://category_animals/elephant.mp3'": "fil",
+        "'sound://category_animals/dolphin.mp3'": "delfin",
+        "'sound://category_nature/thunderstorm_1.mp3'": "",
+        "'sound://category_animals/chick.mp3'": "jo'ja",
+        "'sound://category_animals/dog.mp3'": "it",
+        "'sound://category_animals/tiger.mp3'": "yo'lbars",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "arfa",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "tanlash",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "",
+        "'sound://category_digital/jump_7.mp3'": "sakramoq"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": " {SOUND} ijro etish",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "Havoli signal",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "olqish",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "qo'shiq",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "ура",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "zarba",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "ikki hushtak ovozi",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": "hushtak"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": " {SOUND} ijro etish",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "qora tuynuk",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "o'q to'plami",
+        "'sound://category_space/Carina_SFX.mp3'": "karina",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "lyutetsiy",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "krab ko'rinishidagi tumanlik ",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "",
+        "'sound://category_space/Launch_SFX.mp3'": "boshlash",
+        "'sound://category_space/Lift_Off.mp3'": "ko'tarilish payti",
+        "'sound://category_space/Pillars_SFX.mp3'": "ustunlar",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "janubiy halqa",
+        "'sound://category_space/Supernova_SFX.mp3'": "eng yangi yulduz",
+        "'sound://category_space/Tycho_SFX.mp3'": "tycho",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "o'q tugmalari bilan harakatlantiring",
+        "new Behavior(driving_with_arrow_keys, [])": "",
+        "draggable()": "sudranuvchan"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": " {SPRITE} ga {DIRECTION} berish",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Shimol",
+        "\"East\"": "Sharq",
+        "\"South\"": "Janub",
+        "\"West\"": "G'arb"
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "{TEXT} yozish"
+  },
+  "gamelab_randColor": {
+    "text": "tasodifiy rang"
+  },
+  "gamelab_randomColor": {
+    "text": "tasodifiy rang"
+  },
+  "gamelab_randomLocation": {
+    "text": "Tasodifiy lokatsiya"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "{SPRITE} hammasini to'xtatadi"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": " {SPRITE}  {BEHAVIOR} harakatini to'xtatadi"
+  },
+  "gamelab_removeTint": {
+    "text": " {THIS} dan rangni o'chirish"
+  },
+  "gamelab_repeatForever": {
+    "text": "abadiy takrorlash"
+  },
+  "gamelab_resetTimer": {
+    "text": ""
+  },
+  "gamelab_setAnimation": {
+    "text": " {THIS} kostyumini {ANIMATION} ga o'zgartirish"
+  },
+  "gamelab_setBackground": {
+    "text": "orqa fonni {COLOR} ga o'rnatish"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "orqa fonni {IMG} ga o'zgartirish",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "g‘or",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "shahar",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "sud",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "sahro",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "Galaktika",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "panjara",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "o'tloq",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "kamalak",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "fantastika",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "sahna",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "yulduzlar",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "yer osti yo'li",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "yer osti",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "suvosti",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "qish",
+        "undefined": "hech biri"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "orqa fonni {IMG} ga o'zgartirish"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "",
+        "75": "o‘rta",
+        "50": "",
+        "25": ""
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Pufakchalar",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "yurak",
+        "\"emojis\"": "",
+        "\"rain\"": "yomg‘ir",
+        "\"starburst\"": "Yulduzlar to'plami",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": "{VAR} o'zgaruvchisi uchun foydalanuvchidan {QUESTION} so'rovi"
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": ""
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": "{A}{B}{C} tanlovli {VAR} o'zgaruvchisi uchun foydalanuvchidan {QUESTION} so'rovi"
+  },
+  "gamelab_setProp": {
+    "text": " {SPRITE} {PROPERTY} qiymatini {VAL} ga o'rnatish",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "x holati",
+        "\"y\"": "y pozitsiyasi",
+        "\"direction\"": "harakatlanish yo‘nalishi",
+        "\"speed\"": "tezlik"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": " {SPRITE} {PROPERTY} qiymatini {SIZE} ga o'rnatish",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "kattalik"
+      },
+      "SIZE": {
+        "100": "",
+        "75": "o‘rta",
+        "50": "",
+        "25": ""
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": " {SPRITE} {PROPERTY} qiymatini {N}% ga o'rnatish",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"width\"": "kenglik",
+        "\"height\"": "balandlik"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "1": "",
+        "3": "sekin",
+        "5": "normada",
+        "7": "tez",
+        "9": ""
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "{THIS} rangini {COLOR} ga o'zgartirish"
+  },
+  "gamelab_setupScoreboard": {
+    "text": ""
+  },
+  "gamelab_setupSim": {
+    "text": "{SPRITE3N}{SPRITE3COSTUME} yig'ishda\n{SPRITE1N}{SPRITE1COSTUME} tezligi {SPRITE1SPEED}\n{SPRITE2N}{SPRITE2COSTUME} tezligi {SPRITE2SPEED} \nbilan simulyatsiya o'rnatish"
+  },
+  "gamelab_showTitleScreen": {
+    "text": "{BREAK} ekrani {TITLE} sarlavhasi va {SUBTITLE} kichik sarlavhasini ko'rsatish"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION} {SPRITE} bosildi",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "qachon",
+        "\"while\"": "while"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": ""
+  },
+  "gamelab_spriteSayTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink": {
+    "text": ""
+  },
+  "gamelab_spriteThinkTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"Time to make friends with the sheep.\"": "",
+        "\"She'll never recognize me now.\"": "",
+        "\"This costume keeps me warm.\"": "",
+        "\"I am actually a wolf.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm feeling sleepy.\"": "",
+        "\"No one could ever beat me.\"": "",
+        "\"I've done this race before.\"": "",
+        "\"My feet are bigger than Turtle's feet.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm so hungry.\"": "",
+        "\"I'm a visitor in this town.\"": "",
+        "\"If we share, we'll all have something to eat. \"": "",
+        "\"I'll trick everyone into giving me their food.\"": ""
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": ""
+  },
+  "gamelab_startFollowing": {
+    "text": ""
+  },
+  "gamelab_startGliding": {
+    "text": ""
+  },
+  "gamelab_stopAvoiding": {
+    "text": ""
+  },
+  "gamelab_stopCollectingData": {
+    "text": ""
+  },
+  "gamelab_stopFollowing": {
+    "text": ""
+  },
+  "gamelab_stopGliding": {
+    "text": ""
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": "dumboloq oshish"
+  },
+  "gamelab_turn": {
+    "text": "{SPRITE} {DIRECTION} {N} darajaga burish",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "o‘ng",
+        "\"left\"": "chap"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": "{BREAK} ekrani {TITLE} sarlavhasi va {COLOR} rangini ko'rsatish"
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": ""
+  },
+  "gamelab_whenDownArrow": {
+    "text": "pastga o‘q bosilganda"
+  },
+  "gamelab_whenKey": {
+    "text": " {KEY} bosilganda",
+    "options": {
+      "KEY": {
+        "\"up\"": "yuqoriga",
+        "\"down\"": "pastga",
+        "\"left\"": "chap",
+        "\"right\"": "o‘ng",
+        "\"space\"": "koinot",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "chap o‘q bosilganda"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": "{VAR} javob berilganda"
+  },
+  "gamelab_whenRightArrow": {
+    "text": "o‘ng o‘q bosilganda"
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": ""
+  },
+  "gamelab_whenTouching": {
+    "text": "{SPRITE1} {SPRITE2} ga tegganda"
+  },
+  "gamelab_whenUpArrow": {
+    "text": "tepaga o‘q bosilganda"
+  },
+  "gamelab_whileDownArrow": {
+    "text": "past o‘q bosib turilguncha"
+  },
+  "gamelab_whileKey": {
+    "text": " {KEY} bosilguncha",
+    "options": {
+      "KEY": {
+        "\"up\"": "yuqoriga",
+        "\"down\"": "pastga",
+        "\"left\"": "chap",
+        "\"right\"": "o‘ng",
+        "\"space\"": "koinot",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "chap o‘q bosib turilguncha"
+  },
+  "gamelab_whileRightArrow": {
+    "text": "o‘ng o‘q bosib turilguncha"
+  },
+  "gamelab_whileTouching": {
+    "text": "{SPRITE1} {SPRITE2} ga tegguncha"
+  },
+  "gamelab_whileUpArrow": {
+    "text": "tepaga o‘q bosilganda"
+  },
+  "gamelab_withPercentChance": {
+    "text": "agar {NUM}% {STATEMENT} imkoniyat bo'lsa"
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": "",
+    "options": {
+      "NUM": {
+        "90": "",
+        "75": "",
+        "50": "",
+        "25": "",
+        "10": ""
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": "{SPRITE} x koordinatasi"
+  },
+  "gamelab_yLocationOf": {
+    "text": "{SPRITE} y koordinatasi"
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": " {MOVE1} va {MOVE2} orasida {GROUP} harakatlar guruhi har {N} o'lchovda almashadi",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "dumalash",
+        "MOVES.ClapHigh": "yuqori qarsak",
+        "MOVES.Dab": "Dab (qirmoq)",
+        "MOVES.DoubleJam": "Ikki marta pastga",
+        "MOVES.Drop": "Tashlash",
+        "MOVES.Floss": "Ip",
+        "MOVES.Fresh": "Fresh raqsi",
+        "MOVES.Clown": "Gangnam raqsi",
+        "MOVES.Kick": "Yulduz raqsi",
+        "MOVES.ThisOrThat": "U yoki bu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Hech biri"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "dumalash",
+        "MOVES.ClapHigh": "yuqori qarsak",
+        "MOVES.Dab": "Dab (qirmoq)",
+        "MOVES.DoubleJam": "Ikki marta pastga",
+        "MOVES.Drop": "Tashlash",
+        "MOVES.Floss": "Ip",
+        "MOVES.Fresh": "Fresh raqsi",
+        "MOVES.Clown": "Gangnam raqsi",
+        "MOVES.Kick": "Yulduz raqsi",
+        "MOVES.ThisOrThat": "U yoki bu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Hech biri"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "(Keyingi)",
+        "\"prev\"": "(Oldingi)",
+        "\"rand\"": "(Tasodifiy)",
+        "MOVES.Roll": "dumalash",
+        "MOVES.ClapHigh": "yuqori qarsak",
+        "MOVES.Dab": "Dab (qirmoq)",
+        "MOVES.DoubleJam": "Ikki marta pastga",
+        "MOVES.Drop": "Tashlash",
+        "MOVES.Floss": "Ip",
+        "MOVES.Fresh": "Fresh raqsi",
+        "MOVES.Clown": "Gangnam raqsi",
+        "MOVES.Kick": "Yulduz raqsi",
+        "MOVES.ThisOrThat": "U yoki bu",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Hech biri"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "{GROUP} {PROPERTY} ni {VAL} ga o‘zgartirish",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"width\"": "kenglik",
+        "\"height\"": "balandlik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "gorizontal joylashuv",
+        "\"y\"": "vertikal pozitsiya"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "markaz",
+        "{x: 200, y: 100}": "tepa",
+        "{x: 200, y: 300}": "past",
+        "{x: 100, y: 200}": "chap",
+        "{x: 300, y: 200}": "o‘ng",
+        "{x: 100, y: 100}": "tepa chao",
+        "{x: 300, y: 100}": "tepa o‘ng",
+        "{x: 100, y: 300}": "past chap",
+        "{x: 300, y: 300}": "past o‘ng",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "tasodifiy"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "{LAYOUT} da {N} ta yangi {COSTUME}\nyaratish",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "chegara",
+        "\"inner\"": "kvadrat ichida",
+        "\"diamond\"": "olmos",
+        "\"circle\"": "aylana",
+        "\"grid\"": "panjara",
+        "\"top\"": "tepa satr",
+        "\"row\"": "satr",
+        "\"bottom\"": "past satr",
+        "\"left\"": "chap ustun",
+        "\"column\"": "ustun",
+        "\"right\"": "o‘ng ustun",
+        "\"x\"": "xoch-xoch",
+        "\"plus\"": "plus",
+        "\"spiral\"": "burama",
+        "\"infinity\"": "",
+        "\"random\"": "tasodifiy"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "orqa fon effektini\n{PALETTE} {EFFECT} ga sozlash",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Hech biri",
+        "\"rand\"": "(Tasodifiy)",
+        "\"quads\"": "Burchaklar",
+        "\"disco_ball\"": "Disko to'p",
+        "\"fireworks\"": "Feyerverklar",
+        "\"growing_stars\"": "O'sib borayotgan yulduzlar",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Gipno",
+        "\"kaleidoscope\"": "Kaleydoskop",
+        "\"lasers\"": "Lazerli raqs maydonchasi",
+        "\"splatter\"": "Bo'yoq sachratmalari",
+        "\"snowflakes\"": "Qor",
+        "\"squiggles\"": "Siqilish (burmalar)",
+        "\"galaxy\"": "Qoinot",
+        "\"sparkles\"": "Uchqunlar",
+        "\"spiral\"": "Spiral",
+        "\"stars\"": "Yulduzlar"
+      },
+      "PALETTE": {
+        "\"rave\"": "Qora va oq",
+        "\"cool\"": "Zo'r",
+        "\"electronic\"": "Elektronik",
+        "\"iceCream\"": "Muzqaymoq",
+        "\"default\"": "Chiroq",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropik",
+        "\"vintage\"": "Vintaj",
+        "\"warm\"": "Iliq"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": " {GROUP} {PROPERTY} qiymatini {VAL} ga o'rnatish",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"width\"": "kenglik",
+        "\"height\"": "balandlik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "gorizontal joylashuv",
+        "\"y\"": "vertikal pozitsiya",
+        "\"tint\"": "rang tusi"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": " {GROUP} {PROPERTY} tasodifiy qilish",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"width\"": "kenglik",
+        "\"height\"": "balandlik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "gorizontal joylashuv",
+        "\"y\"": "vertikal pozitsiya",
+        "\"tint\"": "rang tusi"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": " {SPRITE}  {BEHAVIOR} harakatini boshlaydi"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "x holati",
+        "\"y\"": "y pozitsiyasi",
+        "\"direction\"": "harakatlanish yo‘nalishi"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "tepa",
+        "{x: 200, y: 300}": "past",
+        "{x: 100, y: 200}": "chap",
+        "{x: 300, y: 200}": "o‘ng",
+        "{x: 200, y: 200}": "markaz",
+        "{x: 100, y: 100}": "tepa chao",
+        "{x: 300, y: 100}": "tepa o‘ng",
+        "{x: 100, y: 300}": "past chap",
+        "{x: 300, y: 300}": "past o‘ng",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "x holati",
+        "\"y\"": "y pozitsiyasi",
+        "\"direction\"": "harakatlanish yo‘nalishi"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": "{SPRITE} hozirda {BEHAVIOR}"
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "tasodifiy rang"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": " {SPRITE}  {BEHAVIOR} harakatini to'xtatadi"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "shahar",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "o'tloq",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "sahna",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "yer osti yo'li",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "yer osti"
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "kattalik",
+        "\"rotation\"": "aylanish",
+        "\"x\"": "x holati",
+        "\"y\"": "y pozitsiyasi",
+        "\"direction\"": "harakatlanish yo‘nalishi"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "o‘ng",
+        "\"left\"": "chap"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "",
+        "\"below\"": ""
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": " {LOCATION} da yangi {COSTUME} sprayt",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "tepa",
+        "{x: 200, y: 300}": "past",
+        "{x: 100, y: 200}": "chap",
+        "{x: 300, y: 200}": "o‘ng",
+        "{x: 200, y: 200}": "markaz",
+        "{x: 100, y: 100}": "tepa chao",
+        "{x: 300, y: 100}": "tepa o‘ng",
+        "{x: 100, y: 300}": "past chap",
+        "{x: 300, y: 300}": "past o‘ng",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "{SPRITE} bosilganda"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": " {KEY} bosilganda",
+    "options": {
+      "KEY": {
+        "\"up\"": "yuqoriga o‘q",
+        "\"down\"": "pastga o‘q",
+        "\"left\"": "chap o‘q",
+        "\"right\"": "o‘ng o‘q",
+        "\"space\"": "",
+        "\"w\"": "W",
+        "\"a\"": "A",
+        "\"s\"": "S",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "yuqoriga o‘q",
+        "\"down\"": "pastga o‘q",
+        "\"left\"": "chap o‘q",
+        "\"right\"": "o‘ng o‘q",
+        "\"space\"": "",
+        "\"w\"": "W",
+        "\"a\"": "A",
+        "\"s\"": "S",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": "sichqon bosilganda"
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "yuqoriga o‘q",
+        "\"down\"": "pastga o‘q",
+        "\"left\"": "chap o‘q",
+        "\"right\"": "o‘ng o‘q",
+        "\"space\"": ""
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "Mikroskopda {INPUT1} bor",
+    "options": {
+      "INPUT1": {
+        "1": "Limon sharbati",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "Limon sharbati",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "qattiq",
+        "new Behavior(liquid, [])": "suyuq",
+        "new Behavior(wandering, [])": "gaz"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "{COSTUME}ni {BEHAVIOR} holatiga oʻrnating",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "qattiq zarracha ",
+        "\"liquid\"": "suyuq zarracha",
+        "\"gas\"": "gaz zarrachasi"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "qattiq zarracha ",
+        "\"liquid\"": "suyuq zarracha",
+        "\"gas\"": "gaz zarrachasi"
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "",
+        "\"beaded\"": "",
+        "\"brick\"": "g‘isht",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "olov",
+        "\"flowers\"": "gullar",
+        "\"gilded\"": "",
+        "\"hearts\"": "yurak",
+        "\"iceCream\"": "Muzqaymoq",
+        "\"leaves\"": "barglar",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "kamalak",
+        "\"stars\"": "yulduzlar",
+        "\"swirls\"": "",
+        "\"waves\"": "toʻlqinlar",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": ""
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": ""
+  },
+  "Poetry_destroy": {
+    "text": ""
+  },
+  "Poetry_glideTo": {
+    "text": ""
+  },
+  "Poetry_hideText": {
+    "text": ""
+  },
+  "Poetry_makeBurst": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "portlash",
+        "\"pop\"": "",
+        "\"rain\"": "yomg‘ir",
+        "\"spiral\"": "burama"
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": " {LOCATION} da yangi {ANIMATION_NAME} sprayt yaratish"
+  },
+  "Poetry_makeNumSprites": {
+    "text": "{NUM} ta yangi {ANIMATION_NAME} sprayt yaratish"
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "gulxan",
+        "\"sound://category_nature/rain_loop.mp3\"": "",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "o'rmon",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "",
+        "\"sound://category_background/inside_plane.mp3\"": "",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "qorong‘u",
+        "\"sound://category_background/ocean_waves.mp3\"": "okean",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "nam o'rmon",
+        "\"sound://category_background/repitition.mp3\"": "",
+        "\"sound://category_background/wavering_wind.mp3\"": "uyqusirab",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "sekin",
+        "\"sound://category_background/waterfall.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": " {SOUND} ijro etish",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "qoʻngʻiroq",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "pufakchalar",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "sakramoq",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "yorug'lik",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "",
+        "\"sound://category_background/typewriter.mp3\"": "",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": ""
+  },
+  "Poetry_setBackground": {
+    "text": "orqa fonni {COLOR} ga o'rnatish"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "",
+        "\"bubbles\"": "Pufakchalar",
+        "\"clouds\"": "bulutli",
+        "\"confetti\"": "Konfetti",
+        "\"darkCircles\"": "",
+        "\"fadeColors\"": "",
+        "\"hearts\"": "yurak",
+        "\"space\"": "Qoinot",
+        "\"rain\"": "yomg‘ir",
+        "\"ripples\"": "To‘lqinlar",
+        "\"colors\"": "Ranglar",
+        "\"stars\"": "Yulduzlar",
+        "\"squiggles\"": "Siqilish (burmalar)"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"grayscale\"": "",
+        "\"ocean\"": "okean",
+        "\"rainbow\"": "kamalak",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "bahor",
+        "\"summer\"": "",
+        "\"winter\"": "qish"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "orqa fonni {IMG} ga o'zgartirish"
+  },
+  "Poetry_setFont": {
+    "text": "",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "",
+        "\"Arial Black\"": "",
+        "\"Courier\"": "",
+        "\"Cursive\"": "",
+        "\"Impact\"": "",
+        "\"Georgia\"": "",
+        "\"Times\"": ""
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": ""
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Pufakchalar",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "yurak",
+        "\"emojis\"": "",
+        "\"rain\"": "yomg‘ir",
+        "\"starburst\"": "Yulduzlar to'plami",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": ""
+  },
+  "Poetry_setTextEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "",
+        "\"flyLeft\"": "",
+        "\"flyRight\"": "",
+        "\"flyTop\"": "",
+        "\"flyBottom\"": "",
+        "\"typewriter\"": ""
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": ""
+  },
+  "Poetry_startBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "o'sish",
+        "\"jittering\"": "titrash",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "kichrayish",
+        "\"spinning_left\"": "chap tarafga aylanish",
+        "\"spinning_right\"": "o'ng tarafga aylanish",
+        "\"swimming_left_and_right\"": "suzmoqda",
+        "\"wandering\"": "daydish",
+        "\"wobbling\"": ""
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "o'sish",
+        "\"jittering\"": "titrash",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "kichrayish",
+        "\"spinning_left\"": "chap tarafga aylanish",
+        "\"spinning_right\"": "o'ng tarafga aylanish",
+        "\"swimming_left_and_right\"": "suzmoqda",
+        "\"wandering\"": "daydish",
+        "\"wobbling\"": "",
+        "\"all\"": ""
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "",
+    "options": {
+      "N": {
+        "0": "",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "o'ng tarafga aylanish",
+        "new Behavior(spinning_left, [])": "chap tarafga aylanish",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "titrash",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "daydish",
+        "new Behavior(patrolling, [])": "patrullash"
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": "{BIN} binar chizma qilish"
+  },
+  "binary_drawBinScreen": {
+    "text": "ekran chizish\n{B1}\n{B2}\n{B3}\n{B4}\n{B5}\n{B6}\n{B7}\n{B8}"
+  },
+  "binary_drawDec": {
+    "text": "{DEC} o‘nlikni chizish"
+  },
+  "binary_drawPixelHere": {
+    "text": "piksel {VAL} qiymatini o'rnatish",
+    "options": {
+      "VAL": {
+        "1": "yoqilgan",
+        "0": "o'chirilgan",
+        "\"toggle\"": "o‘chirib yoqish"
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": "{STR} chizish"
+  },
+  "binary_goTo": {
+    "text": "{LOC} ga sakrash"
+  },
+  "binary_goToHome": {
+    "text": "tepa chapga sakrash"
+  },
+  "binary_gridSize": {
+    "text": "panjara kattaligini {SIZE} sozlash"
+  },
+  "binary_move": {
+    "text": " {DIR} ga o'tish",
+    "options": {
+      "DIR": {
+        "\"up\"": "yuqoriga",
+        "\"down\"": "pastga",
+        "\"left\"": "chap",
+        "\"right\"": "o‘ng"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": " {KEY} bosilganda",
+    "options": {
+      "KEY": {
+        "\"up\"": "yuqoriga",
+        "\"down\"": "pastga",
+        "\"left\"": "chap",
+        "\"right\"": "o‘ng",
+        "\"space\"": "koinot",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "agar {DIR}\n{STATEMENT} yo'l bo'lsa",
+    "options": {
+      "DIR": {
+        "'ahead'": "oldinda",
+        "'right'": "o‘ngga",
+        "'left'": "chapga"
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "agar {TYPE}\n{STATEMENT} turgan bo'lsa",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "ko'k korall",
+        "'redCoralBlock'": "qizil korall",
+        "'sand'": "qum",
+        "'wool_blue'": "chuqur suv",
+        "'planksOak'": "eman taxtalari",
+        "'seaLantern'": "dengiz chirog‘i"
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "agar {TYPE}\n{STATEMENT} turgan bo'lsa",
+    "options": {
+      "TYPE": {
+        "'sand'": "qum",
+        "'darkPrismarine'": "to'q prizmarin",
+        "'seaLantern'": "dengiz chirog‘i"
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "oldinga siljish"
+  },
+  "craft_placeBlock": {
+    "text": "{blockType} joylash",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "yo'l-yo'l eman",
+        "\"strippedDarkOak\"": "yo'l-yo'l to'q eman",
+        "\"stoneBricks\"": "tosh g'ishtlar",
+        "\"mossyStoneBricks\"": "moxli tosh g'ishtlar",
+        "\"crackedStoneBricks\"": "siniq tosh g'ishtlar",
+        "\"chiseledStoneBricks\"": "dekorativ tosh g'ishtlar",
+        "\"blueCoralBlock\"": "ko'k korall blok",
+        "\"pinkCoralBlock\"": " pushti korall blok",
+        "\"magentaCoralBlock\"": "safsar korall blok",
+        "\"redCoralBlock\"": "qizil korall blok",
+        "\"yellowCoralBlock\"": "sariq korall blok",
+        "\"blueDeadCoralBlock\"": "ko'k marjon blok",
+        "\"pinkDeadCoralBlock\"": "pushti marjon blok",
+        "\"magentaDeadCoralBlock\"": "safsar marjon blok",
+        "\"readDeadCoralBlock\"": "qizil marjon blok",
+        "\"yellowDeadCoralBlock\"": "sariq marjon blok",
+        "\"prismarine\"": "prizmarin",
+        "\"darkPrismarine\"": "to'q prizmarin",
+        "\"seaLantern\"": "dengiz chirog‘i",
+        "\"packedIce\"": "qadoqlangan muz",
+        "\"blueIce\"": "havorang muz",
+        "\"blackConcrete\"": "qora beton",
+        "\"seaGrass\"": "dengiz o‘ti",
+        "\"kelp\"": "laminariya",
+        "\"polishedGranite\"": "sayqallangan granit"
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "prizmarinni joylash"
+  },
+  "craft_placeTorch": {
+    "text": "mash'alani joylashtiring"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "{STATEMENT} kanal tugaguniga qadar takrorlang"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "{STATEMENT} maqsadgacha takrorlang"
+  },
+  "craft_spawnEntity": {
+    "text": "yaratish {ENTITY}",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "treska",
+        "\"dolphin\"": "delfin",
+        "\"salmon\"": "sulaymonbaliq",
+        "\"seaTurtle\"": "dengiz toshbaqasi",
+        "\"squid\"": "kalmar",
+        "\"tropicalFish\"": "tropik baliq"
+      }
+    }
+  },
+  "craft_turn": {
+    "text": " {DIR} burilish",
+    "options": {
+      "DIR": {
+        "right": "o‘ngga ↻",
+        "left": "chapga ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": ""
+  },
+  "ecosystems_eat": {
+    "text": ""
+  },
+  "ecosystems_goldilocks": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "",
+        "\"just right\"": "",
+        "\"too little\"": ""
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "",
+        "{x1:0, x2:400, y1:150, y2:250}": "",
+        "{x1:0, x2:400, y1:0, y2:200}": ""
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": "{TEXT} yozish"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Pufakchalar",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "yurak",
+        "\"rain\"": "yomg‘ir",
+        "\"starburst\"": "Yulduzlar to'plami",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": "sarlavhani o'rnating {HEADING}"
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": "Tag sarlavhani o‘rnating {SUBHEADING}"
+  },
+  "transformers_playSoundOptions": {
+    "text": " {SOUND} ijro etish",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": ""
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "o‘rta",
+        "1.00": "",
+        "2.00": "",
+        "0": "tasodifiy"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "o‘rta",
+        "1.00": "",
+        "2.00": "",
+        "0": "tasodifiy"
+      }
+    }
+  }
+}

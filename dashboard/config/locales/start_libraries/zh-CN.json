@@ -1,0 +1,79 @@
+{
+  "zh-CN": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "查看数据",
+            "dataViewButton_25": "查看数据",
+            "noun1": "森林",
+            "noun11": "铅笔",
+            "noun17": "骑士",
+            "noun21": "城堡",
+            "noun25": "沙漠",
+            "noun26": "书",
+            "noun27": "望远镜",
+            "noun28": "蜡烛",
+            "noun29": "机器人",
+            "noun30": "书",
+            "noun32": "贴纸",
+            "noun33": "花园",
+            "noun37": "大海",
+            "noun4": "牙刷",
+            "noun43": "仙人掌",
+            "noun45": "石头",
+            "noun46": "菠萝",
+            "noun47": "曲奇",
+            "noun48": "山谷",
+            "noun5": "狐狸",
+            "noun50": "雨伞",
+            "noun52": "龙",
+            "noun60": "岛",
+            "noun63": "键盘",
+            "noun64": "海盗",
+            "noun66": "茶壶",
+            "noun67": "墨镜",
+            "noun68": "河",
+            "noun69": "药水",
+            "noun7": "锅铲",
+            "noun71": "泡泡",
+            "noun8": "三明治",
+            "noun9": "洞穴",
+            "probabilityContinueButton_24": "继续"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "返回"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "食物",
+            "PEOPLE": "人物",
+            "allButtonText": "全部"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "食物",
+            "PEOPLE": "人物",
+            "allButtonText": "全部"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "重置"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "查看数据",
+            "dataViewButton_25": "查看数据",
+            "probabilityContinueButton_24": "继续"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,843 @@
+---
+sk:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: Princípy informatiky
+          title: Princípy informatiky ('17-'18)
+          version_title: "'17-'18"
+          description_student: Na jeseň 2016 uviedla Rada škôl a gymnázií najnovší AP® kurz, AP princípy informatiky. Kurz prináša študentom základné koncepty informatiky a umožňuje im objavovať, akým spôsobom počítače a technológie ovplyvňujú svet. AP program vytvoril AP kurz princípov informatiky s cieľom vychovať lídrov v oblasti IT a prilákať a zapojiť tých, ktorí sú v IT tradične menej zastúpení a to použitím základných IT nástrojov a medzidisciplinárných možností.
+          description_teacher: Na jeseň 2016 uviedla Rada škôl a gymnázií najnovší AP® kurz, AP princípy informatiky. Kurz prináša študentom základné koncepty informatiky a umožňuje im objavovať, akým spôsobom počítače a technológie ovplyvňujú svet. AP program vytvoril AP kurz princípov informatiky s cieľom vychovať lídrov v oblasti IT a prilákať a zapojiť tých, ktorí sú v IT tradične menej zastúpení a to použitím základných IT nástrojov a medzidisciplinárných možností.
+          description_short: Naučte sa základné koncepty informatiky.
+        csd-2017:
+          assignment_family_title: Objavujeme informatiku
+          title: Objavujeme informatiku ('17-'18)
+          version_title: "'17-'18"
+          description_student: Objavujeme informatiku (CS Discoveries) je kurz informatiky, v ktorom si študenti naprogramujú reálne objekty (web stránky, hry a pod.) a v ktorom im je informatika predstavená ako prostriedok pre kreativitu, komunikáciu, riešenie problémov a zábavu.
+          description_teacher: Objavujeme informatiku (CS Discoveries) je kurz informatiky, v ktorom si študenti naprogramujú reálne objekty (web stránky, hry a pod.) a v ktorom im je informatika predstavená ako prostriedok pre kreativitu, komunikáciu, riešenie problémov a zábavu.
+          description_short: Úvodný kurz informatiky, ktorý motivuje študentov k vytvoreniu jedinečných výtvorov.
+        allthethingscourse:
+          title: kurzvšetkého
+          description_short: Toto je lekcia ovšetkom
+          description_student: Toto je lekcia ovšetkom a má dlhší popis pre študentov
+          description_teacher: Toto je lekcia ovšetkom a má dlhší popis pre školiteľov
+        csd-2018:
+          assignment_family_title: Objavujeme informatiku
+          title: Objavujeme informatiku ('18-'19)
+          version_title: "'18-'19"
+          description_short: Úvodný kurz informatiky, ktorý motivuje študentov k vytvoreniu jedinečných výtvorov.
+          description_student: Objavujeme informatiku (CS Discoveries) je kurz informatiky, v ktorom si študenti naprogramujú reálne objekty (web stránky, hry a pod.) a v ktorom im je informatika predstavená ako prostriedok pre kreativitu, komunikáciu, riešenie problémov a zábavu.
+          description_teacher: Objavujeme informatiku (CS Discoveries) je kurz informatiky, v ktorom si študenti naprogramujú reálne objekty (web stránky, hry a pod.) a v ktorom im je informatika predstavená ako prostriedok pre kreativitu, komunikáciu, riešenie problémov a zábavu.
+        csp-2018:
+          assignment_family_title: Princípy informatiky
+          title: Princípy informatiky ('18-'19)
+          version_title: "'18-'19"
+          description_short: Naučte sa základné koncepty informatiky.
+          description_student: Na jeseň 2016 uviedla Rada škôl a gymnázií najnovší AP® kurz, AP princípy informatiky. Kurz prináša študentom základné koncepty informatiky a umožňuje im objavovať, akým spôsobom počítače a technológie ovplyvňujú svet. AP program vytvoril AP kurz princípov informatiky s cieľom vychovať lídrov v oblasti IT a prilákať a zapojiť tých, ktorí sú v IT tradične menej zastúpení a to použitím základných IT nástrojov a medzidisciplinárných možností.
+          description_teacher: Na jeseň 2016 uviedla Rada škôl a gymnázií najnovší AP® kurz, AP princípy informatiky. Kurz prináša študentom základné koncepty informatiky a umožňuje im objavovať, akým spôsobom počítače a technológie ovplyvňujú svet. AP program vytvoril AP kurz princípov informatiky s cieľom vychovať lídrov v oblasti IT a prilákať a zapojiť tých, ktorí sú v IT tradične menej zastúpení a to použitím základných IT nástrojov a medzidisciplinárných možností.
+        csp-2019:
+          title: Princípy informatiky ('19-'20)
+          version_title: "'19-'20"
+          description_short: Naučte sa základné koncepty informatiky.
+          description_student: Na jeseň 2016 uviedla Rada škôl a gymnázií najnovší AP® kurz, AP princípy informatiky. Kurz prináša študentom základné koncepty informatiky a umožňuje im objavovať, akým spôsobom počítače a technológie ovplyvňujú svet. AP program vytvoril AP kurz princípov informatiky s cieľom vychovať lídrov v oblasti IT a prilákať a zapojiť tých, ktorí sú v IT tradične menej zastúpení a to použitím základných IT nástrojov a medzidisciplinárných možností.
+          description_teacher: Na jeseň 2016 uviedla Rada škôl a gymnázií najnovší AP® kurz, AP princípy informatiky. Kurz prináša študentom základné koncepty informatiky a umožňuje im objavovať, akým spôsobom počítače a technológie ovplyvňujú svet. AP program vytvoril AP kurz princípov informatiky s cieľom vychovať lídrov v oblasti IT a prilákať a zapojiť tých, ktorí sú v IT tradične menej zastúpení a to použitím základných IT nástrojov a medzidisciplinárných možností.
+        csd-2019:
+          title: Objavujeme informatiku ('19-'20)
+          version_title: "'19-'20"
+          description_short: Úvodný kurz informatiky, ktorý motivuje študentov k vytvoreniu jedinečných výtvorov.
+          description_student: Objavujeme informatiku (CS Discoveries) je kurz informatiky, v ktorom si študenti naprogramujú reálne objekty (web stránky, hry a pod.) a v ktorom im je informatika predstavená ako prostriedok pre kreativitu, komunikáciu, riešenie problémov a zábavu.
+          description_teacher: Objavujeme informatiku (CS Discoveries) je kurz informatiky, v ktorom si študenti naprogramujú reálne objekty (web stránky, hry a pod.) a v ktorom im je informatika predstavená ako prostriedok pre kreativitu, komunikáciu, riešenie problémov a zábavu.
+        csd-pilot:
+          description_student: Objavujeme informatiku (CS Discoveries) je kurz informatiky, v ktorom si študenti naprogramujú reálne objekty (web stránky, hry a pod.) a v ktorom im je informatika predstavená ako prostriedok pre kreativitu, komunikáciu, riešenie problémov a zábavu.
+        csp-2020:
+          description_short: Naučte sa základné koncepty informatiky.
+        csd-2020:
+          description_short: Úvodný kurz informatiky, ktorý motivuje študentov k vytvoreniu jedinečných výtvorov.
+          description_student: Objavujeme informatiku (CS Discoveries) je kurz informatiky, v ktorom si študenti naprogramujú reálne objekty (web stránky, hry a pod.) a v ktorom im je informatika predstavená ako prostriedok pre kreativitu, komunikáciu, riešenie problémov a zábavu.
+          description_teacher: Objavujeme informatiku (CS Discoveries) je kurz informatiky, v ktorom si študenti naprogramujú reálne objekty (web stránky, hry a pod.) a v ktorom im je informatika predstavená ako prostriedok pre kreativitu, komunikáciu, riešenie problémov a zábavu.
+        csp-2021:
+          description_short: Naučte sa základné koncepty informatiky.
+        csd-2021:
+          description_short: Úvodný kurz informatiky, ktorý motivuje žiakov k tvorbe jedinečných výtvorov
+        mike-test:
+          title: Základy informatiky
+        csp-2022:
+          description_short: Naučte sa základné koncepty informatiky.
+        csd-2022:
+          description_short: Úvodný kurz informatiky, ktorý motivuje žiakov k tvorbe jedinečných výtvorov
+        self-paced-pl-physical-computing-2022:
+          title: Vyučujeme Aplikácie a hardvér  (Circuit Playground)
+        csp-2023:
+          description_short: Naučte sa základné koncepty informatiky.
+        csd-2023:
+          title: Objavujeme informatiku
+          description_short: Úvodný kurz informatiky, ktorý motivuje žiakov k tvorbe jedinečných výtvorov
+        focus-on-creativity-2023:
+          title: Zamerané na kreativitu (Objavujeme informatiku)
+        focus-on-hardware-2023:
+          title: Zamerané na hardvér (Objavujeme informatiku)
+        focus-on-data-2023:
+          title: Zamerané na data (Objavujeme informatiku)
+        focus-on-design-with-purpose-2023:
+          title: Zamerané na zmysluplný dizajn (Objavujeme informatiku)
+        focus-on-coding-2023:
+          title: Zamerané na programovanie (Objavujeme informatiku)
+        focus-on-impact-in-society-2023:
+          title: Zamerané na spoločenský dopad (Objavujeme informatiku)
+        self-paced-pl-physical-computing-2023:
+          title: " Vyučujeme Aplikácie a hardvér  (Circuit Playground)"
+        self-paced-pl-microbit-2023:
+          title: Vyučujeme Aplikácie a hardvér (micro:bit)
+        self-paced-pl-csd-unit2-2023:
+          title: Výučba v oblasti vývoja webových stránok
+        csd-2024:
+          description_short: Úvodný kurz informatiky, ktorý motivuje žiakov k tvorbe jedinečných výtvorov
+        csp-2024:
+          description_short: Naučte sa základné koncepty informatiky.
+        self-paced-pl-microbit-2024:
+          title: Vyučujeme Aplikácie a hardvér (micro:bit)
+        self-paced-pl-csd-unit2-2024:
+          title: Výučba v oblasti vývoja webových stránok
+        csp-2025:
+          title: Princípy informatiky
+          description_short: Naučte sa základné koncepty informatiky.
+        csd-2025:
+          description_short: Úvodný kurz informatiky, ktorý motivuje žiakov k tvorbe jedinečných výtvorov
+        step:
+          title: Krok
+          description_short: Návod po krokoch
+          description_student: Návod po krokoch
+          description_teacher: Návod po krokoch
+        course4pre:
+          title: Kurz 4 - nevyhnutné predpoklady
+          description_short: Rýchle zhrnutie konceptov pre študentov, ktorí neabsolvovali kurzy 2 a 3.
+          description_student: Rýchle zhrnutie konceptov pre študentov, ktorí neabsolvovali kurzy 2 a 3.
+          description_teacher: Rýchle zhrnutie konceptov pre študentov, ktorí neabsolvovali kurzy 2 a 3.
+        algebra:
+          title: Informatika v algebre
+        tutorial-video---code-studio-puzzle-challenge:
+          description_short: Vyzvite sa!
+        test-wednesday:
+          title: Skúšobná streda
+          description_student: Skúšobná streda
+          description_teacher: Skúšobná streda
+        testing:
+          title: Testovanie
+          description_short: Testovanie
+          description_student: Testovanie
+          description_teacher: Testovanie
+        cspunit4draft:
+          description_short: Dáta
+        algebrab:
+          title: 'Informatika v Algebre: Kurz B'
+        flappy-impact-study:
+          title: Flappy kód s prieskumom
+        hoc-impact-study:
+          title: Klasické bludisko s prieskumom
+          description_short: Vyskúšaj si základy informatiky s mnohými zábavnými postavami!
+        workshop-gamelab:
+          title: Game Lab Workshop
+        fmscsd3preview:
+          title: CSD - Kreslenie v Game Labe
+        csd2-old:
+          description_short: Vývoj webových stránok
+        new-d:
+          title: Nový Kurz D Scenár
+        csd3-1819draft:
+          description_student: V 3. tematickom celku budeš stavať na svojich skúsenostiach s programovaním tak, že budeš v prostredí Game Lab programovať animácie, interaktívne umenie a hry. Tematický celok sa začína vytváraním jednoduchých tvarov a postupne prejde k prepracovaným hrám, ktoré využívajú sprajty. Na ich vytváranie sa pri tom využívajú rovnaký proces dizajnovania a rovnaké programovacie koncepty, aké každodenne využívajú reálni programátori. V záverečnom projekte si vytvoríš svoj vlastný interaktívny program.
+          description_teacher: V 3. tematickom celku budeš stavať na svojich skúsenostiach s programovaním tak, že budeš v prostredí Game Lab programovať animácie, interaktívne umenie a hry. Tematický celok sa začína vytváraním jednoduchých tvarov a postupne prejde k prepracovaným hrám, ktoré využívajú sprajty. Na ich vytváranie sa pri tom využívajú rovnaký proces dizajnovania a rovnaké programovacie koncepty, aké každodenne využívajú reálni programátori. V záverečnom projekte si vytvoríš svoj vlastný interaktívny program.
+        csd-post-survey:
+          description_student: Vitaj v záverečnom dotazníku kurzu Objavujeme informatiku. Tento dotazník by ti mal zabrať asi 15 minút. Tvoje odpovede sú anonymné  - tvoj učiteľ uvidí len anonymné a agregované výsledky za celú triedu.  Výsledky sú pre tvojho učiteľa/učiteľku a pre Code.org dôležité na to, aby mohli tento kurz ďalej vylepšovať. Ďakujeme za tvoj čas a pozornosť.
+          description_teacher: Vitaj v záverečnom dotazníku kurzu Objavujeme informatiku. Tento dotazník by ti mal zabrať asi 15 minút. Tvoje odpovede sú anonymné  - tvoj učiteľ uvidí len anonymné a agregované výsledky za celú triedu.  Výsledky sú pre tvojho učiteľa/učiteľku a pre Code.org dôležité na to, aby mohli tento kurz ďalej vylepšovať. Ďakujeme za tvoj čas a pozornosť.
+        frozen-2018-test:
+          title: Nový Frozen Skript
+        frozen-2018:
+          title: Nový Frozen Skript
+        frozen-2018-test-b:
+          title: Nový Frozen Skript
+        dance-draft:
+          title: Nepoužívať
+        dance-low:
+          title: Tanečná Párty (pomalé pripojenie)
+          description_short: Nakóduj si vlastnú Tanečnú párty a zdieľaj ju s kamarátmi! (Táto verzia je pre pomalé pripojenie)
+        dance-extras-gallery:
+          title: Neprestávaj tancovať
+          description_short: Pokračuj za hranice Hodiny Kódu s touto aktivitou nadväzujúcou na Code.org Tanečnú Párty.
+          description_student: Pokračuj za hranice prvej hodiny s nápadmi na ďalšie projekty.
+          description_teacher: Pokračuj za hranice prvej hodiny s nápadmi na ďalšie projekty.
+        pluralsight:
+          title: Získať prístup k Pluralsight One
+        grade5:
+          title: Ročníky 5
+        virustest:
+          title: Prebieha simulácia nákazy
+          description_short: Pomocou programu Sprite Lab vytvorte simuláciu nákazy vírusom
+        contagion-pilot:
+          description_short: Pomocou programu Sprite Lab naprogramujte simuláciu nákazy vírusom.
+          description_student: Pomocou programu Sprite Lab naprogramujte simuláciu nákazy vírusom.
+          description_teacher: Pomocou programu Sprite Lab naprogramujte simuláciu nákazy vírusom.
+        outbreak-module:
+          title: Nákaza
+        hello-world-draft:
+          title: Ahoj svet!
+        csa-self-paced-pl:
+          title: Čo ponúka Code.org pre učiteľov pilotného projektu CSA
+          description_teacher: |-
+            V tomto module získate prehľad o nástrojoch, ktorými môžete podporiť výučbu CSA.
+
+            **Čo sa naučíte:**
+
+            -   Preskúmate web Code.org a nástroje pre učiteľov.
+            -   Nájdete a naučíte sa používať plány lekcií a materiály pre učiteľov.
+
+            \*\* Odporúčaná doba trvania:\*\* 1 hodina
+        poetry-hoc:
+          title: Poetry HoC
+          description_short: 'Aktivita projektu Hodina kódu – V2 '
+        csdu6-playground:
+          title: Objavujeme informatiku Lekcia 6 Playground
+          description_short: Objavujeme informatiku L6 Playground. S otázkami sa obráťte na Dana Schneidera.
+          description_student: Objavujeme informatiku L6 Playground. S otázkami sa obráťte na Dana Schneidera.
+        hello-world-batman:
+          title: Ahoj svet
+        dance-unplugged:
+          title: Tanečná Párty bez počítača
+        csa-u8-dev:
+          title: CSD Lekcia 8 - Vývoj
+        outbreak-csc:
+          title: Nákaza
+        csa5-exemplars:
+          title: Lekcia 5 – Usporiadanie objektov [Exemplars]
+        hello-world-csc:
+          title: Ahoj svet
+        csd-playground:
+          title: Ihrisko CSD
+          description_short: Na prípravu aktualizácií hodín alebo úrovní medzi verziami učebných osnov
+          description_teacher: Na prípravu aktualizácií hodín alebo úrovní medzi verziami učebných osnov
+        soccer:
+          title: Nakódujte si svoj vlastný futbalový zápas
+          description_short: Vyrob si futbalový zápas
+          description_teacher: Vyrob si futbalový zápas
+        csd6-2023:
+          title: "(Možnosť A) Aplikácie a hardvér - Circuit Playground ('23-'24)"
+        csp-playground:
+          description_short: Na prípravu aktualizácií hodín alebo úrovní medzi verziami učebných osnov
+        microbit-2022:
+          title: Aplikácie a hardvér (micro:bit)
+        tess-testing-problem-solving-2023:
+          title: Riešenie problémov
+        ai-temp:
+          title: Ako funguje umelá inteligencia
+        musiclab-2023:
+          title: Music Lab
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: Nauč sa všetky koncepty z kurzu Základy informatiky a vytvor vlastné umelecké dielo, príbeh alebo hru.
+        music-extras-2024:
+          title: Pokračujte v Jamovaní
+        edit-code:
+          title: Upraviť kód
+          description_short: Upraviť kód
+          description_student: Upraviť kód
+          description_teacher: Upraviť kód
+        gamelab:
+          title: Game Lab
+        coursef-draft:
+          title: 'Základy informatiky: Kurz F'
+          description_short: Nauč sa základy informatiky a vytvor si vlastné obrázky, príbehy a hry.
+        coursed-ramp:
+          title: 'Základy informatiky: Kurz D'
+        coursee-draft:
+          title: 'Základy informatiky: Kurz E'
+          description_short: Nauč sa základy informatiky a vytvor si vlastné obrázky, príbehy a hry.
+        courseb-draft:
+          title: 'Základy informatiky: Kurz B'
+        csp-mid-survey:
+          title: INF študentský polročný prieskum
+          description_short: INF študentský polročný prieskum
+        coursed-draft:
+          title: 'Základy informatiky: Kurz D'
+          description_short: Nauč sa základy informatiky a vytvor si vlastné obrázky, príbehy a hry.
+        poetry-hoc3:
+          title: Hodina kódu – Poézia v3
+        coursea-draft:
+          title: 'Základy informatiky: Kurz A'
+        coursec-draft:
+          title: 'Základy informatiky: Kurz C'
+          description_short: Nauč sa základy informatiky a vytvor si vlastné obrázky, príbehy a hry.
+        problem-solving-computing-2023:
+          description_student: Tematický celok „Riešenie problémov a výpočtová technika“ je vysoko interaktívny a kooperatívny úvod do informatiky, uvedený v širšom kontexte riešenia problémov. Pomocou postupu riešenia problémov vyriešiš viacero úloh, výziev a situácií z každodennej praxe. Ďalej sa naučíš, ako počítače pracujú so vstupmi i výstupmi či ako ukladajú a spracúvajú informácie, aby ľuďom pomáhali riešiť problémy. Tento tematický celok uzatvára projekt, v ktorom navrhneš aplikáciu na vyriešenie problému podľa svojho výberu.
+        poetry-2021:
+          title: Programovanie s poéziou
+        codestudiopuzzlechallenge:
+          description_short: Vyzvite sa!
+        devices-2023:
+          title: Aplikácie a hardvér - Circuit Playground ('23-'24)
+        devices-2022:
+          title: Aplikácie a hardvér  (Circuit Playground)
+        text-compression:
+          title: Kompresia textu
+        netsim:
+          title: Simulátor Internetu
+        explore-data-1-2021:
+          title: Vykreslenie údajov
+        aiml-2022:
+          title: Umelá inteligencia a strojové učenie
+        aiml-2021:
+          title: Umelá inteligencia a strojové učenie
+        events:
+          title: Udalosti
+          description_short: Udalosti
+          description_student: Udalosti
+          description_teacher: Udalosti
+        microbit-2023:
+          title: Aplikácie a hardvér (micro:bit) ('23-'24)
+        dance-extras:
+          title: Neprestávaj tancovať (2018)
+          description_short: Pokračuj za hranice Hodiny Kódu s touto aktivitou nadväzujúcou na Code.org Tanečnú Párty.
+          description_student: Pokračuj za hranice prvej hodiny s nápadmi na ďalšie projekty.
+          description_teacher: Pokračuj za hranice prvej hodiny s nápadmi na ďalšie projekty.
+        aiml-2023:
+          title: Umelá inteligencia a strojové učenie
+        poem-art-2021:
+          title: Básnické umenie
+        dance-extras-2019:
+          title: Neprestávaj tancovať
+          description_short: Pokračuj za hranice Hodiny Kódu s touto aktivitou nadväzujúcou na Code.org Tanečnú Párty.
+          description_student: Pokračuj za hranice prvej hodiny s nápadmi na ďalšie projekty.
+          description_teacher: Pokračuj za hranice prvej hodiny s nápadmi na ďalšie projekty.
+        how-ai-works-2023:
+          title: Ako funguje umelá inteligencia
+        counting-csc-2021:
+          title: Počítanie s Laurel
+        jigsaw:
+          title: Skladačka
+          description_short: Vyskúšaj si Skladačku.
+          description_student: Vyskúšaj si Skladačku.
+          description_teacher: Vyskúšaj si Skladačku.
+        poetry-2023:
+          title: Programovanie s poéziou
+        pixelation:
+          title: Pixelácia
+        playlab:
+          title: Play Lab
+          description_short: Vytvor príbeh alebo hru s Play Labom!
+          description_student: Vytvor príbeh alebo hru s Play Labom!
+          description_teacher: Vytvor príbeh alebo hru s Play Labom!
+        hello-world-soccer-2022:
+          title: 'Ahoj svet: Futbal'
+        hello-world-food-2021:
+          title: 'Ahoj svet: Jedlo'
+        problem-solving-computing-2024:
+          description_student: Tematický celok „Riešenie problémov a výpočtová technika“ je vysoko interaktívny a kooperatívny úvod do informatiky, uvedený v širšom kontexte riešenia problémov. Pomocou postupu riešenia problémov vyriešiš viacero úloh, výziev a situácií z každodennej praxe. Ďalej sa naučíš, ako počítače pracujú so vstupmi i výstupmi či ako ukladajú a spracúvajú informácie, aby ľuďom pomáhali riešiť problémy. Tento tematický celok uzatvára projekt, v ktorom navrhneš aplikáciu na vyriešenie problému podľa svojho výberu.
+        hello-world-animals-2021:
+          title: 'Ahoj svet: Zvieratá'
+        outbreak:
+          title: Simulácia nákazy
+          description_short: Pomocou programu Sprite Lab naprogramujte simuláciu nákazy vírusom.
+          description_student: Pomocou programu Sprite Lab naprogramujte simuláciu nákazy vírusom.
+          description_teacher: Pomocou programu Sprite Lab naprogramujte simuláciu nákazy vírusom.
+        hello-world-space-2022:
+          title: 'Ahoj svet: Vesmír'
+        hello-world-emoji-2021:
+          title: 'Ahoj svet: Emoji'
+        hour-of-code:
+          title: Hodina Kódu 2013
+          description_short: Vyskúšaj si základy informatiky s mnohými zábavnými postavami!
+          description_student: Vyskúšaj si základy informatiky s postavami z Angry Birds a Plants vs. Zombies!
+          description_teacher: Vyskúšaj si základy informatiky s postavami z Angry Birds a Plants vs. Zombies!
+        iceage:
+          title: Play Lab Doba ľadová
+          description_short: Vytvor príbeh alebo hru s Play Labom v Dobe ľadovej!
+          description_student: Vytvor príbeh alebo hru s Play Labom v Dobe ľadovej!
+          description_teacher: Vytvor príbeh alebo hru s Play Labom v Dobe ľadovej!
+        coursed-2022:
+          title: Kurz D (2021)
+          description_short: Nauč sa používať podmienky. Vytvor vlastný obraz, príbeh, hru, či tanečnú party.
+        coursef-2023:
+          description_short: Nauč sa všetky koncepty z kurzu Základy informatiky a vytvor vlastné umelecké dielo, príbeh alebo hru.
+        gumball:
+          title: Gumball Play Lab
+          description_short: Vytvor príbeh alebo hru s Gumball Play Labom!
+          description_student: Vytvor príbeh alebo hru s Gumball Play Labom!
+          description_teacher: Vytvor príbeh alebo hru s Gumball Play Labom!
+        infinity:
+          title: Disney Infinity Play Lab
+          description_short: Použi Play Lab a vytvor príbeh alebo hru s Disney postavičkami.
+          description_student: Použi Play Lab a vytvor príbeh alebo hru s Disney postavičkami.
+          description_teacher: Použi Play Lab a vytvor príbeh alebo hru s Disney postavičkami.
+        coursef-2017:
+          title: Kurz F
+          description_short: Nauč sa všetky koncepty z kurzu Základy informatiky a vytvor vlastné umelecké dielo, príbeh alebo hru.
+        starwars:
+          title: 'Hviezdne vojny: Budovanie galaxie pomocou kódu (JavaScript)'
+          description_short: Nauč sa programovať droidy a vytvor si vlastnú hru Star Wars v ďalekej galaxii.
+          description_student: Nauč sa programovať droidy a vytvor si vlastnú hru Star Wars v ďalekej galaxii.
+          description_teacher: Nauč sa programovať droidy a vytvor si vlastnú hru Star Wars v ďalekej galaxii.
+        hello-world-retro-2021:
+          title: 'Ahoj svet: Retro'
+        pre-express-2023:
+          description_short: 'Predstavenie informatiky pre predškolákov: kombinuje to najlepšie z našich kurzov pre predškolákov a prvú triedu.'
+        dance:
+          title: Tanečná párty (2018)
+          description_short: Účinkujú Katy Perry, Madonna, J. Balvin, Sia, Keith Urban, Ciara, a 25 ďalších!
+          description_student: Nakóduj si vlastnú Tanečnú párty a zdieľaj ju s kamarátmi!
+          description_teacher: Nakóduj si vlastnú Tanečnú párty a zdieľaj ju s kamarátmi!
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: Nauč sa všetky koncepty z kurzu Základy informatiky a vytvor vlastné umelecké dielo, príbeh alebo hru.
+        nevada-standards-aligned-first-grade-2023:
+          description_short: Úvod do informatiky pre žiakov, ktorí len začínajú čítať. Podobný Kurzu A, ale jednotlivé koncepty precvičí viac dohĺbky.
+        nevada-standards-aligned-third-grade-2023:
+          description_short: Nauč sa používať podmienky. Vytvor vlastný obraz, príbeh, hru, či tanečnú party.
+        sports:
+          title: Naprogramuj si vlastný zápas
+          description_short: Pomiešaj športy
+          description_student: Pomiešaj športy
+          description_teacher: Pomiešaj športy
+        basketball:
+          title: Vytvor basketbalový zápas
+          description_short: Vytvor basketbalový zápas
+          description_student: Vytvor basketbalový zápas
+          description_teacher: Vytvor basketbalový zápas
+        courseb-2023:
+          description_short: Úvod do informatiky pre žiakov, ktorí len začínajú čítať. Podobný Kurzu A, ale jednotlivé koncepty precvičí viac dohĺbky.
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        coursec-2023:
+          description_short: Nauč sa základy informatiky a vytvor si vlastné obrázky, príbehy a hry.
+          description_student: Vytvor programy s postupnosťami, cyklami a udalosťami. Prelož svoje iniciály do binárneho kódu, preskúmaj rôzne techniky riešenia problémov a nauč sa, ako reagovať na kyber šikanu. Na konci kurzu si vytvoríš svoju vlastnú hru alebo príbeh, ktoré budeš môcť zdieľať!
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: Predstavenie informatiky pre predškolákov.
+        dance-2019:
+          title: Tanečná Párty
+          description_short: Nakódujte tanečnú párty a zdieľajte ju so svojimi priateľmi. Vystupujú Beyoncé, Harry Styles, Lizzo, Lil Nas X, Selena Gomez, hudba z Disney rozprávky „Encanto“ atď.!
+          description_student: Nakóduj si vlastnú Tanečnú párty a zdieľaj ju s kamarátmi!
+          description_teacher: Nakóduj si vlastnú Tanečnú párty a zdieľaj ju s kamarátmi!
+        coursed-2023:
+          title: Kurz D (2021)
+          description_short: Nauč sa používať podmienky. Vytvor vlastný obraz, príbeh, hru, či tanečnú party.
+        artist:
+          title: Umelec
+          description_short: Nakresli skvelé obrázky a vzory s Umelcom!
+          description_student: Nakresli skvelé obrázky a vzory s Umelcom!
+          description_teacher: Nakresli skvelé obrázky a vzory s Umelcom!
+        starwarsblocks:
+          title: 'Star Wars: Budovanie galaxie pomocou kódu (Blockly)'
+          description_short: Nauč sa programovať droidy a vytvor si vlastnú hru Star Wars v ďalekej galaxii.
+          description_student: Nauč sa programovať droidy a vytvor si vlastnú hru Star Wars v ďalekej galaxii.
+          description_teacher: Nauč sa programovať droidy a vytvor si vlastnú hru Star Wars v ďalekej galaxii.
+        coursea-2023:
+          description_short: Predstavenie informatiky pre predškolákov.
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        coursea-2022:
+          description_short: Predstavenie informatiky pre predškolákov.
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        express-2019:
+          title: Zrýchlený kurz (2019)
+        music-intro-2024:
+          description_short: Úvod do rozhrania Music Lab.
+        minecraft:
+          title: Minecraft Dizajnér
+          description_short: Naprogramuj zvieratá a iné postavy a vytvor svoju vlastnú verziu hry Minecraft.
+          description_student: Naprogramuj zvieratá a iné postavy a vytvor svoju vlastnú verziu hry Minecraft.
+          description_teacher: Naprogramuj zvieratá a iné postavy a vytvor svoju vlastnú verziu hry Minecraft.
+        music-tutorial-2024:
+          title: Úvod do Music Labu
+          description_short: V tejto pútavej lekcii budú žiaci využívať rozhranie Music Lab na rozvíjanie svojich programovacích schopností, skladanie piesní a prepájanie technológií s kreativitou.
+          description_student: V tejto pútavej lekcii budú žiaci využívať rozhranie Music Lab na rozvíjanie svojich programovacích schopností, skladanie piesní a prepájanie technológií s kreativitou.
+          description_teacher: V tejto pútavej interaktívnej lekcii sa žiaci pomocou programovania ponoria do sveta hudobnej tvorby. Vo vývojovom prostredí Music Lab, ktoré funguje na princípe blokov, objavia možnosť naprogramovať si jedinečné zvuky, skladať piesne či hrať hudbu naživo. Počas tejto lekcie si žiaci rozvinú základné programovacie zručnosti a naplno si uvedomia aj medziodborové prepojenie medzi hudbou a technológiami. Vďaka zručnostiam získaným v tejto lekcii budú žiaci schopní pracovať s [projektom Music Lab](https://studio.code.org/projects/music/new), kde môžu slobodne vytvárať hocijaké skladby podľa svojich predstáv.
+        coursef-2021:
+          description_short: Nauč sa všetky koncepty z kurzu Základy informatiky a vytvor vlastné umelecké dielo, príbeh alebo hru.
+        hero:
+          title: 'Minecraft: Cesta hrdinu'
+          description_short: Minecraft je späť s úplne novou aktivitou pre Hodinu Kódu!
+          description_student: Minecraft je späť v Hodine Kódu s úplne novou aktivitou! Prejdi sa po Minecrafte s kódom.
+          description_teacher: Minecraft je späť v Hodine Kódu s úplne novou aktivitou! Prejdi sa po Minecrafte s kódom.
+        applab-intro:
+          title: Úvod do App Labu
+          description_short: Vytvor si svoju vlastnú aplikáciu v JavaScripte pomocou blokového programovania alebo textu. Ak máš už nejaké programovanie s blokmi za sebou, posuň svoje zručnosti na ďalšiu úroveň.
+          description_student: Vytvor si svoju vlastnú aplikáciu v JavaScripte pomocou blokového programovania alebo textu. Ak máš už nejaké programovanie s blokmi za sebou, posuň svoje zručnosti na ďalšiu úroveň.
+          description_teacher: Vytvor si svoju vlastnú aplikáciu v JavaScripte pomocou blokového programovania alebo textu. Ak máš už nejaké programovanie s blokmi za sebou, posuň svoje zručnosti na ďalšiu úroveň.
+        oceans:
+          title: AI pomáha oceánom
+        express-2022:
+          title: Zrýchlený kurz (2022)
+        frozen:
+          title: Programuj s Annou a Elsou
+          description_short: Pomocou programovania sa pripojme k Anne a Else a preskúmajme spoločne kúzlo a krásu ľadu.
+          description_student: Pomocou programovania sa pripojme k Anne a Else a preskúmajme spoločne kúzlo a krásu ľadu. Korčuľovaním v ľade vykreslíš snehové vločky a krásne vzory a vytvoríš tak zázračnú zimnú krajinu, ktorú môžeš zdieľať s priateľmi!
+          description_teacher: Pomocou programovania sa pripojme k Anne a Else a preskúmajme spoločne kúzlo a krásu ľadu. Korčuľovaním v ľade vykreslíš snehové vločky a krásne vzory a vytvoríš tak zázračnú zimnú krajinu, ktorú môžeš zdieľať s priateľmi!
+        express-2023:
+          title: Zrýchlený kurz (2022)
+        aquatic:
+          title: 'Minecraft: Vodné dobrodužstvo'
+          description_short: Pomocou kreativity, schopnosti riešiť problémy a sily kódu objav a vybuduj podvodný svet!
+          description_student: Minecraft je späť s úplne novou aktivitou! Použi tvoju kreativitu, schopnosť riešiť problémy a silu kódu, aby si objavil a vybudoval podvodný svet.
+          description_teacher: Minecraft je späť s úplne novou aktivitou! Použi tvoju kreativitu, schopnosť riešiť problémy a silu kódu, aby si objavil a vybudoval podvodný svet.
+        course4:
+          title: Kurz 4
+          description_short: Vybuduj komplexnejšie programy s konceptami ako opakovacie cykly či funkcie s parametrami. Tento kurz nadväzuje na Kurz 3.
+          description_student: Kurz 4 je určený pre študentov, ktorí absolvovali Kurzy 2 a 3. Študenti sa naučia riešiť úlohy zvyšujúcej sa náročnosti a budú v nich musieť skombinovať viacero naučených konceptov. Po dokončení kurzu vie študent vytvárať programy, ktoré mu umožnia demonštrovať viac zručností, vrátane cyklov s podmienkami pre konkrétne hodnoty či funkcií s parametrami. Doporučené pre ročník 4 až 8.
+          description_teacher: Kurz 4 je určený pre študentov, ktorí absolvovali Kurzy 2 a 3. Študenti sa naučia riešiť úlohy zvyšujúcej sa náročnosti a budú v nich musieť skombinovať viacero naučených konceptov. Po dokončení kurzu vie študent vytvárať programy, ktoré mu umožnia demonštrovať viac zručností, vrátane cyklov s podmienkami pre konkrétne hodnoty či funkcií s parametrami. Doporučené pre ročník 4 až 8.
+        csp5-virtual:
+          title: Programovanie udalostí v App Labe
+        flappy:
+          title: Flappy kód
+          description_short: Vytvor si hru v štýle Flappy Bird
+          description_student: Chceš napísať vlastnú hru za menej než 10 minút? Vyskúšaj náš Flappy kód!
+          description_teacher: Chceš napísať vlastnú hru za menej než 10 minút? Vyskúšaj náš Flappy kód!
+        mc:
+          title: 'Minecraft: Dobrodruh'
+          description_short: Preskúmaj Minecraft svet prostredníctvom kódu.
+          description_student: Použi bloky kódov, aby si vzal Steva alebo Alex na dobrodružstvo po svete Minecraftu.
+          description_teacher: Použi bloky kódov, aby si vzal Steva alebo Alex na dobrodružstvo po svete Minecraftu.
+        pre-express-2021:
+          description_short: 'Predstavenie informatiky pre predškolákov: kombinuje to najlepšie z našich kurzov pre predškolákov a prvú triedu.'
+        course3:
+          title: Kurz 3
+          description_short: Ponor sa hlbšie do programovania a vybuduj hry a interaktívne príbehy. Toto je pokračovanie Kurzu 2.
+          description_student: Kurz 3 je určený pre študentov, ktorí absolvovali Kurz 2. Študenti hlbšie preniknú do programovacích konceptov predstavených v predchádzajúcich kurzoch, s cieľom vytvoriť flexibilné riešenie komplexnejších problémov. Po absolvovaní kurzu bude študent schopný vytvoriť interaktívne príbehy a hry, ktoré môže zdieľať s kýmkoľvek. Kurz doporučujeme pre žiakov 4. a 5. ročníka.
+          description_teacher: Kurz 3 je určený pre študentov, ktorí absolvovali Kurz 2. Študenti hlbšie preniknú do programovacích konceptov predstavených v predchádzajúcich kurzoch, s cieľom vytvoriť flexibilné riešenie komplexnejších problémov. Po absolvovaní kurzu bude študent schopný vytvoriť interaktívne príbehy a hry, ktoré môže zdieľať s kýmkoľvek. Kurz doporučujeme pre žiakov 4. a 5. ročníka.
+        music-jam-2024:
+          title: 'Hudobné laboratórium: džemovanie'
+          description_teacher: 'Spojte hudbu a kódovanie s naším tutoriálom Music Lab: Jam Session! V tejto zábavnej, samostatne vedenej aktivite študenti remixujú skladby od populárnych umelcov ako Sabrina Carpenter, Lady Gaga a Shakira, učia sa základy kódovania, ako je sekvenovanie a funkcie, a zároveň skúmajú tvorbu rytmu poháňaného AI. Ideálne na vyvolanie tvorivosti a sebavedomia!'
+        coursed-2021:
+          title: Kurz D (2021)
+          description_short: Nauč sa používať podmienky. Vytvor vlastný obraz, príbeh, hru, či tanečnú party.
+        courseb-2021:
+          description_short: Úvod do informatiky pre žiakov, ktorí len začínajú čítať. Podobný Kurzu A, ale jednotlivé koncepty precvičí viac dohĺbky.
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        coursea-2021:
+          description_short: Predstavenie informatiky pre predškolákov.
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        coursec-2021:
+          description_short: Nauč sa základy informatiky a vytvor si vlastné obrázky, príbehy a hry.
+          description_student: Vytvor programy s postupnosťami, cyklami a udalosťami. Prelož svoje iniciály do binárneho kódu, preskúmaj rôzne techniky riešenia problémov a nauč sa, ako reagovať na kyber šikanu. Na konci kurzu si vytvoríš svoju vlastnú hru alebo príbeh, ktoré budeš môcť zdieľať!
+        course2:
+          title: Kurz 2
+          description_short: Predstavenie informatiky pre žiakov, ktorí už vedia čítať.
+          description_student: Kurz 2 doporučujeme ako prvý kurz pre študentov, ktorí už vedia čítať, ale nemajú predchádzajúce skúseností s programovaním. V tomto kurze budú študenti vytváraním programov riešiť úlohy a vyvinú interaktívne hry alebo príbehy, ktoré vedia zdieľať. Doporučené pre 2. až 5. ročník.
+          description_teacher: Kurz 2 doporučujeme ako prvý kurz pre študentov, ktorí už vedia čítať, ale nemajú predchádzajúce skúseností s programovaním. V tomto kurze budú študenti vytváraním programov riešiť úlohy a vyvinú interaktívne hry alebo príbehy, ktoré vedia zdieľať. Doporučené pre 2. až 5. ročník.
+        csd3-virtual:
+          title: Úvod do Game Labu (vlastným tempom)
+        course1:
+          title: Kurz 1
+          description_short: Predstavenie informatiky pre predškolákov.
+          description_student: Na úvod začni Kurzom 1. Študenti vytvoria svoje prvé programy, ktoré ich naučia spolupracovať s ostatnými a rozvinú ich schopnosť riešiť problémy a vytrvať pri ťažkých úlohách. Na konci tohoto kurzu je študent schopný tvoriť vlastné hry alebo príbehy, ktoré môže zdielať. Odporúčné pre predškolákov a prvý ročník.
+          description_teacher: Na úvod začni Kurzom 1. Študenti vytvoria svoje prvé programy, ktoré ich naučia spolupracovať s ostatnými a rozvinú ich schopnosť riešiť problémy a vytrvať pri ťažkých úlohách. Na konci tohoto kurzu je študent schopný tvoriť vlastné hry alebo príbehy, ktoré môže zdielať. Odporúčné pre predškolákov a prvý ročník.
+        coursef-2024:
+          description_short: Nauč sa všetky koncepty z kurzu Základy informatiky a vytvor vlastné umelecké dielo, príbeh alebo hru.
+        pre-express-2024:
+          description_short: 'Predstavenie informatiky pre predškolákov: kombinuje to najlepšie z našich kurzov pre predškolákov a prvú triedu.'
+        20-hour:
+          title: Zrýchlený Úvod do Informatiky (zastaralý)
+          description_short: Tento 20-hodinový kurz pokrýva kľúčové informatické a programovacie koncepty z kurzov 2-4.
+          description_student: Tento 20-hodinový kurz pokrýva základné koncepty informatiky a programovania obsiahnuté v kurzoch 2-4. Kurz je určený pre žiakov vo veku 10 - 18 rokov, ale určite pobaví študentov všetkých vekových kategórií!
+          description_teacher: Tento 20-hodinový kurz pokrýva základné koncepty informatiky a programovania obsiahnuté v kurzoch 2-4. Kurz je určený pre žiakov vo veku 10 - 18 rokov, ale určite pobaví študentov všetkých vekových kategórií!
+        express-2021:
+          title: Zrýchlený kurz (2021)
+        coursec-2024:
+          description_short: Nauč sa základy informatiky a vytvor si vlastné obrázky, príbehy a hry.
+          description_student: Vytvor programy s postupnosťami, cyklami a udalosťami. Prelož svoje iniciály do binárneho kódu, preskúmaj rôzne techniky riešenia problémov a nauč sa, ako reagovať na kyber šikanu. Na konci kurzu si vytvoríš svoju vlastnú hru alebo príbeh, ktoré budeš môcť zdieľať!
+        courseb-2024:
+          description_short: Úvod do informatiky pre žiakov, ktorí len začínajú čítať. Podobný Kurzu A, ale jednotlivé koncepty precvičí viac dohĺbky.
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        coursed-2024:
+          description_short: Nauč sa používať podmienky. Vytvor vlastný obraz, príbeh, hru, či tanečnú party.
+        coursea-2024:
+          description_short: Predstavenie informatiky pre predškolákov.
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        hourofcode:
+          title: Klasické bludisko
+          description_short: Vyskúšaj si základy informatiky s mnohými zábavnými postavami!
+          description_student: Vyskúšaj si základy informatiky s postavičkami ako sú Angry Birds, Plants vs Zombies a Scrat z Doby ľadovej!
+          description_teacher: Vyskúšaj si základy informatiky s postavičkami ako sú Angry Birds, Plants vs Zombies a Scrat z Doby ľadovej!
+        coursea-2018:
+          title: Kurz A (2018)
+          description_short: Predstavenie informatiky pre predškolákov.
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+          description_teacher: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        coursee-2018:
+          title: Kurz E (2018)
+          description_short: Zopakuj si koncepty z kurzov C a D a potom sa nauč používať funkcie.
+          description_student: Začneš programovať s algoritmami, cyklami, podmienkami a udalosťami a potom sa pustíš do funkcií. V druhej časti tohto kurzu nadizajnuješ a vytvoríš záverečný projekt, ktorý môžeš zdieľať s kamarátmi a rodinou.
+          description_teacher: Začneš programovať s algoritmami, cyklami, podmienkami a udalosťami a potom sa pustíš do funkcií. V druhej časti tohto kurzu nadizajnuješ a vytvoríš záverečný projekt, ktorý môžeš zdieľať s kamarátmi a rodinou.
+        coursed-2018:
+          title: Kurz D (2018)
+          description_short: Nauč sa používať podmienky a vytvor vlastný obraz, príbeh, alebo hru.
+          description_student: Študenti si rozvíjajú chápanie vnorených cyklov, cyklov s podmienkou "pokiaľ", podmienok a udalostí (tzv. events). Okrem programovania sa oboznámia aj s významom pojmu "digitálne občianstvo".
+          description_teacher: Študenti si rozvíjajú chápanie vnorených cyklov, cyklov s podmienkou "pokiaľ", podmienok a udalostí (tzv. events). Okrem programovania sa oboznámia aj s významom pojmu "digitálne občianstvo".
+        coursef-2019:
+          title: Kurz F (2019)
+          description_short: Nauč sa všetky koncepty z kurzu Základy informatiky a vytvor vlastné umelecké dielo, príbeh alebo hru.
+        courseb-2019:
+          title: Kurz B (2019)
+          description_short: Úvod do informatiky pre žiakov, ktorí len začínajú čítať. Podobný Kurzu A, ale jednotlivé koncepty precvičí viac dohĺbky.
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+          description_teacher: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        coursec-2019:
+          title: Kurz C (2019)
+          description_short: Nauč sa základy informatiky a vytvor si vlastné obrázky, príbehy a hry.
+          description_student: Vytvor programy s postupnosťami, cyklami a udalosťami. Prelož svoje iniciály do binárneho kódu, preskúmaj rôzne techniky riešenia problémov a nauč sa, ako reagovať na kyber šikanu. Na konci kurzu si vytvoríš svoju vlastnú hru alebo príbeh, ktoré budeš môcť zdieľať!
+          description_teacher: Vytvor programy s postupnosťami, cyklami a udalosťami. Prelož svoje iniciály do binárneho kódu, preskúmaj rôzne techniky riešenia problémov a nauč sa, ako reagovať na kyber šikanu. Na konci kurzu si vytvoríš svoju vlastnú hru alebo príbeh, ktoré budeš môcť zdieľať!
+        coursee-2019:
+          title: Kurz E (2019)
+          description_short: Zopakuj si koncepty z kurzov C a D a potom sa nauč používať funkcie.
+          description_student: Začneš programovať s algoritmami, cyklami, podmienkami a udalosťami a potom sa pustíš do funkcií. V druhej časti tohto kurzu nadizajnuješ a vytvoríš záverečný projekt, ktorý môžeš zdieľať s kamarátmi a rodinou.
+          description_teacher: Začneš programovať s algoritmami, cyklami, podmienkami a udalosťami a potom sa pustíš do funkcií. V druhej časti tohto kurzu nadizajnuješ a vytvoríš záverečný projekt, ktorý môžeš zdieľať s kamarátmi a rodinou.
+        coursef-2018:
+          title: Kurz F (2018)
+          description_short: Nauč sa všetky koncepty z kurzu Základy informatiky a vytvor vlastné umelecké dielo, príbeh alebo hru.
+        coursec-2018:
+          title: Kurz C (2018)
+          description_short: Nauč sa základy informatiky a vytvor si vlastné obrázky, príbehy a hry.
+          description_student: Vytvor programy s postupnosťami, cyklami a udalosťami. Prelož svoje iniciály do binárneho kódu, preskúmaj rôzne techniky riešenia problémov a nauč sa, ako reagovať na kyber šikanu. Na konci kurzu si vytvoríš svoju vlastnú hru alebo príbeh, ktoré budeš môcť zdieľať!
+          description_teacher: Vytvor programy s postupnosťami, cyklami a udalosťami. Prelož svoje iniciály do binárneho kódu, preskúmaj rôzne techniky riešenia problémov a nauč sa, ako reagovať na kyber šikanu. Na konci kurzu si vytvoríš svoju vlastnú hru alebo príbeh, ktoré budeš môcť zdieľať!
+        coursed-2019:
+          title: Kurz D (2019)
+          description_short: Nauč sa používať podmienky. Vytvor vlastný obraz, príbeh, hru, či tanečnú party.
+          description_student: Študenti si rozvíjajú chápanie vnorených cyklov, cyklov s podmienkou "pokiaľ", podmienok a udalostí (tzv. events). Okrem programovania sa oboznámia aj s významom pojmu "digitálne občianstvo".
+          description_teacher: Študenti si rozvíjajú chápanie vnorených cyklov, cyklov s podmienkou "pokiaľ", podmienok a udalostí (tzv. events). Okrem programovania sa oboznámia aj s významom pojmu "digitálne občianstvo".
+        coursef-2020:
+          title: Kurz F (2019)
+          description_short: Nauč sa všetky koncepty z kurzu Základy informatiky a vytvor vlastné umelecké dielo, príbeh alebo hru.
+        courseb-2018:
+          title: Kurz B (2018)
+          description_short: Úvod do informatiky pre žiakov, ktorí len začínajú čítať. Podobný Kurzu A, ale jednotlivé koncepty precvičí viac dohĺbky.
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+          description_teacher: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        coursea-2019:
+          title: Kurz A (2019)
+          description_short: Predstavenie informatiky pre predškolákov.
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+          description_teacher: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        coursee-2020:
+          title: Kurz E (2019)
+          description_short: Zopakuj si koncepty z kurzov C a D a potom sa nauč používať funkcie.
+          description_student: Začneš programovať s algoritmami, cyklami, podmienkami a udalosťami a potom sa pustíš do funkcií. V druhej časti tohto kurzu nadizajnuješ a vytvoríš záverečný projekt, ktorý môžeš zdieľať s kamarátmi a rodinou.
+          description_teacher: Začneš programovať s algoritmami, cyklami, podmienkami a udalosťami a potom sa pustíš do funkcií. V druhej časti tohto kurzu nadizajnuješ a vytvoríš záverečný projekt, ktorý môžeš zdieľať s kamarátmi a rodinou.
+        coursed-2020:
+          title: Kurz D (2019)
+          description_short: Nauč sa používať podmienky. Vytvor vlastný obraz, príbeh, hru, či tanečnú party.
+          description_student: Študenti si rozvíjajú chápanie vnorených cyklov, cyklov s podmienkou "pokiaľ", podmienok a udalostí (tzv. events). Okrem programovania sa oboznámia aj s významom pojmu "digitálne občianstvo".
+          description_teacher: Študenti si rozvíjajú chápanie vnorených cyklov, cyklov s podmienkou "pokiaľ", podmienok a udalostí (tzv. events). Okrem programovania sa oboznámia aj s významom pojmu "digitálne občianstvo".
+        coursea-2017:
+          title: Kurz A
+          description_short: Predstavenie informatiky pre predškolákov.
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+          description_teacher: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        coursee-2017:
+          title: Kurz E
+          description_short: Rýchlo si zopakuj koncepty z kurzov C & D a potom pokračuj s funkciami.
+          description_student: Začneš programovať s algoritmami, cyklami, podmienkami a udalosťami a potom sa pustíš do funkcií. V druhej časti tohto kurzu nadizajnuješ a vytvoríš záverečný projekt, ktorý môžeš zdieľať s kamarátmi a rodinou.
+          description_teacher: Začneš programovať s algoritmami, cyklami, podmienkami a udalosťami a potom sa pustíš do funkcií. V druhej časti tohto kurzu nadizajnuješ a vytvoríš záverečný projekt, ktorý môžeš zdieľať s kamarátmi a rodinou.
+        coursef-2022:
+          description_short: Nauč sa všetky koncepty z kurzu Základy informatiky a vytvor vlastné umelecké dielo, príbeh alebo hru.
+        courseb-2017:
+          title: Kurz B
+          description_short: Predstavenie informatiky pre prvákov. (Podobný ako Kurz A, ale s rôznorodejšími úlohami pre staršich študentov.)
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+          description_teacher: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        coursec-2017:
+          title: Kurz C
+          description_short: Nauč sa základy informatiky a vytvor si vlastné obrázky, príbehy a hry.
+          description_student: Vytvor programy s postupnosťami, cyklami a udalosťami. Prelož svoje iniciály do binárneho kódu, preskúmaj rôzne techniky riešenia problémov a nauč sa, ako reagovať na kyber šikanu. Na konci kurzu si vytvoríš svoju vlastnú hru alebo príbeh, ktoré budeš môcť zdieľať!
+          description_teacher: Vytvor programy s postupnosťami, cyklami a udalosťami. Prelož svoje iniciály do binárneho kódu, preskúmaj rôzne techniky riešenia problémov a nauč sa, ako reagovať na kyber šikanu. Na konci kurzu si vytvoríš svoju vlastnú hru alebo príbeh, ktoré budeš môcť zdieľať!
+        coursed-2017:
+          title: Kurz D
+          description_short: Rýchlo si zopakuj koncepty z Kurzu C a pokračuj s algoritmami, vnorenými cyklami, podmienkami a viac.
+        courseb-2022:
+          description_short: Úvod do informatiky pre žiakov, ktorí len začínajú čítať. Podobný Kurzu A, ale jednotlivé koncepty precvičí viac dohĺbky.
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        courseb-2020:
+          title: Kurz B (2019)
+          description_short: Úvod do informatiky pre žiakov, ktorí len začínajú čítať. Podobný Kurzu A, ale jednotlivé koncepty precvičí viac dohĺbky.
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+          description_teacher: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        coursec-2020:
+          title: Kurz C (2019)
+          description_short: Nauč sa základy informatiky a vytvor si vlastné obrázky, príbehy a hry.
+          description_student: Vytvor programy s postupnosťami, cyklami a udalosťami. Prelož svoje iniciály do binárneho kódu, preskúmaj rôzne techniky riešenia problémov a nauč sa, ako reagovať na kyber šikanu. Na konci kurzu si vytvoríš svoju vlastnú hru alebo príbeh, ktoré budeš môcť zdieľať!
+          description_teacher: Vytvor programy s postupnosťami, cyklami a udalosťami. Prelož svoje iniciály do binárneho kódu, preskúmaj rôzne techniky riešenia problémov a nauč sa, ako reagovať na kyber šikanu. Na konci kurzu si vytvoríš svoju vlastnú hru alebo príbeh, ktoré budeš môcť zdieľať!
+        coursec-2022:
+          description_short: Nauč sa základy informatiky a vytvor si vlastné obrázky, príbehy a hry.
+          description_student: Vytvor programy s postupnosťami, cyklami a udalosťami. Prelož svoje iniciály do binárneho kódu, preskúmaj rôzne techniky riešenia problémov a nauč sa, ako reagovať na kyber šikanu. Na konci kurzu si vytvoríš svoju vlastnú hru alebo príbeh, ktoré budeš môcť zdieľať!
+        coursea-2020:
+          title: Kurz A (2019)
+          description_short: Predstavenie informatiky pre predškolákov.
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+          description_teacher: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        course-e-2018:
+          title: Kurz E 2018 (Zastarané!)
+        course-f-2018:
+          title: Kurz F 2018 (Zastarané!)
+        coursef-2022-pilot:
+          description_short: Nauč sa všetky koncepty z kurzu Základy informatiky a vytvor vlastné umelecké dielo, príbeh alebo hru.
+        musiclab-pilot:
+          title: Music Lab
+        music-intro-elementary-2024:
+          title: Music Lab – základná škola
+          description_short: Úvod do Music Labu pre žiakov základných škôl.
+          description_teacher: Pracujeme na tom.
+        music-onboard:
+          title: Úvod do Music Labu
+        pre-express-2017:
+          title: Zrýchlený kurz pre predškolákov
+          description_short: 'Predstavenie informatiky pre predškolákov: kombinuje to najlepšie z našich kurzov pre predškolákov a prvú triedu.'
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+          description_teacher: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        pre-express-2018:
+          title: Zrýchlený kurz pre predškolákov (2018)
+          description_short: 'Predstavenie informatiky pre predškolákov: kombinuje to najlepšie z našich kurzov pre predškolákov a prvú triedu.'
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+          description_teacher: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        pre-express-2020:
+          title: Zrýchlený kurz pre predškolákov (2020)
+          description_short: 'Predstavenie informatiky pre predškolákov: kombinuje to najlepšie z našich kurzov pre predškolákov a prvú triedu.'
+        express-2017:
+          title: Zrýchlený kurz
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+          description_teacher: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        express-2018:
+          title: Zrýchlený kurz
+          description_student: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+          description_teacher: Nauč sa základy informatiky a bezpečnosti na internete. Na konci kurzu si vytvoríš vlastnú hru alebo príbeh, ktorý môžeš zdieľať s priateľmi.
+        pre-express-2022:
+          description_short: 'Predstavenie informatiky pre predškolákov: kombinuje to najlepšie z našich kurzov pre predškolákov a prvú triedu.'
+        pre-express-2019:
+          title: Zrýchlený kurz pre predškolákov (2019)
+          description_short: 'Predstavenie informatiky pre predškolákov: kombinuje to najlepšie z našich kurzov pre predškolákov a prvú triedu.'
+        express-2020:
+          title: Zrýchlený kurz (2019)
+        self-paced-pl-csd-unit2-2025:
+          title: Výučba v oblasti vývoja webových stránok
+        self-paced-pl-microbit-2025:
+          title: Vyučujeme Aplikácie a hardvér (micro:bit)
+        coursea-2025:
+          title: Kurz A
+        courseb-2025:
+          title: Kurz B
+        coursec-2025:
+          title: Kurz C
+        coursed-2025:
+          title: Kurz D
+        coursee-2025:
+          title: Kurz E
+        coursef-2025:
+          title: Kurz F
+        express-2025:
+          title: Zrýchlené
+        teaching-csd-unit2-2025:
+          title: Výučba v oblasti vývoja webových stránok
+        teaching-csd-unit3-2025:
+          title: Príprava na výučbu interaktívnych animácií a hier
+          description_student: |-
+            Tento odborný vzdelávací modul je navrhnutý tak, aby vám pomohol pripraviť sa na výučbu učebného celku Interaktívne animácie a hry Code.org.
+
+            **V tomto odbornom vzdelávacom module:**
+
+            -   získate základy interaktívnych animácií a hier.
+            -   precvičíte si kľúčové pojmy zahrnuté v učebnom celku.
+            -   zapojíte sa do Game Lab.
+            -   dozviete sa viac o projektoch na konci kapitoly.
+
+            **Odporúčaný čas:** 120 minút
+          description_teacher: |-
+            Tento odborný vzdelávací modul je navrhnutý tak, aby vám pomohol pripraviť sa na výučbu učebného celku Interaktívne animácie a hry Code.org.
+
+            **V tomto odbornom vzdelávacom module:**
+
+            -   získate základy interaktívnych animácií a hier.
+            -   precvičíte si kľúčové pojmy zahrnuté v učebnom celku.
+            -   zapojíte sa do Game Lab.
+            -   dozviete sa viac o projektoch na konci kapitoly.
+
+            **Odporúčaný čas:** 120 minút
+        problem-solving-computing-2025:
+          description_student: Tematický celok „Riešenie problémov a výpočtová technika“ je vysoko interaktívny a kooperatívny úvod do informatiky, uvedený v širšom kontexte riešenia problémov. Pomocou postupu riešenia problémov vyriešiš viacero úloh, výziev a situácií z každodennej praxe. Ďalej sa naučíš, ako počítače pracujú so vstupmi i výstupmi či ako ukladajú a spracúvajú informácie, aby ľuďom pomáhali riešiť problémy. Tento tematický celok uzatvára projekt, v ktorom navrhneš aplikáciu na vyriešenie problému podľa svojho výberu.
+        facilitator-onboarding-2025:
+          title: Zavádzanie sprostredkovateľa
+    resources:
+      curriculum/csd/2017:
+        name: Osnovy
+      teacher_forum_6/csd/2017:
+        name: Fórum učiteľov
+      curriculum/csd/2018:
+        name: Osnovy
+      teacher_forum_6/csd/2018:
+        name: Fórum učiteľov
+      curriculum/csd/2019:
+        name: Osnovy
+      teacher_forum/csd/2019:
+        name: Fórum učiteľov
+      curriculum/csd/2020:
+        name: Osnovy
+      teacher_forum/csd/2020:
+        name: Fórum učiteľov
+      all_code/csd/2021:
+        name: Všetok kód
+      all_resources_1/csd/2021:
+        name: Všetky zdroje
+      all_standards_1/csd/2021:
+        name: Všetky normy
+      all_vocabulary_1/csd/2021:
+        name: Všetky pojmy
+      csd_curriculum_guide/csd/2021:
+        name: Sprievodca osnovami pre kurz Objavujeme informatiku
+      csd_guide_to_debugging/csd/2021:
+        name: 'Objavujeme informatiku: Sprievodca ladením'
+      csd_guide_to_differentiation/csd/2021:
+        name: 'Objavujeme informatiku: Sprievodca diferenciáciou'
+      csd_implementation_guide/csd/2021:
+        name: Implementačná príručka pre kurz Objavujeme informatiku
+      all_code_5/csd/2022:
+        name: Všetok kód
+      all_resources_7/csd/2022:
+        name: Všetky zdroje
+      all_standards_7/csd/2022:
+        name: Všetky normy
+      all_vocabulary_7/csd/2022:
+        name: Všetky pojmy
+      csd_curriculum_guide/csd/2022:
+        name: Sprievodca osnovami pre kurz Objavujeme informatiku
+      csd_guide_to_debugging/csd/2022:
+        name: 'Objavujeme informatiku: Sprievodca ladením'
+      csd_guide_to_differentiation/csd/2022:
+        name: 'Objavujeme informatiku: Sprievodca diferenciáciou'
+      csd_implementation_guide/csd/2022:
+        name: Implementačná príručka pre kurz Objavujeme informatiku
+      all_code_2/csd/2023:
+        name: Všetok kód
+      all_resources_2/csd/2023:
+        name: Všetky zdroje
+      all_standards_2/csd/2023:
+        name: Všetky normy
+      all_vocabulary_2/csd/2023:
+        name: Všetky pojmy
+      csd_guide_to_differentiation_1/csd/2023:
+        name: 'Objavujeme informatiku: Sprievodca diferenciáciou'
+      csd_implementation_guide_1/csd/2023:
+        name: Implementačná príručka pre kurz Objavujeme informatiku
+      all_code_6/csd/2024:
+        name: Všetok kód
+      all_resources_8/csd/2024:
+        name: Všetky zdroje
+      all_standards_8/csd/2024:
+        name: Všetky normy
+      all_vocabulary_8/csd/2024:
+        name: Všetky pojmy
+      csd_guide_to_differentiation_1/csd/2024:
+        name: 'Objavujeme informatiku: Sprievodca diferenciáciou'
+      csd_implementation_guide/csd/2024:
+        name: Implementačná príručka pre kurz Objavujeme informatiku
+      all_code_6/csd/2025:
+        name: Všetok kód
+      all_resources_8/csd/2025:
+        name: Všetky zdroje
+      all_standards_8/csd/2025:
+        name: Všetky normy
+      all_vocabulary_8/csd/2025:
+        name: Všetky pojmy
+      csd_guide_to_differentiation_1/csd/2025:
+        name: 'Objavujeme informatiku: Sprievodca diferenciáciou'
+      csd_implementation_guide/csd/2025:
+        name: Implementačná príručka pre kurz Objavujeme informatiku

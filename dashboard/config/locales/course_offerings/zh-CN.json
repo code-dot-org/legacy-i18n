@@ -1,0 +1,403 @@
+{
+  "zh-CN": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "快速计算机科学课程介绍"
+        },
+        "2021drafting": {
+          "display_name": "2021 年 CI 和 CSF 的规划脚本"
+        },
+        "ai-classroom-test": {
+          "display_name": "人工智能课堂测试"
+        },
+        "ai-ethics": {
+          "display_name": "我们的 AI 道德守则"
+        },
+        "ai-temp": {
+          "display_name": "a-temp"
+        },
+        "ai-unit-pilot": {
+          "display_name": "ai unit-pilot"
+        },
+        "aiml": {
+          "display_name": "人工智能和机器学习"
+        },
+        "algebra": {
+          "display_name": "代数中的计算机科学"
+        },
+        "algebraa": {
+          "display_name": "代数中的计算机科学：课程 A"
+        },
+        "algebrab": {
+          "display_name": "代数中的计算机科学：课程 B"
+        },
+        "alltheblocklythings": {
+          "display_name": "所有的 blockly 东西"
+        },
+        "alltheselfpacedplthings": {
+          "display_name": "所有自定进度 PL 的东西"
+        },
+        "allthesurveys": {
+          "display_name": "所有的调查"
+        },
+        "allthethingscourse": {
+          "display_name": "allthethings课程"
+        },
+        "allthevalidation": {
+          "display_name": "所有的验证"
+        },
+        "andrea-test": {
+          "display_name": "andrea-test"
+        },
+        "angelina-playground": {
+          "display_name": "安吉丽娜游乐场"
+        },
+        "applab-intro": {
+          "display_name": "应用程序实验室简介"
+        },
+        "aquatic": {
+          "display_name": "《我的世界》：水上航行"
+        },
+        "artist": {
+          "display_name": "小艺术家"
+        },
+        "code-break": {
+          "display_name": "代码小憩"
+        },
+        "code-break-younger": {
+          "display_name": "低年级学生密码破解版"
+        },
+        "contagion-guided-practice": {
+          "display_name": "传染指导练习 [仅限教师]"
+        },
+        "course1": {
+          "display_name": "课程 1:"
+        },
+        "course2": {
+          "display_name": "课程2"
+        },
+        "course3": {
+          "display_name": "课程 3"
+        },
+        "course4": {
+          "display_name": "课程 4"
+        },
+        "coursea": {
+          "display_name": "CS 基础知识：课程 A"
+        },
+        "courseb": {
+          "display_name": "计算机基础知识：课程 B"
+        },
+        "coursec": {
+          "display_name": "CS 基础知识：课程 C"
+        },
+        "coursed": {
+          "display_name": "计算机科学基础：课程D"
+        },
+        "coursee": {
+          "display_name": "计算机基础知识：课程 E"
+        },
+        "coursee-ramp": {
+          "display_name": "课程 - 斜坡"
+        },
+        "coursef": {
+          "display_name": "计算机基础知识：课程 F"
+        },
+        "coursef-2022-pilot": {
+          "display_name": "coursef-2022-飞行员"
+        },
+        "csa-backpack-2022": {
+          "display_name": "csa-back-2022"
+        },
+        "csa-preview": {
+          "display_name": "csa-预览"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "CSA领航教师Code.org导航"
+        },
+        "csa-u6-dev": {
+          "display_name": "csa-u6-dev"
+        },
+        "csa-u7-dev": {
+          "display_name": "csa-u7-dev"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa1-exemplars": {
+          "display_name": "csa1 样本"
+        },
+        "csa2-exemplars": {
+          "display_name": "csa2-exmalars"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csa6-exemplars": {
+          "display_name": "csa6-emplars"
+        },
+        "csa7-exemplars": {
+          "display_name": "csa7-emplars"
+        },
+        "csa8-exemplars": {
+          "display_name": "csa8-emplars"
+        },
+        "csc-pilot-fa2022-ecosystem": {
+          "display_name": "csc-pilot-fa2022-生态系统"
+        },
+        "csc-pilot-fa2022-particles": {
+          "display_name": "csc-pilot-fa2022-particles"
+        },
+        "csc-pilot-fa2022-timecapsule": {
+          "display_name": "csc-pilot-fa2022-时光胶囊"
+        },
+        "csd": {
+          "display_name": "计算机科学探索"
+        },
+        "csd-post-survey": {
+          "display_name": "计算机科学发现学生课程后调查"
+        },
+        "csd3-virtual": {
+          "description": "在这个关于我们游戏实验室环境的介绍中，您可以按照自己的节奏进行，编写动画、交互式艺术和游戏。",
+          "display_name": "游戏实验室自学入门"
+        },
+        "csd4-preview-2021": {
+          "display_name": "CSD 第 4 单元-设计流程（'21'22 测试版预览版）"
+        },
+        "csd5-preview-2021": {
+          "display_name": "CSD 第 5 单元-数据与社会（'21'22 测试版预览版）"
+        },
+        "csd6-pilot": {
+          "display_name": "物理计算试点计划 (2022)"
+        },
+        "csf-2021-pilot": {
+          "display_name": "2021 年 CS 基础知识试点"
+        },
+        "csp": {
+          "display_name": "计算机科学原理"
+        },
+        "csp-mid-survey": {
+          "display_name": "计算机科学原理学生年中调查"
+        },
+        "csp-playground": {
+          "display_name": "csp-playround"
+        },
+        "csp3-virtual": {
+          "display_name": "应用实验室 Turtle 编程自学入门"
+        },
+        "csp5-virtual": {
+          "display_name": "App Lab 中的事件驱动编程"
+        },
+        "curriculum-sandbox-levels": {
+          "display_name": "课程沙盒关卡"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "网络安全和全球影响"
+        },
+        "dance": {
+          "display_name": "舞蹈派对 (2018)"
+        },
+        "dance-ai": {
+          "display_name": "舞蹈派对：AI 版"
+        },
+        "dance-extras": {
+          "display_name": "不停跳舞 (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "离线舞会"
+        },
+        "deepdive-debugging": {
+          "display_name": "为教育者的调试课程"
+        },
+        "design-process": {
+          "display_name": "设计过程"
+        },
+        "devices": {
+          "display_name": "使用设备创建应用程序（电路游乐场）"
+        },
+        "edit-code": {
+          "display_name": "编辑代码"
+        },
+        "emmas-playground": {
+          "display_name": "艾玛斯-游乐场"
+        },
+        "fancygeometry-pilot": {
+          "display_name": "fancygeometry-pilot"
+        },
+        "fit2019-apprentice": {
+          "display_name": "夏季工场的新手思考 2019"
+        },
+        "flappy": {
+          "display_name": "飞扬的代码"
+        },
+        "frozen": {
+          "display_name": "和安娜、爱莎一起编程"
+        },
+        "gumball": {
+          "display_name": "陶阿甘游戏实验室"
+        },
+        "halloween": {
+          "display_name": "万圣节"
+        },
+        "hello-world-animals": {
+          "display_name": "你好世界：动物"
+        },
+        "hello-world-emoji": {
+          "display_name": "你好世界：表情符号"
+        },
+        "hello-world-food": {
+          "display_name": "你好世界：食物"
+        },
+        "hello-world-retro": {
+          "display_name": "你好 World：复古"
+        },
+        "hello-world-soccer": {
+          "display_name": "你好世界：足球"
+        },
+        "hello-world-space": {
+          "display_name": "你好世界：太空"
+        },
+        "hero": {
+          "display_name": "《我的世界》: 英雄之旅"
+        },
+        "hoc-encryption": {
+          "display_name": "编程一小时：简单加密"
+        },
+        "hourofcode": {
+          "description": "和来自愤怒小鸟，植物大战僵尸，冰川时代中的角色一起来学习计算机科学的基础知识！",
+          "display_name": "经典迷宫"
+        },
+        "how-ai-works": {
+          "display_name": "AI 的工作原理"
+        },
+        "iceage": {
+          "display_name": "冰川时代实验室"
+        },
+        "infinity": {
+          "display_name": "迪斯尼无限游戏实验室"
+        },
+        "jess-test-script": {
+          "display_name": "jess-test脚本"
+        },
+        "jigsaw": {
+          "display_name": "拼图"
+        },
+        "kaitie-test-script": {
+          "display_name": "kaitie 测试脚本"
+        },
+        "kodea-pd-2021": {
+          "display_name": "CSF Online PD-韩国"
+        },
+        "mc": {
+          "display_name": "《我的世界》大冒险"
+        },
+        "minecraft": {
+          "display_name": "《我的世界》造物主"
+        },
+        "ml-playground": {
+          "display_name": "ml-游乐场"
+        },
+        "oceans": {
+          "display_name": "海洋环保中的人工智能"
+        },
+        "outbreak": {
+          "display_name": "疫情爆发模拟"
+        },
+        "outbreak-csc": {
+          "display_name": "疫情爆发"
+        },
+        "outbreak-module": {
+          "display_name": "疫情爆发-模块"
+        },
+        "outbreakmodule": {
+          "display_name": "疫情爆发模块"
+        },
+        "pixelation": {
+          "display_name": "像素化"
+        },
+        "pl-playground": {
+          "display_name": "pl-playd"
+        },
+        "playlab": {
+          "display_name": "游戏实验室"
+        },
+        "poem-art": {
+          "display_name": "诗歌艺术"
+        },
+        "poembot": {
+          "display_name": "Poembot"
+        },
+        "poembot-springforum21": {
+          "display_name": "poembot-springforum21"
+        },
+        "poetry": {
+          "display_name": "用诗歌编程"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "poster": {
+          "display_name": "海报"
+        },
+        "poster-draft": {
+          "display_name": "海报草稿"
+        },
+        "rbo-reference": {
+          "display_name": "机器人引用"
+        },
+        "self-paced-pl-csc": {
+          "display_name": "教学 CS 连接"
+        },
+        "self-paced-pl-csd-unit1": {
+          "display_name": "教授问题解决和计算"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "Web开发教学"
+        },
+        "self-paced-pl-csd-unit5": {
+          "display_name": "教学数据与社会"
+        },
+        "soccer": {
+          "display_name": "足球"
+        },
+        "sports": {
+          "display_name": "编写你的体育游戏"
+        },
+        "starwars": {
+          "display_name": "星球大战：用代码构建一个星系-JavaScript"
+        },
+        "starwarsblocks": {
+          "display_name": "星球大战：用代码建造星系（Blockly）"
+        },
+        "step": {
+          "display_name": "步进："
+        },
+        "teaching-csd-unit1": {
+          "display_name": "教授问题解决和计算"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "Web开发教学"
+        },
+        "teaching-csd-unit5": {
+          "display_name": "教学数据与社会"
+        },
+        "tesstest921": {
+          "display_name": "tesstest921"
+        },
+        "testtess": {
+          "display_name": "testess"
+        },
+        "text-compression": {
+          "display_name": "文本压缩"
+        },
+        "valentine": {
+          "display_name": "情人节"
+        },
+        "web-development": {
+          "display_name": "网页开发"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "banners": {
+    "superhero": {
+      "title": "¡Ayuda a tus alumnos a convertirse en superhéroes!",
+      "body": "Únase a nuestro programa de aprendizaje profesional de alto apoyo para educadores de escuela intermedia y secundaria.",
+      "buttonText": "Más información"
+    },
+    "curriculum-launch-2024": {
+      "title": "¡Descubra las nuevas versiones de nuestros currículums!",
+      "body": "Explore las últimas unidades y recursos de aprendizaje profesional para inspirar a los futuros innovadores tecnológicos.",
+      "buttonText": "Ver las novedades"
+    },
+    "user-research-aug-2024": {
+      "title": "",
+      "body": "",
+      "buttonText": ""
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "et-EE": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Kiire sissejuhatus CS kursusele"
+        },
+        "algebra": {
+          "display_name": "Arvutiteadus algebras"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Voyage Aquatic"
+        },
+        "artist": {
+          "display_name": "Kunstnik"
+        },
+        "course1": {
+          "display_name": "Kursus 1"
+        },
+        "course2": {
+          "display_name": "Kursus 2"
+        },
+        "course3": {
+          "display_name": "Kursus 3"
+        },
+        "course4": {
+          "display_name": "Kursus 4"
+        },
+        "csp": {
+          "display_name": "Arvutiteaduse põhiprintsiibid"
+        },
+        "dance-unplugged": {
+          "display_name": "Unplugged Tantsuõhtu"
+        },
+        "edit-code": {
+          "display_name": "Muuda koodi"
+        },
+        "flappy": {
+          "display_name": "Flappy kood"
+        },
+        "frozen": {
+          "display_name": "Kirjuta koodi Anna ja Elsa'ga"
+        },
+        "gumball": {
+          "display_name": "Gumballi Play Lab"
+        },
+        "hero": {
+          "display_name": "Minecraft: Kangelase teekond"
+        },
+        "hourofcode": {
+          "description": "Proovi programmeerimise põhitõdesid Angry Birds, Plants vs. Zombies tegelaste ja Scratiga Jää-ajast!",
+          "display_name": "Klassikaline labürint"
+        },
+        "iceage": {
+          "display_name": "Jääaja Play Lab"
+        },
+        "infinity": {
+          "display_name": "Disney Infinity Play Lab"
+        },
+        "jigsaw": {
+          "display_name": "Pusle"
+        },
+        "mc": {
+          "display_name": "Minecraft Seikleja"
+        },
+        "minecraft": {
+          "display_name": "Minecraft Kujundaja"
+        },
+        "playlab": {
+          "display_name": "Play Lab"
+        },
+        "soccer": {
+          "display_name": "jalgpall"
+        },
+        "starwars": {
+          "display_name": "Star Wars: galaktika loomine koodiga – (JavaScript)"
+        },
+        "step": {
+          "display_name": "samm"
+        }
+      }
+    }
+  }
+}

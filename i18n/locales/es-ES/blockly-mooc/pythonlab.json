@@ -1,0 +1,8 @@
+{
+  "console": "Consola",
+  "inputFailed": "Lo sentimos, la entrada no está disponible en este momento. Es posible que la entrada no funcione en una ventana privada o de incógnito. Si estás en una ventana estándar del navegador, intenta actualizar la página. Si el problema persiste, ponte en contacto con support@code.org.",
+  "noCode": "No tienes código para ejecutar.",
+  "noFileToRun": "No tienes {fileName} para ejecutar.",
+  "moduleNotSupported": "ModuleNotFoundError: El módulo {module} no es compatible con Python Lab.",
+  "programStopped": "Programa detenido."
+}

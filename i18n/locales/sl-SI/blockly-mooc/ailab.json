@@ -1,0 +1,15 @@
+{
+  "selectDataset": "Izberite zbirko podatkov, ki jo želite uporabljati.",
+  "uploadedDataset": "Pravkar ste naložili nabor podatkov.",
+  "selectedDataset": "Pravkar ste izbrali nabor podatkov.",
+  "dataDisplayLabel": "Izberite en stolpec za napovedovanje.",
+  "dataDisplayFeatures": "Izberite enega ali več stolpcev kot vhodov za pomoč pri napovedovanju.",
+  "selectedFeatureNumerical": "Pravkar ste izbrali številčno funkcijo.",
+  "selectedFeatureCategorical": "Pravkar ste izbrali funkcijo kategorije.",
+  "trainModel": "Vaš model se usposablja.",
+  "generateResults": "Vaš model se preizkuša.",
+  "results": "Preglejte rezultate.",
+  "resultsDetails": "Prikazane so podrobnosti rezultatov.",
+  "saveModel": "Shranite usposobljeni model za uporabo v App Lab.",
+  "modelSummary": "Uspešno ste usposobili in shranili svoj model. Preglejte podrobnosti o modelu in kliknite Dokončaj, da uporabite usposobljeni model v App Lab."
+}

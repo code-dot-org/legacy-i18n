@@ -1,0 +1,20 @@
+{
+  "sm-WS": {
+    "data": {
+      "course_offerings": {
+        "halloween": {
+          "display_name": "aso aitu"
+        },
+        "soccer": {
+          "display_name": "soka"
+        },
+        "step": {
+          "display_name": "sitepu"
+        },
+        "valentine": {
+          "display_name": "valenitino"
+        }
+      }
+    }
+  }
+}

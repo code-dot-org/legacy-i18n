@@ -1,0 +1,17 @@
+{
+  "addCustomizationButtonText": "కాంట్రాక్ట్ ఎడిటర్లో క్రొత్త డొమైన్ అంశం జోడించడానికి ఇది ఉపయోగించబడుతుంది. అలాగే \"చొప్పించు\" లేదా \"క్రొత్తది సృష్టించు\" అనేవాటికి కూడా . ఇది ఒక జాబితాకు వేరే దేనైనా చేర్చడానికి, కాని రెండింటి కోసం కాదు.",
+  "addCustomizationCompletionText": "చేర్చబడింది",
+  "aria_flag": "జెండా",
+  "aria_startOver": "ప్రారంభించండి",
+  "continue": "కొనసాగండి",
+  "editModeButtonText": "సవరించు",
+  "modelComparisonCompletionButton": "ముగించు",
+  "modelCustomization_updateButtonText": "నవీకరణ",
+  "modelCustomizationTab_modelPublishText": "ప్రచురించు",
+  "modelCustomizationSaveButtonText": "సేవ్",
+  "remove": "తొలగించు",
+  "saveChangesSucessAlert": "సేవ్",
+  "technicalInfoHeader_overview": "ఓవర్ వ్యూ",
+  "technicalInfoHeader_trainingData": "శిక్షణ డేటా",
+  "waitingForChatResponse": "ప్రతిస్పందన కోసం వేచి ఉంది..."
+}

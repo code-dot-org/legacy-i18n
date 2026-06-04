@@ -1,0 +1,82 @@
+{
+  "fil-PH": {
+    "data": {
+      "panels": {
+        "music-jam-panels-ai": {
+          "music_ai_panels_aibeatblock-2590f59d-fc81-460c-8499-036f2a1f5b60": "Magsimula sa pamamagitan ng pagdaragdag ng apat sa sarili mong mga beat. ",
+          "music_ai_panels_aibeatblock-6678c7d9-3f09-4960-9113-548c9cfb156e": "Subukang gumawa ng sarili mong beat gamit ang AI. ",
+          "music_ai_panels_aibeatblock-dbb9516c-1147-4f1e-951a-4ef7e00c129f": "Bubuo ang A.I. ng iba pang beat batay sa nasimulan mo na. ",
+          "music_ai_panels_aibeatblock_1-c7b18f33-4cd4-40e8-8904-42ec59b8c427": "Paano ito gumagana?\n\nSinanay ang AI sa maraming iba't ibang drum pattern, na tumutulong ditong mahulaan kung ano ang susunod. ",
+          "music_ai_panels_function-973d8506-2906-4bdf-96c6-e08d64b1e677": "Puwede mong gamitin ang AI (Artificial Intelligence) para makabuo ng mga bagong beat!"
+        },
+        "music-jam-panels-ai-temperature": {
+          "music_ai_panels_aibeatblock-d2ba442b-68e2-47f1-abd5-15c49f5d243c": "Gagawa ang A.I. ng ng mas nakakagulat na mga tunog sa mataas na temperatura.",
+          "music_ai_panels_aibeatblock_temperature_1-10253ec1-46f6-4286-a421-f54b336a2489": "Subukan ang iba't ibang temperatura at tingnan kung ano ang mangyayari!",
+          "music_ai_panels_aibeatblock_temperature_1-217131e9-522c-4f14-8fd4-0873ac2c1c75": "Puwede mo na ngayong baguhin ang temperatura ng AI para gawing mas adventurous ang mga hula nito. ",
+          "music_ai_panels_aibeatblock_temperature_3-4a5ea7cb-f73e-4ee8-9cf0-7c6681166f71": "Gagawing mas malapit ang A.I. sa sinimulan mo na sa mababang temperatura. "
+        },
+        "music-jam-panels-functions": {
+          "music_ai_panels_function_2-4c0067c6-4389-4f22-9bb1-9e80df2d3cf6": "Para gamitin ang function, i-call ito mula sa `kapag pinagana` block.",
+          "music_ai_panels_function_2-c8877cb4-6e4a-4df6-8f35-d07d428a37ed": "Susunod, makakakita ka ng **function**. Isa itong piraso ng code na may partikular na layunin.\n\nPansinin kung paano ito hiwalay sa `kapag pinagana`. "
+        },
+        "music-jam-panels-outro": {
+          "music_ai_panels_function-973d8506-2906-4bdf-96c6-e08d64b1e677": "Wow! Kagagamit mo lang ng mga function sa code mo.\nPara ka nang isang ekspertong coder!",
+          "music_ai_panels_function-f164a0ad-f4a0-4fb7-a4a4-a0269980b587": "Sa kolehiyo, nag-aral ako ng computer science at sumali sa mga coding competition.",
+          "music_ai_panels_function_orlando_1-3f60bf55-4eee-4e42-ac18-3250154cb9ad": "Pinapalakas ng mga ito ang proseso ko sa paglikha!",
+          "music_ai_panels_function_orlando_1-6aa299b0-1069-49c8-817f-b450316e3ce7": "Kung patuloy kang magko-code, makakagawa ka balang araw ng isang bagay na aabot din sa milyon-milyong tao!",
+          "music_ai_panels_function_orlando_1-f035b103-9b30-4dfa-a757-f2a2c37c61bc": "Ngayon, naghahatid ang code ko ng musika sa milyon-milyong tagapakinig sa buong mundo.",
+          "music_ai_panels_function_orlando_3-2ab47291-490a-409a-87e7-22b140c0a9f3": "Mahilig akong makinig ng musika noong teenager ako.",
+          "music_ai_panels_function_orlando_3-37c593a7-2cf3-44e3-9b22-f8a2de64646f": "Pinapayagan ako ng mga function na bumuo ng malalaking project gamit ang maliliit na block ng code.",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "Bilang isang software engineer, gumagamit din ako lagi ng mga function."
+        },
+        "music-jam-panels-playtogether": {
+          "music_ai_panels_playtogether_1-91e352ba-fc4d-4157-96c8-ed0141f3387d": "Ngayon, pinag-aaralan ko ang mga tagapakinig ng musika para malaman kung ano ang gusto nila, at kung ano ang ayaw nila.",
+          "music_ai_panels_playtogether_1-c6032955-4743-4312-b604-df28a462dd77": "Ginagamit ko ang kaalamang ito, at ang aking imahinasyon, para makabuo ng mga malikhaing solusyon.",
+          "music_ai_panels_playtogether_3-3f141e1d-8f98-458f-ab5e-d64387c3b87e": "Sa kolehiyo, nag-aral ako ng kasaysayan para maunawaan ang mga tao.",
+          "music_ai_panels_playtogether_3-b01a9362-2f56-4898-b3d6-983fe3eb598b": "Nakikipagtulungan ako sa mga coder para bumuo ng mga cool na produkto. Isa akong product manager.",
+          "music_ai_panels_playtogether_3-fa7e7e9c-4ae6-45a7-8248-bef386648cff": "Mahusay! Nakasulat ka na ng mga una mong linya ng code.",
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "Susunod, magiging malikhain ka sa pamamagitan ng pag-eksperimento gamit ang mga kumbinasyon ng tunog. "
+        },
+        "music_lab_intro_panels_start2": {
+          "musiclab_intro_panels_start_v2-415ec56a-f841-421b-adff-b680e8d4ca35": "#### ✨ Maligayang pagdating sa Music Lab ✨\n\nMaghanda na para gumawa ng musika gamit ang code! ",
+          "musiclab_intro_panels_start_v2-623c36d1-b475-414b-8e2f-da7d27012391": "### Baguhin ang tunog\n\nI-click ang block ng tunog upang ma-access ang sound library. \n\nPumili ng anumang tunog na gusto mo!",
+          "musiclab_intro_panels_start_v2-d2e2064a-8f39-452f-81f5-aab175d5a165": "#### Gamit ang tutorial\n\n<p style=\"color: black;\"><span style=\"color: #009EB0;\">→</span> 1. Basahin ang mga tagubilin.</p>\n\n<p style=\"color: black;\"><span style=\"color: #ED6060;\">→</span> 2. I-drag ang mga block sa workspace.</p>\n\n<p style=\"color: black;\"><span style=\"color: #FFA400;\">→</span> 3. Pindutin ang ▶ I-run para simulan ang kanta mo.</p>\n\n<p style=\"color: black;\"><span style=\"color: #9660BF;\">→</span>  4. Pindutin ang Magpatuloy para sa susunod na antas.</p>"
+        },
+        "musiclab_intro_panels_end_2": {
+          "musiclab_intro_panels_end-70b08fdd-abbf-42bb-bdc9-d406bb513faf": "#### Ikaw na!\n\nMakakakita ka ng mas marami pang bagong bagay sa toolbox, kabilang ang:\n\n-   Isang beat-making block\n-   Mga sound effect tulad ng reverb at filter\n-   Isang synthesizer block\n-   Isang block para sa pag-randomize ng ipe-play\n\n Tara na!"
+        },
+        "musiclab_intro_panels_function": {
+          "musiclab_intro_panels_function-e62e1783-6e0c-4dfb-9300-5dd081a80614": "Maaari mong \"tawagin\" ang bagong function mo sa pamamagitan ng paggamit ng block na may katumbas na pangalan, tulad nito."
+        },
+        "musiclab_intro_panels_function_2": {
+          "musiclab_intro_panels_function-b2da9c67-9c99-42b2-9c72-c2e576663899": "Isang cool na tampok sa Music Lab ay na maaari kang kumuha ng hanay ng mga block at ilagay ang mga ito sa sarili mong block. Sa coding, ito ay tinatawag na paggawa ng _function_.",
+          "musiclab_intro_panels_function-e62e1783-6e0c-4dfb-9300-5dd081a80614": "Maaari mong \"tawagin\" ang bagong function mo sa pamamagitan ng paggamit ng block na may katumbas na pangalan, tulad nito."
+        },
+        "musiclab_intro_panels_start_2": {
+          "musiclab_intro_panels_start-421d64b2-c4db-42cb-ac1f-de66a4d22fa7": "#### Maligayang pagdating sa Music Lab!\n\nHinahayaan ka ng Music Lab na i-mix, i-remix, at kahit na i-perform ang musika gamit ang code. Huwag mag-alala kung wala kang masyadong alam tungkol sa code, o kahit na musika! Ang kailangan mo lang ay kaunting panahon at kaunting kuryusidad upang simulan ang paggawa ng sarili mong mga likha."
+        },
+        "musiclab_tutorial_panels_function": {
+          "musiclab_intro_panels_function_pdx-952b5575-5487-40c6-8a7e-4e37339d81d3": "### Gamitin ang bagong function mo!\n\nNgayon, maaari mong gamitin ang bago mong function anumang oras sa pamamagitan ng pagpili sa block na may pangalan ng iyong function. \n\nAng bagong block na ito ay **tatawagin** ang function mo kapag pinindot mo ang I-run. ",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "### Mga Function\n\nGumawa ng function para ipatugtog ang espesipikong piraso ng code tuwing tinatawag ito. \n\n**Una** buuin ang function mo gamit ang mga tunog na gusto mo."
+        },
+        "musiclab_tutorial_panels_notes": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### Bumuo ng sarili mong himig!\n\nGamitin ang **tugtugin ang nota** na block upang magsulat ng sarili mong himig.",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "### Bumuo ng sarili mong mga beat!\n\nGamitin ang **tugtugin ang drums** na block upang bumuo ng sariling mga beat.\n\nMag-enjoy ka!"
+        },
+        "musiclab_tutorial_panels_playtogether": {
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "### Tugtugin Nang Sabay\n\nPatugtugin ang mga tunog nang sabay-sabay! I-drag ang dalawa o higit pang tunog sa **tugtugin nang sabay** na block."
+        },
+        "musiclab_tutorial_panels_repeat": {
+          "musiclab_intro_panels_playtogether_pdx-a0d88b4a-e9a8-4641-8ec9-3ce98e7a1cc4": "### Ulitin ang isang tunog\n\nPumili ng tunog at itakda ang bilang ng beses na tutugtugin ito gamit ang ulitin na block."
+        },
+        "musiclab_tutorial_panels_trigger": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### Magpatugtog ng Live na Musika!\n\nMaaari mong gamitin ang mga trigger para magpatugtog ng live na musika. \n\nUna, i-code ang **trigger** na block mo sa tunog na gusto mong patugtugin.",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "Pagkatapos, **i-trigger** ang bagong mga tunog mo habang tumutugtog ang iyong kanta."
+        },
+        "usiclab_tutorial_panels_end": {
+          "musiclab_intro_panels_end_pdx-88ca8817-6cb7-4c5b-a08a-69fc2267eb0b": "#### 🎶 Handa ka na bang makipag-jam? 🎶\n\nNatutunan mo na ang mga pangunahing kasanayan, at ngayon handa ka nang lumikha ng sarili mong kanta! \n\nTingnan mo lahat ng bagong tunog at mga customization sa toolbox. \n\nI-click ang \"Magpatuloy\" para magsimula. "
+        }
+      }
+    }
+  }
+}

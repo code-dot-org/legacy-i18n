@@ -1,0 +1,1194 @@
+---
+ro:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: Principiile științei calculatoarelor
+          title: Principiile ştiinţei calculatoarelor ('17-'18)
+          version_title: "'17-'18"
+          description_student: În toamna lui 2016, College Board și-a lansat cel mai recent curs cu credite pentru universitate (AP®), Principiile științei calculatoarelor curs AP. Cursul introduce elevii în conceptele fundamentale ale științei calculatoarelor și îi provoacă să descopere cum afectează calculatoarele și tehnologia lumea. Programul AP a dezvoltat cursul Principiile științei calculatoarelor cu scopul de a crea lideri în domeniul științei calculatoarelor precum și atragerea și implicarea celor care sunt în general slab reprezentați prin instrumente de calcul esențiale și oportunități multidisciplinare.
+          description_teacher: În toamna lui 2016, College Board și-a lansat cel mai recent curs cu credite pentru universitate (AP®), Principiile științei calculatoarelor curs AP. Cursul introduce elevii în conceptele fundamentale ale științei calculatoarelor și îi provoacă să descopere cum afectează calculatoarele și tehnologia lumea. Programul AP a dezvoltat cursul Principiile științei calculatoarelor cu scopul de a crea lideri în domeniul științei calculatoarelor precum și atragerea și implicarea celor care sunt în general slab reprezentați prin instrumente de calcul esențiale și oportunități multidisciplinare.
+          description_short: Învățați concepte fundamentale ale științei calculatoarelor.
+        csd-2017:
+          assignment_family_title: Descoperiri în știința calculatoarelor
+          title: Descoperiri în ştiinţa calculatoarelor ('17-'18)
+          version_title: "'17-'18"
+          description_student: Descoperiri în știința calculatoarelor (Descoperiri în CS) este un curs introductiv care le permite elevilor să creeze artefacte autentice și să-i antreneze în știința calculatoarelor la un nivel mediu de creativitate, comunicare, rezolvare a problemelor și amuzament.
+          description_teacher: Descoperiri în știința calculatoarelor (Descoperiri în CS) este un curs introductiv care le permite elevilor să creeze artefacte autentice și să-i antreneze în știința calculatoarelor la un nivel mediu de creativitate, comunicare, rezolvare a problemelor și amuzament.
+          description_short: Un curs introductiv în știința calculatoarelor care permite elevilor să creeze artefacte autentice.
+        allthethingscourse:
+          title: cursulpentrutoatelucrurile
+          description_short: Acesta este un curs pentru toatelucrurile
+          description_student: Acesta este un curs pentru toatelucrurile şi are o descriere pentru studenţi
+          description_teacher: Acesta este un curs pentru toatelucrurile şi are o descriere mai lungă pentru profesori
+        csd-2018:
+          assignment_family_title: Descoperiri în știința calculatoarelor
+          title: Descoperiri în știința calculatoarelor ('18-'19)
+          version_title: "'18-'19"
+          description_short: Un curs introductiv în știința calculatoarelor care permite elevilor să creeze artefacte autentice.
+          description_student: Descoperiri în știința calculatoarelor (Descoperiri în CS) este un curs introductiv care le permite elevilor să creeze artefacte autentice și să-i antreneze în știința calculatoarelor la un nivel mediu de creativitate, comunicare, rezolvare a problemelor și amuzament.
+          description_teacher: Descoperiri în știința calculatoarelor (Descoperiri în CS) este un curs introductiv care le permite elevilor să creeze artefacte autentice și să-i antreneze în știința calculatoarelor la un nivel mediu de creativitate, comunicare, rezolvare a problemelor și amuzament.
+        csp-2018:
+          assignment_family_title: Principiile științei calculatoarelor
+          title: Principiile științei calculatoarelor ('18-'19)
+          version_title: "'18-'19"
+          description_short: Învățați concepte fundamentale ale științei calculatoarelor.
+          description_student: În toamna lui 2016, College Board și-a lansat cel mai recent curs cu credite pentru universitate (AP®), Principiile științei calculatoarelor curs AP. Cursul introduce elevii în conceptele fundamentale ale științei calculatoarelor și îi provoacă să descopere cum afectează calculatoarele și tehnologia lumea. Programul AP a dezvoltat cursul Principiile științei calculatoarelor cu scopul de a crea lideri în domeniul științei calculatoarelor precum și atragerea și implicarea celor care sunt în general slab reprezentați prin instrumente de calcul esențiale și oportunități multidisciplinare.
+          description_teacher: În toamna lui 2016, College Board și-a lansat cel mai recent curs cu credite pentru universitate (AP®), Principiile științei calculatoarelor curs AP. Cursul introduce elevii în conceptele fundamentale ale științei calculatoarelor și îi provoacă să descopere cum afectează calculatoarele și tehnologia lumea. Programul AP a dezvoltat cursul Principiile științei calculatoarelor cu scopul de a crea lideri în domeniul științei calculatoarelor precum și atragerea și implicarea celor care sunt în general slab reprezentați prin instrumente de calcul esențiale și oportunități multidisciplinare.
+        csp-2019:
+          title: Principiile științei calculatoarelor ('19-'20)
+          version_title: "'19-'20"
+          description_short: Învățați concepte fundamentale ale științei calculatoarelor.
+          description_student: În toamna lui 2016, College Board și-a lansat cel mai recent curs cu credite pentru universitate (AP®), Principiile științei calculatoarelor curs AP. Cursul introduce elevii în conceptele fundamentale ale științei calculatoarelor și îi provoacă să descopere cum afectează calculatoarele și tehnologia lumea. Programul AP a dezvoltat cursul Principiile științei calculatoarelor cu scopul de a crea lideri în domeniul științei calculatoarelor precum și atragerea și implicarea celor care sunt în general slab reprezentați prin instrumente de calcul esențiale și oportunități multidisciplinare.
+          description_teacher: În toamna lui 2016, College Board și-a lansat cel mai recent curs cu credite pentru universitate (AP®), Principiile științei calculatoarelor curs AP. Cursul introduce elevii în conceptele fundamentale ale științei calculatoarelor și îi provoacă să descopere cum afectează calculatoarele și tehnologia lumea. Programul AP a dezvoltat cursul Principiile științei calculatoarelor cu scopul de a crea lideri în domeniul științei calculatoarelor precum și atragerea și implicarea celor care sunt în general slab reprezentați prin instrumente de calcul esențiale și oportunități multidisciplinare.
+        csd-2019:
+          title: Descoperiri în știința calculatoarelor ('19-'20)
+          version_title: "'19-'20"
+          description_short: Un curs introductiv în știința calculatoarelor care permite elevilor să creeze artefacte autentice.
+          description_student: Descoperiri în știința calculatoarelor (Descoperiri în CS) este un curs introductiv care le permite elevilor să creeze artefacte autentice și să-i antreneze în știința calculatoarelor la un nivel mediu de creativitate, comunicare, rezolvare a problemelor și amuzament.
+          description_teacher: Descoperiri în știința calculatoarelor (Descoperiri în CS) este un curs introductiv care le permite elevilor să creeze artefacte autentice și să-i antreneze în știința calculatoarelor la un nivel mediu de creativitate, comunicare, rezolvare a problemelor și amuzament.
+        csd-pilot:
+          description_student: Descoperiri în știința calculatoarelor (Descoperiri în CS) este un curs introductiv care le permite elevilor să creeze artefacte autentice și să-i antreneze în știința calculatoarelor la un nivel mediu de creativitate, comunicare, rezolvare a problemelor și amuzament.
+        time4cs-control: {}
+        time4cs-experiment: {}
+        csp-2020:
+          description_short: Învățați concepte fundamentale ale științei calculatoarelor.
+        csd-2020:
+          description_short: Un curs introductiv în știința calculatoarelor care permite elevilor să creeze artefacte autentice.
+          description_student: Descoperiri în știința calculatoarelor (Descoperiri în CS) este un curs introductiv care le permite elevilor să creeze artefacte autentice și să-i antreneze în știința calculatoarelor la un nivel mediu de creativitate, comunicare, rezolvare a problemelor și amuzament.
+          description_teacher: Descoperiri în știința calculatoarelor (Descoperiri în CS) este un curs introductiv care le permite elevilor să creeze artefacte autentice și să-i antreneze în știința calculatoarelor la un nivel mediu de creativitate, comunicare, rezolvare a problemelor și amuzament.
+        csp-2021:
+          description_short: Învățați concepte fundamentale ale științei calculatoarelor.
+        csa-pilot: {}
+        mike-test:
+          title: Fundamentele informaticii
+        self-paced-pl-csd-2021: {}
+        self-paced-pl-csp-2021: {}
+        csa-pilot-facilitator: {}
+        csp-2022:
+          description_short: Învățați concepte fundamentale ale științei calculatoarelor.
+        csa-pilot-extra: {}
+        vpl-csd-summer-pilot-2022: {}
+        csa-async-2022: {}
+        vpl-csd-summer-pilot-ci-2022: {}
+        self-paced-pl-csa-2022: {}
+        self-paced-pl-csd-2022: {}
+        self-paced-pl-csp-2022: {}
+        vpl-csd-ayw-pilot-2022: {}
+        self-paced-pl-physical-computing-2022: {}
+        csp-2023:
+          description_short: Învățați concepte fundamentale ale științei calculatoarelor.
+        self-paced-pl-csa-2023: {}
+        tess-testing-focus-on-creativity-2023: {}
+        csd-2023:
+          title: Descoperiri în știința calculatoarelor
+        focus-on-creativity-2023:
+          title: Centrare pe Creativitate (Descoperirile Informaticii)
+        focus-on-data-2023:
+          title: Centrare pe Date (Descoperirile Informaticii)
+        focus-on-design-with-purpose-2023:
+          title: Centrare pe Desenarea cu un Scop (Descoperirile Informaticii)
+        focus-on-impact-in-society-2023:
+          title: Centrare pe Impactul în Societate (Descoperirile Informaticii)
+        vpl-csd-summer-ci-2023: {}
+        self-paced-pl-physical-computing-2023: {}
+        self-paced-pl-csd-2023: {}
+        self-paced-pl-microbit-2023: {}
+        pl-csd-summer-2023: {}
+        virtual-pl-csd-summer-2023: {}
+        self-paced-pl-csp-2023: {}
+        self-paced-pl-aiml-2023: {}
+        vpl-csp-2023: {}
+        vpl-csa-2023: {}
+        vpl-csd-2023: {}
+        virtual-pl-csa-summer-2024: {}
+        virtual-pl-csp-summer-2024: {}
+        self-paced-pl-csd-unit1-2023: {}
+        self-paced-pl-csd-unit2-2023:
+          title: Predarea Dezvoltării Web
+        self-paced-pl-csd-unit3-2023: {}
+        self-paced-pl-csd-unit4-2023: {}
+        self-paced-pl-csd-unit5-2023: {}
+        web-dev-2024: {}
+        melissasandbox-2024: {}
+        self-paced-pl-k5-2024: {}
+        csp-2024:
+          description_short: Învățați concepte fundamentale ale științei calculatoarelor.
+        self-paced-pl-microbit-2024: {}
+        k5-maker-pilot-2024: {}
+        foundations-of-cs-beta-2024: {}
+        self-paced-pl-csd-2024: {}
+        self-paced-pl-csd-unit1-2024: {}
+        self-paced-pl-csd-unit2-2024:
+          title: Predarea Dezvoltării Web
+        self-paced-pl-csd-unit3-2024: {}
+        self-paced-pl-csd-unit5-2024: {}
+        self-paced-pl-physical-computing-2024: {}
+        pl-csd-summer-2024: {}
+        virtual-pl-csd-summer-2024: {}
+        vpl-csd-2024: {}
+        vpl-csa-2024: {}
+        self-paced-pl-csa-2024: {}
+        vpl-csp-2024: {}
+        self-paced-pl-csp-2024: {}
+        csf-sandbox-2024: {}
+        self-paced-pl-aiml-2024: {}
+        self-paced-pl-csd-unit4-2024: {}
+        self-paced-pl-ai-101-2024: {}
+        lorisandbox: {}
+        sandbox-pl-cv: {}
+        self-paced-foundations-cs-2024: {}
+        self-paced-pl-computer-vision: {}
+        self-paced-pl-coding-with-ai: {}
+        3-5gamedesign-2024: {}
+        microbitmakermodule-2024: {}
+        elementaryai-2024: {}
+        self-paced-pl-computer-vision-2024: {}
+        self-paced-pl-coding-with-ai-2024: {}
+        tesselementaryai-2024: {}
+        sandbox-csf-2025: {}
+        csd-ayw1-debugging: {}
+        sandbox-data-science-pl: {}
+        csd-summer-puertorico-2024: {}
+        creativity-with-ai-2024: {}
+        self-paced-pl-equitymodule-2024: {}
+        melissasandbox-2025: {}
+        melissa-cloning-sandbox-2025: {}
+        6-12-dev-playground: {}
+        tess-modularity-2025: {}
+        music-pilot-gj-2025: {}
+        data-science-beta: {}
+        data-science-with-python-pilot-2024: {}
+        alloftheplaygrounds: {}
+        pilot-pl-teaching-k5-music-lab: {}
+        computer-systems-and-devices-2024: {}
+        programming-fundamentals-2024: {}
+        networks-and-the-internet-2024: {}
+        programming-fundamentals-aitutor-2024: {}
+        teaching-data-science-pilot: {}
+        sandbox-csaif-pl: {}
+        gen-ai-spanish-test-a: {}
+        customizing-llms-latm-pilot: {}
+        self-paced-pl-teaching-computer-science-discoveries-music-lab: {}
+        csp-2025:
+          title: Principiile științei calculatoarelor
+          description_short: Învățați concepte fundamentale ale științei calculatoarelor.
+        computer-science-and-artificial-intelligence-foundations-2025: {}
+        introduction-to-programming-in-music-lab-for-elementary-2025: {}
+        problem-solving-with-ai-2024: {}
+        csaif-preview: {}
+        step:
+          title: Pas
+        course4pre:
+          title: Curs 4 Condiţii prealabile
+          description_short: O scurtă prezentare a conceptelor pentru elevii care nu au parcurs cursurile 2 și 3.
+          description_student: O scurtă prezentare a conceptelor pentru elevii care nu au parcurs cursurile 2 și 3.
+          description_teacher: O scurtă prezentare a conceptelor pentru elevii care nu au parcurs cursurile 2 și 3.
+        usability:
+          title: Testarea uzabilității
+          description_student: O selecție din nivelurile cursului 4 pentru testarea uzabilității.
+          description_teacher: O selecție din nivelurile cursului 4 pentru testarea uzabilității.
+        algebra:
+          title: Informatică în Algebră
+          description_short: Învață Programare Funcțională prin Algebră.
+          description_student: Învață Programare Funcțională prin Algebră.
+          description_teacher: Învață Programare Funcțională prin Algebră.
+        algebrademo:
+          title: Demo Algebră
+          description_short: O mulțime de puzzle-uri pentru a demonstra mediul și limbajul de programare utilizat în Code.org CS în Algebră
+          description_student: O mulțime de puzzle-uri pentru a demonstra mediul și limbajul de programare utilizat în Code.org CS în Algebră
+          description_teacher: O mulțime de puzzle-uri pentru a demonstra mediul și limbajul de programare utilizat în Code.org CS în Algebră
+        cspunit4draft:
+          description_short: Date
+        duino: {}
+        special-fun: {}
+        cspunit3temp:
+          description_short: Unitatea aceasta este o versiune pilot care nu mai este suportata. Poti gasi noua unitate la code.org/educate/csp.
+        cspunit5:
+          description_short: Unitatea aceasta este o versiune pilot care nu mai este suportata. Poti gasi noua unitate la code.org/educate/csp.
+        algebraa:
+          description_short: Învață Programare Funcțională prin Algebră
+          description_student: Învață Programare Funcțională prin Algebră
+          description_teacher: Învață Programare Funcțională prin Algebră
+        algebrab:
+          description_short: Învață Programare Funcțională prin Algebră
+          description_student: Învață Programare Funcțională prin Algebră
+          description_teacher: Învață Programare Funcțională prin Algebră
+        cspunit1-support: {}
+        cspunit1-support-test: {}
+        test-teaching-ap-cs-unit-1: {}
+        kindertest: {}
+        transferring-over: {}
+        k5concepts: {}
+        flappy-impact-study:
+          title: Cod Flappy cu Chestionar
+        hoc-impact-study:
+          title: Labirint clasic cu Chestionar
+          description_short: Încercați elemente de bază în informatică cu multe personaje amuzante!
+        csdgraveyard: {}
+        csf2harvey: {}
+        csp-ca-a: {}
+        gamelab-demo: {}
+        csd5-draft: {}
+        applab-2hour: {}
+        fmscsd3preview: {}
+        csd2-old:
+          description_short: Dezvoltare Web
+        artist-and-bb8: {}
+        allthettsthings: {}
+        subgoal-labels-opt-in: {}
+        craft17: {}
+        e-f-ramp: {}
+        new-d: {}
+        new-express: {}
+        new-stages-sept-2017: {}
+        new-e: {}
+        new-f: {}
+        subgoals-assessment-staging: {}
+        colehoc2017: {}
+        craft17-kiki: {}
+        csd4-old: {}
+        allthesurveys: {}
+        k1hoc2017: {}
+        applab-intro-staging: {}
+        csp3-recovery: {}
+        aws-demo: {}
+        halloween: {}
+        valentine: {}
+        colehoc17: {}
+        csd6-old: {}
+        textbook: {}
+        glj-behavior-test: {}
+        jr-test: {}
+        petgame: {}
+        spritelab-validated: {}
+        2018hoc-ab: {}
+        spritelab-ee: {}
+        craft18: {}
+        frozen-2018-test: {}
+        frozen-2018: {}
+        frozen-2018-test-b: {}
+        dance-draft: {}
+        sconyers: {}
+        dance-low: {}
+        dance-extras-gallery:
+          title: Continuă să dansezi
+          description_student: Mergi mai departe de prima oră cu ideile de extindere a proiectelor.
+          description_teacher: Mergi mai departe de prima oră cu ideile de extindere a proiectelor.
+        removed19: {}
+        csd-tests: {}
+        pluralsight: {}
+        csd-test-saving-state: {}
+        csd-sample-online: {}
+        grade5:
+          title: Clasele 5
+        csd-bugs: {}
+        pl-csd-bugs: {}
+        denny-science: {}
+        peru-2019: {}
+        denny-science-copy: {}
+        denny-science-8: {}
+        csd2-projects-temp: {}
+        moneppo-1: {}
+        jess-test-script: {}
+        virtual-holding-place: {}
+        code-break-staging: {}
+        code-break-younger-staging: {}
+        gamelabprojects: {}
+        dani-june-2020-test: {}
+        kaitie-test-script: {}
+        vpl-csd-2020: {}
+        curriculum-sandbox-levels: {}
+        virustest:
+          title: Se simulează o Epidemie
+          description_short: Folosește Sprite Lab pentru a creea o simulare dintr-o epidemie a unui virus.
+        apps-for-good: {}
+        2021drafting: {}
+        testtess: {}
+        contagion-pilot:
+          description_short: Utilizează Laboratorul Sprite pentru a programa simularea unei epidemii dintr-un virus
+          description_student: Utilizează Laboratorul Sprite pentru a programa simularea unei epidemii dintr-un virus
+          description_teacher: Utilizează Laboratorul Sprite pentru a programa simularea unei epidemii dintr-un virus
+        contagion-guided-practice: {}
+        ai-unit-pilot: {}
+        teststandard: {}
+        allthemigratedthings: {}
+        fancygeometry-pilot: {}
+        poembot-springforum21: {}
+        pl-playground: {}
+        outbreakmodule: {}
+        poster: {}
+        self-paced-pl-csd6-2021:
+          description_teacher: "Acest modul de învățare profesională este destinat să te ajute să te pregătești să predai unitatea IA și Învățarea Automată a Code.org.\n\n**În acest modul de învățare profesională, (te) vei:**\n\n-   Obține o introducere în inteligența artificială și învățarea automată. \n-   Instructa un model de învățare automată folosing AI Lab.\n-   Implica în aplicațiile de învățare automată.\n-   Lua în considerare implicațiile IA și învățării automate în lumea reală. \n-   Explora proiectele de sfârșit de capitol. \n\n**Timp sugerat:** 120 minute"
+        self-paced-pl-csd7-2021: {}
+        self-paced-pl-csd8-2021: {}
+        vpl-csp-2021: {}
+        poster-draft: {}
+        outbreak-module:
+          title: Epidemie
+        poembot: {}
+        csa1-exemplars: {}
+        csa2-exemplars: {}
+        csa-videos: {}
+        csa3-exemplars: {}
+        poster-experiment: {}
+        sb-pt-cont: {}
+        sb-pt-exp: {}
+        csa-u6-dev: {}
+        hello-world-draft: {}
+        csa-self-paced-pl:
+          title: Navighează Code.org pentru Profesorii CSA Pilot
+          description_teacher: |-
+            Acest modul este menit să te orienteze către instrumentele pe care le vei utiliza pentru a sprijini învățarea elevului în timpul predării CSA.
+
+            **Vei învăța cum să:**
+
+            -   Navighează site-ul Code.org și instrumentele profesorului.
+            -   Localizează și utilizează planurile lecției de curs și resursele profesorului.
+
+            **Timp sugerat:** 1 oră
+        poetry-hoc:
+          title: Poetry HoC
+          description_short: Ora Activității Codului - V2
+        csdu6-playground:
+          title: Loc de Joacă Unitatea 5 CSD
+          description_short: Loc de joacă U6 CSD. Vezi Dan Schneider pentru întrebări
+          description_student: Loc de joacă U6 CSD. Vezi Dan Schneider pentru întrebări
+        csa-u7-dev: {}
+        hello-world-batman:
+          title: Bună Lume
+        csa4-exemplars: {}
+        dance-unplugged:
+          title: Petrecere cu dans fără calculator
+        csa-u8-dev:
+          title: Dezvoltare Unitatea 8 CSA
+        outbreak-csc:
+          title: Epidemie
+        csa5-exemplars:
+          title: Unitatea 5 - Organizarea Obiectelor [Exemplars]
+        csa-examples-21: {}
+        ai-ethics-2021:
+          title: Codul nostru de Etică IA
+        2022drafting: {}
+        csa6-exemplars: {}
+        csa7-exemplars: {}
+        csa8-exemplars: {}
+        csd6-pilot-2022: {}
+        alltheselfpacedplthings: {}
+        tessplayground: {}
+        tess-test-csa: {}
+        csa1-2022-exemplars: {}
+        csa-backpack-2022: {}
+        csd6-projects: {}
+        csa-preview: {}
+        csa2-2022-exemplars: {}
+        hello-world-csc:
+          title: Bună Lume
+        csd-playground:
+          title: Teren de joacă CSD
+          description_short: Pentru actualizările pe stadii ale lecțiilor sau nivelurile dintre versiunile planului curicular
+          description_teacher: Pentru actualizările pe stadii ale lecțiilor sau nivelurile dintre versiunile planului curicular
+        csc-pilot-2022-ecosystems: {}
+        csc-pilot-2022-starquilts: {}
+        csc-pilot-2022-timecapsule: {}
+        csc-pilot-2022-fables: {}
+        csa-pl-standalone-code-2022: {}
+        dlp-csd-mod4-2022: {}
+        dlp-csp-mod4-2022: {}
+        csc-starquilts-2022: {}
+        alltheblocklythings: {}
+        vpl-csa-2022: {}
+        csa-labs-2022: {}
+        csa-draft-pl: {}
+        soccer:
+          title: Codifică-ți propriul joc de fotbal
+          description_short: Creează un joc de fotbal
+          description_teacher: Creează un joc de fotbal
+        katie-practice: {}
+        emma: {}
+        physcomp-temp: {}
+        csc-landmarks-pilot: {}
+        csc-playground: {}
+        emmas-playground: {}
+        csa-examples-22: {}
+        amy-playground: {}
+        angelina-playground: {}
+        csp-playground:
+          description_short: Pentru actualizările pe stadii ale lecțiilor sau nivelurile dintre versiunile planului curicular
+        allthevalidation: {}
+        katies-playground: {}
+        microbit-2022: {}
+        microbit-temp: {}
+        drafting: {}
+        tess-testing-problem-solving-2023: {}
+        testing-digital-information-2023: {}
+        poemmaker-2023: {}
+        dlp-core-2023: {}
+        csc-particles-2023: {}
+        ai-temp: {}
+        seesaw-adaptations: {}
+        ey-ecosystems: {}
+        musiclab: {}
+        hoc-amazon-poc: {}
+        csa-frq-practice-2019: {}
+        csa-frq-practice-2021: {}
+        csa-frq-practice-2022: {}
+        csa-frq-practice-2023: {}
+        csa-frq-practice-pre2019: {}
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: Învățați toate conceptele din fundamentele informaticii şi creați propria dvs. artă, poveste sau joc.
+        tesspltest23: {}
+        ai-ethics-2023: {}
+        draft-hoc-dp: {}
+        genai-temp: {}
+        draft-hoc-dp-2: {}
+        draft-hoc-dp-2-a: {}
+        draft-hoc-dp-2-b: {}
+        hoc-dp-oct-beta-b: {}
+        hoc-dp-oct-beta: {}
+        ai-tutor-test: {}
+        aryanna-sandbox: {}
+        pl-team-design-guide: {}
+        gen-ai-customizing-draft: {}
+        gen-ai-foundations-draft: {}
+        melissa-test-1: {}
+        music-accessibility: {}
+        lesson-plan-feedback-v1: {}
+        computer-vision-pilot: {}
+        k5aisandbox-2024: {}
+        k5gamedesignsandbox-2024: {}
+        gen-ai-foudations-pilot-v1: {}
+        sandbox-coding-with-ai: {}
+        musiclab-pdx-test: {}
+        baruch-pilot-v1: {}
+        gen-ai-customizing-pilot-v1: {}
+        gettingstarted-k5: {}
+        data-science-playground: {}
+        for-screenshots-only: {}
+        data-science-2024-pilot: {}
+        gen-ai-customizing-pilot-v2: {}
+        gen-ai-standalone: {}
+        gen-ai-staging: {}
+        self-paced-gen-ai-2024: {}
+        music-ai-2024: {}
+        hoc-music-ai-pilot-1: {}
+        creativity-with-ai-playground: {}
+        music-lab-advanced-model-sandbox: {}
+        hoc-music-ai-pilot-2: {}
+        computer-systems-and-devices-no-device-2024: {}
+        computer-systems-nondevice-playground: {}
+        computer-systems-playground: {}
+        intro-to-programming-playground: {}
+        intro-to-programming-python-2024: {}
+        networks-and-internet-playground: {}
+        programming-with-music-lab-playground: {}
+        hoc-music-ai-pilot-3: {}
+        tessnew-2024: {}
+        hoc-music-ai-pilot-4: {}
+        music-keyboard-accessibility: {}
+        music-extras-2024: {}
+        dan-test: {}
+        net-int: {}
+        none-none: {}
+        jamila-sandbox: {}
+        edit-code:
+          title: Editează Codul
+          description_short: Editează Codul
+          description_student: Editează Codul
+          description_teacher: Editează Codul
+        coursee-ramp:
+          title: perfecționare-cursanți
+        vpl-csp-2022: {}
+        csc-pilot-fa2022-particles: {}
+        gamelab:
+          title: Game Lab
+        coursef-draft:
+          title: 'Fundamentele Informaticii: Cursul F'
+          description_short: Învață noțiunile de bază ale științei calculatoarelor și creează desene, povești și jocuri.
+        coursed-ramp:
+          title: 'Fundamentele Informaticii: Cursul D'
+        csc-pilot-fa2022-timecapsule: {}
+        ai-lab: {}
+        coursef-ramp: {}
+        cs4all-invasive-species: {}
+        csc-bookcover: {}
+        deepdive-debugging: {}
+        csc-timecapsule-2022: {}
+        csc-pilot-fa2022-ecosystem: {}
+        cspunit1:
+          description_short: Unitatea aceasta este o versiune pilot care nu mai este suportata. Poti gasi noua unitate la code.org/educate/csp.
+        coursee-draft:
+          title: 'Fundamentele Informaticii: Cursul E'
+          description_short: Învață noțiunile de bază ale științei calculatoarelor și creează desene, povești și jocuri.
+        csd6-draft: {}
+        csc-fables-2022: {}
+        cspunit4:
+          description_short: Unitatea aceasta este o versiune pilot care nu mai este suportata. Poti gasi noua unitate la code.org/educate/csp.
+        vpl-csd-2021: {}
+        csc-function-machines-pilot: {}
+        vpl-csp-2020: {}
+        courseb-draft:
+          title: 'Fundamentele Informaticii: Cursul B'
+          description_short: O introducere în știința calculatoarelor pentru cititorii începători.
+        csc-ecosystems-2022: {}
+        cspunit2:
+          description_short: Unitatea aceasta este o versiune pilot care nu mai este suportata. Poti gasi noua unitate la code.org/educate/csp.
+        csd4-draft: {}
+        vpl-csd-2022: {}
+        self-paced-pl-csd5-2021:
+          title: Predare IA și învățarea automată
+          description_student: "Acest modul de învățare profesională este destinat să te ajute să te pregătești să predai unitatea IA și Învățarea Automată a Code.org.\n\n**În acest modul de învățare profesională, (te) vei:**\n\n-   Obține o introducere în inteligența artificială și învățarea automată. \n-   Instructa un model de învățare automată folosing AI Lab.\n-   Implica în aplicațiile de învățare automată.\n-   Lua în considerare implicațiile IA și învățării automate în lumea reală. \n-   Explora proiectele de sfârșit de capitol. \n\n**Timp sugerat:** 120 minute"
+          description_teacher: "Acest modul de învățare profesională este destinat să te ajute să te pregătești să predai unitatea IA și Învățarea Automată a Code.org.\n\n**În acest modul de învățare profesională, (te) vei:**\n\n-   Obține o introducere în inteligența artificială și învățarea automată. \n-   Pune în practică conceptele cheie incluse în unitate.\n-   Implică în AI Lab și App Lab.\n-   Explora proiectele de sfârșit de capitol. \n-   Elabora un plan de implementare a unității cu elevii tăi.\n\n**Timp sugerat:** 120 minute"
+        public-key-cryptography: {}
+        coursed-draft:
+          title: 'Fundamentele Informaticii: Cursul D'
+          description_short: Învață noțiunile de bază ale științei calculatoarelor și creează desene, povești și jocuri.
+        poetry-hoc3:
+          title: Poetry HoC v3
+        self-paced-pl-csd5-2022:
+          description_student: "Acest modul de învățare profesională este destinat să te ajute să te pregătești să predai unitatea IA și Învățarea Automată a Code.org.\n\n**În acest modul de învățare profesională, (te) vei:**\n\n-   Obține o introducere în inteligența artificială și învățarea automată. \n-   Pune în practică conceptele cheie incluse în unitate.\n-   Implică în AI Lab și App Lab.\n-   Explora proiectele de sfârșit de capitol. \n-   Elabora un plan de implementare a unității cu elevii tăi.\n\n**Timp sugerat:** 120 minute"
+          description_teacher: "Acest modul de învățare profesională este destinat să te ajute să te pregătești să predai unitatea IA și Învățarea Automată a Code.org.\n\n**În acest modul de învățare profesională, (te) vei:**\n\n-   Obține o introducere în inteligența artificială și învățarea automată. \n-   Pune în practică conceptele cheie incluse în unitate.\n-   Implică în AI Lab și App Lab.\n-   Explora proiectele de sfârșit de capitol. \n-   Elabora un plan de implementare a unității cu elevii tăi.\n\n**Timp sugerat:** 120 minute"
+        coursea-draft:
+          title: 'Fundamentele Informaticii: Cursul A'
+          description_short: O introducere în știința calculatoarelor pentru cititorii începători.
+        cspunit3:
+          description_short: Unitatea aceasta este o versiune pilot care nu mai este suportata. Poti gasi noua unitate la code.org/educate/csp.
+        applab-1hour: {}
+        coursec-draft:
+          title: 'Fundamentele Informaticii: Cursul C'
+          description_short: Învață noțiunile de bază ale științei calculatoarelor și creează desene, povești și jocuri.
+        csp-bingo-2023: {}
+        poetry-2021:
+          title: Codare cu Poezie
+        pwc: {}
+        devices-2023: {}
+        csp-pre-survey: {}
+        devices-2022:
+          title: Crearea Aplicațiilor cu Dispozitive (Circuit Playground)
+        self-paced-pl-csc-2023: {}
+        text-compression:
+          title: Comprimare de text
+        netsim:
+          title: Simulator Internet
+        explore-data-1-2021: {}
+        aiml-2022:
+          title: Modulul IA și Învățare Automată
+        csa-consumer-review-lab: {}
+        aiml-2021:
+          title: Modulul IA și Învățare Automată
+        events:
+          title: Evenimente
+          description_short: Evenimente
+          description_student: Evenimente
+          description_teacher: Evenimente
+        microbit-2023: {}
+        dance-extras:
+          title: Continuă să Dansezi (2018)
+          description_student: Mergi mai departe de prima oră cu ideile de extindere a proiectelor.
+          description_teacher: Mergi mai departe de prima oră cu ideile de extindere a proiectelor.
+        csa-software-engineering: {}
+        blockchain-2023: {}
+        codebridge-ascii: {}
+        k5-unplugged: {}
+        computer-vision: {}
+        spelling-bee-2021: {}
+        poem-art-2021:
+          title: Arta Poeziei
+        dance-extras-2019:
+          title: Continuă să dansezi
+          description_student: Mergi mai departe de prima oră cu ideile de extindere a proiectelor.
+          description_teacher: Mergi mai departe de prima oră cu ideile de extindere a proiectelor.
+        how-ai-works-2023: {}
+        counting-csc-2021:
+          title: Numără cu Laurel
+        jigsaw:
+          title: Puzzle
+        poetry-2023:
+          title: Codare cu Poezie
+        pixelation:
+          title: Pixelare
+          description_short: Creaţi imagini cu biţi şi bytes.
+          description_student: Creaţi imagini cu biţi şi bytes.
+          description_teacher: Creaţi imagini cu biţi şi bytes.
+        playlab:
+          title: Laborator de Joacă
+          description_short: Creează o poveste sau fă un joc cu Laboratorul de Joacă!
+          description_student: Creează o poveste sau fă un joc cu Laboratorul de Joacă!
+          description_teacher: Creează o poveste sau fă un joc cu Laboratorul de Joacă!
+        hello-world-soccer-2022:
+          title: 'Bunā Lume: Fotbal'
+        code-break-younger: {}
+        hello-world-food-2021: {}
+        csc-timecapsule-2023: {}
+        hello-world-animals-2021:
+          title: 'Bună Lume: Animale'
+        outbreak:
+          title: Simulator Epidemie
+          description_short: Utilizează Laboratorul Sprite pentru a programa simularea unei epidemii dintr-un virus
+          description_student: Utilizează Laboratorul Sprite pentru a programa simularea unei epidemii dintr-un virus
+          description_teacher: Utilizează Laboratorul Sprite pentru a programa simularea unei epidemii dintr-un virus
+        hello-world-space-2022:
+          title: 'Bunā Lume: Spațiu'
+        hello-world-emoji-2021: {}
+        csp3-virtual:
+          description_short: Invata bazele programarii JavaScript printr-un design usor folosind desenul.
+        hour-of-code:
+          title: Ora de Programare 2013
+          description_short: Încercați elemente de bază în informatică cu multe personaje amuzante!
+        csd-programming-with-music-lab-2025-pilot: {}
+        getting-started-2025: {}
+        facilitator-access-csaif-2025: {}
+        vpl-csp-2025: {}
+        vpl-csa-2025: {}
+        lori-sandbox-2025: {}
+        virtual-pl-csd-summer-2025: {}
+        iceage:
+          title: Laboratorul Joaca Ice Age
+          description_short: Creeaza o poveste sau un joc cu Laboratorul Joaca Ice Age!
+          description_student: Creeaza o poveste sau un joc cu Laboratorul Joaca Ice Age!
+          description_teacher: Creeaza o poveste sau un joc cu Laboratorul Joaca Ice Age!
+        coursed-2022:
+          title: "\t\nCurs D (2021)"
+          description_short: Învață despre condiții. Creează propriile opere de artă, jocuri, chiar și o petrecere dansantă.
+        coursef-2023:
+          description_short: Învățați toate conceptele din fundamentele informaticii şi creați propria dvs. artă, poveste sau joc.
+        gumball:
+          title: Laboratorul Joaca Gumball
+          description_short: Creeaza o poveste sau un joc cu Laboratorul Joaca Gumball!
+          description_student: Creeaza o poveste sau un joc cu Laboratorul Joaca Gumball!
+          description_teacher: Creeaza o poveste sau un joc cu Laboratorul Joaca Gumball!
+        infinity:
+          title: Laborator de joacă Disney Infinity
+          description_short: Folosește Laboratorul de Joacă pentru a crea o poveste sau un joc cu personaje Disney Infinity.
+          description_student: Folosește Laboratorul de Joacă pentru a crea o poveste sau un joc cu personaje Disney Infinity.
+          description_teacher: Folosește Laboratorul de Joacă pentru a crea o poveste sau un joc cu personaje Disney Infinity.
+        grade5-maker-2024: {}
+        coursef-2017:
+          title: Curs F
+          description_short: Învățați toate conceptele din fundamentele informaticii şi creați propria dvs. artă, poveste sau joc.
+          description_student: Învață să folosești diferite tipuri de bucle, evenimente, funcții și relații de condiționalitate. Analizează diverse tehnici de rezolvare a problemelor și discută despre impactul social al computerelor și al Internetului. În a doua parte a acestui curs, concepe și creează un proiect de final de curs pe care să-l partajezi cu prietenii și familia.
+          description_teacher: Învață să folosești diferite tipuri de bucle, evenimente, funcții și relații de condiționalitate. Analizează diverse tehnici de rezolvare a problemelor și discută despre impactul social al computerelor și al Internetului. În a doua parte a acestui curs, concepe și creează un proiect de final de curs pe care să-l partajezi cu prietenii și familia.
+        starwars:
+          title: 'Star Wars: Programarea unei galaxii - JavaScript'
+          description_short: Învață să programezi droizi si creează-ți propriul joc Star Wars într-o galaxie foarte îndepărtată.
+          description_student: Învață să programezi droizi si creează-ți propriul joc Star Wars într-o galaxie foarte îndepărtată.
+          description_teacher: Învață să programezi droizi si creează-ți propriul joc Star Wars într-o galaxie foarte îndepărtată.
+        hello-world-retro-2021:
+          title: 'Bună Lume: Retro'
+        pre-express-2023:
+          description_short: 'Introducere în știința calculatoarelor pentru copiii care încă nu au învățat să citească: o combinație a celor mai bune cursuri pentru grădiniță și clasa I.'
+          description_student: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+          description_teacher: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+        csc-adaptations-2023: {}
+        dance:
+          title: Petrecere Dansantă (2018)
+          description_short: Împreună cu Katy Perry, Madonna, J. Balvin, Sia, Keith Urban, Ciara și încă 25!
+        csc-mappinglandmarks-2023: {}
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: Învățați toate conceptele din fundamentele informaticii şi creați propria dvs. artă, poveste sau joc.
+        csc-ecosystems-2023: {}
+        nevada-standards-aligned-first-grade-2023:
+          description_short: O introducere în știința calculatoarelor pentru preșcolari. Asemănătoare cu Cursul A, dar cu o prezentare mai aprofundată a conceptelor.
+        nevada-standards-aligned-second-grade-2023: {}
+        code-break: {}
+        csc-bookcovers-2023: {}
+        nevada-standards-aligned-fourth-grade-2023: {}
+        csc-starquilts-2023: {}
+        hello-world-transformers-one-2024: {}
+        nevada-standards-aligned-third-grade-2023:
+          description_short: Învață despre condiții. Creează propriile opere de artă, jocuri, chiar și o petrecere dansantă.
+        sports:
+          title: Propgrameaza propriul joc sport
+          description_short: Amesteca si potriveste sporturile
+          description_student: Amesteca si potriveste sporturile
+          description_teacher: Amesteca si potriveste sporturile
+        basketball:
+          title: Realizeaza un joc de baschet
+          description_short: Realizeaza un joc de baschet
+          description_student: Realizeaza un joc de baschet
+          description_teacher: Realizeaza un joc de baschet
+        k5-ai-data-2024: {}
+        courseb-2023:
+          title: Curs B (2021)
+          description_short: O introducere în știința calculatoarelor pentru preșcolari. Asemănătoare cu Cursul A, dar cu o prezentare mai aprofundată a conceptelor.
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        coursec-2023:
+          title: Curs C (2021)
+          description_short: Învață noțiunile de bază ale științei calculatoarelor și creează desene, povești și jocuri.
+          description_student: Creează programe cu secvențiere, bucle și evenimente. Scrie-ți inițialele în format binar, studiază diferite tehnici de rezolvare a problemelor și învață cum să reacționezi la cyberbullying. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți!
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: O introducere în informatică pentru preșcolari.
+        dance-2019:
+          title: Petrecere dansantă
+          description_short: Codifică o Petrecere Dansantă pe care să le-o trimiți prietenilor. Cu participarea artiștilor Beyoncé, Harry Styles, Lizzo, Lil Nas X, Selena Gomez, muzică de la Disney „Encanto” și multe altele!
+        coursed-2023:
+          title: "\t\nCurs D (2021)"
+          description_short: Învață despre condiții. Creează propriile opere de artă, jocuri, chiar și o petrecere dansantă.
+        artist:
+          title: Artist
+          description_short: Desenează poze şi proiecte mişto cu Artistul!
+          description_student: Desenează poze şi proiecte mişto cu Artistul!
+          description_teacher: Desenează poze şi proiecte mişto cu Artistul!
+        starwarsblocks:
+          title: 'Star Wars: Programarea unei galaxii'
+          description_short: Învață să programezi droizi si creează-ți propriul joc Star Wars într-o galaxie foarte îndepărtată.
+          description_student: Învață să programezi droizi si creează-ți propriul joc Star Wars într-o galaxie foarte îndepărtată.
+          description_teacher: Învață să programezi droizi si creează-ți propriul joc Star Wars într-o galaxie foarte îndepărtată.
+        coursea-2023:
+          title: Curs A (2021)
+          description_short: O introducere în informatică pentru preșcolari.
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        coursea-2022:
+          title: Curs A (2021)
+          description_short: O introducere în informatică pentru preșcolari.
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        express-2019:
+          title: Curs expres (2019)
+          description_short: 'O introducere în știința calculatoarelor: o combinație a celor mai bune programe pentru școala elementară destinate elevilor mai mari.'
+          description_student: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+          description_teacher: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+        music-intro-2024:
+          description_short: Introducere în Music Lab.
+        devices-2024: {}
+        minecraft:
+          title: Minecraft Designer
+          description_short: Programeaza animale şi alte creaturi Minecraft în propria ta versiune a jocului.
+          description_student: Programeaza animale şi alte creaturi Minecraft în propria ta versiune a jocului.
+          description_teacher: Programeaza animale şi alte creaturi Minecraft în propria ta versiune a jocului.
+        microbit-2024: {}
+        dance-ai-2023: {}
+        music-tutorial-2024:
+          title: Tutorial Music Lab
+          description_short: În această lecție captivantă, elevii folosesc Music Lab pentru a dezvolta abilități de programare, a compune melodii și a conecta tehnologia cu creativitatea.
+          description_student: În această lecție captivantă, elevii folosesc Music Lab pentru a dezvolta abilități de programare, a compune melodii și a conecta tehnologia cu creativitatea.
+          description_teacher: În această lecție captivantă și interactivă, elevii vor pătrunde în lumea creației muzicale prin programare. Folosind Music Lab, un mediu de dezvoltare integrat bazat pe blocuri (IDE), cursanții vor descoperi puterea programării pentru a-și crea propriile sunete unice, de a compune melodii și de a interpreta muzică live. Până la sfârșitul acestei lecții, elevii nu numai că vor dezvolta abilități fundamentale de programare, ci și o apreciere pentru conexiunea dintre muzică și tehnologie. Toate abilitățile pe care le vor învața în acest tutorial îi vor pregăti pentru succes atunci când vor ajunge la [Proiectul Music Lab] [0], care este un spațiu deschis pentru ca elevii să creeze orice melodie își doresc!
+        coursef-2021:
+          title: Curs F (2021)
+          description_short: Învățați toate conceptele din fundamentele informaticii şi creați propria dvs. artă, poveste sau joc.
+        hero:
+          title: 'Minecraft: Călătoria eroului'
+          description_student: Minecraft s-a întors pentru Ora de Codare cu o activitate nou-nouță! Călătorie prin Minecraft cu cod.
+          description_teacher: Minecraft s-a întors pentru Ora de Codare cu o activitate nou-nouță! Călătorie prin Minecraft cu cod.
+        applab-intro:
+          title: Introducere în App Lab
+        oceans:
+          title: IA pentru Oceane
+        express-2022:
+          description_short: 'O introducere în știința calculatoarelor: o combinație a celor mai bune programe pentru școala elementară destinate elevilor mai mari.'
+          description_student: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+          description_teacher: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+        frozen:
+          title: Programati cu Anna și Elsa
+          description_short: Hai să ne folosim de cod pentru a le alătura pe Anna şi Elsa în explorarea magiei şi frumuseţii de gheaţă.
+          description_student: Hai să folosim programarea pentru a ne alătura Annei şi Elsei în timp ce explorează magia şi frumuseţea gheței. Veţi crea fulgi de zăpadă şi modele ca la patinaj şi veți face un paradis de iarnă, pe care apoi veți putea să-l distribuiți prietenilor!
+          description_teacher: Hai să folosim programarea pentru a ne alătura Annei şi Elsei în timp ce explorează magia şi frumuseţea gheței. Veţi crea fulgi de zăpadă şi modele ca la patinaj şi veți face un paradis de iarnă, pe care apoi veți putea să-l distribuiți prietenilor!
+        express-2023:
+          description_short: 'O introducere în știința calculatoarelor: o combinație a celor mai bune programe pentru școala elementară destinate elevilor mai mari.'
+          description_student: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+          description_teacher: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+        aquatic:
+          title: 'Minecraft: Voiaj Acvatic'
+          description_short: Folosește-ți creativitatea și abilitățile de rezolvare a problemelor pentru a explora și construi lumi subacvatice cu ajutorul codurilor!
+        course4:
+          title: Curs 4
+          description_short: Elevii care aleg cursul 4 ar trebui să fi parcurs cursurile 2 și 3.
+          description_student: Curs 4 este conceput pentru studenții care au terminat cursurile de 2 și 3. Studenții vor învață cum să abordeze puzzle-uri de complexități sporite prin combinarea mai multor concepte atunci când rezolvarea fiecare provocare. Până la terminarea acestui curs, elevii vor creea programe care să pună in evidenta aptitudini multiple, inclusiv bucle pentru și funcții cu parametri. Recomandat pentru clasele 4-8.
+          description_teacher: Curs 4 este conceput pentru studenții care au terminat cursurile de 2 și 3. Studenții vor învață cum să abordeze puzzle-uri de complexități sporite prin combinarea mai multor concepte atunci când rezolvarea fiecare provocare. Până la terminarea acestui curs, elevii vor creea programe care să pună in evidenta aptitudini multiple, inclusiv bucle pentru și funcții cu parametri. Recomandat pentru clasele 4-8.
+        coursee-2021:
+          title: "\t\nCurs E (2021)"
+        elem-game-design-2024: {}
+        csp5-virtual:
+          title: Programare Influențată de Evenimente în Laboratorul pentru Aplicații
+        flappy:
+          title: Codul Flappy
+          description_short: Creeaza propriul joc Flappy in mai putin de 10 minute!
+          description_student: Vrei să programezi propriul joc în mai puţin de 10 minute? Încearcă lecția noastră Codul Flappy!
+          description_teacher: Vrei să programezi propriul joc în mai puţin de 10 minute? Încearcă lecția noastră Codul Flappy!
+        mc:
+          title: Minecraft Adventurer
+          description_short: Exploreaza o lume Minecraft prin cod.
+          description_student: Utilizeaza blocuri de cod pentru a-l lua pe Steve sau Alex intr-o aventura in acest univers Minecraft.
+          description_teacher: Utilizeaza blocuri de cod pentru a-l lua pe Steve sau Alex intr-o aventura in acest univers Minecraft.
+        pre-express-2021:
+          description_short: 'Introducere în știința calculatoarelor pentru copiii care încă nu au învățat să citească: o combinație a celor mai bune cursuri pentru grădiniță și clasa I.'
+          description_student: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+          description_teacher: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+        course3:
+          title: Cursul 3
+          description_short: Cursul 3 este un continuarea cursului 2.
+          description_student: Cursul 3 este conceput pentru elevii care au parcurs cursul 2. Elevii vor aprofunda subiectele introduse în cursurile anterioare, pentru a le adapta la soluţii pentru probleme mai complexe de programare. La sfârşitul acestui curs, elevii vor crea povești și jocuri interactive, pe care le pot distribui oricui. Recomandat claselor 4-5.
+          description_teacher: Cursul 3 este conceput pentru elevii care au parcurs cursul 2. Elevii vor aprofunda subiectele introduse în cursurile anterioare, pentru a le adapta la soluţii pentru probleme mai complexe de programare. La sfârşitul acestui curs, elevii vor crea povești și jocuri interactive, pe care le pot distribui oricui. Recomandat claselor 4-5.
+        music-jam-2024:
+          description_teacher: 'Aduceți muzica și codificarea împreună cu tutorialul nostru Music Lab: Jam Session! În această activitate distractivă, auto-ghidată, elevii remixează piese de la artiști populari precum Sabrina Carpenter, Lady Gaga și Shakira, învățând elementele de bază ale codificării, cum ar fi secvențierea și funcțiile, în timp ce explorează crearea ritmului bazat pe AI. Perfect pentru a stârni creativitatea și încrederea!'
+        coursed-2021:
+          title: "\t\nCurs D (2021)"
+          description_short: Învață despre condiții. Creează propriile opere de artă, jocuri, chiar și o petrecere dansantă.
+        courseb-2021:
+          title: Curs B (2021)
+          description_short: O introducere în știința calculatoarelor pentru preșcolari. Asemănătoare cu Cursul A, dar cu o prezentare mai aprofundată a conceptelor.
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        coursea-2021:
+          title: Curs A (2021)
+          description_short: O introducere în informatică pentru preșcolari.
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        coursec-2021:
+          title: Curs C (2021)
+          description_short: Învață noțiunile de bază ale științei calculatoarelor și creează desene, povești și jocuri.
+          description_student: Creează programe cu secvențiere, bucle și evenimente. Scrie-ți inițialele în format binar, studiază diferite tehnici de rezolvare a problemelor și învață cum să reacționezi la cyberbullying. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți!
+        course2:
+          title: Cursul 2
+          description_short: Cursul 2 este conceput pentru elevii care pot citi.
+          description_student: Cursul 2 este conceput pentru elevii care pot citi şi nu au nici o experienţă anterioară de programare. În acest curs elevii vor crea programe pentru a rezolva probleme şi vor dezvolta jocuri sau poveşti interactive pe care le pot distribui. Recomandat pentru clasele 2-5.
+          description_teacher: Cursul 2 este conceput pentru elevii care pot citi şi nu au nici o experienţă anterioară de programare. În acest curs elevii vor crea programe pentru a rezolva probleme şi vor dezvolta jocuri sau poveşti interactive pe care le pot distribui. Recomandat pentru clasele 2-5.
+        csd3-virtual:
+          title: Introducere în Ritm Propriu în Laboratorul de Jocuri
+        course1:
+          title: Curs 1
+          description_short: Incepet Cursul 1 pentru incepatori.
+          description_student: Cursul 1 este proiectat pentru a permite cititorilor începători să creeze programe de calculator, care îi vor ajuta să înveţe să colaboreze cu alții, să-și dezvolte abilităţile de rezolvare a problemelor şi să persevereze prin sarcini dificile. Până la sfârşitul acestui curs, elevii vor crea propriul joc sau poveste personalizate, pe care îl/o pot distribui. Recomandat pentru clasa 1.
+          description_teacher: Cursul 1 este proiectat pentru a permite cititorilor începători să creeze programe de calculator, care îi vor ajuta să înveţe să colaboreze cu alții, să-și dezvolte abilităţile de rezolvare a problemelor şi să persevereze prin sarcini dificile. Până la sfârşitul acestui curs, elevii vor crea propriul joc sau poveste personalizate, pe care îl/o pot distribui. Recomandat pentru clasa 1.
+        coursef-2024:
+          description_short: Învățați toate conceptele din fundamentele informaticii şi creați propria dvs. artă, poveste sau joc.
+        pre-express-2024:
+          description_short: 'Introducere în știința calculatoarelor pentru copiii care încă nu au învățat să citească: o combinație a celor mai bune cursuri pentru grădiniță și clasa I.'
+          description_student: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+          description_teacher: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+        20-hour:
+          title: Introducere accelerată a cursului de informatică
+          description_short: Acest curs de 20 de ore acopera elementele de baza in informatica si concepte de programare in cadrul cursurilor 2-4.
+          description_student: Acest curs de 20 de ore prezintă concepte de bază din informatică şi programare. Cursul este creat pentru utilizarea în săli de clasă pentru clasele K-8, dar este distractiv de învăţat la toate vârstele.
+          description_teacher: Acest curs de 20 de ore prezintă concepte de bază din informatică şi programare. Cursul este creat pentru utilizarea în săli de clasă pentru clasele K-8, dar este distractiv de învăţat la toate vârstele.
+        express-2021:
+          description_short: 'O introducere în știința calculatoarelor: o combinație a celor mai bune programe pentru școala elementară destinate elevilor mai mari.'
+          description_student: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+          description_teacher: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+        coursec-2024:
+          description_short: Învață noțiunile de bază ale științei calculatoarelor și creează desene, povești și jocuri.
+          description_student: Creează programe cu secvențiere, bucle și evenimente. Scrie-ți inițialele în format binar, studiază diferite tehnici de rezolvare a problemelor și învață cum să reacționezi la cyberbullying. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți!
+        courseb-2024:
+          description_short: O introducere în știința calculatoarelor pentru preșcolari. Asemănătoare cu Cursul A, dar cu o prezentare mai aprofundată a conceptelor.
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        coursed-2024:
+          description_short: Învață despre condiții. Creează propriile opere de artă, jocuri, chiar și o petrecere dansantă.
+        coursea-2024:
+          description_short: O introducere în informatică pentru preșcolari.
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        express-2024:
+          description_short: 'O introducere în știința calculatoarelor: o combinație a celor mai bune programe pentru școala elementară destinate elevilor mai mari.'
+          description_student: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+          description_teacher: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+        hourofcode:
+          title: Labirint Clasic
+          description_short: Încercați elemente de bază în informatică cu multe personaje amuzante!
+          description_student: Încercaţi bazele informaticii cu personaje din Angry Birds, Plants vs Zombies şi Scrat din Ice Age!
+          description_teacher: Încercaţi bazele informaticii cu personaje din Angry Birds, Plants vs Zombies şi Scrat din Ice Age!
+        coursea-2018:
+          title: "\t\nCurs A (2018)"
+          description_short: O introducere în informatică pentru preșcolari.
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+          description_teacher: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        coursee-2018:
+          title: Curs E (2018)
+          description_short: Recapitulează conceptele din Cursurile C și D, apoi treci mai departe la învățarea funcțiilor.
+          description_student: Începe să scrii cod cu algoritmi, bucle, relații de condiționalitate și evenimente, după care vei trece la funcții. În a doua parte a acestui curs, concepe și creează un proiect de final de curs pe care să-l partajezi cu prietenii și familia.
+          description_teacher: Începe să scrii cod cu algoritmi, bucle, relații de condiționalitate și evenimente, după care vei trece la funcții. În a doua parte a acestui curs, concepe și creează un proiect de final de curs pe care să-l partajezi cu prietenii și familia.
+        coursed-2018:
+          title: Curs D (2018)
+          description_short: Învață despre condiții și creează propriile opere de artă sau jocuri.
+          description_student: Elevii învață despre bucle imbricate, bucle while, relații de condiționalitate și evenimente. În afară de cod, elevii vor învăța și despre Cetățenia digitală.
+          description_teacher: Elevii învață despre bucle imbricate, bucle while, relații de condiționalitate și evenimente. În afară de cod, elevii vor învăța și despre Cetățenia digitală.
+        coursef-2019:
+          title: Curs F (2019)
+          description_short: Învățați toate conceptele din fundamentele informaticii şi creați propria dvs. artă, poveste sau joc.
+          description_student: Învață să folosești diferite tipuri de bucle, evenimente, funcții și relații de condiționalitate. Analizează diverse tehnici de rezolvare a problemelor și discută despre impactul social al computerelor și al Internetului. În a doua parte a acestui curs, concepe și creează un proiect de final de curs pe care să-l partajezi cu prietenii și familia.
+          description_teacher: Învață să folosești diferite tipuri de bucle, evenimente, funcții și relații de condiționalitate. Analizează diverse tehnici de rezolvare a problemelor și discută despre impactul social al computerelor și al Internetului. În a doua parte a acestui curs, concepe și creează un proiect de final de curs pe care să-l partajezi cu prietenii și familia.
+        courseb-2019:
+          title: Curs B (2019)
+          description_short: O introducere în știința calculatoarelor pentru preșcolari. Asemănătoare cu Cursul A, dar cu o prezentare mai aprofundată a conceptelor.
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+          description_teacher: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        coursec-2019:
+          title: Curs C (2019)
+          description_short: Învață noțiunile de bază ale științei calculatoarelor și creează desene, povești și jocuri.
+          description_student: Creează programe cu secvențiere, bucle și evenimente. Scrie-ți inițialele în format binar, studiază diferite tehnici de rezolvare a problemelor și învață cum să reacționezi la cyberbullying. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți!
+          description_teacher: Creează programe cu secvențiere, bucle și evenimente. Scrie-ți inițialele în format binar, studiază diferite tehnici de rezolvare a problemelor și învață cum să reacționezi la cyberbullying. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți!
+        coursee-2019:
+          title: Curs E (2019)
+          description_short: Recapitulează conceptele din Cursurile C și D, apoi treci mai departe la învățarea funcțiilor.
+          description_student: Începe să scrii cod cu algoritmi, bucle, relații de condiționalitate și evenimente, după care vei trece la funcții. În a doua parte a acestui curs, concepe și creează un proiect de final de curs pe care să-l partajezi cu prietenii și familia.
+          description_teacher: Începe să scrii cod cu algoritmi, bucle, relații de condiționalitate și evenimente, după care vei trece la funcții. În a doua parte a acestui curs, concepe și creează un proiect de final de curs pe care să-l partajezi cu prietenii și familia.
+        coursef-2018:
+          title: Curs F (2018)
+          description_short: Învățați toate conceptele din fundamentele informaticii şi creați propria dvs. artă, poveste sau joc.
+          description_student: Învață să folosești diferite tipuri de bucle, evenimente, funcții și relații de condiționalitate. Analizează diverse tehnici de rezolvare a problemelor și discută despre impactul social al computerelor și al Internetului. În a doua parte a acestui curs, concepe și creează un proiect de final de curs pe care să-l partajezi cu prietenii și familia.
+          description_teacher: Învață să folosești diferite tipuri de bucle, evenimente, funcții și relații de condiționalitate. Analizează diverse tehnici de rezolvare a problemelor și discută despre impactul social al computerelor și al Internetului. În a doua parte a acestui curs, concepe și creează un proiect de final de curs pe care să-l partajezi cu prietenii și familia.
+        coursec-2018:
+          title: Curs C (2018)
+          description_short: Învață noțiunile de bază ale științei calculatoarelor și creează desene, povești și jocuri.
+          description_student: Creează programe cu secvențiere, bucle și evenimente. Scrie-ți inițialele în format binar, studiază diferite tehnici de rezolvare a problemelor și învață cum să reacționezi la cyberbullying. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți!
+          description_teacher: Creează programe cu secvențiere, bucle și evenimente. Scrie-ți inițialele în format binar, studiază diferite tehnici de rezolvare a problemelor și învață cum să reacționezi la cyberbullying. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți!
+        coursed-2019:
+          title: Curs D (2019)
+          description_short: Învață despre condiții. Creează propriile opere de artă, jocuri, chiar și o petrecere dansantă.
+          description_student: Elevii învață despre bucle, relații de condiționalitate și evenimente. În afară de cod, elevii vor învăța și despre Cetățenia digitală.
+          description_teacher: Elevii învață despre bucle, relații de condiționalitate și evenimente. În afară de cod, elevii vor învăța și despre Cetățenia digitală.
+        coursef-2020:
+          title: Curs F (2020)
+          description_short: Învățați toate conceptele din fundamentele informaticii şi creați propria dvs. artă, poveste sau joc.
+          description_student: Învață să folosești diferite tipuri de bucle, evenimente, funcții și relații de condiționalitate. Analizează diverse tehnici de rezolvare a problemelor și discută despre impactul social al computerelor și al Internetului. În a doua parte a acestui curs, concepe și creează un proiect de final de curs pe care să-l partajezi cu prietenii și familia.
+          description_teacher: Învață să folosești diferite tipuri de bucle, evenimente, funcții și relații de condiționalitate. Analizează diverse tehnici de rezolvare a problemelor și discută despre impactul social al computerelor și al Internetului. În a doua parte a acestui curs, concepe și creează un proiect de final de curs pe care să-l partajezi cu prietenii și familia.
+        courseb-2018:
+          title: Curs B (2018)
+          description_short: O introducere în știința calculatoarelor pentru preșcolari. Asemănătoare cu Cursul A, dar cu o prezentare mai aprofundată a conceptelor.
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+          description_teacher: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        coursea-2019:
+          title: Curs A (2019)
+          description_short: O introducere în informatică pentru preșcolari.
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+          description_teacher: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        coursee-2020:
+          title: Curs E (2020)
+          description_short: Recapitulează conceptele din Cursurile C și D, apoi treci mai departe la învățarea funcțiilor.
+          description_student: Începe să scrii cod cu algoritmi, bucle, relații de condiționalitate și evenimente, după care vei trece la funcții. În a doua parte a acestui curs, concepe și creează un proiect de final de curs pe care să-l partajezi cu prietenii și familia.
+          description_teacher: Începe să scrii cod cu algoritmi, bucle, relații de condiționalitate și evenimente, după care vei trece la funcții. În a doua parte a acestui curs, concepe și creează un proiect de final de curs pe care să-l partajezi cu prietenii și familia.
+        coursed-2020:
+          title: Curs D (2020)
+          description_short: Învață despre condiții. Creează propriile opere de artă, jocuri, chiar și o petrecere dansantă.
+          description_student: Elevii învață despre bucle, relații de condiționalitate și evenimente. În afară de cod, elevii vor învăța și despre Cetățenia digitală.
+          description_teacher: Elevii învață despre bucle, relații de condiționalitate și evenimente. În afară de cod, elevii vor învăța și despre Cetățenia digitală.
+        coursea-2017:
+          title: Curs A
+          description_short: O introducere în informatică pentru preșcolari.
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+          description_teacher: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        coursee-2017:
+          title: Curs E
+          description_short: Acoperiți rapid concepte în cursul C & D şi apoi mergeți mai departe cu funcţii.
+          description_student: Începe să scrii cod cu algoritmi, bucle, relații de condiționalitate și evenimente, după care vei trece la funcții. În a doua parte a acestui curs, concepe și creează un proiect de final de curs pe care să-l partajezi cu prietenii și familia.
+          description_teacher: Începe să scrii cod cu algoritmi, bucle, relații de condiționalitate și evenimente, după care vei trece la funcții. În a doua parte a acestui curs, concepe și creează un proiect de final de curs pe care să-l partajezi cu prietenii și familia.
+        coursef-2022:
+          description_short: Învățați toate conceptele din fundamentele informaticii şi creați propria dvs. artă, poveste sau joc.
+        courseb-2017:
+          title: Curs B
+          description_short: O introducere în informatică pentru preșcolari. (Similar cu cursul A, dar cu mai multă varietate pentru elevii mai în vârstă.)
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+          description_teacher: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        coursec-2017:
+          title: Curs C
+          description_short: Învață noțiunile de bază ale științei calculatoarelor și creează desene, povești și jocuri.
+          description_student: Creează programe cu secvențiere, bucle și evenimente. Scrie-ți inițialele în format binar, studiază diferite tehnici de rezolvare a problemelor și învață cum să reacționezi la cyberbullying. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți!
+          description_teacher: Creează programe cu secvențiere, bucle și evenimente. Scrie-ți inițialele în format binar, studiază diferite tehnici de rezolvare a problemelor și învață cum să reacționezi la cyberbullying. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți!
+        coursed-2017:
+          title: Curs D
+          description_short: Acoperiți rapid conceptele din cursul C, apoi mergeți mai departe cu algoritmi, bucle imbricate, condiționări și multe altele.
+          description_student: Află noi concepte de programare, inclusiv algoritmi, bucle imbricate, bucle „while”, relații de condiționalitate și evenimente. Participă la o prezentare introductivă a Cetățeniei digitale înainte de a-ți crea propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+          description_teacher: Află noi concepte de programare, inclusiv algoritmi, bucle imbricate, bucle „while”, relații de condiționalitate și evenimente. Participă la o prezentare introductivă a Cetățeniei digitale înainte de a-ți crea propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        courseb-2022:
+          title: Curs B (2021)
+          description_short: O introducere în știința calculatoarelor pentru preșcolari. Asemănătoare cu Cursul A, dar cu o prezentare mai aprofundată a conceptelor.
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        courseb-2020:
+          title: Curs B (2020)
+          description_short: O introducere în știința calculatoarelor pentru preșcolari. Asemănătoare cu Cursul A, dar cu o prezentare mai aprofundată a conceptelor.
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+          description_teacher: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        coursec-2020:
+          title: Curs C (2020)
+          description_short: Învață noțiunile de bază ale științei calculatoarelor și creează desene, povești și jocuri.
+          description_student: Creează programe cu secvențiere, bucle și evenimente. Scrie-ți inițialele în format binar, studiază diferite tehnici de rezolvare a problemelor și învață cum să reacționezi la cyberbullying. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți!
+          description_teacher: Creează programe cu secvențiere, bucle și evenimente. Scrie-ți inițialele în format binar, studiază diferite tehnici de rezolvare a problemelor și învață cum să reacționezi la cyberbullying. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți!
+        coursec-2022:
+          title: Curs C (2021)
+          description_short: Învață noțiunile de bază ale științei calculatoarelor și creează desene, povești și jocuri.
+          description_student: Creează programe cu secvențiere, bucle și evenimente. Scrie-ți inițialele în format binar, studiază diferite tehnici de rezolvare a problemelor și învață cum să reacționezi la cyberbullying. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți!
+        coursea-2020:
+          title: Curs A (2020)
+          description_short: O introducere în informatică pentru preșcolari.
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+          description_teacher: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        course-e-2018: {}
+        course-f-2018: {}
+        coursef-2022-pilot:
+          description_short: Învățați toate conceptele din fundamentele informaticii şi creați propria dvs. artă, poveste sau joc.
+        coursec-maker-2024: {}
+        coursed-maker-2024: {}
+        coursee-maker-2024: {}
+        coursef-maker-2024: {}
+        music-intro-elementary-2024:
+          title: Music Lab - Începători
+          description_short: O introducere în Music Lab pentru copii de vârstă mică.
+          description_teacher: Lucru în progres.
+        pilot-coursec-maker-2024: {}
+        pilot-coursed-maker-2024: {}
+        pilot-coursee-maker-2024: {}
+        music-onboard:
+          title: Music Lab Intro
+        programming-with-music-lab-2024: {}
+        pilot-k5-ai: {}
+        pilot-k5-game-design: {}
+        pilot-coursef-maker-2024: {}
+        pre-express-2017:
+          title: Curs Rapid Preșcolar
+          description_short: 'Introducere în știința calculatoarelor pentru copiii care încă nu au învățat să citească: o combinație a celor mai bune cursuri pentru grădiniță și clasa I.'
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+          description_teacher: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        pre-express-2018:
+          title: Curs expres pentru preșcolari (2018)
+          description_short: 'Introducere în știința calculatoarelor pentru copiii care încă nu au învățat să citească: o combinație a celor mai bune cursuri pentru grădiniță și clasa I.'
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+          description_teacher: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        pre-express-2020:
+          title: Curs expres pentru preșcolari (2020)
+          description_short: 'Introducere în știința calculatoarelor pentru copiii care încă nu au învățat să citească: o combinație a celor mai bune cursuri pentru grădiniță și clasa I.'
+          description_student: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+          description_teacher: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+        express-2017:
+          title: Curs Expres
+          description_short: 'O introducere în știința calculatoarelor: o combinație a celor mai bune programe pentru școala elementară destinate elevilor mai mari.'
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+          description_teacher: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        grade3-maker-2024: {}
+        express-2018:
+          title: Curs Expres
+          description_short: 'O introducere în știința calculatoarelor: o combinație a celor mai bune programe pentru școala elementară destinate elevilor mai mari.'
+          description_student: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+          description_teacher: Învață noțiunile de bază ale științei calculatoarelor și siguranței pe Internet. La sfârșitul cursului, creează-ți propriul joc sau propria poveste pe care să le partajezi cu ceilalți.
+        grade4-maker-2024: {}
+        grade2-maker-2024: {}
+        pre-express-2022:
+          description_short: 'Introducere în știința calculatoarelor pentru copiii care încă nu au învățat să citească: o combinație a celor mai bune cursuri pentru grădiniță și clasa I.'
+          description_student: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+          description_teacher: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+        pilot-elem-music-lab: {}
+        pre-express-2019:
+          title: Curs expres pentru preșcolari (2019)
+          description_short: 'Introducere în știința calculatoarelor pentru copiii care încă nu au învățat să citească: o combinație a celor mai bune cursuri pentru grădiniță și clasa I.'
+          description_student: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+          description_teacher: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+        express-2020:
+          title: Curs Expres (2020)
+          description_short: 'O introducere în știința calculatoarelor: o combinație a celor mai bune programe pentru școala elementară destinate elevilor mai mari.'
+          description_student: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+          description_teacher: Învață știința calculatoarelor în ritmul tău cu ajutorul lecțiilor de mai jos! Învață să scrii programe pentru computer, să îți dezvolți abilitățile de rezolvare a problemelor și participă la provocări distractive! Creează jocuri și proiecte creative pe care să le partajezi cu prietenii, familia și profesorii tăi.
+        introduction-to-programming-in-music-lab-for-elementary: {}
+        facilitator-access-2-csaif-2025: {}
+        vpl-csd-2025: {}
+        self-paced-pl-csd-unit1-2025: {}
+        self-paced-pl-csd-unit2-2025:
+          title: Predarea Dezvoltării Web
+        self-paced-pl-csd-unit3-2025: {}
+        self-paced-pl-csd-unit4-2025: {}
+        self-paced-pl-csd-unit5-2025: {}
+        self-paced-pl-physical-computing-2025: {}
+        self-paced-pl-microbit-2025: {}
+        self-paced-pl-aiml-2025: {}
+        pl-csd-summer-2025: {}
+        faciliators-ea-pl-python-2025: {}
+        self-paced-pl-csa-2025: {}
+        self-paced-pl-k5-2025: {}
+        career-journey-pilot-a: {}
+        career-journey-pilot-b: {}
+        ui-test-unnumbered-lessons: {}
+        coursea-2025:
+          title: Curs A
+        courseb-2025:
+          title: Curs B
+        coursec-2025:
+          title: Curs C
+        coursed-2025:
+          title: Curs D
+        coursee-2025:
+          title: Curs E
+        coursef-2025:
+          title: Curs F
+        express-2025:
+          title: Expres
+        pre-express-2025: {}
+        self-paced-pl-ai-foundations-2025: {}
+        teaching-k5-music-lab-2025: {}
+        virtual-pl-csp-summer-2025: {}
+        codechella2025: {}
+        virtual-pl-csa-summer-2025: {}
+        python-madlibs: {}
+        aif-testing-modularity-2025: {}
+        tess-testing-coding-with-music-2025: {}
+        teaching-csd-unit2-2025:
+          title: Predarea Dezvoltării Web
+        teaching-csd-unit3-2025:
+          title: Pregătire pentru Predarea Animații și Jocuri Interactive
+          description_student: "Acest modul de învățare profesională este conceput să te ajute să te pregătești pentru predarea unitatea de Animații și Jocuri Interactive de la Code.org. \n\n**În acest modul de învățare profesională, vei:**\n\n-   Obține o introducere în Animații și Jocuri Interactive.\n-   Practica conceptele cheie incluse în unitate.\n-   Te vei implica în Game Lab.\n-   Explora proiectele de sfârșit de capitol.\n\n**Timp sugerat:** 120 de minute"
+          description_teacher: "Acest modul de învățare profesională este conceput să te ajute să te pregătești pentru predarea unitatea de Animații și Jocuri Interactive de la Code.org. \n\n**În acest modul de învățare profesională, vei:**\n\n-   Obține o introducere în Animații și Jocuri Interactive.\n-   Practica conceptele cheie incluse în unitate.\n-   Te vei implica în Game Lab.\n-   Explora proiectele de sfârșit de capitol.\n\n**Timp sugerat:** 120 de minute"
+        teaching-csd-unit4-2025: {}
+        sandbox-java-pl: {}
+        foundations-of-ai-programming-2025: {}
+        insights-from-data-and-ai-2025: {}
+        the-fabric-of-the-internet-and-ai-2025: {}
+        ai-and-the-systems-that-power-it-2025: {}
+        cybersecurity-and-global-impacts-2025: {}
+        problem-solving-with-ai-2025: {}
+        python-adlibs: {}
+        teaching-ai-foundations-2025: {}
+        teaching-ai-systems-that-power-it-2025: {}
+        teaching-cyber-and-global-impacts-2025: {}
+        teaching-insights-from-data-and-ai-2025: {}
+        teaching-problem-solving-with-ai-2025: {}
+        ui-test-course-2017: {}
+        ui-test-course-2019: {}
+        design-process-2025: {}
+        microbit-2025: {}
+        devices-2025: {}
+        original-allthethings-course: {}
+        allthelessonplans: {}
+        original-allthettsthings-course: {}
+        ui-test-original-course-2017: {}
+        ui-test-original-course-2019: {}
+        ui-test-versioned-script-2017: {}
+        ui-test-versioned-script-2019: {}
+        facilitator-onboarding-2025:
+          title: Introducere pentru facilitatori
+        facilitator-training-2025: {}
+        foundations-generative-ai-unplugged: {}
+        ai-powered-threats-and-defenses-2025: {}
+        musiclab-instructions-bash: {}
+        teaching-ai-powered-theats-and-defenses-2025: {}
+        csp3-research-mxghyt:
+          description_short: Invata bazele programarii JavaScript printr-un design usor folosind desenul.
+        sb-chardev-v1: {}
+        hoai2025-dev: {}
+        hoai-dance-pilot1: {}
+        pl-sandbox-aif-sem-2: {}
+        artificial-intelligence-foundations-v2-2025: {}
+        hoai-dance-pilot2-course: {}
+        hoai-dance-pilot3: {}
+        hoai-dance-pilot4: {}
+        dani-test: {}
+        pilot5: {}
+        hoai-dance-5: {}
+        sandbox-hoai-pl: {}
+        hoai-pilot-6: {}
+        foundations-of-ai-programming-tutor-pilot-2025: {}
+        hoai-pilot-7: {}
+        teaching-ai-foundations-semester2-2025: {}
+        mix-move-ai-2025: {}
+        mix-move-ai-educators-2025: {}
+    resources:
+      curriculum/csd/2017:
+        name: Curriculum
+      teacher_forum_6/csd/2017:
+        name: Forum profesori
+      curriculum/csd/2018:
+        name: Curriculum
+      teacher_forum_6/csd/2018:
+        name: Forum profesori
+      curriculum/csd/2019:
+        name: Curriculum
+      teacher_forum/csd/2019:
+        name: Forum profesori
+      curriculum/csd/2020:
+        name: Curriculum
+      teacher_forum/csd/2020:
+        name: Forum profesori
+      getting_started_with_csd/csd/2021:
+        name: Cum să Începi cu CSD

@@ -1,0 +1,65 @@
+{
+  "sl-SI": {
+    "data": {
+      "course_offerings": {
+        "algebra": {
+          "display_name": "Računalništvo v računstvu"
+        },
+        "artist": {
+          "display_name": "Umetnik"
+        },
+        "course1": {
+          "display_name": "Tečaj 1"
+        },
+        "course2": {
+          "display_name": "Tečaj 2"
+        },
+        "course3": {
+          "display_name": "Tečaj 3"
+        },
+        "course4": {
+          "display_name": "Tečaj 4"
+        },
+        "csp": {
+          "display_name": "AP® računalniški principi"
+        },
+        "edit-code": {
+          "display_name": "Uredi kodo"
+        },
+        "flappy": {
+          "display_name": "Program za Plahutača (Flappyja)"
+        },
+        "frozen": {
+          "display_name": "Frozen (Ledeno kraljestvo) z Ano in Elso"
+        },
+        "halloween": {
+          "display_name": "noč čarovnic"
+        },
+        "hourofcode": {
+          "display_name": "Klasičen labirint"
+        },
+        "jigsaw": {
+          "display_name": "Sestavljanka"
+        },
+        "mc": {
+          "display_name": "Minecraft Pustolovec"
+        },
+        "minecraft": {
+          "display_name": "Minecraft Oblikovalec"
+        },
+        "playlab": {
+          "display_name": "Play Lab"
+        },
+        "soccer": {
+          "display_name": "nogomet"
+        },
+        "step": {
+          "display_name": "korak"
+        },
+        "valentine": {
+          "display_name": "valentin"
+        }
+      }
+    }
+  }
+}

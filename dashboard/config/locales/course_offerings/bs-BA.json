@@ -1,0 +1,74 @@
+{
+  "bs-BA": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "20-satni Uvodni Kurs"
+        },
+        "algebra": {
+          "display_name": "Računarstvo u Algebri"
+        },
+        "artist": {
+          "display_name": "Umjetnik"
+        },
+        "course1": {
+          "display_name": "Kurs 1"
+        },
+        "course2": {
+          "display_name": "Kurs 2"
+        },
+        "course3": {
+          "display_name": "Kurs 3"
+        },
+        "course4": {
+          "display_name": "Kurs 4"
+        },
+        "csd": {
+          "display_name": "Otkrića računarske nauke"
+        },
+        "csp": {
+          "display_name": "Principi računarske nauke"
+        },
+        "dance-unplugged": {
+          "display_name": "Plesna zabava bez granica"
+        },
+        "edit-code": {
+          "display_name": "Uredi kôd"
+        },
+        "flappy": {
+          "display_name": "Flappy kôd"
+        },
+        "frozen": {
+          "display_name": "Programiraj sa Anna i Elsa"
+        },
+        "gumball": {
+          "display_name": "Slatkiši Play Lab"
+        },
+        "hourofcode": {
+          "description": "Isprobaj osnove računarstva sa karakterima kao što su Angry Birds, Plants vs. Zombies i Scrat iz Ice Age!"
+        },
+        "iceage": {
+          "display_name": "Ledeno doba Play Lab"
+        },
+        "infinity": {
+          "display_name": "Disney Beskonačni Laboratorij Igranja"
+        },
+        "jigsaw": {
+          "display_name": "Slagalica"
+        },
+        "pixelation": {
+          "display_name": "Pikselizacija"
+        },
+        "playlab": {
+          "display_name": "Play Lab"
+        },
+        "soccer": {
+          "display_name": "nogomet"
+        },
+        "step": {
+          "display_name": "korak"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "mn-MN": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "КШУ-ны хичээлийн хурдасгасан танилцуулга"
+        },
+        "algebra": {
+          "display_name": "Компьютерын шинжлэх ухаан Алгебрт"
+        },
+        "algebrab": {
+          "display_name": "Алгебр дахь компьютерийн шинжлэх ухаан: Хичээл В"
+        },
+        "allthethingscourse": {
+          "display_name": "бүхзүйлийнхичээл"
+        },
+        "andrea-test": {
+          "display_name": "andrea-тест"
+        },
+        "applab-intro": {
+          "display_name": "Апп Лаб-н танилцуулга"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Усны аялал"
+        },
+        "artist": {
+          "display_name": "Зураач"
+        },
+        "course1": {
+          "display_name": "Хичээл 1"
+        },
+        "course2": {
+          "display_name": "Хичээл 2"
+        },
+        "course3": {
+          "display_name": "Хичээл 3"
+        },
+        "course4": {
+          "display_name": "Хичээл 4"
+        },
+        "coursee-ramp": {
+          "display_name": "зам-налуу"
+        },
+        "csd": {
+          "display_name": "Компьютерын шинжлэх ухааны нээлтүүд"
+        },
+        "csd-post-survey": {
+          "display_name": "CSD Сурагчийн хичээлийн дараах судалгаа ('18-'19)"
+        },
+        "csp": {
+          "display_name": "Компьютерын шинжлэх ухааны зарчмууд"
+        },
+        "csp-mid-survey": {
+          "display_name": "CSР сурагчийн жилийн дундуурх судалгаа"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "Кибер аюулгүй байдал ба дэлхийн нөлөөлөл"
+        },
+        "dance": {
+          "display_name": "Бүжгийн үдэшлэг (2018 ремикс)"
+        },
+        "dance-extras": {
+          "display_name": "Үргэлжлүүлэн бүжиглэх (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Бүжгийн үдэшлэгийг салгав"
+        },
+        "deepdive-debugging": {
+          "display_name": "Сурган хүмүүжүүлэгчдийн хичээлийн алдааг засах"
+        },
+        "design-process": {
+          "display_name": "Дизайны үйл явц"
+        },
+        "fit2019-apprentice": {
+          "display_name": "2019 оны зуны семинарт зориулсан дадлагын тусгал"
+        },
+        "flappy": {
+          "display_name": "Хийсэх код"
+        },
+        "frozen": {
+          "display_name": "Анна, Эльса хоёроор кодлох"
+        },
+        "gumball": {
+          "display_name": "Gumball тоглоомын лаборатори"
+        },
+        "halloween": {
+          "display_name": "Halloween"
+        },
+        "hero": {
+          "display_name": "Minecraft: Баатарын аялал"
+        },
+        "hourofcode": {
+          "description": "Ууртай шувуу, Ургамал ба Зомби, Мөсөн галавын Скратаас сонгосон дүрээр компьютерын шинжлэх ухааны үндсийг оролдоорой!",
+          "display_name": "Классик мэйз тоглоом"
+        },
+        "iceage": {
+          "display_name": "Мөсөн галавын тоглоомын лаборатори"
+        },
+        "infinity": {
+          "display_name": "Диснейн хязгааргүй тоглоомын лаборатори"
+        },
+        "jigsaw": {
+          "display_name": "Хөрөө"
+        },
+        "mc": {
+          "display_name": "Minecraft адал явдал эрэгч"
+        },
+        "minecraft": {
+          "display_name": "Minecraft дизайнер"
+        },
+        "oceans": {
+          "display_name": "Далайд зориулсан ХОУ"
+        },
+        "playlab": {
+          "display_name": "Тоглоомын лаборатори"
+        },
+        "soccer": {
+          "display_name": "хөлбөмбөг"
+        },
+        "starwars": {
+          "display_name": "Оддын дайн: Галаксиг кодоор бүтээх (JavaScript)"
+        },
+        "step": {
+          "display_name": "алхам"
+        },
+        "text-compression": {
+          "display_name": "Текстийн шахалт"
+        },
+        "valentine": {
+          "display_name": "Гэгээн Валентины өдөр"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "banners": {
+    "superhero": {
+      "title": "Tulungan ang iyong mga mag-aaral na maging mga superhero!",
+      "body": "Sumali sa aming napakahalagang Professional Learning Program para sa mga guro sa gitna at mataas na paaralan.",
+      "buttonText": "Dagdagan ang Kaalaman"
+    },
+    "curriculum-launch-2024": {
+      "title": "Tuklasin ang bagong at na-update na kurikulum!",
+      "body": "Tuklasin ang aming pinakabagong mga yunit at mga mapagkukunan ng professional learning upang mag-inspire ng mga hinaharap na mga tech innovator.",
+      "buttonText": "Tingnan kung ano ang bago"
+    },
+    "user-research-aug-2024": {
+      "title": "",
+      "body": "",
+      "buttonText": ""
+    }
+  }
+}

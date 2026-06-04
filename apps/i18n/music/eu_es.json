@@ -1,0 +1,22 @@
+{
+  "blockly_blockPlaySoundAtMeasureTooltip": "erreproduzitu soinua",
+  "blockly_blockPlaySoundTooltip": "erreproduzitu soinua",
+  "blockly_blockWhenRun": "martxan dagoenean",
+  "blockly_blockWhenRunTooltip": "martxan dagoenean",
+  "blockly_controlsRepeatInputDo": "egin",
+  "blockly_controlsRepeatTitle": "errepikatu %1 aldiz",
+  "blockly_controlsRepeatTooltip": "Gauzatu zenbait agindu hainbat alditan.",
+  "blockly_functionNamePlaceholder": "nire funtzioa",
+  "blockly_toolboxCategoryEvents": "Gertaerak",
+  "blockly_toolboxCategoryFunctions": "Funtzioak",
+  "blockly_toolboxCategoryLogic": "Logika",
+  "blockly_toolboxCategoryMath": "Matematika",
+  "blockly_toolboxCategoryVariables": "Aldagaiak",
+  "continue": "Jarraitu",
+  "effectsLabelsMedium": "Ertaina",
+  "panelHeaderInstructions": "Argibideak",
+  "panelHeaderWorkspace": "Lan eremua: ",
+  "select": "Aukeratu",
+  "share": "Partekatu",
+  "startOver": "Hasi Berriro"
+}

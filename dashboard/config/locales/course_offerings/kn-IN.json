@@ -1,0 +1,173 @@
+{
+  "kn-IN": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "CS ಕೋರ್ಸ್‌ಗೆ ವರ್ಧಿಸಿಕೊಳ್ಳಿ"
+        },
+        "ai-ethics": {
+          "display_name": "ನಮ್ಮ AI ನೀತಿ ಸಂಹಿತೆ"
+        },
+        "aiml": {
+          "display_name": "ಎಐ ಮತ್ತು ಮಶಿನ್ ಲರ್ನಿಂಗ್"
+        },
+        "applab-intro": {
+          "display_name": "ಆಪ್‌ ಲ್ಯಾಬ್‌ಗೆ ಪರಿಚಯ"
+        },
+        "artist": {
+          "display_name": "ಆರ್ಟಿಸ್ಟ್"
+        },
+        "coursea": {
+          "display_name": "CS ಫಂಡಮೆಂಟಲ್ಸ್: ಕೋರ್ಸ್‌ ಎ"
+        },
+        "courseb": {
+          "display_name": "CS ಫಂಡಮೆಂಟಲ್ಸ್: ಕೋರ್ಸ್‌ ಬಿ"
+        },
+        "coursec": {
+          "display_name": "CS ಫಂಡಮೆಂಟಲ್ಸ್: ಕೋರ್ಸ್‌ ಸಿ"
+        },
+        "coursed": {
+          "display_name": "CS ಫಂಡಮೆಂಟಲ್ಸ್: ಕೋರ್ಸ್‌ ಡಿ"
+        },
+        "coursee": {
+          "display_name": "CS ಫಂಡಮೆಂಟಲ್ಸ್: ಕೋರ್ಸ್‌ ಇ"
+        },
+        "coursef": {
+          "display_name": "CS ಫಂಡಮೆಂಟಲ್ಸ್: ಕೋರ್ಸ್‌ ಎಫ್‌"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "ಸಿಎಸ್‌ಎ ಪೈಲಟ್ ಶಿಕ್ಷಕರಿಗಾಗಿ Code.org ಅನ್ನು ನ್ಯಾವಿಗೇಟ್ ಮಾಡಲಾಗುತ್ತಿದೆ"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csd": {
+          "display_name": "ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್‌ ಅನ್ವೇಷಣೆಗಳು"
+        },
+        "csd3-virtual": {
+          "display_name": "ಗೇಮ್ ಲ್ಯಾಬ್‌ಗೆ ಸ್ವಯಂ ಗತಿಯ ಪರಿಚಯ"
+        },
+        "csp": {
+          "display_name": "ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್‌ ಸಿದ್ಧಾಂತಗಳು"
+        },
+        "csp5-virtual": {
+          "display_name": "ಆಪ್‌ ಲ್ಯಾಬ್‌ನಲ್ಲಿ ಈವೆಂಟ್ ಆಧರಿತ ಪ್ರೋಗ್ರಾಮಿಂಗ್"
+        },
+        "dance": {
+          "display_name": "ಡ್ಯಾನ್ಸ್ ಪಾರ್ಟಿ (2018)"
+        },
+        "dance-extras": {
+          "display_name": "ಡ್ಯಾನ್ಸ್‌ ಮಾಡುತ್ತಿರಿ (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "ಡ್ಯಾನ್ಸ್‌ ಪಾರ್ಟಿ ಅನ್‌ಪ್ಲಗ್ಡ್‌"
+        },
+        "design-process": {
+          "display_name": "ಡಿಸೈನ್ ಪ್ರಕ್ರಿಯೆ"
+        },
+        "devices": {
+          "display_name": "ಸಾಧನಗಳೊಂದಿಗೆ ಆ್ಯಪ್‌ಗಳನ್ನು ರಚಿಸುವುದು (ಸರ್ಕ್ಯೂಟ್ ಪ್ಲೇಗ್ರೌಂಡ್)"
+        },
+        "flappy": {
+          "display_name": "ಫ್ಲಾಪಿ ಕೋಡ್"
+        },
+        "frozen": {
+          "display_name": "ಆನಾ ಮತ್ತು ಎಲ್ಸಾ ಜೊತೆಗೆ ಕೋಡ್ ಮಾಡುವುದು"
+        },
+        "gumball": {
+          "display_name": "ಗುಂಬಲ್ ಪ್ಲೇ ಲ್ಯಾಬ್"
+        },
+        "halloween": {
+          "display_name": "ಹ್ಯಾಲೋವೀನ್"
+        },
+        "hello-world-animals": {
+          "display_name": "ಹಲೋ ವರ್ಲ್ಡ್: ಪ್ರಾಣಿಗಳು"
+        },
+        "hello-world-retro": {
+          "display_name": "ಹಲೋ ವರ್ಲ್ಡ್: ರೆಟ್ರೊ"
+        },
+        "hello-world-soccer": {
+          "display_name": "ಹಲೋ ವರ್ಲ್ಡ್: ಸಾಕರ್"
+        },
+        "hello-world-space": {
+          "display_name": "ಹಲೋ ವರ್ಲ್ಡ್: ಬಾಹ್ಯಾಕಾಶ"
+        },
+        "hourofcode": {
+          "display_name": "ಕ್ಲಾಸಿಕ್‌ ಮೇಝ್‌"
+        },
+        "how-ai-works": {
+          "display_name": "ಎಐ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ"
+        },
+        "infinity": {
+          "display_name": "ಡಿಸ್ನಿ ಇನ್ಫಿನಿಟಿ ಪ್ಲೇ ಲ್ಯಾಬ್"
+        },
+        "jigsaw": {
+          "display_name": "ಜಿಗ್ಸಾ"
+        },
+        "oceans": {
+          "display_name": "ಎಐ ಫಾರ್ ಓಶಿಯನ್ಸ್"
+        },
+        "outbreak": {
+          "display_name": "ಔಟ್‌ಬ್ರೇಕ್ ಸಿಮ್ಯುಲೇಟರ್"
+        },
+        "outbreak-csc": {
+          "display_name": "ಹರಡುವಿಕೆ"
+        },
+        "outbreak-module": {
+          "display_name": "ಔಟ್‌ಬ್ರೇಕ್-ಮಾಡ್ಯೂಲ್"
+        },
+        "outbreakmodule": {
+          "display_name": "ಔಟ್‌ಬ್ರೇಕ್ ಮಾಡ್ಯೂಲ್"
+        },
+        "pixelation": {
+          "display_name": "ಪಿಕ್ಸೆಲೇಷನ್"
+        },
+        "playlab": {
+          "display_name": "ಲ್ಯಾಬ್ ಪ್ಲೇ ಮಾಡಿ"
+        },
+        "poem-art": {
+          "display_name": "ಕವನ ಕಲೆ"
+        },
+        "poetry": {
+          "display_name": "ಕವನದ ಜೊತೆಗೆ ಕೋಡಿಂಗ್‌"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "ವೆಬ್‌ ಡೆವಲಪ್‌ಮೆಂಟ್ ಬೋಧಿಸುವುದು"
+        },
+        "soccer": {
+          "display_name": "ಸಾಕರ್"
+        },
+        "sports": {
+          "display_name": "ನಿಮ್ಮದೇ ಸ್ಪೋರ್ಟ್ಸ್‌ ಗೇಮ್‌ ಅನ್ನು ಕೋಡ್ ಮಾಡಿ"
+        },
+        "starwars": {
+          "display_name": "ಸ್ಟಾರ್ ವಾರ್ಸ್: ಕೋಡ್‌ ಬಳಸಿ ಗ್ಯಾಲಾಕ್ಸಿಯನ್ನು ನಿರ್ಮಿಸುವುದು (ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್‌)"
+        },
+        "starwarsblocks": {
+          "display_name": "ಸ್ಟಾರ್ ವಾರ್ಸ್: ಕೋಡ್‌ ಬಳಸಿ ಗ್ಯಾಲಾಕ್ಸಿಯನ್ನು ನಿರ್ಮಿಸುವುದು (ಬ್ಲಾಕ್‌ಲೀ)"
+        },
+        "step": {
+          "display_name": "ಹಂತ"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "ವೆಬ್‌ ಡೆವಲಪ್‌ಮೆಂಟ್ ಬೋಧಿಸುವುದು"
+        },
+        "text-compression": {
+          "display_name": "ಪಠ್ಯ ಕಂಪ್ರೆಶನ್"
+        },
+        "valentine": {
+          "display_name": "ವ್ಯಾಲಂಟೈನ್"
+        },
+        "web-development": {
+          "display_name": "ವೆಬ್ ಡೆವಲಪ್‌ಮೆಂಟ್"
+        }
+      }
+    }
+  }
+}

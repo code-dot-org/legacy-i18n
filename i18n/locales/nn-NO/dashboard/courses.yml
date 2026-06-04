@@ -1,0 +1,322 @@
+---
+nn:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: AP® Prinsipp i Datavitskap
+          version_title: "'17-'18"
+        csd-2017:
+          assignment_family_title: Oppdagingar i datavitskap
+          version_title: "'17-'18"
+          description_short: En introduksjon til kurs i datavitenskap som gir elevene muligheten til å skape autentiske artifakter.
+        allthethingscourse:
+          title: alt kursinnhald
+          description_short: Dette er ei kursrekke som har med alle våre kurs
+          description_student: Dette er ei kursrekke for alle kurs og har lengre skildring for elevar
+          description_teacher: Dette er ei kursrekke for alle kurs og har lengre skildring for lærarar
+        csd-2018:
+          assignment_family_title: Oppdagingar i datavitskap
+          title: Informatikkoppdagelser ('18-'19)
+          version_title: "'18-'19"
+          description_short: En introduksjon til kurs i datavitenskap som gir elevene muligheten til å skape autentiske artifakter.
+        csp-2018:
+          assignment_family_title: AP® Prinsipp i Datavitskap
+          title: Informatikkprinsipper ('18-'19)
+          version_title: "'18-'19"
+        csp-2019:
+          version_title: "'19-'20"
+        csd-2019:
+          version_title: "'19-'20"
+          description_short: En introduksjon til kurs i datavitenskap som gir elevene muligheten til å skape autentiske artifakter.
+        csd-2020:
+          description_short: En introduksjon til kurs i datavitenskap som gir elevene muligheten til å skape autentiske artifakter.
+        mike-test:
+          title: Grunnleggande datavitskap
+        csd-2023:
+          title: Oppdagingar i datavitskap
+        csp-2025:
+          title: AP® Prinsipp i Datavitskap
+        step:
+          title: Steg
+          description_short: Trinnguide
+          description_student: Trinnguide
+          description_teacher: Trinnguide
+        course4pre:
+          title: Kurs 4 forkunnskapar
+          description_short: Ei kort oppsummering av konsept for elevar som ikkje har tatt kurs 2 og 3.
+          description_student: Ei kort oppsummering av konsept for elevar som ikkje har tatt kurs 2 og 3.
+          description_teacher: Ei kort oppsummering av konsept for elevar som ikkje har tatt kurs 2 og 3.
+        usability:
+          title: Testing om det er brukarvenleg
+          description_student: Eit utval av tema om test om det er brukbart for kurs 4.
+          description_teacher: Eit utval av tema om test om det er brukbart for kurs 4.
+        algebra:
+          title: Datavitskap i Algebra
+        hoc-impact-study:
+          description_short: Prøv grunnleggande programmering med mange morsomme figurar!
+        dance-extras-gallery:
+          title: Dans vidare
+          description_student: Gå vidare etter den første timen med større prosjektidear.
+          description_teacher: Gå vidare etter den første timen med større prosjektidear.
+        dance-unplugged:
+          title: Dansefest utan datamaskin
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: Lær alle konspta i grunnleggande informatikk og skap din eigen kunst, historie eller spel.
+        edit-code:
+          title: Rediger kode
+          description_short: Rediger kode
+          description_student: Rediger kode
+          description_teacher: Rediger kode
+        gamelab:
+          title: Spel-lab
+        netsim:
+          title: Internettsimulator
+          description_short: Lær om hvordan Internett fungerer.
+          description_student: Lær om hvordan Internett fungerer.
+          description_teacher: Lær om hvordan Internett fungerer.
+        events:
+          title: Hendingar
+          description_short: Hendingar
+          description_student: Hendingar
+          description_teacher: Hendingar
+        dance-extras:
+          description_student: Gå vidare etter den første timen med større prosjektidear.
+          description_teacher: Gå vidare etter den første timen med større prosjektidear.
+        dance-extras-2019:
+          title: Dans vidare
+          description_student: Gå vidare etter den første timen med større prosjektidear.
+          description_teacher: Gå vidare etter den første timen med større prosjektidear.
+        jigsaw:
+          title: Puslespill
+          description_short: Prøv puslespillguiden vår
+          description_student: Prøv puslespillguiden vår
+          description_teacher: Prøv puslespillguiden vår
+        playlab:
+          title: Spel-lab
+          description_short: Lag ein historie eller eit spel med Spel-lab!
+          description_student: Lag ein historie eller eit spel med Spel-lab!
+          description_teacher: Lag ein historie eller eit spel med Spel-lab!
+        hour-of-code:
+          title: Kodetimen 2013
+          description_short: Prøv grunnleggande programmering med mange morsomme figurar!
+          description_student: Prøv deg på grunnleggjande informatikk med karakterar frå Angry Birds og Plants vs. Zombies!
+          description_teacher: Prøv deg på grunnleggjande informatikk med karakterar frå Angry Birds og Plants vs. Zombies!
+        iceage:
+          title: Istid Spel-lab
+          description_short: Lag ei historie eller eit spel med Istid Spel-lab!
+          description_student: Lag ei historie eller eit spel med Istid Spel-lab!
+          description_teacher: Lag ei historie eller eit spel med Istid Spel-lab!
+        coursed-2022:
+          title: Kurs D (2021)
+        coursef-2023:
+          description_short: Lær alle konspta i grunnleggande informatikk og skap din eigen kunst, historie eller spel.
+        gumball:
+          title: Gumball Spel-lab
+          description_short: Lag ei historie eller eit spel med Gumball spel-lab!
+          description_student: Lag ei historie eller eit spel med Gumball spel-lab!
+          description_teacher: Lag ei historie eller eit spel med Gumball spel-lab!
+        infinity:
+          title: Disney Infinity Spel-Lab
+          description_short: Bruk Spill-Lab for å lage ei historie eller spel med Disney Infinity figurar.
+          description_student: Bruk Spill-Lab for å lage ei historie eller spel med Disney Infinity figurar.
+          description_teacher: Bruk Spill-Lab for å lage ei historie eller spel med Disney Infinity figurar.
+        coursef-2017:
+          title: Kurs F
+          description_short: Lær alle konspta i grunnleggande informatikk og skap din eigen kunst, historie eller spel.
+        starwars:
+          title: 'Star Wars: Bygg ein galakse med kode(JavaScript)'
+          description_short: Lær å programmere droner og skap ditt eige Star Wars-spel i ein galakse langt, langt borte.
+          description_student: Lær å programmere droner og skap ditt eige Star Wars-spel i ein galakse langt, langt borte.
+          description_teacher: Lær å programmere droner og skap ditt eige Star Wars-spel i ein galakse langt, langt borte.
+        dance:
+          description_short: Med Katy Perry, Madonna, J. Balvin, Sia, Keith Urban, Ciara og 25 andre!
+          description_student: Programmer din egen dansefest du kan dele med vennene dine!
+          description_teacher: Programmer din egen dansefest du kan dele med vennene dine!
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: Lær alle konspta i grunnleggande informatikk og skap din eigen kunst, historie eller spel.
+        sports:
+          title: Kode din eigen sport
+          description_short: Kode din eigen sport
+          description_student: Kode din eigen sport
+          description_teacher: Kode din eigen sport
+        basketball:
+          title: Lag eit basketballspel
+          description_short: Lag eit basketballspel
+          description_student: Lag eit basketballspel
+          description_teacher: Lag eit basketballspel
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: Ein introduksjon til informatikk for dei som ikkje kan lese.
+        dance-2019:
+          title: Dansefest
+          description_student: Programmer din egen dansefest du kan dele med vennene dine!
+          description_teacher: Programmer din egen dansefest du kan dele med vennene dine!
+        coursed-2023:
+          title: Kurs D (2021)
+        artist:
+          title: Kunstnar
+          description_short: Teikn stilige bilde og design med Kunstnaren!
+          description_student: Teikn stilige bilde og design med Kunstnaren!
+          description_teacher: Teikn stilige bilde og design med Kunstnaren!
+        starwarsblocks:
+          description_short: Lær å programmere droner og skap ditt eige Star Wars-spel i ein galakse langt, langt borte.
+          description_student: Lær å programmere droner og skap ditt eige Star Wars-spel i ein galakse langt, langt borte.
+          description_teacher: Lær å programmere droner og skap ditt eige Star Wars-spel i ein galakse langt, langt borte.
+        coursea-2023:
+          description_short: Ein introduksjon til informatikk for dei som ikkje kan lese.
+        coursea-2022:
+          description_short: Ein introduksjon til informatikk for dei som ikkje kan lese.
+        express-2019:
+          title: Ekspresskurs (2019)
+        minecraft:
+          title: Minecraft-designer
+          description_short: Programmer dyr og andre Minecraft-vesen i din eigen versjon av Minecraft.
+          description_student: Programmer dyr og andre Minecraft-vesen i din eigen versjon av Minecraft.
+          description_teacher: Programmer dyr og andre Minecraft-vesen i din eigen versjon av Minecraft.
+        coursef-2021:
+          description_short: Lær alle konspta i grunnleggande informatikk og skap din eigen kunst, historie eller spel.
+        hero:
+          title: 'Minecraft: Helten si reise'
+          description_short: Minecraft er tilbake med ein heilt ny aktivitet i Kodetimen!
+          description_student: Minecraft er tilbake i Kodetimen med ein heilt ny aktivitet! Reis gjennom Minecraft med kode.
+          description_teacher: Minecraft er tilbake i Kodetimen med ein heilt ny aktivitet! Reis gjennom Minecraft med kode.
+        frozen:
+          title: Koding med Anna og Elsa
+          description_short: La oss bruke kode for å bli med Anna og Elsa som utforskar den magiske og vakre isen.
+          description_student: La oss bruke kode og bli med Anna og Elsa når dei utforskar magien og skjønnheita med is. Du vil lage snøfnugg og mønster med kunstløp skøyter og skaper eit magisk vinterlandskap som du kan dele med venane dine!
+          description_teacher: La oss bruke kode og bli med Anna og Elsa når dei utforskar magien og skjønnheita med is. Du vil lage snøfnugg og mønster med kunstløp skøyter og skaper eit magisk vinterlandskap som du kan dele med venane dine!
+        aquatic:
+          description_short: Minecraft er tilbake med ein heilt ny aktivitet til Kodetimen!
+        course4:
+          title: Kurs 4
+          description_short: Elevane som tek kurs 4, bør først ha teke kurs 2 og 3.
+          description_student: Kurs 4 er laga for studenter som har fullført kurs 2 og 3. Elevane vil lære å takle oppgåver med auka kompleksitet etter som dei lærer korleis dei kan kombinere flere begrep når dei løyser dei ulike oppgåvene. Når kurset et fullført, vil elevane kunne lage programmer som viser fleire dugleikar, inkludert løkker og funksjonar med parametrar. Tilrådd for 4. - 8. klasse.
+          description_teacher: Kurs 4 er laga for studenter som har fullført kurs 2 og 3. Elevane vil lære å takle oppgåver med auka kompleksitet etter som dei lærer korleis dei kan kombinere flere begrep når dei løyser dei ulike oppgåvene. Når kurset et fullført, vil elevane kunne lage programmer som viser fleire dugleikar, inkludert løkker og funksjonar med parametrar. Tilrådd for 4. - 8. klasse.
+        flappy:
+          title: Flakse-kode
+          description_short: Lag ditt eige Flakse-spel på mindre enn ti minutt!
+          description_student: Vil du lage ditt eige spel på mindre enn 10 minutt? Prøv opplæringa i Flaksekode!
+          description_teacher: Vil du lage ditt eige spel på mindre enn 10 minutt? Prøv opplæringa i Flaksekode!
+        mc:
+          title: Minecraft-eventyrar
+          description_short: Utforsk ei Minecraft-verd gjennom kode
+          description_student: Bruk kodeblokker for å ta Steve eller Alex med på eit eventyr gjennom denne Minecraft-verda
+          description_teacher: Bruk kodeblokker for å ta Steve eller Alex med på eit eventyr gjennom denne Minecraft-verda
+        course3:
+          title: Kurs 3
+          description_short: Kurs 3 er fortsettinga av Kurs 2.
+          description_student: Kurs 3 er laga for elevar som har fullført kurs 1 og 2. Elevane vil gå nærare inn på tema som har vore presentert i tidlegare kurs, og dei vil lære meir fleksible løysingar på meir komplekse problem. Ved slutten av dette kurset vil elevane lage interaktive historier og spel som dei kan dele med andre. Tilrådd for 4.-5. klasse.
+          description_teacher: Kurs 3 er laga for elevar som har fullført kurs 1 og 2. Elevane vil gå nærare inn på tema som har vore presentert i tidlegare kurs, og dei vil lære meir fleksible løysingar på meir komplekse problem. Ved slutten av dette kurset vil elevane lage interaktive historier og spel som dei kan dele med andre. Tilrådd for 4.-5. klasse.
+        coursed-2021:
+          title: Kurs D (2021)
+        coursea-2021:
+          description_short: Ein introduksjon til informatikk for dei som ikkje kan lese.
+        course2:
+          title: Kurs 2
+          description_short: Kurs to er laga for elever som kan lese.
+          description_student: Kurs 2 er laga for elevar som kan lese, men ikkje har tidlegere erfaring med programmering. I dette kurset vil elevane lage program for å løyse problem, og utvikle interaktive spel eller historier dei kan dele. Tilrådd for 2.-5.klasse.
+          description_teacher: Kurs 2 er laga for elevar som kan lese, men ikkje har tidlegere erfaring med programmering. I dette kurset vil elevane lage program for å løyse problem, og utvikle interaktive spel eller historier dei kan dele. Tilrådd for 2.-5.klasse.
+        course1:
+          title: Kurs 1
+          description_short: Kurs 1 er meint for tidlige lesarar.
+          description_student: Kurs 1 er laga for å la tidlege lesarar byrje med å lage dataprogram som kan hjelpe dei med å lære å samarbeide med andre, å utvikle problemløysingsevner og med uthaldenheit gjennom krevjande oppgåver. Ved slutten av dette kurset lagar studenten sitt eiget spel eller sin eigen historie som dei kan dele. Tilrådd for elevar i 1. klasse.
+          description_teacher: Kurs 1 er laga for å la tidlege lesarar byrje med å lage dataprogram som kan hjelpe dei med å lære å samarbeide med andre, å utvikle problemløysingsevner og med uthaldenheit gjennom krevjande oppgåver. Ved slutten av dette kurset lagar studenten sitt eiget spel eller sin eigen historie som dei kan dele. Tilrådd for elevar i 1. klasse.
+        coursef-2024:
+          description_short: Lær alle konspta i grunnleggande informatikk og skap din eigen kunst, historie eller spel.
+        20-hour:
+          title: Aksellerert intro til CS-kurs
+          description_short: Dette 20-timers kurset dekker grunnleggjande datavitenskaps- og programmeringskonsept i kurs 2-4.
+          description_student: Dette kurset på 20 timar introduserer grunnleggjande informasjonsvitskap og prinsipp frå programmering. Kurset er utvikla for bruk i 5. klasse og oppover, men det er morosamt å lære for alle aldersgruppe.
+          description_teacher: Dette kurset på 20 timar introduserer grunnleggjande informasjonsvitskap og prinsipp frå programmering. Kurset er utvikla for bruk i 5. klasse og oppover, men det er morosamt å lære for alle aldersgruppe.
+        coursea-2024:
+          description_short: Ein introduksjon til informatikk for dei som ikkje kan lese.
+        hourofcode:
+          title: Klassisk labyrint
+          description_short: Prøv grunnleggande programmering med mange morsomme figurar!
+          description_student: Prøv grunnleggjande programmering med figurane frå Angry Birds, planter mot zombiar og Scrat frå Istid!
+          description_teacher: Prøv grunnleggjande programmering med figurane frå Angry Birds, planter mot zombiar og Scrat frå Istid!
+        coursea-2018:
+          description_short: Ein introduksjon til informatikk for dei som ikkje kan lese.
+        coursef-2019:
+          title: Kurs F (2019)
+          description_short: Lær alle konspta i grunnleggande informatikk og skap din eigen kunst, historie eller spel.
+        courseb-2019:
+          title: Kurs B (2019)
+        coursec-2019:
+          title: Kurs C (2019)
+        coursee-2019:
+          title: Kurs E (2019)
+        coursef-2018:
+          description_short: Lær alle konspta i grunnleggande informatikk og skap din eigen kunst, historie eller spel.
+        coursed-2019:
+          title: Kurs D (2019)
+        coursef-2020:
+          title: Kurs F (2020)
+          description_short: Lær alle konspta i grunnleggande informatikk og skap din eigen kunst, historie eller spel.
+        coursea-2019:
+          title: Kurs A (2019)
+          description_short: Ein introduksjon til informatikk for dei som ikkje kan lese.
+        coursee-2020:
+          title: Kurs E (2020)
+        coursed-2020:
+          title: Kurs D (2020)
+        coursea-2017:
+          title: Kurs A
+          description_short: Ein introduksjon til informatikk for dei som ikkje kan lese.
+        coursee-2017:
+          title: Kurs E
+          description_short: Få eit raskt overblikk over konsepta frå kurs C og D, og gå videre med funksjonar.
+        coursef-2022:
+          description_short: Lær alle konspta i grunnleggande informatikk og skap din eigen kunst, historie eller spel.
+        courseb-2017:
+          title: Kurs B
+          description_short: Ein introduksjon til informatikk for dei som ikkje kan lese. (Lik Kurs A, men med meir variasjon for eldre elevar).
+        coursec-2017:
+          title: Kurs C
+        coursed-2017:
+          title: Kurs D
+          description_short: Få eit raskt overblikk over konsepta frå kurs C, og gå videre med algoritmar, løkker i løkke, vilkår og meir.
+        courseb-2020:
+          title: Kurs B (2020)
+        coursec-2020:
+          title: Kurs C (2020)
+        coursea-2020:
+          title: Kurs A (2020)
+          description_short: Ein introduksjon til informatikk for dei som ikkje kan lese.
+        coursef-2022-pilot:
+          description_short: Lær alle konspta i grunnleggande informatikk og skap din eigen kunst, historie eller spel.
+        express-2017:
+          title: Ekspresskurs
+        express-2018:
+          title: Ekspresskurs
+        express-2020:
+          title: Ekspresskurs (2020)
+        coursea-2025:
+          title: Kurs A
+        courseb-2025:
+          title: Kurs B
+        coursec-2025:
+          title: Kurs C
+        coursed-2025:
+          title: Kurs D
+        coursee-2025:
+          title: Kurs E
+        coursef-2025:
+          title: Kurs F
+    resources:
+      curriculum/csd/2017:
+        name: Læreplan
+      teacher_forum_6/csd/2017:
+        name: Lærarforum
+      curriculum/csd/2018:
+        name: Læreplan
+      teacher_forum_6/csd/2018:
+        name: Lærarforum
+      curriculum/csd/2019:
+        name: Læreplan
+      teacher_forum/csd/2019:
+        name: Lærarforum
+      curriculum/csd/2020:
+        name: Læreplan
+      teacher_forum/csd/2020:
+        name: Lærarforum

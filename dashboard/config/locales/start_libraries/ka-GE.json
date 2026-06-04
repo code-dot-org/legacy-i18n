@@ -1,0 +1,79 @@
+{
+  "ka-GE": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "მონაცემების ნახვა",
+            "dataViewButton_25": "მონაცემების ნახვა",
+            "noun1": "ტყე",
+            "noun11": "ფანქარი",
+            "noun17": "რაინდი",
+            "noun21": "ციხე",
+            "noun25": "უდაბნო",
+            "noun26": "წიგნები",
+            "noun27": "ტელესკოპი",
+            "noun28": "სანთელი",
+            "noun29": "რობოტი",
+            "noun30": "წიგნი",
+            "noun32": "სტიკერი",
+            "noun33": "ბაღი",
+            "noun37": "ოკეანე",
+            "noun4": "კბილის ჯაგრისი",
+            "noun43": "კაქტუსი",
+            "noun45": "ქვა",
+            "noun46": "ანანასი",
+            "noun47": "ორცხობილა",
+            "noun48": "ველი",
+            "noun5": "მელია",
+            "noun50": "ქოლგა",
+            "noun52": "დრაკონი",
+            "noun60": "კუნძული",
+            "noun63": "კლავიატურა",
+            "noun64": "მეკობრე",
+            "noun66": "ჩაიდანი",
+            "noun67": "სათვალე",
+            "noun68": "მდინარე",
+            "noun69": "წამალს",
+            "noun7": "სპატულა",
+            "noun71": "ბუშტი",
+            "noun8": "სენდვიჩი",
+            "noun9": "გამოქვაბული",
+            "probabilityContinueButton_24": "გაგრძელება"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "უკან"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "საჭმელი",
+            "PEOPLE": "ადამიანები",
+            "allButtonText": "ყველა"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "საჭმელი",
+            "PEOPLE": "ადამიანები",
+            "allButtonText": "ყველა"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "თავიდან"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "მონაცემების ნახვა",
+            "dataViewButton_25": "მონაცემების ნახვა",
+            "probabilityContinueButton_24": "გაგრძელება"
+          }
+        }
+      }
+    }
+  }
+}

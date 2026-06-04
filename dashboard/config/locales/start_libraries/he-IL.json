@@ -1,0 +1,93 @@
+{
+  "he-IL": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataLabelMouseover": "הצג נתונים + Random Mad Lib - זה יאפשר לך להציג את הנתונים הגולמיים של 1000 אנשים שגם השלימו את ה- lib המטורף הזה. אתה יכול גם להציג באופן אקראי אחד מהליבים המטורפים ממערך הנתונים הזה",
+            "dataTitle_16": "הצג נתונים",
+            "dataViewButton_25": "הצג נתונים",
+            "detailsLabelMouseover": "צור Mad Lib - זה יאפשר לך להכניס 6 מילים כדי ליצור lib מטורף התואם את הדוגמה המשמשת בכיתה.",
+            "madlibnumber": "ליב מטורף #",
+            "madlibsentence1": "פעם, במיזם עצום ומיסטי ",
+            "madlibsentence2": ", חי שם קטן אך הרפתקני ",
+            "madlibsentence3": ". בכל בוקר, הוא יצא לחקור את ",
+            "madlibsentence4": ", מחפש אוצרות נסתרים וסוד ",
+            "madlibsentence5": ". יום אחד, במהלך מסעותיו, הוא נתקל בעתיק ",
+            "madlibsentence6": ", מכוסה גפנים ומסתורין. בפנים היה קסום ",
+            "madlibsentence7": " שהבטיחו להעניק לממצא את רצונו העמוק ביותר של לבו.",
+            "noun1": "יער",
+            "noun10": "חרב",
+            "noun11": "עיפרון",
+            "noun17": "אביר",
+            "noun2": "מעברים",
+            "noun21": "טירה",
+            "noun25": "מדבר",
+            "noun26": "ספרים",
+            "noun27": "טלסקופ",
+            "noun28": "נר",
+            "noun29": "רובוט",
+            "noun3": "פנקייק",
+            "noun30": "ספר",
+            "noun32": "מדבקה",
+            "noun33": "גינה",
+            "noun37": "אוקיינוס",
+            "noun4": "מברשת שיניים",
+            "noun43": "קקטוס",
+            "noun45": "אבן",
+            "noun46": "אננס",
+            "noun47": "עוגייה",
+            "noun48": "עמק",
+            "noun5": "שועל",
+            "noun50": "מטריה",
+            "noun52": "דרקון",
+            "noun6": "מפה",
+            "noun60": "אי",
+            "noun63": "מקלדת",
+            "noun64": "פיראט",
+            "noun66": "קנקן תה",
+            "noun67": "משקפי שמש",
+            "noun68": "נהר",
+            "noun69": "שיקוי",
+            "noun7": "מרית",
+            "noun71": "בועה",
+            "noun8": "כריך",
+            "noun9": "מערה",
+            "nounLabel": "שם עצם",
+            "probabilityContinueButton_24": "המשיכו לשלב הבא",
+            "probabilityLabelMouseover": "הסתברות Mad Lib - זה יאפשר לך להכניס אפשרויות מרובות לריק אחד, ואז התוכנית תבחר את המילה הפופולרית ביותר מבין התשובות מ -1000 האנשים שהשלימו את אותו lib mad."
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "חזור"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "מזון",
+            "PEOPLE": "אנשים"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "מזון",
+            "PEOPLE": "אנשים"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "אפס"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "הצג נתונים",
+            "dataViewButton_25": "הצג נתונים",
+            "probabilityContinueButton_24": "המשיכו לשלב הבא"
+          }
+        }
+      }
+    }
+  }
+}

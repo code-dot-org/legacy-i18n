@@ -1,0 +1,21 @@
+{
+  "blockly_blockWhenRun": "දුවන විට",
+  "blockly_blockWhenRunTooltip": "දුවන විට",
+  "blockly_controlsRepeatInputDo": "do",
+  "blockly_controlsRepeatTitle": "%1 වාරයක් නැවත සිදුකරන්න",
+  "blockly_controlsRepeatTooltip": "ප්‍රකාශ කිහිපයක් කිහිපවතාවක් සිදුකිරීම.",
+  "blockly_functionNamePlaceholder": "මගේ ශ්‍රිතය",
+  "blockly_toolboxCategoryEvents": "වැඩසටහන්",
+  "blockly_toolboxCategoryFunctions": "ශ්‍රිතයන්",
+  "blockly_toolboxCategoryLogic": "තර්කය",
+  "blockly_toolboxCategoryMath": "ගණිත",
+  "blockly_toolboxCategoryVariables": "විචල්‍යන්",
+  "continue": "කරගෙන යන්න",
+  "effectsLabelsMedium": "මධ්‍යස්ත",
+  "panelHeaderInstructions": "උපදෙස්",
+  "panelHeaderWorkspace": "වැඩ අවකාශය: ",
+  "select": "තෝරන්න",
+  "share": "බෙදා ගන්න",
+  "soundsFilterAll": "සියල්ල",
+  "startOver": "මුල සිට නැවත අරඹන්න"
+}

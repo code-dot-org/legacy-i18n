@@ -1,0 +1,79 @@
+{
+  "cs-CZ": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Zobrazení dat",
+            "dataViewButton_25": "Zobrazení dat",
+            "noun1": "les",
+            "noun11": "tužka",
+            "noun17": "rytíř",
+            "noun21": "zámek",
+            "noun25": "poušť",
+            "noun26": "knihy",
+            "noun27": "teleskop",
+            "noun28": "svíčka",
+            "noun29": "robot",
+            "noun30": "kniha",
+            "noun32": "nálepka",
+            "noun33": "zahrada",
+            "noun37": "oceán",
+            "noun4": "zubní kartáček",
+            "noun43": "kaktus",
+            "noun45": "kámen",
+            "noun46": "Ananas",
+            "noun47": "soubory cookies",
+            "noun48": "údolí",
+            "noun5": "liška",
+            "noun50": "deštník",
+            "noun52": "drak",
+            "noun60": "ostrov",
+            "noun63": "klávesnice",
+            "noun64": "pirát",
+            "noun66": "čajová konvice",
+            "noun67": "sluneční brýle",
+            "noun68": "řeka",
+            "noun69": "lektvar",
+            "noun7": "obracečka",
+            "noun71": "bublina",
+            "noun8": "chlebíček",
+            "noun9": "jeskyně",
+            "probabilityContinueButton_24": "Pokračovat"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Zpět"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Jídlo",
+            "PEOPLE": "Lidé",
+            "allButtonText": "Vše"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Jídlo",
+            "PEOPLE": "Lidé",
+            "allButtonText": "Vše"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Obnovit"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Zobrazení dat",
+            "dataViewButton_25": "Zobrazení dat",
+            "probabilityContinueButton_24": "Pokračovat"
+          }
+        }
+      }
+    }
+  }
+}

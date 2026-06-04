@@ -1,0 +1,122 @@
+{
+  "fr-FR": {
+    "data": {
+      "panels": {
+        "PLgame_design_panel_events_prod": {
+          "game_design_panel_events-068701d9-edca-4086-99eb-27a027450240": "#### Boîte à outils de l'évènement\n\nCliquez sur <code style=\"color:white; background-color:#4334eb\">+</code> pour ouvrir la boîte à outils de l'événement.\n\nVous pouvez utiliser les blocs de la boîte à outils lorsque vous avez un groupe de sprites mais que vous souhaitez que l'action ne s'applique qu'à un seul sprite à la fois. ",
+          "game_design_panel_events-820d9730-1582-4839-93d4-7b84cc78ae60": "#### Quand on clique le sprite\n\nL'ordinateur attend que l'utilisateur clique. \n\nLorsqu'il y a un clic, le code correspondant à l'événement est exécuté.\n\n\\[] [0]",
+          "game_design_panel_events-b0361be1-a7c8-43c1-a70b-e9a0b2dc4ce5": "#### Quand un sprite en touche un autre\n\nL'ordinateur attend que les sprites se touchent. \n\nDès qu'ils se touchent, le code correspondant à l'événement est exécuté. \n\n\\[] [0]"
+        },
+        "PLgame_development_player_type_panel_prod": {
+          "game_design_spr_types-4936be88-574e-4dd8-a31f-e671e54e482b": "### **Sprites des joueurs**\n\nLes sprites des joueurs peuvent être programmés pour sauter (mais ils ne peuvent pas le faire automatiquement).\n\n<img src=\"https://images.code.org/924a4a96e3e6242738631660cd3bc31a-image-1715800116663.jpg\" >",
+          "game_design_spr_types-53c92e2f-0462-48a7-8070-e1224840f013": "### **Sprites des joueurs**\n\nLorsque les sprites sont définis comme joueur, ils ne peuvent pas dépasser les sprites de type environnement (mais ils peuvent se tenir debout dessus !)\n\n<img src=\"https://images.code.org/2a6170a9d5488629f326059adddea023-image-1715800170501.jpg\" >",
+          "game_design_spr_types-6451ed33-47e5-458c-9da1-d89e123d039c": "### **Sprites des joueurs**\n\nLes sprites des joueurs tombent progressivement vers le bas (comme s'il y avait de la gravité !)\n\n<img src=\"https://images.code.org/a7be7e5af13d565e2126c01bb0331d93-image-1712070173734.jpg\" >"
+        },
+        "PLgame_development_sprites_type_panel_prod": {
+          "game_new_panel-dcd59a3f-edf7-45b3-af02-d61f32eb3e58": "#### Types de sprites\n\nLa définition du type d'un sprite détermine la manière dont il interagit avec les autres sprites. \n\nRegardez ce jeu en action. \\*\\*Que remarquez-vous à propos des trois sprites ? \\*\\*\n\n<img src=\"https://images.code.org/86695b7e9c4d73fa146bad283c3d8da4-image-1715799719293.jpg\" style=\"margin-right: 40px; width: 75%\">",
+          "game_new_panel-e5efed81-986d-4e21-8002-fc66f595b1e0": "#### Sprites de type environnement\n\nLorsque les sprites sont définis sur environnement, ils empêchent tous les autres sprites de se déplacer.\n\n<img src=\"https://images.code.org/53d9d2dc7654fda0de590191b6b69935-image-1712165117321.jpg\" style=\"margin-right: 40px; width: 75%\">"
+        },
+        "PLgame_variables_about_panel_prod": {
+          "games_dev_variables_panel-68fde408-b74c-4b53-8a8c-39dd7456bf02": "# ÉTAPE 3️⃣\n\n## Modifier la variable\n\nCe bloc modifie la valeur de la variable. \n\nPar exemple, vous pouvez ajouter des points à la variable du score ou diminuer la valeur d'une variable santé.\n\n<img src=\"https://images.code.org/a0e8b3cabe987ebe9b165983735ddfc4-image-1712095475591.jpg\" style=\"margin-right: 40px;  width: 75%\">",
+          "games_dev_variables_panel-c730ee2c-1d3b-499e-a393-32e37657bc0f": "## Utilisez des variables dans un jeu !\n\nLes variables sont comme des boîtes avec des étiquettes qui stockent des informations.\n\nLes informations contenues dans ces cases pendant le jeu vous aident à garder une trace des détails importants tout au long du jeu.",
+          "games_dev_variables_panel-f291fa1b-ba53-4654-87a6-7c35376e6659": "# ÉTAPE 1️⃣\n\n## Afficher la variable\n\nPlacez le nom de la variable et sa valeur actuelle sur l'espace de jeu. Utilisez l'épingle de localisation pour choisir où elle doit être placée. \n\n<img src=\"https://images.code.org/6f1c0e732048341363872c838625a146-image-1712095465172.jpg\" style=\"margin-right: 40px; width: 75%\">"
+        },
+        "game_conditional_about_panel_independent": {
+          "games_dev_variables_panel-5fea9700-21a2-42af-8226-aad824e7b531": "# ÉTAPE 4️⃣\n\n## Vérifiez la valeur\n\nCe bloc vérifie si la condition est vraie. Si elle est vraie, le code à l'intérieur sera exécuté.\n\n<img src=\"https://images.code.org/009a6cd754f5e172b4274f888f956ef7-image-1712095627200.jpg\" style=\"margin-right: 40px;  width: 75%\">"
+        },
+        "game_design_panel_events_independent": {
+          "game_design_panel_events-068701d9-edca-4086-99eb-27a027450240": "#### Boîte à outils de l'évènement\n\nCliquez sur <code style=\"color:white; background-color:#4334eb\">+</code> pour ouvrir la boîte à outils de l'événement.\n\nVous pouvez utiliser les blocs de la boîte à outils lorsque vous avez un groupe de sprites mais que vous souhaitez que l'action ne s'applique qu'à un seul sprite à la fois. ",
+          "game_design_panel_events-820d9730-1582-4839-93d4-7b84cc78ae60": "#### Quand on clique le sprite\n\nL'ordinateur attend que l'utilisateur clique. \n\nLorsqu'il y a un clic, le code correspondant à l'événement est exécuté.\n\n\\[] [0]",
+          "game_design_panel_events-adeb522e-b960-4614-8df7-dfe6a2d2c354": "### Utilisation des événements\n\nLes événements ne s'insèrent pas dans votre programme principal.\n\nIls créent leurs propres petits programmes.",
+          "game_design_panel_events-b0361be1-a7c8-43c1-a70b-e9a0b2dc4ce5": "#### Quand un sprite en touche un autre\n\nL'ordinateur attend que les sprites se touchent. \n\nDès qu'ils se touchent, le code correspondant à l'événement est exécuté. \n\n\\[] [0]"
+        },
+        "game_development_player_type_panel_independent": {
+          "game_design_spr_types-4936be88-574e-4dd8-a31f-e671e54e482b": "### **Sprites des joueurs**\n\nLes sprites des joueurs peuvent être programmés pour sauter (mais ils ne peuvent pas le faire automatiquement).\n\n<img src=\"https://images.code.org/924a4a96e3e6242738631660cd3bc31a-image-1715800116663.jpg\" >",
+          "game_design_spr_types-53c92e2f-0462-48a7-8070-e1224840f013": "### **Sprites des joueurs**\n\nLorsque les sprites sont définis comme joueur, ils ne peuvent pas dépasser les sprites de type environnement (mais ils peuvent se tenir debout dessus !)\n\n<img src=\"https://images.code.org/2a6170a9d5488629f326059adddea023-image-1715800170501.jpg\" >",
+          "game_design_spr_types-6451ed33-47e5-458c-9da1-d89e123d039c": "### **Sprites des joueurs**\n\nLes sprites des joueurs tombent progressivement vers le bas (comme s'il y avait de la gravité !)\n\n<img src=\"https://images.code.org/a7be7e5af13d565e2126c01bb0331d93-image-1712070173734.jpg\" >"
+        },
+        "game_development_sprites_type_panel_independent": {
+          "game_new_panel-dcd59a3f-edf7-45b3-af02-d61f32eb3e58": "#### Types de sprites\n\nLa définition du type d'un sprite détermine la manière dont il interagit avec les autres sprites. \n\nRegardez ce jeu en action. \\*\\*Que remarquez-vous à propos des trois sprites ? \\*\\*\n\n<img src=\"https://images.code.org/86695b7e9c4d73fa146bad283c3d8da4-image-1715799719293.jpg\" style=\"margin-right: 40px; width: 75%\">",
+          "game_new_panel-e5efed81-986d-4e21-8002-fc66f595b1e0": "#### Sprites de type environnement\n\nLorsque les sprites sont définis sur environnement, ils empêchent tous les autres sprites de se déplacer.\n\n<img src=\"https://images.code.org/53d9d2dc7654fda0de590191b6b69935-image-1712165117321.jpg\" style=\"margin-right: 40px; width: 75%\">"
+        },
+        "game_variables_about_panel_independent": {
+          "games_dev_variables_panel-68fde408-b74c-4b53-8a8c-39dd7456bf02": "# ÉTAPE 3️⃣\n\n## Modifier la variable\n\nCe bloc modifie la valeur de la variable. \n\nPar exemple, vous pouvez ajouter des points à la variable du score ou diminuer la valeur d'une variable santé.\n\n<img src=\"https://images.code.org/a0e8b3cabe987ebe9b165983735ddfc4-image-1712095475591.jpg\" style=\"margin-right: 40px;  width: 75%\">",
+          "games_dev_variables_panel-a8841bd0-4808-48cc-85ac-2d43ce210226": "# ÉTAPE 2️⃣ ️\n\n## Définir la variable\n\nDéfinissez la valeur de la variable avec ce bloc.\n\n<img src=\"https://images.code.org/fe305474ecbaffc5475149eb9977c2f2-image-1712095484307.jpg\" style=\"margin-right: 40px; width: 75%\">\n\nQuel devrait être le score de départ ?",
+          "games_dev_variables_panel-c730ee2c-1d3b-499e-a393-32e37657bc0f": "## Utilisez des variables dans un jeu !\n\nLes variables sont comme des boîtes avec des étiquettes qui stockent des informations.\n\nLes informations contenues dans ces cases pendant le jeu vous aident à garder une trace des détails importants tout au long du jeu.",
+          "games_dev_variables_panel-f291fa1b-ba53-4654-87a6-7c35376e6659": "# ÉTAPE 1️⃣\n\n## Afficher la variable\n\nPlacez le nom de la variable et sa valeur actuelle sur l'espace de jeu. Utilisez l'épingle de localisation pour choisir où elle doit être placée. \n\n<img src=\"https://images.code.org/6f1c0e732048341363872c838625a146-image-1712095465172.jpg\" style=\"margin-right: 40px; width: 75%\">"
+        },
+        "music-jam-panels-ai": {
+          "music_ai_panels_aibeatblock-2590f59d-fc81-460c-8499-036f2a1f5b60": "Commencez par ajouter quatre de vos propres beats. ",
+          "music_ai_panels_aibeatblock-6678c7d9-3f09-4960-9113-548c9cfb156e": "Essayez de créer votre propre beat avec l’IA. ",
+          "music_ai_panels_aibeatblock-dbb9516c-1147-4f1e-951a-4ef7e00c129f": "L’IA générera d’autres beats en fonction de ce que vous avez commencé. ",
+          "music_ai_panels_aibeatblock_1-c7b18f33-4cd4-40e8-8904-42ec59b8c427": "Comment ça marche ?\n\nL’IA a été formée sur de nombreux mouvements de batterie différents, ce qui l’aide à prédire ce qui va suivre. ",
+          "music_ai_panels_function-973d8506-2906-4bdf-96c6-e08d64b1e677": "Vous pouvez utiliser l’IA (Intelligence Artificielle) pour générer de nouveaux beats !"
+        },
+        "music-jam-panels-ai-temperature": {
+          "music_ai_panels_aibeatblock-d2ba442b-68e2-47f1-abd5-15c49f5d243c": "Si vous choisissez une température élevée, l’IA générera des sons plus surprenants.",
+          "music_ai_panels_aibeatblock_temperature_1-10253ec1-46f6-4286-a421-f54b336a2489": "Essayez différentes températures et voyez ce qui se passe !",
+          "music_ai_panels_aibeatblock_temperature_1-217131e9-522c-4f14-8fd4-0873ac2c1c75": "Vous pouvez maintenant modifier la température de l’IA pour rendre ses prédictions plus audacieuses. ",
+          "music_ai_panels_aibeatblock_temperature_3-4a5ea7cb-f73e-4ee8-9cf0-7c6681166f71": "Si vous choisissez une température basse, l’IA restera proche de ce que vous avez commencé. "
+        },
+        "music-jam-panels-functions": {
+          "music_ai_panels_function_2-4c0067c6-4389-4f22-9bb1-9e80df2d3cf6": "Pour utiliser la fonction, appelez-la à partir du bloc `quand exécuté`.",
+          "music_ai_panels_function_2-c8877cb4-6e4a-4df6-8f35-d07d428a37ed": "Vous verrez ensuite une **fonction**. C’est un morceau de code avec un but spécifique. \n\nRemarquez comme il est séparé de « quand exécuté ». "
+        },
+        "music-jam-panels-outro": {
+          "music_ai_panels_function-973d8506-2906-4bdf-96c6-e08d64b1e677": "Waouh ! Vous venez d’utiliser des fonctions dans votre code. \nUn vrai codeur expert !",
+          "music_ai_panels_function-f164a0ad-f4a0-4fb7-a4a4-a0269980b587": "À l’université, j’ai étudié l’informatique et participé à des concours de codage.",
+          "music_ai_panels_function_orlando_1-3f60bf55-4eee-4e42-ac18-3250154cb9ad": "Elles amplifient mon processus créatif !",
+          "music_ai_panels_function_orlando_1-6aa299b0-1069-49c8-817f-b450316e3ce7": "Si vous continuez à coder, un jour vous construirez peut-être quelque chose qui atteindra aussi des millions de personnes !",
+          "music_ai_panels_function_orlando_1-f035b103-9b30-4dfa-a757-f2a2c37c61bc": "Aujourd’hui, mon code apporte de la musique à des millions de personnes à travers le monde.",
+          "music_ai_panels_function_orlando_3-2ab47291-490a-409a-87e7-22b140c0a9f3": "J’adorais écouter de la musique à l’adolescence.",
+          "music_ai_panels_function_orlando_3-37c593a7-2cf3-44e3-9b22-f8a2de64646f": "Les fonctions me permettent de construire de grands projets avec de petits blocs de code.",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "En tant qu’ingénieur logiciel, j’utilise aussi des fonctions tout le temps."
+        },
+        "music-jam-panels-playtogether": {
+          "music_ai_panels_playtogether_1-91e352ba-fc4d-4157-96c8-ed0141f3387d": "Maintenant, j’étudie les personnes qui écoutent de la musique pour en apprendre davantage sur ce qu’ils aiment et ce qu’ils n’aiment pas.",
+          "music_ai_panels_playtogether_1-c6032955-4743-4312-b604-df28a462dd77": "J’utilise ces connaissances, et mon imagination, pour trouver des solutions créatives.",
+          "music_ai_panels_playtogether_3-3f141e1d-8f98-458f-ab5e-d64387c3b87e": "À l’université, j’ai étudié l’histoire pour comprendre les gens.",
+          "music_ai_panels_playtogether_3-b01a9362-2f56-4898-b3d6-983fe3eb598b": "Je travaille avec des codeurs pour créer des produits sympas. Je suis chef de produit.",
+          "music_ai_panels_playtogether_3-fa7e7e9c-4ae6-45a7-8248-bef386648cff": "Bravo ! Vous venez d’écrire vos premières lignes de code.",
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "Ensuite, vous ferez preuve de créativité en expérimentant des combinaisons sonores. "
+        },
+        "music_lab_intro_panels_start2": {
+          "musiclab_intro_panels_start_v2-415ec56a-f841-421b-adff-b680e8d4ca35": "#### ✨ Bienvenue au Labo Musique ✨\n\nPrépare-toi à faire de la musique avec du code !",
+          "musiclab_intro_panels_start_v2-623c36d1-b475-414b-8e2f-da7d27012391": "### Changer le son\n\nClique sur le bloc son pour accéder à la sonothèque.\n\nChoisis n'importe quel son qui te plaît ! ",
+          "musiclab_intro_panels_start_v2-d2e2064a-8f39-452f-81f5-aab175d5a165": "#### Mode d'emploi du tutoriel\n\n<p style=\"color: black;\"><span style=\"color: #009EB0;\">→</span> 1. Lire les consignes.</p>\n\n<p style=\"color: black;\"><span style=\"color: #ED6060;\">→</span> 2.  Faire glisser les blocs dans l'espace de travail.</p>\n\n<p style=\"color: black;\"><span style=\"color: #FFA400;\">→</span> 3.  Appuyer sur ▶ Démarrer pour faire démarrer la chanson.</p>\n\n<p style=\"color: black;\"><span style=\"color: #9660BF;\">→</span> 4. Appuyer sur Continuer pour passer au niveau suivant.</p>"
+        },
+        "musiclab_intro_panels_end_2": {
+          "musiclab_intro_panels_end-70b08fdd-abbf-42bb-bdc9-d406bb513faf": "#### C’est votre tour !\n\nVous accéderez à encore plus de nouveautés dans la boîte à outils, notamment :\n\n-   Un bloc de beatmaking\n-   Des effets sonores comme la réverbération et le filtre\n-   Un bloc synthétiseur\n-   Un bloc pour jouer des éléments de façon aléatoire\n\nAllons-y !"
+        },
+        "musiclab_intro_panels_function_2": {
+          "musiclab_intro_panels_function-b2da9c67-9c99-42b2-9c72-c2e576663899": "Une des fonctionnalités stylée dans le Music Lab c'est qu'on peut prendre un ensemble de blocs et les mettre à l'intérieur de son propre bloc. En codage, ça s'appelle créer une _fonction_.",
+          "musiclab_intro_panels_function-e62e1783-6e0c-4dfb-9300-5dd081a80614": "Tu peux « appeler » ta nouvelle fonction en utilisant le bloc du même nom, comme ceci. "
+        },
+        "musiclab_intro_panels_start_2": {
+          "musiclab_intro_panels_start-421d64b2-c4db-42cb-ac1f-de66a4d22fa7": "#### Bienvenue au Music Lab !\n\nMusic Lab permet de mixer, de remixer et même de jouer en direct de la musique avec du code. Ne t'inquiètes pas si tu n'y connais pas grand-chose au code, ni même à la musique ! Tout ce dont on a besoin, c'est d'un peu de temps et d'un peu de curiosité pour commencer à faire ses propres créations."
+        },
+        "musiclab_tutorial_panels_function": {
+          "musiclab_intro_panels_function_pdx-952b5575-5487-40c6-8a7e-4e37339d81d3": "### Sers-toi de ta nouvelle fonction!\n\nMaintenant, tu peux utiliser ta nouvelle fonction à tout moment en choisissant le bloc portant le nom de ta fonction. \n\nCe nouveau bloc va **appeler** ta fonction quand tu appuies sur Démarrer. ",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "### Fonctions\n\nCrée une **fonction** pour jouer un bout de code spécifique à chaque fois que celle-ci est appelée. \n\n**D'abord**, construis ta fonction en utilisant les sons que tu veux. "
+        },
+        "musiclab_tutorial_panels_notes": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### Compose ta propre mélodie !\n\nSers-toi du bloc **jouer des notes** pour composer ta propre mélodie.",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "### Compose tes propres rythmes !\n\nUtilise le bloc **jouer des percussions** pour composer tes propres rythmes.\n\nAmuse-toi bien ! "
+        },
+        "musiclab_tutorial_panels_playtogether": {
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "### Jouer ensemble\n\nJoue des sons en même temps ! Fais glisser deux sons ou plus au sein du bloc **jouer ensemble**."
+        },
+        "musiclab_tutorial_panels_repeat": {
+          "musiclab_intro_panels_playtogether_pdx-a0d88b4a-e9a8-4641-8ec9-3ce98e7a1cc4": "### Fais se répéter un son\n\nChoisis un son et définis le nombre de fois que tu veux qu'il soit joué en utilisant un bloc « répéter ». "
+        },
+        "musiclab_tutorial_panels_trigger": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### Joue de la musique en live !\n\nTu peux employer des déclencheurs pour jouer de la musique en direct.\n\nTout d'abord, code ton bloc **déclencheur** en y mettant le son que tu souhaites qu'il joue.",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "Ensuite, **déclenche** tes nouveaux sons pendant que ta chanson se joue."
+        },
+        "usiclab_tutorial_panels_end": {
+          "musiclab_intro_panels_end_pdx-88ca8817-6cb7-4c5b-a08a-69fc2267eb0b": "#### 🎶 Prêt à tout déchirer ? 🎶\n\nMaintenant, tu connais les bases, et tu es prêt à créer ta propre chanson ! \n\nDécouvre tous les nouveaux sons et les options de personnalisation dans la boîte à outils. \n\nClique sur Continuer pour t'y mettre !"
+        }
+      }
+    }
+  }
+}

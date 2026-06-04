@@ -1,0 +1,79 @@
+{
+  "fil-PH": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Tingnan ang Data",
+            "dataViewButton_25": "Tingnan ang Data",
+            "noun1": "kagubatan",
+            "noun11": "lapis",
+            "noun17": "kabalyero",
+            "noun21": "kastilyo",
+            "noun25": "desert",
+            "noun26": "mga libro",
+            "noun27": "teleskopyo",
+            "noun28": "kandila",
+            "noun29": "robot",
+            "noun30": "libro",
+            "noun32": "sticker",
+            "noun33": "hardin",
+            "noun37": "karagatan",
+            "noun4": "sipilyo",
+            "noun43": "cactus",
+            "noun45": "bato",
+            "noun46": "pinya",
+            "noun47": "cookie",
+            "noun48": "lambak",
+            "noun5": "sorra",
+            "noun50": "payong",
+            "noun52": "dragon",
+            "noun60": "isla",
+            "noun63": "keyboard",
+            "noun64": "pirata",
+            "noun66": "takuri",
+            "noun67": "salamin sa mata\n",
+            "noun68": "ilog",
+            "noun69": "gayuma",
+            "noun7": "spatula",
+            "noun71": "bula",
+            "noun8": "sandwich",
+            "noun9": "kuweba",
+            "probabilityContinueButton_24": "Magpatuloy"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Bumalik"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Pagkain",
+            "PEOPLE": "Mga Tao",
+            "allButtonText": "Lahat"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Pagkain",
+            "PEOPLE": "Mga Tao",
+            "allButtonText": "Lahat"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Ulitin"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Tingnan ang Data",
+            "dataViewButton_25": "Tingnan ang Data",
+            "probabilityContinueButton_24": "Magpatuloy"
+          }
+        }
+      }
+    }
+  }
+}

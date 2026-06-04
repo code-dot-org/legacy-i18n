@@ -1,0 +1,27 @@
+{
+  "es-ES": {
+    "data": {
+      "failure_message_override": {
+        "Eval Strings Images .2": "Asegúrate de añadir la cadena \"Universo\" para que el código cree \"Hola, Universo\".",
+        "MC HOC 2016 Level 2-2": "Utiliza los comandos «avanzar» y «girar» para que tu pollo se mueva.",
+        "MC HOC 2016 Level 3": "Utiliza un bloque «para siempre» y los comandos «avanzar» y «girar» para mantener a tu pollo deambulando.",
+        "MC HOC 2016 Level 4": "Si todos los pollos se mueven en la misma dirección, usa «girar al azar» para que los pollos giren aleatoriamente a la izquierda o a la derecha.",
+        "MC HOC 2016 Level 5": "Prueba a usar «Para siempre» con «Avanza un paso hacia el jugador».",
+        "MC HOC 2016 Level 6": "Utiliza el comando \"generar zombi\" en \"al anochecer\" para generar al menos tres zombis. Después, añade la orden \"mover un paso hacia el jugador\" a su evento \"al generarse\" con un bucle para ayudarles a perseguirte. Si son demasiado rápidos, añade un comando \"espera\" para ralentizarlos.",
+        "MC HOC 2016 Level 8": "Tienes que usar el Creeper explosivo para volar la pared y poder llegar a tus ovejas.",
+        "MC HOC 2016 New Drop": "Utiliza las flechas del teclado para caminar hacia la oveja y pulsa la barra espaciadora o pulsa en la pantalla de juego para utilizarla. Y no olvides añadir el bloque 'Soltar' a tu código.",
+        "MC HOC 2016 New Spawn": "Coloca `generar ovejas` bajo `al ejecutar`.",
+        "MC HOC 2016 New Walk": "Para abrir la puerta, pulsa la barra espaciadora o toca el tablero de juego mientras estás frente a ella. Camina hacia el interior para continuar.",
+        "MC HOC 2016 SCORE LEVEL": "Si tienes problemas para etiquetar 5 Golems, prueba cambiando la puntuación a 2 por etiqueta.",
+        "MC HOC 2016 Village Test": "Necesitas hacer que el Golem de Hierro persiga y ataque a los zombis para ganar.",
+        "OPD-K5-projects-4": "Debes añadir dos o más actores nuevos a tu juego y programarlos para que se muevan.",
+        "courseC19_playLab_EOC3": "Debes añadir dos o más actores nuevos a tu juego y programarlos para que se muevan.",
+        "courseC19_playLab_EOC32022": "Debes añadir dos o más actores nuevos a tu juego y programarlos para que se muevan.",
+        "courseC19_playLab_EOC3_2020": "Debes añadir dos o más actores nuevos a tu juego y programarlos para que se muevan.",
+        "courseC19_playLab_EOC3_2021": "Debes añadir dos o más actores nuevos a tu juego y programarlos para que se muevan.",
+        "courseC19_playLab_EOC3_2023": "Debes añadir dos o más actores nuevos a tu juego y programarlos para que se muevan.",
+        "courseE_playLab_scaffold3": "Debes añadir dos o más actores nuevos a tu juego y programarlos para que se muevan."
+      }
+    }
+  }
+}

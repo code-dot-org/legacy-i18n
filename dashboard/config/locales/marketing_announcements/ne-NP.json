@@ -1,0 +1,13 @@
+{
+  "ne-NP": {
+    "data": {
+      "marketing_announcements": {
+        "banners": {
+          "superhero": {
+            "buttonText": "Learn More"
+          }
+        }
+      }
+    }
+  }
+}

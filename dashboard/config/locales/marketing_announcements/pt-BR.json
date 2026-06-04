@@ -1,0 +1,20 @@
+{
+  "pt-BR": {
+    "data": {
+      "marketing_announcements": {
+        "banners": {
+          "curriculum-launch-2024": {
+            "body": "Explore nossas últimas unidades e recursos de aprendizado profissional para inspirar futuros inovadores em tecnologia.",
+            "buttonText": "Veja o que há de novo",
+            "title": "Descubra currículo novo e atualizado!"
+          },
+          "superhero": {
+            "body": "Inscrição em nosso Programa de Aprendizado Profissional altamente de apoio para educadores do ensino médio e ensino médio.",
+            "buttonText": "Saiba Mais",
+            "title": "Ajude seus alunos a se tornarem super-heróis!"
+          }
+        }
+      }
+    }
+  }
+}

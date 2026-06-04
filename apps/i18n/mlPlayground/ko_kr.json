@@ -1,0 +1,3386 @@
+{
+  "addFeatureButton": "기능 추가",
+  "aiBotAltText": "인공지능 봇",
+  "aiBotBeamAltText": "인공지능 봇 스캐너 빔",
+  "aiBotBodyAltText": "인공지능 봇 몸",
+  "aiBotHeadAltText": "인공지능 봇 머리",
+  "animationDescriptionsHeader": "애니메이션 설명",
+  "animationDescriptionsTesting": "인공지능 봇은 테스트 데이터셋에서 레이블이 지정되지 않은 데이터의 들어오는 행을 스캔합니다. 각 행이 인공지능 봇의 빔 아래로 이동할 때 인공지능은 레이블 열에 값을 추가하여 예측을 수행합니다.",
+  "animationDescriptionsTraining": "훈련 데이터셋의 레이블이 지정된 행은 인공지능 봇의 열린 머리에 들어갑니다.",
+  "columnDetailsInformation": "칼럼 정보",
+  "columnDetailsMaximumValue": "최대",
+  "columnDetailsMinimumValue": "최소",
+  "columnDetailsNumericalTypeError": "숫자열은 문자열을 포함할 수 없습니다. ",
+  "columnDetailsTooManyLabels": "이 칼럼에서 {labelCount} 값을 찾았습니다. 그래프는 값이 {maxLabelCount} 이하일 때만 표시됩니다. ",
+  "columnDetailsValueRange": "범위",
+  "columnInspectorDataType": "데이터 유형",
+  "columnInspectorDescription": "설명",
+  "columnType_categorical": "범주형",
+  "columnType_numerical": "숫자",
+  "correctAnswer": "정답",
+  "crossTabRelationshipHeader": "관계 정보",
+  "crossTabTooMuchData": "현재 선택한 데이터가 너무 커서 테이블에 표시할 수 없습니다. ",
+  "dataCardDefaultHeader": "세부 사항",
+  "dataCardLastUpdated": "최종 수정일",
+  "dataCardPotentialMisuses": "잠재적 오용",
+  "dataCardPotentialUses": "잠재적 용도",
+  "dataCardRemovedRows": "{rowCount} {rowCount, plural, one {it} other {they}}이(가) 빈 셀을 포함하고 있기 때문에 {rowCount, plural, one {row} other {rows}}가 제거되었습니다.",
+  "dataCardRowCount": "데이터 행",
+  "dataCardSource": "소스",
+  "dataCardWarningLargeDataset": "경고: 행이 {rowCount} 개 이상인 데이터셋은 사용자 경험 속도를 늦춥니다.",
+  "dataDisplayRowCount": "{rowCount} 행의 데이터가 있습니다. ",
+  "dataDisplayRowCountTruncated": "{rowCount} 행의 데이터가 있습니다. (첫{rowLimit} 행 표시)",
+  "datasetDescriptionLabel": "데이터 정보",
+  "datasetDescriptionPlaceholder": "데이터는 어떻게 수집되었나요? 누가 수집했나요? 언제 수집되었나요?",
+  "datasets": {
+    "abalone": {
+      "card": {
+        "context": {
+          "potentialUses": "전복의 나이를 결정하십시오."
+        },
+        "description": "이 데이터셋은 다양한 해양 달팽이인 abalones의 속성을 포함하고 있습니다. 목표는 abalones의 껍질에 있는 링의 수를 예측하는 것으로, 이는 그들의 나이를 나타내는 지표입니다."
+      },
+      "fields": {
+        "Diameter": {
+          "description": "밀리미터의 지름.",
+          "id": "지름"
+        },
+        "Height": {
+          "description": "조개 속의 달팽이 높이 (밀리미터 단위)",
+          "id": "높이"
+        },
+        "Length": {
+          "description": "밀리미터로 표시된 가장 긴 지점의 길이입니다.",
+          "id": "시간"
+        },
+        "Rings": {
+          "description": "나이 (년).",
+          "id": "반지"
+        },
+        "Sex": {
+          "description": "전복의 성별: 수컷(M), 암컷(F), 또는 유아(I).",
+          "id": "성별"
+        },
+        "Shell weight": {
+          "description": "건조 후 껍질의 무게, 그램으로.",
+          "id": "껍질 무게"
+        },
+        "Shucked weight": {
+          "description": "껍질을 제거한 달팽이의 무게 (그램).",
+          "id": "따로 떼어진 무게"
+        },
+        "Viscera weight": {
+          "description": "전복 전체의 무게 (그램).",
+          "id": "내장 무게"
+        },
+        "Whole weight": {
+          "description": "전복 전체의 무게 (그램).",
+          "id": "전체 무게"
+        }
+      },
+      "name": "전복"
+    },
+    "auto_mpg": {
+      "card": {
+        "context": {
+          "potentialMisuses": "30년이나 된 차량이어서 기술의 진보를 반영하지 않을 수도 있습니다. 이를 기준으로 차량을 구매하지 마세요!",
+          "potentialUses": "무게와 마력과 같은 다양한 특징을 기준으로 자동차의 MPG를 결정합니다."
+        },
+        "description": "1983년부터 MPG(갤런당 마일)를 예측하는 데 사용된 다양한 자동차 통계의 작은 데이터셋. 이 데이터셋은 KNN 회귀에서 높은 정확도 점수를 얻을 가능성은 낮지만 그럼에도 불구하고 유용한 모델이 될 수 있습니다. 모델에서 일반적인 패턴을 가져와 어떤 특징이 갤런당 마일을 높이는 데 기여하는지 확인하는 방법은 무엇일까요? 더 정확한 모델을 얻기 위해 데이터셋을 어떻게 변경할 수 있을까요? 예를 들어 MPG를 숫자 열에서 5MPG 간격의 범주형 열로 변경하는 방법은 무엇일까요?"
+      },
+      "fields": {
+        "acceleration": {
+          "description": "자동차의 가속.",
+          "id": "가속"
+        },
+        "car name": {
+          "description": "자동차 이름: 모든 고유 값.",
+          "id": "자동차 이름"
+        },
+        "cylinders": {
+          "description": "엔진의 실린더 수.",
+          "id": "실린더"
+        },
+        "displacement": {
+          "description": "실린더 부피의 측정값.",
+          "id": "변위"
+        },
+        "horsepower": {
+          "description": "자동차의 힘.",
+          "id": "마력"
+        },
+        "model year": {
+          "description": "자동차가 출시된 연도.",
+          "id": "모델 연도"
+        },
+        "mpg": {
+          "description": "갤런당 마일.",
+          "id": "mpg"
+        },
+        "weight": {
+          "description": "자동차의 무게 (파운드).",
+          "id": "무게"
+        }
+      }
+    },
+    "basketball_shots": {
+      "card": {
+        "context": {
+          "potentialUses": "3점슛이 성공했는지 실패했는지 예측합니다. "
+        },
+        "description": "이 데이터셋에는 NCAA 2017 토너먼트에서 시도한 모든 3점슛이 포함되어 있습니다. 이 데이터를 통해 슛이 성공했는지 실패했는지 예측할 수 있습니다. "
+      },
+      "fields": {
+        "Away team alias": {
+          "description": "원정팀 이름의 약어입니다. ",
+          "id": "원정팀 가명"
+        },
+        "Home team alias": {
+          "description": "원정팀 이름의 약어입니다. ",
+          "id": "원정팀 가명"
+        },
+        "Inches from bottom sideline": {
+          "description": "하단 사이드라인과의 거리(코트 길이를 따라 선).",
+          "id": "하단 사이드라인에서 인치"
+        },
+        "Inches from left baseline": {
+          "description": "왼쪽 기준선(바구니 뒤의 선) 으로부터의 거리. ",
+          "id": "왼쪽 기준선에서 인치"
+        },
+        "Jersey number": {
+          "description": "슛을 성공시킨 플레이어의 수입니다. ",
+          "id": "저지 번호"
+        },
+        "Made or miss": {
+          "description": "3점슛이 성공했는지 실패했는지의 여부. ",
+          "id": "만들어졌거나 놓쳤음"
+        },
+        "Time in seconds": {
+          "description": "게임 시계에서 몇 초 만에 시간이 경과했습니다. ",
+          "id": "초 단위의 시간"
+        }
+      },
+      "name": "NCAA 3점 시도"
+    },
+    "bike_sharing": {
+      "card": {
+        "context": {
+          "potentialUses": "기상 조건 또는 연중 시기에 따라 대여할 자전거 수를 예측합니다."
+        },
+        "description": "2011년부터 2012년까지 워싱턴 D.C.의 Capital Bikeshare 시스템에서 제공한 일일 대여 데이터와 해당 기간의 날씨 데이터"
+      },
+      "fields": {
+        "Average \"Feels Like\" Temperature": {
+          "description": "섭씨로 나타낸 평균 체감온도이며, 0~1 사이의 값으로 정규화되어 있습니다. 0은 섭씨 -16도이고 1은 섭씨 50도입니다.",
+          "id": "평균 \"체감\" 온도"
+        },
+        "Average Temperature (Celsius)": {
+          "description": "섭씨 평균 기온을 0~1의 범위로 정규화한 것입니다. 0은 섭씨 -8도이고 1은 섭씨 39도입니다.",
+          "id": "평균 기온 (섭씨)"
+        },
+        "Date": {
+          "description": "레코드를 가져온 날짜.",
+          "id": "날짜"
+        },
+        "Day of Week": {
+          "description": "요일: 0 (일요일) ~ 6 (토요일).",
+          "id": "요일"
+        },
+        "Holiday": {
+          "description": "그 날이 휴일인지 아닌지.",
+          "id": "휴일"
+        },
+        "Humidity (0 - 1)": {
+          "description": "습도는 0(습도 0%)에서 1(습도 100%)로 정규화됩니다.",
+          "id": "습도 (0 - 1)"
+        },
+        "Month": {
+          "description": "달: 1 (1월) 부터 12 (12월) 까지.",
+          "id": "달"
+        },
+        "Number of Casual Users": {
+          "description": "계정이 없는 사용자 수",
+          "id": "일반 사용자 수"
+        },
+        "Number of Registered Users": {
+          "description": "계정을 보유한 사용자 수.",
+          "id": "등록된 사용자 수"
+        },
+        "Season": {
+          "description": "계절: 봄, 여름, 겨울 또는 가을.",
+          "id": "계절"
+        },
+        "Total Users": {
+          "description": "총 사용자 수.",
+          "id": "전체 사용자"
+        },
+        "Weather Description": {
+          "description": "약간의 구름부터 가벼운 눈이나 비까지 하루 종일의 날씨에 대한 설명입니다.",
+          "id": "날씨 설명"
+        },
+        "Wind Speed": {
+          "description": "풍속.",
+          "id": "풍속"
+        },
+        "Workday": {
+          "description": "오늘이 근무일인지 아닌지.",
+          "id": "근무일"
+        },
+        "Year": {
+          "description": "연도 (2011년 또는 2012년).",
+          "id": "연도"
+        },
+        "index": {
+          "description": "레코드의 고유 인덱스 또는 키. 이것은 기능으로 사용되어서는 안 됩니다.",
+          "id": "인덱스"
+        }
+      },
+      "name": "자전거 공유"
+    },
+    "billionaires": {
+      "card": {
+        "context": {
+          "potentialMisuses": "예를 들어, 남성이 여성보다 '더 잘' 억만장자가 되는지 판단하는 경우입니다. 여성은 억만장자들 사이에서 상대적으로 적은 비율을 차지하지만, 데이터에 반영되지 않은 데에는 여러 가지 이유가 있습니다.",
+          "potentialUses": "다른 특징을 기반으로 억만장자의 자산 유형을 예측합니다."
+        },
+        "description": "개인 억만장자에 대한 수십 년간의 데이터로, 연령, 산업, 가족 자산, 자산 유형 (예: 금융 업계의 회사 설립자) 과 같은 특징을 포함하여 매년 순위를 매깁니다."
+      },
+      "fields": {
+        "Age": {
+          "description": "그들의 나이.",
+          "id": "나이"
+        },
+        "Citizenship": {
+          "description": "그들이 공식 시민인 국가.",
+          "id": "시민권"
+        },
+        "Company Founding Year": {
+          "description": "그들의 회사가 설립된 연도입니다.",
+          "id": "회사 설립 연도"
+        },
+        "Company Name": {
+          "description": "그들의 회사 이름.",
+          "id": "회사명"
+        },
+        "Company Relationship": {
+          "description": "회사와의 관계: 예를 들면 \"창업자\", \"CEO\", \"의장\").",
+          "id": "회사 관계"
+        },
+        "Company Sector": {
+          "description": "회사가 속한 부문 (예: “재무” 또는 “소프트웨어”).",
+          "id": "회사 부문"
+        },
+        "Company Type": {
+          "description": "회사 유형: 새로운지, 사유화된 회사인지, 또는 인수된 회사인지 여부.",
+          "id": "비즈니스 유형"
+        },
+        "Country of Residence": {
+          "description": "그들이 거주하는 나라.",
+          "id": "거주 국가 "
+        },
+        "Gender": {
+          "description": "그들의 성별",
+          "id": "성별"
+        },
+        "Net Worth In Billions": {
+          "description": "그들의 순자산은 수십억 달러입니다.",
+          "id": "순자산 (억 달러 단위)"
+        },
+        "Rank": {
+          "description": "이 기록이 기록된 연도의 자산 순위입니다.",
+          "id": "순위"
+        },
+        "Region": {
+          "description": "거주 국가가 위치한 지역, 예: \"북아메리카\" 또는 \"동아시아\"",
+          "id": "지역"
+        },
+        "Type Of Wealth": {
+          "description": "그들의 자산 유형 (예: “창업자 비금융”, “상속”, “자체 제작 금융”)",
+          "id": "재산 유형"
+        },
+        "Wealth Category": {
+          "description": "해당 자산의 범주 (예: “금융”, “비거래” 또는 “거래 부문”)",
+          "id": "재산 범주"
+        },
+        "Wealth Industry": {
+          "description": "그들의 자산이 속한 산업",
+          "id": "부유 산업"
+        },
+        "Wealth Inherited": {
+          "description": "재산의 상속 여부 및 출처 (예: “상속되지 않음”, “아버지”, “3세대”)",
+          "id": "상속된 재산"
+        },
+        "Year": {
+          "description": "랭킹 연도 (1996년, 2001년 또는 2014년).",
+          "id": "연도"
+        }
+      },
+      "name": "억만장자들"
+    },
+    "boba_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "버블티 추천 제품 외에 다른 제품도 있습니다.",
+          "potentialUses": "신규 고객이 어떤 종류의 버블티를 주문해야 하는지 추천하는 데 도움이 됩니다."
+        },
+        "description": "버블티 카페에 있는 고객을 대상으로 특정 버블티 조합을 좋아하는지 여부 설문조사."
+      },
+      "fields": {
+        "banana": {
+          "description": "버블티에 바나나가 추가 되나요?",
+          "id": "바나나"
+        },
+        "crystal boba": {
+          "description": "버블티에 크리스탈 보바가 추가 되나요?",
+          "id": "크리스탈 보바"
+        },
+        "herbal": {
+          "description": "버블티에 허브가 추가 되나요?",
+          "id": "허브"
+        },
+        "lychee": {
+          "description": "버블티에 리치가 추가 되나요?",
+          "id": "리치"
+        },
+        "mango jelly": {
+          "description": "버블티에 망고 젤리가 추가 되나요?",
+          "id": "망고 젤리"
+        },
+        "preference": {
+          "description": "좋아하나요? 싫어하나요?",
+          "id": "기호"
+        },
+        "red beans": {
+          "description": "버블티에 빨간 콩이 추가 되나요?",
+          "id": "빨간 콩"
+        },
+        "regular boba": {
+          "description": "버븥리에 레귤러 보바가 추가 되나요?",
+          "id": "레귤러 보바"
+        },
+        "sea salt cream": {
+          "description": "버블티에 바다 소금 크림이 추가 되나요?",
+          "id": "바다 소금 크림"
+        },
+        "vanilla": {
+          "description": "버블티에 바닐라가 추가 되나요?",
+          "id": "바닐라"
+        }
+      },
+      "name": "버블티"
+    },
+    "car_evaluation": {
+      "card": {
+        "context": {
+          "potentialMisuses": "이 평가 시스템과는 다른 자동차 기준을 가지고 있을 수도 있습니다. 이는 자동차 구매에 대해 여러분보다 더 나은 결정을 내릴 수 없습니다! 검색에 도움이 될 수도 있지만요.",
+          "potentialUses": "특정 기능을 기반으로 자동차의 허용 등급을 결정합니다. "
+        },
+        "description": "자동차 데이터셋은 가격, 안정성, 승객 수와 같은 기능을 기반으로 '수용 가능성'에 순위를 매겼습니다. 순위는 마르코 보하넥이 설계한 의사 결정 모델에서 따온 것입니다. "
+      },
+      "fields": {
+        "Boot Size": {
+          "description": "부츠 (트렁크) 크기: 소형, 중형 또는 대형",
+          "id": "부츠 크기"
+        },
+        "Buying Price": {
+          "description": "매우 높은 가격부터 낮은 가격까지 자동차 구매 가격.",
+          "id": "구매 가격"
+        },
+        "Car Acceptability": {
+          "description": "자동차의 허용 등급: 허용되지 않음, 허용되지 않음, 양호 또는 매우 양호.",
+          "id": "차량 수용성"
+        },
+        "Maintenance Cost": {
+          "description": "매우 높은 수준에서 낮은 수준까지 자동차의 유지 관리 비용",
+          "id": "유지 관리 비용"
+        },
+        "Number Of Doors": {
+          "description": "2개에서 5개 이상의 문의 수.",
+          "id": "문의 수"
+        },
+        "Number of Passengers": {
+          "description": "승객 수: 2명,4명 이상.",
+          "id": "승객 수"
+        },
+        "Safety Rating": {
+          "description": "안전 등급: 높음, 중간 또는 낮음.",
+          "id": "안전 등급"
+        }
+      },
+      "name": "자동차 평가"
+    },
+    "census_part": {
+      "card": {
+        "context": {
+          "potentialMisuses": "대출 여부를 결정하는 데 이를 사용하는 것은 매우 불공평할 수 있습니다.",
+          "potentialUses": "학력과 연령에 따라 소득이 5만 달러 이상인지 또는 그 미만인지 예측합니다. 인종 및 성별에 따른 소득 불평등을 입증합니다."
+        },
+        "description": "이것은 100마리의 동물로 구성된 데이터 세트이므로 데이터에 반영되지 않은 동물이 많을 수 있습니다. 소금 한 알로 찍어보세요!"
+      },
+      "fields": {
+        "age": {
+          "description": "사람의 나이",
+          "id": "나이"
+        },
+        "capital gains": {
+          "description": "해당 연도의 보고된 양도 소득(일자리 수입 대신 주식 매각과 같은 것으로 인한 금전적 이익) 입니다.",
+          "id": "자본 이득"
+        },
+        "capital losses": {
+          "description": "보고된 자본 손실(예, 손실을 입은 주식을 매각한 경우)",
+          "id": "자본 손실"
+        },
+        "education level": {
+          "description": "그들의 교육 난이도",
+          "id": "교육 수준"
+        },
+        "estimated number of people represented": {
+          "description": "이 사람이 미국에서 몇 명을 대표하는지에 대한 추정치입니다.",
+          "id": "대표자 추정 인원"
+        },
+        "gender": {
+          "description": "성별 (2집단의 1994년 인구 조사 옵션 사용).",
+          "id": "성별"
+        },
+        "hours of work per week": {
+          "description": "주당 일하는 시간",
+          "id": "주당 근무 시간"
+        },
+        "income": {
+          "description": "소득: $50,000보다 크거나 작은 바이너리.",
+          "id": "수입"
+        },
+        "marital status": {
+          "description": "결혼 상태(기혼, 미혼, 이혼).",
+          "id": "결혼 상태"
+        },
+        "native-country": {
+          "description": "그들의 출신 국가",
+          "id": "출신 국가"
+        },
+        "occupation": {
+          "description": "그들이 생계를 위해 하는 일.",
+          "id": "직업"
+        },
+        "race": {
+          "description": "인종 (여러 구분을 제외한 1994년 인종 범주 사용).",
+          "id": "인종"
+        },
+        "relationship": {
+          "description": "그들의 결혼 상태에 대한 관계 설명.",
+          "id": "관계"
+        },
+        "type of employment": {
+          "description": "고용 유형: 정부, 민간, 자체.",
+          "id": "고용 유형"
+        }
+      }
+    },
+    "club_biased_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "데이터는 우리 학교와 지역 사회의 사람들만을 대상으로 수집된 것이므로, 다른 학교에서 사용할 때는 주의가 필요합니다.",
+          "potentialUses": "질문을 통해 관심사와 성격에 따라 가입할 클럽을 추천할 수 있습니다."
+        },
+        "description": "니코의 아빠는 밴드에 속해 있고 팬클럽 이메일 목록에 있는 모든 사람에게 이메일을 보냈습니다. 이메일 목록에 있는 대부분의 사람들이 양식을 작성했습니다."
+      },
+      "fields": {
+        "activity": {
+          "description": "다음 중 가장 좋아하는 활동은 무엇입니까?",
+          "id": "활동"
+        },
+        "club": {
+          "description": "가입하고 싶거나 이미 가입되어 있는 클럽은 무엇인가요?",
+          "id": "클럽"
+        },
+        "element": {
+          "description": "다음 중 가장 좋아하는 요소는 무엇입니까?",
+          "id": "요소"
+        },
+        "free time": {
+          "description": "학교가 끝난 후에는 얼마나 자유시간이 있나요?",
+          "id": "자유 시간"
+        },
+        "make build": {
+          "description": "다음 진술에 대해 어떻게 생각하십니까? \"나는 손으로 물건을 만들고 짓는 것을 좋아한다\"",
+          "id": "메이크 빌드"
+        },
+        "meet people": {
+          "description": "다음 진술에 대해 어떻게 생각하십니까? \"저는 새로운 것을 배우고 새로운 사람들을 만나는 것을 좋아합니다\"",
+          "id": "사람들을 만나다"
+        },
+        "personality": {
+          "description": "당신은 어떻게 시간을 보내고 싶으세요?",
+          "id": "성격"
+        },
+        "school minutes": {
+          "description": "학교에 가는데 얼마나 걸리나요?",
+          "id": "학교 회의록"
+        }
+      },
+      "name": "니코 클럽 설문조사"
+    },
+    "club_random_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "데이터는 우리 학교와 지역 사회의 사람들만을 대상으로 수집된 것이므로, 다른 학교에서 사용할 때는 주의가 필요합니다.",
+          "potentialUses": "질문을 통해 관심사와 성격에 따라 가입할 클럽을 추천할 수 있습니다."
+        },
+        "description": "아이삭과 그의 네 형제자매는 학급의 모든 사람들에게 설문조사를 작성해 달라고 요청했습니다. 이로 인해 많은 다양한 그룹의 사람들로부터 많은 데이터가 수집되었습니다."
+      },
+      "fields": {
+        "club": {
+          "description": "가입하고 싶거나 이미 가입되어 있는 클럽은 무엇인가요?",
+          "id": "클럽"
+        },
+        "color": {
+          "description": "다음 중 어떤 색상이 가장 마음에 드십니까?",
+          "id": "색깔"
+        },
+        "food": {
+          "description": "다음 중 가장 좋아하는 음식은 무엇입니까?",
+          "id": "음식"
+        },
+        "music": {
+          "description": "다음 중 어떤 음악을 가장 좋아하시나요?",
+          "id": "음악"
+        },
+        "read vs tv": {
+          "description": "다음 문구에 대해 어떻게 생각하십니까: \"나는 TV를 보는 것보다 독서를 하는 것을 좋아합니다\"",
+          "id": "읽기 vs TV"
+        }
+      },
+      "name": "Isaac의 클럽 설문조사"
+    },
+    "club_sparse_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "데이터는 우리 학교와 지역 사회의 사람들만을 대상으로 수집된 것이므로, 다른 학교에서 사용할 때는 주의가 필요합니다.",
+          "potentialUses": "질문을 통해 관심사와 성격에 따라 가입할 클럽을 추천할 수 있습니다."
+        },
+        "description": "Zoey는 영어 수업에 있는 모든 사람들에게 설문조사를 완료해 달라고 요청했고 모두 완료했습니다!"
+      },
+      "fields": {
+        "activity": {
+          "description": "다음 중 가장 좋아하는 활동은 무엇입니까?",
+          "id": "활동"
+        },
+        "club": {
+          "description": "가입하고 싶거나 이미 가입되어 있는 클럽은 무엇인가요?",
+          "id": "클럽"
+        },
+        "element": {
+          "description": "다음 중 가장 좋아하는 요소는 무엇입니까?",
+          "id": "요소"
+        },
+        "make build": {
+          "description": "다음 진술에 대해 어떻게 생각하십니까? \"나는 손으로 물건을 만들고 짓는 것을 좋아한다\"",
+          "id": "메이크 빌드"
+        },
+        "meet people": {
+          "description": "다음 진술에 대해 어떻게 생각하십니까? \"저는 새로운 것을 배우고 새로운 사람들을 만나는 것을 좋아합니다\"",
+          "id": "사람들을 만나다"
+        },
+        "personality": {
+          "description": "당신은 어떻게 시간을 보내고 싶으세요?",
+          "id": "성격"
+        }
+      },
+      "name": "조이 클럽 설문조사"
+    },
+    "club_specific_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "데이터는 우리 학교와 지역 사회의 사람들만을 대상으로 수집된 것이므로, 다른 학교에서 사용할 때는 주의가 필요합니다.",
+          "potentialUses": "질문을 통해 관심사와 성격에 따라 가입할 클럽을 추천할 수 있습니다."
+        },
+        "description": "김은 설문조사에 어떤 질문을 넣어야 하는지 언니에게 물어본 후, 언니의 학교 친구들에게 이메일로 설문조사를 보냈습니다."
+      },
+      "fields": {
+        "activity": {
+          "description": "다음 중 지난 한 달 동안 어떤 활동을 하셨습니까?",
+          "id": "활동"
+        },
+        "club": {
+          "description": "가입하고 싶거나 이미 가입되어 있는 클럽은 무엇인가요?",
+          "id": "클럽"
+        },
+        "favorite movie": {
+          "description": "다음 중 어떤 영화가 가장 마음에 드십니까?",
+          "id": "좋아하는 영화"
+        },
+        "lunch food": {
+          "description": "다음 중 점심으로 어떤 음식을 드시겠습니까?",
+          "id": "점심 음식"
+        },
+        "pet you own": {
+          "description": "이 반려동물 중 어떤 것을 키우고 계십니까?",
+          "id": "키운 반려동물"
+        }
+      },
+      "name": "김의 설문조사"
+    },
+    "cookies_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "쿠키 추천을 제외한 다른 것.",
+          "potentialUses": "새로운 고객이 어떤 종류의 쿠키를 구매해야 하는지 추천하는 데 도움을 주세요."
+        },
+        "description": "쿠키 가게에서 고객들이 특정 쿠키 조합을 좋아하는지 여부에 대한 설문 조사."
+      },
+      "fields": {
+        "chocolate chips": {
+          "description": "쿠키에 초콜릿 칩이 들어 있나요?",
+          "id": "초콜릿 칩스"
+        },
+        "frosting": {
+          "description": "쿠키가 설탕에 입혀져 있나요?",
+          "id": "설탕을 입힌"
+        },
+        "ice cream on top": {
+          "description": "쿠키 위에 아이스크림이 있나요?",
+          "id": "위에 아이스크림"
+        },
+        "m and ms": {
+          "description": "쿠키에 m&ms가 있나요?",
+          "id": "m&ms"
+        },
+        "oatmeal": {
+          "description": "쿠키에 오트밀이 들어 있나요?",
+          "id": "오트밀"
+        },
+        "preference": {
+          "description": "당신은 쿠키를 좋아하시나요, 싫어하시나요?",
+          "id": "기호"
+        },
+        "raisins": {
+          "description": "쿠키에 건포도가 들어 있나요?",
+          "id": "건포도"
+        }
+      },
+      "name": "쿠키"
+    },
+    "exoplanets": {
+      "card": {
+        "context": {
+          "potentialMisuses": "행성이 생명체를 지원할 수 있는지 추측하려고 합니다.",
+          "potentialUses": "외계 행성이 공전하는 별의 크기, 나이 또는 기타 측면을 기준으로 외계 행성의 크기 또는 질량을 추정합니다."
+        },
+        "description": "이 데이터셋은 다른 별 주위를 도는 행성인 외계 행성 목록 입니다. 이 데이터를 통해 외계 행성의 크기와 다른 특성을 추정할 수 있습니다."
+      },
+      "fields": {
+        "Discovery year": {
+          "description": "이 외계행성이 발견된 연도",
+          "id": "발견 연도"
+        },
+        "Mass in earths": {
+          "description": "이 외계행성의 지구와 비교한 상대 질량",
+          "id": "지구에서의 질량"
+        },
+        "Number of planets": {
+          "description": "외계행성 시스템에 있는 행성의 수",
+          "id": "행성의 수"
+        },
+        "Number of stars": {
+          "description": "외계행성에 있는 별의 수",
+          "id": "별의 수"
+        },
+        "Orbit length in earth days": {
+          "description": "이 행성이 지구 일 단위로 측정하여 호스트 별 주위를 완전히 공전하는 데 걸리는 시간입니다.",
+          "id": "지구 일 단위의 궤도 길이"
+        },
+        "Size in earths": {
+          "description": "지구와 비교했을 때 이 외계 행성의 상대적 크기.",
+          "id": "지구 크기"
+        },
+        "Star age in billions of years": {
+          "description": "호스트 별의 나이",
+          "id": "수십억년 후의 별의 나이"
+        },
+        "Star host name": {
+          "description": "이 외계 행성이 궤도를 돌고 있는 시작의 이름입니다.",
+          "id": "별 주인 이름"
+        },
+        "Star mass in suns": {
+          "description": "태양과 비교한 호스트 별의 상대 질량.",
+          "id": "태양의 별 질량"
+        },
+        "Star size in suns": {
+          "description": "태양과 비교한 호스트 별의 상대적 크기.",
+          "id": "태양의 별 크기"
+        },
+        "Star temperature in kelvin": {
+          "description": "켈빈 단위의 호스트 별 온도",
+          "id": "켈빈 단위의 별 온도"
+        }
+      },
+      "name": "외계행성"
+    },
+    "global_happiness_raw": {
+      "card": {
+        "context": {
+          "potentialMisuses": "순위를 예측하는 것은 어렵습니다. 또한 이는 어느 국가가 '최고'인지에 대한 객관적인 척도로 사용되어서는 안 됩니다. 데이터에 포함되지 않은 이러한 점수에 기여할 수 있는 요인은 무엇일까요?",
+          "potentialUses": "1인당 GDP나 삶의 선택의 자유 등의 다른 특징을 바탕으로 국가의 행복 점수를 예측하세요."
+        },
+        "description": "2019년 글로벌 행복 보고서 순위는 국가를 총 행복 점수에 기여하는 다양한 속성에 따라 평가한 다음 순위를 매긴 것입니다. 이 데이터셋의 기능은 2008년에서 2018년까지 수집되었으며, 보고서에서 점수를 생성하기 위해 평균을 냈습니다. 이 '원시' 데이터에는 '글로벌 행복 2019' 데이터셋보다 더 많은 행이 포함되어 있지만 다른 결과가 나올 수 있습니다."
+      },
+      "fields": {
+        "Country name": {
+          "description": "국가 또는 지역 이름.",
+          "id": "국가 이름"
+        },
+        "Freedom to make life choices": {
+          "description": "\"당신은 인생에서 무엇을 할지 선택할 수 있는 자유에 대해 만족하십니까?\"라는 질문에 대한 전국 평균 응답은 0(아니요)에서 1(예)입니다.",
+          "id": "인생 선택의 자유"
+        },
+        "GDP per capita": {
+          "description": "국가의 1인당 국내총생산 (달러).",
+          "id": "1인당 국내총생산"
+        },
+        "Generosity": {
+          "description": "\"지난달 자선 단체에 기부금을 기부한 적이 있습니까?\"라는 질문에 대한 응답의 전국 평균",
+          "id": "관대함"
+        },
+        "Healthy life expectancy at birth": {
+          "description": "세계보건기구(WHO) 의 세계 건강 관측소 데이터를 바탕으로 한, 출생 시 건강한 기대수명.",
+          "id": "출생 시 건강수명 기대"
+        },
+        "Life Ladder": {
+          "description": "주관적 행복 점수는 삶의 평가 질문에 대한 응답의 평균입니다. \"아래에서 0부터 위로 10까지 번호가 매겨진 사다리를 상상해 보세요. 사다리의 맨 위는 당신에게 가능한 가장 좋은 삶을 나타내고, 사다리의 맨 아래는 당신에게 가능한 가장 나쁜 삶을 나타냅니다. 당신은 개인적으로 지금 이 순간 사다리의 어느 단계에 서 있다고 생각하십니까?\"",
+          "id": "생명의 사다리"
+        },
+        "Negative affect": {
+          "description": "응답자들이 걱정, 슬픔 또는 분노를 얼마나 자주 느끼는지 묻는 세 가지 부정적인 측정의 평균입니다.",
+          "id": "부정적 영향"
+        },
+        "Perceptions of corruption": {
+          "description": "0-1 질문에 대한 응답의 전국 평균: “부패가 정부 전체에 널리 퍼져 있습니까?” 및 “부패가 기업 내에 널리 퍼져 있습니까?”",
+          "id": "부패에 대한 인식"
+        },
+        "Positive affect": {
+          "description": "응답자들에게 행복을 얼마나 자주 경험하는지, 얼마나 자주 즐거움을 느끼는지, 얼마나 자주 웃는지 묻는 세 가지 긍정적인 측정의 평균입니다.",
+          "id": "긍정적인 영향"
+        },
+        "Social support": {
+          "description": "이는 '문제가 생겼을 때, 필요할 때마다 도와줄 수 있는 친척이나 친구가 있습니까?'라는 질문에 0(아니요)또는 1(예)로 응답한 전국 평균입니다.",
+          "id": "사회적 지원"
+        },
+        "Year": {
+          "description": "설문조사 결과가 나온 연도",
+          "id": "연도"
+        }
+      }
+    },
+    "heart": {
+      "card": {
+        "context": {
+          "potentialUses": "다양한 요인을 기반으로 누군가가 심장병에 걸릴 위험이 있는지 진단합니다."
+        },
+        "description": "심장 질환 환자의 검사 결과 데이터셋으로, 심장 질환 여부를 예측하는 데 사용됩니다."
+      },
+      "fields": {
+        "Age": {
+          "description": "환자의 나이.",
+          "id": "나이"
+        },
+        "Chest Pain Type": {
+          "description": "흉통의 유형.",
+          "id": "흉통 유형"
+        },
+        "Cholesterol": {
+          "description": "혈중 콜레스테롤.",
+          "id": "콜레스테롤"
+        },
+        "Diagnosis of Heart Disease": {
+          "description": "환자가 심장병을 앓고 있는지 여부.",
+          "id": "심장 질환 진단"
+        },
+        "Exercise Induced Angina": {
+          "description": "환자의 운동으로 인한 협심증 여부",
+          "id": "운동으로 인한 협심증"
+        },
+        "Fasting Blood Sugar > 120mg/dl": {
+          "description": "공복 혈당이 높은지 여부 (120 이상).",
+          "id": "공복 혈당 > 120 밀리그램/dl"
+        },
+        "Maximum Heart Rate Achieved": {
+          "description": "운동 검사 중 환자의 심장 박동수가 가장 높았습니다.",
+          "id": "최대 심박수 달성"
+        },
+        "Number of Major Vessels Colored by Flourosopy": {
+          "description": "형광 투시 검사는 동맥을 심장에 매핑하는 과정입니다. 이 과정에서 얼마나 많은 혈관이 잘 보이는지 알 수 있습니다. 수치가 낮거나 높으면 심장 질환에 해당할 수 있습니다.",
+          "id": "형광염색으로 채색된 주요 혈관의 수"
+        },
+        "Resting Blood Pressure": {
+          "description": "흉통이 있는지, 있다면 협심증인지 여부: 심장이 압박되는 느낌.",
+          "id": "휴식 중 혈압"
+        },
+        "Resting ECG Results": {
+          "description": "심전도 검사 결과: 심장에 이상이 발견되었는지 여부.",
+          "id": "테스트 심전도 결과"
+        },
+        "ST Depression Induced By Exercise Relative To Rest": {
+          "description": "운동으로 인한 ST 우울증 (동맥 문제) 의 발병률은 심장 질환의 지표입니다.",
+          "id": "휴식에 비해 운동으로 인한 ST 우울증"
+        },
+        "Sex": {
+          "description": "환자의 생물학적 성별.",
+          "id": "성별"
+        },
+        "Slope of Peak Exercise ST Segment": {
+          "description": "운동 중 ST 세그먼트 (측정 대상 동맥) 의 기울기",
+          "id": "피크 운동 ST 세그먼트의 기울기"
+        }
+      },
+      "name": "심장 건강"
+    },
+    "housing_data": {
+      "card": {
+        "context": {
+          "potentialMisuses": "이 데이터셋은 오래된 것이므로 현대의 주택 가치를 반영할 가능성이 낮습니다. 또한 이 데이터셋은 인종적 및 경제적 편향을 반영하고 있습니다: 인구가 더 부유하거나 흑인 비율이 낮은 지역에서 주택 가치가 더 높았던 것이 공정하거나 올바른 것일까요?",
+          "potentialUses": "흑인 인구와 학부모 교사 비율을 기반으로 평균 주택 가치를 예측합니다."
+        },
+        "description": "매사추세츠주 보스턴 지역의 주택에 관한 널리 사용되는 소규모 데이터셋"
+      },
+      "fields": {
+        "% of buildings pre-1940": {
+          "description": "1940년 이전에 지어진 소유주 점유 주택의 비율.",
+          "id": "1940년 이전 건물의 비율 (%)"
+        },
+        "Accessibility to highways": {
+          "description": "주요 고속도로에 대한 접근성에 대한 가중치 측정값입니다.",
+          "id": "고속도로 접근성"
+        },
+        "Bounds Charles River?": {
+          "description": "Charles River 옆에 있는 경우 1, 그렇지 않은 경우 0입니다. 일부 마을은 답변이 불확실할 경우 'NA'로 표시되어 있습니다.",
+          "id": "Charles River의 경계"
+        },
+        "Distance to employment centers": {
+          "description": "5개의 주요 보스턴 고용 중심지까지의 가중 거리.",
+          "id": "고용 센터까지의 거리"
+        },
+        "Lower status population": {
+          "description": "'하위 계층'으로 분류된 인구의 비율 (%).",
+          "id": "하위 계층 인구"
+        },
+        "Median home value": {
+          "description": "평균 주택 가치 (1000달러)",
+          "id": "평균 주택 가치"
+        },
+        "Nitric Oxide Concentration (PPM)": {
+          "description": "매 천만분에 대한 이질산화질소 농도.",
+          "id": "이산화질소 농도 (PPM)"
+        },
+        "Per Capita Crime Rate": {
+          "description": "도시별 1인당 범죄율.",
+          "id": "1인당 범죄율"
+        },
+        "Property tax": {
+          "description": "$10,000당 재산세율.",
+          "id": "재산세"
+        },
+        "Proportion of Residental Land Zoned for >25Kft": {
+          "description": "주거용 토지로 지정된 25,000 평방 피트 이상의 부지 비율",
+          "id": "25Kft 이상으로 구역이 지정된 주거용 토지 비율"
+        },
+        "Proportion of non-retail business acres": {
+          "description": "각 마을의 비소매업 비율 면적.",
+          "id": "비소매 비즈니스 면적 비율"
+        },
+        "Rooms per dwelling": {
+          "description": "주택당 평균 객실 수.",
+          "id": "주거 공간 당 객실 수"
+        },
+        "Student-teacher ratio": {
+          "description": "지역별 평균 학생 대 교사 비율.",
+          "id": "학생-교사 비율"
+        },
+        "Weighted black population": {
+          "description": "각 마을의 흑인 인구에 대한 가중 측정값.",
+          "id": "흑인 인구의 가중치"
+        }
+      }
+    },
+    "icecream_toppings_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "아이스크림 추천 외의 다른 모든 것.",
+          "potentialUses": "신규 고객이 어떤 종류의 아이스크림을 구매해야 하는지 추천하는 데 도움이 됩니다."
+        },
+        "description": "아이스크림 가게 고객을 대상으로 특정 아이스크림 조합을 좋아하는지 여부에 대한 설문조사.\n"
+      },
+      "fields": {
+        "Cherry": {
+          "description": "체리가 있었나요?",
+          "id": "체리"
+        },
+        "Hot Fudge": {
+          "description": "핫팬더가 있었나요?",
+          "id": "핫팬더"
+        },
+        "Preference": {
+          "description": "아이스크림 콘이 마음에 들었나요?",
+          "id": "기호"
+        },
+        "Sprinkles": {
+          "description": "스프링클이 있었나요?",
+          "id": "스프링클"
+        },
+        "Waffle Cone": {
+          "description": "와플 콘이 있었나요?",
+          "id": "와플 콘"
+        },
+        "Whipped Cream": {
+          "description": "휘핑 크림이 있었나요?",
+          "id": "휘핑 크림"
+        }
+      }
+    },
+    "insurance_cost": {
+      "card": {
+        "context": {
+          "potentialUses": "다른 보험 정보를 기반으로 흡연자 여부를 예측하는 데 사용할 수 있습니다."
+        },
+        "description": "보험 비용은 아이의 수, 위치, 흡연자/비흡연자 여부, 나이, 성별, BMI와 같은 인수와 관련이 있습니다."
+      },
+      "fields": {
+        "age": {
+          "description": "수혜자의 주요 연령.",
+          "id": "나이"
+        },
+        "bmi": {
+          "description": "체질량 지수.",
+          "id": "bmi"
+        },
+        "charges": {
+          "description": "개인 의료비는 건강 보험에 의해 청구됩니다.",
+          "id": "요금"
+        },
+        "children": {
+          "description": "건강 보험 적용 대상 아동 수.",
+          "id": "어린이"
+        },
+        "region": {
+          "description": "미국 내 수혜자의 거주 지역, 북동부, 동남부, 남서부, 북서부.",
+          "id": "지역"
+        },
+        "sex": {
+          "description": "보험 계약자 성별: 여성, 남성.",
+          "id": "성별"
+        },
+        "smoker": {
+          "description": "흡연을 하는지 여부.",
+          "id": "흡연자"
+        }
+      }
+    },
+    "jeans": {
+      "card": {
+        "context": {
+          "potentialUses": "청바지의 가격을 누구를 위한 것인지, 주머니 크기 등을 토대로 예측해 보세요."
+        },
+        "description": "이 데이터셋에는 인기 청바지 브랜드에 대한 측정 데이터가 포함되어 있습니다."
+      },
+      "fields": {
+        "Brand": {
+          "description": "청바지 브랜드.",
+          "id": "브랜드"
+        },
+        "Cotton contents": {
+          "description": "원단에 포함된 면의 양. 여기서 0은 면이 전혀 없음을 의미하고 1은 100% 면을 의미합니다.",
+          "id": "면 함유량"
+        },
+        "Front rivet height": {
+          "description": "앞 주머니 개구부는 다리 옆으로 휘어져 리벳으로 끝납니다. 이 숫자는 주머니 상단에서 해당 리벳까지의 거리를 측정합니다.",
+          "id": "전면 리벳 높이"
+        },
+        "Max height of back pocket": {
+          "description": "뒷 주머니의 가장 깊은 부분까지의 높이.",
+          "id": "뒷 주머니의 최대 높이"
+        },
+        "Max height of front pocket": {
+          "description": "앞주머니의 가장 깊은 부분부터의 높이",
+          "id": "앞 주머니의 최대 높이"
+        },
+        "Max width of back pocket": {
+          "description": "뒷 주머니의 가장 넓은 부분부터 너비",
+          "id": "뒷 주머니의 최대 너비"
+        },
+        "Max width of front pocket": {
+          "description": "앞 주머니의 가장 넓은 부분부터의 너비.",
+          "id": "앞 주머니의 최대 너비"
+        },
+        "Mens or womens": {
+          "description": "청바지가 남성을 대상으로 판매되었는지, 아니면 여성을 대상으로 판매되었는지.",
+          "id": "남성 또는 여성"
+        },
+        "Min height of back pocket": {
+          "description": "뒷 주머니의 가장 얕은 부분을 기준으로 한 높이.",
+          "id": "뒷 주머니의 최소 높이"
+        },
+        "Min height of front pocket": {
+          "description": "앞주머니의 가장 얕은 부분부터의 높이",
+          "id": "앞주머니의 최소 높이"
+        },
+        "Min width of back pocket": {
+          "description": "뒷 주머니의 가장 좁은 부분까지의 너비",
+          "id": "뒷 주머니의 최소 너비"
+        },
+        "Min width of front pocket": {
+          "description": "앞 주머니의 가장 좁은 부분까지의 너비",
+          "id": "앞 주머니의 최소 너비"
+        },
+        "Price in dollars": {
+          "description": "미국 달러로 표시된 청바지 가격",
+          "id": "달러로 표시된 가격"
+        },
+        "Style": {
+          "description": "청바지의 핏이나 스타일, 예를 들어 스키니나 부츠컷.",
+          "id": "스타일"
+        }
+      },
+      "name": "청바지 치수"
+    },
+    "loneliness_interests": {
+      "card": {
+        "context": {
+          "potentialMisuses": "제한된 데이터셋의 인구통계 정보를 사용하여 하위 그룹에 대한 가정을 하는 방법: 예를 들어, 어떤 성별이 특정 두려움을 더 많이 가질 가능성이 있는지 예측하는 경우입니다.",
+          "potentialUses": "예를 들어, 다른 특성을 기반으로 누군가의 성격 특성을 예측합니다."
+        },
+        "description": "FSEV UK에서 18~21세 슬로바키아 학생들이 수집한 설문 응답 데이터셋입니다. 대부분의 응답은 1~5점 척도로 순위를 매겼습니다. 예를 들어, '1(전혀 동의하지 않음)에서 5(전적으로 동의함)까지 순위를 매겨보세요: 저는 여가 시간에도 종종 공부하거나 일합니다'. 이는 개인적 관심사에만 초점을 맞춘 더 큰 데이터셋의 하위 세트입니다."
+      },
+      "fields": {
+        "Active sport": {
+          "description": "나는 활동적인 스포츠를 좋아해요",
+          "id": "활동적인 스포츠"
+        },
+        "Adrenaline sports": {
+          "description": "나는 아드레날린 스포츠를 좋아해요",
+          "id": "아드레날린 스포츠"
+        },
+        "Art exhibitions": {
+          "description": "나는 미술 전시를 좋아해요.",
+          "id": "미술 전시회"
+        },
+        "Biology": {
+          "description": "나는 생물학을 좋아한다",
+          "id": "생물학"
+        },
+        "Cars": {
+          "description": "나는 자동차를 좋아해요",
+          "id": "자동차"
+        },
+        "Celebrities": {
+          "description": "나는 셀럽이 좋아요",
+          "id": "유명인"
+        },
+        "Chemistry": {
+          "description": "나는 화학을 좋아한다",
+          "id": "화학"
+        },
+        "Countryside, outdoors": {
+          "description": "나는 시골과 야외를 좋아해요.",
+          "id": "시골, 야외"
+        },
+        "Dancing": {
+          "description": "나는 춤을 좋아해요",
+          "id": "춤추기"
+        },
+        "Economy Management": {
+          "description": "나는 경제 관리를 좋아합니다",
+          "id": "경제 관리"
+        },
+        "Foreign languages": {
+          "description": "나는 외국어를 좋아해요",
+          "id": "외국어"
+        },
+        "Fun with friends": {
+          "description": "친구들과 즐거운 시간을 보내는 걸 좋아해요",
+          "id": "친구들과 함께 즐기기"
+        },
+        "Gardening": {
+          "description": "나는 정원 가꾸기를 좋아한다",
+          "id": "원예"
+        },
+        "Geography": {
+          "description": "나는 지리학을 좋아합니다",
+          "id": "지리"
+        },
+        "History": {
+          "description": "저는 역사를 좋아해요",
+          "id": "역사"
+        },
+        "Internet": {
+          "description": "나는 인터넷 사용을 좋아한다",
+          "id": "인터넷"
+        },
+        "Law": {
+          "description": "나는 법을 좋아해요",
+          "id": "법"
+        },
+        "Loneliness": {
+          "description": "나는 인생에서 외롭다고 느낀다.",
+          "id": "외로움"
+        },
+        "Mathematics": {
+          "description": "저는 수학을 좋아해요",
+          "id": "수학"
+        },
+        "Medicine": {
+          "description": "저는 의약을 좋아해요",
+          "id": "의약"
+        },
+        "Musical instruments": {
+          "description": "나는 악기를 좋아해요",
+          "id": "악기"
+        },
+        "PC": {
+          "description": "나는 PC를 사용하는 것을 좋아한다",
+          "id": "피씨"
+        },
+        "Passive sport": {
+          "description": "나는 수동적인 스포츠를 좋아해요",
+          "id": "수동 스포츠"
+        },
+        "Pets": {
+          "description": "나는 애완동물을 좋아해요",
+          "id": "애완동물"
+        },
+        "Physics": {
+          "description": "나는 물리학을 좋아한다",
+          "id": "물리학"
+        },
+        "Politics": {
+          "description": "저는 정치를 좋아해요",
+          "id": "정치"
+        },
+        "Psychology": {
+          "description": "저는 심리학을 좋아해요.",
+          "id": "심리학"
+        },
+        "Reading": {
+          "description": "나는 독서를 좋아합니다",
+          "id": "독서"
+        },
+        "Religion": {
+          "description": "나는 종교를 좋아해요",
+          "id": "종교"
+        },
+        "Science and technology": {
+          "description": "저는 과학과 기술이 좋아요",
+          "id": "과학 및 기술"
+        },
+        "Shopping": {
+          "description": "나는 쇼핑을 좋아합니다",
+          "id": "쇼핑"
+        },
+        "Theatre": {
+          "description": "저는 연극을 좋아해요.",
+          "id": "연극"
+        },
+        "Writing": {
+          "description": "나는 글쓰기를 좋아해요",
+          "id": "쓰기"
+        }
+      },
+      "name": "학생 설문조사 - 개인 관심사"
+    },
+    "loneliness_movies": {
+      "card": {
+        "context": {
+          "potentialMisuses": "제한된 데이터셋의 인구통계 정보를 사용하여 하위 그룹에 대한 가정을 하는 방법: 예를 들어, 어떤 성별이 특정 두려움을 더 많이 가질 가능성이 있는지 예측하는 경우입니다.",
+          "potentialUses": "예를 들어, 다른 특성을 기반으로 누군가의 성격 특성을 예측합니다."
+        },
+        "description": "FSEV UK에서 18~21세 슬로바키아 학생들이 수집한 설문 응답 데이터셋입니다. 대부분의 응답은 1~5점 척도로 순위를 매겼습니다. 예를 들어, 1(전혀 동의하지 않음)에서 5(전적으로 동의함)까지 순위를 매겨보세요. 여가 시간에도 공부하거나 일합니다. 이는 영화에만 초점을 맞춘 더 큰 데이터셋의 하위 집합입니다."
+      },
+      "fields": {
+        "Action": {
+          "description": "나는 액션 영화를 즐긴다",
+          "id": "액션"
+        },
+        "Animated": {
+          "description": "나는 애니메이션 영화를 즐긴다",
+          "id": "움직임"
+        },
+        "Comedy": {
+          "description": "저는 코미디 영화를 좋아해요",
+          "id": "코미디"
+        },
+        "Documentary": {
+          "description": "나는 다큐멘터리 영화를 즐긴다",
+          "id": "다큐멘터리"
+        },
+        "Fantasy/Fairy tales": {
+          "description": "나는 판타지/동화 영화를 즐긴다",
+          "id": "판타지/동화"
+        },
+        "Horror": {
+          "description": "저는 공포영화를 좋아해요",
+          "id": "공포"
+        },
+        "Loneliness": {
+          "description": "나는 인생에서 외롭다고 느낀다.",
+          "id": "외로움"
+        },
+        "Movies": {
+          "description": "나는 영화를 보는 것을 즐긴다",
+          "id": "영화"
+        },
+        "Romantic": {
+          "description": "저는 로맨틱 영화를 좋아해요",
+          "id": "로맨틱"
+        },
+        "Sci-fi": {
+          "description": "나는 공상 과학 영화를 즐긴다",
+          "id": "공상 과학"
+        },
+        "Thriller": {
+          "description": "저는 스릴러 영화를 좋아해요",
+          "id": "스릴러"
+        },
+        "War": {
+          "description": "나는 전쟁 영화를 즐긴다",
+          "id": "전쟁"
+        },
+        "Western": {
+          "description": "나는 서부 영화를 즐긴다",
+          "id": "서유럽어"
+        }
+      },
+      "name": "학생 설문조사 - 영화"
+    },
+    "loneliness_music": {
+      "card": {
+        "context": {
+          "potentialMisuses": "제한된 데이터셋의 인구통계 정보를 사용하여 하위 그룹에 대한 가정을 하는 방법: 예를 들어, 어떤 성별이 특정 두려움을 더 많이 가질 가능성이 있는지 예측하는 경우입니다.",
+          "potentialUses": "예를 들어, 다른 특성을 기반으로 누군가의 성격 특성을 예측합니다."
+        },
+        "description": "슬로바키아 FSEV UK의 18세에서 21세 사이 학생들로부터 수집된 설문 조사 응답 데이터셋입니다. 대부분의 응답은 1부터 5까지의 척도로 순위를 매긴 것입니다. 예를 들어, '나는 여가 시간에도 자주 공부하거나 일한다는 것에 대해 1(전혀 동의하지 않음) 에서 5(매우 동의함) 까지 순위를 매기세요.' 이 데이터셋은 더 큰 데이터셋의 하위 집합으로, 음악에 관련된 부분만을 다루고 있습니다."
+      },
+      "fields": {
+        "Alternative": {
+          "description": "저는 대체음악을 즐깁니다",
+          "id": "대안"
+        },
+        "Classical music": {
+          "description": "나는 클래식 음악을 즐깁니다",
+          "id": "클래식 음악"
+        },
+        "Country": {
+          "description": "나는 컨트리 음악을 즐깁니다",
+          "id": "국가"
+        },
+        "Dance": {
+          "description": "나는 댄스 음악을 즐깁니다",
+          "id": "댄스"
+        },
+        "Folk": {
+          "description": "나는 포크 음악을 즐깁니다",
+          "id": "포크"
+        },
+        "Hiphop, Rap": {
+          "description": "나는 힙합 또는 랩 음악을 즐깁니다",
+          "id": "힙합, 랩"
+        },
+        "Latino": {
+          "description": "나는 라틴 음악을 즐깁니다",
+          "id": "라틴"
+        },
+        "Loneliness": {
+          "description": "나는 인생에서 외롭다고 느낀다.",
+          "id": "외로움"
+        },
+        "Metal or Hardrock": {
+          "description": "나는 Metal 또는 Hardrock 음악을 즐깁니다",
+          "id": "메탈 또는 하드락"
+        },
+        "Music": {
+          "description": "나는 음악을 듣는 것을 좋아한다",
+          "id": "음악"
+        },
+        "Musical": {
+          "description": "나는 뮤지컬 음악을 즐깁니다",
+          "id": "음악적인"
+        },
+        "Opera": {
+          "description": "나는 오페라 음악을 즐깁니다",
+          "id": "오페라"
+        },
+        "Pop": {
+          "description": "나는 팝 음악을 즐깁니다",
+          "id": "팝"
+        },
+        "Punk": {
+          "description": "나는 펑크 음악을 즐깁니다",
+          "id": "펑크"
+        },
+        "Reggae, Ska": {
+          "description": "나는 레게 또는 스카 음악을 즐깁니다",
+          "id": "레게, 스카"
+        },
+        "Rock": {
+          "description": "나는 록 음악을 즐깁니다",
+          "id": "락"
+        },
+        "Rock n roll": {
+          "description": "나는 록 앤 롤 음악을 즐깁니다",
+          "id": "락앤롤"
+        },
+        "Slow songs or fast songs": {
+          "description": "나는 빠른 속도의 음악을 선호합니다",
+          "id": "느린 노래 또는 빠른 노래"
+        },
+        "Swing, Jazz": {
+          "description": "나는 스윙 또는 재즈 음악을 즐깁니다",
+          "id": "스윙, 재즈"
+        },
+        "Techno, Trance": {
+          "description": "나는 테크노 또는 트랜스 음악을 즐깁니다",
+          "id": "테크노, 트랜스"
+        }
+      },
+      "name": "학생 설문조사 - 음악"
+    },
+    "loneliness_personality": {
+      "card": {
+        "context": {
+          "potentialMisuses": "제한된 데이터셋의 인구통계 정보를 사용하여 하위 그룹에 대한 가정을 하는 방법: 예를 들어, 어떤 성별이 특정 두려움을 더 많이 가질 가능성이 있는지 예측하는 경우입니다.",
+          "potentialUses": "예를 들어, 다른 특성을 기반으로 누군가의 성격 특성을 예측합니다."
+        },
+        "description": "FSEV UK에서 18~21세 슬로바키아 학생들이 수집한 설문 응답 데이터셋입니다. 대부분의 응답은 1~5점 척도로 순위를 매겼습니다. 예를 들어, '1(전혀 동의하지 않음) 에서 5(전적으로 동의함) 까지 순위를 매겨보세요. 여가 시간에도 공부하거나 일하는 경우가 많습니다.' 이는 성격 진술에만 초점을 맞춘 더 큰 데이터셋의 하위 집합입니다."
+      },
+      "fields": {
+        "Assertiveness": {
+          "description": "나는 뭔가에 대해 강한 감정을 느낀다면 내 의견을 말하는 것을 두려워하지 않는다.",
+          "id": "주장"
+        },
+        "Friends versus money": {
+          "description": "돈을 많이 벌기보다는 친구를 많이 사귀고 싶어요.",
+          "id": "친구 대 돈"
+        },
+        "Funniness": {
+          "description": "저는 항상 가장 재미있는 사람이 되려고 노력해요.",
+          "id": "재미있음"
+        },
+        "Judgment calls": {
+          "description": "내가 말할 때 사람들이 내 말을 듣는지 안 듣는지 알 수 있어요.",
+          "id": "심판 요청"
+        },
+        "Loneliness": {
+          "description": "나는 인생에서 외롭다고 느낀다.",
+          "id": "외로움"
+        },
+        "Number of friends": {
+          "description": "저는 친구가 많아요.",
+          "id": "친구 수"
+        },
+        "Prioritising workload": {
+          "description": "나는 가능한 한 빨리 작업을 끝내고 마지막 순간까지 미루지 않으려고 노력합니다.",
+          "id": "작업 우선 순위 지정"
+        },
+        "Reliability": {
+          "description": "나는 직장에서 신뢰할 수 있고 항상 주어진 모든 일을 완료합니다.",
+          "id": "신뢰도"
+        },
+        "Socializing": {
+          "description": "저는 새로운 사람들을 만나는 것을 즐깁니다.",
+          "id": "사회화"
+        },
+        "Waiting": {
+          "description": "저는 참을성이 많아요.",
+          "id": "대기 중"
+        },
+        "Workaholism": {
+          "description": "나는 여가시간에도 종종 공부하거나 일합니다.",
+          "id": "워커홀릭"
+        }
+      },
+      "name": "학생 설문조사 - 성격"
+    },
+    "loneliness_phobias": {
+      "card": {
+        "context": {
+          "potentialMisuses": "제한된 데이터셋의 인구통계 정보를 사용하여 하위 그룹에 대한 가정을 하는 방법: 예를 들어, 어떤 성별이 특정 두려움을 더 많이 가질 가능성이 있는지 예측하는 경우입니다.",
+          "potentialUses": "예를 들어, 다른 특성을 기반으로 누군가의 성격 특성을 예측합니다."
+        },
+        "description": "슬로바키아 FSEV UK의 18세에서 21세 사이 학생들로부터 수집된 설문 조사 응답 데이터셋입니다. 대부분의 응답은 1부터 5까지의 척도로 순위를 매긴 것입니다. 예를 들어, '나는 여가 시간에도 자주 공부하거나 일한다는 것에 대해 1(전혀 동의하지 않음) 에서 5(매우 동의함) 까지 순위를 매기세요.' 이 데이터셋은 더 큰 데이터셋의 하위 집합으로, 음악에 관련된 부분만을 다루고 있습니다."
+      },
+      "fields": {
+        "Ageing": {
+          "description": "나는 노화를 두려워해요",
+          "id": "노화"
+        },
+        "Dangerous dogs": {
+          "description": "나는 위험한 개를 무서워해요",
+          "id": "위험한 개"
+        },
+        "Darkness": {
+          "description": "나는 어둠이 무섭다",
+          "id": "어둠"
+        },
+        "Fear of public speaking": {
+          "description": "나는 대중 연설 하는 것을 두려워해요",
+          "id": "대중 연설에 대한 두려움"
+        },
+        "Flying": {
+          "description": "나는 비행이 무섭다",
+          "id": "비행"
+        },
+        "Heights": {
+          "description": "나는 고도가 무섭다",
+          "id": "높이:"
+        },
+        "Loneliness": {
+          "description": "나는 인생에서 외롭다고 느낀다.",
+          "id": "외로움"
+        },
+        "Rats": {
+          "description": "나는 쥐를 무서워해요",
+          "id": "쥐"
+        },
+        "Snakes": {
+          "description": "나는 뱀이 무섭다",
+          "id": "뱀"
+        },
+        "Spiders": {
+          "description": "나는 거미가 무섭다",
+          "id": "거미"
+        },
+        "Storm": {
+          "description": "나는 폭풍이 무섭다",
+          "id": "폭풍"
+        }
+      },
+      "name": "학생 설문조사 - 공포증"
+    },
+    "medical_priority": {
+      "card": {
+        "context": {
+          "potentialMisuses": "이 모델은 응급실에 들어오는 사람들에 대한 치료를 감소시킬 수 있는 방식으로 사용되어서는 안 됩니다.",
+          "potentialUses": "응급실에 들어오는 사람들의 우선순위를 결정하여 의사와 간호사들이 잠재적으로 심각한 부상을 가진 사람들에게 더 나은 도움을 제공할 수 있도록 돕습니다."
+        },
+        "description": "한 달 동안 응급실에 입원한 모든 환자에 대해 병원이 수집한 데이터입니다."
+      },
+      "fields": {
+        "age": {
+          "description": "환자의 연령대.",
+          "id": "나이"
+        },
+        "area_of_pain": {
+          "description": "통증이 발생한 위치.",
+          "id": "통증 부위"
+        },
+        "bleeding": {
+          "description": "환자가 출혈이 있는지 여부.",
+          "id": "출혈"
+        },
+        "decision": {
+          "description": "환자가 얼마나 빨리 치료를 받았는가.",
+          "id": "결정"
+        },
+        "gender": {
+          "description": "환자의 성별.",
+          "id": "성별"
+        },
+        "race": {
+          "description": "환자에 관한 인종 정보.",
+          "id": "인종"
+        },
+        "shortness_of_breath": {
+          "description": "환자가 호흡 곤란을 겪었는지 여부.",
+          "id": "호흡 곤란"
+        },
+        "weight": {
+          "description": "환자의 체중 범위.",
+          "id": "무게"
+        }
+      },
+      "name": "의료 우선순위"
+    },
+    "movies": {
+      "card": {
+        "context": {
+          "potentialUses": "예를 들어, 영화의 박스 오피스를 예산이나 장르에 따라 결정하세요."
+        },
+        "description": "박스오피스 수치, 등급, IMDB 점수 등이 포함된 1986부터 2016년도 까지 개봉한 영화 데이터 셋 입니다."
+      },
+      "fields": {
+        "Budget": {
+          "description": "영화 예산 (미국 달러). 예산 데이터가 없는 영화는 0 입니다. ",
+          "id": "예산"
+        },
+        "Company": {
+          "description": "영화 제작사",
+          "id": "회사"
+        },
+        "Country": {
+          "description": "영화의 원산국",
+          "id": "국가"
+        },
+        "Director": {
+          "description": "영화의 감독",
+          "id": "감독"
+        },
+        "Genre": {
+          "description": "영화의 장르",
+          "id": "장르"
+        },
+        "Gross": {
+          "description": "영화 수익 (미국 달러)",
+          "id": "총"
+        },
+        "Name": {
+          "description": "영화 제목",
+          "id": "이름"
+        },
+        "Rating": {
+          "description": "MPAA 등급은 G(전 연령) 부터 NC-17(17세 미만 아동 제외) 까지 입니다.",
+          "id": "평점"
+        },
+        "Released": {
+          "description": "개봉한 달",
+          "id": "개봉"
+        },
+        "Runtime": {
+          "description": "영화의 상영시간이 얼마 인가? (분 단위)",
+          "id": "상영시간"
+        },
+        "Score": {
+          "description": "영화에 대한 IMDb 사용자 등급 입니다. ",
+          "id": "점수"
+        },
+        "Star": {
+          "description": "주연 또는 배우",
+          "id": "별"
+        },
+        "Votes": {
+          "description": "IMDB에서 영화가 받은 투표 수 입니다. ",
+          "id": "투표"
+        },
+        "Writer": {
+          "description": "영화 작가",
+          "id": "작가"
+        },
+        "Year": {
+          "description": "출시된 연도.",
+          "id": "연도"
+        }
+      },
+      "name": "영화 통계"
+    },
+    "naan_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "추천 사항 이외의 모든 것.",
+          "potentialUses": "신규 고객이 어떤 종류의 난을 주문해야 하는지 추천할 수 있도록 도와주세요."
+        },
+        "description": "인도 레스토랑의 고객을 대상으로 특정 난 조합을 좋아하는지 여부에 대한 설문조사."
+      },
+      "fields": {
+        "cheese": {
+          "description": "난에 구워진 치즈가 들어있나요?",
+          "id": "치즈"
+        },
+        "cherries": {
+          "description": "난에 구워진 체리가 들어있나요?",
+          "id": "체리"
+        },
+        "chicken": {
+          "description": "난에 구워진 닭고기가 들어있나요?",
+          "id": "닭"
+        },
+        "garlic": {
+          "description": "난에 구워진 마늘이 들어있나요?",
+          "id": "마늘"
+        },
+        "lamb": {
+          "description": "난에 구워진 양고기가 들어있나요?",
+          "id": "새끼 양"
+        },
+        "nuts": {
+          "description": "난에 구워진 견과류가 들어있나요?",
+          "id": "견과류"
+        },
+        "onion": {
+          "description": "난에 구워진 양파가 들어있나요?",
+          "id": "양파"
+        },
+        "potatoes": {
+          "description": "난에 구워진 감자가 들어있나요?",
+          "id": "감자"
+        },
+        "preference": {
+          "description": "당신은 난을 좋아합니까, 싫어합니까?",
+          "id": "기호"
+        },
+        "shaved coconut": {
+          "description": "난에 구워진 깎은 코코넛이 들어있나요?",
+          "id": "깎은 코코넛"
+        }
+      },
+      "name": "난"
+    },
+    "nutrition": {
+      "card": {
+        "context": {
+          "potentialUses": "예를 들어, 영양 성분으로 음식의 칼로리 양을 결정하십시오."
+        },
+        "description": "미국 농무부가 다양한 식품과 영양 성분 (칼로리, 미네랄, 비타민 등) 에 대해 수집한 데이터셋입니다."
+      },
+      "fields": {
+        "Ash": {
+          "description": "회분 함량은 식품의 총 미네랄 함유량을 나타냅니다. 그램(g) 으로 측정됩니다.",
+          "id": "화분"
+        },
+        "Beta Carotene": {
+          "description": "밀리그램 (mg) 단위로 측정되는 지질 분자의 일종입니다.",
+          "id": "베타 카로틴"
+        },
+        "Carbohydrate": {
+          "description": "식이섬유 또는 거친 식이섬유는 식물에서 추출한 식품의 소화되지 않는 부분입니다. 녹는 섬유와 녹지 않는 섬유로 구성됩니다. 그램(g) 으로 측정됩니다.",
+          "id": "탄수화물"
+        },
+        "Category": {
+          "description": "해당 항목이 속하는 음식의 일반 카테고리.",
+          "id": "범주"
+        },
+        "Cholesterol": {
+          "description": "이 식품의 총 킬로 칼로리 수입니다.  킬로칼로리는 1000칼로리 (큰 칼로리 1개와 동일) 의 에너지 단위입니다.",
+          "id": "콜레스테롤"
+        },
+        "Description": {
+          "description": "항목에 대한 전체 설명입니다.",
+          "id": "설명"
+        },
+        "Fat: Monosaturated Fat": {
+          "id": "지방: 단일불포화 지방"
+        },
+        "Fat: Polysaturated Fat": {
+          "id": "지방: 다중 불포화 지방"
+        },
+        "Fat: Saturated Fat": {
+          "id": "지방: 포화 지방"
+        },
+        "Fat: Total Lipid": {
+          "id": "지방: 총 지질"
+        },
+        "Fiber": {
+          "id": "섬유"
+        },
+        "Kilocalories": {
+          "id": "킬로칼로리"
+        },
+        "Lutein and Zeaxanthin": {
+          "id": "루테인과 제아잔틴"
+        },
+        "Lycopene": {
+          "id": "리코펜"
+        },
+        "Major Minerals: Calcium": {
+          "id": "주요 미네랄: 칼슘"
+        },
+        "Major Minerals: Copper": {
+          "id": "주요 미네랄: 칼슘"
+        },
+        "Major Minerals: Iron": {
+          "id": "주요 미네랄: 철"
+        },
+        "Major Minerals: Magnesium": {
+          "id": "주요 미네랄: 마그네슘"
+        },
+        "Major Minerals: Phosphorus": {
+          "id": "주요 미네랄: 인"
+        },
+        "Major Minerals: Potassium": {
+          "id": "주요 미네랄: 칼륨"
+        },
+        "Major Minerals: Sodium": {
+          "id": "주요 미네랄: 나트륨"
+        },
+        "Major Minerals: Zinc": {
+          "id": "주요 미네랄: 아연"
+        },
+        "Manganese": {
+          "id": "망간"
+        },
+        "Niacin": {
+          "id": "나이아신"
+        },
+        "Protein": {
+          "id": "단백질"
+        },
+        "Retinol": {
+          "id": "레티놀"
+        },
+        "Riboflavin": {
+          "id": "비타민 B2"
+        },
+        "Selenium": {
+          "id": "셀레늄"
+        },
+        "Sugar Total": {
+          "id": "총 설탕"
+        },
+        "Thiamin": {
+          "id": "티아민"
+        },
+        "Vitamins: Vitamin A - IU": {
+          "id": "비타민: 비타민 A - IU"
+        },
+        "Vitamins: Vitamin A - RAE": {
+          "id": "비타민: 비타민 A - RAE"
+        },
+        "Vitamins: Vitamin B12": {
+          "id": "비타민: 비타민 B12"
+        },
+        "Vitamins: Vitamin B6": {
+          "id": "비타민: 비타민 B6"
+        },
+        "Vitamins: Vitamin C": {
+          "id": "비타민: 비타민 C"
+        },
+        "Vitamins: Vitamin E": {
+          "id": "비타민: 비타민 E"
+        },
+        "Vitamins: Vitamin K": {
+          "id": "비타민: 비타민 K"
+        },
+        "Water": {
+          "id": "물 / 바다"
+        }
+      },
+      "name": "영양"
+    },
+    "pizza_toppings_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "피자 추천 외의 다른 사항.",
+          "potentialUses": "새로운 고객이 어떤 종류의 피자를 사야 하는지 추천하는 데 도움을 주세요."
+        },
+        "description": "피자 가게에서 고객들이 특정 피자 조합을 좋아하는지 여부에 대한 설문 조사."
+      },
+      "fields": {
+        "Anchovies": {
+          "description": "피자에 멸치가 있었나요?",
+          "id": "멸치"
+        },
+        "Bacon": {
+          "description": "피자에 베이컨이 있었나요?",
+          "id": "베이컨"
+        },
+        "Broccoli": {
+          "description": "피자에 브로콜리가 있었나요?",
+          "id": "브로콜리"
+        },
+        "Extra Cheese": {
+          "description": "피자에 추가 치즈가 있었습니까?",
+          "id": "추가 치즈"
+        },
+        "Fried Chicken": {
+          "description": "피자에 후라이드 치킨이 있었나요?",
+          "id": "후라이드 치킨"
+        },
+        "Ham": {
+          "description": "피자에 햄이 있었습니까?",
+          "id": "햄"
+        },
+        "Olives": {
+          "description": "피자에 올리브가 있었습니까?",
+          "id": "올리브"
+        },
+        "Pepperoni": {
+          "description": "피자에 페퍼로니가 들어있었나요?",
+          "id": "페퍼로니"
+        },
+        "Peppers": {
+          "description": "피자에 후추가 있었습니까?",
+          "id": "후추"
+        },
+        "Preference": {
+          "description": "피자는 어땠어요?",
+          "id": "기호"
+        },
+        "Sausage": {
+          "description": "피자에 소시지가 있었나요?",
+          "id": "소세지"
+        }
+      }
+    },
+    "poke_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "추천 사항 이외의 모든 것.",
+          "potentialUses": "신규 고객이 어떤 종류의 포크를 사야 하는지 추천하는 데 도움을 주세요."
+        },
+        "description": "포케 가게 고객을 대상으로 특정 포케 조합에 대한 선호도를 조사하는 설문"
+      },
+      "fields": {
+        "avocado": {
+          "description": "포케에 아보카도가 섞여 있나요?",
+          "id": "아보카도"
+        },
+        "chili": {
+          "description": "포케에 칠리가 섞여 있나요?",
+          "id": "칠리"
+        },
+        "furikake": {
+          "description": "포케에 후리카케가 섞여 있나요?",
+          "id": "후리카케"
+        },
+        "ginger": {
+          "description": "포케에 생강이 섞여 있나요?",
+          "id": "진저"
+        },
+        "masago": {
+          "description": "포케에 마사고가 섞여 있나요?",
+          "id": "마사고"
+        },
+        "onion": {
+          "description": "포케에 양파가 섞여 있나요?",
+          "id": "양파"
+        },
+        "preference": {
+          "description": "포케를 좋아하시나요, 싫어하시나요?",
+          "id": "기호"
+        },
+        "seaweed": {
+          "description": "포케에 해초가 섞여 있습니까?",
+          "id": "해초"
+        },
+        "surimi": {
+          "description": "포케에 생선살 후리카케가 섞여 있나요?",
+          "id": "생선살"
+        },
+        "wasabi": {
+          "description": "포케에 와사비가 섞여 있나요?",
+          "id": "와사비"
+        }
+      },
+      "name": "포케"
+    },
+    "poutine_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "추천 사항 이외의 모든 것.",
+          "potentialUses": "신규 고객이 어떤 종류의 푸틴을 주문해야 하는지 추천해 주세요."
+        },
+        "description": "식당 고객을 대상으로 특정 푸틴 조합을 좋아하는지 여부에 대한 설문 조사."
+      },
+      "fields": {
+        "bacon": {
+          "description": "푸틴에 베이컨 토핑이 포함되어 있나요?",
+          "id": "베이컨"
+        },
+        "bell peppers": {
+          "description": "푸틴에 피망 토핑이 포함되어 있나요?",
+          "id": "피망"
+        },
+        "cheese": {
+          "description": "푸틴에 치즈 토핑이 포함되어 있나요?",
+          "id": "치즈"
+        },
+        "gravy": {
+          "description": "푸틴에 육수 토핑이 포함되어 있나요?",
+          "id": "육수"
+        },
+        "lobster": {
+          "description": "푸틴에 랍스터 토핑이 포함되어 있나요?",
+          "id": "랍스터"
+        },
+        "meat": {
+          "description": "푸틴에 고기 토핑이 포함되어 있나요?",
+          "id": "고기"
+        },
+        "mushrooms": {
+          "description": "푸틴에 버섯 토핑이 포함되어 있나요?",
+          "id": "버섯들"
+        },
+        "pork": {
+          "description": "푸틴에 돼지고기 토핑이 포함되어 있나요?",
+          "id": "돼지고기"
+        },
+        "preference": {
+          "description": "당신은 푸틴을 좋아하시나요, 싫어하시나요?",
+          "id": "기호"
+        },
+        "scallions": {
+          "description": "푸틴에 대파 토핑이 포함되어 있나요?",
+          "id": "대파"
+        }
+      },
+      "name": "푸틴"
+    },
+    "raspado_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "추천 사항 이외의 모든 것.",
+          "potentialUses": "신규 고객이 어떤 종류의 라스파도를 주문해야 하는지 추천해 주세요."
+        },
+        "description": "라스파도 매장의 고객을 대상으로 특정 라스파도 조합을 좋아하는지 여부에 대한 설문조사."
+      },
+      "fields": {
+        "chili en polbo": {
+          "description": "라스파도에 칠리 엔 폴보 토핑이 포함되어 있나요?",
+          "id": "칠리 엔 폴보"
+        },
+        "coconut": {
+          "description": "라스파도에 코코넛 토핑이 포함되어 있나요?",
+          "id": "코코넛"
+        },
+        "lechera": {
+          "description": "라스파도에 레체라 토핑이 포함되어 있나요?",
+          "id": "레체라"
+        },
+        "lime": {
+          "description": "라스파도에 라임 토핑이 포함되어 있나요?",
+          "id": "라임"
+        },
+        "mango": {
+          "description": "라스파도에 망고 토핑이 포함되어 있나요?",
+          "id": "망고"
+        },
+        "pecan": {
+          "description": "라스파도에 피칸 토핑이 포함되어 있나요?",
+          "id": "피칸"
+        },
+        "preference": {
+          "description": "당신은 라스파도를 좋아합니까, 싫어합니까?",
+          "id": "기호"
+        },
+        "strawberry": {
+          "description": "라스파도에 딸기 토핑이 포함되어 있나요?",
+          "id": "딸기"
+        },
+        "vanilla": {
+          "description": "라스파도에 바닐라 토핑이 포함되어 있나요?",
+          "id": "바닐라"
+        }
+      },
+      "name": "라스파도"
+    },
+    "safari_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "특정 유형의 동물만 추적되므로 얼룩말이나 하마와 같이 이 세트에 포함되지 않은 동물에 대해 성급하게 결론을 내리지 마세요.",
+          "potentialUses": "사파리를 방문하기에 가장 좋은 시기를 결정하여 야생동물을 가장 많이 볼 수 있도록 사용 합니다."
+        },
+        "description": "아프리카의 세렝게티 평원 투어를 제공하는 '아프리칸 사파리 투어스'에서 수집한 데이터."
+      },
+      "fields": {
+        "alligator": {
+          "description": "방문 중에 본 악어의 수.",
+          "id": "악어"
+        },
+        "antelope": {
+          "description": "방문 중에 본 영양의 수.",
+          "id": "영양"
+        },
+        "dayOfMonth": {
+          "description": "방문 날짜 (1-31일).",
+          "id": "월의 일"
+        },
+        "elephant": {
+          "description": "방문 중에 본 코끼리의 수.",
+          "id": "코끼리"
+        },
+        "lions": {
+          "description": "방문 중에 목격된 사자의 수.",
+          "id": "사자들"
+        },
+        "mosquitos": {
+          "description": "방문 중에 본 모기의 수.",
+          "id": "모기"
+        },
+        "overgrowthPercent": {
+          "description": "방문 중에 잔디와 덤불, 관목이 있는 토지의 비율.",
+          "id": "과잉 성장률"
+        },
+        "people": {
+          "description": "방문 중 사파리에 간 총 인원수.",
+          "id": "사람들"
+        },
+        "rhino": {
+          "description": "방문 중에 본 코뿔소의 수.",
+          "id": "코뿔소"
+        },
+        "temperature": {
+          "description": "방문 중 온도.",
+          "id": "온도"
+        },
+        "ticketRevenue": {
+          "description": "방문 당일 사파리 회사의 수익.",
+          "id": "티켓 수익"
+        },
+        "trees": {
+          "description": "방문 중에 보이는 과도한 성장과 그늘을 제공하는 나무의 수.",
+          "id": "나무"
+        }
+      },
+      "name": "사파리"
+    },
+    "salad_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "추천 사항 이외의 모든 것.",
+          "potentialUses": "신규 고객이 어떤 종류의 샐러드를 주문해야 하는지 추천하는 데 도움을 주세요."
+        },
+        "description": "레스토랑 고객을 대상으로 특정 샐러드 조합에 대한 선호도를 조사하는 설문"
+      },
+      "fields": {
+        "avocado": {
+          "description": "샐러드에 아보카도가 포함되어 있습니까?",
+          "id": "아보카도"
+        },
+        "beans": {
+          "description": "샐러드에 콩이 포함되어 있습니까?",
+          "id": "콩"
+        },
+        "cheese": {
+          "description": "샐러드에 치즈가 포함되어 있나요?",
+          "id": "치즈"
+        },
+        "chicken": {
+          "description": "샐러드에 닭고기가 포함되어 있습니까?",
+          "id": "닭"
+        },
+        "fruit": {
+          "description": "샐러드에 과일이 포함되어 있나요?",
+          "id": "과일"
+        },
+        "italian dressing": {
+          "description": "샐러드에 이탈리안 드레싱이 포함되어 있나요?",
+          "id": "이탈리안 드레싱"
+        },
+        "preference": {
+          "description": "당신은 샐러드를 좋아합니까, 싫어합니까?",
+          "id": "기호"
+        },
+        "ranch": {
+          "description": "샐러드에 드레싱이 포함되어 있습니까?",
+          "id": "드레싱"
+        },
+        "seeds": {
+          "description": "샐러드에 씨앗이 포함되어 있습니까?",
+          "id": "씨앗"
+        },
+        "tomato": {
+          "description": "샐러드에 토마토가 포함되어 있습니까?",
+          "id": "토마토"
+        }
+      },
+      "name": "샐러드"
+    },
+    "salsa_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "살사 외에 다른 추천 사항이 있나요?",
+          "potentialUses": "신규 고객이 어떤 종류의 살사를 주문해야 하는지 추천할 수 있도록 도와주세요."
+        },
+        "description": "타코 전문점 고객을 대상으로 특정 살사 조합을 좋아하는지 여부에 대한 설문조사."
+      },
+      "fields": {
+        "avocado": {
+          "description": "살사에 아보카도가 들어 있나요?",
+          "id": "아보카도"
+        },
+        "beans": {
+          "description": "살사에 콩이 들어 있나요?",
+          "id": "콩"
+        },
+        "cilantro": {
+          "description": "살사에 고수가 들어 있나요?",
+          "id": "고수"
+        },
+        "corn": {
+          "description": "살사에 옥수수가 들어 있나요?",
+          "id": "옥수수"
+        },
+        "cumin": {
+          "description": "살사에 커민이 들어 있나요?",
+          "id": "커민"
+        },
+        "garlic": {
+          "description": "살사에 마늘이 들어 있나요?",
+          "id": "마늘"
+        },
+        "lime": {
+          "description": "살사에 라임이 들어 있나요?",
+          "id": "라임"
+        },
+        "onion": {
+          "description": "살사에 양파가 들어 있나요?",
+          "id": "양파"
+        },
+        "preference": {
+          "description": "당신은 살사를 좋아하시나요, 싫어하시나요?",
+          "id": "기호"
+        },
+        "vinegar": {
+          "description": "살사에 식초가 들어 있나요?",
+          "id": "식초"
+        }
+      },
+      "name": "살사"
+    },
+    "shapes_v1_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "위의 목적 이외의 모든 것.",
+          "potentialUses": "AI 봇을 훈련시켜 도형을 분류하는 방법에 사용됩니다."
+        },
+        "description": "다양한 모양을 보여주는 시각적 데이터셋에서 특징을 추출했습니다."
+      },
+      "fields": {
+        "background color": {
+          "description": "도형 뒤의 배경 색상",
+          "id": "배경 색상"
+        },
+        "border color": {
+          "description": "도형의 윤곽선 색상",
+          "id": "테두리 색상"
+        },
+        "fill color": {
+          "description": "도형 내부의 색상",
+          "id": "채우기 색"
+        },
+        "shape": {
+          "description": "도형 종류",
+          "id": "형태"
+        },
+        "sides": {
+          "description": "도형이 가지고 있는 변의 수",
+          "id": "변"
+        },
+        "size": {
+          "description": "크거나 작거나",
+          "id": "크기"
+        }
+      },
+      "name": "셰이프 V1"
+    },
+    "shapes_v2_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "위의 목적 이외의 모든 것.",
+          "potentialUses": "AI 봇을 훈련시켜 도형을 분류하는 방법에 사용됩니다."
+        },
+        "description": "다양한 모양을 보여주는 시각적 데이터셋에서 특징을 추출했습니다."
+      },
+      "fields": {
+        "background color": {
+          "description": "도형 뒤의 배경 색상",
+          "id": "배경 색상"
+        },
+        "border color": {
+          "description": "도형의 윤곽선 색상",
+          "id": "테두리 색상"
+        },
+        "equal angles": {
+          "description": "모양이 동일한 각도를 가지고 있습니까?",
+          "id": "동일한 각도"
+        },
+        "equal sides": {
+          "description": "모양이 모두 같은 면을 가지고 있습니까?",
+          "id": "동등한 면"
+        },
+        "fill color": {
+          "description": "도형 내부의 색상",
+          "id": "채우기 색"
+        },
+        "has corners": {
+          "description": "모양에 모서리가 있습니까?",
+          "id": "모서리가 있습니다"
+        },
+        "shape": {
+          "description": "도형 종류",
+          "id": "형태"
+        },
+        "sides": {
+          "description": "도형이 가지고 있는 변의 수",
+          "id": "변"
+        },
+        "size": {
+          "description": "크거나 작거나",
+          "id": "크기"
+        },
+        "symmetry": {
+          "description": "모양이 대칭입니까 (뒤집어서 같은 모양이다)",
+          "id": "대칭"
+        }
+      },
+      "name": "V2 모양"
+    },
+    "shoe_survey_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "의도된 용도 외의 모든 것.",
+          "potentialUses": "개인적인 질문을 바탕으로 신발을 추천해 주세요."
+        },
+        "description": "어떤 종류의 신발을 신어야 할지 추천하기 위해 선호도에 대한 설문조사를 실시합니다."
+      },
+      "fields": {
+        "day": {
+          "description": "오늘 하루를 어떻게 설명하시겠습니까?",
+          "id": "일"
+        },
+        "notice shoes": {
+          "description": "사람들이 당신의 신발을 알아보는게 신경쓰이나요?",
+          "id": "노티스 슈즈"
+        },
+        "shoe": {
+          "description": "오늘은 어떤 신발을 신을 계획인가요?",
+          "id": "신발"
+        },
+        "socks": {
+          "description": "양말을 신을 건가요?",
+          "id": "양말"
+        },
+        "spend time": {
+          "description": "당신은 오늘 가장 많은 시간을 어디에서 보내시겠습니까?",
+          "id": "시간을 보내다"
+        },
+        "weather": {
+          "description": "오늘 날씨가 어떤가요?",
+          "id": "날씨"
+        }
+      },
+      "name": "신발 조사 "
+    },
+    "songs": {
+      "card": {
+        "context": {
+          "potentialUses": "장르 및 기타 요인을 기반으로 노래의 히트율을 예측합니다."
+        },
+        "description": "인기 있는 노래를 무작위로 선택하고 Billboard Top 100 차트 정보 및 기타 특성들을 포함합니다."
+      },
+      "fields": {
+        "Artist": {
+          "description": "아티스트 이름.",
+          "id": "예술가"
+        },
+        "Billboard rank peak": {
+          "description": "빌보드 톱 100에서 노래가 달성한 최고 위치.",
+          "id": "빌보드 순위 피크"
+        },
+        "Duration in seconds": {
+          "description": "곡의 길이 (초)",
+          "id": "지속 시간 (초)"
+        },
+        "Genre": {
+          "description": "노래의 장르.",
+          "id": "장르"
+        },
+        "Loudness score": {
+          "description": "노래의 음량을 채점한 것입니다. -13과 같이 음수가 작으면 상대적으로 조용하고 -5와 같이 음수가 높으면 상대적으로 큰 소리입니다.",
+          "id": "음량 점수"
+        },
+        "Tempo in beats per minute": {
+          "description": "곡의 템포 (분당 비트 수) (BPM). 숫자가 클수록 곡이 더 빠르고 활기가 넘칩니다.",
+          "id": "템포 (분당 비트 수)"
+        },
+        "Title": {
+          "description": "노래의 제목.",
+          "id": "제목"
+        },
+        "Weeks on the Billboard Top 100": {
+          "description": "곡이 빌보드 톱 100에 등재된 총 주수입니다.",
+          "id": "빌보드 탑 100 위주의 주"
+        },
+        "Year": {
+          "description": "노래가 발매된 연도.",
+          "id": "연도"
+        }
+      },
+      "name": "인기 차트"
+    },
+    "student_alcohol_consumption": {
+      "card": {
+        "description": "포르투갈 중등학교 학생들을 대상으로 한 사회 조사에 대한 개별 응답을 포함하며, 사회적, 성별, 학습 정보를 추적합니다."
+      },
+      "fields": {
+        "G1": {
+          "description": "첫 학기 성적.",
+          "id": "G1"
+        },
+        "G2": {
+          "description": "두 번째 학기 성적."
+        },
+        "G3": {
+          "description": "최종 성적",
+          "id": "G3"
+        },
+        "absences": {
+          "description": "학교 결석 횟수",
+          "id": "결석"
+        },
+        "activities": {
+          "description": "과외 활동.",
+          "id": "활동"
+        },
+        "address": {
+          "description": "학생의 집 주소 유형: U(도시) 또는 R(시골).",
+          "id": "주소"
+        },
+        "age": {
+          "description": "학생의 나이.",
+          "id": "나이"
+        },
+        "daily alcohol": {
+          "description": "주중 알코올 소비량: 1 (매우 낮음) ~ 5 (매우 높음).",
+          "id": "일일 알코올"
+        },
+        "failures": {
+          "description": "과거 클래스 실패 횟수(0~4회).",
+          "id": "실패"
+        },
+        "family relationships": {
+          "description": "가족 관계의 질: 1 (매우 나쁨) ~ 5 (우수).",
+          "id": "가족 관계"
+        },
+        "family size": {
+          "description": "가족 규모: LE3(3 이하 또는 같음) 및 GT3(3보다 큼)",
+          "id": "가족 규모"
+        },
+        "family support": {
+          "description": "가족의 추가 교육 지원.",
+          "id": "가족 지원"
+        },
+        "father's education": {
+          "description": "아버지의 교육 수준은 0 (없음) 에서 4 (고등교육) 까지입니다.",
+          "id": "아버지의 학력"
+        },
+        "father's job": {
+          "description": "아버지의 직업 유형입니다.",
+          "id": "아버지의 직업"
+        },
+        "freetime": {
+          "description": "방과 후 자유 시간: 1 (매우 낮음) ~ 5 (매우 높음)",
+          "id": "자유 시간"
+        },
+        "go out": {
+          "description": "학생들이 친구들과 외출하는 빈도: 1 (매우 드물게) 에서 5 (매우 자주).",
+          "id": "나가다"
+        },
+        "guardian": {
+          "description": "학생의 보호자.",
+          "id": "보호자"
+        },
+        "health": {
+          "description": "건강 상태: 1 (매우 나쁨) ~ 5 (매우 양호)",
+          "id": "건강"
+        },
+        "higher": {
+          "description": "고등 교육을 받고 싶습니다.",
+          "id": "더 높은"
+        },
+        "internet": {
+          "description": "집에서 인터넷 접속 가능.",
+          "id": "인터넷"
+        },
+        "mother's education": {
+          "description": "어머니의 교육 수준은 0(없음) 에서 4(고등 교육) 까지입니다.",
+          "id": "어머니의 학력"
+        },
+        "mother's job": {
+          "description": "어머니의 직업 유형입니다.",
+          "id": "어머니의 직업"
+        },
+        "nursery": {
+          "description": "보육원에 다녔습니다.",
+          "id": "보육실"
+        },
+        "paid": {
+          "description": "추가 유료 수업.",
+          "id": "유료"
+        },
+        "parent cohabitation status": {
+          "description": "부모와 함께 살고 있는지 (T), 아닌지 (A)",
+          "id": "부모와 동거 현황"
+        },
+        "reason": {
+          "description": "이 학교를 선택한 이유.",
+          "id": "이유"
+        },
+        "romantic": {
+          "description": "로맨틱한 관계에서.",
+          "id": "낭만적인"
+        },
+        "school": {
+          "description": "그들의 학교 약어는, GP 또는 MS.",
+          "id": "학교"
+        },
+        "school support": {
+          "description": "학교에서 제공하는 추가 교육 지원.",
+          "id": "학교 지원"
+        },
+        "sex": {
+          "description": "학생의 성별 (이진).",
+          "id": "성별"
+        },
+        "studytime": {
+          "description": "학생의 주간 학습 시간, 1~10시간",
+          "id": "학습 시간"
+        },
+        "traveltime": {
+          "description": "학생이 학교에 가는 시간(시간 단위).",
+          "id": "이동 시간"
+        },
+        "weekend alcohol": {
+          "description": "주말 알코올 소비량: 1 (매우 낮음) ~ 5 (매우 높음)",
+          "id": "주말 알코올"
+        }
+      }
+    },
+    "student_survey": {
+      "card": {
+        "context": {
+          "potentialMisuses": "제한된 데이터셋의 인구통계 정보를 사용하여 하위 그룹에 대한 가정을 하는 방법: 예를 들어, 어떤 성별이 특정 두려움을 더 많이 가질 가능성이 있는지 예측하는 경우입니다.",
+          "potentialUses": "예를 들어, 다른 취향을 기준으로 누군가가 특정 유형의 음악을 좋아할지 여부를 판단하세요."
+        },
+        "description": "FSEV UK의 슬로바키아 학생들이 수집한 설문 조사 응답 데이터셋입니다. 질문은 음악, 문화, 자신의 공포증, 인구 통계 정보에 대한 것이었습니다. 대부분의 응답은 1에서 5까지의 척도로 순위를 매겼습니다. 예를 들어, '음악 감상을 즐기십니까?'라는 질문은 1(전혀 동의하지 않음)에서 5(전적으로 동의함)까지의 척도를 제공했습니다. 이 데이터셋에는 탐색할 질문이 엄청나게 많습니다."
+      },
+      "fields": {
+        "Achievements": {
+          "description": "저는 항상 다른 사람들에게 제 업적을 알립니다.",
+          "id": "업적"
+        },
+        "Action": {
+          "description": "나는 액션 영화를 즐긴다",
+          "id": "액션"
+        },
+        "Active sport": {
+          "description": "나는 활동적인 스포츠를 좋아해요",
+          "id": "활동적인 스포츠"
+        },
+        "Adrenaline sports": {
+          "description": "나는 아드레날린 스포츠를 좋아해요",
+          "id": "아드레날린 스포츠"
+        },
+        "Age": {
+          "description": "나이",
+          "id": "나이"
+        },
+        "Ageing": {
+          "description": "나는 노화를 두려워해요",
+          "id": "노화"
+        },
+        "Alcohol": {
+          "description": "음주 습관",
+          "id": "알코올"
+        },
+        "Alternative": {
+          "description": "저는 대체음악을 즐깁니다",
+          "id": "대안"
+        },
+        "Animated": {
+          "description": "나는 애니메이션 영화를 즐긴다",
+          "id": "움직임"
+        },
+        "Appearence and gestures": {
+          "description": "저는 예의바르고 외모를 잘 관리합니다.",
+          "id": "외모와 제스처"
+        },
+        "Art exhibitions": {
+          "description": "나는 미술 전시를 좋아해요.",
+          "id": "미술 전시회"
+        },
+        "Assertiveness": {
+          "description": "나는 뭔가에 대해 강한 감정을 느낀다면 내 의견을 말하는 것을 두려워하지 않는다.",
+          "id": "주장"
+        },
+        "Biology": {
+          "description": "나는 생물학을 좋아한다",
+          "id": "생물학"
+        },
+        "Borrowed stuff": {
+          "description": "저는 다른 사람에게서 빌린 물건을 잘 보관해요.",
+          "id": "빌린 물건"
+        },
+        "Branded clothing": {
+          "description": "나는 브랜드가 아닌 옷보다 브랜드 의류를 선호합니다.",
+          "id": "브랜드 의류"
+        },
+        "Cars": {
+          "description": "나는 자동차를 좋아해요",
+          "id": "자동차"
+        },
+        "Celebrities": {
+          "description": "나는 셀럽이 좋아요",
+          "id": "유명인"
+        },
+        "Changing the past": {
+          "description": "제가 한 일들 때문에 과거를 바꿀 수 있었으면 좋겠어요.",
+          "id": "과거를 바꾸는 것"
+        },
+        "Charity": {
+          "description": "저는 항상 자선 단체에 기부합니다.",
+          "id": "자선단체"
+        },
+        "Cheating in school": {
+          "description": "저는 학교에서 부정행위를 하곤 했어요.",
+          "id": "학교에서의 부정 행위"
+        },
+        "Chemistry": {
+          "description": "나는 화학을 좋아한다",
+          "id": "화학"
+        },
+        "Children": {
+          "description": "저는 아이들과 함께하는 것을 즐깁니다.",
+          "id": "어린이"
+        },
+        "Classical music": {
+          "description": "나는 클래식 음악을 즐깁니다",
+          "id": "클래식 음악"
+        },
+        "Comedy": {
+          "description": "저는 코미디 영화를 좋아해요",
+          "id": "코미디"
+        },
+        "Compassion to animals": {
+          "description": "저는 동물들이 고통받는 것을 보고 싶지 않아요.",
+          "id": "동물에 대한 연민"
+        },
+        "Country": {
+          "description": "나는 컨트리 음악을 즐깁니다",
+          "id": "국가"
+        },
+        "Countryside, outdoors": {
+          "description": "나는 시골과 야외를 좋아해요.",
+          "id": "시골, 야외"
+        },
+        "Criminal damage": {
+          "description": "나는 과거에 화가 났을 때 물건을 망가뜨렸어요.",
+          "id": "범죄 피해"
+        },
+        "Daily events": {
+          "description": "저는 제 주위에서 무슨 일이 벌어지는지 알아차립니다.",
+          "id": "일일 이벤트"
+        },
+        "Dance": {
+          "description": "나는 댄스 음악을 즐깁니다",
+          "id": "댄스"
+        },
+        "Dancing": {
+          "description": "나는 춤을 좋아해요",
+          "id": "춤추기"
+        },
+        "Dangerous dogs": {
+          "description": "나는 위험한 개를 무서워해요",
+          "id": "위험한 개"
+        },
+        "Darkness": {
+          "description": "나는 어둠이 무섭다",
+          "id": "어둠"
+        },
+        "Decision making": {
+          "description": "나는 결정을 내리는 데 시간을 들이는 편이다.",
+          "id": "의사 결정"
+        },
+        "Documentary": {
+          "description": "나는 다큐멘터리 영화를 즐긴다",
+          "id": "다큐멘터리"
+        },
+        "Dreams": {
+          "description": "저는 항상 좋은 꿈을 꿉니다.",
+          "id": "꿈"
+        },
+        "Eating to survive": {
+          "description": "나는 먹어야 하기 때문에 먹는다. 나는 음식을 즐기지 않고 가능한 한 빨리 먹는다.",
+          "id": "생존을 위한 식사"
+        },
+        "Economy Management": {
+          "description": "나는 경제 관리를 좋아합니다",
+          "id": "경제 관리"
+        },
+        "Education": {
+          "description": "달성한 최고 학력:",
+          "id": "교육 "
+        },
+        "Elections": {
+          "description": "저는 항상 선거에 투표하려고 노력해요.",
+          "id": "선거"
+        },
+        "Empathy": {
+          "description": "나는 공감능력이 뛰어난 사람이다."
+        },
+        "Energy levels": {
+          "description": "나는 항상 생기와 에너지로 가득 차 있습니다.",
+          "id": "에너지 수준"
+        },
+        "Entertainment spending": {
+          "description": "저는 파티와 사교에 많은 돈을 씁니다.",
+          "id": "엔터테인먼트 지출"
+        },
+        "Fake": {
+          "description": "나는 때때로 양면적일 때가 있다.",
+          "id": "가짜"
+        },
+        "Fantasy/Fairy tales": {
+          "description": "나는 판타지/동화 영화를 즐긴다",
+          "id": "판타지/동화"
+        },
+        "Fear of public speaking": {
+          "description": "나는 대중 연설 하는 것을 두려워해요",
+          "id": "대중 연설에 대한 두려움"
+        },
+        "Final judgement": {
+          "description": "나쁜 사람들은 언젠가는 고통을 겪고 좋은 사람들은 보상을 받게 될 것이라고 믿습니다.",
+          "id": "최종 판단"
+        },
+        "Finances": {
+          "description": "제가 할 수 있는 돈은 전부 저축하고 있어요.",
+          "id": "재정"
+        },
+        "Finding lost valuables": {
+          "description": "저의 소유가 아닌 것을 발견하면 그것을 제출하겠습니다.",
+          "id": "분실물 찾기"
+        },
+        "Flying": {
+          "description": "나는 비행이 무섭다",
+          "id": "비행"
+        },
+        "Folk": {
+          "description": "나는 포크 음악을 즐깁니다",
+          "id": "포크"
+        },
+        "Foreign languages": {
+          "description": "나는 외국어를 좋아해요",
+          "id": "외국어"
+        },
+        "Friends versus money": {
+          "description": "돈을 많이 벌기보다는 친구를 많이 사귀고 싶어요.",
+          "id": "친구 대 돈"
+        },
+        "Fun with friends": {
+          "description": "친구들과 즐거운 시간을 보내는 걸 좋아해요",
+          "id": "친구들과 함께 즐기기"
+        },
+        "Funniness": {
+          "description": "저는 항상 가장 재미있는 사람이 되려고 노력해요.",
+          "id": "재미있음"
+        },
+        "Gardening": {
+          "description": "나는 정원 가꾸기를 좋아한다",
+          "id": "원예"
+        },
+        "Gender": {
+          "description": "성별",
+          "id": "성별"
+        },
+        "Geography": {
+          "description": "나는 지리학을 좋아합니다",
+          "id": "지리"
+        },
+        "Getting angry": {
+          "description": "저는 매우 쉽게 화를 내요.",
+          "id": "화를 내는 것"
+        },
+        "Getting up": {
+          "description": "저는 아침에 일어나기가 너무 어려워요.",
+          "id": "일어나기"
+        },
+        "Giving": {
+          "description": "나는 크리스마스에 다른 사람들에게 최대한 많은 것을 주려고 노력한다.",
+          "id": "기부"
+        },
+        "God": {
+          "description": "저는 신을 믿습니다.",
+          "id": "신"
+        },
+        "Happiness in life": {
+          "description": "저는 제 삶에 100% 만족합니다.",
+          "id": "인생의 행복"
+        },
+        "Health": {
+          "description": "저는 저의 건강이 걱정돼요.",
+          "id": "건강"
+        },
+        "Healthy eating": {
+          "description": "저는 아주 건강한 삶을 살고 있습니다.",
+          "id": "건강한 식생활"
+        },
+        "Height": {
+          "description": "높이",
+          "id": "높이"
+        },
+        "Heights": {
+          "description": "나는 고도가 무섭다",
+          "id": "높이:"
+        },
+        "Hiphop, Rap": {
+          "description": "나는 힙합 또는 랩 음악을 즐깁니다",
+          "id": "힙합, 랩"
+        },
+        "History": {
+          "description": "저는 역사를 좋아해요",
+          "id": "역사"
+        },
+        "Horror": {
+          "description": "저는 공포영화를 좋아해요",
+          "id": "공포"
+        },
+        "House - block of flats": {
+          "description": "저는 어린 시절의 대부분을 주택이나 아파트에서 살았습니다.",
+          "id": "주택 - 아파트 단지"
+        },
+        "Hypochondria": {
+          "description": "저는 심기증 환자입니다.",
+          "id": "심기증"
+        },
+        "Interests or hobbies": {
+          "description": "저는 다양한 취미와 관심사를 가지고 있습니다.",
+          "id": "관심사 또는 취미"
+        },
+        "Internet": {
+          "description": "나는 인터넷 사용을 좋아한다",
+          "id": "인터넷"
+        },
+        "Internet usage": {
+          "description": "당신은 온라인에서 얼마나 많은 시간을 보내시나요?",
+          "id": "인터넷 사용"
+        },
+        "Judgment calls": {
+          "description": "내가 말할 때 사람들이 내 말을 듣는지 안 듣는지 알 수 있어요.",
+          "id": "심판 요청"
+        },
+        "Keeping promises": {
+          "description": "저는 항상 약속을 지킵니다.",
+          "id": "약속 지키기"
+        },
+        "Knowing the right people": {
+          "description": "저는 항상 적절한 사람들과 소통하고 있는지 확인합니다.",
+          "id": "적합한 사람을 아는 것"
+        },
+        "Latino": {
+          "description": "나는 라틴 음악을 즐깁니다",
+          "id": "라틴"
+        },
+        "Law": {
+          "description": "나는 법을 좋아해요",
+          "id": "법"
+        },
+        "Left - right handed": {
+          "description": "왼손 - 오른손잡이",
+          "id": "왼손 - 오른손잡이"
+        },
+        "Life struggles": {
+          "description": "저는 기분이 나쁘거나 일이 잘 안 될 때 울어요.",
+          "id": "인생 투쟁"
+        },
+        "Loneliness": {
+          "description": "나는 인생에서 외롭다고 느낀다.",
+          "id": "외로움"
+        },
+        "Loss of interest": {
+          "description": "나는 누군가에게 매우 빨리 빠져버리기도 하고, 그러다 완전히 흥미를 잃을 수도 있습니다.",
+          "id": "관심 상실"
+        },
+        "Lying": {
+          "description": "다른 사람에게 거짓말을 하시나요?",
+          "id": "거짓말"
+        },
+        "Mathematics": {
+          "description": "저는 수학을 좋아해요",
+          "id": "수학"
+        },
+        "Medicine": {
+          "description": "저는 의약을 좋아해요",
+          "id": "의약"
+        },
+        "Metal or Hardrock": {
+          "description": "나는 Metal 또는 Hardrock 음악을 즐깁니다",
+          "id": "메탈 또는 하드락"
+        },
+        "Mood swings": {
+          "description": "저의 기분은 금방 변해요.",
+          "id": "기분 변화"
+        },
+        "Movies": {
+          "description": "나는 영화를 보는 것을 즐긴다",
+          "id": "영화"
+        },
+        "Music": {
+          "description": "나는 음악을 듣는 것을 좋아한다",
+          "id": "음악"
+        },
+        "Musical": {
+          "description": "나는 뮤지컬 음악을 즐깁니다",
+          "id": "음악적인"
+        },
+        "Musical instruments": {
+          "description": "나는 악기를 좋아해요",
+          "id": "악기"
+        },
+        "New environment": {
+          "description": "저는 새로운 환경에 빠르게 적응할 수 있어요.",
+          "id": "새로운 환경"
+        },
+        "Number of friends": {
+          "description": "저는 친구가 많아요.",
+          "id": "친구 수"
+        },
+        "Number of siblings": {
+          "description": "형제 자매의 수",
+          "id": "형제 자매의 수"
+        },
+        "Only child": {
+          "description": "저는 외동입니다.",
+          "id": "외동"
+        },
+        "Opera": {
+          "description": "나는 오페라 음악을 즐깁니다",
+          "id": "오페라"
+        },
+        "PC": {
+          "description": "나는 PC를 사용하는 것을 좋아한다",
+          "id": "피씨"
+        },
+        "Parents' advice": {
+          "description": "저는 항상 부모님의 조언을 듣습니다.",
+          "id": "부모님의 조언"
+        },
+        "Passive sport": {
+          "description": "나는 수동적인 스포츠를 좋아해요",
+          "id": "수동 스포츠"
+        },
+        "Personality": {
+          "description": "제 성격은 모두 긍정적이라고 생각해요.",
+          "id": "성격"
+        },
+        "Pets": {
+          "description": "나는 애완동물을 좋아해요",
+          "id": "애완동물"
+        },
+        "Physics": {
+          "description": "나는 물리학을 좋아한다",
+          "id": "물리학"
+        },
+        "Politics": {
+          "description": "저는 정치를 좋아해요",
+          "id": "정치"
+        },
+        "Pop": {
+          "description": "나는 팝 음악을 즐깁니다",
+          "id": "팝"
+        },
+        "Prioritising workload": {
+          "description": "저는 가능한 한 빨리 작업을 수행하려고 시도하고 마지막 순간까지 작업을 미루지 않습니다.",
+          "id": "작업 우선 순위 지정"
+        },
+        "Psychology": {
+          "description": "저는 심리학을 좋아해요.",
+          "id": "심리학"
+        },
+        "Public speaking": {
+          "description": "저는 대중 앞에서 연설하기 전에 준비를 철저히 해야 합니다.",
+          "id": "대중 연설"
+        },
+        "Punctuality": {
+          "description": "시간 측정.",
+          "id": "시간 엄수"
+        },
+        "Punk": {
+          "description": "나는 펑크 음악을 즐깁니다",
+          "id": "펑크"
+        },
+        "Questionnaires or polls": {
+          "description": "저는 설문조사에 참여하는 것을 즐깁니다.",
+          "id": "설문지 또는 설문조사"
+        },
+        "Rats": {
+          "description": "나는 쥐를 무서워해요",
+          "id": "쥐"
+        },
+        "Reading": {
+          "description": "나는 독서를 좋아합니다",
+          "id": "독서"
+        },
+        "Reggae, Ska": {
+          "description": "나는 레게 또는 스카 음악을 즐깁니다",
+          "id": "레게, 스카"
+        },
+        "Reliability": {
+          "description": "나는 직장에서 신뢰할 수 있고 항상 주어진 모든 일을 완료합니다.",
+          "id": "신뢰도"
+        },
+        "Religion": {
+          "description": "나는 종교를 좋아해요",
+          "id": "종교"
+        },
+        "Responding to a serious letter": {
+          "description": "저는 중요한 편지에 답하기 전에 신중하게 생각합니다.",
+          "id": "진지한 편지에 대한 답변"
+        },
+        "Rock": {
+          "description": "나는 록 음악을 즐깁니다",
+          "id": "락"
+        },
+        "Rock n roll": {
+          "description": "나는 록 앤 롤 음악을 즐깁니다",
+          "id": "락앤롤"
+        },
+        "Romantic": {
+          "description": "저는 로맨틱 영화를 좋아해요",
+          "id": "로맨틱"
+        },
+        "Sci-fi": {
+          "description": "나는 공상 과학 영화를 즐긴다",
+          "id": "공상 과학"
+        },
+        "Science and technology": {
+          "description": "저는 과학과 기술이 좋아요",
+          "id": "과학 및 기술"
+        },
+        "Self-criticism": {
+          "description": "저는 종종 제가 내린 결정에 대해 생각하고 후회합니다.",
+          "id": "자기 비판"
+        },
+        "Shopping": {
+          "description": "나는 쇼핑을 좋아합니다",
+          "id": "쇼핑"
+        },
+        "Shopping centres": {
+          "description": "저는 대형 쇼핑센터에 가는 것을 즐깁니다.",
+          "id": "쇼핑 센터"
+        },
+        "Slow songs or fast songs": {
+          "description": "나는 빠른 속도의 음악을 선호합니다",
+          "id": "느린 노래 또는 빠른 노래"
+        },
+        "Small - big dogs": {
+          "description": "나는 작고 차분한 개보다 크고 위험한 개를 더 좋아한다.",
+          "id": "작은 개 - 큰 개"
+        },
+        "Smoking": {
+          "description": "흡연 습관",
+          "id": "흡연"
+        },
+        "Snakes": {
+          "description": "나는 뱀이 무섭다",
+          "id": "뱀"
+        },
+        "Socializing": {
+          "description": "저는 새로운 사람들을 만나는 것을 즐깁니다.",
+          "id": "사회화"
+        },
+        "Spending on gadgets": {
+          "description": "저는 기계 장치에 돈을 많이 씁니다.",
+          "id": "기계 장치에 대한 지출"
+        },
+        "Spending on healthy eating": {
+          "description": "저는 좋은 음식, 양질의 음식, 건강에 좋은 음식을 위해 기꺼이 더 많은 돈을 지불하겠습니다.",
+          "id": "건강한 식생활에 대한 지출"
+        },
+        "Spending on looks": {
+          "description": "저는 외모에 돈을 많이 씁니다.",
+          "id": "외모에 대한 지출"
+        },
+        "Spiders": {
+          "description": "나는 거미가 무섭다",
+          "id": "거미"
+        },
+        "Storm": {
+          "description": "나는 폭풍이 무섭다",
+          "id": "폭풍"
+        },
+        "Swing, Jazz": {
+          "description": "나는 스윙 또는 재즈 음악을 즐깁니다",
+          "id": "스윙, 재즈"
+        },
+        "Techno, Trance": {
+          "description": "나는 테크노 또는 트랜스 음악을 즐깁니다",
+          "id": "테크노, 트랜스"
+        },
+        "Theatre": {
+          "description": "저는 연극을 좋아해요.",
+          "id": "연극"
+        },
+        "Thinking ahead": {
+          "description": "저는 일을 시작하기 전에 모든 각도에서 사물을 살펴봅니다.",
+          "id": "미리 생각하기"
+        },
+        "Thriller": {
+          "description": "저는 스릴러 영화를 좋아해요",
+          "id": "스릴러"
+        },
+        "Unpopularity": {
+          "description": "저는 사람들이 저를 좋아하지 않으면, 저의 자신에게서 결점을 발견할 것입니다.",
+          "id": "인기 없음"
+        },
+        "Village - town": {
+          "description": "저는 어린 시절 대부분을 마을이나 도시에서 보냈습니다.",
+          "id": "마을 - 도시"
+        },
+        "Waiting": {
+          "description": "저는 참을성이 많아요.",
+          "id": "대기 중"
+        },
+        "War": {
+          "description": "나는 전쟁 영화를 즐긴다",
+          "id": "전쟁"
+        },
+        "Weight": {
+          "description": "무게",
+          "id": "무게"
+        },
+        "Western": {
+          "description": "나는 서부 영화를 즐긴다",
+          "id": "서유럽어"
+        },
+        "Workaholism": {
+          "description": "나는 여가시간에도 종종 공부하거나 일합니다.",
+          "id": "워커홀릭"
+        },
+        "Writing": {
+          "description": "나는 글쓰기를 좋아해요",
+          "id": "쓰기"
+        },
+        "Writing notes": {
+          "description": "나는 아무것도 잊지 않기 위해 항상 목록을 만든다.",
+          "id": "메모 작성"
+        }
+      },
+      "name": "학생 라이프스타일 설문조사"
+    },
+    "taco_toppings_toy": {
+      "card": {
+        "context": {
+          "potentialMisuses": "타코 추천 외의 다른 모든 것.",
+          "potentialUses": "신규 고객이 어떤 종류의 타코를 구매해야 하는지 추천하는 데 도움이 됩니다."
+        },
+        "description": "타코 가게 고객을 대상으로 특정 타코 조합을 좋아하는지 여부에 대한 설문조사."
+      },
+      "fields": {
+        "Cheese": {
+          "description": "타코에 치즈가 들어있었나요?",
+          "id": "치즈"
+        },
+        "Chicken": {
+          "description": "타코에 닭고기가 들어 있었나요?",
+          "id": "닭"
+        },
+        "Ground Beef": {
+          "description": "타코에 갈은 소고기가 들어 있었나요?",
+          "id": "갈은 소고기"
+        },
+        "Hot Sauce": {
+          "description": "타코에 핫 소스가 들어 있었나요?",
+          "id": "핫 소스"
+        },
+        "Preference": {
+          "description": "타코가 마음에 들었나요?",
+          "id": "기호"
+        },
+        "Sour Cream": {
+          "description": "타코에 사워크림이 들어있었나요?",
+          "id": "사워 크림"
+        }
+      }
+    },
+    "thanksgiving": {
+      "card": {
+        "context": {
+          "potentialMisuses": "\n추수감사절에 먹는 음식을 바탕으로 그 사람이 어떤 지역 출신인지 추측해 보세요.",
+          "potentialUses": "출신 국가의 지역을 기반으로 추수감사절에 어떤 음식을 먹을지를 예측합니다."
+        },
+        "description": "미국 전역의 사람들에게 추수감사절 저녁 식사로 어떤 음식을 먹을지 묻는 FiveThrityEight의 설문조사입니다."
+      },
+      "fields": {
+        "Apple cobbler": {
+          "description": "사과 코블러가 디저트로 제공되었는지 여부",
+          "id": "사과 코블러"
+        },
+        "Apple pie": {
+          "description": "사과 파이가 디저트로 제공되었는지 여부",
+          "id": "사과 파이"
+        },
+        "Blondies": {
+          "description": "블론디가 디저트로 제공되었는지 여부.",
+          "id": "브라우니"
+        },
+        "Brownies": {
+          "description": "브라우니가 디저트로 제공되었는지 여부.",
+          "id": "브라우니"
+        },
+        "Brussel sprouts": {
+          "description": "방울다다기양배추가 식사와 함께 제공되었는지 여부",
+          "id": "방울다다기양배추"
+        },
+        "Buttermilk pie": {
+          "description": "버터밀크 파이가 디저트로 제공되었는지 여부",
+          "id": "버터 밀크 파이"
+        },
+        "Carrot cake": {
+          "description": "당근 케이크가 디저트로 제공되었는지 여부.",
+          "id": "당근 케이크"
+        },
+        "Carrots": {
+          "description": "당근이 식사와 함께 제공되었는지 여부.",
+          "id": "당근"
+        },
+        "Cauliflower": {
+          "description": "콜리플라워가 식사와 함께 제공되었는지 여부",
+          "id": "콜리플라워"
+        },
+        "Cheesecake": {
+          "description": "치즈 케이크가 디저트로 제공되었는지 여부.",
+          "id": "치즈케이크"
+        },
+        "Cherry pie": {
+          "description": "체리 파이가 디저트로 제공되었는지 여부.",
+          "id": "체리 파이"
+        },
+        "Chocolate pie": {
+          "description": "초콜릿 파이가 디저트로 제공되었는지 여부.",
+          "id": "초콜릿 파이"
+        },
+        "Coconut cream pie": {
+          "description": "코코넛 크림 파이가 디저트로 제공되었는지 여부.",
+          "id": "코코넛 크림 파이"
+        },
+        "Cookies": {
+          "description": "쿠키가 디저트로 제공되었는지 여부",
+          "id": "쿠키"
+        },
+        "Corn": {
+          "description": "옥수수가 식사와 함께 제공되었는지 여부.",
+          "id": "옥수수"
+        },
+        "Cornbread": {
+          "description": "콘브레드가 식사와 함께 제공되었는지 여부",
+          "id": "콘브레드"
+        },
+        "Cranberry sauce": {
+          "description": "일종의 크랜베리 소스가 제공됩니다.",
+          "id": "크랜베리 소스"
+        },
+        "Fruit salad": {
+          "description": "과일 샐러드가 식사와 함께 제공되었는지 여부",
+          "id": "과일 샐러드"
+        },
+        "Fudge": {
+          "description": "퍼지가 디저트로 제공되었는지 여부.",
+          "id": "퍼지"
+        },
+        "Gravy": {
+          "description": "그레이비가 식사와 함께 제공되었는지 여부",
+          "id": "그레이비"
+        },
+        "Green beans/green bean casserole": {
+          "description": "녹두가 들어간 요리가 식사와 함께 제공되었는지 여부.",
+          "id": "녹두/녹두 카세롤"
+        },
+        "Ice cream": {
+          "description": "아이스크림이 디저트로 제공되었는지 여부.",
+          "id": "아이스크림"
+        },
+        "Key lime pie": {
+          "description": "키 라임 파이가 디저트로 제공되었는지 여부.",
+          "id": "키 라임 파이"
+        },
+        "Mac and cheese": {
+          "description": "맥앤치즈가 식사와 함께 제공되었는지 여부",
+          "id": "맥앤치즈"
+        },
+        "Main dish": {
+          "description": "식사에서 제공되는 메인 요리. 아마도 칠면조일 것입니다.",
+          "id": "주요 요리"
+        },
+        "Main dish cooking method": {
+          "description": "메인 요리의 조리 방법 (예: 굽기, 구이, 튀김).",
+          "id": "메인 요리 조리 방법"
+        },
+        "Mashed potatoes": {
+          "description": "으깬 감자가 식사와 함께 제공되었는지 여부",
+          "id": "으깬 감자"
+        },
+        "Peach cobbler": {
+          "description": "복숭아 코블러가 디저트로 제공되었는지 여부.",
+          "id": "복숭아 코블러"
+        },
+        "Peach pie": {
+          "description": "복숭아 파이가 디저트로 제공되었는지 여부.",
+          "id": "복숭아 파이"
+        },
+        "Pecan pie": {
+          "description": "피칸 파이가 디저트로 제공되었는지 여부.",
+          "id": "피칸 파이"
+        },
+        "Pumpkin pie": {
+          "description": "호박 파이가 디저트로 제공되었는지 여부.",
+          "id": "호박 파이"
+        },
+        "Rolls/biscuits": {
+          "description": "롤이나 비스킷이 식사와 함께 제공되었는지 여부.",
+          "id": "롤/비스킷"
+        },
+        "Squash": {
+          "description": "스쿼시가 식사와 함께 제공되었는지 여부",
+          "id": "스쿼시"
+        },
+        "Stuffing base": {
+          "description": "속재료가 제공되었다면, 그 주요 성분이 무엇인지 또는 속재료가 제공되지 않았다면 없음이라고 적어주세요.\n\n\n\n\n",
+          "id": "제품 베이스"
+        },
+        "Sweet potato pie": {
+          "description": "고구마 파이가 디저트로 제공되었는지 여부",
+          "id": "고구마 파이"
+        },
+        "US region": {
+          "description": "참가자가 거주한 국가의 일부 지역입니다.",
+          "id": "미국 지역"
+        },
+        "Vegetable salad": {
+          "description": "야채 샐러드가 식사와 함께 제공되었는지 여부.",
+          "id": "야채 샐러드"
+        },
+        "Yams/sweet potato casserole": {
+          "description": "고구마 캐서롤이 식사와 함께 제공되었는지 여부.",
+          "id": "얌스/고구마 캐서롤"
+        }
+      },
+      "name": "지역별 추수감사절 음식 설문조사"
+    },
+    "zoo": {
+      "card": {
+        "context": {
+          "potentialMisuses": "이것은 100마리의 동물로 구성된 데이터셋 이므로 데이터에 반영 되지 않은 동물이 많을 수 있습니다. 소금 한 알로 찍어보세요!",
+          "potentialUses": "여기에는 많은 잠재적 라벨이 있지만, 시작하기 쉬운 한 가지 조사는 동물이 독성이 있는 것과 관련이 있는 경향이 있는 기능을 찾는 것입니다."
+        },
+        "description": "분류 목적으로 사용되는 다양한 동물 속성(털, 깃털, 치아 등) 의 작은 데이터셋입니다. 동물 이름, 클래스 및 다리 수를 제외한 거의 모든 기능이 예/아니오입니다."
+      },
+      "fields": {
+        "Airborne": {
+          "description": "동물이 날까요?",
+          "id": "공수"
+        },
+        "Animal Name": {
+          "description": "동물의 이름",
+          "id": "동물 이름"
+        },
+        "Aquatic": {
+          "description": "동물이 물 속에 살고 있나요?",
+          "id": "아쿠아틱"
+        },
+        "Backbone": {
+          "description": "동물에게 등뼈가 있나요? ",
+          "id": "등뼈"
+        },
+        "Breathes": {
+          "description": "동물이 숨을 쉬나요?",
+          "id": "호흡"
+        },
+        "Catsize": {
+          "description": "동물이 고양이 크기 정도인가요?",
+          "id": "고양이 크기"
+        },
+        "Class": {
+          "description": "어떤 종류의 동물인가요?",
+          "id": "클래스"
+        },
+        "Domestic": {
+          "description": "이 동물은 국내 동물 인가요?",
+          "id": "국내의"
+        },
+        "Eggs": {
+          "description": "동물이 알을 낳나요?",
+          "id": "알"
+        },
+        "Feathers": {
+          "description": "동물들은 깃털을 가지고 있나요?",
+          "id": "깃털"
+        },
+        "Fins": {
+          "description": "동물이 지느러미가 있나요?",
+          "id": "지느러미"
+        },
+        "Hair": {
+          "description": "동물이 털을 가지고 있나요?",
+          "id": "털"
+        },
+        "Legs": {
+          "description": "동물의 다리는 몇 개입니까?",
+          "id": "다리"
+        },
+        "Milk": {
+          "description": "동물이 우유를 제공하나요?",
+          "id": "우유"
+        },
+        "Predator": {
+          "description": "동물은 육식 동물인가요?",
+          "id": "약탈자"
+        },
+        "Tail": {
+          "description": "동물이 꼬리를 가지고 있나요?",
+          "id": "꼬리"
+        },
+        "Toothed": {
+          "description": "동물은 이빨을 가지고 있나요?",
+          "id": "이가 있는"
+        },
+        "Venomous": {
+          "description": "동물은 독이 있나요?",
+          "id": "독이 있는"
+        }
+      },
+      "name": "동물원"
+    }
+  },
+  "generateResultsHeader": "모델 테스트",
+  "incorrectAnswer": "틀림",
+  "modelCardAccuracy": "정확도",
+  "modelCardDatasetDetails": "데이터 정보",
+  "modelCardDatasetDetailsSize": "데이터셋 크기",
+  "modelCardDatasetDetailsSizeCount": "{rowCount} 행",
+  "modelCardFeatures": "특징",
+  "modelCardFeaturesAndLabel": "특징 및 라벨",
+  "modelCardIntendedUse": "사용 목적",
+  "modelCardLabel": "라벨",
+  "modelCardLimitations": "제한 및 경고",
+  "modelCardPossibleValues": "가능한 값",
+  "modelCardPossibleValuesMaximum": "최대",
+  "modelCardPossibleValuesMinimum": "최소",
+  "modelNameLabel": "모델 이름",
+  "navigateBack": "뒤로",
+  "navigateDone": "마침",
+  "navigateForward": "계속",
+  "potentialMisusesDescription": "이 모델을 만든 방법이나 사용 방법에 대한 제한 사항을 설명하세요. \"... 에 이 모델을 사용하지 마세요\" 또는 \"... 에 주의하세요\"와 같은 말을 할 수 있습니다.\n고려해야 할 중요한 질문은 다음과 같습니다.",
+  "potentialMisusesDescriptionEnough": "모델의 정확성을 확신할 만큼 충분한 데이터를 수집했나요?",
+  "potentialMisusesDescriptionRepresent": "데이터가 가능한 모든 사용자와 시나리오를 나타내나요?",
+  "potentialMisusesDescriptionSituations": "이 모델을 절대 사용해서는 안 되는 상황이 있나요?",
+  "potentialMisusesLabel": "제한 및 경고",
+  "potentialMisusesPlaceholder": "간단한 설명을 적으세요.",
+  "potentialUsesDescription": "이 모델이 해결하는 데 도움이 될 수 있다고 생각하는 문제 또는 누군가가 이 모델을 사용하여 만들 수 있는 잠재적인 앱 하나를 설명하세요.",
+  "potentialUsesLabel": "사용 목적",
+  "potentialUsesPlaceholder": "간단한 설명을 적으세요.",
+  "predictAIBotPredicts": "인공지능이 예측합니다",
+  "predictButton": "예측",
+  "predictHeader": "시도해 보세요!",
+  "predictPlaceholder": "최소 {minimum}, 최대 {maximum}",
+  "predictionStatement": "{inputs} 기반으로 {output} 예측",
+  "resultsAccuracy": "정확도",
+  "resultsDetailsButton": "세부 사항",
+  "resultsHeader": "결과",
+  "resultsPreviousResults": "이전 결과",
+  "resultsTableActualValueHeader": "실제",
+  "resultsTableFeatureHeader": "특징",
+  "resultsTablePredictedValueHeader": "인공지능 예측",
+  "resultsTablePredictionRange": "예측 범위는 +/-{percentage}% 입니다.",
+  "saveModelColumnCountLabel": "칼럼 설명",
+  "saveModelColumnTypeFeature": "특징",
+  "saveModelColumnTypeLabel": "라벨",
+  "saveModelFieldRequired": "필수항목",
+  "saveProgress": "저장",
+  "saveStatus_failure": "오류가 발생했습니다. 모델이 저장되지 않았습니다. 다시 시도해 주세요.",
+  "saveStatus_piiProfanity": "모델에 욕설이나 개인 식별 정보(예:이메일,주소,전화번호) 가 포함되어 있어 모델을 저장할 수 없습니다.",
+  "saveStatus_success": "모델이 저장되었습니다!",
+  "scatterPlotLabel": "관계 정보",
+  "selectDatasetErrorTooFewColumns": "최소 {count} 열이 포함된 {fileType} 을 업로드 하세요.",
+  "selectDatasetErrorTooFewRows": "최소 {count} 행과 같이 {fileType} 을 업로드 하세요.",
+  "selectDatasetUploadFileButton": "업로드 {fileType}",
+  "selectLabelButton": "라벨 선택",
+  "trainModelButtonText": "기차",
+  "trainModelHeading": "교육",
+  "tryAgain": "다시 시도",
+  "uniqueOptionsWarningMessage": "고유 값이 {valueCount} 이상인 범주형 열은 레이블 또는 기능으로 선택할 수 없습니다."
+}

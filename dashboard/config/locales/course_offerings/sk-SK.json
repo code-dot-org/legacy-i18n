@@ -1,0 +1,236 @@
+{
+  "sk-SK": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Zrýchlený Úvod do Informatiky (zastaralý)"
+        },
+        "aiml": {
+          "display_name": "Umelá inteligencia a strojové učenie"
+        },
+        "algebra": {
+          "display_name": "Informatika v algebre"
+        },
+        "algebrab": {
+          "display_name": "Informatika v Algebre: Kurz B"
+        },
+        "allthethingscourse": {
+          "display_name": "kurzvšetkého"
+        },
+        "andrea-test": {
+          "display_name": "andrea-test"
+        },
+        "applab-intro": {
+          "display_name": "Úvod do App Labu"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Vodné dobrodužstvo"
+        },
+        "artist": {
+          "display_name": "Umelec"
+        },
+        "course1": {
+          "display_name": "Kurz 1"
+        },
+        "course2": {
+          "display_name": "Kurz 2"
+        },
+        "course3": {
+          "display_name": "Kurz 3"
+        },
+        "course4": {
+          "display_name": "Kurz 4"
+        },
+        "coursea": {
+          "display_name": "Základy informatiky: Kurz A"
+        },
+        "courseb": {
+          "display_name": "Základy informatiky: Kurz B\n"
+        },
+        "coursec": {
+          "display_name": "Základy informatiky: Kurz C"
+        },
+        "coursed": {
+          "display_name": "Základy informatiky: Kurz D"
+        },
+        "coursee": {
+          "display_name": "Základy informatiky: Kurz E"
+        },
+        "coursef": {
+          "display_name": "Základy informatiky: Kurz F"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "Čo ponúka Code.org pre učiteľov pilotného projektu CSA"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csd": {
+          "display_name": "Objavujeme informatiku"
+        },
+        "csd3-virtual": {
+          "description": "Pohybujte sa vlastným tempom v tomto úvode do nášho prostredia Game Lab, keď programujete animácie, interaktívne umenie a hry.",
+          "display_name": "Úvod do Game Labu (vlastným tempom)"
+        },
+        "csp": {
+          "display_name": "Princípy informatiky"
+        },
+        "csp-mid-survey": {
+          "display_name": "INF študentský polročný prieskum"
+        },
+        "csp3-virtual": {
+          "description": "Odomknite možnosť vytvárať bohaté interaktívne aplikácie pomocou JavaScriptu v App Lab!"
+        },
+        "csp5-virtual": {
+          "display_name": "Programovanie udalostí v App Labe"
+        },
+        "dance": {
+          "display_name": "Tanečná párty (2018)"
+        },
+        "dance-extras": {
+          "display_name": "Neprestávaj tancovať (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Tanečná Párty bez počítača"
+        },
+        "design-process": {
+          "display_name": "Nadizajnuj svoj projekt"
+        },
+        "devices": {
+          "display_name": "Aplikácie a hardvér  (Circuit Playground)"
+        },
+        "edit-code": {
+          "display_name": "Upraviť kód"
+        },
+        "facilitator-onboarding": {
+          "display_name": "Zavádzanie sprostredkovateľa"
+        },
+        "flappy": {
+          "display_name": "Flappy kód"
+        },
+        "frozen": {
+          "display_name": "Programuj s Annou a Elsou"
+        },
+        "gumball": {
+          "display_name": "Gumball Play Lab"
+        },
+        "halloween": {
+          "display_name": "halloween"
+        },
+        "hello-world-animals": {
+          "display_name": "Ahoj svet: Zvieratá"
+        },
+        "hello-world-emoji": {
+          "display_name": "Ahoj svet: Emoji"
+        },
+        "hello-world-food": {
+          "display_name": "Ahoj svet: Jedlo"
+        },
+        "hello-world-retro": {
+          "display_name": "Ahoj svet: Retro"
+        },
+        "hello-world-soccer": {
+          "display_name": "Ahoj svet: Futbal"
+        },
+        "hello-world-space": {
+          "display_name": "Ahoj svet: Vesmír"
+        },
+        "hero": {
+          "display_name": "Minecraft: Cesta hrdinu"
+        },
+        "hourofcode": {
+          "description": "Vyskúšaj si základy informatiky s postavičkami ako sú Angry Birds, Plants vs Zombies a Scrat z Doby ľadovej!",
+          "display_name": "Klasické bludisko"
+        },
+        "how-ai-works": {
+          "display_name": "Ako funguje umelá inteligencia"
+        },
+        "iceage": {
+          "display_name": "Play Lab Doba ľadová"
+        },
+        "infinity": {
+          "display_name": "Disney Infinity Play Lab"
+        },
+        "jigsaw": {
+          "display_name": "Skladačka"
+        },
+        "mc": {
+          "display_name": "Minecraft: Dobrodruh"
+        },
+        "minecraft": {
+          "display_name": "Minecraft Dizajnér"
+        },
+        "music-jam": {
+          "display_name": "Hudobné laboratórium: džemovanie"
+        },
+        "music-tutorial-2024": {
+          "description": "V tejto pútavej lekcii budú žiaci využívať rozhranie Music Lab na rozvíjanie svojich programovacích schopností, skladanie piesní a prepájanie technológií s kreativitou.",
+          "display_name": "Úvod do Music Labu"
+        },
+        "oceans": {
+          "display_name": "AI pomáha oceánom"
+        },
+        "outbreak": {
+          "display_name": "Simulácia nákazy"
+        },
+        "outbreak-csc": {
+          "display_name": "Nákaza"
+        },
+        "pixelation": {
+          "display_name": "Pixelácia"
+        },
+        "playlab": {
+          "display_name": "Play Lab"
+        },
+        "poem-art": {
+          "display_name": "Básnické umenie"
+        },
+        "poetry": {
+          "display_name": "Programovanie s poéziou"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "self-paced-pl-csc": {
+          "display_name": "Vyučujeme CS Connections"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "Výučba v oblasti vývoja webových stránok"
+        },
+        "self-paced-pl-microbit": {
+          "display_name": "Vyučujeme Aplikácie a hardvér (micro:bit)"
+        },
+        "soccer": {
+          "display_name": "futbal"
+        },
+        "sports": {
+          "display_name": "Naprogramuj si vlastný zápas"
+        },
+        "starwars": {
+          "display_name": "Hviezdne vojny: Budovanie galaxie pomocou kódu (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "Star Wars: Budovanie galaxie pomocou kódu (Blockly)"
+        },
+        "step": {
+          "display_name": "krok"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "Výučba v oblasti vývoja webových stránok"
+        },
+        "text-compression": {
+          "display_name": "Kompresia textu"
+        },
+        "valentine": {
+          "display_name": "valentín"
+        },
+        "web-development": {
+          "display_name": "Vývoj webových stránok"
+        }
+      }
+    }
+  }
+}

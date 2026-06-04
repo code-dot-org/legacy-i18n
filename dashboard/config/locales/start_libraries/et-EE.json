@@ -1,0 +1,57 @@
+{
+  "et-EE": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "noun1": "mets",
+            "noun17": "rüütel",
+            "noun21": "loss",
+            "noun25": "kõrb",
+            "noun26": "raamatuid",
+            "noun29": "robot",
+            "noun30": "raamat",
+            "noun33": "aed",
+            "noun45": "kivi",
+            "noun46": "Ananass",
+            "noun5": "rebane",
+            "noun52": "draakon",
+            "noun60": "saar",
+            "noun63": "klaviatuur",
+            "noun64": "piraat",
+            "noun8": "võileib",
+            "noun9": "koobas",
+            "probabilityContinueButton_24": "Jätka"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Tagasi"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "PEOPLE": "Inimesed",
+            "allButtonText": "Kõik"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "PEOPLE": "Inimesed",
+            "allButtonText": "Kõik"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Taasta"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "probabilityContinueButton_24": "Jätka"
+          }
+        }
+      }
+    }
+  }
+}

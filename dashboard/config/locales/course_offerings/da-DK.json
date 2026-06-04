@@ -1,0 +1,81 @@
+{
+  "da-DK": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Lyn-intro til Computer- og Programmeringskursus"
+        },
+        "algebra": {
+          "display_name": "Datalogi i Algebra"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Akvatisk rejse"
+        },
+        "artist": {
+          "display_name": "Kunstner"
+        },
+        "course1": {
+          "display_name": "Kursus 1"
+        },
+        "course2": {
+          "display_name": "Kursus 2"
+        },
+        "course3": {
+          "display_name": "Kursus 3"
+        },
+        "course4": {
+          "display_name": "Kursus 4"
+        },
+        "csp": {
+          "display_name": "AP® Principper i Datalogi"
+        },
+        "dance-unplugged": {
+          "display_name": "Dansefest unplugged"
+        },
+        "edit-code": {
+          "display_name": "Redigér Kode"
+        },
+        "flappy": {
+          "display_name": "Flappy kode"
+        },
+        "frozen": {
+          "display_name": "Kod med Anna og Elsa"
+        },
+        "gumball": {
+          "display_name": "Gumball Play Lab"
+        },
+        "hourofcode": {
+          "description": "Prøv grundlæggende programmering med firgurer fra Angry Birds, Plants vs. Zombies og Scrat fra Ice Age!",
+          "display_name": "Klassisk labyrint"
+        },
+        "iceage": {
+          "display_name": "Ice Age Play Lab"
+        },
+        "infinity": {
+          "display_name": "Disney Infinity Play Lab"
+        },
+        "jigsaw": {
+          "display_name": "Puslespil"
+        },
+        "minecraft": {
+          "display_name": "Minecraft Designer"
+        },
+        "outbreak": {
+          "display_name": "Udbrud Simulator"
+        },
+        "outbreak-csc": {
+          "display_name": "Udbrud"
+        },
+        "playlab": {
+          "display_name": "Play Lab"
+        },
+        "soccer": {
+          "display_name": "fodbold"
+        },
+        "step": {
+          "display_name": "trin"
+        }
+      }
+    }
+  }
+}

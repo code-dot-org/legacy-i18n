@@ -1,0 +1,10 @@
+{
+  "console": "コンソール",
+  "consoleOnly": "コンソールのみ",
+  "noFileToRun": "実行する {fileName} はありません。",
+  "moduleNotSupported": "エラー モジュールが見つかりません:モジュール {module} は Python Lab ではサポートされていません。",
+  "programStopped": "プログラムは停止しました。",
+  "projectPickerTitle": "出力タイプを選択してください",
+  "projectPickerReplaceRestoreInfo": "バージョン履歴を使用して古いプロジェクトを復元できます。",
+  "switchProjectTypeTitle": "出力タイプを切り替える"
+}

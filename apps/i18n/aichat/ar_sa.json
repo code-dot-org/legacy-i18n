@@ -1,0 +1,20 @@
+{
+  "addCustomizationButtonText": "إضافة",
+  "addCustomizationCompletionText": "تمت الإضافة",
+  "aria_flag": "علم",
+  "aria_startOver": "البدء من جديد",
+  "continue": "الاستمرار",
+  "editModeButtonText": "تعديل",
+  "modelCard_descriptionHeader": "وصف",
+  "modelComparisonCompletionButton": "إنهاء",
+  "modelCustomizationSaveButtonText": "حفظ\n",
+  "modelCustomizationTab_modelPublishText": "نشر\n",
+  "modelCustomization_updateButtonText": "تحديث",
+  "remove": "حذف",
+  "saveChangesSucessAlert": "تم الحفظ",
+  "startOverAichatModelCustomizations": "هذا سيعيد هذا المستوى إلى حالته الابتدائية ويزيل أي تخصيصات نموذج أو معلومات بطاقة نموذج قمت بإضافتها أو تغييرها.",
+  "technicalInfoHeader_overview": "لمحة عامة",
+  "technicalInfoHeader_trainingData": "بيانات التدريب",
+  "upload": "تحميل",
+  "waitingForChatResponse": "في انتظار الرد..."
+}

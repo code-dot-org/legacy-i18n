@@ -1,0 +1,89 @@
+{
+  "ro-RO": {
+    "data": {
+      "panels": {
+        "music-jam-panels-ai": {
+          "music_ai_panels_aibeatblock-2590f59d-fc81-460c-8499-036f2a1f5b60": "Începe prin a adăuga patru ritmuri de-ale tale.",
+          "music_ai_panels_aibeatblock-6678c7d9-3f09-4960-9113-548c9cfb156e": "Încearcă să creezi propriul tău ritm cu A.I.",
+          "music_ai_panels_aibeatblock-dbb9516c-1147-4f1e-951a-4ef7e00c129f": "A.I. va genera mai multe ritmuri pe baza a ceea ce ai început.",
+          "music_ai_panels_aibeatblock_1-c7b18f33-4cd4-40e8-8904-42ec59b8c427": "Cum funcționează?\n\nA.I. a fost antrenat pe multe tipare diferite de tobe, ceea ce îl ajută să prezică ce urmează.",
+          "music_ai_panels_function-973d8506-2906-4bdf-96c6-e08d64b1e677": "Poți folosi A.I. (Inteligența Artificială) pentru a genera noi bătăi de ritm!"
+        },
+        "music-jam-panels-ai-temperature": {
+          "music_ai_panels_aibeatblock-d2ba442b-68e2-47f1-abd5-15c49f5d243c": "O temperatură mare va face ca A.I. să genereze sunete mai surprinzătoare.",
+          "music_ai_panels_aibeatblock_temperature_1-10253ec1-46f6-4286-a421-f54b336a2489": "Încearcă diferite temperaturi și vezi ce se întâmplă!",
+          "music_ai_panels_aibeatblock_temperature_1-217131e9-522c-4f14-8fd4-0873ac2c1c75": "Acum poți schimba temperatura A.I.-ului pentru a face predicțiile mai îndrăznețe.",
+          "music_ai_panels_aibeatblock_temperature_3-4a5ea7cb-f73e-4ee8-9cf0-7c6681166f71": "O temperatură mică va face ca A.I. să rămână aproape de ceea ce ai început."
+        },
+        "music-jam-panels-functions": {
+          "music_ai_panels_function_2-4c0067c6-4389-4f22-9bb1-9e80df2d3cf6": "Pentru a folosi funcția, apelează-o din blocul `when run`."
+        },
+        "music-jam-panels-outro": {
+          "music_ai_panels_function-973d8506-2906-4bdf-96c6-e08d64b1e677": "Wow! Tocmai ai folosit funcții în codul tău.\nAcum arăți ca un programator expert!",
+          "music_ai_panels_function-f164a0ad-f4a0-4fb7-a4a4-a0269980b587": "La facultate, am studiat informatica și am participat la competiții de programare.",
+          "music_ai_panels_function_orlando_1-3f60bf55-4eee-4e42-ac18-3250154cb9ad": "Ele amplifică procesul meu creativ!",
+          "music_ai_panels_function_orlando_1-6aa299b0-1069-49c8-817f-b450316e3ce7": "Continuând să programezi, într-o zi ai putea construi ceva care va ajunge la milioane de oameni!",
+          "music_ai_panels_function_orlando_1-f035b103-9b30-4dfa-a757-f2a2c37c61bc": "Astăzi, codul meu aduce muzică la milioane de ascultători din întreaga lume.",
+          "music_ai_panels_function_orlando_3-2ab47291-490a-409a-87e7-22b140c0a9f3": "Îmi plăcea să ascult muzică atunci când eram adolescent.",
+          "music_ai_panels_function_orlando_3-37c593a7-2cf3-44e3-9b22-f8a2de64646f": "Funcțiile îmi permit să construiesc proiecte mari folosind blocuri mici de cod.",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "Ca inginer software, eu folosesc funcțiile tot timpul."
+        },
+        "music-jam-panels-playtogether": {
+          "music_ai_panels_playtogether_1-91e352ba-fc4d-4157-96c8-ed0141f3387d": "Acum, studiez ascultătorii de muzică pentru a învăța ce le place și ce nu le place.",
+          "music_ai_panels_playtogether_1-c6032955-4743-4312-b604-df28a462dd77": "Folosesc această cunoaștere și imaginația mea pentru a găsi soluții creative.",
+          "music_ai_panels_playtogether_3-3f141e1d-8f98-458f-ab5e-d64387c3b87e": "La facultate, am studiat istoria pentru a înțelege oamenii.",
+          "music_ai_panels_playtogether_3-b01a9362-2f56-4898-b3d6-983fe3eb598b": "Lucrez împreună cu programatori pentru a construi produse interesante. Sunt manager de produs.",
+          "music_ai_panels_playtogether_3-fa7e7e9c-4ae6-45a7-8248-bef386648cff": "Bravo! Tocmai ai scris primele tale linii de cod.",
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "Următorul pas este să fii creativ experimentând cu combinații de sunete."
+        },
+        "music_lab_intro_panels_start2": {
+          "musiclab_intro_panels_start_v2-415ec56a-f841-421b-adff-b680e8d4ca35": "#### ✨ Bine ai venit la Music Lab ✨\n\nPregătește-te să faci muzică prin programare! ",
+          "musiclab_intro_panels_start_v2-623c36d1-b475-414b-8e2f-da7d27012391": "### Schimbă sunetul\n\nApasă clic pe blocul de sunet pentru a accesa biblioteca de sunet. \n\nAlege orice sunet îți place!",
+          "musiclab_intro_panels_start_v2-d2e2064a-8f39-452f-81f5-aab175d5a165": "#### Folosește tutorialul\n\n<p style=\"color: black;\"><span style=\"color: #009EB0;\">→</span> 1. Citește instrucțiunile.</p>\n\n<p style=\"color: black;\"><span style=\"color: #ED6060;\">→</span> 2.  Trage blocurile în spațiu de lucru.</p>\n\n<p style=\"color: black;\"><span style=\"color: #FFA400;\">→</span> 3.  Apasă ▶ Redă pentru a începe melodia.</p>\n\n<p style=\"color: black;\"><span style=\"color: #9660BF;\">→</span>  4. Apasă Continuați pentru nivelul următor.</p>"
+        },
+        "musiclab_intro_panels_function_2": {
+          "musiclab_intro_panels_function-b2da9c67-9c99-42b2-9c72-c2e576663899": "O caracteristică interesantă în Music Lab este că puteți lua un set de blocuri și le puteți pune în propriul bloc. În programare, acest lucru se numește realizarea unei _funcții_.",
+          "musiclab_intro_panels_function-e62e1783-6e0c-4dfb-9300-5dd081a80614": "Poți „numi” noua funcție folosind blocul cu numele potrivit, astfel."
+        },
+        "musiclab_intro_panels_start_2": {
+          "musiclab_intro_panels_start-421d64b2-c4db-42cb-ac1f-de66a4d22fa7": "Bine ai venit la Music Lab!\n\nMusic Lab îți permite să mixezi, să remixezi și chiar să interpretezi muzică folosind programarea. Nu îți face griji dacă nu știi prea multe despre programare sau chiar muzică! Tot ce ai nevoie este puțin timp și puțină curiozitate pentru a începe să îți faci propriile creații."
+        },
+        "musiclab_tutorial_panels_function": {
+          "musiclab_intro_panels_function_pdx-952b5575-5487-40c6-8a7e-4e37339d81d3": "### Folosește-ți noua funcție!\n\nAcum poți folosi noua ta funcție oricând alegi blocul cu numele funcției tale.\n\nAcest nou bloc va reda funcția ta când apeși butonul Rulează.",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "### Funcții\n\nCreează o funcție pentru a reda o anumită parte din cod de fiecare dată când este folosită.\n\nMai întâi, construiește-ți funcția folosind sunetele care îți plac."
+        },
+        "musiclab_tutorial_panels_notes": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "„### Creează-ți propria melodie!\n\nFolosește blocul **redă note** pentru a-ți compune propria melodie.",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "### Creează-ți propriile ritmuri!\n\nFolosește blocul **redă tobe** pentru a-ți compune propriile ritmuri.\n\nDistracție plăcută!"
+        },
+        "musiclab_tutorial_panels_playtogether": {
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "### Redă împreună\n\nRedă sunetele în același timp! Trageți două sau mai multe sunete în blocul **redă împreună**."
+        },
+        "musiclab_tutorial_panels_repeat": {
+          "musiclab_intro_panels_playtogether_pdx-a0d88b4a-e9a8-4641-8ec9-3ce98e7a1cc4": "### Repetarea unui sunet\n\nAlege un sunet și setează de câte ori să se repete folosind un bloc de repetare."
+        },
+        "musiclab_tutorial_panels_trigger": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### Redă Muzică Live!\n\nPoți folosi declanșatoare pentru a reda muzică live.\n\nMai întâi, programează blocul tău  **declanșator**  cu sunetul pe care vrei să-l asculți.",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "Apoi, **declanșați** noile sunete în timp ce melodia este redată."
+        },
+        "self-paced-pl-ex-gen-ai-customizing_24_2024": {
+          "game_design_spr_types-4936be88-574e-4dd8-a31f-e671e54e482b": "[șir gol]",
+          "game_design_spr_types-53c92e2f-0462-48a7-8070-e1224840f013": "[șir gol]",
+          "game_design_spr_types-6451ed33-47e5-458c-9da1-d89e123d039c": "[șir gol]",
+          "gen-ai-panels-test-L1-a74895ac-5363-4d66-9831-a3d899ea8ed7": "[șir gol]",
+          "self-paced-pl-gen-ai-customizing-project_02_2024-d188940e-a67a-4deb-8fe0-80956166fdc5": "[șir gol]"
+        },
+        "self-paced-pl-ex-gen-ai-foundations_14_2024": {
+          "game_design_spr_types-4936be88-574e-4dd8-a31f-e671e54e482b": "[șir gol]",
+          "game_design_spr_types-53c92e2f-0462-48a7-8070-e1224840f013": "[șir gol]",
+          "game_design_spr_types-6451ed33-47e5-458c-9da1-d89e123d039c": "[șir gol]",
+          "gen-ai-panels-test-L1-a74895ac-5363-4d66-9831-a3d899ea8ed7": "[șir gol]",
+          "self-paced-pl-gen-ai-customizing-project_02_2024-d188940e-a67a-4deb-8fe0-80956166fdc5": "[șir gol]"
+        },
+        "usiclab_tutorial_panels_end": {
+          "musiclab_intro_panels_end_pdx-88ca8817-6cb7-4c5b-a08a-69fc2267eb0b": "#### 🎶 Ești gata să te distrezi? 🎶\n\nAi învățat lucrurile de bază și acum ești pregătit să îți faci propria melodie!\n\nVezi toate sunetele noi și personalizările din trusa de instrumente.\n\nDă clic pe Continuă pentru a începe."
+        }
+      }
+    }
+  }
+}

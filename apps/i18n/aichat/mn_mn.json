@@ -1,0 +1,18 @@
+{
+  "addCustomizationButtonText": "Нэмэх",
+  "addCustomizationCompletionText": "Нэмсэн",
+  "aria_flag": "туг",
+  "aria_startOver": "Эхлэх",
+  "continue": "Үргэлжлүүлэх",
+  "editModeButtonText": "Засах",
+  "modelCard_descriptionHeader": "Тайлбар",
+  "modelComparisonCompletionButton": "Дуусгах",
+  "modelCustomizationSaveButtonText": "Хадгалах",
+  "modelCustomizationTab_modelPublishText": "Нийтлэх",
+  "modelCustomization_updateButtonText": "Шинэчлэх",
+  "remove": "Устгах",
+  "saveChangesSucessAlert": "Хадгалсан",
+  "technicalInfoHeader_overview": "Тойм",
+  "technicalInfoHeader_trainingData": "Сургалтын мэдээлэл",
+  "waitingForChatResponse": "Хариу хүлээж байна..."
+}

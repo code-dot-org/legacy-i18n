@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": ""
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "საშუალო",
+        "2.00": "",
+        "3.00": ""
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "საშუალო",
+        "2.00": "",
+        "3.00": ""
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": ""
+  },
+  "Dancelab_alternateMoves": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ყველა",
+        "\"ALIEN\"": "უცხოპლანეტელები",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "რობოტები",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "არცერთი"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "არცერთი"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "",
+        "\"seconds\"": "წამები"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "",
+        "\"seconds\"": "წამები"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "ელფერი",
+        "\"saturation\"": "გაჯერება",
+        "\"brightness\"": "სიმკვეთრე"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ყველა",
+        "\"ALIEN\"": "უცხოპლანეტელები",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "რობოტები",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "",
+        "\"prev\"": "",
+        "\"rand\"": "",
+        "MOVES.Roll": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "არცერთი"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "",
+        "\"SLOTH\"": ""
+      },
+      "MOVE": {
+        "MOVES.Roll": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "არცერთი",
+        "\"next\"": "",
+        "\"prev\"": "",
+        "\"rand\"": ""
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "",
+    "options": {
+      "MOVE": {
+        "\"next\"": "",
+        "\"prev\"": "",
+        "\"rand\"": "",
+        "MOVES.Roll": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "არცერთი"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"width\"": "სიგრძე",
+        "\"height\"": "სიმაღლე",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "",
+        "\"y\"": ""
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ყველა",
+        "\"ALIEN\"": "უცხოპლანეტელები",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "რობოტები",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"width\"": "სიგრძე",
+        "\"height\"": "სიმაღლე",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "",
+        "\"y\"": ""
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ყველა",
+        "\"ALIEN\"": "უცხოპლანეტელები",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "რობოტები",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "MOVE": {
+        "\"rand\"": "",
+        "MOVES.XBend": "",
+        "MOVES.Roll": "",
+        "MOVES.XClapSide": "ტაში",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.XFever": "დისკო",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.XHeadHips": "",
+        "MOVES.XHop": "",
+        "MOVES.XHighKick": "",
+        "MOVES.XKnee": "",
+        "MOVES.XKneel": "",
+        "MOVES.XOle": "",
+        "MOVES.XArmsSide": "",
+        "MOVES.XSlide": "",
+        "MOVES.Kick": "",
+        "MOVES.XArmsUp": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "არცერთი"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "",
+        "MOVES.XBend": "",
+        "MOVES.Roll": "",
+        "MOVES.XClapSide": "ტაში",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.XFever": "დისკო",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.XHeadHips": "",
+        "MOVES.XHop": "",
+        "MOVES.XHighKick": "",
+        "MOVES.XKnee": "",
+        "MOVES.XKneel": "",
+        "MOVES.XOle": "",
+        "MOVES.XArmsSide": "",
+        "MOVES.XSlide": "",
+        "MOVES.Kick": "",
+        "MOVES.XArmsUp": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "არცერთი"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "",
+        "\"seconds\"": "წამები"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "\"low\"": "დაბალი",
+        "\"mid\"": "საშუალო",
+        "\"high\"": "მაღალი"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "",
+        "\"seconds\"": "წამები"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "",
+        "MOVES.Clown": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Roll": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "არცერთი"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "",
+        "{x: 200, y: 300}": "",
+        "{x: 100, y: 200}": "მარცხნივ",
+        "{x: 300, y: 200}": "მარჯვნივ",
+        "{x: 200, y: 200}": "ცენტრი",
+        "{x: 100, y: 100}": "ზედა მარცხენა",
+        "{x: 300, y: 100}": "ზედა მარჯვენა",
+        "{x: 100, y: 300}": "ქვედა მარცხენა",
+        "{x: 300, y: 300}": "ქვედა მარჯვენა",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "შემთხვევითი"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ყველა",
+        "\"ALIEN\"": "უცხოპლანეტელები",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "რობოტები",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "",
+        "{x: 200, y: 300}": "",
+        "{x: 100, y: 200}": "მარცხნივ",
+        "{x: 300, y: 200}": "მარჯვნივ",
+        "{x: 200, y: 200}": "ცენტრი",
+        "{x: 100, y: 100}": "ზედა მარცხენა",
+        "{x: 300, y: 100}": "ზედა მარჯვენა",
+        "{x: 100, y: 300}": "ქვედა მარცხენა",
+        "{x: 300, y: 300}": "ქვედა მარჯვენა",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "შემთხვევითი"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ყველა",
+        "\"ALIEN\"": "უცხოპლანეტელები",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "რობოტები",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "FORMAT": {
+        "\"border\"": "",
+        "\"inner\"": "",
+        "\"diamond\"": "ბრილიანტი",
+        "\"circle\"": "წრე",
+        "\"grid\"": "ბადე",
+        "\"top\"": "",
+        "\"row\"": "მწკრივი",
+        "\"bottom\"": "",
+        "\"left\"": "",
+        "\"column\"": "სვეტი",
+        "\"right\"": "",
+        "\"x\"": "",
+        "\"plus\"": "",
+        "\"spiral\"": "სპირალი",
+        "\"infinity\"": "",
+        "\"random\"": "შემთხვევითი"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "უცხოპლანეტელი",
+        "\"BEAR\"": "დათვი",
+        "\"CAT\"": "კატა",
+        "\"DOG\"": "ძაღლი",
+        "\"DUCK\"": "იხვი",
+        "\"FROG\"": "ბაყაყი",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "ანანასი",
+        "\"ROBOT\"": "რობოტი",
+        "\"SHARK\"": "ზვიგენი",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "მარტორქა"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "",
+        "{x: 200, y: 300}": "",
+        "{x: 100, y: 200}": "მარცხნივ",
+        "{x: 300, y: 200}": "მარჯვნივ",
+        "{x: 200, y: 200}": "ცენტრი",
+        "{x: 100, y: 100}": "ზედა მარცხენა",
+        "{x: 300, y: 100}": "ზედა მარჯვენა",
+        "{x: 100, y: 300}": "ქვედა მარცხენა",
+        "{x: 300, y: 300}": "ქვედა მარჯვენა",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "შემთხვევითი"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "უცხოპლანეტელი",
+        "\"BEAR\"": "დათვი",
+        "\"CAT\"": "კატა",
+        "\"DOG\"": "ძაღლი",
+        "\"DUCK\"": "იხვი",
+        "\"FROG\"": "ბაყაყი",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "ანანასი",
+        "\"ROBOT\"": "რობოტი",
+        "\"SHARK\"": "ზვიგენი",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": "მარტორქა"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "",
+        "{x: 200, y: 300}": "",
+        "{x: 100, y: 200}": "მარცხნივ",
+        "{x: 300, y: 200}": "მარჯვნივ",
+        "{x: 200, y: 200}": "ცენტრი",
+        "{x: 100, y: 100}": "ზედა მარცხენა",
+        "{x: 300, y: 100}": "ზედა მარჯვენა",
+        "{x: 100, y: 300}": "ქვედა მარცხენა",
+        "{x: 300, y: 300}": "ქვედა მარჯვენა",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "შემთხვევითი"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "",
+        "11": "",
+        "12": "12",
+        "13": "",
+        "14": "",
+        "15": "15",
+        "16": "",
+        "17": "",
+        "18": "",
+        "19": "",
+        "20": "",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "უცხოპლანეტელები",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "რობოტები",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "",
+        "\"inner\"": "",
+        "\"diamond\"": "ბრილიანტი",
+        "\"circle\"": "წრე",
+        "\"grid\"": "ბადე",
+        "\"top\"": "",
+        "\"row\"": "მწკრივი",
+        "\"bottom\"": "",
+        "\"left\"": "",
+        "\"column\"": "სვეტი",
+        "\"right\"": "",
+        "\"x\"": "",
+        "\"plus\"": "",
+        "\"spiral\"": "სპირალი",
+        "\"infinity\"": "",
+        "\"random\"": "შემთხვევითი"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": ""
+  },
+  "Dancelab_randomColor": {
+    "text": "შემთხვევითი ფერი"
+  },
+  "Dancelab_setBackground": {
+    "text": "დააყენე ფონის ფერი {COLOR}"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "არცერთი",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "",
+        "\"circles\"": "",
+        "\"color_cycle\"": "",
+        "\"diamonds\"": "ბრილიანტები",
+        "\"disco_ball\"": "",
+        "\"fireworks\"": "",
+        "\"swirl\"": "",
+        "\"kaleidoscope\"": "",
+        "\"lasers\"": "",
+        "\"splatter\"": "",
+        "\"rainbow\"": "ცისარტყელა",
+        "\"snowflakes\"": "",
+        "\"text\"": "",
+        "\"galaxy\"": "",
+        "\"sparkles\"": "",
+        "\"spiral\"": "",
+        "\"disco\"": "",
+        "\"stars\"": ""
+      },
+      "PALETTE": {
+        "\"rave\"": "",
+        "\"cool\"": "",
+        "\"electronic\"": "",
+        "\"iceCream\"": "",
+        "\"default\"": "",
+        "\"neon\"": "",
+        "\"tropical\"": "",
+        "\"vintage\"": "",
+        "\"warm\"": ""
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "არცერთი",
+        "\"rand\"": "",
+        "\"circles\"": "",
+        "\"quads\"": "",
+        "\"color_cycle\"": "",
+        "\"diamonds\"": "ბრილიანტები",
+        "\"disco_ball\"": "",
+        "\"fireworks\"": "",
+        "\"flowers\"": "",
+        "\"growing_stars\"": "",
+        "\"higher_power\"": "",
+        "\"swirl\"": "",
+        "\"kaleidoscope\"": "",
+        "\"lasers\"": "",
+        "\"splatter\"": "",
+        "\"rainbow\"": "ცისარტყელა",
+        "\"ripples_random\"": "",
+        "\"ripples\"": "",
+        "\"snowflakes\"": "",
+        "\"text\"": "",
+        "\"squiggles\"": "",
+        "\"galaxy\"": "",
+        "\"sparkles\"": "",
+        "\"spiral\"": "",
+        "\"disco\"": "",
+        "\"stars\"": "",
+        "\"music_wave\"": ""
+      },
+      "PALETTE": {
+        "\"rave\"": "",
+        "\"cool\"": "",
+        "\"electronic\"": "",
+        "\"iceCream\"": "",
+        "\"default\"": "",
+        "\"neon\"": "",
+        "\"tropical\"": "",
+        "\"vintage\"": "",
+        "\"warm\"": ""
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "არცერთი",
+        "\"rand\"": "",
+        "\"quads\"": "",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "",
+        "\"diamonds\"": "ბრილიანტები",
+        "\"disco_ball\"": "",
+        "\"fireworks\"": "",
+        "\"flowers\"": "",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "",
+        "\"higher_power\"": "",
+        "\"swirl\"": "",
+        "\"kaleidoscope\"": "",
+        "\"lasers\"": "",
+        "\"splatter\"": "",
+        "\"rainbow\"": "ცისარტყელა",
+        "\"ripples_random\"": "",
+        "\"ripples\"": "",
+        "\"snowflakes\"": "",
+        "\"text\"": "",
+        "\"galaxy\"": "",
+        "\"sparkles\"": "",
+        "\"spiral\"": "",
+        "\"disco\"": "",
+        "\"squiggles\"": "",
+        "\"starburst\"": "",
+        "\"stars\"": "",
+        "\"music_wave\"": ""
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "",
+        "\"cool\"": "",
+        "\"electronic\"": "",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "",
+        "\"default\"": "",
+        "\"neon\"": "",
+        "\"ocean\"": "",
+        "\"rainbow\"": "ცისარტყელა",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "",
+        "\"twinkling\"": "",
+        "\"vintage\"": "",
+        "\"warm\"": "",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "",
+    "options": {
+      "SPEED": {
+        "4": "",
+        "2": "ჩქარი",
+        "1": "ჩვეულებრივი",
+        "0.5": "ნელი",
+        "0.25": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ყველა",
+        "\"ALIEN\"": "უცხოპლანეტელები",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "რობოტები",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "SPEED": {
+        "4": "",
+        "2": "ჩქარი",
+        "1": "ჩვეულებრივი",
+        "0.5": "ნელი",
+        "0.25": ""
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "არცერთი",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "",
+        "\"bubbles\"": "",
+        "\"confetti\"": "",
+        "\"hearts_red\"": "",
+        "\"music_notes\"": "",
+        "\"pineapples\"": "",
+        "\"pizzas\"": "",
+        "\"smiling_poop\"": "",
+        "\"rain\"": "",
+        "\"floating_rainbows\"": "",
+        "\"smile_face\"": "",
+        "\"spotlight\"": "",
+        "\"color_lights\"": "",
+        "\"raining_tacos\"": ""
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "არცერთი",
+        "\"rand\"": "",
+        "\"bubbles\"": "",
+        "\"hearts_colorful\"": "",
+        "\"confetti\"": "",
+        "\"emojis\"": "",
+        "\"hearts_red\"": "",
+        "\"music_notes\"": "",
+        "\"paint_drip\"": "",
+        "\"pineapples\"": "",
+        "\"pizzas\"": "",
+        "\"smiling_poop\"": "",
+        "\"rain\"": "",
+        "\"floating_rainbows\"": "",
+        "\"smile_face\"": "",
+        "\"spotlight\"": "",
+        "\"color_lights\"": "",
+        "\"exploding_stars\"": "",
+        "\"raining_tacos\"": ""
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "",
+        "\"clap_high\"": "",
+        "\"dab\"": "",
+        "\"double_jam\"": "",
+        "\"drop\"": "",
+        "\"floss\"": "",
+        "\"fresh\"": "",
+        "\"clown\"": "",
+        "\"kick\"": "",
+        "\"this_or_that\"": "",
+        "\"thriller\"": "",
+        "\"rest\"": "არცერთი"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"width\"": "სიგრძე",
+        "\"height\"": "სიმაღლე",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "",
+        "\"y\"": ""
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ყველა",
+        "\"ALIEN\"": "უცხოპლანეტელები",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "რობოტები",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"width\"": "სიგრძე",
+        "\"height\"": "სიმაღლე",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"tint\"": "შეფერადება"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"width\"": "სიგრძე",
+        "\"height\"": "სიმაღლე",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"tint\"": "შეფერადება"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ყველა",
+        "\"ALIEN\"": "უცხოპლანეტელები",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "რობოტები",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"width\"": "სიგრძე",
+        "\"height\"": "სიმაღლე",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"tint\"": "შეფერადება"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": ""
+  },
+  "Dancelab_setTintEach": {
+    "text": "",
+    "options": {
+      "THIS": {
+        "sprites": "ყველა",
+        "\"ALIEN\"": "უცხოპლანეტელები",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "რობოტები",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "",
+    "options": {
+      "THIS": {
+        "sprites": "ყველა",
+        "\"ALIEN\"": "უცხოპლანეტელები",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "რობოტები",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": ""
+  },
+  "Dancelab_setVisible": {
+    "text": "",
+    "options": {
+      "VISIBILITY": {
+        "true": "ხილვადი",
+        "false": ""
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "",
+    "options": {
+      "THIS": {
+        "sprites": "ყველა",
+        "\"ALIEN\"": "უცხოპლანეტელები",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "რობოტები",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "VISIBILITY": {
+        "true": "ხილვადი",
+        "false": ""
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"width\"": "სიგრძე",
+        "\"height\"": "სიმაღლე",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"tint\"": "შეფერადება"
+      },
+      "RANGE": {
+        "\"bass\"": "დაბალი",
+        "\"mid\"": "საშუალო",
+        "\"treble\"": "მაღალი"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ყველა",
+        "\"ALIEN\"": "უცხოპლანეტელები",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "რობოტები",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"width\"": "სიგრძე",
+        "\"height\"": "სიმაღლე",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"tint\"": "შეფერადება"
+      },
+      "RANGE": {
+        "\"bass\"": "დაბალი",
+        "\"mid\"": "საშუალო",
+        "\"treble\"": "მაღალი"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"width\"": "სიგრძე",
+        "\"height\"": "სიმაღლე",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"direction\"": "მოძრაობის მიმართულება",
+        "\"tint\"": "შეფერადება"
+      },
+      "RANGE": {
+        "\"bass\"": "დაბალი",
+        "\"mid\"": "საშუალო",
+        "\"treble\"": "მაღალი"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "sprites": "ყველა",
+        "\"ALIEN\"": "უცხოპლანეტელები",
+        "\"BEAR\"": "",
+        "\"CAT\"": "",
+        "\"DOG\"": "",
+        "\"DUCK\"": "",
+        "\"FROG\"": "",
+        "\"MOOSE\"": "Moose",
+        "\"PINEAPPLE\"": "",
+        "\"ROBOT\"": "რობოტები",
+        "\"SHARK\"": "",
+        "\"SLOTH\"": "",
+        "\"UNICORN\"": ""
+      },
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"width\"": "სიგრძე",
+        "\"height\"": "სიმაღლე",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"direction\"": "მოძრაობის მიმართულება",
+        "\"tint\"": "შეფერადება"
+      },
+      "RANGE": {
+        "\"bass\"": "დაბალი",
+        "\"mid\"": "საშუალო",
+        "\"treble\"": "მაღალი"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "",
+        "\"ripples\"": "",
+        "\"ripples_random\"": "",
+        "\"quads\"": "",
+        "\"flowers\"": "",
+        "\"popsicles\"": "",
+        "\"squiggles\"": "",
+        "\"growing_stars\"": "",
+        "\"emojis\"": "",
+        "\"hearts_colorful\"": "",
+        "\"paint_drio\"": "",
+        "\"exploding_stars\"": "",
+        "\"row_top\"": "",
+        "\"row_bottom\"": "",
+        "\"column_left\"": "",
+        "\"column_right\"": "",
+        "\"diamond\"": "ბრილიანტი",
+        "\"mural\"": "",
+        "\"safari\"": "",
+        "\"network\"": "",
+        "\"highway\"": "",
+        "\"stream\"": "",
+        "\"tile\"": "",
+        "\"shadow\"": "",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "როცა დაჭერილია {KEY} ღილაკი",
+    "options": {
+      "KEY": {
+        "\"up\"": "ზემოთ",
+        "\"left\"": "მარცხნივ",
+        "\"down\"": "ქვემოთ",
+        "\"right\"": "მარჯვნივ",
+        "\"space\"": "კოსმოსი",
+        "\"enter\"": "შეიყვანეთ",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "",
+        "\"o\"": "",
+        "\"p\"": "",
+        "\"q\"": "",
+        "\"r\"": "",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "0": "დაბალი",
+        "1": "საშუალო",
+        "2": "მაღალი"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "დაყენება"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "დაყენება"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "",
+        "\"hammer\"": "",
+        "\"peas\"": ""
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "მიკროსკოპს აქვს {INPUT1}",
+    "options": {
+      "INPUT1": {
+        "1": "ლიმონის წვენი",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "",
+        "\"confetti\"": "",
+        "\"hearts\"": "გულები",
+        "\"emojis\"": "",
+        "\"rain\"": "წვიმა",
+        "\"starburst\"": "",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "ლიმონის წვენი",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "",
+        "\"small\"": ""
+      },
+      "COLOR": {
+        "\"blue\"": "ლურჯი",
+        "\"red\"": "წითელი"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": "კომუნიკაცია {VAR1} {SPRITE1COSTUME}-თან"
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": "შექმენით {NUM} ახალი {ANIMATION_NAME} სპრაიტები  {BEHAVIOR}"
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": "წარმოადგინეთ {NUM} ახალი {ANIMATION_NAME} სპრაიტები [BEHAVIOR][2]"
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": "{SPRITE}თქვას{TEXT1}"
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "დაბალი",
+        "-0.5": "საშუალო",
+        "-1": "მაღალი"
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "ბუშტი",
+        "'sound://category_collect/clicky_crunch.mp3'": "ხრაშუნი",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "არფა",
+        "'sound://category_digital/jump_7.mp3'": "ახტომა",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": ""
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "",
+        "13": "საშუალო",
+        "17": "დიდი"
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "მოთამაშე",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "მოთამაშე",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "მოთამაშე",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "სპრაიტი {SPRITE} იწყება {BEHAVIOR}"
+  },
+  "gamelab_addTarget": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"follow\"": "",
+        "\"avoid\"": ""
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "წამები",
+        "\"frames\"": ""
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": ""
+  },
+  "gamelab_beginCollectingData": {
+    "text": ""
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": ""
+  },
+  "gamelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "x პოზიცია",
+        "\"y\"": "y პოზიცია",
+        "\"direction\"": "მოძრაობის მიმართულება",
+        "\"speed\"": "სიჩქარე"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "როდის",
+        "\"while\"": "სანამ"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "როცა აწკაპუნებენ {SPRITE}-ზე"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "",
+        "new Behavior(spinning_left, [])": "",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "",
+        "new Behavior(patrolling, [])": "",
+        "new Behavior(moving_west_and_looping, [])": "",
+        "new Behavior(moving_east_and_looping, [])": "",
+        "new Behavior(moving_north_and_looping, [])": "",
+        "new Behavior(moving_south_and_looping, [])": ""
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "კომენტარი: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": ""
+  },
+  "gamelab_createNewSprite": {
+    "text": ""
+  },
+  "gamelab_destroy": {
+    "text": ""
+  },
+  "gamelab_draggable": {
+    "text": ""
+  },
+  "gamelab_drawLine": {
+    "text": ""
+  },
+  "gamelab_edgesDisplace": {
+    "text": ""
+  },
+  "gamelab_everyInterval": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "წამები",
+        "\"frames\"": ""
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": ""
+  },
+  "gamelab_getAllSprites": {
+    "text": ""
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "x პოზიცია",
+        "\"y\"": "y პოზიცია",
+        "\"direction\"": "მოძრაობის მიმართულება",
+        "\"tint\"": "შეფერადება",
+        "\"speed\"": "სიჩქარე"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "",
+        "\"other\"": "სხვა"
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "წამები",
+        "\"frames\"": ""
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": ""
+  },
+  "gamelab_hideTitleScreen": {
+    "text": ""
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": ""
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": ""
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": ""
+  },
+  "gamelab_isKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "ზემოთ",
+        "\"down\"": "ქვემოთ",
+        "\"left\"": "მარცხნივ",
+        "\"right\"": "მარჯვნივ",
+        "\"space\"": "კოსმოსი",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "",
+        "\"o\"": "",
+        "\"p\"": "",
+        "\"q\"": "",
+        "\"r\"": "",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": ""
+  },
+  "gamelab_isTouchingSprite": {
+    "text": ""
+  },
+  "gamelab_jumpTo": {
+    "text": ""
+  },
+  "gamelab_keyPressed": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "როდის",
+        "\"while\"": "სანამ"
+      },
+      "KEY": {
+        "\"up\"": "ზემოთ",
+        "\"down\"": "ქვემოთ",
+        "\"left\"": "მარცხნივ",
+        "\"right\"": "მარჯვნივ",
+        "\"space\"": "კოსმოსი",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "",
+        "\"o\"": "",
+        "\"p\"": "",
+        "\"q\"": "",
+        "\"r\"": "",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "",
+        "\"circle\"": "წრე",
+        "\"grid\"": "ბადე",
+        "\"top\"": "",
+        "\"row\"": "მწკრივი",
+        "\"bottom\"": "",
+        "\"left\"": "",
+        "\"column\"": "სვეტი",
+        "\"right\"": ""
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": ""
+  },
+  "gamelab_locationModifier": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "ჩრდილოეთი",
+        "\"East\"": "აღმოსავლეთი",
+        "\"South\"": "სამრხეთი",
+        "\"West\"": "აღმოსავლეთი"
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "თაგვის მდებარეობა"
+  },
+  "gamelab_locationOf": {
+    "text": ""
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "ადიდებული",
+        "\"pop\"": "",
+        "\"rain\"": "წვიმა",
+        "\"spiral\"": "სპირალი"
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": ""
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "",
+        "\"circle\"": "წრე",
+        "\"grid\"": "ბადე",
+        "\"top\"": "",
+        "\"row\"": "მწკრივი",
+        "\"bottom\"": "",
+        "\"left\"": "",
+        "\"column\"": "სვეტი",
+        "\"right\"": ""
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": ""
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "270": "ზემოთ",
+        "90": "ქვემოთ",
+        "180": "მარცხნივ",
+        "0": "მარჯვნივ"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "",
+        "50": "საშუალო",
+        "30": ""
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "მარჯვნივ",
+        "\"left\"": "მარცხნივ"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "თაგვის მდებარეობა"
+  },
+  "gamelab_moveBackward": {
+    "text": ""
+  },
+  "gamelab_moveForward": {
+    "text": ""
+  },
+  "gamelab_moveInDirection": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "ჩრდილოეთი",
+        "\"East\"": "აღმოსავლეთი",
+        "\"South\"": "სამრხეთი",
+        "\"West\"": "აღმოსავლეთი"
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": ""
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": ""
+  },
+  "gamelab_playSound": {
+    "text": ""
+  },
+  "gamelab_playSoundOptions": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "",
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "",
+        "'sound://category_app/app_button_1.mp3'": "ღილაკი",
+        "'sound://category_collect/clicky_crunch.mp3'": "ხრაშუნი",
+        "'sound://category_swish/quick_swing.mp3'": "",
+        "'sound://category_nature/summer_night_loop.mp3'": "",
+        "'sound://category_background/ocean_waves.mp3'": "",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "ბუშტი",
+        "'sound://category_animals/bear.mp3'": "დათვი",
+        "'sound://category_animals/cat.mp3'": "კატა",
+        "'sound://category_animals/cow.mp3'": "ძროხა",
+        "'sound://category_animals/pig.mp3'": "გოჭი",
+        "'sound://category_animals/sheep.mp3'": "ცხვარი",
+        "'sound://category_animals/goat.mp3'": "თხა",
+        "'sound://category_animals/chicken.mp3'": "ქათამი",
+        "'sound://category_animals/rooster.mp3'": "მამალი",
+        "'sound://category_animals/elephant.mp3'": "სპილო",
+        "'sound://category_animals/dolphin.mp3'": "დელფინი",
+        "'sound://category_nature/thunderstorm_1.mp3'": "",
+        "'sound://category_animals/chick.mp3'": "chick",
+        "'sound://category_animals/dog.mp3'": "ძაღლი",
+        "'sound://category_animals/tiger.mp3'": "ვეფხვი",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "არფა",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "შერჩევა",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "",
+        "'sound://category_digital/jump_7.mp3'": "ახტომა"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "ხმოვანი სიგნალი",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "ტაში",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "სიმღერა",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "გამამხნევებელი შეძახილები",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "დარტყმა",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "ორი სასტვენი",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": "სასტვენი"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "შავი ხვრელი",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "გალაქტიკების გროვა \"ტყვია\"",
+        "'sound://category_space/Carina_SFX.mp3'": "კილი",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "კასიოპეა",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "კიბორჩხალას ნისლეული",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "",
+        "'sound://category_space/Launch_SFX.mp3'": "დაწყება",
+        "'sound://category_space/Lift_Off.mp3'": "აფრენა",
+        "'sound://category_space/Pillars_SFX.mp3'": "სვეტები",
+        "'sound://category_space/Southern_ring_SFX.mp3'": " სამხრეთის ბეჭდის ნისლეული",
+        "'sound://category_space/Supernova_SFX.mp3'": "ზეახალი",
+        "'sound://category_space/Tycho_SFX.mp3'": "ტიხო",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "",
+        "new Behavior(driving_with_arrow_keys, [])": "",
+        "draggable()": ""
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "ჩრდილოეთი",
+        "\"East\"": "აღმოსავლეთი",
+        "\"South\"": "სამრხეთი",
+        "\"West\"": "აღმოსავლეთი"
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": ""
+  },
+  "gamelab_randColor": {
+    "text": "შემთხვევითი ფერი"
+  },
+  "gamelab_randomColor": {
+    "text": "შემთხვევითი ფერი"
+  },
+  "gamelab_randomLocation": {
+    "text": "შემთხვევითი მდებარეობა"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": ""
+  },
+  "gamelab_removeTint": {
+    "text": ""
+  },
+  "gamelab_repeatForever": {
+    "text": "მუდამ გამეორება"
+  },
+  "gamelab_resetTimer": {
+    "text": ""
+  },
+  "gamelab_setAnimation": {
+    "text": ""
+  },
+  "gamelab_setBackground": {
+    "text": "დააყენე ფონის ფერი {COLOR}"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "გამოქვაბული",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "ქალაქი",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "სასამართლო",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "უდაბნო",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "გალაქტიკა",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "ბადე",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "მდელო",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "ცისარტყელა",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "ეტაპი",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "ვარსკვლავები",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "მეტრო",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "მიწისქვეშა",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "წყალქვეშა",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "ზამთარი",
+        "undefined": "არცერთი"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": ""
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "",
+        "75": "საშუალო",
+        "50": "",
+        "25": ""
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "",
+        "\"confetti\"": "",
+        "\"hearts\"": "გულები",
+        "\"emojis\"": "",
+        "\"rain\"": "წვიმა",
+        "\"starburst\"": "",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": ""
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": ""
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": ""
+  },
+  "gamelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "x პოზიცია",
+        "\"y\"": "y პოზიცია",
+        "\"direction\"": "მოძრაობის მიმართულება",
+        "\"speed\"": "სიჩქარე"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ზომა"
+      },
+      "SIZE": {
+        "100": "",
+        "75": "საშუალო",
+        "50": "",
+        "25": ""
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"width\"": "სიგრძე",
+        "\"height\"": "სიმაღლე"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "1": "",
+        "3": "ნელი",
+        "5": "ჩვეულებრივი",
+        "7": "ჩქარი",
+        "9": ""
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": ""
+  },
+  "gamelab_setupScoreboard": {
+    "text": ""
+  },
+  "gamelab_setupSim": {
+    "text": ""
+  },
+  "gamelab_showTitleScreen": {
+    "text": ""
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "როდის",
+        "\"while\"": "სანამ"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": ""
+  },
+  "gamelab_spriteSayTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink": {
+    "text": ""
+  },
+  "gamelab_spriteThinkTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"Time to make friends with the sheep.\"": "",
+        "\"She'll never recognize me now.\"": "",
+        "\"This costume keeps me warm.\"": "",
+        "\"I am actually a wolf.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm feeling sleepy.\"": "",
+        "\"No one could ever beat me.\"": "",
+        "\"I've done this race before.\"": "",
+        "\"My feet are bigger than Turtle's feet.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm so hungry.\"": "",
+        "\"I'm a visitor in this town.\"": "",
+        "\"If we share, we'll all have something to eat. \"": "",
+        "\"I'll trick everyone into giving me their food.\"": ""
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": ""
+  },
+  "gamelab_startFollowing": {
+    "text": ""
+  },
+  "gamelab_startGliding": {
+    "text": ""
+  },
+  "gamelab_stopAvoiding": {
+    "text": ""
+  },
+  "gamelab_stopCollectingData": {
+    "text": ""
+  },
+  "gamelab_stopFollowing": {
+    "text": ""
+  },
+  "gamelab_stopGliding": {
+    "text": ""
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": ""
+  },
+  "gamelab_turn": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "მარჯვნივ",
+        "\"left\"": "მარცხნივ"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": ""
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": ""
+  },
+  "gamelab_whenDownArrow": {
+    "text": "როცა დაჭერილია ისარი ქვემოთ"
+  },
+  "gamelab_whenKey": {
+    "text": "როცა დაჭერილია {KEY} ღილაკი",
+    "options": {
+      "KEY": {
+        "\"up\"": "ზემოთ",
+        "\"down\"": "ქვემოთ",
+        "\"left\"": "მარცხნივ",
+        "\"right\"": "მარჯვნივ",
+        "\"space\"": "კოსმოსი",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "როცა დაჭერილია ისარი მარცხნივ"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": ""
+  },
+  "gamelab_whenRightArrow": {
+    "text": "როცა დაჭერილია ისარი მარჯვნივ"
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": ""
+  },
+  "gamelab_whenTouching": {
+    "text": ""
+  },
+  "gamelab_whenUpArrow": {
+    "text": "როცა დაჭერილია ისარი მაღლა"
+  },
+  "gamelab_whileDownArrow": {
+    "text": "სანამ დაჭერილია ისარი ქვემოთ"
+  },
+  "gamelab_whileKey": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "ზემოთ",
+        "\"down\"": "ქვემოთ",
+        "\"left\"": "მარცხნივ",
+        "\"right\"": "მარჯვნივ",
+        "\"space\"": "კოსმოსი",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "სანამ დაჭერილია ისარი მარცხნივ"
+  },
+  "gamelab_whileRightArrow": {
+    "text": "სანამ დაჭერილია ისარი მარჯვნივ"
+  },
+  "gamelab_whileTouching": {
+    "text": ""
+  },
+  "gamelab_whileUpArrow": {
+    "text": "სანამ დაჭერილია ისარი ზემოთ"
+  },
+  "gamelab_withPercentChance": {
+    "text": ""
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": "",
+    "options": {
+      "NUM": {
+        "90": "",
+        "75": "მაღალი",
+        "50": "",
+        "25": "დაბალი",
+        "10": ""
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": ""
+  },
+  "gamelab_yLocationOf": {
+    "text": ""
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "არცერთი"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "არცერთი"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "",
+        "\"prev\"": "",
+        "\"rand\"": "",
+        "MOVES.Roll": "",
+        "MOVES.ClapHigh": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "",
+        "MOVES.ThisOrThat": "",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "არცერთი"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"width\"": "სიგრძე",
+        "\"height\"": "სიმაღლე",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "",
+        "\"y\"": ""
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "ცენტრი",
+        "{x: 200, y: 100}": "",
+        "{x: 200, y: 300}": "",
+        "{x: 100, y: 200}": "მარცხნივ",
+        "{x: 300, y: 200}": "მარჯვნივ",
+        "{x: 100, y: 100}": "ზედა მარცხენა",
+        "{x: 300, y: 100}": "ზედა მარჯვენა",
+        "{x: 100, y: 300}": "ქვედა მარცხენა",
+        "{x: 300, y: 300}": "ქვედა მარჯვენა",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "შემთხვევითი"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "",
+        "11": "",
+        "12": "12",
+        "13": "",
+        "14": "",
+        "15": "15",
+        "16": "",
+        "17": "",
+        "18": "",
+        "19": "",
+        "20": "",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "",
+        "\"inner\"": "",
+        "\"diamond\"": "ბრილიანტი",
+        "\"circle\"": "წრე",
+        "\"grid\"": "ბადე",
+        "\"top\"": "",
+        "\"row\"": "მწკრივი",
+        "\"bottom\"": "",
+        "\"left\"": "",
+        "\"column\"": "სვეტი",
+        "\"right\"": "",
+        "\"x\"": "",
+        "\"plus\"": "",
+        "\"spiral\"": "სპირალი",
+        "\"infinity\"": "",
+        "\"random\"": "შემთხვევითი"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "არცერთი",
+        "\"rand\"": "",
+        "\"quads\"": "",
+        "\"disco_ball\"": "",
+        "\"fireworks\"": "",
+        "\"growing_stars\"": "",
+        "\"higher_power\"": "",
+        "\"swirl\"": "",
+        "\"kaleidoscope\"": "",
+        "\"lasers\"": "",
+        "\"splatter\"": "",
+        "\"snowflakes\"": "",
+        "\"squiggles\"": "",
+        "\"galaxy\"": "",
+        "\"sparkles\"": "",
+        "\"spiral\"": "",
+        "\"stars\"": ""
+      },
+      "PALETTE": {
+        "\"rave\"": "",
+        "\"cool\"": "",
+        "\"electronic\"": "",
+        "\"iceCream\"": "",
+        "\"default\"": "",
+        "\"neon\"": "",
+        "\"tropical\"": "",
+        "\"vintage\"": "",
+        "\"warm\"": ""
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"width\"": "სიგრძე",
+        "\"height\"": "სიმაღლე",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"tint\"": "შეფერადება"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"width\"": "სიგრძე",
+        "\"height\"": "სიმაღლე",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "",
+        "\"y\"": "",
+        "\"tint\"": "შეფერადება"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "სპრაიტი {SPRITE} იწყება {BEHAVIOR}"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "x პოზიცია",
+        "\"y\"": "y პოზიცია",
+        "\"direction\"": "მოძრაობის მიმართულება"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "",
+        "{x: 200, y: 300}": "",
+        "{x: 100, y: 200}": "მარცხნივ",
+        "{x: 300, y: 200}": "მარჯვნივ",
+        "{x: 200, y: 200}": "ცენტრი",
+        "{x: 100, y: 100}": "ზედა მარცხენა",
+        "{x: 300, y: 100}": "ზედა მარჯვენა",
+        "{x: 100, y: 300}": "ქვედა მარცხენა",
+        "{x: 300, y: 300}": "ქვედა მარჯვენა",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "შემთხვევითი"
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "x პოზიცია",
+        "\"y\"": "y პოზიცია",
+        "\"direction\"": "მოძრაობის მიმართულება"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": ""
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "შემთხვევითი ფერი"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": ""
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "ქალაქი",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "მდელო",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "ეტაპი",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "მეტრო",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "მიწისქვეშა"
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ზომა",
+        "\"rotation\"": "შებრუნება",
+        "\"x\"": "x პოზიცია",
+        "\"y\"": "y პოზიცია",
+        "\"direction\"": "მოძრაობის მიმართულება"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "მარჯვნივ",
+        "\"left\"": "მარცხნივ"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "",
+        "\"below\"": ""
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "",
+        "{x: 200, y: 300}": "",
+        "{x: 100, y: 200}": "მარცხნივ",
+        "{x: 300, y: 200}": "მარჯვნივ",
+        "{x: 200, y: 200}": "ცენტრი",
+        "{x: 100, y: 100}": "ზედა მარცხენა",
+        "{x: 300, y: 100}": "ზედა მარჯვენა",
+        "{x: 100, y: 300}": "ქვედა მარცხენა",
+        "{x: 300, y: 300}": "ქვედა მარჯვენა",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "შემთხვევითი"
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "როცა აწკაპუნებენ {SPRITE}-ზე"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "როცა დაჭერილია {KEY} ღილაკი",
+    "options": {
+      "KEY": {
+        "\"up\"": "ზედა ისარი",
+        "\"down\"": "ქვედა ისარი",
+        "\"left\"": "მარცხენა ისარი",
+        "\"right\"": "მარჯვენა ისარი",
+        "\"space\"": "",
+        "\"w\"": "W",
+        "\"a\"": "ა",
+        "\"s\"": "S",
+        "\"d\"": "დ"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "ზედა ისარი",
+        "\"down\"": "ქვედა ისარი",
+        "\"left\"": "მარცხენა ისარი",
+        "\"right\"": "მარჯვენა ისარი",
+        "\"space\"": "",
+        "\"w\"": "W",
+        "\"a\"": "ა",
+        "\"s\"": "S",
+        "\"d\"": "დ"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": "მაუსზე დაწკაპუნების დროს"
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "ზედა ისარი",
+        "\"down\"": "ქვედა ისარი",
+        "\"left\"": "მარცხენა ისარი",
+        "\"right\"": "მარჯვენა ისარი",
+        "\"space\"": ""
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "მიკროსკოპს აქვს {INPUT1}",
+    "options": {
+      "INPUT1": {
+        "1": "ლიმონის წვენი",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "ლიმონის წვენი",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "მყარი",
+        "new Behavior(liquid, [])": "სითხე",
+        "new Behavior(wandering, [])": "გაზი"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "დააყენეთ {COSTUME} {BEHAVIOR} ქცევაზე",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "მყარი ნაწილაკი",
+        "\"liquid\"": "თხევადი ნაწილაკი",
+        "\"gas\"": "გაზის ნაწილაკი"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "მყარი ნაწილაკი",
+        "\"liquid\"": "თხევადი ნაწილაკი",
+        "\"gas\"": "გაზის ნაწილაკი"
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "",
+        "\"beaded\"": "",
+        "\"brick\"": "აგური",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "ცეცხლი",
+        "\"flowers\"": "ყვავილები",
+        "\"gilded\"": "",
+        "\"hearts\"": "გულები",
+        "\"iceCream\"": "",
+        "\"leaves\"": "ფოთლები",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "ცისარტყელა",
+        "\"stars\"": "ვარსკვლავები",
+        "\"swirls\"": "",
+        "\"waves\"": "ტალღები",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": ""
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": ""
+  },
+  "Poetry_destroy": {
+    "text": ""
+  },
+  "Poetry_glideTo": {
+    "text": ""
+  },
+  "Poetry_hideText": {
+    "text": ""
+  },
+  "Poetry_makeBurst": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "ადიდებული",
+        "\"pop\"": "",
+        "\"rain\"": "წვიმა",
+        "\"spiral\"": "სპირალი"
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": ""
+  },
+  "Poetry_makeNumSprites": {
+    "text": ""
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "კოცონი",
+        "\"sound://category_nature/rain_loop.mp3\"": "",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "ტყე",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "",
+        "\"sound://category_background/inside_plane.mp3\"": "",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "ღამე",
+        "\"sound://category_background/ocean_waves.mp3\"": "ოკეანე",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "ტროპიკული ტყე",
+        "\"sound://category_background/repitition.mp3\"": "",
+        "\"sound://category_background/wavering_wind.mp3\"": "sleepy",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "ნელი",
+        "\"sound://category_background/waterfall.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "ზარი",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "ბუშტი",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "ახტომა",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "შუქი",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "",
+        "\"sound://category_background/typewriter.mp3\"": "",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": ""
+  },
+  "Poetry_setBackground": {
+    "text": ""
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "",
+        "\"bubbles\"": "",
+        "\"clouds\"": "ღრუბლიანი",
+        "\"confetti\"": "",
+        "\"darkCircles\"": "",
+        "\"fadeColors\"": "",
+        "\"hearts\"": "გულები",
+        "\"space\"": "",
+        "\"rain\"": "წვიმა",
+        "\"ripples\"": "",
+        "\"colors\"": "",
+        "\"stars\"": "",
+        "\"squiggles\"": ""
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"grayscale\"": "",
+        "\"ocean\"": "ოკეანე",
+        "\"rainbow\"": "ცისარტყელა",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "ზამბარა",
+        "\"summer\"": "",
+        "\"winter\"": "ზამთარი"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": ""
+  },
+  "Poetry_setFont": {
+    "text": "",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "",
+        "\"Arial Black\"": "",
+        "\"Courier\"": "",
+        "\"Cursive\"": "",
+        "\"Impact\"": "",
+        "\"Georgia\"": "საქართველო",
+        "\"Times\"": ""
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": ""
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "",
+        "\"confetti\"": "",
+        "\"hearts\"": "გულები",
+        "\"emojis\"": "",
+        "\"rain\"": "წვიმა",
+        "\"starburst\"": "",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": ""
+  },
+  "Poetry_setTextEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "",
+        "\"flyLeft\"": "",
+        "\"flyRight\"": "",
+        "\"flyTop\"": "",
+        "\"flyBottom\"": "",
+        "\"typewriter\"": ""
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": ""
+  },
+  "Poetry_startBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "",
+        "\"jittering\"": "",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "",
+        "\"spinning_left\"": "",
+        "\"spinning_right\"": "",
+        "\"swimming_left_and_right\"": "ცურვა",
+        "\"wandering\"": "",
+        "\"wobbling\"": ""
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "",
+        "\"jittering\"": "",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "",
+        "\"spinning_left\"": "",
+        "\"spinning_right\"": "",
+        "\"swimming_left_and_right\"": "ცურვა",
+        "\"wandering\"": "",
+        "\"wobbling\"": "",
+        "\"all\"": ""
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "",
+    "options": {
+      "N": {
+        "0": "",
+        "1": "",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "",
+        "11": "",
+        "12": "12",
+        "13": "",
+        "14": "",
+        "15": "15"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "",
+        "new Behavior(spinning_left, [])": "",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "",
+        "new Behavior(patrolling, [])": ""
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": ""
+  },
+  "binary_drawBinScreen": {
+    "text": ""
+  },
+  "binary_drawDec": {
+    "text": ""
+  },
+  "binary_drawPixelHere": {
+    "text": "",
+    "options": {
+      "VAL": {
+        "1": "",
+        "0": "",
+        "\"toggle\"": ""
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": ""
+  },
+  "binary_goTo": {
+    "text": ""
+  },
+  "binary_goToHome": {
+    "text": ""
+  },
+  "binary_gridSize": {
+    "text": ""
+  },
+  "binary_move": {
+    "text": "",
+    "options": {
+      "DIR": {
+        "\"up\"": "ზემოთ",
+        "\"down\"": "ქვემოთ",
+        "\"left\"": "მარცხნივ",
+        "\"right\"": "მარჯვნივ"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "როცა დაჭერილია {KEY} ღილაკი",
+    "options": {
+      "KEY": {
+        "\"up\"": "ზემოთ",
+        "\"down\"": "ქვემოთ",
+        "\"left\"": "მარცხნივ",
+        "\"right\"": "მარჯვნივ",
+        "\"space\"": "კოსმოსი",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "თუ გზა არის {DIR}\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "წინ",
+        "'right'": "",
+        "'left'": ""
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "თუ დგახარ {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "ლურჯი მარჯანი",
+        "'redCoralBlock'": "წითელი მარჯანი",
+        "'sand'": "ქვიშა",
+        "'wool_blue'": "ღრმა წყალი",
+        "'planksOak'": "მუხის ფიცრები",
+        "'seaLantern'": "ზღვის სანათი"
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "თუ დგახარ {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'sand'": "ქვიშა",
+        "'darkPrismarine'": "",
+        "'seaLantern'": "ზღვის სანათი"
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "წინ გადაადგილება"
+  },
+  "craft_placeBlock": {
+    "text": "მოათავსე {blockType}",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "",
+        "\"strippedDarkOak\"": "",
+        "\"stoneBricks\"": "",
+        "\"mossyStoneBricks\"": "",
+        "\"crackedStoneBricks\"": "",
+        "\"chiseledStoneBricks\"": "",
+        "\"blueCoralBlock\"": "",
+        "\"pinkCoralBlock\"": "",
+        "\"magentaCoralBlock\"": "",
+        "\"redCoralBlock\"": "",
+        "\"yellowCoralBlock\"": "",
+        "\"blueDeadCoralBlock\"": "",
+        "\"pinkDeadCoralBlock\"": "",
+        "\"magentaDeadCoralBlock\"": "",
+        "\"readDeadCoralBlock\"": "",
+        "\"yellowDeadCoralBlock\"": "",
+        "\"prismarine\"": "",
+        "\"darkPrismarine\"": "",
+        "\"seaLantern\"": "ზღვის სანათი",
+        "\"packedIce\"": "",
+        "\"blueIce\"": "",
+        "\"blackConcrete\"": "",
+        "\"seaGrass\"": "",
+        "\"kelp\"": "",
+        "\"polishedGranite\"": ""
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "პრიზმარინის მოთავსება"
+  },
+  "craft_placeTorch": {
+    "text": "ჩირაღდნის დაყენება"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "გაიმეორე არხის დასრულებამდე\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "მიზნამდე გაიმეორე\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "შექმენი {ENTITY}",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "",
+        "\"dolphin\"": "დელფინი",
+        "\"salmon\"": "",
+        "\"seaTurtle\"": "",
+        "\"squid\"": "კალმარი",
+        "\"tropicalFish\"": ""
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "მობრუნდი {DIR}",
+    "options": {
+      "DIR": {
+        "right": "მარჯვნივ ↻",
+        "left": "მარცხნივ ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": ""
+  },
+  "ecosystems_eat": {
+    "text": ""
+  },
+  "ecosystems_goldilocks": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "",
+        "\"just right\"": "",
+        "\"too little\"": ""
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": ""
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "",
+        "{x1:0, x2:400, y1:150, y2:250}": "",
+        "{x1:0, x2:400, y1:0, y2:200}": ""
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": ""
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "",
+        "\"confetti\"": "",
+        "\"hearts\"": "გულები",
+        "\"rain\"": "წვიმა",
+        "\"starburst\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": "დააყენეთ სათაური {HEADING}"
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": "დააყენეთ ქვესათაური {SUBHEADING}"
+  },
+  "transformers_playSoundOptions": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": ""
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "საშუალო",
+        "1.00": "",
+        "2.00": "",
+        "0": "შემთხვევითი"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "საშუალო",
+        "1.00": "",
+        "2.00": "",
+        "0": "შემთხვევითი"
+      }
+    }
+  }
+}

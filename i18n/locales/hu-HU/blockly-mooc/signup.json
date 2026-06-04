@@ -1,0 +1,11 @@
+{
+  "email_address": "E-mail cím",
+  "password": "Jelszó",
+  "parent": "Szülő",
+  "other": "Egyéb",
+  "educator": "Pedagógus",
+  "admin": "Adminisztrátor",
+  "go_to_my_account": "A fiókomhoz",
+  "note": "Megjegyzés:",
+  "female": "Nő"
+}

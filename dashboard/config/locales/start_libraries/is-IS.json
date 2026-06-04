@@ -1,0 +1,73 @@
+{
+  "is-IS": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "noun1": "skógur",
+            "noun11": "blýantur",
+            "noun17": "riddari",
+            "noun21": "kastali",
+            "noun25": "eyðimörk",
+            "noun26": "bækur",
+            "noun27": "sjónauki",
+            "noun28": "kerti",
+            "noun29": "vélmenni",
+            "noun30": "bók",
+            "noun32": "límmiði",
+            "noun33": "garður",
+            "noun37": "haf",
+            "noun4": "tannbursti",
+            "noun43": "kaktus",
+            "noun45": "stein",
+            "noun46": "Ananas",
+            "noun47": "kexkaka",
+            "noun48": "dalur",
+            "noun5": "refur",
+            "noun50": "regnhlíf",
+            "noun52": "dreki",
+            "noun60": "eyja",
+            "noun63": "lyklaborð",
+            "noun64": "sjóræningi",
+            "noun66": "teketill",
+            "noun67": "sólgleraugu",
+            "noun68": "fljót",
+            "noun69": "seyði",
+            "noun7": "spaði",
+            "noun71": "sápukúlur",
+            "noun8": "samloka",
+            "noun9": "hellir",
+            "probabilityContinueButton_24": "Áfram"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Til baka"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "PEOPLE": "Fólk",
+            "allButtonText": "Allir"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "PEOPLE": "Fólk",
+            "allButtonText": "Allir"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Endurstilla"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "probabilityContinueButton_24": "Áfram"
+          }
+        }
+      }
+    }
+  }
+}

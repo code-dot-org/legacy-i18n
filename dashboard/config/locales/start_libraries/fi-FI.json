@@ -1,0 +1,52 @@
+{
+  "fi-FI": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "noun17": "ritari",
+            "noun25": "aavikko",
+            "noun26": "kirjat",
+            "noun29": "robotti",
+            "noun30": "kirja",
+            "noun45": "kivi",
+            "noun46": "ananas",
+            "noun52": "lohikäärme",
+            "noun64": "merirosvo",
+            "noun71": "kupla",
+            "noun8": "voileipä",
+            "noun9": "luola",
+            "probabilityContinueButton_24": "Jatka"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Takaisin"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "PEOPLE": "Ihmiset",
+            "allButtonText": "Kaikki"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "PEOPLE": "Ihmiset",
+            "allButtonText": "Kaikki"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Alusta"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "probabilityContinueButton_24": "Jatka"
+          }
+        }
+      }
+    }
+  }
+}

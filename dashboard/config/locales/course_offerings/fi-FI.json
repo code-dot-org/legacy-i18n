@@ -1,0 +1,90 @@
+{
+  "fi-FI": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Nopeutettu tietojenkäsittelyn johdantokurssi"
+        },
+        "algebra": {
+          "display_name": "Tietotekniikka algebrassa"
+        },
+        "algebrab": {
+          "display_name": "Tietotekniikka algebrassa"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Merellinen matka"
+        },
+        "artist": {
+          "display_name": "Taiteilija"
+        },
+        "course1": {
+          "display_name": "Kurssi 1"
+        },
+        "course2": {
+          "display_name": "Kurssi 2"
+        },
+        "course3": {
+          "display_name": "Kurssi 3"
+        },
+        "course4": {
+          "display_name": "Kurssi 4"
+        },
+        "csd": {
+          "display_name": "Tietojenkäsittelytieteiden löydöt"
+        },
+        "csp": {
+          "display_name": "Tietojenkäsittelytieteiden alkeet"
+        },
+        "dance-extras": {
+          "display_name": "Jatka tanssimista (2018)"
+        },
+        "edit-code": {
+          "display_name": "Muokkaa koodia"
+        },
+        "flappy": {
+          "display_name": "Flappy Code"
+        },
+        "frozen": {
+          "display_name": "Koodaa Annan ja Elsan kanssa"
+        },
+        "gumball": {
+          "display_name": "Gumball Pelilabra"
+        },
+        "hourofcode": {
+          "description": "Kokeile tietotekniikan perusteita peleistä tuttujen hahmojen kanssa. Mukana mm. Angry Birds, Plants vs. Zombies sekä Scrat elokuvasta Ice Age!",
+          "display_name": "Klassinen sokkelo"
+        },
+        "iceage": {
+          "display_name": "Ice Age Pelilabra"
+        },
+        "infinity": {
+          "display_name": "Disneyn Infinity-Pelilabra"
+        },
+        "jigsaw": {
+          "display_name": "Palapeli"
+        },
+        "mc": {
+          "display_name": "Minecraft seikkailija"
+        },
+        "minecraft": {
+          "display_name": "Minecraft suunnittelija"
+        },
+        "pixelation": {
+          "display_name": "Pikselöityminen"
+        },
+        "playlab": {
+          "display_name": "Pelilabra"
+        },
+        "soccer": {
+          "display_name": "Jalkapallo"
+        },
+        "starwars": {
+          "display_name": "Tähtien sota: Rakenna galaksi koodaten (JavaScript)"
+        },
+        "step": {
+          "display_name": "askel"
+        }
+      }
+    }
+  }
+}

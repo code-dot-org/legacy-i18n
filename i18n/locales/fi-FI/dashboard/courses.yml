@@ -1,0 +1,247 @@
+---
+fi:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: Tietojenkäsittelytieteiden alkeet
+          title: Tietojenkäsittelytieteiden alkeet
+          description_student: Syksyllä 2016 College Board käynnisti uusimman AP® kurssin, AP tietotekniikan periaatteet. Kurssi tutustuttaa opiskelijat perustavanlaatuisiin tietotekniikan käsitteisiin ja haastaa tutkimaan, miten tietotekniikka ja teknologia voivat vaikuttaa maailmaan. AP-hanke suunnitteli AP tietotekniikan periaatteet tavoitteena luoda tietotekniikkan alalle johtajia ja houkutella ja osallistaa niitä, jotka ovat perinteisesti aliedustettuina, välttämätömillä tietotekniikan työkaluilla ja monialaisilla mahdollisuuksilla.
+          description_teacher: Syksyllä 2016 College Board käynnisti uusimman AP® kurssin, AP tietotekniikan periaatteet. Kurssi tutustuttaa opiskelijat perustavanlaatuisiin tietotekniikan käsitteisiin ja haastaa tutkimaan, miten tietotekniikka ja teknologia voivat vaikuttaa maailmaan. AP-hanke suunnitteli AP tietotekniikan periaatteet tavoitteena luoda tietotekniikkan alalle johtajia ja houkutella ja osallistaa niitä, jotka ovat perinteisesti aliedustettuina, välttämätömillä tietotekniikan työkaluilla ja monialaisilla mahdollisuuksilla.
+          description_short: Opi tietotekniikan peruskäsitteet.
+        csd-2017:
+          assignment_family_title: Tietojenkäsittelytieteiden löydöt
+          title: Tietojenkäsittelytieteiden löydöt
+          description_student: Tietojenkäsittelytieteiden löydöt (TKT löydöt) on johdantokurssi, joka antaa opiskelijoille mahdollisuuden luoda aitoja esineitä ja tarjoaa tietojenkäsittelytieteet välineenä luovuutta, viestintää, ongelmanratkaisua ja hauskanpitoa varten.
+          description_teacher: Tietojenkäsittelytieteiden löydöt (TKT löydöt) on johdantokurssi, joka antaa opiskelijoille mahdollisuuden luoda aitoja esineitä ja tarjoaa tietojenkäsittelytieteet välineenä luovuutta, viestintää, ongelmanratkaisua ja hauskanpitoa varten.
+          description_short: Johdantokurssi tietojenkäsittelytieteisiin joka mahdollistaa oppilaiden luoda aitoja esineitä.
+        csd-2018:
+          assignment_family_title: Tietojenkäsittelytieteiden löydöt
+          description_short: Johdantokurssi tietojenkäsittelytieteisiin joka mahdollistaa oppilaiden luoda aitoja esineitä.
+          description_student: Tietojenkäsittelytieteiden löydöt (TKT löydöt) on johdantokurssi, joka antaa opiskelijoille mahdollisuuden luoda aitoja esineitä ja tarjoaa tietojenkäsittelytieteet välineenä luovuutta, viestintää, ongelmanratkaisua ja hauskanpitoa varten.
+          description_teacher: Tietojenkäsittelytieteiden löydöt (TKT löydöt) on johdantokurssi, joka antaa opiskelijoille mahdollisuuden luoda aitoja esineitä ja tarjoaa tietojenkäsittelytieteet välineenä luovuutta, viestintää, ongelmanratkaisua ja hauskanpitoa varten.
+        csp-2018:
+          assignment_family_title: Tietojenkäsittelytieteiden alkeet
+          description_short: Opi tietotekniikan peruskäsitteet.
+          description_student: Syksyllä 2016 College Board käynnisti uusimman AP® kurssin, AP tietotekniikan periaatteet. Kurssi tutustuttaa opiskelijat perustavanlaatuisiin tietotekniikan käsitteisiin ja haastaa tutkimaan, miten tietotekniikka ja teknologia voivat vaikuttaa maailmaan. AP-hanke suunnitteli AP tietotekniikan periaatteet tavoitteena luoda tietotekniikkan alalle johtajia ja houkutella ja osallistaa niitä, jotka ovat perinteisesti aliedustettuina, välttämätömillä tietotekniikan työkaluilla ja monialaisilla mahdollisuuksilla.
+          description_teacher: Syksyllä 2016 College Board käynnisti uusimman AP® kurssin, AP tietotekniikan periaatteet. Kurssi tutustuttaa opiskelijat perustavanlaatuisiin tietotekniikan käsitteisiin ja haastaa tutkimaan, miten tietotekniikka ja teknologia voivat vaikuttaa maailmaan. AP-hanke suunnitteli AP tietotekniikan periaatteet tavoitteena luoda tietotekniikkan alalle johtajia ja houkutella ja osallistaa niitä, jotka ovat perinteisesti aliedustettuina, välttämätömillä tietotekniikan työkaluilla ja monialaisilla mahdollisuuksilla.
+        csp-2019:
+          description_short: Opi tietotekniikan peruskäsitteet.
+          description_student: Syksyllä 2016 College Board käynnisti uusimman AP® kurssin, AP tietotekniikan periaatteet. Kurssi tutustuttaa opiskelijat perustavanlaatuisiin tietotekniikan käsitteisiin ja haastaa tutkimaan, miten tietotekniikka ja teknologia voivat vaikuttaa maailmaan. AP-hanke suunnitteli AP tietotekniikan periaatteet tavoitteena luoda tietotekniikkan alalle johtajia ja houkutella ja osallistaa niitä, jotka ovat perinteisesti aliedustettuina, välttämätömillä tietotekniikan työkaluilla ja monialaisilla mahdollisuuksilla.
+          description_teacher: Syksyllä 2016 College Board käynnisti uusimman AP® kurssin, AP tietotekniikan periaatteet. Kurssi tutustuttaa opiskelijat perustavanlaatuisiin tietotekniikan käsitteisiin ja haastaa tutkimaan, miten tietotekniikka ja teknologia voivat vaikuttaa maailmaan. AP-hanke suunnitteli AP tietotekniikan periaatteet tavoitteena luoda tietotekniikkan alalle johtajia ja houkutella ja osallistaa niitä, jotka ovat perinteisesti aliedustettuina, välttämätömillä tietotekniikan työkaluilla ja monialaisilla mahdollisuuksilla.
+        csd-2019:
+          description_short: Johdantokurssi tietojenkäsittelytieteisiin joka mahdollistaa oppilaiden luoda aitoja esineitä.
+          description_student: Tietojenkäsittelytieteiden löydöt (TKT löydöt) on johdantokurssi, joka antaa opiskelijoille mahdollisuuden luoda aitoja esineitä ja tarjoaa tietojenkäsittelytieteet välineenä luovuutta, viestintää, ongelmanratkaisua ja hauskanpitoa varten.
+          description_teacher: Tietojenkäsittelytieteiden löydöt (TKT löydöt) on johdantokurssi, joka antaa opiskelijoille mahdollisuuden luoda aitoja esineitä ja tarjoaa tietojenkäsittelytieteet välineenä luovuutta, viestintää, ongelmanratkaisua ja hauskanpitoa varten.
+        csd-pilot:
+          description_student: Tietojenkäsittelytieteiden löydöt (TKT löydöt) on johdantokurssi, joka antaa opiskelijoille mahdollisuuden luoda aitoja esineitä ja tarjoaa tietojenkäsittelytieteet välineenä luovuutta, viestintää, ongelmanratkaisua ja hauskanpitoa varten.
+        csp-2020:
+          description_short: Opi tietotekniikan peruskäsitteet.
+        csd-2020:
+          description_short: Johdantokurssi tietojenkäsittelytieteisiin joka mahdollistaa oppilaiden luoda aitoja esineitä.
+          description_student: Tietojenkäsittelytieteiden löydöt (TKT löydöt) on johdantokurssi, joka antaa opiskelijoille mahdollisuuden luoda aitoja esineitä ja tarjoaa tietojenkäsittelytieteet välineenä luovuutta, viestintää, ongelmanratkaisua ja hauskanpitoa varten.
+          description_teacher: Tietojenkäsittelytieteiden löydöt (TKT löydöt) on johdantokurssi, joka antaa opiskelijoille mahdollisuuden luoda aitoja esineitä ja tarjoaa tietojenkäsittelytieteet välineenä luovuutta, viestintää, ongelmanratkaisua ja hauskanpitoa varten.
+        csp-2021:
+          description_short: Opi tietotekniikan peruskäsitteet.
+        mike-test:
+          title: Tietojenkäsittelyn Perusteet
+        csp-2022:
+          description_short: Opi tietotekniikan peruskäsitteet.
+        csp-2023:
+          description_short: Opi tietotekniikan peruskäsitteet.
+        csd-2023:
+          title: Tietojenkäsittelytieteiden löydöt
+        csp-2024:
+          description_short: Opi tietotekniikan peruskäsitteet.
+        csp-2025:
+          title: Tietojenkäsittelytieteiden alkeet
+          description_short: Opi tietotekniikan peruskäsitteet.
+        step:
+          title: Askel
+          description_short: Vaiheittainen oppitunti
+          description_student: Vaiheittainen oppitunti
+          description_teacher: Vaiheittainen oppitunti
+        course4pre:
+          title: Kurssin 4 esitiedot
+          description_short: Lyhyt kertaus käsitteistä oppilaille, jotka eivät ole käyneet kursseja 2 ja 3.
+          description_student: Lyhyt kertaus käsitteistä oppilaille, jotka eivät ole käyneet kursseja 2 ja 3.
+          description_teacher: Lyhyt kertaus käsitteistä oppilaille, jotka eivät ole käyneet kursseja 2 ja 3.
+        usability:
+          title: Käytettävyystestaus
+          description_student: Valikoima kurssin 4 tasoista käytettävyystestaukseen.
+          description_teacher: Valikoima kurssin 4 tasoista käytettävyystestaukseen.
+        algebra:
+          title: Tietotekniikka algebrassa
+          description_short: Opi funktionaalista ohjelmointia algebran avulla.
+          description_student: Opi funktionaalista ohjelmointia algebran avulla.
+          description_teacher: Opi funktionaalista ohjelmointia algebran avulla.
+        algebrademo:
+          title: Algebran esittely
+          description_short: Kourallinen palapelejä esittämään ympäristöä ja ohjelmointikieltä, jota käytetään algebran Code.org CS :ssä
+          description_student: Kourallinen palapelejä esittämään ympäristöä ja ohjelmointikieltä, jota käytetään algebran Code.org CS :ssä
+          description_teacher: Kourallinen palapelejä esittämään ympäristöä ja ohjelmointikieltä, jota käytetään algebran Code.org CS :ssä
+        algebraa:
+          description_short: Opi funktionaalista ohjelmointia algebran avulla
+          description_student: Opi funktionaalista ohjelmointia algebran avulla
+          description_teacher: Opi funktionaalista ohjelmointia algebran avulla
+        algebrab:
+          title: Tietotekniikka algebrassa
+          description_short: Opi funktionaalista ohjelmointia algebran avulla
+          description_student: Opi funktionaalista ohjelmointia algebran avulla
+          description_teacher: Opi funktionaalista ohjelmointia algebran avulla
+        hoc-impact-study:
+          description_short: Kokeile tietotekniikan perusteita hauskojen hahmojen seurassa!
+        dance-extras-gallery:
+          title: Jatka tanssimista
+          description_student: Syvennä ensimmäisen oppitunnin osaamistasi laajennetuilla projekti-ideoilla.
+          description_teacher: Syvennä ensimmäisen oppitunnin osaamistasi laajennetuilla projekti-ideoilla.
+        edit-code:
+          title: Muokkaa koodia
+          description_short: Muokkaa koodia
+          description_student: Muokkaa koodia
+          description_teacher: Muokkaa koodia
+        gamelab:
+          title: Pelilabra
+        netsim:
+          title: Internet simulaattori
+        events:
+          title: Tapahtumat
+          description_short: Tapahtumat
+          description_student: Tapahtumat
+          description_teacher: Tapahtumat
+        dance-extras:
+          title: Jatka tanssimista (2018)
+          description_student: Syvennä ensimmäisen oppitunnin osaamistasi laajennetuilla projekti-ideoilla.
+          description_teacher: Syvennä ensimmäisen oppitunnin osaamistasi laajennetuilla projekti-ideoilla.
+        dance-extras-2019:
+          title: Jatka tanssimista
+          description_student: Syvennä ensimmäisen oppitunnin osaamistasi laajennetuilla projekti-ideoilla.
+          description_teacher: Syvennä ensimmäisen oppitunnin osaamistasi laajennetuilla projekti-ideoilla.
+        jigsaw:
+          title: Palapeli
+          description_short: Kokeile "Palapeli"-aloitusohjettamme.
+          description_student: Kokeile "Palapeli"-aloitusohjettamme.
+          description_teacher: Kokeile "Palapeli"-aloitusohjettamme.
+        pixelation:
+          title: Pikselöityminen
+          description_short: Luo kuvia biteillä ja tavuilla.
+          description_student: Luo kuvia biteillä ja tavuilla.
+          description_teacher: Luo kuvia biteillä ja tavuilla.
+        playlab:
+          title: Pelilabra
+          description_short: Suunnittele ja luo oma tarina tai peli Pelilabrassa!
+          description_student: Suunnittele ja luo oma tarina tai peli Pelilabrassa!
+          description_teacher: Suunnittele ja luo oma tarina tai peli Pelilabrassa!
+        hour-of-code:
+          title: Kooditunti 2013
+          description_short: Kokeile tietotekniikan perusteita hauskojen hahmojen seurassa!
+          description_student: Kokeile tietojenkäsittelytieteen perusteita Angry Birds ja Plants vs. Zombies -pelien hahmoilla!
+          description_teacher: Kokeile tietojenkäsittelytieteen perusteita Angry Birds ja Plants vs. Zombies -pelien hahmoilla!
+        iceage:
+          title: Ice Age Pelilabra
+          description_short: Luo tarina tai rakenna peli käyttäen Ice Age Pelilabraa!
+          description_student: Luo tarina tai rakenna peli käyttäen Ice Age Pelilabraa!
+          description_teacher: Luo tarina tai rakenna peli käyttäen Ice Age Pelilabraa!
+        gumball:
+          title: Gumball Pelilabra
+          description_short: Luo tarina tai rakenna peli käyttäen Gumball Pelilabraa!
+          description_student: Luo tarina tai rakenna peli käyttäen Gumball Pelilabraa!
+          description_teacher: Luo tarina tai rakenna peli käyttäen Gumball Pelilabraa!
+        infinity:
+          title: Disneyn Infinity-Pelilabra
+          description_short: Tee Pelilabrassa tarina tai peli jonka pääosassa ovat Disneyn Infinity-hahmot.
+          description_student: Tee Pelilabrassa tarina tai peli jonka pääosassa ovat Disneyn Infinity-hahmot.
+          description_teacher: Tee Pelilabrassa tarina tai peli jonka pääosassa ovat Disneyn Infinity-hahmot.
+        starwars:
+          title: 'Tähtien sota: Rakenna galaksi koodaten (JavaScript)'
+          description_short: Opettele ohjelmoimaan droideja ja luo kaukaiseen galaksiin ikioma Tähtien Sota -pelisi.
+          description_student: Opettele ohjelmoimaan droideja ja luo kaukaiseen galaksiin ikioma Tähtien Sota -pelisi.
+          description_teacher: Opettele ohjelmoimaan droideja ja luo kaukaiseen galaksiin ikioma Tähtien Sota -pelisi.
+        dance:
+          description_short: Mukana Katy Perry, Madonna, J.Balvinin, Sia, Keith Urban, Ciara ja 25 muuta!
+          description_student: Koodaa oma Dance Party, jonka voit jakaa ystäviesi kanssa!
+          description_teacher: Koodaa oma Dance Party, jonka voit jakaa ystäviesi kanssa!
+        basketball:
+          title: Tee koripallopeli
+          description_short: Tee koripallopeli
+          description_student: Tee koripallopeli
+          description_teacher: Tee koripallopeli
+        dance-2019:
+          title: Tanssibileet
+          description_short: Mukana Katy Perry, Shawn Mendes, Panic! At The Disco, Lil Nas X, Jonas Brothers, Nicki Minaj ja 34 muuta!
+          description_student: Koodaa oma Dance Party, jonka voit jakaa ystäviesi kanssa!
+          description_teacher: Koodaa oma Dance Party, jonka voit jakaa ystäviesi kanssa!
+        artist:
+          title: Taiteilija
+          description_short: Tee hienoja piirrustuksia ja kuvioita Taiteilijan kanssa!
+          description_student: Tee hienoja piirrustuksia ja kuvioita Taiteilijan kanssa!
+          description_teacher: Tee hienoja piirrustuksia ja kuvioita Taiteilijan kanssa!
+        starwarsblocks:
+          description_short: Opettele ohjelmoimaan droideja ja luo kaukaiseen galaksiin ikioma Tähtien Sota -pelisi.
+          description_student: Opettele ohjelmoimaan droideja ja luo kaukaiseen galaksiin ikioma Tähtien Sota -pelisi.
+          description_teacher: Opettele ohjelmoimaan droideja ja luo kaukaiseen galaksiin ikioma Tähtien Sota -pelisi.
+        minecraft:
+          title: Minecraft suunnittelija
+          description_short: Koodaa eläimiä ja muita Minecraft otuksia omalla Minecraft versiollasi.
+          description_student: Koodaa eläimiä ja muita Minecraft otuksia omalla Minecraft versiollasi.
+          description_teacher: Koodaa eläimiä ja muita Minecraft otuksia omalla Minecraft versiollasi.
+        hero:
+          description_student: Minecraft on palannut takaisin Hour of Code -tunnille täysin uudella toiminnolla! Matka Minecraftin läpi koodilla.
+          description_teacher: Minecraft on palannut takaisin Hour of Code -tunnille täysin uudella toiminnolla! Matka Minecraftin läpi koodilla.
+        frozen:
+          title: Koodaa Annan ja Elsan kanssa
+          description_short: Liitymme Annan ja Elsan matkaan, kun he tutkivat jään taikaa ja kauneutta ohjelmoinnin avulla.
+          description_student: Koodataan Annan ja Elsan kanssa kun he tutkivat jään kauneutta ja taikaa. Tässä pelissä luot lumihiutaleita ja kuvioita luistellen ja luot taianomaisen lumimaan, jonka voit myös jakaa ystäviesi kanssa!
+          description_teacher: Koodataan Annan ja Elsan kanssa kun he tutkivat jään kauneutta ja taikaa. Tässä pelissä luot lumihiutaleita ja kuvioita luistellen ja luot taianomaisen lumimaan, jonka voit myös jakaa ystäviesi kanssa!
+        aquatic:
+          title: 'Minecraft: Merellinen matka'
+          description_short: Minecraft on palannut takaisin Hour of Code -tunnille täysin uudella toiminnolla!
+        course4:
+          title: Kurssi 4
+          description_short: Suosittelemme kurssien 2 ja 3 suorittamista ennen kurssia 4.
+          description_student: Kurssi 4 on suunniteltu opiskelijoille, jotka ovat jo käyneet kurssit 2 ja 3. Opiskelijat oppivat kuinka ratkaista yhä vaikeampia pulmia kun he oppivat yhdistämään useita käsitteitä ratkaisua tehdessään. Kurssin loppuun mennessä opiskelijat pystyvät luomaan ohjelmia joilla he pystyvät osoittamaan useita eri taitoja, mukaan lukien toistorakenteita ja funktiota joilla on parametreja. Suositeltu luokkataso 4-8.
+          description_teacher: Kurssi 4 on suunniteltu opiskelijoille, jotka ovat jo käyneet kurssit 2 ja 3. Opiskelijat oppivat kuinka ratkaista yhä vaikeampia pulmia kun he oppivat yhdistämään useita käsitteitä ratkaisua tehdessään. Kurssin loppuun mennessä opiskelijat pystyvät luomaan ohjelmia joilla he pystyvät osoittamaan useita eri taitoja, mukaan lukien toistorakenteita ja funktiota joilla on parametreja. Suositeltu luokkataso 4-8.
+        flappy:
+          title: Flappy Code
+          description_short: Luo oma Flappy-pelisi alle kymmenessä minuutissa!
+          description_student: Haluatko kirjoittaa oman pelin alle 10 minuutissa? Kokeile Flappy Code -oppituntia!
+          description_teacher: Haluatko kirjoittaa oman pelin alle 10 minuutissa? Kokeile Flappy Code -oppituntia!
+        mc:
+          title: Minecraft seikkailija
+          description_short: Tutki Minecraft-maailmaa koodin kautta
+          description_student: Käytä koodipalikoita viedäksesi Steven tai Alexin seikkailulle läpi Minecraft-maailman
+          description_teacher: Käytä koodipalikoita viedäksesi Steven tai Alexin seikkailulle läpi Minecraft-maailman
+        course3:
+          title: Kurssi 3
+          description_short: Kurssi 3 on jatkoa kurssille 2.
+          description_student: Kurssi 3 on suunniteltu opiskelijoille, jotka ovat käyneet kurssin 2. Opiskelijat kaivautuvat syvemmälle ohjelmointiin liittyviin monimutkaisempiin ongelmiin, jotka on tuttuja aikaisempien kurssien pohjalta. Kurssin loppuun mennessä oppilaat luovat interaktiivisia tarinoita ja pelejä, joita he voivat jakaa muiden kanssa. Suositeltu luokkataso 4-5.
+          description_teacher: Kurssi 3 on suunniteltu opiskelijoille, jotka ovat käyneet kurssin 2. Opiskelijat kaivautuvat syvemmälle ohjelmointiin liittyviin monimutkaisempiin ongelmiin, jotka on tuttuja aikaisempien kurssien pohjalta. Kurssin loppuun mennessä oppilaat luovat interaktiivisia tarinoita ja pelejä, joita he voivat jakaa muiden kanssa. Suositeltu luokkataso 4-5.
+        course2:
+          title: Kurssi 2
+          description_short: Johdanto tietotekniikkaan lukutaitoisille oppilaille.
+          description_student: Kurssi 2 on tarkoitettu oppilaille, jotka osaavat jo lukea ja joilla on jo aiempaa ohjelmointikokemusta. Tällä kurssilla oppilaat luovat ohjelmia, jotka ratkaisevat pulmia, ja kehittävät vuorovaikutteisia pelejä ja tarinoita, joita he voivat jakaa. Suositellaan luokille 2-5.
+          description_teacher: Kurssi 2 on tarkoitettu oppilaille, jotka osaavat jo lukea ja joilla on jo aiempaa ohjelmointikokemusta. Tällä kurssilla oppilaat luovat ohjelmia, jotka ratkaisevat pulmia, ja kehittävät vuorovaikutteisia pelejä ja tarinoita, joita he voivat jakaa. Suositellaan luokille 2-5.
+        course1:
+          title: Kurssi 1
+          description_short: Johdanto tietotekniikkaan juuri lukemaan oppineille.
+          description_student: Kurssi 1 on suunniteltu juuri lukemaan oppineille lapsille. Kurssin tavoitteina on opettaa lapsille taitoja, joita tarvitaan tietokoneohjelmien tekemisessä. Näitä taitoja ovat mm. yhteistyö, ongelmanratkaisutaito ja vaikeiden tehtävien ratkaisemisessa tarvittava sinnikkyys. Kurssin aikana oppilaat luovat oman pelin tai tarinan, jonka he voivat jakaa. Suositellaan esikoululaisille ja ekaluokkalaisille.
+          description_teacher: Kurssi 1 on suunniteltu juuri lukemaan oppineille lapsille. Kurssin tavoitteina on opettaa lapsille taitoja, joita tarvitaan tietokoneohjelmien tekemisessä. Näitä taitoja ovat mm. yhteistyö, ongelmanratkaisutaito ja vaikeiden tehtävien ratkaisemisessa tarvittava sinnikkyys. Kurssin aikana oppilaat luovat oman pelin tai tarinan, jonka he voivat jakaa. Suositellaan esikoululaisille ja ekaluokkalaisille.
+        20-hour:
+          title: Nopeutettu tietojenkäsittelyn johdantokurssi
+          description_short: Tämä 20-tuntinen kurssi kattaa kursseilla 2-4 käsitellyt tietotekniikan ja ohjelmoinnin ydinkäsitteet.
+          description_student: Tämä 20 tunnin kurssi esittelee kurssien 2-4 keskeiset tietotekniikan ja ohjelmoinnin käsitteet. Kurssi on suunniteltu käytettäväksi 10-18 vuotiaiden kanssa. Löydä täysi kokemus kursseissa 2-4!
+          description_teacher: Tämä 20 tunnin kurssi esittelee kurssien 2-4 keskeiset tietotekniikan ja ohjelmoinnin käsitteet. Kurssi on suunniteltu käytettäväksi 10-18 vuotiaiden kanssa. Löydä täysi kokemus kursseissa 2-4!
+        hourofcode:
+          title: Klassinen sokkelo
+          description_short: Kokeile tietotekniikan perusteita hauskojen hahmojen seurassa!
+          description_student: Kokeile tietotekniikan perusteita peleistä tuttujen hahmojen kanssa. Mukana mm. Angry Birds, Plants vs. Zombies sekä Scrat elokuvasta Ice Age!
+          description_teacher: Kokeile tietotekniikan perusteita peleistä tuttujen hahmojen kanssa. Mukana mm. Angry Birds, Plants vs. Zombies sekä Scrat elokuvasta Ice Age!
+    resources:
+      curriculum/csd/2017:
+        name: Opetussuunnitelma
+      curriculum/csd/2018:
+        name: Opetussuunnitelma
+      curriculum/csd/2019:
+        name: Opetussuunnitelma
+      curriculum/csd/2020:
+        name: Opetussuunnitelma

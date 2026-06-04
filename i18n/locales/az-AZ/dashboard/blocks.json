@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "{LOCATION} də yeni {ANIMATION_NAME} spraytı yarat"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "bütün spritlərin ölçüsünü {SIZE} olaraq təyin edin",
+    "options": {
+      "SIZE": {
+        "0.50": "daha kiçik",
+        "0.75": "kiçik",
+        "1.00": "orta",
+        "2.00": "böyük",
+        "3.00": "əlavə böyük"
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "{SPRITE} ölçüsünü {SIZE} olaraq təyin edin",
+    "options": {
+      "SIZE": {
+        "0.50": "daha kiçik",
+        "0.75": "kiçik",
+        "1.00": "orta",
+        "2.00": "böyük",
+        "3.00": "əlavə böyük"
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": ""
+  },
+  "Dancelab_alternateMoves": {
+    "text": "{GROUP} dəyişdir hər bir {N} ölçüləri \narasında {MOVE1} and {MOVE2}",
+    "options": {
+      "GROUP": {
+        "sprites": "bütün",
+        "\"ALIEN\"": "yadplanetlilər\n",
+        "\"BEAR\"": "Ayılar",
+        "\"CAT\"": "pişiklər",
+        "\"DOG\"": "itlər",
+        "\"DUCK\"": "ördəklər",
+        "\"FROG\"": "qurbağalar",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "Robotlar",
+        "\"SHARK\"": "Köpək balıqları",
+        "\"SLOTH\"": "tənbəl heyvanlar",
+        "\"UNICORN\"": "tək buynuzlu at"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "\nBədən Roll",
+        "MOVES.ClapHigh": "\nYüksək Alqış",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "ikiqat eniş",
+        "MOVES.Drop": "Burax",
+        "MOVES.Floss": "ip",
+        "MOVES.Fresh": "təzə",
+        "MOVES.Clown": "Qənqnəm",
+        "MOVES.Kick": "Ulduz",
+        "MOVES.ThisOrThat": "bu və ya o",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Heç biri"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "\nBədən Roll",
+        "MOVES.ClapHigh": "\nYüksək Alqış",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "ikiqat eniş",
+        "MOVES.Drop": "Burax",
+        "MOVES.Floss": "ip",
+        "MOVES.Fresh": "təzə",
+        "MOVES.Clown": "Qənqnəm",
+        "MOVES.Kick": "Ulduz",
+        "MOVES.ThisOrThat": "bu və ya o",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Heç biri"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "sonra",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "Ölçülər",
+        "\"seconds\"": "saniyələr"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "Ölçülər",
+        "\"seconds\"": "saniyələr"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "{COLOR} {METHOD} dəyərini {AMOUNT} qədər dəyişin",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "Rəng",
+        "\"saturation\"": "doyma",
+        "\"brightness\"": "Parlaqlıq"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "{GROUP} həmişəlik {MOVE} {DIR} edin",
+    "options": {
+      "GROUP": {
+        "sprites": "bütün",
+        "\"ALIEN\"": "yadplanetlilər\n",
+        "\"BEAR\"": "Ayılar",
+        "\"CAT\"": "pişiklər",
+        "\"DOG\"": "itlər",
+        "\"DUCK\"": "ördəklər",
+        "\"FROG\"": "qurbağalar",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "Robotlar",
+        "\"SHARK\"": "Köpək balıqları",
+        "\"SLOTH\"": "tənbəl heyvanlar",
+        "\"UNICORN\"": "tək buynuzlu at"
+      },
+      "MOVE": {
+        "\"next\"": "(Növbəti)",
+        "\"prev\"": "(Əvvəlki)",
+        "\"rand\"": "(İxtiyari)",
+        "MOVES.Roll": "\nBədən Roll",
+        "MOVES.ClapHigh": "\nYüksək Alqış",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "ikiqat eniş",
+        "MOVES.Drop": "Burax",
+        "MOVES.Floss": "ip",
+        "MOVES.Fresh": "təzə",
+        "MOVES.Clown": "Qənqnəm",
+        "MOVES.Kick": "Ulduz",
+        "MOVES.ThisOrThat": "bu və ya o",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Heç biri"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "{GROUP} həmişəlik {MOVE} {DIR} edin",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "pişiklər",
+        "\"SLOTH\"": "tənbəl heyvanlar"
+      },
+      "MOVE": {
+        "MOVES.Roll": "\nBədən Roll",
+        "MOVES.ClapHigh": "\nYüksək Alqış",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "ikiqat eniş",
+        "MOVES.Drop": "Burax",
+        "MOVES.Floss": "ip",
+        "MOVES.Fresh": "təzə",
+        "MOVES.Clown": "Qənqnəm",
+        "MOVES.Kick": "Ulduz",
+        "MOVES.ThisOrThat": "bu və ya o",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Heç biri",
+        "\"next\"": "(Növbəti)",
+        "\"prev\"": "(Əvvəlki)",
+        "\"rand\"": "(İxtiyari)"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "{SPRITE} əbədi olaraq {MOVE} {DIR} edin",
+    "options": {
+      "MOVE": {
+        "\"next\"": "(Növbəti)",
+        "\"prev\"": "(Əvvəlki)",
+        "\"rand\"": "(İxtiyari)",
+        "MOVES.Roll": "\nBədən Roll",
+        "MOVES.ClapHigh": "\nYüksək Alqış",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "ikiqat eniş",
+        "MOVES.Drop": "Burax",
+        "MOVES.Floss": "ip",
+        "MOVES.Fresh": "təzə",
+        "MOVES.Clown": "Qənqnəm",
+        "MOVES.Kick": "Ulduz",
+        "MOVES.ThisOrThat": "bu və ya o",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Heç biri"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "{SPRITE} {PROPERTY} ilə {VAL} dəyişin",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"width\"": "enlik",
+        "\"height\"": "hündürlük",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "üfüqi vəziyyət",
+        "\"y\"": "şaquli vəziyyət"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "{GROUP}{PROPERTY} -i {VAL} qədər dəyiş",
+    "options": {
+      "GROUP": {
+        "sprites": "bütün",
+        "\"ALIEN\"": "yadplanetlilər\n",
+        "\"BEAR\"": "Ayılar",
+        "\"CAT\"": "pişiklər",
+        "\"DOG\"": "itlər",
+        "\"DUCK\"": "ördəklər",
+        "\"FROG\"": "qurbağalar",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "Robotlar",
+        "\"SHARK\"": "Köpək balıqları",
+        "\"SLOTH\"": "tənbəl heyvanlar",
+        "\"UNICORN\"": "tək buynuzlu at"
+      },
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"width\"": "enlik",
+        "\"height\"": "hündürlük",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "üfüqi vəziyyət",
+        "\"y\"": "şaquli vəziyyət"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "{GROUP} bir dəfə {MOVE} {DIR} edin",
+    "options": {
+      "GROUP": {
+        "sprites": "bütün",
+        "\"ALIEN\"": "yadplanetlilər\n",
+        "\"BEAR\"": "Ayılar",
+        "\"CAT\"": "pişiklər",
+        "\"DOG\"": "itlər",
+        "\"DUCK\"": "ördəklər",
+        "\"FROG\"": "qurbağalar",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "Robotlar",
+        "\"SHARK\"": "Köpək balıqları",
+        "\"SLOTH\"": "tənbəl heyvanlar",
+        "\"UNICORN\"": "tək buynuzlu at"
+      },
+      "MOVE": {
+        "\"rand\"": "(İxtiyari)",
+        "MOVES.XBend": "Qatlamaq ",
+        "MOVES.Roll": "\nBədən Roll",
+        "MOVES.XClapSide": "Alqış",
+        "MOVES.ClapHigh": "\nYüksək Alqış",
+        "MOVES.Dab": "Dab",
+        "MOVES.XFever": "Disko",
+        "MOVES.DoubleJam": "ikiqat eniş",
+        "MOVES.Drop": "Burax",
+        "MOVES.Floss": "ip",
+        "MOVES.Fresh": "təzə",
+        "MOVES.Clown": "Qənqnəm",
+        "MOVES.XHeadHips": "Baş + Bud",
+        "MOVES.XHop": "Hoppanmaq ",
+        "MOVES.XHighKick": "Təpik",
+        "MOVES.XKnee": "Diz ",
+        "MOVES.XKneel": "Diz çökmək",
+        "MOVES.XOle": "Olley",
+        "MOVES.XArmsSide": "Çatmaq",
+        "MOVES.XSlide": "Sürüşmək ",
+        "MOVES.Kick": "Ulduz",
+        "MOVES.XArmsUp": "Dartmaq",
+        "MOVES.ThisOrThat": "bu və ya o",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Heç biri"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "{SPRITE} bir dəfə {MOVE} {DIR} edin",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "(İxtiyari)",
+        "MOVES.XBend": "Qatlamaq ",
+        "MOVES.Roll": "\nBədən Roll",
+        "MOVES.XClapSide": "Alqış",
+        "MOVES.ClapHigh": "\nYüksək Alqış",
+        "MOVES.Dab": "Dab",
+        "MOVES.XFever": "Disko",
+        "MOVES.DoubleJam": "ikiqat eniş",
+        "MOVES.Drop": "Burax",
+        "MOVES.Floss": "ip",
+        "MOVES.Fresh": "təzə",
+        "MOVES.Clown": "Qənqnəm",
+        "MOVES.XHeadHips": "Baş + Bud",
+        "MOVES.XHop": "Hoppanmaq ",
+        "MOVES.XHighKick": "Təpik",
+        "MOVES.XKnee": "Diz ",
+        "MOVES.XKneel": "Diz çökmək",
+        "MOVES.XOle": "Olley",
+        "MOVES.XArmsSide": "Çatmaq",
+        "MOVES.XSlide": "Sürüşmək ",
+        "MOVES.Kick": "Ulduz",
+        "MOVES.XArmsUp": "Dartmaq",
+        "MOVES.ThisOrThat": "bu və ya o",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Heç biri"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "təkrarla hər ",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "Ölçülər",
+        "\"seconds\"": "saniyələr"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "əldə etmək",
+    "options": {
+      "RANGE": {
+        "\"low\"": "Bass",
+        "\"mid\"": "orta",
+        "\"high\"": "üçqat"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "{UNIT}- da cari vaxt",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "Ölçülər",
+        "\"seconds\"": "saniyələr"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "əgər edirsə",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "\nYüksək Alqış",
+        "MOVES.Clown": "Qənqnəm",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "ikiqat eniş",
+        "MOVES.Drop": "Burax",
+        "MOVES.Floss": "ip",
+        "MOVES.Fresh": "təzə",
+        "MOVES.Roll": "\nBədən Roll",
+        "MOVES.Kick": "Ulduz",
+        "MOVES.ThisOrThat": "bu və ya o",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Heç biri"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "tullan",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "yuxarı ",
+        "{x: 200, y: 300}": "aşağı",
+        "{x: 100, y: 200}": "sola",
+        "{x: 300, y: 200}": "sağa",
+        "{x: 200, y: 200}": "mərkəz",
+        "{x: 100, y: 100}": "yuxarı sol",
+        "{x: 300, y: 100}": "yuxarı sağ",
+        "{x: 100, y: 300}": "aşağı sol",
+        "{x: 300, y: 300}": "aşağı sağ",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "təsadüfi"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "tullan bura",
+    "options": {
+      "GROUP": {
+        "sprites": "bütün",
+        "\"ALIEN\"": "yadplanetlilər\n",
+        "\"BEAR\"": "Ayılar",
+        "\"CAT\"": "pişiklər",
+        "\"DOG\"": "itlər",
+        "\"DUCK\"": "ördəklər",
+        "\"FROG\"": "qurbağalar",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "Robotlar",
+        "\"SHARK\"": "Köpək balıqları",
+        "\"SLOTH\"": "tənbəl heyvanlar",
+        "\"UNICORN\"": "tək buynuzlu at"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "yuxarı ",
+        "{x: 200, y: 300}": "aşağı",
+        "{x: 100, y: 200}": "sola",
+        "{x: 300, y: 200}": "sağa",
+        "{x: 200, y: 200}": "mərkəz",
+        "{x: 100, y: 100}": "yuxarı sol",
+        "{x: 300, y: 100}": "yuxarı sağ",
+        "{x: 100, y: 300}": "aşağı sol",
+        "{x: 300, y: 300}": "aşağı sağ",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "təsadüfi"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "forma {GROUP} {FORMAT} kimi",
+    "options": {
+      "GROUP": {
+        "sprites": "bütün",
+        "\"ALIEN\"": "yadplanetlilər\n",
+        "\"BEAR\"": "Ayılar",
+        "\"CAT\"": "pişiklər",
+        "\"DOG\"": "itlər",
+        "\"DUCK\"": "ördəklər",
+        "\"FROG\"": "qurbağalar",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "Robotlar",
+        "\"SHARK\"": "Köpək balıqları",
+        "\"SLOTH\"": "tənbəl heyvanlar",
+        "\"UNICORN\"": "tək buynuzlu at"
+      },
+      "FORMAT": {
+        "\"border\"": "kənar",
+        "\"inner\"": "kvadratın içərisində ",
+        "\"diamond\"": "almaz",
+        "\"circle\"": "dairə",
+        "\"grid\"": "tor",
+        "\"top\"": "üst sıra",
+        "\"row\"": "sinif",
+        "\"bottom\"": "alt sıra",
+        "\"left\"": "sol sütun",
+        "\"column\"": "sütun",
+        "\"right\"": "sağ sütun",
+        "\"x\"": "çarpaz xaç",
+        "\"plus\"": "üstəgəl",
+        "\"spiral\"": "spiral",
+        "\"infinity\"": "sonsuz xətt",
+        "\"random\"": "təsadüfi"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "yeni {COSTUME} {LOCATION} yerində yarat",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "yadplanetli",
+        "\"BEAR\"": "ayı",
+        "\"CAT\"": "pişik",
+        "\"DOG\"": "it",
+        "\"DUCK\"": "ördək",
+        "\"FROG\"": "qurbağa",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "ananas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "köpək balığı",
+        "\"SLOTH\"": "tənbəllik",
+        "\"UNICORN\"": "tək buynuzlu at"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "yuxarı ",
+        "{x: 200, y: 300}": "aşağı",
+        "{x: 100, y: 200}": "sola",
+        "{x: 300, y: 200}": "sağa",
+        "{x: 200, y: 200}": "mərkəz",
+        "{x: 100, y: 100}": "yuxarı sol",
+        "{x: 300, y: 100}": "yuxarı sağ",
+        "{x: 100, y: 300}": "aşağı sol",
+        "{x: 300, y: 300}": "aşağı sağ",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "təsadüfi"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "yeni {COSTUME} tikmək\n{LOCATION} ünvanında {NAME} adlı",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "yadplanetli",
+        "\"BEAR\"": "ayı",
+        "\"CAT\"": "pişik",
+        "\"DOG\"": "it",
+        "\"DUCK\"": "ördək",
+        "\"FROG\"": "qurbağa",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "ananas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "köpək balığı",
+        "\"SLOTH\"": "tənbəllik",
+        "\"UNICORN\"": "tək buynuzlu at"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "yuxarı ",
+        "{x: 200, y: 300}": "aşağı",
+        "{x: 100, y: 200}": "sola",
+        "{x: 300, y: 200}": "sağa",
+        "{x: 200, y: 200}": "mərkəz",
+        "{x: 100, y: 100}": "yuxarı sol",
+        "{x: 300, y: 100}": "yuxarı sağ",
+        "{x: 100, y: 300}": "aşağı sol",
+        "{x: 300, y: 300}": "aşağı sağ",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "təsadüfi"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "{N} yeni {COSTUME} etmək\n{LAYOUT} ilə",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "on bir",
+        "12": "on iki",
+        "13": "on üç",
+        "14": "on dörd",
+        "15": "on beş",
+        "16": "on altı",
+        "17": "on yeddi",
+        "18": "on səkkiz",
+        "19": "19",
+        "20": "iyirmi",
+        "21": "21",
+        "22": "22",
+        "23": "23\n",
+        "24": "24",
+        "25": "25",
+        "26": "26",
+        "27": "27",
+        "28": "28",
+        "29": "29",
+        "30": "30",
+        "31": "31\n",
+        "32": "32",
+        "33": "33",
+        "34": "34",
+        "35": "35",
+        "36": "36",
+        "37": "37",
+        "38": "38",
+        "39": "39",
+        "40": "40"
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "yadplanetlilər\n",
+        "\"BEAR\"": "Ayılar",
+        "\"CAT\"": "pişiklər",
+        "\"DOG\"": "itlər",
+        "\"DUCK\"": "ördəklər",
+        "\"FROG\"": "qurbağalar",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "Robotlar",
+        "\"SHARK\"": "Köpək balıqları",
+        "\"SLOTH\"": "tənbəl heyvanlar",
+        "\"UNICORN\"": "tək buynuzlu at"
+      },
+      "LAYOUT": {
+        "\"border\"": "kənar",
+        "\"inner\"": "kvadratın içərisində ",
+        "\"diamond\"": "almaz",
+        "\"circle\"": "dairə",
+        "\"grid\"": "tor",
+        "\"top\"": "üst sıra",
+        "\"row\"": "sinif",
+        "\"bottom\"": "alt sıra",
+        "\"left\"": "sol sütun",
+        "\"column\"": "sütun",
+        "\"right\"": "sağ sütun",
+        "\"x\"": "çarpaz xaç",
+        "\"plus\"": "üstəgəl",
+        "\"spiral\"": "spiral",
+        "\"infinity\"": "sonsuz xətt",
+        "\"random\"": "təsadüfi"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": "{COLOR1} və {COLOR2} -ni qarışdır "
+  },
+  "Dancelab_randomColor": {
+    "text": "ixtiyari rəng"
+  },
+  "Dancelab_setBackground": {
+    "text": "fon rəngini təyin edin {COLOR}"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "fon effekti təyin edin\n{EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Heç biri",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "(İxtiyari)",
+        "\"circles\"": "Çevrələr",
+        "\"color_cycle\"": "Rənglər",
+        "\"diamonds\"": "Almazlar",
+        "\"disco_ball\"": "disko topu",
+        "\"fireworks\"": "Fişənglər",
+        "\"swirl\"": "Hipno",
+        "\"kaleidoscope\"": "Kaleydoskop",
+        "\"lasers\"": "Lazer Rəqs Mərtəbəsi",
+        "\"splatter\"": "Boya Sıçraması",
+        "\"rainbow\"": "Göy qurşağı",
+        "\"snowflakes\"": "Qar",
+        "\"text\"": "Mahnl Adları",
+        "\"galaxy\"": "Boşluq",
+        "\"sparkles\"": "Parıltılar",
+        "\"spiral\"": "Spiral",
+        "\"disco\"": "Kvadratlar",
+        "\"stars\"": "Ulduzlar"
+      },
+      "PALETTE": {
+        "\"rave\"": "Ağ və Qara",
+        "\"cool\"": "Sərin",
+        "\"electronic\"": "Elektronik",
+        "\"iceCream\"": "Dondurma",
+        "\"default\"": "Işıq",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropik",
+        "\"vintage\"": "çaxırın istehsal olunduğu il",
+        "\"warm\"": "ilıq"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "arxa fon effekti təyin et",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Heç biri",
+        "\"rand\"": "(İxtiyari)",
+        "\"circles\"": "Çevrələr",
+        "\"quads\"": "bucaqlar",
+        "\"color_cycle\"": "Rənglər",
+        "\"diamonds\"": "Almazlar",
+        "\"disco_ball\"": "disko topu",
+        "\"fireworks\"": "Fişənglər",
+        "\"flowers\"": "Güllər",
+        "\"growing_stars\"": "böyüyən ulduzlar",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hipno",
+        "\"kaleidoscope\"": "Kaleydoskop",
+        "\"lasers\"": "Lazer Rəqs Mərtəbəsi",
+        "\"splatter\"": "Boya Sıçraması",
+        "\"rainbow\"": "Göy qurşağı",
+        "\"ripples_random\"": "nadir dalğalar",
+        "\"ripples\"": "dalğalar",
+        "\"snowflakes\"": "Qar",
+        "\"text\"": "Mahnl Adları",
+        "\"squiggles\"": "Qıvrımlar",
+        "\"galaxy\"": "Boşluq",
+        "\"sparkles\"": "Parıltılar",
+        "\"spiral\"": "Spiral",
+        "\"disco\"": "Kvadratlar",
+        "\"stars\"": "Ulduzlar",
+        "\"music_wave\"": "dalğalar"
+      },
+      "PALETTE": {
+        "\"rave\"": "Ağ və Qara",
+        "\"cool\"": "Sərin",
+        "\"electronic\"": "Elektronik",
+        "\"iceCream\"": "Dondurma",
+        "\"default\"": "Işıq",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropik",
+        "\"vintage\"": "çaxırın istehsal olunduğu il",
+        "\"warm\"": "ilıq"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "arxa fon effekti təyin et",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Heç biri",
+        "\"rand\"": "(İxtiyari)",
+        "\"quads\"": "bucaqlar",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "Çevrələr",
+        "\"clouds\"": "Buludlar",
+        "\"color_cycle\"": "Rənglər",
+        "\"diamonds\"": "Almazlar",
+        "\"disco_ball\"": "disko topu",
+        "\"fireworks\"": "Fişənglər",
+        "\"flowers\"": "Güllər",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "böyüyən ulduzlar",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hipno",
+        "\"kaleidoscope\"": "Kaleydoskop",
+        "\"lasers\"": "Lazer Rəqs Mərtəbəsi",
+        "\"splatter\"": "Boya Sıçraması",
+        "\"rainbow\"": "Göy qurşağı",
+        "\"ripples_random\"": "nadir dalğalar",
+        "\"ripples\"": "dalğalar",
+        "\"snowflakes\"": "Qar",
+        "\"text\"": "Mahnl Adları",
+        "\"galaxy\"": "Boşluq",
+        "\"sparkles\"": "Parıltılar",
+        "\"spiral\"": "Spiral",
+        "\"disco\"": "Kvadratlar",
+        "\"squiggles\"": "Qıvrımlar",
+        "\"starburst\"": "Ulduz partlaması",
+        "\"stars\"": "Ulduzlar",
+        "\"music_wave\"": "dalğalar"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "Ağ və Qara",
+        "\"cool\"": "Sərin",
+        "\"electronic\"": "Elektronik",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "Dondurma",
+        "\"default\"": "Işıq",
+        "\"neon\"": "Neon",
+        "\"ocean\"": "okean",
+        "\"rainbow\"": "Göy qurşağı",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "Tropik",
+        "\"twinkling\"": "",
+        "\"vintage\"": "çaxırın istehsal olunduğu il",
+        "\"warm\"": "ilıq",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "{SPRITE} rəqs sürətini {SPEED} olaraq təyin edin",
+    "options": {
+      "SPEED": {
+        "4": "çox sürətli",
+        "2": "sürətli",
+        "1": "normal",
+        "0.5": "yavaş",
+        "0.25": "çox yavaş"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "{GROUP} rəqs sürətini {SPEED} olaraq təyin edin",
+    "options": {
+      "GROUP": {
+        "sprites": "bütün",
+        "\"ALIEN\"": "yadplanetlilər\n",
+        "\"BEAR\"": "Ayılar",
+        "\"CAT\"": "pişiklər",
+        "\"DOG\"": "itlər",
+        "\"DUCK\"": "ördəklər",
+        "\"FROG\"": "qurbağalar",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "Robotlar",
+        "\"SHARK\"": "Köpək balıqları",
+        "\"SLOTH\"": "tənbəl heyvanlar",
+        "\"UNICORN\"": "tək buynuzlu at"
+      },
+      "SPEED": {
+        "4": "çox sürətli",
+        "2": "sürətli",
+        "1": "normal",
+        "0.5": "yavaş",
+        "0.25": "çox yavaş"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "ön plan effekti təyin edin {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Heç biri",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "(İxtiyari)",
+        "\"bubbles\"": "Köpük",
+        "\"confetti\"": "konfeti (rəngli bəzəklər)",
+        "\"hearts_red\"": "Ürəklər",
+        "\"music_notes\"": "mahnı qeydləri",
+        "\"pineapples\"": "Ananaslar",
+        "\"pizzas\"": "pizzalar",
+        "\"smiling_poop\"": "Yut",
+        "\"rain\"": "Yağış",
+        "\"floating_rainbows\"": "Göy qurşağı",
+        "\"smile_face\"": "Gülüşlər",
+        "\"spotlight\"": "projektor",
+        "\"color_lights\"": "Səhnə İşıqları",
+        "\"raining_tacos\"": "Takos"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "ön plan effekti təyin edin {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Heç biri",
+        "\"rand\"": "(İxtiyari)",
+        "\"bubbles\"": "Köpük",
+        "\"hearts_colorful\"": "rəngli ürəklər",
+        "\"confetti\"": "konfeti (rəngli bəzəklər)",
+        "\"emojis\"": "emojilər",
+        "\"hearts_red\"": "Ürəklər",
+        "\"music_notes\"": "mahnı qeydləri",
+        "\"paint_drip\"": "Boya Damcısı",
+        "\"pineapples\"": "Ananaslar",
+        "\"pizzas\"": "pizzalar",
+        "\"smiling_poop\"": "Yut",
+        "\"rain\"": "Yağış",
+        "\"floating_rainbows\"": "Göy qurşağı",
+        "\"smile_face\"": "Gülüşlər",
+        "\"spotlight\"": "projektor",
+        "\"color_lights\"": "Səhnə İşıqları",
+        "\"exploding_stars\"": "Ulduz partlaması",
+        "\"raining_tacos\"": "Takos"
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "\nBədən Roll",
+        "\"clap_high\"": "\nYüksək Alqış",
+        "\"dab\"": "Dab",
+        "\"double_jam\"": "ikiqat eniş",
+        "\"drop\"": "Burax",
+        "\"floss\"": "ip",
+        "\"fresh\"": "təzə",
+        "\"clown\"": "Qənqnəm",
+        "\"kick\"": "Ulduz",
+        "\"this_or_that\"": "bu və ya o",
+        "\"thriller\"": "",
+        "\"rest\"": "Heç biri"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "SPRITE][0] {PROPERTY} parametrini {VAL} olaraq təyin edin",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"width\"": "enlik",
+        "\"height\"": "hündürlük",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "üfüqi vəziyyət",
+        "\"y\"": "şaquli vəziyyət"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "{GROUP} {PROPERTY} parametrini {VAL} olaraq təyin edin",
+    "options": {
+      "GROUP": {
+        "sprites": "bütün",
+        "\"ALIEN\"": "yadplanetlilər\n",
+        "\"BEAR\"": "Ayılar",
+        "\"CAT\"": "pişiklər",
+        "\"DOG\"": "itlər",
+        "\"DUCK\"": "ördəklər",
+        "\"FROG\"": "qurbağalar",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "Robotlar",
+        "\"SHARK\"": "Köpək balıqları",
+        "\"SLOTH\"": "tənbəl heyvanlar",
+        "\"UNICORN\"": "tək buynuzlu at"
+      },
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"width\"": "enlik",
+        "\"height\"": "hündürlük",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "üfüqi vəziyyət",
+        "\"y\"": "şaquli vəziyyət",
+        "\"tint\"": "Rəng"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"width\"": "enlik",
+        "\"height\"": "hündürlük",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "üfüqi vəziyyət",
+        "\"y\"": "şaquli vəziyyət",
+        "\"tint\"": "Rəng"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "{GROUP} [MÜLK] [1] randomizə",
+    "options": {
+      "GROUP": {
+        "sprites": "bütün",
+        "\"ALIEN\"": "yadplanetlilər\n",
+        "\"BEAR\"": "Ayılar",
+        "\"CAT\"": "pişiklər",
+        "\"DOG\"": "itlər",
+        "\"DUCK\"": "ördəklər",
+        "\"FROG\"": "qurbağalar",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "Robotlar",
+        "\"SHARK\"": "Köpək balıqları",
+        "\"SLOTH\"": "tənbəl heyvanlar",
+        "\"UNICORN\"": "tək buynuzlu at"
+      },
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"width\"": "enlik",
+        "\"height\"": "hündürlük",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "üfüqi vəziyyət",
+        "\"y\"": "şaquli vəziyyət",
+        "\"tint\"": "Rəng"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "{SPRITE} rəngini {VAL} olaraq təyin edin"
+  },
+  "Dancelab_setTintEach": {
+    "text": "{THIS} rəngini {VAL} olaraq təyin edin",
+    "options": {
+      "THIS": {
+        "sprites": "bütün",
+        "\"ALIEN\"": "yadplanetlilər\n",
+        "\"BEAR\"": "Ayılar",
+        "\"CAT\"": "pişiklər",
+        "\"DOG\"": "itlər",
+        "\"DUCK\"": "ördəklər",
+        "\"FROG\"": "qurbağalar",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "Robotlar",
+        "\"SHARK\"": "Köpək balıqları",
+        "\"SLOTH\"": "tənbəl heyvanlar",
+        "\"UNICORN\"": "tək buynuzlu at"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "{THIS} rəngini {VAL} olaraq təyin edin",
+    "options": {
+      "THIS": {
+        "sprites": "bütün",
+        "\"ALIEN\"": "yadplanetlilər\n",
+        "\"BEAR\"": "Ayılar",
+        "\"CAT\"": "pişiklər",
+        "\"DOG\"": "itlər",
+        "\"DUCK\"": "ördəklər",
+        "\"FROG\"": "qurbağalar",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "Robotlar",
+        "\"SHARK\"": "Köpək balıqları",
+        "\"SLOTH\"": "tənbəl heyvanlar",
+        "\"UNICORN\"": "tək buynuzlu at"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "{SPRITE} rəngini {VAL} olaraq təyin edin"
+  },
+  "Dancelab_setVisible": {
+    "text": "və {SPRITE} {VISIBILITY} üçün görünür",
+    "options": {
+      "VISIBILITY": {
+        "true": "görünən",
+        "false": "gözəgörünməz"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "{THIS} görünürlüğünü {VISIBILITY} olaraq təyin edin",
+    "options": {
+      "THIS": {
+        "sprites": "bütün",
+        "\"ALIEN\"": "yadplanetlilər\n",
+        "\"BEAR\"": "Ayılar",
+        "\"CAT\"": "pişiklər",
+        "\"DOG\"": "itlər",
+        "\"DUCK\"": "ördəklər",
+        "\"FROG\"": "qurbağalar",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "Robotlar",
+        "\"SHARK\"": "Köpək balıqları",
+        "\"SLOTH\"": "tənbəl heyvanlar",
+        "\"UNICORN\"": "tək buynuzlu at"
+      },
+      "VISIBILITY": {
+        "true": "görünən",
+        "false": "gözəgörünməz"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "{SPRITE} {RANGE}-dən sonra {PROPERTY} başlayır",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"width\"": "enlik",
+        "\"height\"": "hündürlük",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "üfüqi vəziyyət",
+        "\"y\"": "şaquli vəziyyət",
+        "\"tint\"": "Rəng"
+      },
+      "RANGE": {
+        "\"bass\"": "Bass",
+        "\"mid\"": "orta",
+        "\"treble\"": "üçqat"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "{GROUP} {RANGE} dən sonra [MÜLK] [1] başlayır",
+    "options": {
+      "GROUP": {
+        "sprites": "bütün",
+        "\"ALIEN\"": "yadplanetlilər\n",
+        "\"BEAR\"": "Ayılar",
+        "\"CAT\"": "pişiklər",
+        "\"DOG\"": "itlər",
+        "\"DUCK\"": "ördəklər",
+        "\"FROG\"": "qurbağalar",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "Robotlar",
+        "\"SHARK\"": "Köpək balıqları",
+        "\"SLOTH\"": "tənbəl heyvanlar",
+        "\"UNICORN\"": "tək buynuzlu at"
+      },
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"width\"": "enlik",
+        "\"height\"": "hündürlük",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "üfüqi vəziyyət",
+        "\"y\"": "şaquli vəziyyət",
+        "\"tint\"": "Rəng"
+      },
+      "RANGE": {
+        "\"bass\"": "Bass",
+        "\"mid\"": "orta",
+        "\"treble\"": "üçqat"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "{SPRITE} {RANGE} məkanında {PROPERTY}-ni dayandırır",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"width\"": "enlik",
+        "\"height\"": "hündürlük",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "üfüqi vəziyyət",
+        "\"y\"": "şaquli vəziyyət",
+        "\"direction\"": "hərəkət istiqaməti",
+        "\"tint\"": "Rəng"
+      },
+      "RANGE": {
+        "\"bass\"": "Bass",
+        "\"mid\"": "orta",
+        "\"treble\"": "üçqat"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "GROUP][0] {RANGE} dən sonra {PROPERTY} binasını dayandırın",
+    "options": {
+      "GROUP": {
+        "sprites": "bütün",
+        "\"ALIEN\"": "yadplanetlilər\n",
+        "\"BEAR\"": "Ayılar",
+        "\"CAT\"": "pişiklər",
+        "\"DOG\"": "itlər",
+        "\"DUCK\"": "ördəklər",
+        "\"FROG\"": "qurbağalar",
+        "\"MOOSE\"": "sığır",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "Robotlar",
+        "\"SHARK\"": "Köpək balıqları",
+        "\"SLOTH\"": "tənbəl heyvanlar",
+        "\"UNICORN\"": "tək buynuzlu at"
+      },
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"width\"": "enlik",
+        "\"height\"": "hündürlük",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "üfüqi vəziyyət",
+        "\"y\"": "şaquli vəziyyət",
+        "\"direction\"": "hərəkət istiqaməti",
+        "\"tint\"": "Rəng"
+      },
+      "RANGE": {
+        "\"bass\"": "Bass",
+        "\"mid\"": "orta",
+        "\"treble\"": "üçqat"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "tərcümə et",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "dalğalar",
+        "\"ripples\"": "dalğalar",
+        "\"ripples_random\"": "nadir dalğalar",
+        "\"quads\"": "bucaqlar",
+        "\"flowers\"": "Güllər",
+        "\"popsicles\"": "Meyvə dondurması",
+        "\"squiggles\"": "Qıvrımlar",
+        "\"growing_stars\"": "böyüyən ulduzlar",
+        "\"emojis\"": "emojilər",
+        "\"hearts_colorful\"": "Ürəklər",
+        "\"paint_drio\"": "Boya Damcısı",
+        "\"exploding_stars\"": "Ulduz partlaması",
+        "\"row_top\"": "üst sıra",
+        "\"row_bottom\"": "alt sıra",
+        "\"column_left\"": "sol sütun",
+        "\"column_right\"": "sağ sütun",
+        "\"diamond\"": "almaz",
+        "\"mural\"": "Divar",
+        "\"safari\"": "Safari",
+        "\"network\"": "şəbəkə",
+        "\"highway\"": "Magistral yol\n",
+        "\"stream\"": "Axın",
+        "\"tile\"": "Kafel",
+        "\"shadow\"": "kölgə",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "{KEY} basıldığında",
+    "options": {
+      "KEY": {
+        "\"up\"": "yuxarı",
+        "\"left\"": "sola",
+        "\"down\"": "aşağı",
+        "\"right\"": "sağa",
+        "\"space\"": "kosmos",
+        "\"enter\"": "daxil et",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "maksimum olanda",
+    "options": {
+      "RANGE": {
+        "0": "Bass",
+        "1": "orta",
+        "2": "üçqat"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "quraşdır"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "quraşdır"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "Macklemore - Bizi tuta bilməz",
+        "\"hammer\"": "MC Hammer - Buna toxuna bilməzsiniz.",
+        "\"peas\"": "hiss etdim"
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "limon suyu",
+        "3": "çörək soda",
+        "5": "hər ikisi"
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "{EFFECT} effekti elə",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Köpük",
+        "\"confetti\"": "konfeti (rəngli bəzəklər)",
+        "\"hearts\"": "ürəklər",
+        "\"emojis\"": "Xoşbəxt Emojilər",
+        "\"rain\"": "yağış",
+        "\"starburst\"": "Ulduz partlaması",
+        "\"glass\"": "Şüşə sındırmaq",
+        "\"twinkling\"": "parıldayan"
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "limon suyu",
+        "3": "çörək soda",
+        "5": "hər ikisi"
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "böyük",
+        "\"small\"": "kiçik"
+      },
+      "COLOR": {
+        "\"blue\"": "mavi",
+        "\"red\"": "qırmızı"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": "əlavə səkkiz"
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": ""
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": ""
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": ""
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": ""
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "aşağı",
+        "-0.5": "orta",
+        "-1": "yüksək"
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "oynat",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "boinq",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "köpük",
+        "'sound://category_collect/clicky_crunch.mp3'": "çatlamış",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "arfa",
+        "'sound://category_digital/jump_7.mp3'": "atıl",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "möcüzəli tilsim",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "pop",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "ulduz tozu",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "tonal vuruş",
+        "'sound://category_collect/trill_stings.mp3'": "titrək səs",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "parıldamaq"
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "kiçik",
+        "13": "orta",
+        "17": "böyük"
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "oyunçu",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "oyunçu",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "oyunçu",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "sprayt {SPRITE} başlayır {BEHAVIOR}"
+  },
+  "gamelab_addTarget": {
+    "text": "SPRITE][0] {TARGET} - {OPT} hədəfini alır",
+    "options": {
+      "OPT": {
+        "\"follow\"": "izlə",
+        "\"avoid\"": "yayın"
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "{N} {UNIT} da",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "saniyələr",
+        "\"frames\"": "çərçivə"
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": "hədəflərdən qaçınmaq"
+  },
+  "gamelab_beginCollectingData": {
+    "text": "{BREAK} dəyəri {VALUE} {LABEL} etiketi ilə data toplamağa başlayın"
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": "{SPRITE} {TARGET} üzərindən sıçrayır"
+  },
+  "gamelab_changePropBy": {
+    "text": "{SPRITE} {PROPERTY} ilə {VAL} dəyişin",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "x mövqeyi",
+        "\"y\"": "y mövqeyi",
+        "\"direction\"": "hərəkət istiqaməti",
+        "\"speed\"": "sürət"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION} {SPRITE1} {SPRITE2} toxunur",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "nə zaman",
+        "\"while\"": "hələ ki,"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "{SPRITE} kliklədikdə"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "sağa fırlanır",
+        "new Behavior(spinning_left, [])": "sola fırlanır",
+        "new Behavior(fluttering, [])": "çırpınan",
+        "new Behavior(jittering, [])": "titrəmək\n(hər hansı cihazın titrəməsi)",
+        "new Behavior(wobbling, [])": "titrəmə(titrəmək)",
+        "new Behavior(wandering, [])": "gəzən",
+        "new Behavior(patrolling, [])": "patrul",
+        "new Behavior(moving_west_and_looping, [])": "qərbə doğru hərəkət edin və dönün",
+        "new Behavior(moving_east_and_looping, [])": "şərqə doğru döngə hərəkəti",
+        "new Behavior(moving_north_and_looping, [])": "şimala doğru hərəkət və döngə",
+        "new Behavior(moving_south_and_looping, [])": "cənuba doğru hərəkət və döngü"
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "rəy bildir"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": ""
+  },
+  "gamelab_createNewSprite": {
+    "text": "yeni sprite hazırlayın\n {NAME} adlı\n kostyum ilə {COSTUME}\n {LOCATION} ünvanında\nCONTEXT TƏLƏB"
+  },
+  "gamelab_destroy": {
+    "text": "BUNU][0] silin"
+  },
+  "gamelab_draggable": {
+    "text": "sürüklənən olması"
+  },
+  "gamelab_drawLine": {
+    "text": "xətt çəkmək {COLOR} {LOC1} {LOC2}"
+  },
+  "gamelab_edgesDisplace": {
+    "text": "kənarlar {SPRITE}-nın hərəkətini maneə törədir"
+  },
+  "gamelab_everyInterval": {
+    "text": "təkrarla hər ",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "saniyələr",
+        "\"frames\"": "çərçivə"
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": "hədəfləri izləmək"
+  },
+  "gamelab_getAllSprites": {
+    "text": "bütün sprites"
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "x mövqeyi",
+        "\"y\"": "y mövqeyi",
+        "\"direction\"": "hərəkət istiqaməti",
+        "\"tint\"": "Rəng",
+        "\"speed\"": "sürət"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "bu",
+        "\"other\"": "digər"
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "{UNIT} ilə vaxt",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "saniyələr",
+        "\"frames\"": "çərçivə"
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": "{SPRITE} {LOCATION} yerə sürüşmək"
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "başlıq ekranını gizlət"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": "əgər {NUM} ={VAL}\n{STATEMENT}"
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": "{SPRITE} kostyumu {COSTUME}"
+  },
+  "gamelab_isKeyPressed": {
+    "text": "{KEY} sıxılır",
+    "options": {
+      "KEY": {
+        "\"up\"": "yuxarı",
+        "\"down\"": "aşağı",
+        "\"left\"": "sola",
+        "\"right\"": "sağa",
+        "\"space\"": "kosmos",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} kənarlara toxunur"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": "{SPRITE} {TARGET} nöqtəsinə toxunur"
+  },
+  "gamelab_jumpTo": {
+    "text": "tullan"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} {KEY} basıldı",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "nə zaman",
+        "\"while\"": "hələ ki,"
+      },
+      "KEY": {
+        "\"up\"": "yuxarı",
+        "\"down\"": "aşağı",
+        "\"left\"": "sola",
+        "\"right\"": "sağa",
+        "\"space\"": "kosmos",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": "şəbəkə şəklində spraytı tətrib et"
+  },
+  "gamelab_layoutSprites": {
+    "text": "forma {GROUP} {FORMAT} kimi",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "kənar",
+        "\"circle\"": "dairə",
+        "\"grid\"": "tor",
+        "\"top\"": "üst sıra",
+        "\"row\"": "sinif",
+        "\"bottom\"": "alt sıra",
+        "\"left\"": "sol sütun",
+        "\"column\"": "sütun",
+        "\"right\"": "sağ sütun"
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": "yer x: {X} y: {Y}"
+  },
+  "gamelab_locationModifier": {
+    "text": "[MÖVQE] 'nin {DISTANCE} piksellər {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "şimal",
+        "\"East\"": "şərq",
+        "\"South\"": "cənub",
+        "\"West\"": "qərb"
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "siçanın məkanı"
+  },
+  "gamelab_locationOf": {
+    "text": "{SPRITE} yeri"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "[RƏQƏQM[1] {ANIMATION_NAME} spritləri ilə {EFFECT} effekt yarat",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "partlayış",
+        "\"pop\"": "pop",
+        "\"rain\"": "yağış",
+        "\"spiral\"": "spiral"
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "{LOCATION} də yeni {ANIMATION_NAME} spraytı yarat"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "kənar",
+        "\"circle\"": "dairə",
+        "\"grid\"": "tor",
+        "\"top\"": "üst sıra",
+        "\"row\"": "sinif",
+        "\"bottom\"": "alt sıra",
+        "\"left\"": "sol sütun",
+        "\"column\"": "sütun",
+        "\"right\"": "sağ sütun"
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": "yeni {ANIMATION_NAME} spraytı {NUM} yarat"
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "mərmi yarat\n{LOCATION} dən {SPEED}  sürət ilə {DIRECTION} istiqamətində {ANIMATION_NAME} ",
+    "options": {
+      "DIRECTION": {
+        "270": "yuxarı",
+        "90": "aşağı",
+        "180": "sola",
+        "0": "sağa"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "yeni {SIZE}{COSTUME} sprayt {NUM} yarat",
+    "options": {
+      "SIZE": {
+        "100": "böyük",
+        "50": "orta",
+        "30": "kiçik"
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "{SPRITE} bax {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "sağa",
+        "\"left\"": "sola"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "siçanın məkanı"
+  },
+  "gamelab_moveBackward": {
+    "text": "{SPRITE} {DISTANCE} piksel arxaya hərəkət etdir."
+  },
+  "gamelab_moveForward": {
+    "text": "{SPRITE} {DISTANCE} piksel önə hərəkət etdir."
+  },
+  "gamelab_moveInDirection": {
+    "text": "{SPRITE} {DISTANCE} piksel {DIRECTION} ' də hərəkət etdir.",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "şimal",
+        "\"East\"": "şərq",
+        "\"South\"": "cənub",
+        "\"West\"": "qərb"
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": "{SPRITE} {DISTANCE} piksel {TARGET} tərəf hərəkət etdir."
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": "yuxarı və aşağı patrul"
+  },
+  "gamelab_playSound": {
+    "text": "oynat"
+  },
+  "gamelab_playSoundOptions": {
+    "text": "oynat",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "aksent",
+        "'sound://category_digital/boing_2.mp3'": "boinq",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "pop",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "parıldamaq",
+        "'sound://category_app/app_button_1.mp3'": "düymə",
+        "'sound://category_collect/clicky_crunch.mp3'": "çatlamış",
+        "'sound://category_swish/quick_swing.mp3'": "yellənmək",
+        "'sound://category_nature/summer_night_loop.mp3'": "yay gecəsi",
+        "'sound://category_background/ocean_waves.mp3'": "okean dalğaları",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "çimərlik dalğası",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "köpük",
+        "'sound://category_animals/bear.mp3'": "ayı",
+        "'sound://category_animals/cat.mp3'": "pişik",
+        "'sound://category_animals/cow.mp3'": "inək",
+        "'sound://category_animals/pig.mp3'": "donuz",
+        "'sound://category_animals/sheep.mp3'": "qoyun",
+        "'sound://category_animals/goat.mp3'": "keçi",
+        "'sound://category_animals/chicken.mp3'": "cücə",
+        "'sound://category_animals/rooster.mp3'": "xoruz",
+        "'sound://category_animals/elephant.mp3'": "fil",
+        "'sound://category_animals/dolphin.mp3'": "delfin",
+        "'sound://category_nature/thunderstorm_1.mp3'": "ildırım",
+        "'sound://category_animals/chick.mp3'": "cücə",
+        "'sound://category_animals/dog.mp3'": "it",
+        "'sound://category_animals/tiger.mp3'": "pələng",
+        "'sound://category_collect/trill_stings.mp3'": "titrək səs",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "arfa",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "kran",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "tonal vuruş",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "robotik tərcümə",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "ulduz tozu",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "əcnəbi gəmi",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "möcüzəli tilsim",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "seç",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "qəribə bas",
+        "'sound://category_digital/jump_7.mp3'": "atıl"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "oynat",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "Hava buynuzu",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "alqış",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "nəğmə",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "şənləndirmək, alqış",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "zərbə",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": "Fit"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "oynat",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "qara dəlik",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "güllə klasteri",
+        "'sound://category_space/Carina_SFX.mp3'": "karina",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "kassiopiya",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "cır dumanlığı",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "qalaktik mərkəz",
+        "'sound://category_space/Launch_SFX.mp3'": "işə salmaq",
+        "'sound://category_space/Lift_Off.mp3'": "qaldırmaq",
+        "'sound://category_space/Pillars_SFX.mp3'": "sütunlar",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "cənub halqası",
+        "'sound://category_space/Supernova_SFX.mp3'": "supernova",
+        "'sound://category_space/Tycho_SFX.mp3'": "",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": "burulğan qalaktikası"
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "işarə düymələri ilə hərəkət edin",
+        "new Behavior(driving_with_arrow_keys, [])": "işarə düymələri ilə hərəkət",
+        "draggable()": "sürüklənən olması"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "{SPRITE} {DIRECTION} ' ə tuşla",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "şimal",
+        "\"East\"": "şərq",
+        "\"South\"": "cənub",
+        "\"West\"": "qərb"
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "çap et"
+  },
+  "gamelab_randColor": {
+    "text": "ixtiyari rəng"
+  },
+  "gamelab_randomColor": {
+    "text": "ixtiyari rəng"
+  },
+  "gamelab_randomLocation": {
+    "text": "təsadüfi məkan"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "hər şeyi saxlayır"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "sprayt {SPRITE} dayanır {BEHAVIOR}"
+  },
+  "gamelab_removeTint": {
+    "text": "{THIS} rəngini sil"
+  },
+  "gamelab_repeatForever": {
+    "text": "təkrar et sonsuz"
+  },
+  "gamelab_resetTimer": {
+    "text": "oyunu təzdən başlat"
+  },
+  "gamelab_setAnimation": {
+    "text": "{THIS} kostyumu {ANIMATION} 'ə dəyiş"
+  },
+  "gamelab_setBackground": {
+    "text": "fon rəngini təyin edin {COLOR}"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "fonu {IMG} təyin edin",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "Mağara",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "şəhər",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "davamlı ot",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "məhkəmə",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "səhra",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "səhra yolu",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "təsərrüfat torpağı",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "sallanan ot",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "evin qarşısı",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "qalaksi",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "tor",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "mətbəx",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "qonaq otağı",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "çəmən",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "park mənzərəsi",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "şam ağacları",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "göy qurşağı",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "elmi fantastika",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "Futbol meydançası",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "mərhələ",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "ulduzlar",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "metro",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "günəş və göy qurşağı",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "günəş yağışları",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "tennis kortu",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "ağac adası",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "yeraltı",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "suyun altı",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "qış",
+        "undefined": "heç biri"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "fonu {IMG} təyin edin"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "yeni spritin varsayılan ölçüsünü {SIZE} olaraq təyin edin",
+    "options": {
+      "SIZE": {
+        "100": "böyük",
+        "75": "orta",
+        "50": "kiçik",
+        "25": "daha kiçik"
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "{EFFECT} effekti elə",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Köpük",
+        "\"confetti\"": "konfeti (rəngli bəzəklər)",
+        "\"hearts\"": "ürəklər",
+        "\"emojis\"": "Xoşbəxt Emojilər",
+        "\"rain\"": "yağış",
+        "\"starburst\"": "Ulduz partlaması",
+        "\"glass\"": "Şüşə sındırmaq",
+        "\"twinkling\"": "parıldayan"
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": "istifadəçidən {QUESTION} dəyişən {VAR} soruş"
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": "istifadəçidən {QUESTION} seçimlər {A}{B} ilə dəyişən {VAR} soruş"
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": "istifadəçidən {QUESTION} seçimlər {A}{B}{C} ilə dəyişən {VAR} soruş"
+  },
+  "gamelab_setProp": {
+    "text": "{SPRITE}{PROPERTY} {VAL} təyin et",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "x mövqeyi",
+        "\"y\"": "y mövqeyi",
+        "\"direction\"": "hərəkət istiqaməti",
+        "\"speed\"": "sürət"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "{SPRITE} {PROPERTY} {SIZE} təyin et",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ölçü"
+      },
+      "SIZE": {
+        "100": "böyük",
+        "75": "orta",
+        "50": "kiçik",
+        "25": "daha kiçik"
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "{SPRITE} {PROPERTY} {N} təyin edin",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"width\"": "enlik",
+        "\"height\"": "hündürlük"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "{SPRITE} sürətini {SIZE} təyin edin",
+    "options": {
+      "SIZE": {
+        "1": "çox gec",
+        "3": "yavaş",
+        "5": "normal",
+        "7": "sürətli",
+        "9": "çox tez"
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "{THIS}  rəngini dəyiş {COLOR}"
+  },
+  "gamelab_setupScoreboard": {
+    "text": "tablonu çək \n{SPRITE1COSTUME}xal{VAR1}{SPRITE2COSTUME}xal{VAR2}hədəf{SPRITE3COSTUME}"
+  },
+  "gamelab_setupSim": {
+    "text": ""
+  },
+  "gamelab_showTitleScreen": {
+    "text": "başlıq ekranını göstər {BREAK} başlıq {TITLE} rəng {SUBTITLE}"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION} {SPRITE} klikləndikdə",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "nə zaman",
+        "\"while\"": "hələ ki,"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": "{SPRITE} deyir {SPEECH}"
+  },
+  "gamelab_spriteSayTime": {
+    "text": "{SPRITE} düşünür {TEXT1} {NUM} saniyə ərzində "
+  },
+  "gamelab_spriteThink": {
+    "text": "{SPRITE} {SPEECH} düşünür"
+  },
+  "gamelab_spriteThinkTime": {
+    "text": "{SPRITE} düşünür {TEXT1} {NUM} saniyə ərzində"
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "{SPRITE} {THOUGHT} düşünür",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "Hmm...",
+        "\"Time to make friends with the sheep.\"": "",
+        "\"She'll never recognize me now.\"": "O artıq məni heç vaxt tanımayacaq.",
+        "\"This costume keeps me warm.\"": "Bu kostyum məni isti saxlayır.",
+        "\"I am actually a wolf.\"": "Əslində, mən canavaram."
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "{SPRITE} {THOUGHT} düşünür",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "Hmm...",
+        "\"I'm feeling sleepy.\"": "Özümü yuxulu hiss eləyirəm.",
+        "\"No one could ever beat me.\"": "Məni heç kim heç vaxt döyə bilməz.",
+        "\"I've done this race before.\"": "Mən bu yarışda əvvəllər iştirak etmişəm.",
+        "\"My feet are bigger than Turtle's feet.\"": "Mənim ayağım tısbağanın ayağından böyükdür."
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "{SPRITE} {THOUGHT} düşünür",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "Hmm...",
+        "\"I'm so hungry.\"": "Mən çox acam.",
+        "\"I'm a visitor in this town.\"": "Mən bu şəhərin ziyarətçisiyəm.",
+        "\"If we share, we'll all have something to eat. \"": "",
+        "\"I'll trick everyone into giving me their food.\"": ""
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": "{SPRITE} {TARGET} nöqtəsindən qaçmağa başlayır"
+  },
+  "gamelab_startFollowing": {
+    "text": "{SPRITE} {TARGET} nöqtəsini izləməyə başlayır"
+  },
+  "gamelab_startGliding": {
+    "text": "{SPRITE} sürüşməyə başlayır"
+  },
+  "gamelab_stopAvoiding": {
+    "text": "{SPRITE} digər spraytlardan qaçmağı dayandırır"
+  },
+  "gamelab_stopCollectingData": {
+    "text": "məlumatları toplamağı dayandır"
+  },
+  "gamelab_stopFollowing": {
+    "text": "{SPRITE} digər spraytları izləməyi dayandırır"
+  },
+  "gamelab_stopGliding": {
+    "text": "{SPRITE} sürüşməyi dayandırır"
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "başlayır",
+        "\"stops\"": "dayanır"
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": "yıxılma"
+  },
+  "gamelab_turn": {
+    "text": "döndər {SPRITE} {DIRECTION} {N} dərəcə",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "sağa",
+        "\"left\"": "sola"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": "başlıq ekranını göstər {BREAK} başlıq {TITLE} rəng {COLOR}"
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": "bütün əmrlərə cavab verəndə"
+  },
+  "gamelab_whenDownArrow": {
+    "text": "aşağı ox basılanda"
+  },
+  "gamelab_whenKey": {
+    "text": "{KEY} basıldığında",
+    "options": {
+      "KEY": {
+        "\"up\"": "yuxarı",
+        "\"down\"": "aşağı",
+        "\"left\"": "sola",
+        "\"right\"": "sağa",
+        "\"space\"": "kosmos",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "sol ox basılanda"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": "cavablananda"
+  },
+  "gamelab_whenRightArrow": {
+    "text": "sağ ox basılanda"
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": "yaradılanda"
+  },
+  "gamelab_whenTouching": {
+    "text": "toxunanda"
+  },
+  "gamelab_whenUpArrow": {
+    "text": "yuxarı ox basılanda"
+  },
+  "gamelab_whileDownArrow": {
+    "text": "aşağı ox basılanda"
+  },
+  "gamelab_whileKey": {
+    "text": " {KEY} basıldıqda",
+    "options": {
+      "KEY": {
+        "\"up\"": "yuxarı",
+        "\"down\"": "aşağı",
+        "\"left\"": "sola",
+        "\"right\"": "sağa",
+        "\"space\"": "kosmos",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "sol ox basılarkən"
+  },
+  "gamelab_whileRightArrow": {
+    "text": "sağ ox basılarkən"
+  },
+  "gamelab_whileTouching": {
+    "text": "toxunarkən"
+  },
+  "gamelab_whileUpArrow": {
+    "text": "yuxarı ox basılarkən"
+  },
+  "gamelab_withPercentChance": {
+    "text": "əgər {NUM}% şans\n{STATEMENT}"
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": " {NUM} şans\n {STATEMENT}",
+    "options": {
+      "NUM": {
+        "90": "çox yüksək",
+        "75": "yüksək",
+        "50": "yarı-yarıya",
+        "25": "aşağı",
+        "10": "çox aşağı"
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": "x koordinatı"
+  },
+  "gamelab_yLocationOf": {
+    "text": "y koordinatı"
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "{GROUP} dəyişdir hər bir {N} ölçüləri \narasında {MOVE1} and {MOVE2}",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "\nBədən Roll",
+        "MOVES.ClapHigh": "\nYüksək Alqış",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "ikiqat eniş",
+        "MOVES.Drop": "Burax",
+        "MOVES.Floss": "ip",
+        "MOVES.Fresh": "təzə",
+        "MOVES.Clown": "Qənqnəm",
+        "MOVES.Kick": "Ulduz",
+        "MOVES.ThisOrThat": "bu və ya o",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Heç biri"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "\nBədən Roll",
+        "MOVES.ClapHigh": "\nYüksək Alqış",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "ikiqat eniş",
+        "MOVES.Drop": "Burax",
+        "MOVES.Floss": "ip",
+        "MOVES.Fresh": "təzə",
+        "MOVES.Clown": "Qənqnəm",
+        "MOVES.Kick": "Ulduz",
+        "MOVES.ThisOrThat": "bu və ya o",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Heç biri"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "(Növbəti)",
+        "\"prev\"": "(Əvvəlki)",
+        "\"rand\"": "(İxtiyari)",
+        "MOVES.Roll": "\nBədən Roll",
+        "MOVES.ClapHigh": "\nYüksək Alqış",
+        "MOVES.Dab": "Dab",
+        "MOVES.DoubleJam": "ikiqat eniş",
+        "MOVES.Drop": "Burax",
+        "MOVES.Floss": "ip",
+        "MOVES.Fresh": "təzə",
+        "MOVES.Clown": "Qənqnəm",
+        "MOVES.Kick": "Ulduz",
+        "MOVES.ThisOrThat": "bu və ya o",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Heç biri"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "{GROUP}{PROPERTY} -i {VAL} qədər dəyiş",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"width\"": "enlik",
+        "\"height\"": "hündürlük",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "üfüqi vəziyyət",
+        "\"y\"": "şaquli vəziyyət"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "mərkəz",
+        "{x: 200, y: 100}": "yuxarı ",
+        "{x: 200, y: 300}": "aşağı",
+        "{x: 100, y: 200}": "sola",
+        "{x: 300, y: 200}": "sağa",
+        "{x: 100, y: 100}": "yuxarı sol",
+        "{x: 300, y: 100}": "yuxarı sağ",
+        "{x: 100, y: 300}": "aşağı sol",
+        "{x: 300, y: 300}": "aşağı sağ",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "təsadüfi"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "{N} yeni {COSTUME} etmək\n{LAYOUT} ilə",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "on bir",
+        "12": "on iki",
+        "13": "on üç",
+        "14": "on dörd",
+        "15": "on beş",
+        "16": "on altı",
+        "17": "on yeddi",
+        "18": "on səkkiz",
+        "19": "19",
+        "20": "iyirmi",
+        "21": "21",
+        "22": "22",
+        "23": "23\n",
+        "24": "24",
+        "25": "25",
+        "26": "26",
+        "27": "27",
+        "28": "28",
+        "29": "29",
+        "30": "30",
+        "31": "31\n",
+        "32": "32",
+        "33": "33",
+        "34": "34",
+        "35": "35",
+        "36": "36",
+        "37": "37",
+        "38": "38",
+        "39": "39",
+        "40": "40"
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "kənar",
+        "\"inner\"": "kvadratın içərisində ",
+        "\"diamond\"": "almaz",
+        "\"circle\"": "dairə",
+        "\"grid\"": "tor",
+        "\"top\"": "üst sıra",
+        "\"row\"": "sinif",
+        "\"bottom\"": "alt sıra",
+        "\"left\"": "sol sütun",
+        "\"column\"": "sütun",
+        "\"right\"": "sağ sütun",
+        "\"x\"": "çarpaz xaç",
+        "\"plus\"": "üstəgəl",
+        "\"spiral\"": "spiral",
+        "\"infinity\"": "sonsuz xətt",
+        "\"random\"": "təsadüfi"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "arxa fon effekti təyin et",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Heç biri",
+        "\"rand\"": "(İxtiyari)",
+        "\"quads\"": "bucaqlar",
+        "\"disco_ball\"": "disko topu",
+        "\"fireworks\"": "Fişənglər",
+        "\"growing_stars\"": "böyüyən ulduzlar",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hipno",
+        "\"kaleidoscope\"": "Kaleydoskop",
+        "\"lasers\"": "Lazer Rəqs Mərtəbəsi",
+        "\"splatter\"": "Boya Sıçraması",
+        "\"snowflakes\"": "Qar",
+        "\"squiggles\"": "Qıvrımlar",
+        "\"galaxy\"": "Boşluq",
+        "\"sparkles\"": "Parıltılar",
+        "\"spiral\"": "Spiral",
+        "\"stars\"": "Ulduzlar"
+      },
+      "PALETTE": {
+        "\"rave\"": "Ağ və Qara",
+        "\"cool\"": "Sərin",
+        "\"electronic\"": "Elektronik",
+        "\"iceCream\"": "Dondurma",
+        "\"default\"": "Işıq",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropik",
+        "\"vintage\"": "çaxırın istehsal olunduğu il",
+        "\"warm\"": "ilıq"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "{GROUP} {PROPERTY} parametrini {VAL} olaraq təyin edin",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"width\"": "enlik",
+        "\"height\"": "hündürlük",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "üfüqi vəziyyət",
+        "\"y\"": "şaquli vəziyyət",
+        "\"tint\"": "Rəng"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "{GROUP} [MÜLK] [1] randomizə",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"width\"": "enlik",
+        "\"height\"": "hündürlük",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "üfüqi vəziyyət",
+        "\"y\"": "şaquli vəziyyət",
+        "\"tint\"": "Rəng"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "sprayt {SPRITE} başlayır {BEHAVIOR}"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "x mövqeyi",
+        "\"y\"": "y mövqeyi",
+        "\"direction\"": "hərəkət istiqaməti"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "yuxarı ",
+        "{x: 200, y: 300}": "aşağı",
+        "{x: 100, y: 200}": "sola",
+        "{x: 300, y: 200}": "sağa",
+        "{x: 200, y: 200}": "mərkəz",
+        "{x: 100, y: 100}": "yuxarı sol",
+        "{x: 300, y: 100}": "yuxarı sağ",
+        "{x: 100, y: 300}": "aşağı sol",
+        "{x: 300, y: 300}": "aşağı sağ",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "Təsadüf"
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "x mövqeyi",
+        "\"y\"": "y mövqeyi",
+        "\"direction\"": "hərəkət istiqaməti"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": "{SPRITE} indi {BEHAVIOR}"
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "ixtiyari rəng"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "sprayt {SPRITE} dayanır {BEHAVIOR}"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "şəhər",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "davamlı ot",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "səhra yolu",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "təsərrüfat torpağı",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "sallanan ot",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "evin qarşısı",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "mətbəx",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "qonaq otağı",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "çəmən",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "park mənzərəsi",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "şam ağacları",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "Futbol meydançası",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "mərhələ",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "metro",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "günəş və göy qurşağı",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "günəş yağışları",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "tennis kortu",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "ağac adası",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "yeraltı"
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ölçü",
+        "\"rotation\"": "fırlanma",
+        "\"x\"": "x mövqeyi",
+        "\"y\"": "y mövqeyi",
+        "\"direction\"": "hərəkət istiqaməti"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "sağa",
+        "\"left\"": "sola"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "yuxarı",
+        "\"below\"": "aşağıda"
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "yeni {COSTUME} sprayt {LOCATION} yerində",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "yuxarı ",
+        "{x: 200, y: 300}": "aşağı",
+        "{x: 100, y: 200}": "sola",
+        "{x: 300, y: 200}": "sağa",
+        "{x: 200, y: 200}": "mərkəz",
+        "{x: 100, y: 100}": "yuxarı sol",
+        "{x: 300, y: 100}": "yuxarı sağ",
+        "{x: 100, y: 300}": "aşağı sol",
+        "{x: 300, y: 300}": "aşağı sağ",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "Təsadüf"
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "{SPRITE} kliklədikdə"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "{KEY} basıldığında",
+    "options": {
+      "KEY": {
+        "\"up\"": "yuxarıya ox",
+        "\"down\"": "aşağıya ox",
+        "\"left\"": "sola ox",
+        "\"right\"": "sağa ox",
+        "\"space\"": "boşluq",
+        "\"w\"": "Qərb",
+        "\"a\"": "A ",
+        "\"s\"": "Cənub",
+        "\"d\"": "D "
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "yuxarıya ox",
+        "\"down\"": "aşağıya ox",
+        "\"left\"": "sola ox",
+        "\"right\"": "sağa ox",
+        "\"space\"": "boşluq",
+        "\"w\"": "Qərb",
+        "\"a\"": "A ",
+        "\"s\"": "Cənub",
+        "\"d\"": "D "
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": "siçan basılanda"
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "yuxarıya ox",
+        "\"down\"": "aşağıya ox",
+        "\"left\"": "sola ox",
+        "\"right\"": "sağa ox",
+        "\"space\"": "boşluq"
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "limon suyu",
+        "3": "çörək soda",
+        "5": "hər ikisi"
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "limon suyu",
+        "3": "çörək soda",
+        "5": "hər ikisi"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "bərk",
+        "new Behavior(liquid, [])": "maye",
+        "new Behavior(wandering, [])": "qaz"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "bərk hissəcik ",
+        "\"liquid\"": "maye hissəcik",
+        "\"gas\"": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "bərk hissəcik ",
+        "\"liquid\"": "maye hissəcik",
+        "\"gas\"": ""
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "{BRUSH} çərçivə təyin edin",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "bambuk",
+        "\"beaded\"": "muncuqlu",
+        "\"brick\"": "kərpic",
+        "\"decorative\"": "dekotariv",
+        "\"donuts\"": "Donutlar",
+        "\"fire\"": "yanğın",
+        "\"flowers\"": "güllər",
+        "\"gilded\"": "zərli",
+        "\"hearts\"": "ürəklər",
+        "\"iceCream\"": "Dondurma",
+        "\"leaves\"": "yarpaqlar",
+        "\"metal\"": "dəmir çərçivə",
+        "\"pawPrints\"": "pəncə izləri",
+        "\"rainbow\"": "göy qurşağı",
+        "\"stars\"": "ulduzlar",
+        "\"swirls\"": "fırlanmalar",
+        "\"waves\"": "dalğalar",
+        "\"wood\"": "taxta çərçivə",
+        "\"zigzag\"": "ziq-zaq"
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": "sətir yaradın {LINE}"
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": "mətni animasiya et"
+  },
+  "Poetry_destroy": {
+    "text": "{ANIMATION_NAME} yığışdır"
+  },
+  "Poetry_glideTo": {
+    "text": "{SPRITE} {LOCATION} yerə sürüşmək"
+  },
+  "Poetry_hideText": {
+    "text": "mətni gizlət"
+  },
+  "Poetry_makeBurst": {
+    "text": "[RƏQƏQM[1] {ANIMATION_NAME} spritləri ilə {EFFECT} effekt yarat",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "partlayış",
+        "\"pop\"": "pop",
+        "\"rain\"": "yağış",
+        "\"spiral\"": "spiral"
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "{LOCATION} də yeni {ANIMATION_NAME} spraytı yarat"
+  },
+  "Poetry_makeNumSprites": {
+    "text": "yeni {ANIMATION_NAME} spraytı {NUM} yarat"
+  },
+  "Poetry_playMusic": {
+    "text": "{SOUND} oynat",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "parlaq",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "mülayim",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "tonqal",
+        "\"sound://category_nature/rain_loop.mp3\"": "çiskin",
+        "\"sound://category_background/fire_burning.mp3\"": "ocaq başı",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "meşə",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "arfa",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "perili",
+        "\"sound://category_background/inside_plane.mp3\"": "vızıltı",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "hədəf",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "gecə",
+        "\"sound://category_background/ocean_waves.mp3\"": "okean",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "yağışlı",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "yağış meşələri\n",
+        "\"sound://category_background/repitition.mp3\"": "sürən",
+        "\"sound://category_background/wavering_wind.mp3\"": "yuxulu",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "yavaş",
+        "\"sound://category_background/waterfall.mp3\"": "şəlalə"
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "oynat",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "zəng",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "fasilə",
+        "\"sound://category_digital/boing_2.mp3\"": "boinq",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "köpük",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "laqqırtı",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "söndür",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "kəsilir",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "çırpınan",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "atıl",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "işıq",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "puf",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "axtar",
+        "\"sound://category_background/typewriter.mp3\"": "yazı maşını",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "canlı",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "uduş",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "burulğan",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": "külək cingiltisi"
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": "müəllifi təyin et {AUTHOR}"
+  },
+  "Poetry_setBackground": {
+    "text": "fon rəngini {COLOR} təyin edin"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "arxafon effekti təyin et",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "Çiçəkləmə",
+        "\"bubbles\"": "Köpük",
+        "\"clouds\"": "buludlu",
+        "\"confetti\"": "konfeti (rəngli bəzəklər)",
+        "\"darkCircles\"": "çökmə\nyoxa çıxma",
+        "\"fadeColors\"": "donmuş",
+        "\"hearts\"": "ürəklər",
+        "\"space\"": "Boşluq",
+        "\"rain\"": "yağış",
+        "\"ripples\"": "Dalğalanma",
+        "\"colors\"": "Rənglər",
+        "\"stars\"": "Ulduzlar",
+        "\"squiggles\"": "dalğalı"
+      },
+      "PALETTE": {
+        "\"autumn\"": "Payız",
+        "\"sunrise\"": "Şəfəq",
+        "\"sunset\"": "Alacakaranlıq",
+        "\"grayscale\"": "Boz",
+        "\"ocean\"": "okean",
+        "\"rainbow\"": "göy qurşağı",
+        "\"roses\"": "Rozalar",
+        "\"sky\"": "Səma",
+        "\"spring\"": "yaz",
+        "\"summer\"": "Yay\n",
+        "\"winter\"": "qış"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "fonu {IMG} təyin edin"
+  },
+  "Poetry_setFont": {
+    "text": "şrifti {FONT} təyin edin",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "Arial",
+        "\"Arial Black\"": "Arial Qara",
+        "\"Courier\"": "Kuryer",
+        "\"Cursive\"": "Xətt",
+        "\"Impact\"": "Təsir",
+        "\"Georgia\"": "Gürcüstan",
+        "\"Times\"": "Vaxtlar"
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": "mətnin rəngini {FILL} təyin edin"
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "{EFFECT} effekti elə",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Köpük",
+        "\"confetti\"": "konfeti (rəngli bəzəklər)",
+        "\"hearts\"": "ürəklər",
+        "\"emojis\"": "Xoşbəxt Emojilər",
+        "\"rain\"": "yağış",
+        "\"starburst\"": "Ulduz partlaması",
+        "\"glass\"": "Şüşə sındırmaq",
+        "\"twinkling\"": "parıldayan"
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": "{SPRITE} ölçüsünü {VAL} təyin edin"
+  },
+  "Poetry_setTextEffect": {
+    "text": "mətn effekti təyin et",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "yoxa çıxmaq",
+        "\"flyLeft\"": "soldan uç",
+        "\"flyRight\"": "sağdan uç",
+        "\"flyTop\"": "yuxarıdan uç",
+        "\"flyBottom\"": "aşağıdan uç",
+        "\"typewriter\"": "yazı maşını"
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": "başlıq təyin et"
+  },
+  "Poetry_startBehavior": {
+    "text": "sprayt {ANIMATION_NAME} başlayır {BEHAVIOR} ",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "çırpınan",
+        "\"growing\"": "böyüyən",
+        "\"jittering\"": "titrəmək\n(hər hansı cihazın titrəməsi)",
+        "\"moving_north_and_looping\"": "şimala hərəkət",
+        "\"moving_south_and_looping\"": "cənuba hərəkət",
+        "\"moving_east_and_looping\"": "şərqə hərəkət",
+        "\"moving_west_and_looping\"": "qərbə hərəkət",
+        "\"shrinking\"": "kiçilmək\n(ölçüdə və ya miqdarda kiçik olmaq)",
+        "\"spinning_left\"": "sola fırlanır",
+        "\"spinning_right\"": "sağa fırlanır",
+        "\"swimming_left_and_right\"": "üzmə",
+        "\"wandering\"": "gəzən",
+        "\"wobbling\"": "titrəmə(titrəmək)"
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "sprayt {ANIMATION_NAME} dayandırır {BEHAVIOR}",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "çırpınan",
+        "\"growing\"": "böyüyən",
+        "\"jittering\"": "titrəmək\n(hər hansı cihazın titrəməsi)",
+        "\"moving_north_and_looping\"": "şimala hərəkət",
+        "\"moving_south_and_looping\"": "cənuba hərəkət",
+        "\"moving_east_and_looping\"": "şərqə hərəkət",
+        "\"moving_west_and_looping\"": "qərbə hərəkət",
+        "\"shrinking\"": "kiçilmək\n(ölçüdə və ya miqdarda kiçik olmaq)",
+        "\"spinning_left\"": "sola fırlanır",
+        "\"spinning_right\"": "sağa fırlanır",
+        "\"swimming_left_and_right\"": "üzmə",
+        "\"wandering\"": "gəzən",
+        "\"wobbling\"": "titrəmə(titrəmək)",
+        "\"all\"": "bütün davranışlar"
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "{N} görsəndikdə",
+    "options": {
+      "N": {
+        "0": "???",
+        "1": "",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "on bir",
+        "12": "on iki",
+        "13": "on üç",
+        "14": "on dörd",
+        "15": "on beş"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "sağa fırlanır",
+        "new Behavior(spinning_left, [])": "sola fırlanır",
+        "new Behavior(fluttering, [])": "çırpınan",
+        "new Behavior(jittering, [])": "titrəmək\n(hər hansı cihazın titrəməsi)",
+        "new Behavior(wobbling, [])": "titrəmə(titrəmək)",
+        "new Behavior(wandering, [])": "gəzən",
+        "new Behavior(patrolling, [])": "patrul"
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "başlayır",
+        "\"stops\"": "dayanır"
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": ""
+  },
+  "binary_drawBinScreen": {
+    "text": "ekranı çəkin\n{B1}\n{B2}\n{B3}\n{B4}\n{B5}\n{B6}\n{B7}\n{B8}"
+  },
+  "binary_drawDec": {
+    "text": ""
+  },
+  "binary_drawPixelHere": {
+    "text": "pikseli {VAL} təyin edin",
+    "options": {
+      "VAL": {
+        "1": "yanılı",
+        "0": "sönülü",
+        "\"toggle\"": "keçmək"
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": ""
+  },
+  "binary_goTo": {
+    "text": "{LOC} keç"
+  },
+  "binary_goToHome": {
+    "text": "yuxarı sola tullanmaq"
+  },
+  "binary_gridSize": {
+    "text": ""
+  },
+  "binary_move": {
+    "text": "{DIR} köçür",
+    "options": {
+      "DIR": {
+        "\"up\"": "yuxarı",
+        "\"down\"": "aşağı",
+        "\"left\"": "sola",
+        "\"right\"": "sağa"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "{KEY} basıldığında",
+    "options": {
+      "KEY": {
+        "\"up\"": "yuxarı",
+        "\"down\"": "aşağı",
+        "\"left\"": "sola",
+        "\"right\"": "sağa",
+        "\"space\"": "kosmos",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "əgər yol {DIR}\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "irəli",
+        "'right'": "sağa",
+        "'left'": "sola"
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "mavi mərcan",
+        "'redCoralBlock'": "qırmızı mərcan",
+        "'sand'": "qum",
+        "'wool_blue'": "dərin su",
+        "'planksOak'": "palıd odunları",
+        "'seaLantern'": "dəniz fənəri"
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "",
+    "options": {
+      "TYPE": {
+        "'sand'": "qum",
+        "'darkPrismarine'": "tünd prizmarin",
+        "'seaLantern'": "dəniz fənəri"
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "irəli get"
+  },
+  "craft_placeBlock": {
+    "text": "{blockType} yerləşdir",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "soyulmuş palıd",
+        "\"strippedDarkOak\"": "soyulmuş tünd palıd",
+        "\"stoneBricks\"": "daş kərpic",
+        "\"mossyStoneBricks\"": "yosunlu daş kərpic\n",
+        "\"crackedStoneBricks\"": "qırılmış daş kərpicləri",
+        "\"chiseledStoneBricks\"": "dekorativ daş kərpicləri",
+        "\"blueCoralBlock\"": "mavi mərcan bloku",
+        "\"pinkCoralBlock\"": "çəhrayı mərcan bloku\n",
+        "\"magentaCoralBlock\"": "magenta mərcan bloku",
+        "\"redCoralBlock\"": "qırmızı mərcan bloku\n",
+        "\"yellowCoralBlock\"": "sarı mərcan bloku\n",
+        "\"blueDeadCoralBlock\"": "mavi ölü mərcan bloku",
+        "\"pinkDeadCoralBlock\"": "",
+        "\"magentaDeadCoralBlock\"": "",
+        "\"readDeadCoralBlock\"": "",
+        "\"yellowDeadCoralBlock\"": "",
+        "\"prismarine\"": "prismarine",
+        "\"darkPrismarine\"": "tünd prizmarin",
+        "\"seaLantern\"": "dəniz fənəri",
+        "\"packedIce\"": "dolu buz",
+        "\"blueIce\"": "mavi buz\n",
+        "\"blackConcrete\"": "qara beton\n",
+        "\"seaGrass\"": "dəniz otu",
+        "\"kelp\"": "yosun",
+        "\"polishedGranite\"": "cilalanmış qranit"
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "prizmarin qoyun"
+  },
+  "craft_placeTorch": {
+    "text": "məşəl yerləşdir"
+  },
+  "craft_repeatUntilConduit": {
+    "text": ""
+  },
+  "craft_repeatUntilGoal": {
+    "text": "məqsədə çatana kimi təkrar edin\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "",
+        "\"dolphin\"": "delfin",
+        "\"salmon\"": "qızıl balıq",
+        "\"seaTurtle\"": "dəniz tısbağası",
+        "\"squid\"": "kalamar",
+        "\"tropicalFish\"": "tropik balığı"
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "{DIR} döndər",
+    "options": {
+      "DIR": {
+        "right": "sağa",
+        "left": "sola"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": "tutmaq"
+  },
+  "ecosystems_eat": {
+    "text": "yemək"
+  },
+  "ecosystems_goldilocks": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "çox",
+        "\"just right\"": "yalnız doğru",
+        "\"too little\"": "çox az"
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "Üst",
+        "{x1:0, x2:400, y1:150, y2:250}": "Orta",
+        "{x1:0, x2:400, y1:0, y2:200}": "Aşağı"
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": "başlıqları təmizlə"
+  },
+  "storylab_printText": {
+    "text": "çap et"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "{EFFECT} effekti elə",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Köpük",
+        "\"confetti\"": "konfeti (rəngli bəzəklər)",
+        "\"hearts\"": "ürəklər",
+        "\"rain\"": "yağış",
+        "\"starburst\"": "Ulduz partlaması",
+        "\"twinkling\"": "parıldayan"
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": ""
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": ""
+  },
+  "transformers_playSoundOptions": {
+    "text": "oynat",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": ""
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "bütün spritlərin ölçüsünü {SIZE} olaraq təyin edin",
+    "options": {
+      "SIZE": {
+        "0.50": "kiçik",
+        "0.75": "orta",
+        "1.00": "böyük",
+        "2.00": "əlavə böyük",
+        "0": "təsadüfi"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "{SPRITE} ölçüsünü {SIZE} olaraq təyin edin",
+    "options": {
+      "SIZE": {
+        "0.50": "kiçik",
+        "0.75": "orta",
+        "1.00": "böyük",
+        "2.00": "əlavə böyük",
+        "0": "təsadüfi"
+      }
+    }
+  }
+}

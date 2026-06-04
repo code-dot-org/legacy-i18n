@@ -1,0 +1,84 @@
+{
+  "no-NO": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "20-timers introduksjonskurs"
+        },
+        "algebra": {
+          "display_name": "Datavitenskap i Algebra"
+        },
+        "allthethingscourse": {
+          "display_name": "allthethingscourse"
+        },
+        "artist": {
+          "display_name": "Kunstner"
+        },
+        "course1": {
+          "display_name": "Kurs 1"
+        },
+        "course2": {
+          "display_name": "Kurs 2"
+        },
+        "course3": {
+          "display_name": "Kurs 3"
+        },
+        "course4": {
+          "display_name": "Kurs 4"
+        },
+        "csd": {
+          "display_name": "Informatikkoppdagelser"
+        },
+        "csp": {
+          "display_name": "Informatikkprinsipper"
+        },
+        "edit-code": {
+          "display_name": "Rediger kode"
+        },
+        "flappy": {
+          "display_name": "Flappy kode"
+        },
+        "frozen": {
+          "display_name": "Kode med Anna og Elsa"
+        },
+        "gumball": {
+          "display_name": "Gumball Spill-lab"
+        },
+        "hero": {
+          "display_name": "Minecraft: Heltens reise"
+        },
+        "hourofcode": {
+          "description": "Prøv grunnleggende informatikk med figurene fra Angry Birds, planter mot zombies og Scrat fra Istid!",
+          "display_name": "Klassisk labyrint"
+        },
+        "iceage": {
+          "display_name": "Istid Spill-lab"
+        },
+        "infinity": {
+          "display_name": "Disney Infinity Spill-Lab"
+        },
+        "jigsaw": {
+          "display_name": "Puslespill"
+        },
+        "mc": {
+          "display_name": "Minecraft-eventyrer"
+        },
+        "minecraft": {
+          "display_name": "Minecraft-designer"
+        },
+        "playlab": {
+          "display_name": "Spill-lab"
+        },
+        "soccer": {
+          "display_name": "fotball"
+        },
+        "starwars": {
+          "display_name": "Star Wars: Bygg en galakse med kode (JavaScript)"
+        },
+        "step": {
+          "display_name": "Trinn"
+        }
+      }
+    }
+  }
+}

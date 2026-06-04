@@ -1,0 +1,261 @@
+{
+  "sq-AL": {
+    "data": {
+      "reference_guides": {
+        "csd-2022/accuracy-in-ai-lab": {
+          "display_name": "Saktësia në Al Lab"
+        },
+        "csd-2022/animation-tab": {
+          "display_name": "Tabela e animacionit"
+        },
+        "csd-2022/app-lab": {
+          "display_name": "Laboratori i Aplikacioneve"
+        },
+        "csd-2022/applab-overview": {
+          "display_name": "Përmbledhje"
+        },
+        "csd-2022/body-styling": {
+          "display_name": "Stilimi i trupit"
+        },
+        "csd-2022/classes": {
+          "display_name": "Klasat"
+        },
+        "csd-2022/color-lights": {
+          "display_name": "Dritat me ngjyra"
+        },
+        "csd-2022/creating-a-survey": {
+          "display_name": "Krijimi i një formulari"
+        },
+        "csd-2022/css": {
+          "display_name": "CSS"
+        },
+        "csd-2022/css-overview": {
+          "display_name": "Përmbledhje"
+        },
+        "csd-2022/design-mode": {
+          "display_name": "dan is a masive dick- "
+        },
+        "csd-2022/for-loops": {
+          "display_name": "Për Ciklet"
+        },
+        "csd-2022/functions": {
+          "display_name": "funksione"
+        },
+        "csd-2022/game-lab": {
+          "display_name": "Game Lab"
+        },
+        "csd-2022/game-lab-overview": {
+          "display_name": "Përmbledhje"
+        },
+        "csd-2022/html": {
+          "display_name": "HTML"
+        },
+        "csd-2022/html-overview": {
+          "display_name": "Përmbledhje"
+        },
+        "csd-2022/importing-a-model-in-app-lab": {
+          "display_name": "Importimi i një modeli në App Lab"
+        },
+        "csd-2022/javascript": {
+          "display_name": "JavaScript"
+        },
+        "csd-2022/javascript-overview": {
+          "display_name": "Përmbledhje"
+        },
+        "csd-2022/lists": {
+          "display_name": "Listat"
+        },
+        "csd-2022/maker-toolkit": {
+          "display_name": "Paketa e veglave të krijuesit"
+        },
+        "csd-2022/maker-toolkit-overview": {
+          "display_name": "Përmbledhje"
+        },
+        "csd-2022/other": {
+          "display_name": "Të tjera/ë"
+        },
+        "csd-2022/other-overview": {
+          "display_name": "Përmbledhje"
+        },
+        "csd-2022/patterns-overview": {
+          "display_name": "Përmbledhje"
+        },
+        "csd-2022/selecting-a-label": {
+          "display_name": "Përzgjedhja e një etikete"
+        },
+        "csd-2022/selecting-features": {
+          "display_name": "Përzgjedhja e Veçorive"
+        },
+        "csd-2022/sprites": {
+          "display_name": "Sprites"
+        },
+        "csd-2022/style-sheets": {
+          "display_name": "Fletët e stilimit"
+        },
+        "csd-2022/taking-input-with-getproperty": {
+          "display_name": "Marrja e inputit me getProperty"
+        },
+        "csd-2022/text-properties": {
+          "display_name": "Tiparet e tekstit"
+        },
+        "csd-2022/using-data-with-categorical-features": {
+          "display_name": "Përdorimi i të dhënave me veçori kategorike"
+        },
+        "csd-2022/using-data-with-numerical-features": {
+          "display_name": "Përdorimi i të dhënave me veçori numerike"
+        },
+        "csd-2022/variables": {
+          "display_name": "variabla"
+        },
+        "csd-2022/introduction-to-ai-lab": {
+          "display_name": "Hyrje në AI Lab"
+        },
+        "csd-2022/model-cards-in-ai-lab": {
+          "display_name": "Kartat e modelit në App Lab"
+        },
+        "csd-2022/problem-solving-process": {
+          "display_name": "Procesi i zgjidhjes së problemeve"
+        },
+        "csd-2022/problem-solving-process-general": {
+          "display_name": "Procesi i zgjidhjes së problemeve"
+        },
+        "csd-2022/velocity": {
+          "display_name": "Shpejtësia"
+        },
+        "csd-2024/accuracy-in-ai-lab": {
+          "display_name": "Saktësia në Al Lab"
+        },
+        "csd-2024/animation-tab": {
+          "display_name": "Tabela e animacionit"
+        },
+        "csd-2024/app-lab": {
+          "display_name": "Laboratori i Aplikacioneve"
+        },
+        "csd-2024/applab-overview": {
+          "display_name": "Përmbledhje"
+        },
+        "csd-2024/body-styling": {
+          "display_name": "Stilimi i trupit"
+        },
+        "csd-2024/classes": {
+          "display_name": "Klasat"
+        },
+        "csd-2024/color-lights": {
+          "display_name": "Dritat me ngjyra"
+        },
+        "csd-2024/creating-a-survey": {
+          "display_name": "Krijimi i një formulari"
+        },
+        "csd-2024/css": {
+          "display_name": "CSS"
+        },
+        "csd-2024/css-overview": {
+          "display_name": "Përmbledhje"
+        },
+        "csd-2024/design-mode": {
+          "display_name": "dan is a masive dick- "
+        },
+        "csd-2024/for-loops": {
+          "display_name": "Për Ciklet"
+        },
+        "csd-2024/functions": {
+          "display_name": "funksione"
+        },
+        "csd-2024/game-lab": {
+          "display_name": "Game Lab"
+        },
+        "csd-2024/game-lab-overview": {
+          "display_name": "Përmbledhje"
+        },
+        "csd-2024/html": {
+          "display_name": "HTML"
+        },
+        "csd-2024/html-overview": {
+          "display_name": "Përmbledhje"
+        },
+        "csd-2024/importing-a-model-in-app-lab": {
+          "display_name": "Importimi i një modeli në App Lab"
+        },
+        "csd-2024/introduction-to-ai-lab": {
+          "display_name": "Hyrje në AI Lab"
+        },
+        "csd-2024/javascript": {
+          "display_name": "JavaScript"
+        },
+        "csd-2024/javascript-overview": {
+          "display_name": "Përmbledhje"
+        },
+        "csd-2024/lists": {
+          "display_name": "Listat"
+        },
+        "csd-2024/maker-toolkit": {
+          "display_name": "Paketa e veglave të krijuesit"
+        },
+        "csd-2024/maker-toolkit-overview": {
+          "display_name": "Përmbledhje"
+        },
+        "csd-2024/model-cards-in-ai-lab": {
+          "display_name": "Kartat e modelit në App Lab"
+        },
+        "csd-2024/other": {
+          "display_name": "Të tjera/ë"
+        },
+        "csd-2024/other-overview": {
+          "display_name": "Përmbledhje"
+        },
+        "csd-2024/patterns-overview": {
+          "display_name": "Përmbledhje"
+        },
+        "csd-2024/problem-solving-process": {
+          "display_name": "Procesi i zgjidhjes së problemeve"
+        },
+        "csd-2024/problem-solving-process-general": {
+          "display_name": "Procesi i zgjidhjes së problemeve"
+        },
+        "csd-2024/selecting-a-label": {
+          "display_name": "Përzgjedhja e një etikete"
+        },
+        "csd-2024/selecting-features": {
+          "display_name": "Përzgjedhja e Veçorive"
+        },
+        "csd-2024/sprites": {
+          "display_name": "Sprites"
+        },
+        "csd-2024/style-sheets": {
+          "display_name": "Fletët e stilimit"
+        },
+        "csd-2024/taking-input-with-getproperty": {
+          "display_name": "Marrja e inputit me getProperty"
+        },
+        "csd-2024/text-properties": {
+          "display_name": "Tiparet e tekstit"
+        },
+        "csd-2024/using-data-with-categorical-features": {
+          "display_name": "Përdorimi i të dhënave me veçori kategorike"
+        },
+        "csd-2024/using-data-with-numerical-features": {
+          "display_name": "Përdorimi i të dhënave me veçori numerike"
+        },
+        "csd-2024/variables": {
+          "display_name": "variabla"
+        },
+        "csd-2024/velocity": {
+          "display_name": "Shpejtësia"
+        },
+        "csd-2022/html-selectors": {
+          "content": "# Përzgjedhës CSS\n\nNjë përzgjedhës CSS zgjedh elementin(et) HTML që dëshironi të stiloni. Ato përdoren për të \"gjetur\" (ose përzgjedhur) elementët HTML që dëshironi të stiloni.\n\nLe të shohim përzgjedhësit më themelorë të CSS.\n\n## Përzgjedhësi i elementeve CSS\n\nPërzgjedhësi i elementit zgjedh elementet HTML bazuar në emrin e elementit.\n\nKëtu, të gjithë elementëve \"<p>\" në faqe do t'u jepet një stil fonti dhe një ngjyrë:\n\n p {\n font-familja: serif;\n ngjyra: e kaltër;\n }\n\n## Përzgjedhësi i klasës\n\nZgjedhësi i klasës zgjedh elementet HTML me një atribut specifik të klasës. Për të zgjedhur elementë me një klasë specifike, shkruani një karakter me pikë (.), të ndjekur nga emri i klasës.\n\nKëtu, të gjithë elementëve HTML me class=\"special\" do t'u jepet një ngjyrë dhe do të rreshtohen në qendër të faqes:\n\n .special {\n ngjyra: vjollcë;\n text-align: qendër;\n }\n\nJu gjithashtu mund të specifikoni se vetëm elementë specifikë HTML duhet të ndikohen nga një klasë.\n\nNë këtë shembull, vetëm elementët `<p>` me class=\"special\" do të ngjyrosen dhe do të rreshtohen në qendër:\n\n p.special {\n ngjyra: vjollcë;\n text-align: qendër;\n }\n\n## Zgjedhësi universal\n\nPërzgjedhësi universal (\\*) zgjedh TË GJITHA elementët HTML në faqe.\n\nRregulli CSS më poshtë do të ndikojë në çdo element HTML në faqe:\n\n-   {\n    ngjyra: gjelbërt;\n    text-align: qendër;\n    }\n\n## Përzgjedhësi i grupimit\n\nPërzgjedhësi i grupimit zgjedh të gjithë elementët HTML me të njëjtat përkufizime të stilit. Për të grupuar përzgjedhësit, ndani secilin përzgjedhës me presje.\n\n h1, h2, p {\n text-align: qendër;\n ngjyra: kaltër;\n }\n\n## Përzgjedhësi i fëmijëve\n\nPërzgjedhësi i fëmijëve zgjedh të gjithë elementët që janë fëmijët e një elementi të caktuar.\n\n<div style=\"width:800px;\">\n<img src=\"https://images.code.org/6bad3f9c0f70ee2c9b8d214557fe9444-image-1706819626262.png\" style=\"width: 50%; float:left;\">\n<img src=\"https://images.code.org/76f33c385256c63653553adee40ea82c-image-1706818742325.png\" style=\"width: 50%; float: right;\">\n</div>\n\n<br>\n<br>\n\n<div style=\"clear:both;\">\n\nShembulli i mëposhtëm zgjedh të gjithë elementët `<p>` që janë fëmijë të një elementi `<div>`:\n\n div > p {\n ngjyra: kaltër;\n font-familja: serif;\n }\n\n## Përzgjedhësi i pasardhësve\n\nZgjedhësi pasardhës përputhet me të gjithë elementët që janë pasardhës të një elementi të caktuar.\n\nNë këtë shembull, përzgjedhësi i pasardhësve do të stilojë <b>të gjitha</b> etiketat e paragrafëve në kontejnerin kryesor, prind ... edhe atë që nuk është një fëmijë i drejtpërdrejtë, por një \"pasardhës\".\n\n<div style=\"width:800px;\">\n<img src=\"https://images.code.org/6bad3f9c0f70ee2c9b8d214557fe9444-image-1706819626262.png\" style=\"width: 50%; float:left;\">\n<img src=\"https://images.code.org/6c071a78847757a0747519c2d9df1eeb-image-1706893386759.png\" style=\"width: 50%; float: djathtas;\">\n</div>\n\n<div style=\"clear:both;\">\n\nShembulli i mëposhtëm zgjedh të gjithë elementët \"<p>\" brenda elementeve \"<div>\":\n\n div p {\n ngjyra: gjelbërt;\n font-familja: serif;\n }"
+        },
+        "csd-2022/pseudo-classes": {
+          "display_name": "CSS Pseudo-klasa",
+          "content": "# Pseudo-klasa\n\nNjë pseudo-klasë përdoret për të përcaktuar një gjendje të veçantë të një elementi.\n\nPër shembull, mund të përdoret për:\n\n-   Stilizuar një element kur përdoruesi kalon me maus mbi të\n-   Stilizuar lidhjet e vizituara dhe ato të pa vizituara ndryshe\n-   Tërhequr vëmendjen te një imazh në faqe\n\n## Sintaksë\n\nSintaksa e një pseudo-klase:\n\n përzgjedhës:pseudo-klasë {\n prona: vlera;\n }\n\n## Shtetet e etiketës së ankorimit\n\nGjendja në të cilën është një etiketë ankorimi (`<a>`) është një shembull i një pseudo-klase të përdorur shpesh.\n\nEtiketa e ankorimit ka katër gjendje:\n\n-   **link**: kur lidhja nuk është klikuar ende\n-   **vizituar**: kur lidhja është klikuar (duke klikuar një lidhje \"viziton\" atë faqe të lidhur, prandaj emri \"vizituar\")\n-   **Hover**: kur mausi rri pezull mbi, por nuk klikohet, lidhja\n-   **aktiv**: momenti kur mausi është duke klikuar në mënyrë aktive në lidhje\n\nNe i stilojmë këto gjendje duke përdorur pseudo-klasa. Në shembullin më poshtë, ne specifikojmë përzgjedhësin e elementit të ankorimit, një dy pika dhe emrin e gjendjes së ankorimit:\n\n a: rri pezull {\n ngjyra: e verdhë;\n }\n\n##### **Renditja e etiketës së spirancës pseudo-klase**\n\nRekomandohet **fuqishëm** që nëse do të përdorni të katër gjendjet për një etiketë ankorimi, të krijoni grupet tuaja të rregullave në CSS në rendin e mëposhtëm:\n\n1.  lidhje\n2.  vizituar\n3.  rri pezull\n4.  aktive\n\nVendosja e këtyre jashtë rendit në CSS-në tuaj mund të krijojë veprime të paparashikuara, pasi stili kaskad i CSS mund të ketë një pronë që mbizotëron një tjetër. Me pak fjalë, nëse ka grupe rregullash konkurruese, stilet e deklaruara më vonë zakonisht anashkalojnë ato të deklaruara më herët.\n\nNjë mënyrë për të kujtuar rendin e duhur është me frazën **\"LOVE, HATE\"** - **LV, HA** (_Link, Visited, Hover, Active_).\n\n## Kombinimi i pseudo-klasës me klasat\n\nPo sikur të keni më shumë se një hiperlidhje dhe dëshironi t'i stiloni ato ndryshe? Normalisht, kur kemi disa elementë të njëjtë, por duam ta stilojmë njërin prej tyre ndryshe, do t'i jepnim atij elementi një atribut të klasës. Lajm i mirë! Ne mund të bëjmë të njëjtën gjë me pseudo-klasat!\n\nPër ta bërë këtë, ne do të përdornim atributin tonë të klasës në përzgjedhësin tonë në vend të etiketës ankoruese si kjo:\n\n**HTML:**\n\n`<a class=\"special\" href=\"google.com\">Kliko këtu!</a>`\n\n**CSS:**\n\n .special:vizituar {\n ngjyra: vjollcë;\n }"
+        },
+        "csd-2024/html-selectors": {
+          "content": "# Përzgjedhës CSS\n\nNjë përzgjedhës CSS zgjedh elementin(et) HTML që dëshironi të stiloni. Ato përdoren për të \"gjetur\" (ose përzgjedhur) elementët HTML që dëshironi të stiloni.\n\nLe të shohim përzgjedhësit më themelorë të CSS.\n\n## Përzgjedhësi i elementeve CSS\n\nPërzgjedhësi i elementit zgjedh elementet HTML bazuar në emrin e elementit.\n\nKëtu, të gjithë elementëve \"<p>\" në faqe do t'u jepet një stil fonti dhe një ngjyrë:\n\n p {\n font-familja: serif;\n ngjyra: e kaltër;\n }\n\n## Përzgjedhësi i klasës\n\nZgjedhësi i klasës zgjedh elementet HTML me një atribut specifik të klasës. Për të zgjedhur elementë me një klasë specifike, shkruani një karakter me pikë (.), të ndjekur nga emri i klasës.\n\nKëtu, të gjithë elementëve HTML me class=\"special\" do t'u jepet një ngjyrë dhe do të rreshtohen në qendër të faqes:\n\n .special {\n ngjyra: vjollcë;\n text-align: qendër;\n }\n\nJu gjithashtu mund të specifikoni se vetëm elementë specifikë HTML duhet të ndikohen nga një klasë.\n\nNë këtë shembull, vetëm elementët `<p>` me class=\"special\" do të ngjyrosen dhe do të rreshtohen në qendër:\n\n p.special {\n ngjyra: vjollcë;\n text-align: qendër;\n }\n\n## Zgjedhësi universal\n\nPërzgjedhësi universal (\\*) zgjedh TË GJITHA elementët HTML në faqe.\n\nRregulli CSS më poshtë do të ndikojë në çdo element HTML në faqe:\n\n-   {\n    ngjyra: gjelbërt;\n    text-align: qendër;\n    }\n\n## Përzgjedhësi i grupimit\n\nPërzgjedhësi i grupimit zgjedh të gjithë elementët HTML me të njëjtat përkufizime të stilit. Për të grupuar përzgjedhësit, ndani secilin përzgjedhës me presje.\n\n h1, h2, p {\n text-align: qendër;\n ngjyra: kaltër;\n }\n\n## Përzgjedhësi i fëmijëve\n\nPërzgjedhësi i fëmijëve zgjedh të gjithë elementët që janë fëmijët e një elementi të caktuar.\n\n<div style=\"width:800px;\">\n<img src=\"https://images.code.org/6bad3f9c0f70ee2c9b8d214557fe9444-image-1706819626262.png\" style=\"width: 50%; float:left;\">\n<img src=\"https://images.code.org/76f33c385256c63653553adee40ea82c-image-1706818742325.png\" style=\"width: 50%; float: right;\">\n</div>\n\n<br>\n<br>\n\n<div style=\"clear:both;\">\n\nShembulli i mëposhtëm zgjedh të gjithë elementët `<p>` që janë fëmijë të një elementi `<div>`:\n\n div > p {\n ngjyra: kaltër;\n font-familja: serif;\n }\n\n## Përzgjedhësi i pasardhësve\n\nZgjedhësi pasardhës përputhet me të gjithë elementët që janë pasardhës të një elementi të caktuar.\n\nNë këtë shembull, përzgjedhësi i pasardhësve do të stilojë <b>të gjitha</b> etiketat e paragrafëve në kontejnerin kryesor, prind ... edhe atë që nuk është një fëmijë i drejtpërdrejtë, por një \"pasardhës\".\n\n<div style=\"width:800px;\">\n<img src=\"https://images.code.org/6bad3f9c0f70ee2c9b8d214557fe9444-image-1706819626262.png\" style=\"width: 50%; float:left;\">\n<img src=\"https://images.code.org/6c071a78847757a0747519c2d9df1eeb-image-1706893386759.png\" style=\"width: 50%; float: djathtas;\">\n</div>\n\n<div style=\"clear:both;\">\n\nShembulli i mëposhtëm zgjedh të gjithë elementët \"<p>\" brenda elementeve \"<div>\":\n\n div p {\n ngjyra: gjelbërt;\n font-familja: serif;\n }"
+        },
+        "csd-2024/pseudo-classes": {
+          "display_name": "CSS Pseudo-klasa"
+        }
+      }
+    }
+  }
+}

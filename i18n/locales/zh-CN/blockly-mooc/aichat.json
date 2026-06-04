@@ -1,0 +1,21 @@
+{
+  "addCustomizationButtonText": "添加",
+  "addCustomizationCompletionText": "已添加",
+  "aria_flag": "旗帜",
+  "aria_startOver": "重新开始",
+  "continue": "继续",
+  "editModeButtonText": "编辑",
+  "modelCard_descriptionHeader": "描述",
+  "modelComparisonCompletionButton": "完成",
+  "modelCustomization_updateButtonText": "更新",
+  "modelCustomizationTab_setupText": "设置",
+  "modelCustomizationTab_modelPublishText": "发布",
+  "modelCustomizationSaveButtonText": "保存​​",
+  "remove": "移除",
+  "saveChangesSucessAlert": "已保存",
+  "technicalInfoHeader_overview": "概览",
+  "technicalInfoHeader_trainingData": "训练数据",
+  "upload": "上传",
+  "waitingForChatResponse": "正在等待回应...",
+  "whatIsPersonalInformation": "什么被视为个人信息？"
+}

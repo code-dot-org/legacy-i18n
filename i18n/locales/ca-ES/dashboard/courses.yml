@@ -1,0 +1,1561 @@
+---
+ca:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: Principis de la Informàtica
+          title: Principis de la Informàtica ('17-'18)
+          version_title: "'17-'18"
+          description_student: A la tardor de 2016, College Board va llançar un curs nou d'AP®, AP Computer Science Principles. Aquest curs ensenya els alumnes els fonaments de la informàtica i els anima a explorar els impactes que poden tenir la informàtica i la tecnologia en el món. El Programa AP va dissenyar el curs de Principis de la Informàtica AP amb l'objectiu de crear líders en els camps de les ciències de la computació i atraure i involucrar a aquells que tradicionalment estan poc representats amb eines informàtiques bàsiques i oportunitats multidisciplinàries.
+          description_teacher: A la tardor de 2016, College Board va llançar un curs nou d'AP®, AP Computer Science Principles. Aquest curs ensenya els alumnes els fonaments de la informàtica i els anima a explorar els impactes que poden tenir la informàtica i la tecnologia en el món. El Programa AP va dissenyar el curs de Principis de la Informàtica AP amb l'objectiu de crear líders en els camps de les ciències de la computació i atraure i involucrar a aquells que tradicionalment estan poc representats amb eines informàtiques bàsiques i oportunitats multidisciplinàries.
+          description_short: Aprèn els fonaments de la informàtica.
+        csd-2017:
+          assignment_family_title: Descobriments Informàtics
+          title: Descobriments Informàtics ('17-'18)
+          version_title: "'17-'18"
+          description_student: Es tracta d'un curs d'introducció a la informàtica que permet als alumnes per crear artefactes autèntics i endinsar-se a la informàtica com a mitjà per expressar la creativitat, comunicar-se, resoldre problemes i passar-s'ho d'allò més bé.
+          description_teacher: Es tracta d'un curs d'introducció a la informàtica que permet als alumnes per crear artefactes autèntics i endinsar-se a la informàtica com a mitjà per expressar la creativitat, comunicar-se, resoldre problemes i passar-s'ho d'allò més bé.
+          description_short: Es tracta d'un curs d'introducció a la informàtica que permet als alumnes per crear artefactes autèntics.
+        allthethingscourse:
+          title: Curs de totes les coses
+          description_short: Aquest és un curs de totes les coses
+          description_student: Aquest és un curs de totes les cosese i té una descripció més llarga per als alumnes
+          description_teacher: Aquest és un curs de totes les cosese i té una descripció més llarga per als professors
+        csd-2018:
+          assignment_family_title: Descobriments Informàtics
+          title: Descobriments Informàtics ('18-'19)
+          version_title: "'18-'19"
+          description_short: Es tracta d'un curs d'introducció a la informàtica que permet als alumnes per crear artefactes autèntics.
+          description_student: Es tracta d'un curs d'introducció a la informàtica que permet als alumnes per crear artefactes autèntics i endinsar-se a la informàtica com a mitjà per expressar la creativitat, comunicar-se, resoldre problemes i passar-s'ho d'allò més bé.
+          description_teacher: Es tracta d'un curs d'introducció a la informàtica que permet als alumnes per crear artefactes autèntics i endinsar-se a la informàtica com a mitjà per expressar la creativitat, comunicar-se, resoldre problemes i passar-s'ho d'allò més bé.
+        csp-2018:
+          assignment_family_title: Principis de la Informàtica
+          title: Principis de la Informàtica ('18-'19)
+          version_title: "'18-'19"
+          description_short: Aprèn els fonaments de la informàtica.
+          description_student: A la tardor de 2016, College Board va llançar un curs nou d'AP®, AP Computer Science Principles. Aquest curs ensenya els alumnes els fonaments de la informàtica i els anima a explorar els impactes que poden tenir la informàtica i la tecnologia en el món. El Programa AP va dissenyar el curs de Principis de la Informàtica AP amb l'objectiu de crear líders en els camps de les ciències de la computació i atraure i involucrar a aquells que tradicionalment estan poc representats amb eines informàtiques bàsiques i oportunitats multidisciplinàries.
+          description_teacher: A la tardor de 2016, College Board va llançar un curs nou d'AP®, AP Computer Science Principles. Aquest curs ensenya els alumnes els fonaments de la informàtica i els anima a explorar els impactes que poden tenir la informàtica i la tecnologia en el món. El Programa AP va dissenyar el curs de Principis de la Informàtica AP amb l'objectiu de crear líders en els camps de les ciències de la computació i atraure i involucrar a aquells que tradicionalment estan poc representats amb eines informàtiques bàsiques i oportunitats multidisciplinàries.
+        csp-2019:
+          title: Principis de la Informàtica ('19-'20)
+          version_title: "'19-'20"
+          description_short: Aprèn els fonaments de la informàtica.
+          description_student: A la tardor de 2016, College Board va llançar un curs nou d'AP®, AP Computer Science Principles. Aquest curs ensenya els alumnes els fonaments de la informàtica i els anima a explorar els impactes que poden tenir la informàtica i la tecnologia en el món. El Programa AP va dissenyar el curs de Principis de la Informàtica AP amb l'objectiu de crear líders en els camps de les ciències de la computació i atraure i involucrar a aquells que tradicionalment estan poc representats amb eines informàtiques bàsiques i oportunitats multidisciplinàries.
+          description_teacher: A la tardor de 2016, College Board va llançar un curs nou d'AP®, AP Computer Science Principles. Aquest curs ensenya els alumnes els fonaments de la informàtica i els anima a explorar els impactes que poden tenir la informàtica i la tecnologia en el món. El Programa AP va dissenyar el curs de Principis de la Informàtica AP amb l'objectiu de crear líders en els camps de les ciències de la computació i atraure i involucrar a aquells que tradicionalment estan poc representats amb eines informàtiques bàsiques i oportunitats multidisciplinàries.
+        csd-2019:
+          title: Descobriments Informàtics ('19-'20)
+          version_title: "'19-'20"
+          description_short: Es tracta d'un curs d'introducció a la informàtica que permet als alumnes per crear artefactes autèntics.
+          description_student: Es tracta d'un curs d'introducció a la informàtica que permet als alumnes per crear artefactes autèntics i endinsar-se a la informàtica com a mitjà per expressar la creativitat, comunicar-se, resoldre problemes i passar-s'ho d'allò més bé.
+          description_teacher: Es tracta d'un curs d'introducció a la informàtica que permet als alumnes per crear artefactes autèntics i endinsar-se a la informàtica com a mitjà per expressar la creativitat, comunicar-se, resoldre problemes i passar-s'ho d'allò més bé.
+        csd-pilot:
+          title: Curs Pilot CSD
+          description_student: Es tracta d'un curs d'introducció a la informàtica que permet als alumnes per crear artefactes autèntics i endinsar-se a la informàtica com a mitjà per expressar la creativitat, comunicar-se, resoldre problemes i passar-s'ho d'allò més bé.
+        csp-2020:
+          description_short: Aprèn els fonaments de la informàtica.
+        csd-2020:
+          description_short: Es tracta d'un curs d'introducció a la informàtica que permet als alumnes per crear artefactes autèntics.
+          description_student: Es tracta d'un curs d'introducció a la informàtica que permet als alumnes per crear artefactes autèntics i endinsar-se a la informàtica com a mitjà per expressar la creativitat, comunicar-se, resoldre problemes i passar-s'ho d'allò més bé.
+          description_teacher: Es tracta d'un curs d'introducció a la informàtica que permet als alumnes per crear artefactes autèntics i endinsar-se a la informàtica com a mitjà per expressar la creativitat, comunicar-se, resoldre problemes i passar-s'ho d'allò més bé.
+        csp-2021:
+          description_short: Aprèn els fonaments de la informàtica.
+        mike-test:
+          title: Fonaments de la informàtica
+        self-paced-pl-csp-2021:
+          title: Ensenyar els principis bàsics de la informàtica
+        csp-2022:
+          description_short: Aprèn els fonaments de la informàtica.
+        self-paced-pl-csp-2022:
+          title: Ensenyar els principis bàsics de la informàtica
+        csp-2023:
+          description_short: Aprèn els fonaments de la informàtica.
+        csd-2023:
+          title: Descobriments Informàtics
+        self-paced-pl-csp-2023:
+          title: Ensenyar els principis bàsics de la informàtica
+        vpl-csa-2023:
+          title: Aprenentatge Professional Virtual CSA
+        self-paced-pl-csd-unit1-2023:
+          title: Ensenyament de la resolució de problemes i la informàtica
+        self-paced-pl-csd-unit2-2023:
+          title: Ensenyament Desenvolupament Web
+        self-paced-pl-csd-unit5-2023:
+          title: Dades Docents i Societat
+        csp-2024:
+          description_short: Aprèn els fonaments de la informàtica.
+        self-paced-pl-csd-unit1-2024:
+          title: Ensenyament de la resolució de problemes i la informàtica
+        self-paced-pl-csd-unit2-2024:
+          title: Ensenyament Desenvolupament Web
+        self-paced-pl-csd-unit5-2024:
+          title: Dades Docents i Societat
+        vpl-csa-2024:
+          title: Aprenentatge Professional Virtual CSA
+        self-paced-pl-csp-2024:
+          title: Ensenyar els principis bàsics de la informàtica
+        self-paced-pl-aiml-2024:
+          title: Ensenyar I.A. i aprenentatge automàtic
+        csp-2025:
+          title: Principis de la Informàtica
+          description_short: Aprèn els fonaments de la informàtica.
+        step:
+          title: Pas
+          description_short: Pas tutorial
+          description_student: Pas tutorial
+          description_teacher: Pas tutorial
+        course4pre:
+          title: Curs 4 prerequisit
+          description_short: Una breu rampa de conceptes per als alumnes que no hagin cursat el curs 2 i 3.
+          description_student: Una breu rampa de conceptes per als alumnes que no hagin cursat el curs 2 i 3.
+          description_teacher: Una breu rampa de conceptes per als alumnes que no hagin cursat el curs 2 i 3.
+        usability:
+          title: Proves d'ús
+          description_student: Una selecció de nivells del Curs 4 per proves d'ús.
+          description_teacher: Una selecció de nivells del Curs 4 per proves d'ús.
+        algebra:
+          title: Informàtica en àlgebra
+          description_short: Aprendre Programació Funcional a través de l'Àlgebra.
+          description_student: Aprendre Programació Funcional a través de l'Àlgebra.
+          description_teacher: Aprendre Programació Funcional a través de l'Àlgebra.
+        algebrademo:
+          title: Àlgebra Demo
+          description_short: Un grapat de puzles per demostrar l'entorn i el llenguatge de programació utilitzat en Code.org CS en Àlgebra
+          description_student: Un grapat de puzles per demostrar l'entorn i el llenguatge de programació utilitzat en Code.org CS en Àlgebra
+          description_teacher: Un grapat de puzles per demostrar l'entorn i el llenguatge de programació utilitzat en Code.org CS en Àlgebra
+        tutorial-video---code-studio-puzzle-challenge:
+          title: Tutorial - Code Studio Puzzle Challenge
+          description_short: Desafia't a tu mateix!
+          description_student: Proveu aquests divertits puzles de codificació. Fes tot el possible!
+          description_teacher: Proveu aquests divertits puzles de codificació. Fes tot el possible!
+        csplessonsamples:
+          title: CSP Lliçó Mostres
+          description_short: Mostres de lliçons per CSP
+          description_student: Mostres de lliçons per CSP
+          description_teacher: Mostres de lliçons per CSP
+        rbo-reference:
+          title: rbo-referència
+          description_short: rbo-referència
+          description_student: rbo-referència
+          description_teacher: rbo-referència
+        test-wednesday:
+          title: Prova dimecres
+          description_short: Dimecres de prova
+          description_student: Prova dimecres
+          description_teacher: Prova dimecres
+        testing:
+          title: Proves
+          description_short: Proves
+          description_student: Proves
+          description_teacher: Proves
+        asunplugged:
+          title: Extraescolar Desendollat
+          description_short: Curs curt unplugged dissenyat per a l'aprenentatge informal
+          description_student: Afterschool Unplugged està dissenyat per ensenyar idees de pensament computacional i informàtica a través de jocs i manualitats fora de línia. Creades pensant en les aules informals, aquestes lliçons són fantàstiques per si soles, o en combinació amb Afterschool 1. Aquest curs se centra en l'aprenentatge a través de l'entreteniment. Recomanat per als graus K-8.
+          description_teacher: Afterschool Unplugged està dissenyat per ensenyar idees de pensament computacional i informàtica a través de jocs i manualitats fora de línia. Creades pensant en les aules informals, aquestes lliçons són fantàstiques per si soles, o en combinació amb Afterschool 1. Aquest curs se centra en l'aprenentatge a través de l'entreteniment. Recomanat per als graus K-8.
+        cspunit4draft:
+          title: Principis CS Unitat 4 - Dades
+          description_short: Dades
+          description_student: |-
+            Recollir, analitzar i extreure coneixement de dades mitjançant la programació i la construcció d'aplicacions
+            . Processar les dades importades d'altres fonts i també treure
+            dades d'APIs de dades en viu.
+          description_teacher: |-
+            Recollir, analitzar i extreure coneixement de dades mitjançant la programació i la construcció d'aplicacions
+            . Processar les dades importades d'altres fonts i també treure
+            dades d'APIs de dades en viu.
+        duino:
+          title: Experimentant amb coses d'Arduino
+          description_student: Provar algunes eines per a l'ensenyament amb Arduinos
+          description_teacher: Provar algunes eines per a l'ensenyament amb Arduinos
+        special-fun:
+          title: Diversió especial
+          description_short: Una cosa especial per als que saben que existeix. Aquests puzles podrien no estar al voltant de molt de temps, així que gaudir-ne mentre puguis!
+        cspunit3temp:
+          title: "(antic) Principis CS Unitat 3 - Programació"
+          description_short: Aquesta unitat és una versió pilot i ja no està suportada ni actualitzada. Podeu trobar les noves unitats a code.org/educate/csp.
+          description_student: Aquesta unitat introdueix els conceptes fundacionals de la programació informàtica, que desbloqueja la capacitat de fer aplicacions interactives i riques. Aquest curs utilitza JavaScript com a llenguatge de programació, i App Lab com a entorn de programació per construir aplicacions, però els conceptes apresos en aquestes lliçons abasten tots els llenguatges i eines de programació.
+          description_teacher: Aquesta unitat introdueix els conceptes fundacionals de la programació informàtica, que desbloqueja la capacitat de fer aplicacions interactives i riques. Aquest curs utilitza JavaScript com a llenguatge de programació, i App Lab com a entorn de programació per construir aplicacions, però els conceptes apresos en aquestes lliçons abasten tots els llenguatges i eines de programació.
+        cspunit5:
+          title: "(antic) Principis CS Unitat 5 - Tasques de rendiment"
+          description_short: Aquesta unitat és una versió pilot i ja no està suportada ni actualitzada. Podeu trobar les noves unitats a code.org/educate/csp.
+          description_student: Aquesta unitat cobreix la preparació i finalització de les tasques Explora i Crea Rendiment.
+          description_teacher: Aquesta unitat cobreix la preparació i finalització de les tasques Explora i Crea Rendiment.
+        cspunit6draft:
+          title: CSP Post-AP Material - Bases de dades i ús de dades a les vostres aplicacions
+          description_short: Aplicacions de dades
+          description_student: App Lab disposa d'una sèrie d'eines que us permeten recopilar i utilitzar dades a les vostres aplicacions. El següent material proporciona una visió general del funcionament d'aquestes eines, i conclou amb un mostreig de projectes d'exemple que es poden construir amb aquestes eines.
+          description_teacher: App Lab disposa d'una sèrie d'eines que us permeten recopilar i utilitzar dades a les vostres aplicacions. El següent material proporciona una visió general del funcionament d'aquestes eines, i conclou amb un mostreig de projectes d'exemple que es poden construir amb aquestes eines.
+        algebraa:
+          title: 'Informàtica en Àlgebra: Curs A'
+          description_short: Aprendre Programació Funcional a través de l'Àlgebra
+          description_student: Aprendre Programació Funcional a través de l'Àlgebra
+          description_teacher: Aprendre Programació Funcional a través de l'Àlgebra
+        algebrab:
+          title: 'Informàtica en Àlgebra: Curs B'
+          description_short: Aprendre Programació Funcional a través de l'Àlgebra
+          description_student: Aprendre Programació Funcional a través de l'Àlgebra
+          description_teacher: Aprendre Programació Funcional a través de l'Àlgebra
+        gamelab-hackathon:
+          title: Gamelab Hackathon
+          description_short: Gamelab Hackathon
+          description_student: Un lloc per provar coses a Game Lab
+          description_teacher: Un lloc per provar coses a Game Lab
+        csf-secret-sample:
+          title: Mostra secreta
+          description_short: Aquest és un secret... shhhhh
+          description_student: Prova de nova filosofia educativa
+          description_teacher: Prova de nova filosofia educativa
+        cspunit1-support:
+          title: Suport en línia per a la unitat CSP 1
+          description_student: Aquesta és una prova d'Aprenentatge Professional Curs
+          description_teacher: Aquesta és una prova d'Aprenentatge Professional Curs
+        cspunit1-support-test:
+          title: CSP Unitat 1 suport al professorat
+          description_student: Suports en línia per a la unitat CSP 1
+          description_teacher: Suports en línia per a la unitat CSP 1
+        test-teaching-ap-cs-unit-1:
+          title: Prova CPS PD
+        cspexam1-mwu7ildym9:
+          title: CS Principis Culminant Avaluació - Part 1
+          description_short: Aquesta avaluació d'elecció múltiple cobreix preguntes a través de 7 grans idees de ciències de la computació. És la part 1 d'un examen de preguntes de dues parts 50.
+          description_student: 'Aquesta avaluació de 25 preguntes d''elecció múltiple cobreix preguntes a través de 7 grans idees de la informàtica: Creativitat, Abstracció, Dades, Algorismes, Programació, Internet i Impacte Global.'
+          description_teacher: 'Aquesta avaluació de 25 preguntes d''elecció múltiple cobreix preguntes a través de 7 grans idees de la informàtica: Creativitat, Abstracció, Dades, Algorismes, Programació, Internet i Impacte Global.'
+        cspexam2-akwgah1ac5:
+          title: CS Principis Culminant Avaluació - Part 2
+          description_short: Aquesta avaluació d'elecció múltiple cobreix preguntes a través de 7 grans idees de ciències de la computació. És part 2 d'un examen de dues parts 50 preguntes.
+          description_student: 'Aquesta avaluació de 25 preguntes d''elecció múltiple cobreix preguntes a través de 7 grans idees de la informàtica: Creativitat, Abstracció, Dades, Algorismes, Programació, Internet i Impacte Global. És la part 2 d''un examen de dues parts 50 preguntes'
+          description_teacher: 'Aquesta avaluació de 25 preguntes d''elecció múltiple cobreix preguntes a través de 7 grans idees de la informàtica: Creativitat, Abstracció, Dades, Algorismes, Programació, Internet i Impacte Global. És la part 2 d''un examen de dues parts 50 preguntes'
+        csf-secret-sample-story:
+          title: Mostra secreta amb història
+          description_short: Aquest és un secret... shhhh
+          description_student: Prova de nova filosofia educativa amb guia argumental
+          description_teacher: Prova de nova filosofia educativa amb guia argumental
+        teachercon:
+          title: Suports TeacherCon
+          description_short: Farem servir això durant TeacherCon per lliurar suports i materials per a les sessions
+          description_student: Farem servir això durant TeacherCon per lliurar suports i materials per a les sessions
+          description_teacher: Farem servir això durant TeacherCon per lliurar suports i materials per a les sessions
+        artistexemplar:
+          title: Artista Exemplar
+          description_short: Com podem fer que els nivells de l'artista siguin realment hum?
+          description_student: Aquests nivells d'artista eliminaran els mitjons dels estudiants de tercer
+          description_teacher: Aquests nivells d'artista eliminaran els mitjons dels estudiants de tercer
+        k5concepts:
+          title: Conceptes K5
+        csp-online-test:
+          title: espai de prova per al suport en línia csp
+          description_short: Aquest és un curs d'exemple per a la prova csp pd en línia
+          description_student: Aquest és un espai de prova per a pd en línia. La inscripció en aquest curs no serveix de res.
+          description_teacher: Aquest és un espai de prova per a pd en línia. La inscripció en aquest curs no serveix de res.
+        flappy-impact-study:
+          description_short: 'Escriu el teu propi joc Flappy en menys de 10 minuts! '
+          description_student: Vols escriure el teu propi joc en menys de 10 minuts? Proveu el nostre tutorial Flappy Code! Aquesta versió inclou enquestes pre i post per ajudar-nos a seguir millorant l'Hora del Codi. Demaneu a la vostra classe que se salti endavant a l'enquesta de correus 10 minuts abans que finalitzi la classe.
+          description_teacher: Vols escriure el teu propi joc en menys de 10 minuts? Proveu el nostre tutorial Flappy Code! Aquesta versió inclou enquestes pre i post per ajudar-nos a seguir millorant l'Hora del Codi. Demaneu a la vostra classe que se salti endavant a l'enquesta de correus 10 minuts abans que finalitzi la classe.
+        hoc-impact-study:
+          description_short: Prova els conceptes bàsics de la informàtica amb personatges divertits!
+          description_student: Proveu els conceptes bàsics de la informàtica amb personatges d'Angry Birds i Plantes vs Zombies! Aquesta versió inclou enquestes pre i post per ajudar-nos a seguir millorant l'Hora del Codi. Demaneu a la vostra classe que se salti endavant a l'enquesta de correus 10 minuts abans que finalitzi la classe.
+          description_teacher: Proveu els conceptes bàsics de la informàtica amb personatges d'Angry Birds i Plantes vs Zombies! Aquesta versió inclou enquestes pre i post per ajudar-nos a seguir millorant l'Hora del Codi. Demaneu a la vostra classe que se salti endavant a l'enquesta de correus 10 minuts abans que finalitzi la classe.
+        csf2harvey:
+          title: Classe del Sr. Harvey
+          description_student: Bombolles especials només per a la nostra classe!
+          description_teacher: Bombolles especials només per a la nostra classe!
+        workshop-gamelab:
+          title: Taller de laboratori de jocs
+          description_short: Progressió de nivell per acompanyar un taller presencial de laboratori de jocs
+          description_student: Aquesta progressió de nivell està destinada a acompanyar un Taller presencial de Game Lab. Això no pretén ensenyar l'eina o conceptes de CS, sinó més aviat donar suport a un facilitador de tallers en la introducció dels assistents a l'amplitud de Game Lab.
+          description_teacher: Aquesta progressió de nivell està destinada a acompanyar un Taller presencial de Game Lab. Això no pretén ensenyar l'eina o conceptes de CS, sinó més aviat donar suport a un facilitador de tallers en la introducció dels assistents a l'amplitud de Game Lab.
+        csd5-draft:
+          title: Esborrany de CSD5
+        applab-2hour:
+          title: App Lab Taller de 2 hores
+          description_student: Aquest taller està dissenyat per donar als estudiants una introducció bàsica a l'app lab en 2 hores. Els estudiants han de ser capaços d'entrar amb diferents antecedents en informàtica i divertir-se creant alguna cosa.
+          description_teacher: Aquest taller està dissenyat per donar als estudiants una introducció bàsica a l'app lab en 2 hores. Els estudiants han de ser capaços d'entrar amb diferents antecedents en informàtica i divertir-se creant alguna cosa.
+        workshop-maker:
+          title: Fabricant Kit d'eines Taller
+          description_short: Progressió de nivell per acompanyar un taller presencial Maker Toolkit
+          description_student: Aquesta progressió de nivell està destinada a acompanyar un taller presencial de Maker Toolkit. Això no pretén ensenyar l'eina o conceptes de CS, sinó més aviat per donar suport a un taller facilitador en la introducció dels assistents a l'amplitud d'App Lab i el Maker Toolkit.
+          description_teacher: Aquesta progressió de nivell està destinada a acompanyar un taller presencial de Maker Toolkit. Això no pretén ensenyar l'eina o conceptes de CS, sinó més aviat per donar suport a un taller facilitador en la introducció dels assistents a l'amplitud d'App Lab i el Maker Toolkit.
+        csd1-old:
+          title: Unitat CSD 1 (DEPRECADA)
+          description_short: 2016/2017 Esborrany del CSD Unitat 1
+          description_student: Aquest és l'esborrany original de la Unitat 1 del CSD, publicat originalment a la tardor de 2016. Aquesta versió s'ha substituït per una unitat actualitzada a studio.code.org/s/csd1-2019 i només romandrà disponible fins a l'1 de juliol de 2017.
+          description_teacher: Aquest és l'esborrany original de la Unitat 1 del CSD, publicat originalment a la tardor de 2016. Aquesta versió s'ha substituït per una unitat actualitzada a studio.code.org/s/csd1-2019 i només romandrà disponible fins a l'1 de juliol de 2017.
+        csd3-old:
+          title: CSD Unitat 3 (DEPRECADA)
+          description_short: 2016/2017 Esborrany del CSD Unitat 3
+          description_student: Aquest és l'esborrany original de la Unitat CSD 3, publicat a la tardor de 2016. Llevat que tingueu estudiants que utilitzin aquest curs, haureu d'utilitzar la versió actualitzada d'aquesta unitat a studio.code.org/s/csd3-2019 - aquest esborrany original romandrà disponible fins a l'1 de juliol de 2017.
+          description_teacher: Aquest és l'esborrany original de la Unitat CSD 3, publicat a la tardor de 2016. Llevat que tingueu estudiants que utilitzin aquest curs, haureu d'utilitzar la versió actualitzada d'aquesta unitat a studio.code.org/s/csd3-2019 - aquest esborrany original romandrà disponible fins a l'1 de juliol de 2017.
+        fmscsd3preview:
+          title: CSD - Dibuix al Laboratori de Joc
+        csd2-old:
+          title: CSD Unitat 2 (DEPRECADA)
+          description_short: Desenvolupament Web
+        novice-view:
+          title: veure respostes novells
+          description_short: NA
+          description_student: NA
+          description_teacher: NA
+        subgoal-labels-opt-in:
+          title: Etiquetes de subobjectius Estudi Opt-in
+        craft17:
+          title: Craft17 guió de desenvolupament
+        e-f-ramp:
+          title: Curs E & F Rampa
+        new-d:
+          title: Nou Curs D Guió
+        new-express:
+          title: Nou guió Express
+        new-stages-sept-2017:
+          title: Noves etapes per al 9/17
+        new-e:
+          title: Nou script per a E
+        new-f:
+          title: Nou script per a F
+        csd5-old:
+          title: CSD Unitat 5 - Dades i Societat
+          description_short: Aprendre com les persones utilitzen els ordinadors per resoldre problemes de dades.
+          description_student: La unitat 5 tracta sobre la importància de les dades en la resolució de problemes i destaca com els ordinadors poden ajudar en aquest procés. El primer capítol explora diferents sistemes utilitzats per representar informació en un ordinador i els reptes i compensacions que planteja el seu ús. En el segon capítol aprendràs com s'utilitzen les col·leccions de dades per resoldre problemes i com els ordinadors ajuden a automatitzar els passos d'aquest procés. El capítol conclou considerant com el procés de resolució de problemes de dades es pot aplicar a una àrea de la seva elecció.
+          description_teacher: La unitat 5 tracta sobre la importància de les dades en la resolució de problemes i destaca com els ordinadors poden ajudar en aquest procés. El primer capítol explora diferents sistemes utilitzats per representar informació en un ordinador i els reptes i compensacions que planteja el seu ús. En el segon capítol aprendràs com s'utilitzen les col·leccions de dades per resoldre problemes i com els ordinadors ajuden a automatitzar els passos d'aquest procés. El capítol conclou considerant com el procés de resolució de problemes de dades es pot aplicar a una àrea de la seva elecció.
+        colehoc2017:
+          title: 'HoC 17 - Cole '
+        csd4-old:
+          title: "(DEPRECATED) CSD Unitat 4 - El procés de disseny"
+          description_short: 2016/17 Versió beta del CSD Unitat 4
+        csp3-staging:
+          title: CSP 3 Canvis proposats Temporal Staging Sòl
+          description_short: Sòl temporal de posada en escena per oct. canvis a csp3
+          description_student: Aquesta és una rèplica dels nivells en viu a /s/csp3-2017 amb noves i modificades etapes afegides. NO EDITEU ELS NIVELLS EN VIU.
+          description_teacher: Aquesta és una rèplica dels nivells en viu a /s/csp3-2017 amb noves i modificades etapes afegides. NO EDITEU ELS NIVELLS EN VIU.
+        allthesurveys:
+          title: Totes les enquestes
+          description_short: Lloc per escenificar i provar les enquestes de Code.org
+        k1hoc2017:
+          title: K-1 Hora de Codi 2017
+        applab-intro-staging:
+          title: Introducció a App Lab Staging
+        csp3-recovery:
+          title: 'CSP3 sota el mar recuperació treball estudiantil '
+        aws-demo:
+          title: Demo AWS
+        valentine:
+          title: Especial Sant Valentí
+          description_short: Diverteix-te creant Sant Valentí
+        csd6-old:
+          title: "(DEPRECATED) CSD Unitat 6 - Informàtica Física"
+        csd3-1819draft:
+          title: CSD Unitat 3 - Animacions i Jocs
+          description_short: " Aprèn a programar animacions, art interactiu i jocs en Game Lab."
+          description_student: " A la unitat 3, es basarà en la seva experiència de codificació a mesura que programa animacions, art interactiu i jocs a Game Lab. La unitat comença amb formes simples i construeix fins a jocs més sofisticats basats en sprites, utilitzant els mateixos conceptes de programació i el procés de disseny que els informàtics utilitzen diàriament. En el projecte final, desenvolupareu un programa personalitzat i interactiu."
+          description_teacher: " A la unitat 3, es basarà en la seva experiència de codificació a mesura que programa animacions, art interactiu i jocs a Game Lab. La unitat comença amb formes simples i construeix fins a jocs més sofisticats basats en sprites, utilitzant els mateixos conceptes de programació i el procés de disseny que els informàtics utilitzen diàriament. En el projecte final, desenvolupareu un programa personalitzat i interactiu."
+        textbook:
+          title: Pàgines de llibres de text CSF
+        glj-behavior-test:
+          title: Joc Lab Jr. Test - Comportament
+        csp-exam:
+          title: CS Principis AP Examen Prep
+          description_short: CS Principis AP Examen Prep
+          description_student: 'Aquesta pàgina conté còpies de totes les preguntes d''avaluació d''opció múltiple aparegudes a les Unitats 1-5 del curs. Els estudiants poden voler practicar per a l''examen d''elecció múltiple tornant a prendre aquestes petites proves.  '
+          description_teacher: 'Aquesta pàgina conté còpies de totes les preguntes d''avaluació d''opció múltiple aparegudes a les Unitats 1-5 del curs. Els estudiants poden voler practicar per a l''examen d''elecció múltiple tornant a prendre aquestes petites proves.  '
+        csd-post-survey:
+          title: CSD Estudiant Post-Curs Enquesta ('18-'19)
+          description_short: CSD Estudiant Post-Curs Enquesta
+          description_student: Benvingut al Code.org CS Discoveries Post-Course Survey. Aquesta enquesta triga uns 15 minuts a completar-se. Les vostres respostes són privades i anònimes -- el vostre professor pot veure resultats agregats anònims per a tota la classe. Els resultats són vitals per al vostre professor i per a Code.org per sostenir i millorar el curs. Gràcies pel vostre temps i consideració.
+          description_teacher: Benvingut al Code.org CS Discoveries Post-Course Survey. Aquesta enquesta triga uns 15 minuts a completar-se. Les vostres respostes són privades i anònimes -- el vostre professor pot veure resultats agregats anònims per a tota la classe. Els resultats són vitals per al vostre professor i per a Code.org per sostenir i millorar el curs. Gràcies pel vostre temps i consideració.
+        spritelab-simple:
+          title: Introducció a Sprite Lab (EE)
+          description_short: Aquest és un curs pilot per a la nova eina Sprite Lab de Code.org per als cursos E i F
+          description_student: Aquest és un curs pilot per a la nova eina Sprite Lab de Code.org per als cursos E i F
+          description_teacher: Aquest és un curs pilot per a la nova eina Sprite Lab de Code.org per als cursos E i F
+        spritelab-ee:
+          title: Introducció a Sprite Lab (EE)
+        craft18:
+          title: guió de prova craft18
+        frozen-2018-test:
+          title: Nou guió congelat
+        frozen-2018:
+          title: Nou guió congelat
+        frozen-2018-test-b:
+          title: Nou guió congelat
+        dance-draft:
+          title: NO UTILITZAR
+        sconyers:
+          title: Parc infantil de Tracey
+        dance-low:
+          title: Festa de ball (ample de banda baix)
+          description_short: Codi de la seva pròpia festa de ball per compartir amb els seus amics! (Aquesta versió és per a connexions lentes)
+        dance-extras-gallery:
+          title: Que el ritme no pari
+          description_short: Aneu més enllà de l'Hora del Codi amb aquesta activitat de seguiment al tutorial de la festa de ball de Code.org.
+          description_student: Anar més enllà de la primera hora amb idees desenvolupades del projecte.
+          description_teacher: Anar més enllà de la primera hora amb idees desenvolupades del projecte.
+        removed19:
+          title: Eliminat de CSF per 2019
+        csd-tests:
+          title: Proves post-projecte per CSD
+        csd-videos:
+          title: Vídeos CSD
+          description_short: Tots els vídeos en CS Discoveries
+          description_student: Tots els vídeos en CS Discoveries
+          description_teacher: Tots els vídeos en CS Discoveries
+        time4csdemo:
+          title: La diversitat de Time4cs Florida
+          description_short: Aquest mòdul se centra en els estàndards d'estudi científic i social de 4t de primària. En ciència, veuen els estàndards de vida que engloben hàbitats, ecosistemes, espècies autòctones i espècies invasores. En estudis socials, els estudiants contemplen les branques del govern de Florida i com els ciutadans quotidians poden afectar les polítiques locals i estatals.
+          description_student: Aquest mòdul se centra en els estàndards d'estudi científic i social de 4t de primària. En ciència, veuen els estàndards de vida que engloben hàbitats, ecosistemes, espècies autòctones i espècies invasores. En estudis socials, els estudiants contemplen les branques del govern de Florida i com els ciutadans quotidians poden afectar les polítiques locals i estatals.
+          description_teacher: Aquest mòdul se centra en els estàndards d'estudi científic i social de 4t de primària. En ciència, veuen els estàndards de vida que engloben hàbitats, ecosistemes, espècies autòctones i espècies invasores. En estudis socials, els estudiants contemplen les branques del govern de Florida i com els ciutadans quotidians poden afectar les polítiques locals i estatals.
+        pluralsight:
+          title: Accedeix a Pluralsight One
+        csd-test-saving-state:
+          title: Mostra d'activitats en línia
+        fit2019-apprentice-course:
+          title: Reflexions d'aprenent per al taller d'estiu 2019
+          description_short: 'Materials de reflexió d''aprenent per a facilitadors 2019 en formació '
+          description_student: Aquest és el conjunt de reflexions d'aprenent per als facilitadors de Code.org en formació durant el seu taller d'estiu de 5 dies. Aquí trobareu indicacions de reflexió per a cada dia del vostre taller d'estiu presencial de 5 dies. Aquestes preguntes seran el fonament del treball que realitzem al Taller de Formació de Facilitadors
+          description_teacher: Aquest és el conjunt de reflexions d'aprenent per als facilitadors de Code.org en formació durant el seu taller d'estiu de 5 dies. Aquí trobareu indicacions de reflexió per a cada dia del vostre taller d'estiu presencial de 5 dies. Aquestes preguntes seran el fonament del treball que realitzem al Taller de Formació de Facilitadors
+        csd-sample-online:
+          title: Mostra d'activitats en línia per a CS Discoveries
+        grade5:
+          title: Qualificacions 5
+          description_short: Guió de planificació per a CSF 2.0
+          description_student: Guió de planificació per a CSF 2.0
+          description_teacher: Guió de planificació per a CSF 2.0
+        csd-bugs:
+          title: Exemple d'errors per a professors CSD
+        csl-vn:
+          title: Alfabetització en ciències de la computació per Vietnam
+          description_short: Khoa học máy tính bản cho học sinh Việt Nam
+          description_student: 'Khoa Học Máy Tính (Computer Science) là môn học bản ca thi đại kinh tsvà đã đưa vào dạy đại trà ttiu học m, Canadà, Anh, Nht và càc nưc phát trikhác. Khoá học này nhm gii thiệu Khoa Học Máy Tính cbản đn vi học sinh Việt Nam. Chương trình đưc xây dng trc tip tchương trình hiện hành cho học sinh tiu học mvà cô đng cho phù hp vi học sinh Việt Nam. '
+          description_teacher: 'Khoa Học Máy Tính (Computer Science) là môn học bản ca thi đại kinh tsvà đã đưa vào dạy đại trà ttiu học m, Canadà, Anh, Nht và càc nưc phát trikhác. Khoá học này nhm gii thiệu Khoa Học Máy Tính cbản đn vi học sinh Việt Nam. Chương trình đưc xây dng trc tip tchương trình hiện hành cho học sinh tiu học mvà cô đng cho phù hp vi học sinh Việt Nam. '
+        pl-csd-bugs:
+          title: CSD Taller 1 Errors
+          description_short: Depuració en Game Lab - Curs Acadèmic Taller 1
+        denny-science:
+          title: Detector de terratrèmols
+        peru-2019:
+          title: Hora del Codi Perú 2019
+        denny-science-8:
+          title: Detector de col·lisions
+        csd2-projects-temp:
+          title: Projectes Web CSD - TEMP
+          description_student: Lloc temporal per celebrar els nous mini-projectes per CSD Desenvolupament Web
+          description_teacher: Lloc temporal per celebrar els nous mini-projectes per CSD Desenvolupament Web
+        csd2-virtual:
+          title: Introducció autopaced al laboratori web
+          description_short: Aprèn a construir el teu propi lloc web a Web Lab.
+          description_student: Aprendràs a crear i compartir el contingut en les teves pròpies pàgines web. Després de decidir quin contingut voleu compartir amb el món, aprendreu a estructurar i dissenyar les vostres pàgines mitjançant HTML i CSS. També practicaràs habilitats de programació valuoses, com ara depurar i comentar. Al final de la unitat, tindreu un lloc web personal que podeu publicar a Internet.
+          description_teacher: Aprendràs a crear i compartir el contingut en les teves pròpies pàgines web. Després de decidir quin contingut voleu compartir amb el món, aprendreu a estructurar i dissenyar les vostres pàgines mitjançant HTML i CSS. També practicaràs habilitats de programació valuoses, com ara depurar i comentar. Al final de la unitat, tindreu un lloc web personal que podeu publicar a Internet.
+        jess-test-script:
+          title: Guió de Jess
+        code-break-staging:
+          title: Escenificació de ruptura de codi
+        code-break-younger-staging:
+          title: Escenificació més jove Code Break
+        csp5-virtual-part2:
+          title: Introducció auto-ritme al laboratori d'aplicacions
+          description_short: Aprendre conceptes fundacionals de programació informàtica en JavaScript fent aplicacions interactives i riques.
+          description_student: Aquesta unitat introdueix conceptes fundacionals de la programació informàtica, que desbloqueja la capacitat de fer aplicacions interactives i riques. Aquesta uni utilitza JavaScript com a llenguatge de programació, i App Lab com a entorn de programació per construir aplicacions, però els conceptes apresos en aquestes lliçons abasten tots els llenguatges i eines de programació.
+          description_teacher: Aquesta unitat introdueix conceptes fundacionals de la programació informàtica, que desbloqueja la capacitat de fer aplicacions interactives i riques. Aquesta uni utilitza JavaScript com a llenguatge de programació, i App Lab com a entorn de programació per construir aplicacions, però els conceptes apresos en aquestes lliçons abasten tots els llenguatges i eines de programació.
+        vpl-csd-2020:
+          title: CS Descobriments Aprenentatge Professional Virtual 2020 - 21
+        curriculum-sandbox-levels:
+          title: Currículum Sandbox Nivells
+          description_short: 'Nivells que estan enllaçats directament en els plans de les lliçons però que no apareixen en altres scripts. '
+        virustest:
+          title: Simulació d'un brot
+          description_short: 'Utilitzeu Sprite Lab per crear una simulació d''un brot de virus. '
+        ml-playground:
+          title: Unitat ML/AI - CSD
+          description_short: Unitat ML/AI
+          description_student: Brainstorm/Zona lúdica infantil per al desenvolupament de la unitat ML/AI per CSD. Per a futures preguntes sobre això, pregunteu a Dan Schneider.
+          description_teacher: Brainstorm/Zona lúdica infantil per al desenvolupament de la unitat ML/AI per CSD. Per a futures preguntes sobre això, pregunteu a Dan Schneider.
+        apps-for-good:
+          title: Aplicacions per al bé
+        2021drafting:
+          title: Guió de planificació per CI i CSF 2021
+          description_short: Intern
+        csd4-preview-2021:
+          title: CSD Unitat 4 - El procés de disseny ('21-'22 Vista prèvia beta)
+          description_short: "  Aprèn a dissenyar un programa que satisfaci les necessitats dels teus usuaris."
+          description_student: La unitat 4 introdueix els impactes socials més amplis de la informàtica. A través d'una sèrie de reptes de disseny, aprendràs a comprendre millor les necessitats dels altres mentre desenvolupes una solució a un problema. La segona meitat de la unitat consisteix en un projecte iteratiu en equip, durant el qual els equips tenen l'oportunitat d'identificar una necessitat que els importa, prototipar solucions tant en paper com en App Lab, i provar solucions amb usuaris reals per obtenir feedback i impulsar més iteracions.
+          description_teacher: La unitat 4 introdueix els impactes socials més amplis de la informàtica. A través d'una sèrie de reptes de disseny, aprendràs a comprendre millor les necessitats dels altres mentre desenvolupes una solució a un problema. La segona meitat de la unitat consisteix en un projecte iteratiu en equip, durant el qual els equips tenen l'oportunitat d'identificar una necessitat que els importa, prototipar solucions tant en paper com en App Lab, i provar solucions amb usuaris reals per obtenir feedback i impulsar més iteracions.
+        csd5-preview-2021:
+          title: CSD Unitat 5 - Dades i Societat ('21-'22 Vista prèvia beta)
+          description_short: Aprendre com les persones utilitzen els ordinadors per resoldre problemes de dades.
+          description_student: La unitat 5 tracta sobre la importància de les dades en la resolució de problemes i destaca com els ordinadors poden ajudar en aquest procés. El primer capítol explora diferents sistemes utilitzats per representar informació en un ordinador i els reptes i compensacions que planteja el seu ús. En el segon capítol aprendràs com s'utilitzen les col·leccions de dades per resoldre problemes i com els ordinadors ajuden a automatitzar els passos d'aquest procés. El capítol conclou considerant com es pot aplicar el procés de resolució de problemes de dades a una àrea de la vostra elecció.
+          description_teacher: La unitat 5 tracta sobre la importància de les dades en la resolució de problemes i destaca com els ordinadors poden ajudar en aquest procés. El primer capítol explora diferents sistemes utilitzats per representar informació en un ordinador i els reptes i compensacions que planteja el seu ús. En el segon capítol aprendràs com s'utilitzen les col·leccions de dades per resoldre problemes i com els ordinadors ajuden a automatitzar els passos d'aquest procés. El capítol conclou considerant com es pot aplicar el procés de resolució de problemes de dades a una àrea de la vostra elecció.
+        contagion-pilot:
+          title: 'Simulador de contagi '
+          description_short: 'Utilitzeu Sprite Lab per programar una simulació d''un brot de virus. '
+          description_student: 'Utilitzeu Sprite Lab per programar una simulació d''un brot de virus. '
+          description_teacher: 'Utilitzeu Sprite Lab per programar una simulació d''un brot de virus. '
+        contagion-guided-practice:
+          title: Pràctica guiada per contagi [Només professor]
+          description_short: Aquests nivells són perquè els professors utilitzin a l'hora de demostrar conceptes de CS i ciències en els nivells de Contagion Simulator
+          description_teacher: Aquests nivells són perquè els professors utilitzin a l'hora de demostrar conceptes de CS i ciències en els nivells de Contagion Simulator
+        ai-unit-pilot:
+          title: Unitat Pilot AI
+          description_short: Pilot per a la Unitat d'AI en CSD
+        haikubot-pilot:
+          title: Poema Bot (Pilot)
+          description_short: 'En aquest mòdul, els alumnes crearan un generador de poemes haiku d''estil Mad Libs utilitzant el que saben sobre els elements de la poesia, la dicció i la codificació amb variables. '
+          description_student: Utilitzeu Sprite Lab per fer un Haiku Bot!
+          description_teacher: "\\*\\*Visió general: \\*\\* \nEn aquest mòdul, els alumnes crearan un Poema Bot que recita diferents versions d'un poema haiku que escriuen. En primer lloc, els alumnes estudiaran l'estructura i els elements d'un poema haiku llegint poemes junts, descomponent un poema haiku en les seves parts i escrivint un haiku. A continuació, els estudiants aprendran com els ordinadors poden acollir l'entrada de l'usuari i emmagatzemar-la en la seva memòria i construiran un Poema Bot. Un cop construïts el seu Poema Bot, provaran els seus programes amb els seus companys de classe i completaran el projecte compartint els seus poemes generats per l'usuari en un cercle de poesia."
+        allthemigratedthings:
+          title: Totes les coses migrades
+          description_student: Visió general de l'estudiant de la unitat.
+          description_teacher: Visió general del professor de la unitat.
+        fancygeometry-pilot:
+          title: Geometria de luxe
+          description_short: " En aquest mòdul, els estudiants exploraran diferents formes geomètriques examinant les relacions entre angles, costats i longituds. També es compararan les diferents possibilitats d'utilitzar diferents eines per completar una tasca artística."
+          description_teacher: "**Visió**\nL'eina Artist és una plataforma especialment explorativa i creativa per construir i descompondre patrons geomètrics intricats. Els estàndards de matemàtiques de quart grau se centren en el desenvolupament de la competència de l'estudiant en geometria, animant els estudiants a descobrir les relacions entre angles, costats i longituds de diferents formes. Amb l'Artista, els professors poden ajudar a fer que aquestes relacions geomètriques cobren vida. "
+        ai-classroom-test:
+          title: Prova d'aula de laboratori AI
+          description_short: Anem a provar les eines AI!
+          description_student: Anem a provar les eines AI!
+          description_teacher: Anem a provar les eines AI!
+        poembot-springforum21:
+          title: Poema Bot per al Fòrum Primavera 2021
+        pl-playground:
+          title: PL Parc infantil
+        outbreakmodule:
+          title: Mòdul d'esclat\_V2
+        poster:
+          title: 'V1\_Pòster Interactiu: Autoexpressió'
+          description_short: "(Necessitat de canviar el nom) Projecte de pòster interactiu en format “About Me” per HoC - V1 "
+        self-paced-pl-csd6-2021:
+          title: 'Ensenyament de la IA i l''aprenentatge automàtic '
+          description_teacher: "Aquest mòdul d'aprenentatge professional està dissenyat per ajudar-vos a preparar-vos per ensenyar la unitat d'AI i Aprenentatge Automàtic de Code.org.  \n\n\\*\\*En aquest mòdul d'aprenentatge professional, vostè serà: \\*\\*\n\n-   Obtenir una introducció a la intel·ligència artificial i l'aprenentatge automàtic. \n-   Entrenar un model d'aprenentatge automàtic utilitzant AI Lab.\n-   Participar amb aplicacions d'aprenentatge automàtic. \n-   Considereu les implicacions del món real de la IA i l'aprenentatge automàtic. \n-   Explorar projectes de final de capítol.\n\n\\*\\* Temps suggerit: \\*\\* 120 minuts"
+        vpl-csp-2021:
+          title: CS Principis d'aprenentatge professional virtual 21 - 22
+        poster-draft:
+          description_student: "(Necessitat de canviar el nom) Projecte de pòster interactiu en format “About Me” per HoC - V1 "
+        outbreak-module:
+          title: Brots
+        poembot:
+          title: Poembot
+        csa1-exemplars:
+          title: Tema 1 - Programació Orientada a Objectes [Exemplars]
+        csa2-exemplars:
+          title: Unitat 2 - Donant als objectes Estat [Exemplars]
+        csa-videos:
+          title: Vídeos CSA
+        csa3-exemplars:
+          title: Unitat 3 - Ampliació de dades del programa [Exemplars]
+        csa-u6-dev:
+          title: CSA Unitat 6 Desenvolupament
+        hello-world-draft:
+          title: Hola, món!
+        csa-self-paced-pl:
+          title: Navegant per Code.org per CSA Pilot Professors
+          description_teacher: "Aquest mòdul està dissenyat per orientar-vos a les eines que utilitzareu per donar suport a l'aprenentatge dels estudiants mentre ensenyeu CSA. \n\n\\*\\*Aprendràs a: \\*\\*\n\n-   Navegar pel lloc web de Code.org i les eines del professor.\n-   Localitzar i utilitzar els plans de lliçons del curs i els recursos del professorat. \n\n\\*\\*Temps suggerit: \\*\\* 1 hora"
+        poetry-hoc:
+          title: Poesía HoC
+          description_short: 'Activitat de l''Hora del Codi - V2 '
+        csdu6-playground:
+          title: Unitat CSD 6 Parc infantil
+          description_short: CSD U6 Parc infantil. Vegeu Dan Schneider per a preguntes
+          description_student: CSD U6 Parc infantil. Vegeu Dan Schneider per a preguntes
+        csa-u7-dev:
+          title: CSA Unitat 7 Desenvolupament
+        hello-world-batman:
+          title: Hola, món
+        csa4-exemplars:
+          title: Unitat 4 - Ampliació de la lògica del programa [Exemplars]
+        dance-unplugged:
+          title: Festa de ball sense connexió
+          description_short: 'Els estudiants de totes les edats tenen una experiència introductòria amb la codificació i la informàtica en un entorn segur i de suport i aprendre a pensar en el control d''accions utilitzant esdeveniments. '
+          description_student: Aprendre a pensar en el control d'accions utilitzant esdeveniments. Els esdeveniments s'utilitzen àmpliament en la programació i han de ser fàcilment recognoscibles després d'aquesta lliçó.
+          description_teacher: Els estudiants aprendran que els esdeveniments són una manera útil de controlar quan succeeix una acció, i fins i tot es poden utilitzar per fer que diverses coses actuïn sincronitzades. En programació, podeu utilitzar esdeveniments per respondre a un usuari que el controli (com prémer botons o fer clic al ratolí). Els esdeveniments poden fer el seu programa més interessant i interactiu.
+        csa-u8-dev:
+          title: CSA Unitat 8 Desenvolupament
+        outbreak-csc:
+          title: Brots
+        csa5-exemplars:
+          title: Unitat 5 - Organització Objectes Donant [Exemplars]
+        ai-ethics-2021:
+          title: El nostre Codi Ètic d'IA
+          description_short: 'En grups reduïts, els estudiants realitzen investigacions mitjançant articles i vídeos que exposen trampes ètiques en una àrea d''Intel·ligència Artificial (IA) de la seva elecció. '
+          description_student: 'Realitzeu investigacions mitjançant articles i vídeos que exposin trampes ètiques en una àrea d''Intel·ligència Artificial (IA) que trieu. '
+          description_teacher: En grups reduïts, els estudiants realitzen investigacions mitjançant articles i vídeos que exposen trampes ètiques en una àrea d'Intel·ligència Artificial (IA) de la seva elecció. Després, cada grup desenvolupa almenys un principi orientat a solucions que aborda la seva àrea escollida. Aquests principis es reuneixen en un recurs “El nostre codi ètic de la IA” de tota classe (per exemple, una presentació de diapositives, un document o una pàgina web) per a creadors i legisladors d'IA a tot arreu.
+        2022drafting:
+          title: Guió de planificació per a CSF 2022
+          description_short: Intern
+        csa7-exemplars:
+          title: Unitat 7 - Ampliació del disseny de programari [Exemplars]
+        csa8-exemplars:
+          title: Unitat 8 - Donar vida als objectes [Exemplars]
+        csd6-pilot-2022:
+          title: Pilot d'informàtica física (2022)
+        csf-2022-pilot:
+          title: Curs F 2022 Pilot
+          description_short: 'Aprendre sobre sprites i variables programant en Sprite Lab. '
+          description_student: "Aprendre sobre sprites i variables programant en Sprite Lab. \n\n**Pilot 2022**: Gràcies per provar aquestes noves lliçons. Agraïm qualsevol comentari. Aquest curs pilot estarà disponible només fins al juny de 2022."
+          description_teacher: "Aprendre sobre sprites i variables programant en Sprite Lab.  \n\n**Pilot 2022**: Gràcies per provar aquestes noves lliçons. Agraïm qualsevol comentari. Aquest curs pilot estarà disponible només fins al juny de 2022. Tingueu en compte que la versió final del curs F (2022) inclourà lliçons addicionals i pot tenir altres diferències. CS Fundamentals (2022) es llançarà aquest estiu.\n\nNecessitem els vostres comentaris, especialment sobre les lliçons marcades**[New]**. Si vostè està ansiós per començar les noves lliçons, pot donar als estudiants una introducció bàsica a Sprite Lab utilitzant el nostre [Hola Món](https://code.org/helloworld) Hour of Code tutorial."
+        alltheselfpacedplthings:
+          title: Totes les coses auto-paced PL
+        csa-backpack-2022:
+          title: Versions Motxilla CSA ['22-'23]
+          description_teacher: Versions de les classes que els alumnes tenen en la seva **motxilla** al llarg del curs.
+        csd6-projects:
+          title: CSD Unitat 6 Projectes
+          description_teacher: Aquests són els nous projectes per a la unitat de CS Discoveries Physical Computing. Aquesta unitat existeix per ajudar a playtesting les noves característiques MicroBit a la plataforma Code.org
+        csa-preview:
+          title: CSA Currículum i Eines de vista prèvia
+        csa2-2022-exemplars:
+          title: Tema 2 - Estructura i Disseny de Classes [Exemplars]
+        hello-world-csc:
+          title: Hola, món
+        csd-playground:
+          title: CSD Zona lúdica
+          description_short: Per a la posada en escena d'actualitzacions de lliçons o nivells entre versions curriculars
+          description_teacher: Per a la posada en escena d'actualitzacions de lliçons o nivells entre versions curriculars
+        csc-pilot-2022-starquilts:
+          title: Mòdul edredons estrella
+        csa-pl-standalone-code-2022:
+          title: Projectes de codificació d'aprenentatge professional CSA
+          description_teacher: Els participants del taller podran veure projectes d'exemple i codi durant el PL des del barri, la consola i el teatre.
+        dlp-csd-mod4-2022:
+          title: 2022 CS Descobriments Aprenentatge Profunda Mòdul 4 per al Taller 4
+        dlp-csp-mod4-2022:
+          title: 2022 CS Principis d'aprenentatge profund mòdul 4 per al taller 4
+        csc-starquilts-2022:
+          title: Mòdul edredons estrella
+        alltheblocklythings:
+          title: Totes les coses bloqueigs!
+          description_short: Una selecció de nivells Blockly per a proves internes
+        vpl-csa-2022:
+          title: Aprenentatge Professional Virtual CSA
+        csa-labs-2022:
+          title: AP CSA College Board Labs
+        soccer:
+          title: Codifiqueu el vostre partir de futbol propi
+          description_short: Feu un partit de futbol
+          description_teacher: Feu un partit de futbol
+        csd6-2023:
+          title: "(Opció A) Creació d'aplicacions amb dispositius - Circuit Playground ('23-'24)"
+          description_short: Aprendre a programar amb dispositius físics.
+        physcomp-temp:
+          description_student: Aquesta unitat explora el paper de les plataformes de maquinari en la informàtica i com els diferents sensors poden proporcionar una entrada i una sortida més eficaços que el teclat, el ratolí i el monitor tradicionals. Utilitzant App Lab i Circuit Playground d'Adafruit, desenvolupareu programes que utilitzin les mateixes entrades i sortides de maquinari que veieu en els dispositius intel·ligents, mirant com un simple prototip rugós pot conduir a un producte acabat. La unitat conclou amb un repte de disseny per utilitzar el Circuit Playground com a base per a una innovació del seu propi disseny.
+        csc-playground:
+          title: CSC Zona lúdica
+        angelina-playground:
+          title: El lloc d'Angelina per fer coses
+        csp-playground:
+          title: CSP Zona lúdica
+          description_short: Per a la posada en escena d'actualitzacions de lliçons o nivells entre versions curriculars
+        allthevalidation:
+          title: Tota la Validació
+          description_teacher: Aquest és un lloc per crear nivells per documentar i provar la unitat de validació de Sprite Lab
+        katies-playground:
+          title: Lloc de Katie per fer coses
+        microbit-2022:
+          title: Creació d'aplicacions amb dispositius (Micro:bit)
+        drafting:
+          title: CSP Projecte d'actualitzacions 2023-24
+        tess-testing-problem-solving-2023:
+          title: Resolució de problemes
+        poemmaker-2023:
+          title: Fabricant de poemes
+        dlp-core-2023:
+          title: 2023 Fonaments bàsics d'aprenentatge profund
+          description_teacher: "# Benvingut al curs 2023 Ceeper Learning: Core Foundations"
+        seesaw-adaptations:
+          title: Seesaw - Adaptacions Animals
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: Apreneu tots els conceptes dels Fonaments de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: Aprendre a codificar amb sprites i variables, i discutir els impactes socials de la informàtica i Internet. Al final d'aquest curs, dissenyar i crear un projecte que puguis compartir amb amics i familiars.
+          description_teacher: Hem creat el Curs F per a estudiants de cinquè de primària. El curs comença observant com els usuaris prenen decisions en les apps que utilitzen. Els estudiants aprenen a fer una varietat d'aplicacions Sprite Lab que també ofereixen opcions per a l'usuari. En les lliçons posteriors del curs, els estudiants aprendran sobre variables en diversos contextos. L'alumnat té més autonomia i més opcions al llarg d'aquest curs. Al final del curs, els alumnes hauran creat projectes interactius per compartir amb els seus amics i familiars.
+        k5-onlinepd-2024:
+          title: Didàctica de Fonaments d'Informàtica ('23-'24)
+          description_short: 'Benvingut al curs gratuït d''educador en línia d''auto-ritme de Code.org per començar amb Fonaments de Ciències de la Computació! '
+          description_student: 'Benvingut al curs d''educador en línia gratuït de Code.org per a Fonaments CS! '
+          description_teacher: 'Benvingut al curs gratuït d''educador en línia d''auto-ritme de Code.org per començar amb Fonaments de Ciències de la Computació! '
+        edit-code:
+          title: Edita el codi
+          description_short: Edita el codi
+          description_student: Edita el codi
+          description_teacher: Edita el codi
+        cspoptional:
+          title: CS Principis Lliçons opcionals
+          description_short: Opcional
+          description_student: Lliçons opcionals i contingut a totes les unitats de principis CS s'enumeren aquí
+          description_teacher: Lliçons opcionals i contingut a totes les unitats de principis CS s'enumeren aquí
+        coursee-ramp:
+          title: curs-rampa
+        csp-ap:
+          title: Examen CSP AP i tasques de rendiment
+          description_short: Les lliçons guien els estudiants a preparar-se i completar l'examen d'AP i les tasques de rendiment.
+          description_student: Les lliçons guien els estudiants a preparar-se i completar l'examen d'AP i les tasques de rendiment.
+          description_teacher: Les lliçons guien els estudiants a preparar-se i completar l'examen d'AP i les tasques de rendiment.
+        vpl-csp-2022:
+          title: CS Principis d'aprenentatge professional virtual 22 - 23
+        csc-pilot-fa2022-particles:
+          title: 'Partícules '
+        gamelab:
+          title: Laboratori de jocs
+          description_student: Tutorials orientats al professor per al desenvolupament en Game Lab. Aquestes tutories van més enllà dels conceptes tractats en CSD.
+          description_teacher: Tutorials orientats al professor per al desenvolupament en Game Lab. Aquestes tutories van més enllà dels conceptes tractats en CSD.
+        coursef-draft:
+          title: 'CS Fonaments: Curs F'
+          description_short: Apreneu els conceptes bàsics de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: En aquest curs els alumnes crearan programes per resoldre problemes i desenvoluparan jocs interactius o històries que puguin compartir. El curs culmina amb un projecte de diversos dies. Recomanat per a 5è de primària.
+          description_teacher: En aquest curs els alumnes crearan programes per resoldre problemes i desenvoluparan jocs interactius o històries que puguin compartir. El curs culmina amb un projecte de diversos dies. Recomanat per a 5è de primària.
+        coursed-ramp:
+          title: 'CS Fonaments: Curs D'
+        csf-2021-pilot:
+          title: CS Fonaments 2021 Pilot
+          description_short: Obteniu informació sobre esdeveniments, variables i condicionals i creeu les vostres pròpies animacions, jocs i simulacions.
+          description_student: "Aprendre a utilitzar esdeveniments programant en Sprite Lab. Investigar diferents tècniques de disseny i discutir els impactes socials de la computació. \n\n**Pilot 2021**: Gràcies per provar aquestes noves lliçons. Agraïm qualsevol comentari. Aquest curs pilot estarà disponible fins al mes de juny de 2021."
+          description_teacher: "Aprendre a utilitzar esdeveniments programant en Sprite Lab. Investigar diferents tècniques de disseny i discutir els impactes socials de la computació. \n\n**Pilot 2021**: Gràcies per provar aquestes noves lliçons. Agraïm qualsevol comentari. Aquest curs pilot estarà disponible fins al mes de juny de 2021."
+        csc-pilot-fa2022-timecapsule:
+          title: Càpsules de temps (pilot tardor 2022)
+        k5-onlinepd-2019:
+          title: Didàctica dels fonaments de la informàtica (2019)
+          description_short: Apreneu a ensenyar informàtica utilitzant Fonaments d'Informàtica de Code.org amb aquest curs gratuït i auto-ritme en línia.
+          description_student: Apreneu a ensenyar informàtica utilitzant Fonaments d'Informàtica de Code.org amb aquest curs en línia gratuït i auto-ritme!
+          description_teacher: Apreneu a ensenyar informàtica utilitzant Fonaments d'Informàtica de Code.org amb aquest curs en línia gratuït i auto-ritme!
+        ai-lab:
+          title: Laboratori d'AI
+          description_student: Utilitzeu aquests nivells per explorar AI Lab i utilitzar-los en altres lliçons o activitats. Haureu de crear un compte de Code.org i iniciar sessió per poder utilitzar aquestes eines.
+        k5-onlinepd-2021:
+          title: Didàctica de Fonaments d'Informàtica ('21-'22)
+          description_short: 'Benvingut al curs gratuït d''educador en línia d''auto-ritme de Code.org per començar amb Fonaments de Ciències de la Computació! '
+          description_student: 'Benvingut al curs d''educador en línia gratuït de Code.org per a Fonaments CS! '
+          description_teacher: 'Benvingut al curs gratuït d''educador en línia d''auto-ritme de Code.org per començar amb Fonaments de Ciències de la Computació! '
+        cs4all-invasive-species:
+          title: 'Espècies invasores '
+          description_short: 'Es tracta d''una beca de recerca finançada per la NSF per CS4all '
+        csc-bookcover:
+          title: Coberta de llibres CSC
+        deepdive-debugging:
+          title: Depuració de lliçons per a educadors
+        csp6:
+          title: CSP Unitat 6 - Tasques de rendiment AP
+          description_short: Les lliçons guien els estudiants a preparar-se i completar les tasques de rendiment de l'AP.
+          description_student: Aquesta unitat cobreix la preparació i finalització de la Crea i Explora les tasques de rendiment.
+          description_teacher: Aquesta unitat cobreix la preparació i finalització de la Crea i Explora les tasques de rendiment.
+        csc-pilot-fa2022-ecosystem:
+          title: Ecosistemes (Pilot Tardor 2022)
+        cspunit1:
+          title: "(antic) Principis CS Unitat 1 - Informació digital"
+          description_short: Aquesta unitat és una versió pilot i ja no està suportada ni actualitzada. Podeu trobar les noves unitats a code.org/educate/csp.
+          description_student: Aquesta unitat explora els reptes i preguntes tècniques que sorgeixen de la necessitat de representar informació digital en ordinadors i transferir-la entre persones i dispositius computacionals. Aquesta unitat és una versió pilot i ja no està suportada ni actualitzada. Podeu trobar les noves unitats a code.org/educate/csp.
+          description_teacher: Aquesta unitat explora els reptes i preguntes tècniques que sorgeixen de la necessitat de representar informació digital en ordinadors i transferir-la entre persones i dispositius computacionals. Aquesta unitat és una versió pilot i ja no està suportada ni actualitzada. Podeu trobar les noves unitats a code.org/educate/csp.
+        frequency-analysis:
+          title: Anàlisi de Freqüència Widget
+          description_short: Utilitzeu el Widget d'anàlisi de freqüències per analitzar les freqüències de lletres en un text en comparació amb les freqüències esperades. Xifres de canvi de fissures i substitució.
+          description_student: Utilitzeu el Widget d'anàlisi de freqüències per analitzar les freqüències de lletres en un text d'entrada en comparació amb les freqüències esperades per a l'anglès estàndard. Utilitzeu aquesta comparació per explorar l'esquerda de xifrats de canvi i substitució.
+          description_teacher: Utilitzeu el Widget d'anàlisi de freqüències per analitzar les freqüències de lletres en un text d'entrada en comparació amb les freqüències esperades per a l'anglès estàndard. Utilitzeu aquesta comparació per explorar l'esquerda de xifrats de canvi i substitució.
+        coursee-draft:
+          title: 'CS Fonaments: Curs E'
+          description_short: Apreneu els conceptes bàsics de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: En aquest curs els alumnes crearan programes per resoldre problemes i desenvoluparan jocs interactius o històries que puguin compartir. El curs culmina amb un projecte de diversos dies. Recomanat per a 4t de primària.
+          description_teacher: En aquest curs els alumnes crearan programes per resoldre problemes i desenvoluparan jocs interactius o històries que puguin compartir. El curs culmina amb un projecte de diversos dies. Recomanat per a 4t de primària.
+        odometer:
+          title: Widget comptaquilòmetres
+          description_short: Utilitzeu el giny de comptaquilòmetres per controlar els odòmetres amb diverses bases numeroals.
+          description_student: Utilitzeu el giny de comptaquilòmetres per controlar els odòmetres amb diverses bases numeroals. Binari, Decimal i Hexadecimal són els sistemes de nombres més comuns a veure en ciències de la computació.
+          description_teacher: Utilitzeu el giny de comptaquilòmetres per controlar els odòmetres amb diverses bases numeroals. Binari, Decimal i Hexadecimal són els sistemes de nombres més comuns a veure en ciències de la computació.
+        csd6-draft:
+          title: CSD Unitat 6 Revisions Esborrany
+        specialseries:
+          title: Nivells Especials
+          description_short: Una cosa especial per als que saben que existeix. Aquests puzles podrien no estar al voltant de molt de temps, així que gaudir-ne mentre puguis!
+          description_student: Una cosa especial per als que saben que existeix. Aquests puzles podrien no estar al voltant de molt de temps, així que gaudir-ne mentre puguis!
+          description_teacher: Una cosa especial per als que saben que existeix. Aquests puzles podrien no estar al voltant de molt de temps, així que gaudir-ne mentre puguis!
+        cspunit4:
+          title: "(antic) Principis CS Unitat 4 - Dades"
+          description_short: Aquesta unitat és una versió pilot i ja no està suportada ni actualitzada. Podeu trobar les noves unitats a code.org/educate/csp.
+          description_student: Ser capaç de manipular digitalment les dades, visualitzar-les i identificar patrons, tendències i possibles significats són habilitats pràctiques importants que els informàtics fan cada dia. El món ric en dades en què vivim també introdueix moltes preguntes complexes relacionades amb les polítiques públiques, el dret, l'ètica i l'impacte social. Comprendre d'on provenen les dades, tenir intuïcions sobre el que es podria aprendre o extreure, i ser capaç d'utilitzar eines computacionals per manipular dades i comunicar-ne són les principals habilitats abordades en la unitat.
+          description_teacher: Ser capaç de manipular digitalment les dades, visualitzar-les i identificar patrons, tendències i possibles significats són habilitats pràctiques importants que els informàtics fan cada dia. El món ric en dades en què vivim també introdueix moltes preguntes complexes relacionades amb les polítiques públiques, el dret, l'ètica i l'impacte social. Comprendre d'on provenen les dades, tenir intuïcions sobre el que es podria aprendre o extreure, i ser capaç d'utilitzar eines computacionals per manipular dades i comunicar-ne són les principals habilitats abordades en la unitat.
+        kodea-pd-2021:
+          title: CSF Online PD - Kodea
+          description_short: Apreneu a ensenyar informàtica utilitzant Fonaments d'Informàtica de Code.org amb aquest curs gratuït i auto-ritme en línia.
+          description_student: Apreneu a ensenyar informàtica utilitzant Fonaments d'Informàtica de Code.org amb aquest curs gratuït i auto-ritme en línia.
+          description_teacher: Apreneu a ensenyar informàtica utilitzant Fonaments d'Informàtica de Code.org amb aquest curs gratuït i auto-ritme en línia.
+        vpl-csd-2021:
+          title: CS Descobriments d'aprenentatge professional virtual 2021 - 22
+        csc-function-machines-pilot:
+          title: Funció Mòdul Pilot Màquines
+        vpl-csp-2020:
+          title: CS Principis d'aprenentatge professional virtual
+        courseb-draft:
+          title: 'CS Fonaments: Curs B'
+          description_short: Introducció a la informàtica per a primers lectors.
+          description_student: El curs B és per a primers lectors. Els estudiants crearan programes informàtics que els ajudaran a aprendre a col·laborar amb els altres, a desenvolupar habilitats de resolució de problemes i a persistir a través de tasques difícils. Al final d'aquest curs, els alumnes creen el seu propi joc o conte personalitzat que poden compartir. Recomanat per a 1r de primària.
+          description_teacher: El curs B és per a primers lectors. Els estudiants crearan programes informàtics que els ajudaran a aprendre a col·laborar amb els altres, a desenvolupar habilitats de resolució de problemes i a persistir a través de tasques difícils. Al final d'aquest curs, els alumnes creen el seu propi joc o conte personalitzat que poden compartir. Recomanat per a 1r de primària.
+        cspunit2:
+          title: "(antic) Principis CS Unitat 2 - Internet"
+          description_short: Aquesta unitat és una versió pilot i ja no està suportada ni actualitzada. Podeu trobar les noves unitats a code.org/educate/csp.
+          description_student: En aquesta unitat, els estudiants amplien la seva comprensió d'Internet i com funciona construint els conceptes apresos a l'hora d'enviar bits a la Unitat 1. Aquesta unitat és una versió pilot i ja no està suportada ni actualitzada. Podeu trobar les noves unitats a code.org/educate/csp.
+          description_teacher: En aquesta unitat, els estudiants amplien la seva comprensió d'Internet i com funciona construint els conceptes apresos a l'hora d'enviar bits a la Unitat 1. Aquesta unitat és una versió pilot i ja no està suportada ni actualitzada. Podeu trobar les noves unitats a code.org/educate/csp.
+        csd4-draft:
+          title: CSD Unitat 4 Revisions Esborrany
+        vpl-csd-2022:
+          title: CS Descobriments Aprenentatge Professional Virtual 2022 - 23
+        k5-onlinepd-2022:
+          title: Didàctica de Fonaments d'Informàtica ('22-'23)
+          description_short: 'Benvingut al curs gratuït d''educador en línia d''auto-ritme de Code.org per començar amb Fonaments de Ciències de la Computació! '
+          description_student: 'Benvingut al curs d''educador en línia gratuït de Code.org per a Fonaments CS! '
+          description_teacher: 'Benvingut al curs gratuït d''educador en línia d''auto-ritme de Code.org per començar amb Fonaments de Ciències de la Computació! '
+        spritelab:
+          title: Introducció a Sprite Lab (PILOT)
+          description_short: Aquest és un curs pilot per a la nova eina Sprite Lab de Code.org per als cursos E i F
+          description_student: Aquest és un curs pilot per a la nova eina Sprite Lab de Code.org per als cursos E i F
+          description_teacher: Aquest és un curs pilot per a la nova eina Sprite Lab de Code.org per als cursos E i F
+        vigenere:
+          title: Vigenere Cipher Widget
+          description_short: Utilitzeu el Vigenere Cipher Widget per explorar el xifrat i el desxifrat de missatges mitjançant un Vigenere Cipher.
+          description_student: Utilitzeu el Vigenere Cipher Widget per explorar el xifrat i el desxifrat de missatges mitjançant un Vigenere Cipher.
+          description_teacher: Utilitzeu el Vigenere Cipher Widget per explorar el xifrat i el desxifrat de missatges mitjançant un Vigenere Cipher.
+        cspassessment:
+          title: "[Deprecated] CS Principis Culminant Avaluació"
+          description_short: Aquesta avaluació ha quedat obsoleta i està prevista la seva retirada a l'estiu de 2017.
+          description_student: 'Aquesta avaluació ha quedat obsoleta i està prevista la seva retirada a l''estiu de 2017. Els estudiants poden completar la prova i veure els seus propis resultats, però un professor no podrà veure els resultats dels estudiants en una secció. Si us plau, utilitzeu l''examen oficial de la pràctica CSP de la Junta Universitària. [Aquesta avaluació d''elecció múltiple de 55 preguntes cobreix preguntes a través de 7 grans idees de la informàtica: Creativitat, Abstracció, Dades, Algorismes, Programació, Internet i Impacte Global.]'
+          description_teacher: 'Aquesta avaluació ha quedat obsoleta i està prevista la seva retirada a l''estiu de 2017. Els estudiants poden completar la prova i veure els seus propis resultats, però un professor no podrà veure els resultats dels estudiants en una secció. Si us plau, utilitzeu l''examen oficial de la pràctica CSP de la Junta Universitària. [Aquesta avaluació d''elecció múltiple de 55 preguntes cobreix preguntes a través de 7 grans idees de la informàtica: Creativitat, Abstracció, Dades, Algorismes, Programació, Internet i Impacte Global.]'
+        self-paced-pl-csd5-2021:
+          title: Ensenyament de la IA i l'aprenentatge automàtic
+          description_student: "Aquest mòdul d'aprenentatge professional està dissenyat per ajudar-vos a preparar-vos per ensenyar la unitat d'AI i Aprenentatge Automàtic de Code.org.  \n\n\\*\\*En aquest mòdul d'aprenentatge professional, vostè serà: \\*\\*\n\n-   Obtenir una introducció a la intel·ligència artificial i l'aprenentatge automàtic. \n-   Entrenar un model d'aprenentatge automàtic utilitzant AI Lab.\n-   Participar amb aplicacions d'aprenentatge automàtic. \n-   Considereu les implicacions del món real de la IA i l'aprenentatge automàtic. \n-   Explorar projectes de final de capítol.\n\n\\*\\* Temps suggerit: \\*\\* 120 minuts"
+          description_teacher: "Aquest mòdul d'aprenentatge professional està dissenyat per ajudar-vos a preparar-vos per ensenyar la unitat d'AI i Aprenentatge Automàtic de Code.org.  \n\n\\*\\*En aquest mòdul d'aprenentatge professional, vostè serà: \\*\\*\n\n-   Obtenir una introducció a la intel·ligència artificial i l'aprenentatge automàtic. \n-   Practicar conceptes clau inclosos en la unitat.\n-   Participa amb AI Lab i App Lab.\n-   Explorar projectes de final de capítol. \n-   Feu un pla d'implementació de la unitat amb els vostres alumnes.\n\n\\*\\* Temps suggerit: \\*\\* 120 minuts"
+        csp-mid-survey:
+          title: CSP Estudiant Enquesta mig curs
+          description_short: CSP Estudiant Enquesta mig curs
+          description_student: Benvingut al Code.org CS Principis Enquesta mitjan any. Aquesta enquesta triga uns 15 minuts a completar-se. Les vostres respostes són privades i anònimes -- el vostre professor pot veure resultats agregats anònims per a tota la classe. Els resultats són vitals per al vostre professor i per a Code.org per sostenir i millorar el curs. Gràcies pel vostre temps i consideració.
+          description_teacher: Benvingut al Code.org CS Principis Enquesta mitjan any. Aquesta enquesta triga uns 15 minuts a completar-se. Les vostres respostes són privades i anònimes -- el vostre professor pot veure resultats agregats anònims per a tota la classe. Els resultats són vitals per al vostre professor i per a Code.org per sostenir i millorar el curs. Gràcies pel vostre temps i consideració.
+        public-key-cryptography:
+          title: Ginys de criptografia de clau pública
+        coursed-draft:
+          title: 'CS Fonaments: Curs D'
+          description_short: Apreneu els conceptes bàsics de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: En aquest curs els alumnes crearan programes per resoldre problemes i desenvoluparan jocs interactius o històries que puguin compartir. Recomanat per a 3r de primària.
+          description_teacher: En aquest curs els alumnes crearan programes per resoldre problemes i desenvoluparan jocs interactius o històries que puguin compartir. Recomanat per a 3r de primària.
+        k5-onlinepd-2020:
+          title: Didàctica dels fonaments de la informàtica (2020)
+          description_short: Apreneu a ensenyar informàtica utilitzant Fonaments d'Informàtica de Code.org amb aquest curs gratuït i auto-ritme en línia.
+          description_student: Apreneu a ensenyar informàtica utilitzant Fonaments d'Informàtica de Code.org amb aquest curs en línia gratuït i auto-ritme!
+          description_teacher: Apreneu a ensenyar informàtica utilitzant Fonaments d'Informàtica de Code.org amb aquest curs en línia gratuït i auto-ritme!
+        design-process-2023:
+          title: El procés de disseny ('23-'24)
+          description_student: Aquesta unitat introdueix els impactes socials més amplis de la informàtica. A través d'una sèrie de reptes de disseny, aprendràs a comprendre millor les necessitats dels altres mentre desenvolupes una solució a un problema. La segona meitat de la unitat consisteix en un projecte iteratiu en equip, durant el qual els equips tenen l'oportunitat d'identificar una necessitat que els importa, prototipar solucions tant en paper com en App Lab, i provar solucions amb usuaris reals per obtenir feedback i impulsar més iteracions.
+        self-paced-pl-csd5-2022:
+          title: Ensenyar I.A. i aprenentatge automàtic
+          description_student: "Aquest mòdul d'aprenentatge professional està dissenyat per ajudar-vos a preparar-vos per ensenyar la unitat d'AI i Aprenentatge Automàtic de Code.org.  \n\n\\*\\*En aquest mòdul d'aprenentatge professional, vostè serà: \\*\\*\n\n-   Obtenir una introducció a la intel·ligència artificial i l'aprenentatge automàtic. \n-   Practicar conceptes clau inclosos en la unitat.\n-   Participa amb AI Lab i App Lab.\n-   Explorar projectes de final de capítol. \n-   Feu un pla d'implementació de la unitat amb els vostres alumnes.\n\n\\*\\* Temps suggerit: \\*\\* 120 minuts"
+          description_teacher: "Aquest mòdul d'aprenentatge professional està dissenyat per ajudar-vos a preparar-vos per ensenyar la unitat d'AI i Aprenentatge Automàtic de Code.org.  \n\n\\*\\*En aquest mòdul d'aprenentatge professional, vostè serà: \\*\\*\n\n-   Obtenir una introducció a la intel·ligència artificial i l'aprenentatge automàtic. \n-   Practicar conceptes clau inclosos en la unitat.\n-   Participa amb AI Lab i App Lab.\n-   Explorar projectes de final de capítol. \n-   Feu un pla d'implementació de la unitat amb els vostres alumnes.\n\n\\*\\* Temps suggerit: \\*\\* 120 minuts"
+        coursea-draft:
+          title: 'CS Fonaments: Curs A'
+          description_short: Introducció a la informàtica per a primers lectors.
+          description_student: "El curs A és per a primers lectors. Els estudiants crearan programes informàtics que els ajudaran a aprendre a col·laborar amb els altres, a desenvolupar habilitats de resolució de problemes i a persistir a través de tasques difícils. Al final d'aquest curs, els alumnes creen el seu propi joc o conte personalitzat que poden compartir. \nRecomanat per al grau K."
+          description_teacher: "El curs A és per a primers lectors. Els estudiants crearan programes informàtics que els ajudaran a aprendre a col·laborar amb els altres, a desenvolupar habilitats de resolució de problemes i a persistir a través de tasques difícils. Al final d'aquest curs, els alumnes creen el seu propi joc o conte personalitzat que poden compartir. \nRecomanat per al grau K."
+        cspunit3:
+          title: "(antic) Principis CS Unitat 3 - Programació"
+          description_short: Aquesta unitat és una versió pilot i ja no està suportada ni actualitzada. Podeu trobar les noves unitats a code.org/educate/csp.
+          description_student: Aquesta unitat introdueix els conceptes fundacionals de la programació informàtica, que desbloqueja la capacitat de fer aplicacions interactives i riques. Aquest curs utilitza JavaScript com a llenguatge de programació, i App Lab com a entorn de programació per construir aplicacions, però els conceptes apresos en aquestes lliçons abasten tots els llenguatges i eines de programació.
+          description_teacher: Aquesta unitat introdueix els conceptes fundacionals de la programació informàtica, que desbloqueja la capacitat de fer aplicacions interactives i riques. Aquest curs utilitza JavaScript com a llenguatge de programació, i App Lab com a entorn de programació per construir aplicacions, però els conceptes apresos en aquestes lliçons abasten tots els llenguatges i eines de programació.
+        cspunit6:
+          title: CSP Post-AP Material - Bases de dades i ús de dades a les vostres aplicacions
+          description_short: Aprendre a recopilar i utilitzar dades en aplicacions App Lab.
+          description_student: App Lab disposa d'una sèrie d'eines que us permeten recopilar i utilitzar dades a les vostres aplicacions. El següent material ofereix una visió general del funcionament d'aquestes eines, un mostreig de projectes d'exemple que es poden construir amb aquestes eines, i un espai on construir i presentar un projecte final.
+          description_teacher: App Lab disposa d'una sèrie d'eines que us permeten recopilar i utilitzar dades a les vostres aplicacions. El següent material ofereix una visió general del funcionament d'aquestes eines, un mostreig de projectes d'exemple que es poden construir amb aquestes eines, i un espai on construir i presentar un projecte final.
+        applab-1hour:
+          title: App Lab 1 hora Taller
+          description_student: Aquest taller està dissenyat per donar als estudiants una introducció bàsica a l'app lab en 1 hora. Els estudiants han de ser capaços d'entrar amb diferents antecedents en informàtica i divertir-se creant alguna cosa.
+          description_teacher: Aquest taller està dissenyat per donar als estudiants una introducció bàsica a l'app lab en 1 hora. Els estudiants han de ser capaços d'entrar amb diferents antecedents en informàtica i divertir-se creant alguna cosa.
+        data-society-2023:
+          title: Dades i Societat ('23-'24)
+          description_short: Aprendre com les persones utilitzen els ordinadors per resoldre problemes de dades.
+          description_student: Aquesta unitat tracta sobre la importància de les dades en la resolució de problemes i destaca com els ordinadors poden ajudar en aquest procés. El primer capítol explora diferents sistemes utilitzats per representar informació en un ordinador i els reptes i compensacions que planteja el seu ús. En el segon capítol aprendràs com s'utilitzen les col·leccions de dades per resoldre problemes i com els ordinadors ajuden a automatitzar els passos d'aquest procés. El capítol conclou considerant com es pot aplicar el procés de resolució de problemes de dades a una àrea de la vostra elecció.
+        coursec-draft:
+          title: 'CS Fonaments: Curs C'
+          description_short: Apreneu els conceptes bàsics de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: En aquest curs els alumnes crearan programes per resoldre problemes i desenvoluparan jocs interactius o històries que puguin compartir. Recomanat per a 2n de primària.
+          description_teacher: En aquest curs els alumnes crearan programes per resoldre problemes i desenvoluparan jocs interactius o històries que puguin compartir. Recomanat per a 2n de primària.
+        problem-solving-computing-2023:
+          title: Resolució de problemes i informàtica ('23-'24)
+          description_student: Problem Solving and Computing és una introducció altament interactiva i col·laborativa al camp de la informàtica, emmarcada dins de la recerca més àmplia de la resolució de problemes. Practicareu utilitzant un procés de resolució de problemes per abordar una sèrie de trencaclosques, reptes i escenaris del món real. A continuació, aprendreu com els ordinadors d'entrada, sortida, emmagatzemen i processen informació per ajudar els humans a resoldre problemes. La unitat conclou amb un projecte en el qual dissenyeu una aplicació que ajudi a resoldre un problema de la vostra elecció.
+        k5-onlinepd:
+          title: Didàctica dels fonaments de la informàtica (2017)
+          description_short: Apreneu a ensenyar informàtica utilitzant Fonaments d'Informàtica de Code.org amb aquest curs gratuït i auto-ritme en línia.
+          description_student: Apreneu a ensenyar informàtica utilitzant Fonaments d'Informàtica de Code.org amb aquest curs gratuït i auto-ritme en línia.
+          description_teacher: Apreneu a ensenyar informàtica utilitzant Fonaments d'Informàtica de Code.org amb aquest curs gratuït i auto-ritme en línia.
+        csp-bingo-2023:
+          title: CSP Vocabulari BINGO
+        poetry-2021:
+          title: Codificació amb Poesia
+        codestudiopuzzlechallenge:
+          title: Code Studio Trencaclosques Desafiament
+          description_short: Desafia't a tu mateix!
+          description_student: Proveu aquests divertits puzles de codificació. Fes tot el possible!
+          description_teacher: Proveu aquests divertits puzles de codificació. Fes tot el possible!
+        pwc:
+          title: PwC Accedeix al teu currículum potencial
+          description_student: A PwC, creiem que tots els estudiants tenen el potencial de ser els líders del demà i la força de treball impulsada per la tecnologia. Accedeix al teu potencial és el nostre compromís d'ajudar a tancar la bretxa d'oportunitats equipant els joves, especialment els de comunitats desfavorides, amb les habilitats financeres, tecnològiques i de selecció de carreres que necessiten per canviar la trajectòria de les seves vides. Com a part del nostre compromís, estem encantats de llançar el nostre pla d'estudis de tecnologia i carreres de l'escola mitjana Access Your Potencial.
+          description_teacher: A PwC, creiem que tots els estudiants tenen el potencial de ser els líders del demà i la força de treball impulsada per la tecnologia. Accedeix al teu potencial és el nostre compromís d'ajudar a tancar la bretxa d'oportunitats equipant els joves, especialment els de comunitats desfavorides, amb les habilitats financeres, tecnològiques i de selecció de carreres que necessiten per canviar la trajectòria de les seves vides. Com a part del nostre compromís, estem encantats de llançar el nostre pla d'estudis de tecnologia i carreres de l'escola mitjana Access Your Potencial.
+        devices-2023:
+          title: Creació d'aplicacions amb dispositius - Circuit Playground ('23-'24)
+          description_student: Aquesta unitat explora el paper de les plataformes de maquinari en la informàtica i com els diferents sensors poden proporcionar una entrada i una sortida més eficaços que el teclat, el ratolí i el monitor tradicionals. Utilitzant App Lab i Circuit Playground d'Adafruit, desenvolupareu programes que utilitzin les mateixes entrades i sortides de maquinari que veieu en els dispositius intel·ligents, mirant com un simple prototip rugós pot conduir a un producte acabat. La unitat conclou amb un repte de disseny per utilitzar el Circuit Playground com a base per a una innovació del seu propi disseny.
+        csp-pre-survey:
+          title: CS Principis Pre-Enquesta
+        devices-2022:
+          title: Creació d'aplicacions amb dispositius (Circuit Playground)
+          description_student: Aquesta unitat explora el paper de les plataformes de maquinari en la informàtica i com els diferents sensors poden proporcionar una entrada i una sortida més eficaços que el teclat, el ratolí i el monitor tradicionals. Utilitzant App Lab i Circuit Playground d'Adafruit, desenvolupareu programes que utilitzin les mateixes entrades i sortides de maquinari que veieu en els dispositius intel·ligents, mirant com un simple prototip rugós pot conduir a un producte acabat. La unitat conclou amb un repte de disseny per utilitzar el Circuit Playground com a base per a una innovació del seu propi disseny.
+        self-paced-pl-csc-2023:
+          title: Connexions docents CS només per a facilitadors
+          description_student: "Aquest mòdul d'aprenentatge professional està dissenyat per ajudar-vos a preparar-vos per ensenyar Connexions CS de Code.org. \n\nObteniu una visió general de Connexions CS.\n\nConfigureu un pla per implementar un mòdul de connexions CS.\n\nPracticar conceptes clau inclosos a les lliçons.\n\n-   Característiques i recursos de vista prèvia.\n\nConsiderar estratègies per crear experiències d'aprenentatge positives de CS.\n\n\\*\\* Temps suggerit: \\*\\* 75 minuts"
+        text-compression:
+          title: Compressió de text
+          description_short: Comprimeix text identificant patrons repetits.
+          description_student: Comprimeix text identificant patrons repetits.
+          description_teacher: Comprimeix text identificant patrons repetits.
+        netsim:
+          title: Simulador d'Internet
+          description_short: Obteniu informació sobre com funciona Internet.
+          description_student: Obteniu informació sobre com funciona Internet.
+          description_teacher: Obteniu informació sobre com funciona Internet.
+        explore-data-1-2021:
+          title: Visualització de dades
+        aiml-2022:
+          title: Mòdul d'AI i Aprenentatge Automàtic
+          description_short: Coneix la Intel·ligència Artificial i l'Aprenentatge Automàtic
+          description_student: |-
+            Aquesta unitat és una introducció pràctica al desenvolupament d'un model d'aprenentatge automàtic amb dades tabulars. Exploraràs com els ordinadors aprenen de les dades per prendre decisions i, a continuació, desenvoluparàs projectes d'aprenentatge automàtic al voltant de dades del món real. La unitat culmina amb el disseny d'una aplicació d'aprenentatge automàtic per resoldre un problema rellevant personalment.
+
+            \*\*Per al professorat: \*\* [Feu clic aquí](https://studio.code.org/s/aiml-2022?viewAs=Instructor) per veure els plans de lliçons i els recursos del professorat d'aquesta unitat.
+        csa-consumer-review-lab:
+          description_teacher: "El Consumer Review Lab proporciona als estudiants l'oportunitat de treballar en una tasca més gran que implica múltiples classes a principis del curs, abans que necessàriament sàpiguen escriure les seves pròpies classes. Centrant-se en els mètodes de trucada i utilitzant les estructures de control de selecció i iteració, els estudiants tindran una pràctica que es relaciona directament amb el tipus de pregunta de resposta lliure **Mètodes i estructures de control** que veuran en l'examen de final de curs. Com que els estudiants sovint lluiten amb els mètodes a la classe de “String”, aquest laboratori se centra específicament en anomenar aquests mètodes i construir cordes d'una manera interessant i atractiva.\n\n### Connexió del món real\n\nTots fem servir comentaris de forma regular, per ajudar-nos a determinar quina pel·lícula veure, quin videojoc jugar, o fins i tot quin parell d'auriculars comprar. Però, què tan fàcil és falsificar una revisió? La veritat és que és increïblement senzill i les revisions falses poden tenir impactes significatius en els productes que es compren o consumeixen, incloses les pel·lícules que la gent mira i els restaurants on opten per menjar. Si els consumidors sabessin que la ressenya que estaven llegint i utilitzant per basar una decisió procedia d'un programa informàtic i no d'un humà, podrien ser menys propensos a creure-ho.\n\nQuina motivació té la gent per crear aquestes crítiques o comentaris falsos, i què s'ha de fer per evitar-ho, si alguna cosa? Si la tecnologia es pot utilitzar per crear i publicar comentaris positius per als productes propis de l'empresa o comentaris negatius de la competència, quines són les implicacions ètiques d'això?\n\nCrear revisions falses té implicacions ètiques, i és important destacar que tot i que els estudiants estan passant pel procés per veure una manera en què es poden generar, això no és de cap manera defensar aquest tipus de comportaments. Això és similar als pirates informàtics “barret blanc” que necessiten entendre les mateixes eines i processos dels pirates informàtics criminals per tal de fer la seva feina. Discutir amb els estudiants les preocupacions ètiques i com entendre aquest procés és important per prevenir comportaments no desitjats en línia."
+        csa-data-lab:
+          description_student: Les dades són valors. Els valors per si mateixos no són coneixement, el coneixement és el que es guanya amb l'estudi de les dades. Aquest laboratori està dissenyat per animar-vos a obtenir coneixement sobre un tema del vostre interès mitjançant l'examen d'un conjunt de dades disponibles lliurement del web. Per obtenir coneixement de les dades d'aquest laboratori, plantejareu una pregunta, cerqueu un conjunt de dades sobre aquest tema i, a continuació, processareu aquestes dades per determinar la resposta a la vostra pregunta.
+          description_teacher: "Els estudiants estan motivats si se senten connectats amb el material que estan estudiant. Una manera de fer que el contingut de ciències de la computació sigui rellevant, significatiu, relacionable i emocionant és incorporar conjunts de dades del món real en tasques de programació pràctica.\n\nLes dades són valors. Els valors per si mateixos no són coneixement, el coneixement és el que es guanya amb l'estudi de les dades. Aquest laboratori està dissenyat per animar els estudiants a obtenir coneixements sobre un tema del seu interès mitjançant l'examen d'un conjunt de dades disponibles de la web. Per tal d'obtenir coneixements a partir de les dades d'aquest laboratori, els estudiants plantejaran una pregunta, cercaran un conjunt de dades sobre aquest tema i, a continuació, processaran aquestes dades per determinar la resposta a la seva pregunta.\n\n### Connexió al món real\n\nSer capaç d'accedir i processar dades és una part important de moltes indústries. Tant si es tracta de determinar la millor assignació de recursos com de decidir quin nou producte crear, analitzar les dades és un component necessari d'aquestes converses. Per sort, hi ha eines disponibles per ajudar a llegir i processar dades, i aquest laboratori introduirà una d'aquestes eines als estudiants i els demanarà que utilitzin les dades existents del món real per respondre a una pregunta del seu propi interès."
+        aiml-2021:
+          title: Mòdul d'AI i Aprenentatge Automàtic
+          description_student: |-
+            Aquesta unitat és una introducció pràctica al desenvolupament d'un model d'aprenentatge automàtic amb dades tabulars. Exploraràs com els ordinadors aprenen de les dades per prendre decisions i, a continuació, desenvoluparàs projectes d'aprenentatge automàtic al voltant de dades del món real. La unitat culmina amb el disseny d'una aplicació d'aprenentatge automàtic per resoldre un problema rellevant personalment.
+
+            \*\*Per al professorat: \*\* [Feu clic aquí](https://studio.code.org/s/aiml-2021?viewAs=Teacher) per veure els plans de lliçons i els recursos del professorat d'aquesta unitat.
+        events:
+          title: Esdeveniments
+          description_short: Esdeveniments
+          description_student: Esdeveniments
+          description_teacher: Esdeveniments
+        microbit-2023:
+          title: Creació d'aplicacions amb dispositius (micro:bit) ('23-'24)
+          description_student: Aquesta unitat explora el paper de les plataformes de maquinari en la informàtica i com els diferents sensors poden proporcionar una entrada i una sortida més eficaços que el teclat, el ratolí i el monitor tradicionals. Utilitzant App Lab i BBC micro:bit, desenvolupareu programes que utilitzin les mateixes entrades i sortides de maquinari que veieu als dispositius intel·ligents, mirant com un simple prototip rugós pot conduir a un producte acabat. La unitat conclou amb un repte de disseny per utilitzar el micro:bit com a base per a una innovació del seu propi disseny.
+        dance-extras:
+          title: Seguir ballant (2018)
+          description_short: Aneu més enllà de l'Hora del Codi amb aquesta activitat de seguiment al tutorial de la festa de ball de Code.org.
+          description_student: Anar més enllà de la primera hora amb idees desenvolupades del projecte.
+          description_teacher: Anar més enllà de la primera hora amb idees desenvolupades del projecte.
+        blockchain-2023:
+          title: Com funciona Blockchain
+          description_teacher: "Aquestes lliçons complementen la sèrie de vídeo [Com funciona Blockchain](https://www.youtube.com/playlist?list=PLzdnOPI1iJNdzDlGJxd6B22G1bCDnPzkf) . Cada lliçó es va centrar en un sol vídeo de la sèrie, aprofundint en els conceptes introduïts en els vídeos. Les lliçons se centren en crear una experiència**immersiva** per als estudiants, on els estudiants realitzen una activitat o simulació i després reflexionen sobre l'experiència com a forma de construir comprensió al voltant de la tecnologia Blockchain i l'empatia amb els seus usuaris. Algunes lliçons se centren més en la tecnologia darrere de Blockchain, mentre que altres lliçons se centren en els impactes econòmics i socials de les tecnologies Blockchain.\n\n### Opcions d'implementació\n\nFeu clic a una de les opcions següents per ampliar i veure més detalls.\n\n::: detalls [<span style=\"font-size: 1.2em; font-weight: bold;\">“Vull ensenyar-los a tots!”</spa>]\nLliçons 1-5 es poden ensenyar com una seqüència de 5 dies, on cada dia se centra en un vídeo individual de la sèrie de vídeos i aprofundeix en els conceptes introduïts. Les aules que van en aquesta direcció haurien d'ocultar la lliçó 6, que no encaixa en aquesta seqüència. [Feu clic aquí per obtenir més informació sobre la lliçó d'amagat](https://support.code.org/hc/en-us/articles/115001479372-How-can-I-hide-certain-units-or-lessons-from-my-students-)\n:::\n\n::: detalls [<span style=\"font-size: 1.2em; font-weight: bold;\">“Vull ensenyar una lliçó específica o integrar-me en una altra classe”</span>]\nCada lliçó pot mantenir-se sola i ensenyar-se independentment de les altres. Això és especialment útil si voleu integrar una lliçó en una altra assignatura o una classe d'informàtica, ciberseguretat o economia existents. Les aules que van en aquesta direcció han d'amagar totes les lliçons excepte la que es vol ensenyar. [Feu clic aquí per obtenir més informació sobre la lliçó d'amagat](https://support.code.org/hc/en-us/articles/115001479372-How-can-I-hide-certain-units-or-lessons-from-my-students-)\n:::\n::: detalls [<span style=\"font-size: 1.2em; font-weight: bold;\">“Només tinc un dia”</span>]\nLliçó 6 està dissenyada per a les aules que volen introduir blockchain als estudiants, però només tenen un dia per fer-ho. Aquesta lliçó proporciona un notetaker per als estudiants, ja que la classe observa tota la seqüència de vídeo. Les aules que van en aquesta direcció haurien d'ocultar totes les lliçons excepte la lliçó 6. [Feu clic aquí per obtenir més informació sobre la lliçó d'amagatall](https://support.code.org/hc/en-us/articles/115001479372-How-can-I-hide-certain-units-or-lessons-from-my-students-)\n:::\n<br />\n<br />"
+        csa-magpie-lab:
+          description_student: |-
+            Des d'Eliza als anys seixanta fins a Siri i Watson avui, la idea de parlar amb ordinadors en llenguatge natural ha fascinat la gent. Cada vegada més, els programes informàtics permeten a la gent interactuar amb ells escrivint frases en anglès. El camp de la informàtica que aborda com els ordinadors poden entendre el llenguatge humà s'anomena processament del llenguatge natural (PNL).
+
+            La PNL és un camp que intenta que els ordinadors entenguin el llenguatge natural (és a dir, humà). Hi ha molts avenços emocionants en el camp.
+
+            Per a aquest laboratori, explorareu alguns dels conceptes bàsics de la PNL. A mesura que exploreu això, treballareu amb una varietat de mètodes de la classe `String` i practicareu utilitzant la sentència `if`. Es traçarà un mètode per trobar paraules a l'entrada de l'usuari.
+          description_teacher: |-
+            Des d'Eliza als anys seixanta fins a Siri i Watson avui, la idea de parlar amb ordinadors en llenguatge natural ha fascinat la gent. (I sí, hi ha hagut més d'una conversa entre Eliza i Siri — recerca de “chatbot Eliza Siri.”) Tot i que el processament del llenguatge natural (PNL) és un camp complicat, és bastant fàcil crear un programa senzill per respondre a frases en anglès.
+
+            **Requisits previs**
+
+            Abans de fer aquest laboratori, els estudiants haurien de ser capaços de:
+
+            -   localitzar llocs web utilitzant un navegador web
+            -   executar i editar programes Java que utilitzen les classes
+            -   traçar codi
+            -   llegir APIs tant per a les biblioteques Java estàndard com per al codi local
+        csd-web-dev-beta-2024:
+          description_student: " En aquesta unitat, aprendràs a crear i compartir el contingut en les teves pròpies pàgines web. Després de decidir quin contingut voleu compartir amb el món, aprendreu a estructurar i dissenyar les vostres pàgines mitjançant HTML i CSS. També practicaràs habilitats de programació valuoses, com ara depuració, ús de recursos i treball en equip.  "
+        spelling-bee-2021:
+          title: Ortografia amb abella
+        aiml-2023:
+          title: AI i aprenentatge automàtic ('23-'24)
+          description_student: Aquesta unitat és una introducció pràctica al desenvolupament d'un model d'aprenentatge automàtic amb dades tabulars. Exploraràs com els ordinadors aprenen de les dades per prendre decisions i, a continuació, desenvoluparàs els teus propis projectes d'aprenentatge automàtic al voltant de dades del món real. La unitat culmina amb el disseny de la vostra pròpia aplicació d'aprenentatge automàtic per resoldre un problema rellevant personalment.
+        k5-onlinepd-2023:
+          description_short: 'Benvingut al curs gratuït d''educador en línia d''auto-ritme de Code.org per començar amb Fonaments de Ciències de la Computació! '
+          description_student: 'Benvingut al curs d''educador en línia gratuït de Code.org per a Fonaments CS! '
+          description_teacher: 'Benvingut al curs gratuït d''educador en línia d''auto-ritme de Code.org per començar amb Fonaments de Ciències de la Computació! '
+        hoc-encryption:
+          title: 'Hora del codi: xifrat simple'
+          description_short: En aquesta lliçó, els estudiants s'introdueixen a la necessitat de xifrat i tècniques senzilles per trencar (o esquerdar) missatges secrets.
+          description_student: En aquesta lliçó, els estudiants s'introdueixen a la necessitat de xifrat i tècniques senzilles per trencar (o esquerdar) missatges secrets.
+          description_teacher: En aquesta lliçó, els estudiants s'introdueixen a la necessitat de xifrat i tècniques senzilles per trencar (o esquerdar) missatges secrets.
+        data-society-2024:
+          description_short: Aprendre com les persones utilitzen els ordinadors per resoldre problemes de dades.
+          description_student: Aquesta unitat tracta sobre la importància de les dades en la resolució de problemes i destaca com els ordinadors poden ajudar en aquest procés. El primer capítol explora diferents sistemes utilitzats per representar informació en un ordinador i els reptes i compensacions que planteja el seu ús. En el segon capítol aprendràs com s'utilitzen les col·leccions de dades per resoldre problemes i com els ordinadors ajuden a automatitzar els passos d'aquest procés. El capítol conclou considerant com es pot aplicar el procés de resolució de problemes de dades a una àrea de la vostra elecció.
+        poem-art-2021:
+          title: L'art del poema
+        interactive-games-animations-2023:
+          title: Animacions i Jocs Interactius ('23-'24)
+          description_student: " En aquesta unitat, es basarà en la seva experiència de codificació a mesura que programa animacions, art interactiu, i jocs en Game Lab. La unitat comença amb formes simples i construeix fins a jocs més sofisticats basats en sprites, utilitzant els mateixos conceptes de programació i el procés de disseny que els informàtics utilitzen diàriament. En el projecte final, desenvolupareu un programa personalitzat i interactiu."
+        dance-extras-2019:
+          title: Que el ritme no pari
+          description_short: Aneu més enllà de l'Hora del Codi amb aquesta activitat de seguiment al tutorial de la festa de ball de Code.org.
+          description_student: Anar més enllà de la primera hora amb idees desenvolupades del projecte.
+          description_teacher: Anar més enllà de la primera hora amb idees desenvolupades del projecte.
+        counting-csc-2021:
+          title: Comptant amb Laurel
+        jigsaw:
+          title: Puzzle
+          description_short: Proveu el nostre tutorial de Jigsaw.
+          description_student: Proveu el nostre tutorial de Jigsaw.
+          description_teacher: Proveu el nostre tutorial de Jigsaw.
+        design-process-2024:
+          description_student: Aquesta unitat introdueix els impactes socials més amplis de la informàtica. A través d'una sèrie de reptes de disseny, aprendràs a comprendre millor les necessitats dels altres mentre desenvolupes una solució a un problema. La segona meitat de la unitat consisteix en un projecte iteratiu en equip, durant el qual els equips tenen l'oportunitat d'identificar una necessitat que els importa, prototipar solucions tant en paper com en App Lab, i provar solucions amb usuaris reals per obtenir feedback i impulsar més iteracions.
+        poetry-2023:
+          title: Codificació amb Poesia
+        pixelation:
+          title: pixelació
+          description_short: Crear imatges amb bits i bytes.
+          description_student: Crear imatges amb bits i bytes.
+          description_teacher: Crear imatges amb bits i bytes.
+        playlab:
+          title: Play Lab
+          description_short: Crea una història o fes una partida amb Play Lab!
+          description_student: Crea una història o fes una partida amb Play Lab!
+          description_teacher: Crea una història o fes una partida amb Play Lab!
+        hello-world-soccer-2022:
+          title: 'Hola Món: Futbol'
+        code-break-younger:
+          title: Descans de codi per als estudiants més joves
+          description_student: 'Amb les escoles tancades i desenes de milions d''estudiants a casa, Code.org llança Code Break: una aula interactiva setmanal en viu on el nostre equip ensenyarà als vostres fills a casa mentre l''escola està tancada, i un repte setmanal per involucrar estudiants de totes les habilitats, fins i tot aquells sense ordinadors. Més informació a Code.org/break. Edats de 6 a 12 anys. '
+          description_teacher: 'Amb les escoles tancades i desenes de milions d''estudiants a casa, Code.org llança Code Break: una aula interactiva setmanal en viu on el nostre equip ensenyarà als vostres fills a casa mentre l''escola està tancada, i un repte setmanal per involucrar estudiants de totes les habilitats, fins i tot aquells sense ordinadors. Més informació a Code.org/break. Edats de 6 a 12 anys. '
+        hello-world-food-2021:
+          title: 'Hola, món: Aliments'
+        problem-solving-computing-2024:
+          description_student: Problem Solving and Computing és una introducció altament interactiva i col·laborativa al camp de la informàtica, emmarcada dins de la recerca més àmplia de la resolució de problemes. Practicareu utilitzant un procés de resolució de problemes per abordar una sèrie de trencaclosques, reptes i escenaris del món real. A continuació, aprendreu com els ordinadors d'entrada, sortida, emmagatzemen i processen informació per ajudar els humans a resoldre problemes. La unitat conclou amb un projecte en el qual dissenyeu una aplicació que ajudi a resoldre un problema de la vostra elecció.
+        hello-world-animals-2021:
+          title: 'Hola Món: Animals'
+        outbreak:
+          title: Simulador de brots
+          description_short: 'Utilitzeu Sprite Lab per programar una simulació d''un brot de virus. '
+          description_student: 'Utilitzeu Sprite Lab per programar una simulació d''un brot de virus. '
+          description_teacher: 'Utilitzeu Sprite Lab per programar una simulació d''un brot de virus. '
+        web-development-2023:
+          title: Desenvolupament web ('23-'24)
+          description_student: " En aquesta unitat, aprendràs a crear i compartir el contingut en les teves pròpies pàgines web. Després de decidir quin contingut voleu compartir amb el món, aprendreu a estructurar i dissenyar les vostres pàgines mitjançant HTML i CSS. També practicaràs habilitats de programació valuoses, com ara depuració, ús de recursos i treball en equip.  "
+        hello-world-space-2022:
+          title: 'Hola Món: Espai'
+        hello-world-emoji-2021:
+          title: 'Hola Món: Emoji'
+        csp3-virtual:
+          title: Introducció a l'autoritme a la programació de tortugues al laboratori d'aplicacions
+          description_short: Aprendre els fonaments bàsics de la programació en JavaScript mitjançant un enfocament de disseny de dalt a baix utilitzant el dibuix clàssic de tortugues.
+          description_student: Aquesta unitat introdueix els conceptes fundacionals de la programació informàtica, que desbloqueja la capacitat de fer aplicacions interactives i riques. Aquest curs utilitza JavaScript com a llenguatge de programació, i App Lab com a entorn de programació per construir aplicacions, però els conceptes apresos en aquestes lliçons abasten tots els llenguatges i eines de programació.
+          description_teacher: Aquesta unitat introdueix els conceptes fundacionals de la programació informàtica, que desbloqueja la capacitat de fer aplicacions interactives i riques. Aquest curs utilitza JavaScript com a llenguatge de programació, i App Lab com a entorn de programació per construir aplicacions, però els conceptes apresos en aquestes lliçons abasten tots els llenguatges i eines de programació.
+        hour-of-code:
+          title: Hora de codi 2013
+          description_short: Prova els conceptes bàsics de la informàtica amb personatges divertits!
+          description_student: Proveu els conceptes bàsics de la informàtica amb personatges d'Angry Birds i Plantes vs Zombies!
+          description_teacher: Proveu els conceptes bàsics de la informàtica amb personatges d'Angry Birds i Plantes vs Zombies!
+        self-paced-pl-csp-2025:
+          title: Ensenyar els principis bàsics de la informàtica
+        iceage:
+          title: L'edat de gel al Laboratori de Jocs
+          description_short: Crea una història o fes un joc amb Ice Age Play Lab!
+          description_student: Crea una història o fes un joc amb Ice Age Play Lab!
+          description_teacher: Crea una història o fes un joc amb Ice Age Play Lab!
+        coursed-2022:
+          title: Curs D (2022)
+          description_short: Obteniu informació sobre les declaracions condicionals. Crea el teu propi art, jocs, i fins i tot una festa de ball.
+          description_student: Aquí aprendràs sobre bucles, condicionals i esdeveniments. I, a més de programació, aprendràs què és la ciutadania digital.
+          description_teacher: 'Hem creat el curs D per a estudiants de tercer de primària. El curs comença amb una revisió dels conceptes trobats en cursos anteriors, incloent bucles i esdeveniments. Després, els estudiants desenvoluparan la seva comprensió d''algoritmes, bucles niats, mentre que bucles, condicionals, i molt més. '
+        coursef-2023:
+          description_short: Apreneu tots els conceptes dels Fonaments de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: Aprendre a codificar amb sprites i variables, i discutir els impactes socials de la informàtica i Internet. Al final d'aquest curs, dissenyar i crear un projecte que puguis compartir amb amics i familiars.
+          description_teacher: Hem creat el Curs F per a estudiants de cinquè de primària. El curs comença observant com els usuaris prenen decisions en les apps que utilitzen. Els estudiants aprenen a fer una varietat d'aplicacions Sprite Lab que també ofereixen opcions per a l'usuari. En les lliçons posteriors del curs, els estudiants aprendran sobre variables en diversos contextos. L'alumnat té més autonomia i més opcions al llarg d'aquest curs. Al final del curs, els alumnes hauran creat projectes interactius per compartir amb els seus amics i familiars.
+        gumball:
+          title: Gumball Joc Lab
+          description_short: Crea una història o fes un joc amb Gumball Play Lab!
+          description_student: Crea una història o fes un joc amb Gumball Play Lab!
+          description_teacher: Crea una història o fes un joc amb Gumball Play Lab!
+        infinity:
+          title: Disney Infinity al Laboratori de Jocs
+          description_short: Utilitza Play Lab per crear una història o un joc protagonitzada pels personatges de Disney infinity.
+          description_student: Utilitza Play Lab per crear una història o un joc protagonitzada pels personatges de Disney infinity.
+          description_teacher: Utilitza Play Lab per crear una història o un joc protagonitzada pels personatges de Disney infinity.
+        coursef-2017:
+          title: Curs F
+          description_short: Apreneu tots els conceptes dels Fonaments de la informàtica i creeu el vostre propi art, històries i jocs.
+        starwars:
+          title: 'La guerra de les galàxies: Crea una galàxia amb codi (JavaScript)'
+          description_short: Aprèn a programar droides i a crear el teu propi joc d'Star Wars en una galàxia molt, molt llunyana.
+          description_student: Aprèn a programar droides i a crear el teu propi joc d'Star Wars en una galàxia molt, molt llunyana.
+          description_teacher: Aprèn a programar droides i a crear el teu propi joc d'Star Wars en una galàxia molt, molt llunyana.
+        hello-world-retro-2021:
+          title: 'Hola Món: Retro'
+        pre-express-2023:
+          title: Pre-lector Express (2023)
+          description_short: 'Una introducció a la informàtica per a prelectors: combina el millor dels cursos de parvulari i primer.'
+          description_student: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+          description_teacher: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+        dance:
+          title: Festa de ball (2018)
+          description_short: Amb música de Katy Perry, Madonna, J. Balvin, Sia, Keith Urban, Ciara, i 25 més!
+          description_student: Crea un codi amb la teva pròpia festa amb ball i comparteix-la amb els teus amics!
+          description_teacher: Crea un codi amb la teva pròpia festa amb ball i comparteix-la amb els teus amics!
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: Apreneu tots els conceptes dels Fonaments de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_teacher: Hem creat el Curs F per a estudiants de cinquè de primària. El curs comença observant com els usuaris prenen decisions en les apps que utilitzen. Els estudiants aprenen a fer una varietat d'aplicacions Sprite Lab que també ofereixen opcions per a l'usuari. En les lliçons posteriors del curs, els estudiants aprendran sobre variables en diversos contextos. L'alumnat té més autonomia i més opcions al llarg d'aquest curs. Al final del curs, els alumnes hauran creat projectes interactius per compartir amb els seus amics i familiars.
+        nevada-standards-aligned-first-grade-2023:
+          description_short: Introducció a la informàtica per a prelectors. Similar al curs A, però amb profunditat de concepte afegit.
+          description_teacher: Hem desenvolupat el curs B pensant en els alumnes de primer de primària. Mentre que els conceptes del curs B paral·lelament als del curs A, els estudiants aprenen activitats unplugged més sofisticades i treballen a través d'una major varietat de puzles. Els estudiants aprendran els conceptes bàsics de programació, tècniques de col·laboració, habilitats d'investigació i pensament crític, persistència davant la dificultat i seguretat a Internet. Al final d'aquest curs, els alumnes creen jocs en l'entorn de programació Play Lab.
+        nevada-standards-aligned-second-grade-2023:
+          description_teacher: Hem desenvolupat el Curs C per a estudiants de segon de primària. Els estudiants crearan programes amb seqüenciació, bucles i esdeveniments. Investigaran tècniques de resolució de problemes i desenvoluparan estratègies per a la construcció de comunitats positives tant online com offline. Al final del curs, els alumnes crearan jocs interactius que podran compartir.
+        code-break:
+          title: Code Break
+          description_student: 'Amb les escoles tancades i desenes de milions d''estudiants a casa, Code.org llança Code Break: una aula interactiva setmanal en viu on el nostre equip ensenyarà als vostres fills a casa mentre l''escola està tancada, i un repte setmanal per involucrar estudiants de totes les habilitats, fins i tot aquells sense ordinadors. Més informació a Code.org/break. Edats més de 13 anys. '
+          description_teacher: 'Amb les escoles tancades i desenes de milions d''estudiants a casa, Code.org llança Code Break: una aula interactiva setmanal en viu on el nostre equip ensenyarà als vostres fills a casa mentre l''escola està tancada, i un repte setmanal per involucrar estudiants de totes les habilitats, fins i tot aquells sense ordinadors. Més informació a Code.org/break. Edats més de 13 anys. '
+        nevada-standards-aligned-fourth-grade-2023:
+          description_short: Aprendre els conceptes bàsics dels sprites, bucles niats i funcions.
+          description_teacher: Hem creat el Curs E per a alumnes de quart de primària. El curs comença amb una introducció a l'eina de programació Sprite Lab. Els alumnes aprendran a fer projectes divertits i interactius que reforcen el que aprendran sobre seguretat en línia. Després d'aquestes lliçons, els estudiants es dedicaran a una codificació més complexa. Els estudiants aprendran sobre bucles niats, funcions i condicionals. Al final del curs, els estudiants combinaran aquests conceptes per resoldre enigmes desafiants. El curs finalitza amb un projecte obert on els alumnes creen un joc o dibuix.
+        nevada-standards-aligned-third-grade-2023:
+          description_short: Obteniu informació sobre les declaracions condicionals. Crea el teu propi art, jocs, i fins i tot una festa de ball.
+          description_teacher: Hem creat el curs D per a estudiants de tercer de primària. El curs comença amb una revisió dels conceptes trobats en cursos anteriors, incloent bucles i esdeveniments. Després, els estudiants desenvoluparan la seva comprensió d'algoritmes, bucles niats, mentre que bucles, condicionals, i molt més.
+        coursee-2023:
+          title: Curs E (2022)
+          description_short: Aprendre els conceptes bàsics dels sprites, bucles niats i funcions.
+          description_student: Comença a programar amb algorismes, esdeveniments, bucles, condicionals i funcions! Quan arribis al final del curs, podràs dissenyar i crear un joc o un dibuix per compartir-lo amb els amics i la família.
+          description_teacher: Hem creat el Curs E per a alumnes de quart de primària. El curs comença amb una introducció a l'eina de programació Sprite Lab. Els alumnes aprendran a fer projectes divertits i interactius que reforcen el que aprendran sobre seguretat en línia. Després d'aquestes lliçons, els estudiants es dedicaran a una codificació més complexa. Els estudiants aprendran sobre bucles niats, funcions i condicionals. Al final del curs, els estudiants combinaran aquests conceptes per resoldre enigmes desafiants. El curs finalitza amb un projecte obert on els alumnes creen un joc o dibuix.
+        basketball:
+          title: Escull el teu equip i fes un partit de bàsquet
+          description_short: Escull el teu equip i fes un partit de bàsquet
+          description_student: Escull el teu equip i fes un partit de bàsquet
+          description_teacher: Escull el teu equip i fes un partit de bàsquet
+        courseb-2023:
+          title: Curs B (2022)
+          description_short: Introducció a la informàtica per a prelectors. Similar al curs A, però amb profunditat de concepte afegit.
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: Hem desenvolupat el curs B pensant en els alumnes de primer de primària. Mentre que els conceptes del curs B paral·lelament als del curs A, els estudiants aprenen activitats unplugged més sofisticades i treballen a través d'una major varietat de puzles. Els estudiants aprendran els conceptes bàsics de programació, tècniques de col·laboració, habilitats d'investigació i pensament crític, persistència davant la dificultat i seguretat a Internet. Al final d'aquest curs, els alumnes creen jocs en l'entorn de programació Play Lab.
+        coursec-2023:
+          title: Curs C (2022)
+          description_short: Apreneu els conceptes bàsics de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: Crea programes amb seqüenciació, bucles i esdeveniments. Tradueix les teves inicials al codi binari, investiga diferents tècniques per resoldre problemes, i aprèn com cal actuar en situacions de ciberassetjament. Al final del curs, crearàs el teu propi joc o història, i podràs compartir-los!
+          description_teacher: Hem desenvolupat el Curs C per a estudiants de segon de primària. Els estudiants crearan programes amb seqüenciació, bucles i esdeveniments. Investigaran tècniques de resolució de problemes i desenvoluparan estratègies per a la construcció de comunitats positives tant online com offline. Al final del curs, els alumnes crearan jocs interactius que podran compartir.
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: Una introducció a la informàtica per prelectors.
+          description_teacher: El curs A ofereix un pla d'estudis d'informàtica per als lectors inicials, inclosos els estudiants de Kindergarten. Els estudiants aprendran a programar utilitzant ordres com bucles i esdeveniments. Les lliçons presentades en aquest curs també ensenyen als estudiants a col·laborar de manera significativa amb els altres, investigar diferents tècniques de resolució de problemes, persistir davant de tasques desafiants i aprendre sobre seguretat a Internet.
+        dance-2019:
+          title: Festa de ball
+          description_short: Codi d'una festa de ball per compartir amb els vostres amics i familiars. Amb Beyoncé, Harry Styles, Lizzo, Lil Nas X, Selena Gomez, música de “Encanto” de Disney i molt més!
+          description_student: Crea un codi amb la teva pròpia festa amb ball i comparteix-la amb els teus amics!
+          description_teacher: Crea un codi amb la teva pròpia festa amb ball i comparteix-la amb els teus amics!
+        coursed-2023:
+          title: Curs D (2022)
+          description_short: Obteniu informació sobre les declaracions condicionals. Crea el teu propi art, jocs, i fins i tot una festa de ball.
+          description_student: Aquí aprendràs sobre bucles, condicionals i esdeveniments. I, a més de programació, aprendràs què és la ciutadania digital.
+          description_teacher: 'Hem creat el curs D per a estudiants de tercer de primària. El curs comença amb una revisió dels conceptes trobats en cursos anteriors, incloent bucles i esdeveniments. Després, els estudiants desenvoluparan la seva comprensió d''algoritmes, bucles niats, mentre que bucles, condicionals, i molt més. '
+        artist:
+          title: Artista
+          description_short: Dibuixar imatges estupendes i dissenys amb l'artista!
+          description_student: Dibuixar imatges estupendes i dissenys amb l'artista!
+          description_teacher: Dibuixar imatges estupendes i dissenys amb l'artista!
+        starwarsblocks:
+          title: 'La guerra de les galàxies: Crea una galàxia amb codi (Blockly)'
+          description_short: Aprèn a programar droides i a crear el teu propi joc d'Star Wars en una galàxia molt, molt llunyana.
+          description_student: Aprèn a programar droides i a crear el teu propi joc d'Star Wars en una galàxia molt, molt llunyana.
+          description_teacher: Aprèn a programar droides i a crear el teu propi joc d'Star Wars en una galàxia molt, molt llunyana.
+        coursea-2023:
+          title: Curs A (2022)
+          description_short: Una introducció a la informàtica per prelectors.
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: 'El curs A ofereix un pla d''estudis d''informàtica per als lectors inicials, inclosos els estudiants de Kindergarten. Els estudiants aprendran a programar utilitzant ordres com bucles i esdeveniments. Les lliçons presentades en aquest curs també ensenyen als estudiants a col·laborar de manera significativa amb els altres, investigar diferents tècniques de resolució de problemes, persistir davant de tasques desafiants i aprendre sobre seguretat a Internet. '
+        coursea-2022:
+          title: Curs A (2022)
+          description_short: Una introducció a la informàtica per prelectors.
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: 'El curs A ofereix un pla d''estudis d''informàtica per als lectors inicials, inclosos els estudiants de Kindergarten. Els estudiants aprendran a programar utilitzant ordres com bucles i esdeveniments. Les lliçons presentades en aquest curs també ensenyen als estudiants a col·laborar de manera significativa amb els altres, investigar diferents tècniques de resolució de problemes, persistir davant de tasques desafiants i aprendre sobre seguretat a Internet. '
+        express-2019:
+          description_short: 'Una introducció a la informàtica: combina el millor del nostre currículum d''educació primària per alumnes més grans.'
+          description_student: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+          description_teacher: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+        devices-2024:
+          description_student: Aquesta unitat explora el paper de les plataformes de maquinari en la informàtica i com els diferents sensors poden proporcionar una entrada i una sortida més eficaços que el teclat, el ratolí i el monitor tradicionals. Utilitzant App Lab i Circuit Playground d'Adafruit, desenvolupareu programes que utilitzin les mateixes entrades i sortides de maquinari que veieu en els dispositius intel·ligents, mirant com un simple prototip rugós pot conduir a un producte acabat. La unitat conclou amb un repte de disseny per utilitzar el Circuit Playground com a base per a una innovació del seu propi disseny.
+        minecraft:
+          title: Dissenyador de Minecraft
+          description_short: Programa animals i altres criatures de Minecraft en la teva pròpia versió de Minecraft.
+          description_student: Programa animals i altres criatures de Minecraft en la teva pròpia versió de Minecraft.
+          description_teacher: Programa animals i altres criatures de Minecraft en la teva pròpia versió de Minecraft.
+        microbit-2024:
+          description_student: Aquesta unitat explora el paper de les plataformes de maquinari en la informàtica i com els diferents sensors poden proporcionar una entrada i una sortida més eficaços que el teclat, el ratolí i el monitor tradicionals. Utilitzant App Lab i BBC micro:bit, desenvolupareu programes que utilitzin les mateixes entrades i sortides de maquinari que veieu als dispositius intel·ligents, mirant com un simple prototip rugós pot conduir a un producte acabat. La unitat conclou amb un repte de disseny per utilitzar el micro:bit com a base per a una innovació del seu propi disseny.
+        coursef-2021:
+          title: Curs F (2021)
+          description_short: Apreneu tots els conceptes dels Fonaments de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: Aprèn a programar amb sprites, variables i bucles i entén els impactes socials de la informàtica i d'internet. Al final d'aquest curs, dissenyaràs i crearàs un projecte que podràs compartir amb els amics i la família.
+          description_teacher: Hem creat el Curs F per a estudiants de cinquè de primària. El curs comença observant com els usuaris prenen decisions en les apps que utilitzen. Els estudiants aprenen a fer una varietat d'aplicacions Sprite Lab que també ofereixen opcions per a l'usuari. En les lliçons posteriors del curs, els estudiants aprendran conceptes més avançats, incloent variables i bucles “for”. L'alumnat té més autonomia i més opcions al llarg d'aquest curs. Al final del curs, els estudiants hauran creat projectes interactius i obres d'art per compartir amb els seus amics i familiars.
+        hero:
+          title: 'Minecraft: El viatge de l''heroi'
+          description_student: Minecraft torna amb l'Hora del Codi amb una activitat nova de trinca! Viatja a través de Minecraft amb el codi.
+          description_teacher: Minecraft torna amb l'Hora del Codi amb una activitat nova de trinca! Viatja a través de Minecraft amb el codi.
+        applab-intro:
+          title: Introducció a App Lab
+          description_short: Creeu la vostra pròpia aplicació en JavaScript mitjançant programació o text basat en blocs. Si ja heu fet una mica de programació amb blocs, porteu les vostres habilitats al següent nivell.
+          description_student: Creeu la vostra pròpia aplicació en JavaScript mitjançant programació o text basat en blocs. Si ja heu fet una mica de programació amb blocs, porteu les vostres habilitats al següent nivell.
+          description_teacher: Creeu la vostra pròpia aplicació en JavaScript mitjançant programació o text basat en blocs. Si ja heu fet una mica de programació amb blocs, porteu les vostres habilitats al següent nivell.
+        oceans:
+          title: IA per Oceans
+          description_short: Obteniu informació sobre com es poden utilitzar la IA i l'aprenentatge automàtic per abordar problemes mundials.
+          description_student: Obteniu informació sobre com es poden utilitzar la IA i l'aprenentatge automàtic per abordar problemes mundials.
+          description_teacher: Obteniu informació sobre com es poden utilitzar la IA i l'aprenentatge automàtic per abordar problemes mundials.
+        express-2022:
+          title: Curs Express (2022)
+          description_short: 'Una introducció a la informàtica: combina el millor del nostre currículum d''educació primària per alumnes més grans.'
+          description_student: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+          description_teacher: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+        frozen:
+          title: Programa amb l'Anna i l'Elsa
+          description_short: Fes servir codi per unir-te a l'Anna i l'Elsa mentre exploren la màgia i la bellesa del gel.
+          description_student: Programeu per unir-vos amb l' Anna i l' Elsa mentre exploren la màgia i la bellesa del gel. Creareu flocs de neu i patrons com patinatge sobre gel i la creació d'un món fantàstic d'hivern que podeu compartir amb els amics!
+          description_teacher: Programeu per unir-vos amb l' Anna i l' Elsa mentre exploren la màgia i la bellesa del gel. Creareu flocs de neu i patrons com patinatge sobre gel i la creació d'un món fantàstic d'hivern que podeu compartir amb els amics!
+        express-2023:
+          title: Curs Express (2022)
+          description_short: 'Una introducció a la informàtica: combina el millor del nostre currículum d''educació primària per alumnes més grans.'
+          description_student: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+          description_teacher: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+        aquatic:
+          title: 'Minecraft: Viatge aquàtic'
+          description_short: Minecraft torna amb una activitat del tot nova de l'Hora del Codi!
+          description_student: Minecraft torna amb una activitat nova! Posa en pràctica la teva creativitat i capacitat per resoldre problemes per explorar i construir mons submarins amb codi.
+          description_teacher: Minecraft torna amb una activitat nova! Posa en pràctica la teva creativitat i capacitat per resoldre problemes per explorar i construir mons submarins amb codi.
+        course4:
+          title: Curs 4
+          description_short: Crea programes més complexos amb conceptes com bucles i funcions amb paràmetres. El curs 4 és una continuació del curs 3.
+          description_student: Curs.
+          description_teacher: Curs.
+        coursee-2021:
+          title: Curs E (2021)
+          description_short: Aprendre els conceptes bàsics dels sprites, bucles niats i funcions.
+          description_student: Comença a programar amb algorismes, esdeveniments, bucles, condicionals i funcions! Quan arribis al final del curs, podràs dissenyar i crear un joc o un dibuix per compartir-lo amb els amics i la família.
+          description_teacher: Hem creat el Curs E per a alumnes de quart de primària. El curs comença amb una introducció a l'eina de programació Sprite Lab. Els alumnes aprendran a fer projectes divertits i interactius que reforcen el que aprendran sobre seguretat en línia. Després d'aquestes lliçons, els estudiants es dedicaran a una codificació més complexa. Els estudiants aprendran sobre bucles niats, funcions i condicionals. Al final del curs, els estudiants combinaran aquests conceptes per resoldre enigmes desafiants. El curs finalitza amb un projecte obert on els alumnes creen un joc o dibuix.
+        csp5-virtual:
+          title: Programació impulsada per esdeveniments en App Lab
+          description_short: Aprendre conceptes fundacionals de programació informàtica en JavaScript fent aplicacions interactives i riques.
+          description_student: Aquest mòdul auto-ritme introdueix conceptes fundacionals de programació informàtica, que desbloqueja la capacitat de fer aplicacions interactives i riques. Aquesta unitat utilitza JavaScript com a llenguatge de programació, i App Lab com a entorn de programació per construir aplicacions, però els conceptes apresos en aquestes lliçons abasten tots els llenguatges i eines de programació.
+          description_teacher: Aquest mòdul auto-ritme introdueix conceptes fundacionals de programació informàtica, que desbloqueja la capacitat de fer aplicacions interactives i riques. Aquesta unitat utilitza JavaScript com a llenguatge de programació, i App Lab com a entorn de programació per construir aplicacions, però els conceptes apresos en aquestes lliçons abasten tots els llenguatges i eines de programació.
+        flappy:
+          title: Codi Flappy
+          description_short: Escriu el teu propi joc Flappy!
+          description_student: Vols 'escriure el teu propi joc en menys de 10 minuts? Prova el nostre tutorial Codi Flappy!
+          description_teacher: Vols 'escriure el teu propi joc en menys de 10 minuts? Prova el nostre tutorial Codi Flappy!
+        mc:
+          title: 'Minecraft: L''aventurer'
+          description_short: Explora el món de Minecraft a través del codi
+          description_student: Fes servir blocs de codi per portar al Steve o l'Alex a una aventura a través d'aquest món de Minecraft
+          description_teacher: Fes servir blocs de codi per portar al Steve o l'Alex a una aventura a través d'aquest món de Minecraft
+        aiml-2024:
+          description_student: Aquesta unitat és una introducció pràctica al desenvolupament d'un model d'aprenentatge automàtic amb dades tabulars. Exploraràs com els ordinadors aprenen de les dades per prendre decisions i, a continuació, desenvoluparàs els teus propis projectes d'aprenentatge automàtic al voltant de dades del món real. La unitat culmina amb el disseny de la vostra pròpia aplicació d'aprenentatge automàtic per resoldre un problema rellevant personalment.
+        pre-express-2021:
+          title: Curs Exprés per pre-lectors (2021)
+          description_short: 'Una introducció a la informàtica per a prelectors: combina el millor dels cursos de parvulari i primer.'
+          description_student: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+          description_teacher: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+        course3:
+          title: Curs 3
+          description_short: Aprofundeix encara més en la programació creant jocs i històries interactives. El curs 3 és una continuació del curs 2.
+          description_student: El Curs 3 està dissenyat per alumnes que ja han fet el Curs 2. Els alumnes aprofundiran en els temes de programació introduïts en els cursos anteriors cap a solucions flexibles i problemes més complexos. Al final del curs, els alumnes creen històries interactives i jocs que poden compartir amb tothom. Recomanat per cicle superior de primària.
+          description_teacher: El Curs 3 està dissenyat per alumnes que ja han fet el Curs 2. Els alumnes aprofundiran en els temes de programació introduïts en els cursos anteriors cap a solucions flexibles i problemes més complexos. Al final del curs, els alumnes creen històries interactives i jocs que poden compartir amb tothom. Recomanat per cicle superior de primària.
+        coursed-2021:
+          title: Curs D (2021)
+          description_short: Obteniu informació sobre les declaracions condicionals. Crea el teu propi art, jocs, i fins i tot una festa de ball.
+          description_student: Aquí aprendràs sobre bucles, condicionals i esdeveniments. I, a més de programació, aprendràs què és la ciutadania digital.
+          description_teacher: 'Hem creat el curs D per a estudiants de tercer de primària. El curs comença amb una revisió dels conceptes trobats en cursos anteriors, incloent bucles i esdeveniments. Després, els estudiants desenvoluparan la seva comprensió d''algoritmes, bucles niats, mentre que bucles, condicionals, i molt més. '
+        courseb-2021:
+          title: Curs B (2021)
+          description_short: Introducció a la informàtica per a prelectors. Similar al curs A, però amb profunditat de concepte afegit.
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: Hem desenvolupat el curs B pensant en els alumnes de primer de primària. Mentre que els conceptes del curs B paral·lelament als del curs A, els estudiants aprenen activitats unplugged més sofisticades i treballen a través d'una major varietat de puzles. Els estudiants aprendran els conceptes bàsics de programació, tècniques de col·laboració, habilitats d'investigació i pensament crític, persistència davant la dificultat i seguretat a Internet. Al final d'aquest curs, els alumnes creen jocs en l'entorn de programació Play Lab.
+        coursea-2021:
+          title: Curs A (2021)
+          description_short: Una introducció a la informàtica per prelectors.
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: 'El curs A ofereix un pla d''estudis d''informàtica per als lectors inicials, inclosos els estudiants de Kindergarten. Els estudiants aprendran a programar utilitzant ordres com bucles i esdeveniments. Les lliçons presentades en aquest curs també ensenyen als estudiants a col·laborar de manera significativa amb els altres, investigar diferents tècniques de resolució de problemes, persistir davant de tasques desafiants i aprendre sobre seguretat a Internet. '
+        coursec-2021:
+          title: Curs C (2021)
+          description_short: Apreneu els conceptes bàsics de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: Crea programes amb seqüenciació, bucles i esdeveniments. Tradueix les teves inicials al codi binari, investiga diferents tècniques per resoldre problemes, i aprèn com cal actuar en situacions de ciberassetjament. Al final del curs, crearàs el teu propi joc o història, i podràs compartir-los!
+          description_teacher: Hem desenvolupat el Curs C per a estudiants de segon de primària. Els estudiants crearan programes amb seqüenciació, bucles i esdeveniments. Investigaran tècniques de resolució de problemes i desenvoluparan estratègies per a la construcció de comunitats positives tant online com offline. Al final del curs, els alumnes crearan jocs interactius que podran compartir.
+        course2:
+          title: Curs 2
+          description_short: Introducció a la informàtica per alumnes que saben llegir.
+          description_student: El Curs 2 està dissenyat per a alumnes que saben llegir i no tenen experiència prèvia en programació. En aquest curs els alumnes crearan programes per resoldre problemes i desenvoluparan jocs interactius o històries que poden compartir. Recomanat per educació primària.
+          description_teacher: El Curs 2 està dissenyat per a alumnes que saben llegir i no tenen experiència prèvia en programació. En aquest curs els alumnes crearan programes per resoldre problemes i desenvoluparan jocs interactius o històries que poden compartir. Recomanat per educació primària.
+        csd3-virtual:
+          title: Introducció auto-ritme al laboratori de jocs
+          description_short: " Aprèn a programar animacions, art interactiu i jocs en Game Lab."
+          description_student: Programaràs animacions, art interactiu i jocs a Game Lab. Comenceu amb formes simples i construïu fins a animacions i jocs basats en sprites més sofisticats, utilitzant els mateixos conceptes de programació i el procés de disseny que els informàtics utilitzen diàriament. En el projecte final, desenvolupareu un programa personalitzat i interactiu.
+          description_teacher: Programaràs animacions, art interactiu i jocs a Game Lab. Comenceu amb formes simples i construïu fins a animacions i jocs basats en sprites més sofisticats, utilitzant els mateixos conceptes de programació i el procés de disseny que els informàtics utilitzen diàriament. En el projecte final, desenvolupareu un programa personalitzat i interactiu.
+        interactive-games-animations-2024:
+          description_student: " En aquesta unitat, es basarà en la seva experiència de codificació a mesura que programa animacions, art interactiu, i jocs en Game Lab. La unitat comença amb formes simples i construeix fins a jocs més sofisticats basats en sprites, utilitzant els mateixos conceptes de programació i el procés de disseny que els informàtics utilitzen diàriament. En el projecte final, desenvolupareu un programa personalitzat i interactiu."
+        course1:
+          title: Curs 1
+          description_short: Introducció a la informàtica per a primers lectors.
+          description_student: El Curs 1 està dissenyat per permetre als lectors novells crear programes informàtics que els ajudaran a aprendre a col·laborar amb els altres, desenvolupar habilitats de resolució de problemes, i persistir a través de tasques difícils. Al final del curs, els alumnes creen el seu propi joc o història que poden compartir. Recomanat per infantil i cicle inicial de primària.
+          description_teacher: El Curs 1 està dissenyat per permetre als lectors novells crear programes informàtics que els ajudaran a aprendre a col·laborar amb els altres, desenvolupar habilitats de resolució de problemes, i persistir a través de tasques difícils. Al final del curs, els alumnes creen el seu propi joc o història que poden compartir. Recomanat per infantil i cicle inicial de primària.
+        coursef-2024:
+          description_short: Apreneu tots els conceptes dels Fonaments de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: Aprendre a codificar amb sprites i variables, i discutir els impactes socials de la informàtica i Internet. Al final d'aquest curs, dissenyar i crear un projecte que puguis compartir amb amics i familiars.
+        pre-express-2024:
+          description_short: 'Una introducció a la informàtica per a prelectors: combina el millor dels cursos de parvulari i primer.'
+          description_student: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+          description_teacher: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+        20-hour:
+          title: Curs introductori de 20 hores
+          description_short: Aquest curs de 20 hores cobreix els conceptes bàsics d'informàtica i programació en els cursos 2-4.
+          description_student: Aquest curs de 20 hores és una introducció als conceptes bàsics d'informàtica i programació. El curs ha estat dissenyat per impartir a alumnes de 1er d'ESO, però és divertit d'aprendre a qualsevol edat.
+          description_teacher: Aquest curs de 20 hores és una introducció als conceptes bàsics d'informàtica i programació. El curs ha estat dissenyat per impartir a alumnes de 1er d'ESO, però és divertit d'aprendre a qualsevol edat.
+        coursee-2024:
+          description_short: Aprendre els conceptes bàsics dels sprites, bucles niats i funcions.
+          description_student: Comença a programar amb algorismes, esdeveniments, bucles, condicionals i funcions! Quan arribis al final del curs, podràs dissenyar i crear un joc o un dibuix per compartir-lo amb els amics i la família.
+        express-2021:
+          title: Curs exprés (2021)
+          description_short: 'Una introducció a la informàtica: combina el millor del nostre currículum d''educació primària per alumnes més grans.'
+          description_student: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+          description_teacher: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+        coursec-2024:
+          description_short: Apreneu els conceptes bàsics de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: Crea programes amb seqüenciació, bucles i esdeveniments. Tradueix les teves inicials al codi binari, investiga diferents tècniques per resoldre problemes, i aprèn com cal actuar en situacions de ciberassetjament. Al final del curs, crearàs el teu propi joc o història, i podràs compartir-los!
+        courseb-2024:
+          description_short: Introducció a la informàtica per a prelectors. Similar al curs A, però amb profunditat de concepte afegit.
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+        coursed-2024:
+          description_short: Obteniu informació sobre les declaracions condicionals. Crea el teu propi art, jocs, i fins i tot una festa de ball.
+          description_student: Aquí aprendràs sobre bucles, condicionals i esdeveniments. I, a més de programació, aprendràs què és la ciutadania digital.
+        coursea-2024:
+          description_short: Una introducció a la informàtica per prelectors.
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+        express-2024:
+          description_short: 'Una introducció a la informàtica: combina el millor del nostre currículum d''educació primària per alumnes més grans.'
+          description_student: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+          description_teacher: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+        hourofcode:
+          title: Laberint clàssic
+          description_short: Prova els conceptes bàsics de la informàtica amb personatges divertits!
+          description_student: Prova els bàsics de la informàtica amb els personatges d'Angry Birds, Plants vs. Zombies, i Scrat de Ice Age!
+          description_teacher: Prova els bàsics de la informàtica amb els personatges d'Angry Birds, Plants vs. Zombies, i Scrat de Ice Age!
+        coursea-2018:
+          description_short: Una introducció a la informàtica per prelectors.
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+        coursee-2018:
+          description_short: Revisar conceptes en Cursos de C & D, a continuació, anar més enllà per les funcions d'aprenentatge.
+        coursed-2018:
+          description_short: Aprendre sobre declaracions condicionals i crear el seu propi art, història o joc.
+          description_student: Els estudiants desenvolupen la seva comprensió de bucles niats, mentre que bucles, condicionals i esdeveniments. Més enllà de la codificació, els estudiants aprenen sobre la ciutadania digital.
+          description_teacher: Els estudiants desenvolupen la seva comprensió de bucles niats, mentre que bucles, condicionals i esdeveniments. Més enllà de la codificació, els estudiants aprenen sobre la ciutadania digital.
+        coursef-2019:
+          description_short: Apreneu tots els conceptes dels Fonaments de la informàtica i creeu el vostre propi art, històries i jocs.
+        courseb-2019:
+          description_short: Introducció a la informàtica per a prelectors. Similar al curs A, però amb profunditat de concepte afegit.
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+        coursec-2019:
+          description_short: Apreneu els conceptes bàsics de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: Crea programes amb seqüenciació, bucles i esdeveniments. Tradueix les teves inicials al codi binari, investiga diferents tècniques per resoldre problemes, i aprèn com cal actuar en situacions de ciberassetjament. Al final del curs, crearàs el teu propi joc o història, i podràs compartir-los!
+          description_teacher: Crea programes amb seqüenciació, bucles i esdeveniments. Tradueix les teves inicials al codi binari, investiga diferents tècniques per resoldre problemes, i aprèn com cal actuar en situacions de ciberassetjament. Al final del curs, crearàs el teu propi joc o història, i podràs compartir-los!
+        coursee-2019:
+          description_short: Revisar conceptes en Cursos de C & D, a continuació, anar més enllà per les funcions d'aprenentatge.
+        coursef-2018:
+          description_short: Apreneu tots els conceptes dels Fonaments de la informàtica i creeu el vostre propi art, històries i jocs.
+        coursec-2018:
+          description_short: Apreneu els conceptes bàsics de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: Crea programes amb seqüenciació, bucles i esdeveniments. Tradueix les teves inicials al codi binari, investiga diferents tècniques per resoldre problemes, i aprèn com cal actuar en situacions de ciberassetjament. Al final del curs, crearàs el teu propi joc o història, i podràs compartir-los!
+          description_teacher: Crea programes amb seqüenciació, bucles i esdeveniments. Tradueix les teves inicials al codi binari, investiga diferents tècniques per resoldre problemes, i aprèn com cal actuar en situacions de ciberassetjament. Al final del curs, crearàs el teu propi joc o història, i podràs compartir-los!
+        coursed-2019:
+          description_short: Obteniu informació sobre les declaracions condicionals. Crea el teu propi art, jocs, i fins i tot una festa de ball.
+        coursef-2020:
+          description_short: Apreneu tots els conceptes dels Fonaments de la informàtica i creeu el vostre propi art, històries i jocs.
+        courseb-2018:
+          description_short: Introducció a la informàtica per a prelectors. Similar al curs A, però amb profunditat de concepte afegit.
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+        coursea-2019:
+          description_short: Una introducció a la informàtica per prelectors.
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+        coursee-2020:
+          description_short: Revisar conceptes en Cursos de C & D, a continuació, anar més enllà per les funcions d'aprenentatge.
+        coursed-2020:
+          description_short: Obteniu informació sobre les declaracions condicionals. Crea el teu propi art, jocs, i fins i tot una festa de ball.
+        coursea-2017:
+          title: Curs A
+          description_short: Una introducció a la informàtica per prelectors.
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+        coursee-2017:
+          title: Curs E
+          description_short: Cobriu ràpidament els conceptes del curs C i D i seguiu amb les funcions.
+        coursef-2022:
+          title: Curs F (2022)
+          description_short: Apreneu tots els conceptes dels Fonaments de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: Aprendre a codificar amb sprites i variables, i discutir els impactes socials de la informàtica i Internet. Al final d'aquest curs, dissenyar i crear un projecte que puguis compartir amb amics i familiars.
+          description_teacher: Hem creat el Curs F per a estudiants de cinquè de primària. El curs comença observant com els usuaris prenen decisions en les apps que utilitzen. Els estudiants aprenen a fer una varietat d'aplicacions Sprite Lab que també ofereixen opcions per a l'usuari. En les lliçons posteriors del curs, els estudiants aprendran sobre variables en diversos contextos. L'alumnat té més autonomia i més opcions al llarg d'aquest curs. Al final del curs, els alumnes hauran creat projectes interactius per compartir amb els seus amics i familiars.
+        courseb-2017:
+          title: Curs B
+          description_short: Una introducció a la informàtica per a prelectors. (Similar al curs A però més variat per alumnes més grans.)
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+        coursec-2017:
+          title: Curs C
+          description_short: Apreneu els conceptes bàsics de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: Crea programes amb seqüenciació, bucles i esdeveniments. Tradueix les teves inicials al codi binari, investiga diferents tècniques per resoldre problemes, i aprèn com cal actuar en situacions de ciberassetjament. Al final del curs, crearàs el teu propi joc o història, i podràs compartir-los!
+          description_teacher: Crea programes amb seqüenciació, bucles i esdeveniments. Tradueix les teves inicials al codi binari, investiga diferents tècniques per resoldre problemes, i aprèn com cal actuar en situacions de ciberassetjament. Al final del curs, crearàs el teu propi joc o història, i podràs compartir-los!
+        coursed-2017:
+          title: Curs D
+          description_short: Cobriu amb rapidesa conceptes del curs C i seguiu endavant amb algoritmes, bucles imbricats, condicionals i més.
+          description_student: Aprendre nous conceptes de codificació incloent algoritmes, bucles niats, mentre bucles, condicionals i esdeveniments. Introduïu una introducció a la ciutadania digital abans de crear el vostre propi joc o història que pugueu compartir.
+          description_teacher: Aprendre nous conceptes de codificació incloent algoritmes, bucles niats, mentre bucles, condicionals i esdeveniments. Introduïu una introducció a la ciutadania digital abans de crear el vostre propi joc o història que pugueu compartir.
+        courseb-2022:
+          title: Curs B (2022)
+          description_short: Introducció a la informàtica per a prelectors. Similar al curs A, però amb profunditat de concepte afegit.
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: Hem desenvolupat el curs B pensant en els alumnes de primer de primària. Mentre que els conceptes del curs B paral·lelament als del curs A, els estudiants aprenen activitats unplugged més sofisticades i treballen a través d'una major varietat de puzles. Els estudiants aprendran els conceptes bàsics de programació, tècniques de col·laboració, habilitats d'investigació i pensament crític, persistència davant la dificultat i seguretat a Internet. Al final d'aquest curs, els alumnes creen jocs en l'entorn de programació Play Lab.
+        courseb-2020:
+          description_short: Introducció a la informàtica per a prelectors. Similar al curs A, però amb profunditat de concepte afegit.
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+        coursec-2020:
+          description_short: Apreneu els conceptes bàsics de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: Crea programes amb seqüenciació, bucles i esdeveniments. Tradueix les teves inicials al codi binari, investiga diferents tècniques per resoldre problemes, i aprèn com cal actuar en situacions de ciberassetjament. Al final del curs, crearàs el teu propi joc o història, i podràs compartir-los!
+          description_teacher: Crea programes amb seqüenciació, bucles i esdeveniments. Tradueix les teves inicials al codi binari, investiga diferents tècniques per resoldre problemes, i aprèn com cal actuar en situacions de ciberassetjament. Al final del curs, crearàs el teu propi joc o història, i podràs compartir-los!
+        coursee-2022:
+          title: Curs E (2022)
+          description_short: Aprendre els conceptes bàsics dels sprites, bucles niats i funcions.
+          description_student: Comença a programar amb algorismes, esdeveniments, bucles, condicionals i funcions! Quan arribis al final del curs, podràs dissenyar i crear un joc o un dibuix per compartir-lo amb els amics i la família.
+          description_teacher: Hem creat el Curs E per a alumnes de quart de primària. El curs comença amb una introducció a l'eina de programació Sprite Lab. Els alumnes aprendran a fer projectes divertits i interactius que reforcen el que aprendran sobre seguretat en línia. Després d'aquestes lliçons, els estudiants es dedicaran a una codificació més complexa. Els estudiants aprendran sobre bucles niats, funcions i condicionals. Al final del curs, els estudiants combinaran aquests conceptes per resoldre enigmes desafiants. El curs finalitza amb un projecte obert on els alumnes creen un joc o dibuix.
+        coursec-2022:
+          title: Curs C (2022)
+          description_short: Apreneu els conceptes bàsics de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: Crea programes amb seqüenciació, bucles i esdeveniments. Tradueix les teves inicials al codi binari, investiga diferents tècniques per resoldre problemes, i aprèn com cal actuar en situacions de ciberassetjament. Al final del curs, crearàs el teu propi joc o història, i podràs compartir-los!
+          description_teacher: Hem desenvolupat el Curs C per a estudiants de segon de primària. Els estudiants crearan programes amb seqüenciació, bucles i esdeveniments. Investigaran tècniques de resolució de problemes i desenvoluparan estratègies per a la construcció de comunitats positives tant online com offline. Al final del curs, els alumnes crearan jocs interactius que podran compartir.
+        coursea-2020:
+          description_short: Una introducció a la informàtica per prelectors.
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+        course-e-2018:
+          title: Curs E 2018 (obsolet!)
+        course-f-2018:
+          title: Curs F 2018 (obsolet)
+        coursef-2022-pilot:
+          title: Curs F (2022)
+          description_short: Apreneu tots els conceptes dels Fonaments de la informàtica i creeu el vostre propi art, històries i jocs.
+          description_student: Aprendre a codificar amb sprites i variables, i discutir els impactes socials de la informàtica i Internet. Al final d'aquest curs, dissenyar i crear un projecte que puguis compartir amb amics i familiars.
+          description_teacher: "Hem creat el Curs F per a estudiants de cinquè de primària. El curs comença observant com els usuaris prenen decisions en les apps que utilitzen. Els estudiants aprenen a fer una varietat d'aplicacions Sprite Lab que també ofereixen opcions per a l'usuari. En les lliçons posteriors del curs, els estudiants aprendran sobre variables en diversos contextos. L'alumnat té més autonomia i més opcions al llarg d'aquest curs. Al final del curs, els alumnes hauran creat projectes interactius per compartir amb els seus amics i familiars.\n\n## Primavera 2022 Vista prèvia oberta\n\nAquesta nova versió del curs F inclou tres noves lliçons, i necessitem els vostres comentaris. Les noves lliçons són:\n\n-   Lliçó 9 - Un munt de Sprites - [donar feedback](https://docs.google.com/forms/d/e/1FAIpQLSdgGilUP1l2i7Cie_kojOBjq_UMVDA8O1NFX4hLt4Ts4IMvnQ/viewform)\n-   Lliçó 10 - Comptant amb variables - [donar feedback](https://docs.google.com/forms/d/e/1FAIpQLSeuqnSbdJEgUY9paU2HNLN0RymYogBIRYrAtttTg826QXjK0w/viewform)\n-   Lliçó 11 - Mini-Projecte: Joc de col·leccionista - [donar feedback](https://docs.google.com/forms/d/e/1FAIpQLSe5IU4p57sowVOUuJyk_1Nv_R8XwELRwto75zPdre50aYy9DA/viewform)\n\nTingueu en compte que aquestes noves lliçons poden canviar entre ara i juliol 2022. Agraïm qualsevol comentari. Cursos A-E de CS Fonaments (2022) es posarà en marxa al juliol de 2022.\n\nTambé hem afegit una coberta completa de diapositives que cobreix totes les lliçons del curs F. Donem la benvinguda al vostre [feedback](https://docs.google.com/forms/d/e/1FAIpQLScDJ_UUYW1fw36uCiupsB96F8O8zoiSuppGQ7YrQfVn0ma_5w/viewform) a les diapositives de la lliçó també!"
+        pre-express-2017:
+          title: Prelector exprés
+          description_short: 'Una introducció a la informàtica per a prelectors: combina el millor dels cursos de parvulari i primer.'
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+        pre-express-2018:
+          title: Pre-lector Express (2018)
+          description_short: 'Una introducció a la informàtica per a prelectors: combina el millor dels cursos de parvulari i primer.'
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+        pre-express-2020:
+          title: Pre-lector Express (2020)
+          description_short: 'Una introducció a la informàtica per a prelectors: combina el millor dels cursos de parvulari i primer.'
+          description_student: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+          description_teacher: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+        express-2017:
+          title: Curs exprés
+          description_short: 'Una introducció a la informàtica: combina el millor del nostre currículum d''educació primària per alumnes més grans.'
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+        express-2018:
+          title: Curs exprés
+          description_short: 'Una introducció a la informàtica: combina el millor del nostre currículum d''educació primària per alumnes més grans.'
+          description_student: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+          description_teacher: Aprèn els fonaments de la informàtica i de la seguretat a internet. Al final del curs, podràs crear el teu propi joc o història i compartir-los.
+        pre-express-2022:
+          description_short: 'Una introducció a la informàtica per a prelectors: combina el millor dels cursos de parvulari i primer.'
+          description_student: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+          description_teacher: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+        pre-express-2019:
+          title: Pre-lector Express (2019)
+          description_short: 'Una introducció a la informàtica per a prelectors: combina el millor dels cursos de parvulari i primer.'
+          description_student: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+          description_teacher: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+        express-2020:
+          description_short: 'Una introducció a la informàtica: combina el millor del nostre currículum d''educació primària per alumnes més grans.'
+          description_student: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+          description_teacher: Aprèn informàtica al teu ritme fent les lliçons que trobaràs a continuació! Aprèn a crear programes informàtics, desenvolupa les teves habilitats per resoldre problemes i completa els divertits reptes que aniràs trobant. Fes jocs i projectes creatius i comparteix-los amb els amics, la família i els professors.
+        self-paced-pl-csd-unit1-2025:
+          title: Ensenyament de la resolució de problemes i la informàtica
+        self-paced-pl-csd-unit2-2025:
+          title: Ensenyament Desenvolupament Web
+        self-paced-pl-csd-unit5-2025:
+          title: Dades Docents i Societat
+        self-paced-pl-aiml-2025:
+          title: Ensenyar I.A. i aprenentatge automàtic
+        self-paced-pl-k5-2025:
+          description_short: 'Benvingut al curs gratuït d''educador en línia d''auto-ritme de Code.org per començar amb Fonaments de Ciències de la Computació! '
+          description_student: 'Benvingut al curs d''educador en línia gratuït de Code.org per a Fonaments CS! '
+        coursea-2025:
+          title: Curs A
+        courseb-2025:
+          title: Curs B
+        coursec-2025:
+          title: Curs C
+        coursed-2025:
+          title: Curs D
+        coursee-2025:
+          title: Curs E
+        coursef-2025:
+          title: Curs F
+        express-2025:
+          title: Express
+        teaching-csd-unit1-2025:
+          title: Ensenyament de la resolució de problemes i la informàtica
+        teaching-csd-unit2-2025:
+          title: Ensenyament Desenvolupament Web
+        teaching-csd-unit3-2025:
+          title: Preparació per ensenyar animacions i jocs interactius
+          description_student: "Aquest mòdul d'aprenentatge professional està dissenyat per ajudar-vos a preparar-vos per ensenyar la unitat d'Animacions i Jocs Interactius de Code.org. \n\n\\*\\*En aquest mòdul d'aprenentatge professional, vostè serà: \\*\\*\n\n-   Obtenir una introducció a les Animacions i Jocs Interactius.\n-   Practicar conceptes clau inclosos en la unitat.\n-   Participa amb Game Lab.\n-   Explorar projectes de final de capítol.\n\n\\*\\* Temps suggerit: \\*\\* 120 minuts"
+          description_teacher: "Aquest mòdul d'aprenentatge professional està dissenyat per ajudar-vos a preparar-vos per ensenyar la unitat d'Animacions i Jocs Interactius de Code.org. \n\n\\*\\*En aquest mòdul d'aprenentatge professional, vostè serà: \\*\\*\n\n-   Obtenir una introducció a les Animacions i Jocs Interactius.\n-   Practicar conceptes clau inclosos en la unitat.\n-   Participa amb Game Lab.\n-   Explorar projectes de final de capítol.\n\n\\*\\* Temps suggerit: \\*\\* 120 minuts"
+        teaching-csd-unit5-2025:
+          title: Dades Docents i Societat
+        teaching-csd-aiml-2025:
+          title: Ensenyar I.A. i aprenentatge automàtic
+        cybersecurity-and-global-impacts-2025:
+          title: Ciberseguretat i Impactes Globals
+        aiml-2025:
+          description_student: Aquesta unitat és una introducció pràctica al desenvolupament d'un model d'aprenentatge automàtic amb dades tabulars. Exploraràs com els ordinadors aprenen de les dades per prendre decisions i, a continuació, desenvoluparàs els teus propis projectes d'aprenentatge automàtic al voltant de dades del món real. La unitat culmina amb el disseny de la vostra pròpia aplicació d'aprenentatge automàtic per resoldre un problema rellevant personalment.
+        teaching-csf-2025:
+          description_student: 'Benvingut al curs d''educador en línia gratuït de Code.org per a Fonaments CS! '
+          description_teacher: 'Benvingut al curs d''educador en línia gratuït de Code.org per a Fonaments CS! '
+        problem-solving-computing-2025:
+          description_student: Problem Solving and Computing és una introducció altament interactiva i col·laborativa al camp de la informàtica, emmarcada dins de la recerca més àmplia de la resolució de problemes. Practicareu utilitzant un procés de resolució de problemes per abordar una sèrie de trencaclosques, reptes i escenaris del món real. A continuació, aprendreu com els ordinadors d'entrada, sortida, emmagatzemen i processen informació per ajudar els humans a resoldre problemes. La unitat conclou amb un projecte en el qual dissenyeu una aplicació que ajudi a resoldre un problema de la vostra elecció.
+        interactive-games-animations-2025:
+          description_student: " En aquesta unitat, es basarà en la seva experiència de codificació a mesura que programa animacions, art interactiu, i jocs en Game Lab. La unitat comença amb formes simples i construeix fins a jocs més sofisticats basats en sprites, utilitzant els mateixos conceptes de programació i el procés de disseny que els informàtics utilitzen diàriament. En el projecte final, desenvolupareu un programa personalitzat i interactiu."
+        design-process-2025:
+          description_teacher: Aquesta unitat introdueix els impactes socials més amplis de la informàtica. A través d'una sèrie de reptes de disseny, aprendràs a comprendre millor les necessitats dels altres mentre desenvolupes una solució a un problema. La segona meitat de la unitat consisteix en un projecte iteratiu en equip, durant el qual els equips tenen l'oportunitat d'identificar una necessitat que els importa, prototipar solucions tant en paper com en App Lab, i provar solucions amb usuaris reals per obtenir feedback i impulsar més iteracions.
+        data-society-2025:
+          description_short: Aprendre com les persones utilitzen els ordinadors per resoldre problemes de dades.
+          description_student: Aquesta unitat tracta sobre la importància de les dades en la resolució de problemes i destaca com els ordinadors poden ajudar en aquest procés. El primer capítol explora diferents sistemes utilitzats per representar informació en un ordinador i els reptes i compensacions que planteja el seu ús. En el segon capítol aprendràs com s'utilitzen les col·leccions de dades per resoldre problemes i com els ordinadors ajuden a automatitzar els passos d'aquest procés. El capítol conclou considerant com es pot aplicar el procés de resolució de problemes de dades a una àrea de la vostra elecció.
+        microbit-2025:
+          description_student: Aquesta unitat explora el paper de les plataformes de maquinari en la informàtica i com els diferents sensors poden proporcionar una entrada i una sortida més eficaços que el teclat, el ratolí i el monitor tradicionals. Utilitzant App Lab i BBC micro:bit, desenvolupareu programes que utilitzin les mateixes entrades i sortides de maquinari que veieu als dispositius intel·ligents, mirant com un simple prototip rugós pot conduir a un producte acabat. La unitat conclou amb un repte de disseny per utilitzar el micro:bit com a base per a una innovació del seu propi disseny.
+        devices-2025:
+          description_student: Aquesta unitat explora el paper de les plataformes de maquinari en la informàtica i com els diferents sensors poden proporcionar una entrada i una sortida més eficaços que el teclat, el ratolí i el monitor tradicionals. Utilitzant App Lab i Circuit Playground d'Adafruit, desenvolupareu programes que utilitzin les mateixes entrades i sortides de maquinari que veieu en els dispositius intel·ligents, mirant com un simple prototip rugós pot conduir a un producte acabat. La unitat conclou amb un repte de disseny per utilitzar el Circuit Playground com a base per a una innovació del seu propi disseny.
+        csp3-research-mxghyt:
+          title: CSP Unitat 3 - Introducció a la Programació (subobjectius)
+          description_short: Aprendre els fonaments bàsics de la programació en JavaScript mitjançant un enfocament de disseny de dalt a baix utilitzant el dibuix clàssic de tortugues.
+          description_student: Aquesta unitat introdueix els conceptes fundacionals de la programació informàtica, que desbloqueja la capacitat de fer aplicacions interactives i riques. Aquest curs utilitza JavaScript com a llenguatge de programació, i App Lab com a entorn de programació per construir aplicacions, però els conceptes apresos en aquestes lliçons abasten tots els llenguatges i eines de programació.
+          description_teacher: Aquesta unitat introdueix els conceptes fundacionals de la programació informàtica, que desbloqueja la capacitat de fer aplicacions interactives i riques. Aquest curs utilitza JavaScript com a llenguatge de programació, i App Lab com a entorn de programació per construir aplicacions, però els conceptes apresos en aquestes lliçons abasten tots els llenguatges i eines de programació.
+        sb-chardev-v1:
+          title: Desenvolupament de personatges Story Board
+    resources:
+      curriculum/csd/2017:
+        name: Pla d'estudis
+      teacher_forum_6/csd/2017:
+        name: Fòrum del professor
+      curriculum/csd/2018:
+        name: Pla d'estudis
+      teacher_forum_6/csd/2018:
+        name: Fòrum del professor
+      curriculum/csd/2019:
+        name: Pla d'estudis
+      teacher_forum/csd/2019:
+        name: Fòrum del professor
+      curriculum/csd/2020:
+        name: Pla d'estudis
+      teacher_forum/csd/2020:
+        name: Fòrum del professor

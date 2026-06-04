@@ -1,0 +1,23 @@
+{
+  "areYouSure": "Та итгэлтэй байна уу?",
+  "consoleHeader": "консол",
+  "delete": "Устгах",
+  "deleteFile": "Устгах",
+  "deleteFolder": "Устгах",
+  "downloadFile": "Татах",
+  "error": "Алдаа",
+  "fontSizeMedium": "Дундаж",
+  "forTeachersOnlyHeader": "Багш нарт зөвхөн зориулав",
+  "instructionsHeader": "Зааварчилгаа",
+  "makeStarter": "гарааны файл болгох",
+  "makeSupport": "Дэмжлэгийн файл болгох",
+  "makeValidation": "Баталгаажуулалтын файл хийх",
+  "newFile": "Шинэ Файл",
+  "preview": "Урьдчилж харах",
+  "renameFile": "нэр өөрчлөх",
+  "renameFolder": "нэр өөрчлөх",
+  "replace": "Солих",
+  "run": "Ажиллуулах",
+  "saveToBackpackTitle": "Үүргэвчиндээ хадгалах",
+  "stop": "Зогсоорой"
+}

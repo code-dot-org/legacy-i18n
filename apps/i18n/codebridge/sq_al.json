@@ -1,0 +1,22 @@
+{
+  "areYouSure": "Je i sigurtë?",
+  "consoleHeader": "Tastierë",
+  "delete": "Fshi",
+  "deleteFile": "Fshi",
+  "deleteFolder": "Fshi",
+  "downloadFile": "Shkarko",
+  "error": "Gabim",
+  "fontSizeMedium": "Mesatare",
+  "forTeachersOnlyHeader": "Vetëm për mësimdhënësit",
+  "instructionsHeader": "Udhëzime",
+  "makeStarter": "Bëni skedar fillestar",
+  "makeSupport": "Bëni skedarin mbështetës",
+  "makeValidation": "Bëni skedarin e vërtetimit",
+  "newFile": "Skedar i ri",
+  "renameFile": "Riemëro",
+  "renameFolder": "Riemëro",
+  "replace": "Zëvendësoni",
+  "result": "Rezultati",
+  "run": "Ekzekuto",
+  "saveToBackpackTitle": "Ruaj në çantën e shpine"
+}

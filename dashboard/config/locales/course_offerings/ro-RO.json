@@ -1,0 +1,211 @@
+{
+  "ro-RO": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Introducere accelerată a cursului de informatică"
+        },
+        "ai-ethics": {
+          "display_name": "Codul nostru de Etică IA"
+        },
+        "aiml": {
+          "display_name": "IA și Învățarea Automată"
+        },
+        "algebra": {
+          "display_name": "Informatică în Algebră"
+        },
+        "allthethingscourse": {
+          "display_name": "cursulpentrutoatelucrurile"
+        },
+        "applab-intro": {
+          "display_name": "Introducere în App Lab"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Voiaj Acvatic"
+        },
+        "artist": {
+          "display_name": "Artist"
+        },
+        "course1": {
+          "display_name": "Curs 1"
+        },
+        "course2": {
+          "display_name": "Cursul 2"
+        },
+        "course3": {
+          "display_name": "Cursul 3"
+        },
+        "course4": {
+          "display_name": "Curs 4"
+        },
+        "coursea": {
+          "display_name": "Fundamentele Informaticii: Cursul A"
+        },
+        "courseb": {
+          "display_name": "Fundamentele Informaticii: Cursul B"
+        },
+        "coursec": {
+          "display_name": "Fundamentele Informaticii: Cursul C"
+        },
+        "coursed": {
+          "display_name": "Fundamentele Informaticii: Cursul D"
+        },
+        "coursee": {
+          "display_name": "Fundamentele Informaticii: Cursul E"
+        },
+        "coursee-ramp": {
+          "display_name": "perfecționare-cursanți"
+        },
+        "coursef": {
+          "display_name": "Fundamentele Informaticii: Cursul F"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "Navighează Code.org pentru Profesorii CSA Pilot"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csd": {
+          "display_name": "Descoperiri în știința calculatoarelor"
+        },
+        "csd3-virtual": {
+          "display_name": "Introducere în Ritm Propriu în Laboratorul de Jocuri"
+        },
+        "csp": {
+          "display_name": "Principiile științei calculatoarelor"
+        },
+        "csp5-virtual": {
+          "display_name": "Programare Influențată de Evenimente în Laboratorul pentru Aplicații"
+        },
+        "dance": {
+          "display_name": "Petrecere Dansantă (2018)"
+        },
+        "dance-extras": {
+          "display_name": "Continuă să Dansezi (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Petrecere cu dans fără calculator"
+        },
+        "design-process": {
+          "display_name": "Procesul de design"
+        },
+        "devices": {
+          "display_name": "Crearea Aplicațiilor cu Dispozitive (Circuit Playground)"
+        },
+        "edit-code": {
+          "display_name": "Editează Codul"
+        },
+        "facilitator-onboarding": {
+          "display_name": "Introducere pentru facilitatori"
+        },
+        "flappy": {
+          "display_name": "Codul Flappy"
+        },
+        "frozen": {
+          "display_name": "Programati cu Anna și Elsa"
+        },
+        "gumball": {
+          "display_name": "Laboratorul Joaca Gumball"
+        },
+        "halloween": {
+          "display_name": "halloween"
+        },
+        "hello-world-animals": {
+          "display_name": "Bună Lume: Animale"
+        },
+        "hello-world-retro": {
+          "display_name": "Bună Lume: Retro"
+        },
+        "hello-world-soccer": {
+          "display_name": "Bunā Lume: Fotbal"
+        },
+        "hello-world-space": {
+          "display_name": "Bunā Lume: Spațiu"
+        },
+        "hero": {
+          "display_name": "Minecraft: Călătoria eroului"
+        },
+        "hourofcode": {
+          "description": "Încercaţi bazele informaticii cu personaje din Angry Birds, Plants vs Zombies şi Scrat din Ice Age!",
+          "display_name": "Labirint Clasic"
+        },
+        "iceage": {
+          "display_name": "Laboratorul Joaca Ice Age"
+        },
+        "infinity": {
+          "display_name": "Laborator de joacă Disney Infinity"
+        },
+        "jigsaw": {
+          "display_name": "Puzzle"
+        },
+        "mc": {
+          "display_name": "Minecraft Adventurer"
+        },
+        "minecraft": {
+          "display_name": "Minecraft Designer"
+        },
+        "music-tutorial-2024": {
+          "description": "În această lecție captivantă, elevii folosesc Music Lab pentru a dezvolta abilități de programare, a compune melodii și a conecta tehnologia cu creativitatea.",
+          "display_name": "Tutorial Music Lab"
+        },
+        "oceans": {
+          "display_name": "IA pentru Oceane"
+        },
+        "outbreak": {
+          "display_name": "Simulator Epidemie"
+        },
+        "outbreak-csc": {
+          "display_name": "Epidemie"
+        },
+        "pixelation": {
+          "display_name": "Pixelare"
+        },
+        "playlab": {
+          "display_name": "Laborator de Joacă"
+        },
+        "poem-art": {
+          "display_name": "Arta Poeziei"
+        },
+        "poetry": {
+          "display_name": "Codare cu Poezie"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "Predarea Dezvoltării Web"
+        },
+        "soccer": {
+          "display_name": "fotbal"
+        },
+        "sports": {
+          "display_name": "Programează-ți propriul joc sportiv"
+        },
+        "starwars": {
+          "display_name": "Star Wars: Programarea unei galaxii - JavaScript"
+        },
+        "starwarsblocks": {
+          "display_name": "Star Wars: Programarea unei galaxii"
+        },
+        "step": {
+          "display_name": "pas"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "Predarea Dezvoltării Web"
+        },
+        "text-compression": {
+          "display_name": "Comprimare de text"
+        },
+        "valentine": {
+          "display_name": "valentine"
+        },
+        "web-development": {
+          "display_name": "Dezvoltare Web"
+        }
+      }
+    }
+  }
+}

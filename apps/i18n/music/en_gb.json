@@ -1,0 +1,18 @@
+{
+  "blockly_blockPlaySoundAtMeasureTooltip": "play sound",
+  "blockly_blockPlaySoundTooltip": "play sound",
+  "blockly_blockWhenRun": "when run",
+  "blockly_blockWhenRunTooltip": "when run",
+  "blockly_controlsRepeatInputDo": "do",
+  "blockly_controlsRepeatTitle": "repeat %1 times",
+  "blockly_controlsRepeatTooltip": "Do some statements several times.",
+  "blockly_toolboxCategoryLogic": "Logic",
+  "blockly_toolboxCategoryMath": "Mathematics",
+  "blockly_toolboxCategoryVariables": "Variables",
+  "continue": "Continue",
+  "effectsLabelsMedium": "Medium",
+  "panelHeaderWorkspace": "Workspace: ",
+  "select": "Select",
+  "share": "Share",
+  "startOver": "Start Over"
+}

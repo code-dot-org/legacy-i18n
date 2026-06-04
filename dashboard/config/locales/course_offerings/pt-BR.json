@@ -1,0 +1,275 @@
+{
+  "pt-BR": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Introdução acelerada para o curso de CC"
+        },
+        "2021drafting": {
+          "display_name": "Roteiro de planejamento para CI e CSF 2021"
+        },
+        "ai-ethics": {
+          "display_name": "Nosso Código de Ética da I.A."
+        },
+        "aiml": {
+          "display_name": "I.A. e Aprendizagem de máquina"
+        },
+        "algebra": {
+          "display_name": "Ciência da computação em álgebra"
+        },
+        "algebraa": {
+          "display_name": "Ciência da Computação em Álgebra: Curso A"
+        },
+        "algebrab": {
+          "display_name": "Ciência da computação em álgebra"
+        },
+        "allthethingscourse": {
+          "display_name": "cursodetodasascoisas"
+        },
+        "andrea-test": {
+          "display_name": "andrea-teste"
+        },
+        "applab-intro": {
+          "display_name": "Introdução Laboratório de Aplicativos"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Viagem Aquática"
+        },
+        "artist": {
+          "display_name": "Artista"
+        },
+        "computer-vision": {
+          "display_name": "Visão Computacional"
+        },
+        "course1": {
+          "display_name": "Curso 1"
+        },
+        "course2": {
+          "display_name": "Curso 2"
+        },
+        "course3": {
+          "display_name": "Curso 3"
+        },
+        "course4": {
+          "display_name": "Curso 4"
+        },
+        "coursea": {
+          "display_name": "Fundamentos da CC: Curso A"
+        },
+        "courseb": {
+          "display_name": "Fundamentos da CC: Curso B"
+        },
+        "coursec": {
+          "display_name": "Fundamentos da CC: Curso C"
+        },
+        "coursed": {
+          "display_name": "Fundamentos da CC: Curso D"
+        },
+        "coursee": {
+          "display_name": "Fundamentos da CC: Curso E"
+        },
+        "coursee-ramp": {
+          "display_name": "percurso"
+        },
+        "coursef": {
+          "display_name": "Fundamentos da CC: Curso F"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "Navegação pelo Code.org para professores-piloto do CSA"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csd": {
+          "display_name": "Descobertas da Ciência da Computação"
+        },
+        "csd-post-survey": {
+          "display_name": "CSD pesquisa pós-curso de estudantes ('18'19)"
+        },
+        "csd3-virtual": {
+          "description": "Siga seu próprio ritmo nesta introdução ao nosso ambiente de Game Lab enquanto programa animações, arte interativa e jogos.",
+          "display_name": "Introdução ao Laboratório de Jogos no ritmo de cada aluno"
+        },
+        "csp": {
+          "display_name": "Princípios da ciência da computação"
+        },
+        "csp-mid-survey": {
+          "display_name": "CSP Pesquisa semestral de estudantes"
+        },
+        "csp3-virtual": {
+          "description": "Desbloqueie a capacidade de criar aplicativos ricos e interativos com JavaScript no App Lab!"
+        },
+        "csp5-virtual": {
+          "display_name": "Programação definida por eventos no Laboratório de Aplicativos"
+        },
+        "curriculum-sandbox-levels": {
+          "display_name": "níveis curriculares e sandbox"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "Cibersegurança e Impactos Globais"
+        },
+        "dance": {
+          "display_name": "Festa dançante"
+        },
+        "dance-ai": {
+          "display_name": "Festa dançante: edição IA"
+        },
+        "dance-extras": {
+          "display_name": "Continue Dançando (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Festa de dança desconectada"
+        },
+        "deepdive-debugging": {
+          "display_name": "Lições de depuração para educadores"
+        },
+        "design-process": {
+          "display_name": "O Processo de Design"
+        },
+        "devices": {
+          "display_name": "Criação de aplicativos com dispositivos (Playground de Circuitos)"
+        },
+        "edit-code": {
+          "display_name": "Edite o código"
+        },
+        "facilitator-onboarding": {
+          "display_name": "Integração de facilitadores"
+        },
+        "fit2019-apprentice": {
+          "display_name": "Workshop de Reflexões para Aprendizes de Verão 2019"
+        },
+        "flappy": {
+          "display_name": "Código do Flappy bird"
+        },
+        "frozen": {
+          "display_name": "Programação com Anna e Elsa"
+        },
+        "gumball": {
+          "display_name": "Laboratório do Gumball"
+        },
+        "halloween": {
+          "display_name": "Dia das bruxas"
+        },
+        "hello-world-animals": {
+          "display_name": "Olá, mundo: Animais"
+        },
+        "hello-world-emoji": {
+          "display_name": "Olá, Mundo: Emoji"
+        },
+        "hello-world-retro": {
+          "display_name": "\"Olá, mundo: Retrô"
+        },
+        "hello-world-soccer": {
+          "display_name": "Olá, mundo: Futebol"
+        },
+        "hello-world-space": {
+          "display_name": "Olá, Mundo: Espaço"
+        },
+        "hero": {
+          "display_name": "Minecraft: Jornada do Herói"
+        },
+        "hoc-encryption": {
+          "display_name": "Hora do Código - Encriptação Simples"
+        },
+        "hourofcode": {
+          "description": "Conheça os conceitos básicos da ciência da computação com os personagens do Angry Birds, Plants vs. Zombies e com o Scrat, da Era do Gelo!",
+          "display_name": "Labirinto clássico"
+        },
+        "how-ai-works": {
+          "display_name": "Como funciona a IA"
+        },
+        "iceage": {
+          "display_name": "Laboratório da Era do Gelo"
+        },
+        "infinity": {
+          "display_name": "Laboratório de jogos Disney Infinity"
+        },
+        "jigsaw": {
+          "display_name": "Quebra-cabeça"
+        },
+        "kaitie-test-script": {
+          "display_name": "script de teste kaitie"
+        },
+        "mc": {
+          "display_name": "Aventureiro de Minecraft"
+        },
+        "minecraft": {
+          "display_name": "Designer de Minecraft"
+        },
+        "ml-playground": {
+          "display_name": "ml-playground"
+        },
+        "music-jam": {
+          "display_name": "Music Lab: sessão de composição musical"
+        },
+        "music-tutorial-2024": {
+          "description": "Nesta envolvente lição, os alunos utilizam o Music Lab para desenvolver suas competências em codificação, compor músicas e se conectar à tecnologia com criatividade.",
+          "display_name": "Tutorial do Music Lab"
+        },
+        "oceans": {
+          "display_name": "IA para oceanos"
+        },
+        "outbreak": {
+          "display_name": "Simulador de Epidemia"
+        },
+        "outbreak-csc": {
+          "display_name": "Epidemia"
+        },
+        "pixelation": {
+          "display_name": "Pixelização"
+        },
+        "playlab": {
+          "display_name": "Laboratório"
+        },
+        "poem-art": {
+          "display_name": "Arte Poética"
+        },
+        "poetry": {
+          "display_name": "Codificação com Poesia"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "rbo-reference": {
+          "display_name": "referência robóloga"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "Ensino de desenvolvimento via internet"
+        },
+        "soccer": {
+          "display_name": "futebol"
+        },
+        "sports": {
+          "display_name": "Codifique seu próprio jogo esportivo"
+        },
+        "starwars": {
+          "display_name": "Star Wars: Construa uma galáxia com a programação (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "Star Wars: Construindo uma Galáxia com Código (Blockly)"
+        },
+        "step": {
+          "display_name": "passo"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "Ensino de desenvolvimento via internet"
+        },
+        "tesstest921": {
+          "display_name": "tesstest921"
+        },
+        "text-compression": {
+          "display_name": "Compressão de texto"
+        },
+        "valentine": {
+          "display_name": "namorado"
+        },
+        "web-development": {
+          "display_name": "Desenvolvimento na Web"
+        }
+      }
+    }
+  }
+}

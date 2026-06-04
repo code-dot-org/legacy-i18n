@@ -1,0 +1,10 @@
+{
+  "email_address": "E-postadresse",
+  "password": "Passord",
+  "parent": "Forelder",
+  "other": "Anna",
+  "educator": "Lærar",
+  "admin": "Administrator",
+  "go_to_my_account": "Gå til kontoen min",
+  "female": "Kvinne"
+}

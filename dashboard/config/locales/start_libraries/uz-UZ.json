@@ -1,0 +1,79 @@
+{
+  "uz-UZ": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Ma'lumotlarni ko'rish",
+            "dataViewButton_25": "Ma'lumotlarni ko'rish",
+            "noun1": "o'rmon",
+            "noun11": "qalam",
+            "noun17": "ritsar",
+            "noun21": "qal'a",
+            "noun25": "sahro",
+            "noun26": "kitoblar",
+            "noun27": "teleskop",
+            "noun28": "sham",
+            "noun29": "robot",
+            "noun30": "kitob",
+            "noun32": "stiker",
+            "noun33": "bog'",
+            "noun37": "okean",
+            "noun4": "tish cho‘tkasi",
+            "noun43": "kaktus",
+            "noun45": "tosh",
+            "noun46": "ananas",
+            "noun47": "cookie fayllari",
+            "noun48": "vodiy",
+            "noun5": "tulki",
+            "noun50": "soyabon",
+            "noun52": "ajdaho",
+            "noun60": "orol",
+            "noun63": "klaviatura",
+            "noun64": "pirat",
+            "noun66": "choynak",
+            "noun67": "quyoshdan saqlaydigan ko'zoynaklar",
+            "noun68": "daryo",
+            "noun69": "eliksir",
+            "noun7": "spatula",
+            "noun71": "pufakchalar",
+            "noun8": "sendvich",
+            "noun9": "g‘or",
+            "probabilityContinueButton_24": "Davom etish"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Orqaga"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Ovqat",
+            "PEOPLE": "Odamlar",
+            "allButtonText": "Barcha"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Ovqat",
+            "PEOPLE": "Odamlar",
+            "allButtonText": "Barcha"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Qayta o‘rnatish"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Ma'lumotlarni ko'rish",
+            "dataViewButton_25": "Ma'lumotlarni ko'rish",
+            "probabilityContinueButton_24": "Davom etish"
+          }
+        }
+      }
+    }
+  }
+}

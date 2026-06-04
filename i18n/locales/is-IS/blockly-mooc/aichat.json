@@ -1,0 +1,18 @@
+{
+  "addCustomizationButtonText": "Bæta við",
+  "addCustomizationCompletionText": "Bætt við",
+  "aria_flag": "fáni",
+  "aria_startOver": "Byrja aftur",
+  "continue": "Áfram",
+  "editModeButtonText": "Breyta",
+  "modelCard_descriptionHeader": "Lýsing",
+  "modelComparisonCompletionButton": "Ljúka",
+  "modelCustomization_updateButtonText": "Uppfæra",
+  "modelCustomizationTab_modelPublishText": "Birta",
+  "modelCustomizationSaveButtonText": "Vista",
+  "remove": "Fjarlægja",
+  "saveChangesSucessAlert": "Vistað",
+  "technicalInfoHeader_overview": "Yfirlit",
+  "technicalInfoHeader_trainingData": "Þjálfunargögn",
+  "upload": "Hlaða upp"
+}

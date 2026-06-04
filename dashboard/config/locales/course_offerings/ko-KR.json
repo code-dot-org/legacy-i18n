@@ -1,0 +1,261 @@
+{
+  "ko-KR": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "20 시간 소개 과정"
+        },
+        "2021drafting": {
+          "display_name": "CI 및 CSF 2021 스크립트 계획"
+        },
+        "algebra": {
+          "display_name": "대수학 영역의 컴퓨터 과학"
+        },
+        "algebrab": {
+          "display_name": "대수학 영역의 컴퓨터 과학: 과정 B"
+        },
+        "allthethingscourse": {
+          "display_name": "모든 것을 포함한 과정"
+        },
+        "andrea-test": {
+          "display_name": "andrea-테스트"
+        },
+        "applab-intro": {
+          "display_name": "앱 랩 소개"
+        },
+        "aquatic": {
+          "display_name": "마인크래프트: 수중 항해"
+        },
+        "artist": {
+          "display_name": "예술가"
+        },
+        "code-break": {
+          "display_name": "코드 브레이크"
+        },
+        "code-break-younger": {
+          "display_name": "저학년 학생용 코드 브레이트"
+        },
+        "course1": {
+          "display_name": "과정1"
+        },
+        "course2": {
+          "display_name": "과정2"
+        },
+        "course3": {
+          "display_name": "과정3"
+        },
+        "course4": {
+          "display_name": "과정4"
+        },
+        "coursea": {
+          "display_name": "CS 기초: A 과정"
+        },
+        "courseb": {
+          "display_name": "CS 기초: B 과정"
+        },
+        "coursec": {
+          "display_name": "CS 기초: C 과정"
+        },
+        "coursed": {
+          "display_name": "CS 기초: D 과정"
+        },
+        "coursee": {
+          "display_name": "CS 기초: E 과정"
+        },
+        "coursee-ramp": {
+          "display_name": "과정-램프"
+        },
+        "coursef": {
+          "display_name": "CS 기초: F 과정"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "CSA 파일럿 교사를 위한 Code.org 탐색하기"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-전형"
+        },
+        "csd": {
+          "display_name": "컴퓨터 과학 입문"
+        },
+        "csd-post-survey": {
+          "display_name": "CSD 학생 과정 후 설문조사 ('18-'19)"
+        },
+        "csd3-virtual": {
+          "description": "Game Lab 환경 소개에서는 애니메이션, 인터랙티브 아트 및 게임을 프로그래밍하면서 자신의 속도에 맞게 진행해 보세요.",
+          "display_name": "자기 진도에 맞춘 게임 랩 소개"
+        },
+        "csd4-preview-2021": {
+          "display_name": "CSD 단원 4 - 설계 프로세스 ('21-'22 베타 미리보기)"
+        },
+        "csd5-preview-2021": {
+          "display_name": "CSD 단원 5 - 데이터와 사회 ('21-'22 베타 미리보기)"
+        },
+        "csf-2021-pilot": {
+          "display_name": "CS 기초 2021 파일럿"
+        },
+        "csp": {
+          "display_name": "컴퓨터 과학 원리"
+        },
+        "csp-mid-survey": {
+          "display_name": "CSP 학생 중간 설문조사 "
+        },
+        "csp3-virtual": {
+          "description": "App Lab에서 JavaScript로 풍부한 대화형 앱을 만들 수 있는 기능을 활용하세요!",
+          "display_name": "자기 진도에 맞춘 앱 랩 거북이 프로그래밍 소개"
+        },
+        "csp5-virtual": {
+          "display_name": "앱 랩 내 이벤트 기반 프로그래밍"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "사이버보안 및 세계적 영향"
+        },
+        "dance": {
+          "display_name": "댄스파티(2018)"
+        },
+        "dance-ai": {
+          "display_name": "댄스 파티: AI 에디션"
+        },
+        "dance-extras": {
+          "display_name": "멈추지 말고 댄스를(2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "댄스 파티 언플러그드"
+        },
+        "deepdive-debugging": {
+          "display_name": "교육자를 위한 디버깅 레슨"
+        },
+        "design-process": {
+          "display_name": "설계 과정"
+        },
+        "devices": {
+          "display_name": "디바이스로 앱 만들기(서킷 플레이그라운드)"
+        },
+        "edit-code": {
+          "display_name": "코드 수정"
+        },
+        "facilitator-onboarding": {
+          "display_name": "퍼실리테이터 온보딩"
+        },
+        "fit2019-apprentice": {
+          "display_name": "2019 여름 워크숍 수습생 성찰"
+        },
+        "flappy": {
+          "display_name": "플래피 코드"
+        },
+        "frozen": {
+          "display_name": "안나와 엘사가 함께하는 코드"
+        },
+        "gumball": {
+          "display_name": "검볼 플레이 랩"
+        },
+        "halloween": {
+          "display_name": "할로윈"
+        },
+        "hello-world-animals": {
+          "display_name": "헬로 월드: 동물"
+        },
+        "hello-world-soccer": {
+          "display_name": "헬로 월드: 축구"
+        },
+        "hello-world-space": {
+          "display_name": "헬로 월드: 우주"
+        },
+        "hero": {
+          "display_name": "마인크래프트: 히어로의 여정"
+        },
+        "hourofcode": {
+          "description": "컴퓨터과학(정보과학) 의 기초를 앵그리버드, Plats vs Zombies, 아이스 에지지의 스크랫 캐릭터들과 함께 배워보세요.",
+          "display_name": "고전 미로게임"
+        },
+        "how-ai-works": {
+          "display_name": "AI 작동방법"
+        },
+        "iceage": {
+          "display_name": "아이스 에이지 Play Lab"
+        },
+        "infinity": {
+          "display_name": "디즈니 무한 반복 플레이 랩"
+        },
+        "jigsaw": {
+          "display_name": "직소 퍼즐"
+        },
+        "mc": {
+          "display_name": "마인크래프트 모험가"
+        },
+        "minecraft": {
+          "display_name": "마인크래프트 디자이너"
+        },
+        "ml-playground": {
+          "display_name": "ml-플레이그라운드"
+        },
+        "music-jam": {
+          "display_name": "Music Lab: 즉흥 연주"
+        },
+        "music-tutorial-2024": {
+          "description": "이 흥미로운 수업에서 학생들은 Music Lab을 사용하여 코딩 기술을 익히고, 노래를 작곡하며, 기술과 창의력을 연결합니다.",
+          "display_name": "Music Lab 튜토리얼"
+        },
+        "oceans": {
+          "display_name": "바다를 위한 AI"
+        },
+        "outbreak": {
+          "display_name": "바이러스 발생 시뮬레이터"
+        },
+        "outbreak-csc": {
+          "display_name": "아웃브레이크"
+        },
+        "pixelation": {
+          "display_name": "픽셀화"
+        },
+        "playlab": {
+          "display_name": "플레이 랩"
+        },
+        "poem-art": {
+          "display_name": "나만의 시"
+        },
+        "poetry": {
+          "display_name": "시를 이용해 코딩하기"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "교습 웹 개발"
+        },
+        "soccer": {
+          "display_name": "축구"
+        },
+        "sports": {
+          "display_name": "나만의 스포츠 게임 코딩"
+        },
+        "starwars": {
+          "display_name": "스타워즈: 코드로 은하계를 건설하기 (자바스크립트)"
+        },
+        "starwarsblocks": {
+          "display_name": "스타워즈: 코드로 은하계 만들기(블록리)"
+        },
+        "step": {
+          "display_name": "단계"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "교습 웹 개발"
+        },
+        "tesstest921": {
+          "display_name": "tesstest921"
+        },
+        "text-compression": {
+          "display_name": "텍스트 압축"
+        },
+        "valentine": {
+          "display_name": "발렌타인"
+        },
+        "web-development": {
+          "display_name": "웹 개발"
+        }
+      }
+    }
+  }
+}

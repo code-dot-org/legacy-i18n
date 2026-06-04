@@ -1,0 +1,15 @@
+{
+  "addCustomizationButtonText": "Dodaj",
+  "aria_flag": "zastava",
+  "continue": "Nastavi",
+  "editModeButtonText": "Uredi",
+  "modelCard_descriptionHeader": "Opis",
+  "modelComparisonCompletionButton": "Kraj",
+  "modelCustomizationSaveButtonText": "Spremi",
+  "modelCustomizationTab_modelPublishText": "Objavi",
+  "modelCustomization_updateButtonText": "Osvježi",
+  "remove": "Obriši",
+  "saveChangesSucessAlert": "Spremljeno",
+  "technicalInfoHeader_overview": "Pregled",
+  "technicalInfoHeader_trainingData": "Podaci za treniranje"
+}

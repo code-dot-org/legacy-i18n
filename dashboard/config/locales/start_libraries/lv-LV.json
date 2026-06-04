@@ -1,0 +1,37 @@
+{
+  "lv-LV": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "noun17": "bruņinieks",
+            "noun25": "tuksnesis",
+            "noun29": "robots",
+            "noun45": "akmens",
+            "noun46": "Ananāss",
+            "noun52": "pūķis",
+            "noun64": "pirāts",
+            "noun8": "sviestmaize",
+            "noun9": "ala",
+            "probabilityContinueButton_24": "Turpināt"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Atpakaļ"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Atiestatīt"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "probabilityContinueButton_24": "Turpināt"
+          }
+        }
+      }
+    }
+  }
+}

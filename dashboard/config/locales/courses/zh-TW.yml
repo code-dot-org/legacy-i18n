@@ -1,0 +1,1818 @@
+---
+zh-TW:
+  data:
+    course:
+      name:
+        20-hour:
+          description_short: 這個 20 小時課程中，其中的課程 2-4 包含了核心的計算機科學和編程概念。
+          description_student: 這個 20 小時課程將介紹核心的計算機科學和編程概念。本課程是設計給年級 K-8 的學生在課堂中使用，不過對於任何年紀的人也是有趣的學習。
+          description_teacher: 這個 20 小時課程將介紹核心的計算機科學和編程概念。本課程是設計給年級 K-8 的學生在課堂中使用，不過對於任何年紀的人也是有趣的學習。
+          title: 計算機科學速成課程
+        2021drafting:
+          description_short: 內部
+          title: CI 和 CSF 2021 的規劃腳本
+        2022drafting:
+          description_short: 內部
+          title: 中國舊金融基金 2022 的規劃腳本
+        ai-classroom-test:
+          description_short: 讓我們測試 AI 工具！
+          description_student: 讓我們測試 AI 工具！
+          description_teacher: 讓我們測試 AI 工具！
+          title: AI 實驗室課堂測試
+        ai-ethics-2021:
+          description_short: '在小組中，學生使用文章和視頻進行研究，這些文章和視頻在他們選擇的人工智能（AI）領域暴露道德缺陷。 '
+          description_student: '使用在您選擇的人工智能（AI）領域暴露道德陷阱的文章和視頻進行研究。 '
+          description_teacher: 在小組中，學生使用文章和視頻進行研究，這些文章和視頻在他們選擇的人工智能（AI）領域暴露道德缺陷。之後，每個小組至少開發了一種面向解決方案的原則，以解決他們所選擇的區域。然後，這些原則被組合成一個全班級的「我們的
+            AI 道德守則」資源（例如幻燈片演示文稿，文檔或網頁），供各地的 AI 創作者和立法者使用。
+          title: 我們的 AI 道德守則
+        ai-lab:
+          description_student: 使用這些級別來探索 AI Lab 並在其他課程或活動中使用。您必須建立 Code.org 帳戶並登入才能使用這些工具。
+          title: AI Lab
+        ai-temp:
+          title: 人工智慧是如何運作的
+        ai-unit-pilot:
+          description_short: 懲教署人工智能裝置的試點
+          title: AI 單位試點
+        aiml-2021:
+          description_student: |-
+            本單元是用表格資料開發機器學習模型的實際操作簡介。您將探索電腦如何從資料中學習並做出決策，然後圍繞真實世界的資料開發機器學習專案。該單元在設計機器學習應用程序以解決與個人相關的問題上達到了高潮。
+
+            \*\* 教師：\*\* [點擊這裡](https://studio.code.org/s/aiml-2021?viewAs=Teacher) 查看本單元的教案和教師資源。
+          title: 人工智慧與機器學習模組
+        aiml-2022:
+          description_short: 瞭解人工智慧和機器學習
+          description_student: |-
+            本單元是用表格資料開發機器學習模型的實際操作簡介。您將探索電腦如何從資料中學習並做出決策，然後圍繞真實世界的資料開發機器學習專案。該單元在設計機器學習應用程序以解決與個人相關的問題上達到了高潮。
+
+            \*\* 教師：\*\* [點擊這裡](https://studio.code.org/s/aiml-2022?viewAs=Instructor) 查看本單元的教案和教師資源。
+          title: 人工智慧與機器學習模組
+        aiml-2023:
+          description_student: 本單元是用表格資料開發機器學習模型的實際操作簡介。您將探索電腦如何從資料中學習並做出決策，然後圍繞真實世界的資料開發自己的機器學習專案。該單元通過設計自己的機器學習應用程序來解決與個人相關的問題達到高潮。
+          title: 人工智能與機器學習（'23-'24）
+        aiml-2024:
+          description_student: 本單元是用表格資料開發機器學習模型的實際操作簡介。您將探索電腦如何從資料中學習並做出決策，然後圍繞真實世界的資料開發自己的機器學習專案。該單元通過設計自己的機器學習應用程序來解決與個人相關的問題達到高潮。
+        aiml-2025:
+          description_student: 本單元是用表格資料開發機器學習模型的實際操作簡介。您將探索電腦如何從資料中學習並做出決策，然後圍繞真實世界的資料開發自己的機器學習專案。該單元通過設計自己的機器學習應用程序來解決與個人相關的問題達到高潮。
+        algebra:
+          description_short: 以 Algebra 學習函式程式設計.
+          description_student: 以 Algebra 學習函式程式設計.
+          description_teacher: 以 Algebra 學習函式程式設計.
+          title: 代數裡的計算機科學
+        algebraa:
+          description_short: 以 Algebra 學習函式程式設計
+          description_student: 以 Algebra 學習函式程式設計
+          description_teacher: 以 Algebra 學習函式程式設計
+          title: 代數裡的計算機科學：課程 A
+        algebrab:
+          description_short: 以 Algebra 學習函式程式設計
+          description_student: 以 Algebra 學習函式程式設計
+          description_teacher: 以 Algebra 學習函式程式設計
+          title: 代數中的計算機科學：課程 B
+        algebrademo:
+          description_short: 一些關卡以演示在 Code.org 中 CS 代數的環境和編程語言
+          description_student: 一些關卡以演示在 Code.org 中 CS 代數的環境和編程語言
+          description_teacher: 一些關卡以演示在 Code.org 中 CS 代數的環境和編程語言
+          title: 代數演示
+        alltheblocklythings:
+          description_short: 一個選擇塊級別的內部測試
+          title: 所有的塊的東西！
+        allthemigratedthings:
+          description_student: 單位的學生概述。
+          description_teacher: 單位的教師概述。
+          title: 所有移轉的物件
+        alltheselfpacedplthings:
+          title: 所有自我進度 PL 的東西
+        allthesurveys:
+          description_short: 放在舞台上，並測試 Code.org 問卷調查
+          title: 所有問卷調查
+        allthethingscourse:
+          description_short: 這是所有項目的課程
+          description_student: 這是所有項目 (allthethings) 的課程，並提供較詳細的說明供學生查詢
+          description_teacher: 這是所有項目 (allthethings) 的課程，並提供較詳細的說明供教師查詢
+          title: 所有項目課程
+        allthevalidation:
+          description_teacher: 這是一個創建級別以文檔和單元測試 Sprite 實驗室驗證的地方
+          title: 所有驗證
+        angelina-playground:
+          title: 安吉麗娜的地方做事
+        applab-1hour:
+          description_student: 這個工作坊是要讓學生在一小時中學會 app lab 的基本操作。即便是不同的的計算機科學背景的學生也能夠參與其中創造樂趣。
+          description_teacher: 這個工作坊是要讓學生在一小時中學會 app lab 的基本操作。即便是不同的的計算機科學背景的學生也能夠參與其中創造樂趣。
+          title: App Lab 一小時工作坊
+        applab-2hour:
+          description_student: 這個工作坊是要讓學生在二小時中學會 app lab 的基本操作。即便是不同的的計算機科學背景的學生也能夠參與其中創造樂趣。
+          description_teacher: 這個工作坊是要讓學生在二小時中學會 app lab 的基本操作。即便是不同的的計算機科學背景的學生也能夠參與其中創造樂趣。
+          title: App Lab 2 一小時工作坊
+        applab-intro:
+          description_short: 用積木式或文字式的 JavaScript 編程工具，來創建一個你自己的 app。如果你已經會用積木寫了程式，那就進入下個階段。
+          description_student: 用積木式或文字式的 JavaScript 編程工具，來創建一個你自己的 app。如果你已經會用積木寫了程式，那就進入下個階段。
+          description_teacher: 用積木式或文字式的 JavaScript 編程工具，來創建一個你自己的 app。如果你已經會用積木寫了程式，那就進入下個階段。
+          title: App Lab 入門
+        applab-intro-staging:
+          title: App Lab 入門集結
+        apps-for-good:
+          title: 向善的應用程式
+        aquatic:
+          description_short: 拿出你的創造力和解決問題能力，用程式探索和建立水下世界！
+          description_student: Minecraft 帶著新活動回來啦！拿出你的創造力和解決問題能力，一同用程式探索與打造水世界。
+          description_teacher: Minecraft 帶著新活動回來啦！拿出你的創造力和解決問題能力，一同用程式探索與打造水世界。
+          title: 'Minecraft: 水上巡航'
+        artist:
+          description_short: 和小畫家一起畫圖和設計！
+          description_student: 和小畫家一起畫圖和設計！
+          description_teacher: 和小畫家一起畫圖和設計！
+          title: 藝術家
+        artistexemplar:
+          description_short: 我們如何才能讓藝術家的關卡真的嗡嗡聲？
+          description_student: 這些藝術家的水平會讓三年級的學生大吃一驚
+          description_teacher: 這些藝術家的水平會讓三年級的學生大吃一驚
+          title: 藝術家模範
+        asunplugged:
+          description_short: 為非正式學習而設的短期不插電課程
+          description_student: 課後不插電活動旨在透過離線遊戲和手工藝教授計算思維和電腦科學理念。這些課程是為非正式課堂而設，不管單獨授課或與課後活動
+            1 一併授課都很好。這課程側重寓教於樂，推薦給 K-8 年級使用。
+          description_teacher: 課後不插電活動旨在透過離線遊戲和手工藝教授計算思維和電腦科學理念。這些課程是為非正式課堂而設，不管單獨授課或與課後活動
+            1 一併授課都很好。這課程側重寓教於樂，推薦給 K-8 年級使用。
+          title: 課後不插電活動
+        aws-demo:
+          title: AWS 展示
+        basketball:
+          description_short: 選擇你的球隊，來場籃球比賽
+          description_student: 選擇你的球隊，來場籃球比賽
+          description_teacher: 選擇你的球隊，來場籃球比賽
+          title: 選擇你的球隊，來場籃球比賽
+        blockchain-2023:
+          title: 區塊鏈如何運作
+        code-break:
+          description_student: 隨着學校停課，數千萬學生留家，Code.org 推出了 Code Break — 一個每週直播的互動課室。我們的團隊將會在學校停課時在家中教你的孩子，每週挑戰讓各種能力，甚至是沒有電腦的學生都能一起參與。詳情請瀏覽
+            Code.org/break。活動只限 13 歲以上。
+          description_teacher: 隨着學校停課，數千萬學生留家，Code.org 推出了 Code Break — 一個每週直播的互動課室。我們的團隊將會在學校停課時在家中教你的孩子，每週挑戰讓各種能力，甚至是沒有電腦的學生都能一起參與。詳情請瀏覽
+            Code.org/break。活動只限 13 歲以上。
+          title: Code Break
+        code-break-staging:
+          title: Code Break 模擬環境
+        code-break-younger:
+          description_student: '隨着學校停課，數千萬學生留家，Code.org 推出了 Code Break — 一個每週直播的互動課室。我們的團隊將會在學校停課時在家中教你的孩子，每週挑戰讓各種能力，甚至是沒有電腦的學生都能一起參與。詳情請瀏覽
+            Code.org/break。活動只限 6 至 12 歲。 '
+          description_teacher: '隨着學校停課，數千萬學生留家，Code.org 推出了 Code Break — 一個每週直播的互動課室。我們的團隊將會在學校停課時在家中教你的孩子，每週挑戰讓各種能力，甚至是沒有電腦的學生都能一起參與。詳情請瀏覽
+            Code.org/break。活動只限 6 至 12 歲。 '
+          title: 低年級學生的 Code Break
+        code-break-younger-staging:
+          title: 代碼打破年輕分期
+        codestudiopuzzlechallenge:
+          description_short: 挑戰自己 ！
+          description_student: 試試這些有趣的編碼拼圖。盡力 ！
+          description_teacher: 試試這些有趣的編碼拼圖。盡力 ！
+          title: Code Studio 關卡挑戰
+        colehoc2017:
+          title: HoC 17 - Cole
+        computer-vision:
+          title: 計算機視覺
+        computer-vision-pilot:
+          title: 計算機視覺
+        contagion-guided-practice:
+          description_short: 這些級別供教師在傳染模擬器級別中展示 CS 和科學概念時使用
+          description_teacher: 這些級別供教師在傳染模擬器級別中展示 CS 和科學概念時使用
+          title: 傳染指導練習 [只限教師]
+        contagion-pilot:
+          description_short: '使用精靈圖實驗室進行病毒爆發模擬程式設計。 '
+          description_student: '使用精靈圖實驗室進行病毒爆發模擬程式設計。 '
+          description_teacher: '使用精靈圖實驗室進行病毒爆發模擬程式設計。 '
+          title: '傳染模擬器 '
+        counting-csc-2021:
+          title: 與Laurel一起計算
+        course-e-2018:
+          title: 2018 年課程 E（已過期！）
+        course-f-2018:
+          title: 2018 年課程 F（已過期）
+        course1:
+          description_short: 給學齡前幼童的計算機科學介紹。
+          description_student: 課程 1 主要在讓初學者學習創建計算機程式，在這個過程中讓他們學習與他人合作、提高解決問題能力，並培養完成困難任務的毅力。在課程結束之後，學生就可以設計及分享自己的遊戲或故事。建議年級
+            K-1。
+          description_teacher: 課程 1 主要在讓初學者學習創建計算機程式，在這個過程中讓他們學習與他人合作、提高解決問題能力，並培養完成困難任務的毅力。在課程結束之後，學生就可以設計及分享自己的遊戲或故事。建議年級
+            K-1。
+          title: 課程 1
+        course2:
+          description_short: 給有閱讀能力學生的計算機科學介紹。
+          description_student: 課程 2 適合有閱讀能力但沒有編程經驗的學生，在課程中，學生會學習建立程式以解決問題，開發並分享互動式的遊戲或故事。建議年級
+            2-5。
+          description_teacher: 課程 2 適合有閱讀能力但沒有編程經驗的學生，在課程中，學生會學習建立程式以解決問題，開發並分享互動式的遊戲或故事。建議年級
+            2-5。
+          title: 課程 2
+        course3:
+          description_short: 課程 3 是課程 2 的延續課程。
+          description_student: 課程 3 是為已完成課程 2 的學生設計的。學生將更深入理解到前面所學的編程主題，進而能夠用更靈活的方式來解決更複雜的問題。此課程完成時，學生將會創造出互動式的故事或遊戲，且可和任何人分享。建議
+            4-5 年級的學生學習。
+          description_teacher: 課程 3 是為已完成課程 2 的學生設計的。學生將更深入理解到前面所學的編程主題，進而能夠用更靈活的方式來解決更複雜的問題。此課程完成時，學生將會創造出互動式的故事或遊戲，且可和任何人分享。建議
+            4-5 年級的學生學習。
+          title: 課程 3
+        course4:
+          description_short: 學生在完成課程 2 和課程 3 後，才可以進入課程 4。
+          description_student: 課程 4 是設計給完成課程 2 和 3 的學生 。隨著難度增加，學生在解決關卡的問題時，也能夠學習結合多種概念。當完成本課程的時候，學生將創建能夠展示多種技能的程式，包括用於迴圈和帶參數的函式。建議
+            4-8 年級的學生學習。
+          description_teacher: 課程 4 是設計給完成課程 2 和 3 的學生 。隨著難度增加，學生在解決關卡的問題時，也能夠學習結合多種概念。當完成本課程的時候，學生將創建能夠展示多種技能的程式，包括用於迴圈和帶參數的函式。建議
+            4-8 年級的學生學習。
+          title: 課程 4
+        course4pre:
+          description_short: 對沒有參與課程 2 和課程 3 的學生作的概念簡述。
+          description_student: 對沒有參與課程 2 和課程 3 的學生作的概念簡述。
+          description_teacher: 對沒有參與課程 2 和課程 3 的學生作的概念簡述。
+          title: 課程 4 前備能力
+        coursea-2017:
+          description_short: 為學齡前兒童設計的計算機科學指引。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          title: 課程 A
+        coursea-2018:
+          description_short: 為學齡前兒童設計的計算機科學指引。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          title: 課程 A（2018）
+        coursea-2019:
+          description_short: 為學齡前兒童設計的計算機科學指引。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          title: 課程 A（2019）
+        coursea-2020:
+          description_short: 為學齡前兒童設計的計算機科學指引。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          title: 課程 A（2019）
+        coursea-2021:
+          description_short: 為學齡前兒童設計的計算機科學指引。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: '課程 A 為初學者提供計算機科學課程，包括幼稚園學生。學生將學習使用循環和事件等命令進行編程。本課程的課程還教導學生與他人進行有意義的合作，研究不同的解決問題的技巧，堅持面對具有挑戰性的任務，並了解互聯網安全。 '
+          title: A 課程
+        coursea-2022:
+          description_short: 為學齡前兒童設計的計算機科學指引。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: '課程 A 為初學者提供計算機科學課程，包括幼稚園學生。學生將學習使用循環和事件等命令進行編程。本課程的課程還教導學生與他人進行有意義的合作，研究不同的解決問題的技巧，堅持面對具有挑戰性的任務，並了解互聯網安全。 '
+          title: A 課程
+        coursea-2023:
+          description_short: 為學齡前兒童設計的計算機科學指引。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: '課程 A 為初學者提供計算機科學課程，包括幼稚園學生。學生將學習使用循環和事件等命令進行編程。本課程的課程還教導學生與他人進行有意義的合作，研究不同的解決問題的技巧，堅持面對具有挑戰性的任務，並了解互聯網安全。 '
+          title: A 課程
+        coursea-2024:
+          description_short: 為學齡前兒童設計的計算機科學指引。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+        coursea-2025:
+          title: 課程 A
+        coursea-draft:
+          description_short: 給學齡前幼童的計算機科學介紹。
+          description_student: "A 課程適用於早期讀者。學生將創建計算機程序，以幫助他們學習與他人合作，發展解決問題的技能，並通過困難的任務堅持。在本課程結束時，學生創造了自己的自定義遊戲或故事，他們可以分享。
+            \n推薦用於 K 級使用。"
+          description_teacher: "A 課程適用於早期讀者。學生將創建計算機程序，以幫助他們學習與他人合作，發展解決問題的技能，並通過困難的任務堅持。在本課程結束時，學生創造了自己的自定義遊戲或故事，他們可以分享。
+            \n推薦用於 K 級使用。"
+          title: CS 基本原理：課程 A
+        courseb-2017:
+          description_short: 為學前兒童準備的計算機科學介紹（類似課程 A，但對年紀大些的學童提供了更多變化）
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          title: 課程 B
+        courseb-2018:
+          description_short: 為學前兒童準備的電腦科學介紹。類似課程 A，但採用更深入的概念。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          title: 課程 B（2018）
+        courseb-2019:
+          description_short: 為學前兒童準備的電腦科學介紹。類似課程 A，但採用更深入的概念。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          title: 課程 B（2019）
+        courseb-2020:
+          description_short: 為學前兒童準備的電腦科學介紹。類似課程 A，但採用更深入的概念。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          title: 課程 B（2019）
+        courseb-2021:
+          description_short: 為學前兒童準備的電腦科學介紹。類似課程 A，但採用更深入的概念。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: 我們開發了課程 B，考慮到一年級學生。雖然 B 課程中的概念與 A 課程中的概念相同，但學生可以學習更複雜的不插電活動，並通過更多種類的謎題進行工作。學生將學習編程的基礎知識，協作技巧，調查和批判性思維能力，面對困難的堅持和互聯網安全。在本課程結束時，學生在
+            Play Lab 編程環境中創建遊戲。
+          title: B 課程
+        courseb-2022:
+          description_short: 為學前兒童準備的電腦科學介紹。類似課程 A，但採用更深入的概念。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: 我們開發了課程 B，考慮到一年級學生。雖然 B 課程中的概念與 A 課程中的概念相同，但學生可以學習更複雜的不插電活動，並通過更多種類的謎題進行工作。學生將學習編程的基礎知識，協作技巧，調查和批判性思維能力，面對困難的堅持和互聯網安全。在本課程結束時，學生在
+            Play Lab 編程環境中創建遊戲。
+          title: B 課程
+        courseb-2023:
+          description_short: 為學前兒童準備的電腦科學介紹。類似課程 A，但採用更深入的概念。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: 我們開發了課程 B，考慮到一年級學生。雖然 B 課程中的概念與 A 課程中的概念相同，但學生可以學習更複雜的不插電活動，並通過更多種類的謎題進行工作。學生將學習編程的基礎知識，協作技巧，調查和批判性思維能力，面對困難的堅持和互聯網安全。在本課程結束時，學生在
+            Play Lab 編程環境中創建遊戲。
+          title: B 課程
+        courseb-2024:
+          description_short: 為學前兒童準備的電腦科學介紹。類似課程 A，但採用更深入的概念。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+        courseb-2025:
+          title: 課程 B
+        courseb-draft:
+          description_short: 給學齡前幼童的計算機科學介紹。
+          description_student: B 課程適用於早期讀者。學生將創建計算機程序，以幫助他們學習與他人合作，發展解決問題的技能，並通過困難的任務堅持。在本課程結束時，學生創造了自己的自定義遊戲或故事，他們可以分享。推薦用於一年級。
+          description_teacher: B 課程適用於早期讀者。學生將創建計算機程序，以幫助他們學習與他人合作，發展解決問題的技能，並通過困難的任務堅持。在本課程結束時，學生創造了自己的自定義遊戲或故事，他們可以分享。推薦用於一年級。
+          title: CS 基礎知識：B 課程
+        coursec-2017:
+          description_short: 學習基本的計算機科學，創造屬於你自己的藝術、故事、遊戲作品。
+          description_student: 以序列、迴圈與事件製作程式。將你的姓名首字母轉換成二進制碼，瞭解不同的問題解決技巧，以及學習怎樣應付網路欺凌。在課程結束時，你可創造出自己的遊戲或故事，然後向別人分享！
+          description_teacher: 以序列、迴圈與事件製作程式。將你的姓名首字母轉換成二進制碼，瞭解不同的問題解決技巧，以及學習怎樣應付網路欺凌。在課程結束時，你可創造出自己的遊戲或故事，然後向別人分享！
+          title: 課程 C
+        coursec-2018:
+          description_short: 學習基本的計算機科學，創造屬於你自己的藝術、故事、遊戲作品。
+          description_student: 以序列、迴圈與事件製作程式。將你的姓名首字母轉換成二進制碼，瞭解不同的問題解決技巧，以及學習怎樣應付網路欺凌。在課程結束時，你可創造出自己的遊戲或故事，然後向別人分享！
+          description_teacher: 以序列、迴圈與事件製作程式。將你的姓名首字母轉換成二進制碼，瞭解不同的問題解決技巧，以及學習怎樣應付網路欺凌。在課程結束時，你可創造出自己的遊戲或故事，然後向別人分享！
+          title: 課程 C（2018）
+        coursec-2019:
+          description_short: 學習基本的計算機科學，創造屬於你自己的藝術、故事、遊戲作品。
+          description_student: 以序列、迴圈與事件製作程式。將你的姓名首字母轉換成二進制碼，瞭解不同的問題解決技巧，以及學習怎樣應付網路欺凌。在課程結束時，你可創造出自己的遊戲或故事，然後向別人分享！
+          description_teacher: 以序列、迴圈與事件製作程式。將你的姓名首字母轉換成二進制碼，瞭解不同的問題解決技巧，以及學習怎樣應付網路欺凌。在課程結束時，你可創造出自己的遊戲或故事，然後向別人分享！
+          title: 課程 C（2019）
+        coursec-2020:
+          description_short: 學習基本的計算機科學，創造屬於你自己的藝術、故事、遊戲作品。
+          description_student: 以序列、迴圈與事件製作程式。將你的姓名首字母轉換成二進制碼，瞭解不同的問題解決技巧，以及學習怎樣應付網路欺凌。在課程結束時，你可創造出自己的遊戲或故事，然後向別人分享！
+          description_teacher: 以序列、迴圈與事件製作程式。將你的姓名首字母轉換成二進制碼，瞭解不同的問題解決技巧，以及學習怎樣應付網路欺凌。在課程結束時，你可創造出自己的遊戲或故事，然後向別人分享！
+          title: 課程 C（2019）
+        coursec-2021:
+          description_short: 學習基本的計算機科學，創造屬於你自己的藝術、故事、遊戲作品。
+          description_student: 以序列、迴圈與事件製作程式。將你的姓名首字母轉換成二進制碼，瞭解不同的問題解決技巧，以及學習怎樣應付網路欺凌。在課程結束時，你可創造出自己的遊戲或故事，然後向別人分享！
+          description_teacher: 我們為二年級的學生開發了 C 課程。學生將創建包含排序，循環和事件的程序。他們將研究解決問題的技術並制定策略，以建立在線和離線積極的社區。在課程結束時，學生將創建可以分享的互動遊戲。
+          title: C 課程
+        coursec-2022:
+          description_short: 學習基本的計算機科學，創造屬於你自己的藝術、故事、遊戲作品。
+          description_student: 以序列、迴圈與事件製作程式。將你的姓名首字母轉換成二進制碼，瞭解不同的問題解決技巧，以及學習怎樣應付網路欺凌。在課程結束時，你可創造出自己的遊戲或故事，然後向別人分享！
+          description_teacher: 我們為二年級的學生開發了 C 課程。學生將創建包含排序，循環和事件的程序。他們將研究解決問題的技術並制定策略，以建立在線和離線積極的社區。在課程結束時，學生將創建可以分享的互動遊戲。
+          title: 丙課程
+        coursec-2023:
+          description_short: 學習基本的計算機科學，創造屬於你自己的藝術、故事、遊戲作品。
+          description_student: 以序列、迴圈與事件製作程式。將你的姓名首字母轉換成二進制碼，瞭解不同的問題解決技巧，以及學習怎樣應付網路欺凌。在課程結束時，你可創造出自己的遊戲或故事，然後向別人分享！
+          description_teacher: 我們為二年級的學生開發了 C 課程。學生將創建包含排序，循環和事件的程序。他們將研究解決問題的技術並制定策略，以建立在線和離線積極的社區。在課程結束時，學生將創建可以分享的互動遊戲。
+          title: 丙課程
+        coursec-2024:
+          description_short: 學習基本的計算機科學，創造屬於你自己的藝術、故事、遊戲作品。
+          description_student: 以序列、迴圈與事件製作程式。將你的姓名首字母轉換成二進制碼，瞭解不同的問題解決技巧，以及學習怎樣應付網路欺凌。在課程結束時，你可創造出自己的遊戲或故事，然後向別人分享！
+        coursec-2025:
+          title: 課程 C
+        coursec-draft:
+          description_short: 學習基本的計算機科學，創造屬於你自己的藝術、故事、遊戲作品。
+          description_student: 在本課程中，學生將創建解決問題的程序，並開發可以分享的互動遊戲或故事。推薦用於二年級。
+          description_teacher: 在本課程中，學生將創建解決問題的程序，並開發可以分享的互動遊戲或故事。推薦用於二年級。
+          title: CS 基礎知識：C 課程
+        coursed-2017:
+          description_short: 快速地導覽在課程 C 的概念，進一步的介紹演算法、巢狀迴圈、條件判斷式…等的使用。
+          description_student: 學習新的編程概念，包括演算法、巢狀迴圈、當迴圈、條件以及事件。在建立和分享自己的遊戲或故事之前，先了解一下數位公民。
+          description_teacher: 學習新的編程概念，包括演算法、巢狀迴圈、當迴圈、條件以及事件。在建立和分享自己的遊戲或故事之前，先了解一下數位公民。
+          title: 課程 D
+        coursed-2018:
+          description_short: 學習條件式（conditional）陳述句，並創作自己的藝術、故事或遊戲。
+          description_student: 學生學習巢狀迴圈、當迴圈、條件與事件，除了編碼，學生還會學到什麼是數位公民。
+          description_teacher: 學生學習巢狀迴圈、當迴圈、條件與事件，除了編碼，學生還會學到什麼是數位公民。
+          title: 課程 D（2018）
+        coursed-2019:
+          description_short: 學習條件式陳述句。你可製作自己的藝術品、遊戲，甚至舞蹈派對！
+          description_student: 學生學習巢狀迴圈、當迴圈、條件與事件，除了編碼，學生還會學到什麼是數位公民。
+          description_teacher: 學生學習巢狀迴圈、當迴圈、條件與事件，除了編碼，學生還會學到什麼是數位公民。
+          title: 課程 D（2019）
+        coursed-2020:
+          description_short: 學習條件式陳述句。你可製作自己的藝術品、遊戲，甚至舞蹈派對！
+          description_student: 學生學習巢狀迴圈、當迴圈、條件與事件，除了編碼，學生還會學到什麼是數位公民。
+          description_teacher: 學生學習巢狀迴圈、當迴圈、條件與事件，除了編碼，學生還會學到什麼是數位公民。
+          title: 課程 D（2019）
+        coursed-2021:
+          description_short: 學習條件式陳述句。你可製作自己的藝術品、遊戲，甚至舞蹈派對！
+          description_student: 了解循環，條件和事件。除了編碼之外，還可以了解數字公民。
+          description_teacher: '我們為三年級的學生創建了 D 課程。該課程從早期課程中找到的概念開始，包括循環和事件。之後，學生將發展他們對算法，嵌套循環，while
+            循環，條件等的理解。 '
+          title: 課程 D（2021）
+        coursed-2022:
+          description_short: 學習條件式陳述句。你可製作自己的藝術品、遊戲，甚至舞蹈派對！
+          description_student: 了解循環，條件和事件。除了編碼之外，還可以了解數字公民。
+          description_teacher: '我們為三年級的學生創建了 D 課程。該課程從早期課程中找到的概念開始，包括循環和事件。之後，學生將發展他們對算法，嵌套循環，while
+            循環，條件等的理解。 '
+          title: 課程 D（2021）
+        coursed-2023:
+          description_short: 學習條件式陳述句。你可製作自己的藝術品、遊戲，甚至舞蹈派對！
+          description_student: 了解循環，條件和事件。除了編碼之外，還可以了解數字公民。
+          description_teacher: '我們為三年級的學生創建了 D 課程。該課程從早期課程中找到的概念開始，包括循環和事件。之後，學生將發展他們對算法，嵌套循環，while
+            循環，條件等的理解。 '
+          title: 課程 D（2021）
+        coursed-2024:
+          description_short: 學習條件式陳述句。你可製作自己的藝術品、遊戲，甚至舞蹈派對！
+          description_student: 了解循環，條件和事件。除了編碼之外，還可以了解數字公民。
+        coursed-2025:
+          title: 課程 D
+        coursed-draft:
+          description_short: 學習基本的計算機科學，創造屬於你自己的藝術、故事、遊戲作品。
+          description_student: 在本課程中，學生將創建解決問題的程序，並開發可以分享的互動遊戲或故事。推薦用於 3 年級。
+          description_teacher: 在本課程中，學生將創建解決問題的程序，並開發可以分享的互動遊戲或故事。推薦用於 3 年級。
+          title: CS 基本原理：課程 D
+        coursed-ramp:
+          title: CS 基本原理：課程 D
+        coursee-2017:
+          description_short: 快速地導覽在課程 C 和課程 D 的概念，進一步的介紹函式的使用。
+          description_student: 首先使用演算法（algorithm）、迴圈（loop）、條件式（conditional）和事件（event）開始編寫程式，然後你將會學習函式（function）。在本課程的第
+            2 部分，你便會開始設計和製作一個總結專案，並可與你的好友和家人分享。
+          description_teacher: 首先使用演算法（algorithm）、迴圈（loop）、條件式（conditional）和事件（event）開始編寫程式，然後你將會學習函式（function）。在本課程的第
+            2 部分，你便會開始設計和製作一個總結專案，並可與你的好友和家人分享。
+          title: 課程 E
+        coursee-2018:
+          description_short: 預覽課程 C & D 的概念，進一步的學習函式。
+          description_student: 首先使用演算法（algorithm）、迴圈（loop）、條件式（conditional）和事件（event）開始編寫程式，然後你將會學習函式（function）。在本課程的第
+            2 部分，你便會開始設計和製作一個總結專案，並可與你的好友和家人分享。
+          description_teacher: 首先使用演算法（algorithm）、迴圈（loop）、條件式（conditional）和事件（event）開始編寫程式，然後你將會學習函式（function）。在本課程的第
+            2 部分，你便會開始設計和製作一個總結專案，並可與你的好友和家人分享。
+          title: 課程 E（2018）
+        coursee-2019:
+          description_short: 預覽課程 C & D 的概念，進一步的學習函式。
+          description_student: 首先使用演算法（algorithm）、迴圈（loop）、條件式（conditional）和事件（event）開始編寫程式，然後你將會學習函式（function）。在本課程的第
+            2 部分，你便會開始設計和製作一個總結專案，並可與你的好友和家人分享。
+          description_teacher: 首先使用演算法（algorithm）、迴圈（loop）、條件式（conditional）和事件（event）開始編寫程式，然後你將會學習函式（function）。在本課程的第
+            2 部分，你便會開始設計和製作一個總結專案，並可與你的好友和家人分享。
+          title: 課程 E（2019）
+        coursee-2020:
+          description_short: 預覽課程 C & D 的概念，進一步的學習函式。
+          description_student: 首先使用演算法（algorithm）、迴圈（loop）、條件式（conditional）和事件（event）開始編寫程式，然後你將會學習函式（function）。在本課程的第
+            2 部分，你便會開始設計和製作一個總結專案，並可與你的好友和家人分享。
+          description_teacher: 首先使用演算法（algorithm）、迴圈（loop）、條件式（conditional）和事件（event）開始編寫程式，然後你將會學習函式（function）。在本課程的第
+            2 部分，你便會開始設計和製作一個總結專案，並可與你的好友和家人分享。
+          title: 課程 E（2019）
+        coursee-2021:
+          description_short: 學習精靈，嵌套循環和函數的基礎知識。
+          description_student: 開始使用算法，事件，循環，條件和函數進行編碼！在本課程結束時，設計並創建一個可以與朋友和家人分享的遊戲或繪圖。
+          description_teacher: 我們為四年級的學生創建了 E 課程。課程從 Sprite 實驗室程式設計工具的簡介開始。學生將學習製作有趣的互動項目，以強化他們將學習到的在線安全知識。在這些課程之後，學生將參與更複雜的編碼。學生將學習嵌套循環，函數和條件。在課程結束時，學生將結合這些概念來解決具有挑戰性的難題。課程以開放式專案結束，學生可以在其中創作遊戲或繪圖。
+          title: E 課程
+        coursee-2022:
+          description_short: 學習精靈，嵌套循環和函數的基礎知識。
+          description_student: 開始使用算法，事件，循環，條件和函數進行編碼！在本課程結束時，設計並創建一個可以與朋友和家人分享的遊戲或繪圖。
+          description_teacher: 我們為四年級的學生創建了 E 課程。課程從 Sprite 實驗室程式設計工具的簡介開始。學生將學習製作有趣的互動項目，以強化他們將學習到的在線安全知識。在這些課程之後，學生將參與更複雜的編碼。學生將學習嵌套循環，函數和條件。在課程結束時，學生將結合這些概念來解決具有挑戰性的難題。課程以開放式專案結束，學生可以在其中創作遊戲或繪圖。
+          title: E 課程
+        coursee-2023:
+          description_short: 學習精靈，嵌套循環和函數的基礎知識。
+          description_student: 開始使用算法，事件，循環，條件和函數進行編碼！在本課程結束時，設計並創建一個可以與朋友和家人分享的遊戲或繪圖。
+          description_teacher: 我們為四年級的學生創建了 E 課程。課程從 Sprite 實驗室程式設計工具的簡介開始。學生將學習製作有趣的互動項目，以強化他們將學習到的在線安全知識。在這些課程之後，學生將參與更複雜的編碼。學生將學習嵌套循環，函數和條件。在課程結束時，學生將結合這些概念來解決具有挑戰性的難題。課程以開放式專案結束，學生可以在其中創作遊戲或繪圖。
+          title: E 課程
+        coursee-2024:
+          description_short: 學習精靈，嵌套循環和函數的基礎知識。
+          description_student: 開始使用算法，事件，循環，條件和函數進行編碼！在本課程結束時，設計並創建一個可以與朋友和家人分享的遊戲或繪圖。
+        coursee-2025:
+          title: 課程 E
+        coursee-draft:
+          description_short: 學習基本的計算機科學，創造屬於你自己的藝術、故事、遊戲作品。
+          description_student: 學生將於本課程製作程式來解決問題，並開發可以分享的互動遊戲或故事。本課程在為期多天的專案後告終。課程推薦給四年級的學生。
+          description_teacher: 學生將於本課程製作程式來解決問題，並開發可以分享的互動遊戲或故事。本課程在為期多天的專案後告終。課程推薦給四年級的學生。
+          title: CS 基本原理：課程 E
+        coursee-ramp:
+          title: coursee-ramp
+        coursef-2017:
+          description_short: 學習計算機科學的基礎概念，並創建自己的藝術、故事、遊戲作品。
+          description_student: 學習使用不同類型的迴圈（loop）、事件（event）、函式（function）與條件式（conditional）。研究不同的問題解決技巧，並討論電腦運算和網際網路的社會影響。在本課程的第
+            2 部分，你會設計並製作一份總結專案，然後可把這個專案和好友與家人分享。
+          description_teacher: 學習使用不同類型的迴圈（loop）、事件（event）、函式（function）與條件式（conditional）。研究不同的問題解決技巧，並討論電腦運算和網際網路的社會影響。在本課程的第
+            2 部分，你會設計並製作一份總結專案，然後可把這個專案和好友與家人分享。
+          title: 課程 F
+        coursef-2018:
+          description_short: 學習計算機科學的基礎概念，並創建自己的藝術、故事、遊戲作品。
+          description_student: 學習使用不同類型的迴圈（loop）、事件（event）、函式（function）與條件式（conditional）。研究不同的問題解決技巧，並討論電腦運算和網際網路的社會影響。在本課程的第
+            2 部分，你會設計並製作一份總結專案，然後可把這個專案和好友與家人分享。
+          description_teacher: 學習使用不同類型的迴圈（loop）、事件（event）、函式（function）與條件式（conditional）。研究不同的問題解決技巧，並討論電腦運算和網際網路的社會影響。在本課程的第
+            2 部分，你會設計並製作一份總結專案，然後可把這個專案和好友與家人分享。
+          title: 課程 F（2018）
+        coursef-2019:
+          description_short: 學習計算機科學的基礎概念，並創建自己的藝術、故事、遊戲作品。
+          description_student: 學習使用不同類型的迴圈（loop）、事件（event）、函式（function）與條件式（conditional）。研究不同的問題解決技巧，並討論電腦運算和網際網路的社會影響。在本課程的第
+            2 部分，你會設計並製作一份總結專案，然後可把這個專案和好友與家人分享。
+          description_teacher: 學習使用不同類型的迴圈（loop）、事件（event）、函式（function）與條件式（conditional）。研究不同的問題解決技巧，並討論電腦運算和網際網路的社會影響。在本課程的第
+            2 部分，你會設計並製作一份總結專案，然後可把這個專案和好友與家人分享。
+          title: 課程 F（2019）
+        coursef-2020:
+          description_short: 學習計算機科學的基礎概念，並創建自己的藝術、故事、遊戲作品。
+          description_student: 學習使用不同類型的迴圈（loop）、事件（event）、函式（function）與條件式（conditional）。研究不同的問題解決技巧，並討論電腦運算和網際網路的社會影響。在本課程的第
+            2 部分，你會設計並製作一份總結專案，然後可把這個專案和好友與家人分享。
+          description_teacher: 學習使用不同類型的迴圈（loop）、事件（event）、函式（function）與條件式（conditional）。研究不同的問題解決技巧，並討論電腦運算和網際網路的社會影響。在本課程的第
+            2 部分，你會設計並製作一份總結專案，然後可把這個專案和好友與家人分享。
+          title: 課程 F（2019）
+        coursef-2021:
+          description_short: 學習計算機科學的基礎概念，並創建自己的藝術、故事、遊戲作品。
+          description_student: 學習使用精靈，變量和循環進行編碼，並討論計算和互聯網對社會的影響。在本課程結束時，設計並創建一個可以與朋友和家人分享的項目。
+          description_teacher: 我們為五年級的學生創建了 F 課程。課程從研究使用者如何在他們使用的應用程式中做出選擇開始。然後，學生學習製作各種
+            Sprite Lab 應用程序，這些應用程序也為用戶提供選擇。在稍後的課程中，學生將學習更多高級概念，包括變量和「for」循環。在整個課程中，學生將獲得更大的自主權和更多選擇。在課程結束時，學生將創建互動項目和藝術作品，與他們的朋友和家人分享。
+          title: F 課程
+        coursef-2022:
+          description_short: 學習計算機科學的基礎概念，並創建自己的藝術、故事、遊戲作品。
+          description_student: 學習使用精靈和變量進行編碼，並討論計算和互聯網對社會的影響。在本課程結束時，設計並創建一個可以與朋友和家人分享的項目。
+          description_teacher: 我們為五年級的學生創建了 F 課程。課程從研究使用者如何在他們使用的應用程式中做出選擇開始。然後，學生學習製作各種
+            Sprite Lab 應用程序，這些應用程序也為用戶提供選擇。在課程後期的課程中，學生將學習各種情境中的變數。在整個課程中，學生將獲得更大的自主權和更多選擇。在課程結束時，學生將創建互動項目，與他們的朋友和家人分享。
+          title: F 課程
+        coursef-2022-pilot:
+          description_short: 學習計算機科學的基礎概念，並創建自己的藝術、故事、遊戲作品。
+          description_student: 學習使用精靈和變量進行編碼，並討論計算和互聯網對社會的影響。在本課程結束時，設計並創建一個可以與朋友和家人分享的項目。
+          title: F 課程
+        coursef-2023:
+          description_short: 學習計算機科學的基礎概念，並創建自己的藝術、故事、遊戲作品。
+          description_student: 學習使用精靈和變量進行編碼，並討論計算和互聯網對社會的影響。在本課程結束時，設計並創建一個可以與朋友和家人分享的項目。
+          description_teacher: 我們為五年級的學生創建了 F 課程。課程從研究使用者如何在他們使用的應用程式中做出選擇開始。然後，學生學習製作各種
+            Sprite Lab 應用程序，這些應用程序也為用戶提供選擇。在課程後期的課程中，學生將學習各種情境中的變數。在整個課程中，學生將獲得更大的自主權和更多選擇。在課程結束時，學生將創建互動項目，與他們的朋友和家人分享。
+        coursef-2024:
+          description_short: 學習計算機科學的基礎概念，並創建自己的藝術、故事、遊戲作品。
+          description_student: 學習使用精靈和變量進行編碼，並討論計算和互聯網對社會的影響。在本課程結束時，設計並創建一個可以與朋友和家人分享的項目。
+        coursef-2025:
+          title: 課程 F
+        coursef-draft:
+          description_short: 學習基本的計算機科學，創造屬於你自己的藝術、故事、遊戲作品。
+          description_student: 學生將於本課程製作程式來解決問題，並開發可以分享的互動遊戲或故事。本課程在為期多天的專案後告終。課程推薦給五年級的學生。
+          description_teacher: 學生將於本課程製作程式來解決問題，並開發可以分享的互動遊戲或故事。本課程在為期多天的專案後告終。課程推薦給五年級的學生。
+          title: CS 基本原理：課程 F
+        craft17:
+          title: Craft17 開發腳本
+        craft18:
+          title: craft18 測試腳本
+        cs4all-invasive-species:
+          description_short: '這是 NSF 資助的 CS4all 研究資助 '
+          title: '入侵物種 '
+        csa-backpack-2022:
+          description_teacher: 在整個課程中，學生在 \*\* 背包 \*\* 中擁有的課程版本。
+          title: 美國安全局背包版本 ['22 '23]
+        csa-consumer-review-lab:
+          description_teacher: |-
+            消費者評論實驗室為學生提供了在課程初期進行更大的作業的機會，然後他們一定知道如何編寫自己的課程。通過專注於調用方法並使用選擇和迭代的控制結構，學生將有直接與 \*\* 方法和控制結構 \*\* 自由回答問題類型相關的練習，這些問題類型將在年終考試中看到。由於學生經常在 `String` 類中與方法鬥爭，因此這個實驗室特別著重於調用這些方法並以有趣且引人入勝的方式構建字符串。
+
+            ### 真實世界的連接
+
+            我們都會定期使用評論，以幫助我們確定要看哪部電影，要玩哪個電子遊戲，甚至要購買哪副耳機。但是，偽造評論有多容易？事實是，這非常簡單，虛假評論可能會對購買或消費的產品產生重大影響，包括人們觀看的電影和他們選擇吃的餐館。如果消費者知道他們正在閱讀和用來決定的評論來自計算機程序而不是人類，他們可能不太可能相信它。
+
+            人們對創建這些虛假評論或評論有什麼動機？如果有的話，應該採取什麼措施來防止它？如果技術可以用來創建和發布對公司自己的產品的正面評價或對競爭的負面評論，這對於道德上的影響是什麼？
+
+            創建虛假評論具有道德意義，重要的是要強調，儘管學生正在通過整個過程來看到可以產生它們的一種方式，但這絕不提倡這種行為。這類似於「白帽子」黑客需要了解犯罪黑客的相同工具和過程才能完成他們的工作。與學生討論道德問題，以及如何理解這個過程對於防止網上不必要的行為非常重要。
+        csa-data-lab:
+          description_student: 數據是值。價值觀本身不是知識，知識是您從研究數據中獲得的。該實驗室旨在鼓勵您通過檢查來自 Web 的一組免費數據來獲取有關您感興趣的主題的知識。為了從這個實驗室中的數據中獲得知識，您將提出一個問題，搜索有關該主題的數據集，然後處理該數據以確定問題的答案。
+          description_teacher: |-
+            如果學生覺得與他們正在學習的材料有聯繫，他們就會有動力。使計算機科學內容相關，有意義，相關且令人興奮的一種方法是將真實世界的數據集合併到實際編程任務中。
+
+            數據是值。價值觀本身不是知識，知識是您從研究數據中獲得的。本實驗室旨在鼓勵學生通過檢查網絡上免費提供的一組數據來獲取有關他們感興趣的主題的知識。為了從這個實驗室的數據中獲得知識，學生將提出一個問題，搜索有關該主題的數據集，然後處理該數據以確定他們問題的答案。
+
+            ### 真實世界的連接
+
+            能夠訪問和處理數據是許多行業的重要組成部分。無論是確定資源的最佳分配還是決定要創建的新產品，分析數據都是這些對話的必要組成部分。幸運的是，有一些工具可以幫助讀取和處理數據，這個實驗室將向學生介紹一種這樣的工具，並要求他們利用現有的真實世界數據來回答他們自己感興趣的問題。
+        csa-labs-2022:
+          title: AP CSA 大學理事會實驗室
+        csa-magpie-lab:
+          description_student: |-
+            從 1960 年代的伊麗莎（Eliza）到今天的 Siri 和 Watson，以自然語言與計算機交談的想法令人著迷。越來越多的計算機程序允許人們通過鍵入英語句子與他們進行交互。解決計算機如何理解人類語言的計算機科學領域稱為自然語言處理（NLP）。
+
+            NLP 是一個試圖讓計算機理解自然（即人類）語言的字段。該領域有許多令人振奮的突破。
+
+            在這個實驗室中，您將探索 NLP 的一些基礎知識。當你探索這個問題時，你將使用 `String 類的各種方法，並使用`if\` 語句進行練習。您將跟踪一種在用戶輸入中查找單詞的方法。
+          description_teacher: |-
+            從 1960 年代的伊麗莎（Eliza）到今天的 Siri 和 Watson，以自然語言與計算機交談的想法令人著迷。（是的，伊麗莎和 Siri 之間已經有不止一個對話-搜索「聊天機器人伊麗莎 Siri」。）雖然自然語言處理（NLP）是一個複雜的字段，但創建一個簡單的程序來響應英語句子非常容易。
+
+            \*\* 先決條件 \*\*
+
+            在進行此實驗室之前，學生應該能夠：
+
+            \-使用 Web 瀏覽器查找網站
+            \-運行和編輯使用類別
+            的 Java 程序-跟踪代碼
+            \-讀取標準 Java 庫和本地代碼的 API
+        csa-pl-standalone-code-2022:
+          description_teacher: 研討會參與者將能夠在 PL 期間從鄰里，控制台和劇院看到示例項目和代碼。
+          title: CSA 專業學習編程項目
+        csa-preview:
+          title: CSA 課程及工具預覽
+        csa-self-paced-pl:
+          description_teacher: "本模組旨在引導你瞭解在教授CSA時用於支持學生學習的工具。 \n\n\\*你將學習如何：\\*\\*\n\n-
+            \  流覽Code.org網站和教師工具。\n-   定位和使用課程教案和教師資源。 \n\n**建議時間：** 1小時"
+          title: CSA領航教師Code.org導航
+        csa-u6-dev:
+          title: CSA 單元 6 發展
+        csa-u7-dev:
+          title: CSA 單元 7 發展
+        csa-u8-dev:
+          title: CSA單元8開發
+        csa-videos:
+          title: CSA 影片
+        csa1-exemplars:
+          title: 單元 1-面向對象編程 [Exemplars]
+        csa2-2022-exemplars:
+          title: 單元二-班級結構與設計 [Exemplars]
+        csa2-exemplars:
+          title: 單元 2-賦予對象狀態 [Exemplars]
+        csa3-exemplars:
+          title: 單元 3-擴充程式資料 [Exemplars]
+        csa4-exemplars:
+          title: 第四單元-擴展程序邏輯 [Exemplars]
+        csa5-exemplars:
+          title: 第5單元 - 給予對象組織[Exemplars]
+        csa6-exemplars:
+          title: 第 6 單元-擴展計劃能力 [Exemplars]
+        csa7-exemplars:
+          title: 第七單元-擴展軟件設計 [Exemplars]
+        csa8-exemplars:
+          title: 單元 8-賦予對象生命 [Exemplars]
+        csc-bookcover:
+          title: 書籍封面
+        csc-function-machines-pilot:
+          title: 功能機試驗模組
+        csc-pilot-2022-starquilts:
+          title: 星形面組模組
+        csc-pilot-fa2022-ecosystem:
+          title: 生態系統（2022 年秋季試點）
+        csc-pilot-fa2022-particles:
+          title: '粒子 '
+        csc-pilot-fa2022-timecapsule:
+          title: 時間膠囊（2022 年秋季飛行員）
+        csc-playground:
+          title: CSC 遊樂場
+        csc-starquilts-2022:
+          title: 星形面組模組
+        csd-2017:
+          assignment_family_title: 計算機科學探索
+          description_short: 電腦科學入門課程，學生能夠透過學習製作出真實的人工產物。
+          description_student: 電腦科學探索（CS Discoveries）是一堂電腦科學的入門課程，學生能夠藉由這堂課來製作真實的人工產物，並透過電腦科學作為媒介用以發揮創意、溝通、解決問題及娛樂。
+          description_teacher: 電腦科學探索（CS Discoveries）是一堂電腦科學的入門課程，學生能夠藉由這堂課來製作真實的人工產物，並透過電腦科學作為媒介用以發揮創意、溝通、解決問題及娛樂。
+          title: 計算機科學探索 ('17-'18)
+          version_title: 17-18
+        csd-2018:
+          assignment_family_title: 計算機科學探索
+          description_short: 電腦科學入門課程，學生能夠透過學習製作出真實的人工產物。
+          description_student: 電腦科學探索（CS Discoveries）是一堂電腦科學的入門課程，學生能夠藉由這堂課來製作真實的人工產物，並透過電腦科學作為媒介用以發揮創意、溝通、解決問題及娛樂。
+          description_teacher: 電腦科學探索（CS Discoveries）是一堂電腦科學的入門課程，學生能夠藉由這堂課來製作真實的人工產物，並透過電腦科學作為媒介用以發揮創意、溝通、解決問題及娛樂。
+          title: 計算機科學探索 ('18-'19)
+          version_title: "'18-'19"
+        csd-2019:
+          description_short: 電腦科學入門課程，學生能夠透過學習製作出真實的人工產物。
+          description_student: 電腦科學探索（CS Discoveries）是一堂電腦科學的入門課程，學生能夠藉由這堂課來製作真實的人工產物，並透過電腦科學作為媒介用以發揮創意、溝通、解決問題及娛樂。
+          description_teacher: 電腦科學探索（CS Discoveries）是一堂電腦科學的入門課程，學生能夠藉由這堂課來製作真實的人工產物，並透過電腦科學作為媒介用以發揮創意、溝通、解決問題及娛樂。
+          title: 計算機科學探索 ('19-'20)
+          version_title: "'19-'20"
+        csd-2020:
+          description_short: 電腦科學入門課程，學生能夠透過學習製作出真實的人工產物。
+          description_student: 電腦科學探索（CS Discoveries）是一堂電腦科學的入門課程，學生能夠藉由這堂課來製作真實的人工產物，並透過電腦科學作為媒介用以發揮創意、溝通、解決問題及娛樂。
+          description_teacher: 電腦科學探索（CS Discoveries）是一堂電腦科學的入門課程，學生能夠藉由這堂課來製作真實的人工產物，並透過電腦科學作為媒介用以發揮創意、溝通、解決問題及娛樂。
+        csd-2021:
+          description_short: 一個計算機科學入門課程，使學生能夠創造真實文物
+        csd-2022:
+          description_short: 一個計算機科學入門課程，使學生能夠創造真實文物
+        csd-2023:
+          description_short: 一個計算機科學入門課程，使學生能夠創造真實文物
+          title: 計算機科學探索
+        csd-2024:
+          description_short: 一個計算機科學入門課程，使學生能夠創造真實文物
+        csd-2025:
+          description_short: 一個計算機科學入門課程，使學生能夠創造真實文物
+        csd-bugs:
+          title: 程式錯誤範例（供 CSD 教師閱覽）
+        csd-pilot:
+          description_student: 電腦科學探索（CS Discoveries）是一堂電腦科學的入門課程，學生能夠藉由這堂課來製作真實的人工產物，並透過電腦科學作為媒介用以發揮創意、溝通、解決問題及娛樂。
+          title: CSD 試行課程
+        csd-playground:
+          description_short: 用於課程版本之間的課程或級別分階段更新
+          description_teacher: 用於課程版本之間的課程或級別分階段更新
+          title: CSD遊樂場
+        csd-post-survey:
+          description_short: CSD 學生課後問卷調查
+          description_student: 歡迎來到 Code.org 電腦科學探索課後問卷調查。本問卷調查需要大約 15 分鐘完成。你的回覆將會保持私密與匿名
+            -- 你的老師可看見全班的匿名匯總結果。這些結果對你的老師與 Code.org 都非常重要，目的是維持和改善課程的品質。感謝你的寶貴時間與關注。
+          description_teacher: 歡迎來到 Code.org 電腦科學探索課後問卷調查。本問卷調查需要大約 15 分鐘完成。你的回覆將會保持私密與匿名
+            -- 你的老師可看見全班的匿名匯總結果。這些結果對你的老師與 Code.org 都非常重要，目的是維持和改善課程的品質。感謝你的寶貴時間與關注。
+          title: CSD 學生課後問卷調查 ('18-'19)
+        csd-sample-online:
+          title: 電腦科學探索線上活動範例
+        csd-test-saving-state:
+          title: 線上活動範例
+        csd-tests:
+          title: CSD 專案後測驗
+        csd-videos:
+          description_short: 電腦科學探索的所有影片
+          description_student: 電腦科學探索的所有影片
+          description_teacher: 電腦科學探索的所有影片
+          title: CSD 影片
+        csd-web-dev-beta-2024:
+          description_student: In Unit 2, you’ll learn how to create and share the
+            content on your own web pages. After deciding what content you want to
+            share with the world, you’ll learn how to structure and style your pages
+            using HTML and CSS. You’ll also practice valuable programming skills such
+            as debugging and commenting.  By the end of the unit, you’ll have a personal
+            website that you can publish to the Internet.
+        csd1-old:
+          description_short: 2016/2017 年 CSD 單元 1 草案
+          description_student: 這是 CSD 單元 1 的原始版本，首次發佈日期為 2016 年秋季。此版本已由更新版單元取代：studio.code.org/s/csd1-2019，並會繼續保留至
+            2017 年 7 月 1 日。
+          description_teacher: 這是 CSD 單元 1 的原始版本，首次發佈日期為 2016 年秋季。此版本已由更新版單元取代：studio.code.org/s/csd1-2019，並會繼續保留至
+            2017 年 7 月 1 日。
+          title: CSD 單元 1（已過時）
+        csd2-old:
+          description_short: Web 開發
+          title: CSD 單元 2（已過時）
+        csd2-projects-temp:
+          description_student: 暫存位置，以放置新的 CSD Web 開發迷你專案
+          description_teacher: 暫存位置，以放置新的 CSD Web 開發迷你專案
+          title: CSD Web 專案 - 暫存
+        csd2-virtual:
+          description_short: 學習如何在 Web 實驗室中建立自己的網站。
+          description_student: 您將學習如何在自己的網頁上創建和共享內容。決定要與全世界分享的內容之後，您將學習如何使用 HTML 和
+            CSS 構建頁面和樣式。您還將練習有價值的編程技能，例如調試和註釋。在設備結束時，您將擁有一個可以發布到 Internet 的個人網站。
+          description_teacher: 您將學習如何在自己的網頁上創建和共享內容。決定要與全世界分享的內容之後，您將學習如何使用 HTML 和
+            CSS 構建頁面和樣式。您還將練習有價值的編程技能，例如調試和註釋。在設備結束時，您將擁有一個可以發布到 Internet 的個人網站。
+          title: 網路實驗室的自我進度簡介
+        csd3-1819draft:
+          description_short: " 在 Game Lab 學習動畫編程、互動藝術及遊戲。"
+          description_student: 在單元 3 中，你將會以自己的程式設計經驗為基礎，在 Game Lab 中設計動畫、互動藝術與遊戲程式。單元開始時會供各種簡單圖形，並製作成為更高級的角色遊戲，其中會使用與電腦科學家每天使用的相同程式設計概念與設計流程。在期末專案中，你將會開發個人化的互動程式。
+          description_teacher: 在單元 3 中，你將會以自己的程式設計經驗為基礎，在 Game Lab 中設計動畫、互動藝術與遊戲程式。單元開始時會供各種簡單圖形，並製作成為更高級的角色遊戲，其中會使用與電腦科學家每天使用的相同程式設計概念與設計流程。在期末專案中，你將會開發個人化的互動程式。
+          title: CSD 單元 3 -互動式遊戲和動畫
+        csd3-old:
+          description_short: 2016/2017 年 CSD 單元 3 草案
+          description_student: 這是 CSD 單元 3 的原始草案，在 2016 年秋季發行。除非你有學生目前正在使用本課程，否則你應轉為使用本單元的更新版本：studio.code.org/s/csd3-2019
+            - 此原始版本將繼續保留至 2017 年 7 月 1 日。
+          description_teacher: 這是 CSD 單元 3 的原始草案，在 2016 年秋季發行。除非你有學生目前正在使用本課程，否則你應轉為使用本單元的更新版本：studio.code.org/s/csd3-2019
+            - 此原始版本將繼續保留至 2017 年 7 月 1 日。
+          title: CSD 單元 3（已過時）
+        csd3-virtual:
+          description_short: " 在 Game Lab 學習動畫編程、互動藝術及遊戲。"
+          description_student: 您可以在 Game Lab 中編寫動畫、互動藝術和遊戲程式。從簡單的形狀開始，使用相同的編程概念和計算機科學家日常使用的設計過程，構建更複雜的基於精靈的動畫和遊戲。在最後一個項目中，您將開發一個個性化的交互式程序。
+          description_teacher: 您可以在 Game Lab 中編寫動畫、互動藝術和遊戲程式。從簡單的形狀開始，使用相同的編程概念和計算機科學家日常使用的設計過程，構建更複雜的基於精靈的動畫和遊戲。在最後一個項目中，您將開發一個個性化的交互式程序。
+          title: 遊戲實驗室自我進度簡介
+        csd4-draft:
+          title: 實驗單元 4 修訂草案
+        csd4-old:
+          description_short: 2016/17 年 CSD 單元 4 測試版本
+          title: "（已過時）CSD 單元 4 - 設計流程"
+        csd4-preview-2021:
+          description_short: 學習如何設計程式，以符合使用者的需要。
+          description_student: 單元 4 會介紹電腦運算對社會產生的更廣泛影響。在一系列的設計挑戰中，你會學習怎樣更瞭解別人的需要，同時制定一套解決方案去處理問題。單元的下半部分含有反覆改良的專案，期間團隊有機會確認他們關注的需要、在紙上和
+            App Lab 中製作原型，然後讓真實的使用者測試解決方案，從而取得回饋意見並推動反覆改良。
+          description_teacher: 單元 4 會介紹電腦運算對社會產生的更廣泛影響。在一系列的設計挑戰中，你會學習怎樣更瞭解別人的需要，同時制定一套解決方案去處理問題。單元的下半部分含有反覆改良的專案，期間團隊有機會確認他們關注的需要、在紙上和
+            App Lab 中製作原型，然後讓真實的使用者測試解決方案，從而取得回饋意見並推動反覆改良。
+          title: 懲教署第四單元-設計過程（「21」22 年度測試預覽版）
+        csd5-draft:
+          title: CSD5 草案
+        csd5-old:
+          description_short: 瞭解大家怎樣使用電腦解決資料問題。
+          description_student: 單元 5 用於說明資料在解決問題中有多重要，並強調電腦在此流程中如何提供協助。第 1 章旨在探索有哪些不同系統用來表示電腦中的資訊，以及使用這些系統會有哪些挑戰與限制。在第
+            2 章中，你會學習收集到的資料如何用來解決問題，以及電腦怎樣協助把這個流程自動化。在第 2 章的末尾處會做出總結，思考資料問題解決流程可怎樣應用於你選擇的範疇。
+          description_teacher: 單元 5 用於說明資料在解決問題中有多重要，並強調電腦在此流程中如何提供協助。第 1 章旨在探索有哪些不同系統用來表示電腦中的資訊，以及使用這些系統會有哪些挑戰與限制。在第
+            2 章中，你會學習收集到的資料如何用來解決問題，以及電腦怎樣協助把這個流程自動化。在第 2 章的末尾處會做出總結，思考資料問題解決流程可怎樣應用於你選擇的範疇。
+          title: CSD 單元 5 - 數據和社會
+        csd5-preview-2021:
+          description_short: 瞭解大家怎樣使用電腦解決資料問題。
+          description_student: 單元 5 用於說明資料在解決問題中有多重要，並強調電腦在此流程中如何提供協助。第 1 章旨在探索有哪些不同系統用來表示電腦中的資訊，以及使用這些系統會有哪些挑戰與限制。在第
+            2 章中，你會學習收集到的資料如何用來解決問題，以及電腦怎樣協助把這個流程自動化。在第 2 章的末尾處會做出總結，思考資料問題解決流程可怎樣應用於你選擇的範疇。
+          description_teacher: 單元 5 用於說明資料在解決問題中有多重要，並強調電腦在此流程中如何提供協助。第 1 章旨在探索有哪些不同系統用來表示電腦中的資訊，以及使用這些系統會有哪些挑戰與限制。在第
+            2 章中，你會學習收集到的資料如何用來解決問題，以及電腦怎樣協助把這個流程自動化。在第 2 章的末尾處會做出總結，思考資料問題解決流程可怎樣應用於你選擇的範疇。
+          title: 懲教署第五單元-數據與社會（'21-'22 測試版預覽）
+        csd6-2023:
+          description_short: 在實體裝置上開發程式
+          title: "（選項 A）使用設備創建應用程序-電路遊樂場（'23 年 24 月）"
+        csd6-draft:
+          title: 實驗單元 6 修訂草案
+        csd6-old:
+          title: "（已過時）CSD 單元 6 - 實體運算"
+        csd6-pilot-2022:
+          title: 物理計算試驗（2022 年）
+        csd6-projects:
+          description_teacher: 這些是 CS 發現物理計算單元的新項目。這個單元的存在是為了幫助測試 Code.org 平台中的新微位元功能
+          title: 懲教署第六單元工程
+        csdu6-playground:
+          description_short: CSD單元6游戲台。有問題請參閲Dan Schneider
+          description_student: CSD單元6游戲台。有問題請參閲Dan Schneider
+          title: CSD單元6游戲台
+        csf-2021-pilot:
+          description_short: 瞭解事件、變數和條件，並建立您自己的動畫、遊戲和模擬。
+          description_student: "透過 Sprite 實驗室中的程式設計學習如何使用事件。調查不同的設計技術，並討論計算的社會影響。
+            \n\n\\*\\* 2021 年試點 \\*\\*：感謝您嘗試這些新課程。我們感謝任何反饋。該試點課程將提供至 2021 年 6 月。"
+          description_teacher: "透過 Sprite 實驗室中的程式設計學習如何使用事件。調查不同的設計技術，並討論計算的社會影響。
+            \n\n\\*\\* 2021 年試點 \\*\\*：感謝您嘗試這些新課程。我們感謝任何反饋。該試點課程將提供至 2021 年 6 月。"
+          title: CS 基礎知識 2021 年試點
+        csf-2022-pilot:
+          description_short: '透過在 Sprite 實驗室中進行程式設計，了解精靈和變數。 '
+          description_student: "透過在 Sprite 實驗室中進行程式設計，了解精靈和變數。 \n\n\\*\\* 試行方案 2022\\*\\*：感謝您嘗試這些新課程。我們感謝任何反饋。該試點課程將開放至
+            2022 年 6 月。"
+          description_teacher: "透過在 Sprite 實驗室中進行程式設計，了解精靈和變數。  \n\n\\*\\* 試行方案 2022\\*\\*：感謝您嘗試這些新課程。我們感謝任何反饋。該試點課程將開放至
+            2022 年 6 月。請注意，F 課程（2022）的最終版本將包括其他課程，並且可能有其他差異。CS 基礎知識（2022 年）將於今年夏天推出。\n\n我們需要您的反饋意見，尤其是在標有
+            **[New]** 的課程上。如果你渴望開始新課程，你可以使用我們的 [Hello World](https://code.org/helloworld)
+            小時玩程式教學，為學生提供 Sprite Lab 的基本介紹。"
+          title: F 課程 2022 年飛行員
+        csf-secret-sample:
+          description_short: 這是一個秘密…噓
+          description_student: 新教育理念的測試
+          description_teacher: 新教育理念的測試
+          title: 秘密範例
+        csf-secret-sample-story:
+          description_short: 這是一個秘密…噓
+          description_student: 用指導性的故事情節測試新的教育理念
+          description_teacher: 用指導性的故事情節測試新的教育理念
+          title: 帶有故事的秘密範本
+        csf2harvey:
+          description_student: 我們班級專屬的特別氣泡！
+          description_teacher: 我們班級專屬的特別氣泡！
+          title: Harvey 先生的課程
+        csl-vn:
+          description_short: 霍阿·霍克·更多的形式的自治市中心越南
+          description_student: 'Khoa Híy Tính（計算機科學）在一個非常重要的地方，以及在加拿大的同一個城市中的一個城市中的一個地方特里恩卡奇.你可以看到一個可能的
+            Hooa Hooc Máy Tính 的自由基因是在越南的人。建立了一個有效的方法，在那裡的一個新的東西，你可以看到一個很好的東西，在那裡的東西，或者是一個很好的，它是一個很好的胡志明市。 '
+          description_teacher: 'Khoa Híy Tính（計算機科學）在一個非常重要的地方，以及在加拿大的同一個城市中的一個城市中的一個地方特里恩卡奇.你可以看到一個可能的
+            Hooa Hooc Máy Tính 的自由基因是在越南的人。建立了一個有效的方法，在那裡的一個新的東西，你可以看到一個很好的東西，在那裡的東西，或者是一個很好的，它是一個很好的胡志明市。 '
+          title: 越南的計算機科學素養
+        csp-2017:
+          assignment_family_title: 計算機科學原理
+          description_short: 學習計算機科學的基礎概念。
+          description_student: 在 2016 年秋季，美國大學理事會推出最新的 AP® 課程——AP 電腦科學原理。該課程為學生介紹電腦科學的基本概念，並讓學生接受挑戰，讓他們瞭解電腦運算與科技可如何影響世界。AP
+            計畫設計 AP 電腦科學原理課程之目標，是創造電腦科學範疇的領袖；此外，課程也提供基本的電腦工具與多學科機會，吸引本來無法接觸的人士並引起他們的興趣。
+          description_teacher: 在 2016 年秋季，美國大學理事會推出最新的 AP® 課程——AP 電腦科學原理。該課程為學生介紹電腦科學的基本概念，並讓學生接受挑戰，讓他們瞭解電腦運算與科技可如何影響世界。AP
+            計畫設計 AP 電腦科學原理課程之目標，是創造電腦科學範疇的領袖；此外，課程也提供基本的電腦工具與多學科機會，吸引本來無法接觸的人士並引起他們的興趣。
+          title: 計算機科學原理 ('17-'18)
+          version_title: 17-18
+        csp-2018:
+          assignment_family_title: 計算機科學原理
+          description_short: 學習計算機科學的基礎概念。
+          description_student: 在 2016 年秋季，美國大學理事會推出最新的 AP® 課程——AP 電腦科學原理。該課程為學生介紹電腦科學的基本概念，並讓學生接受挑戰，讓他們瞭解電腦運算與科技可如何影響世界。AP
+            計畫設計 AP 電腦科學原理課程之目標，是創造電腦科學範疇的領袖；此外，課程也提供基本的電腦工具與多學科機會，吸引本來無法接觸的人士並引起他們的興趣。
+          description_teacher: 在 2016 年秋季，美國大學理事會推出最新的 AP® 課程——AP 電腦科學原理。該課程為學生介紹電腦科學的基本概念，並讓學生接受挑戰，讓他們瞭解電腦運算與科技可如何影響世界。AP
+            計畫設計 AP 電腦科學原理課程之目標，是創造電腦科學範疇的領袖；此外，課程也提供基本的電腦工具與多學科機會，吸引本來無法接觸的人士並引起他們的興趣。
+          title: 計算機科學原理 ('18-'19)
+          version_title: "'18-'19"
+        csp-2019:
+          description_short: 學習計算機科學的基礎概念。
+          description_student: 在 2016 年秋季，美國大學理事會推出最新的 AP® 課程——AP 電腦科學原理。該課程為學生介紹電腦科學的基本概念，並讓學生接受挑戰，讓他們瞭解電腦運算與科技可如何影響世界。AP
+            計畫設計 AP 電腦科學原理課程之目標，是創造電腦科學範疇的領袖；此外，課程也提供基本的電腦工具與多學科機會，吸引本來無法接觸的人士並引起他們的興趣。
+          description_teacher: 在 2016 年秋季，美國大學理事會推出最新的 AP® 課程——AP 電腦科學原理。該課程為學生介紹電腦科學的基本概念，並讓學生接受挑戰，讓他們瞭解電腦運算與科技可如何影響世界。AP
+            計畫設計 AP 電腦科學原理課程之目標，是創造電腦科學範疇的領袖；此外，課程也提供基本的電腦工具與多學科機會，吸引本來無法接觸的人士並引起他們的興趣。
+          title: 計算機科學原理 ('19-'20)
+          version_title: "'19-'20"
+        csp-2020:
+          description_short: 學習計算機科學的基礎概念。
+        csp-2021:
+          description_short: 學習計算機科學的基礎概念。
+        csp-2022:
+          description_short: 學習計算機科學的基礎概念。
+        csp-2023:
+          description_short: 學習計算機科學的基礎概念。
+        csp-2024:
+          description_short: 學習計算機科學的基礎概念。
+        csp-2025:
+          description_short: 學習計算機科學的基礎概念。
+          title: 計算機科學原理
+        csp-ap:
+          description_short: 這些課堂用於指導學生準備並完成 AP 考試與表現任務。
+          description_student: 這些課堂用於指導學生準備並完成 AP 考試與表現任務。
+          description_teacher: 這些課堂用於指導學生準備並完成 AP 考試與表現任務。
+          title: CSP AP 考試與表現任務
+        csp-bingo-2023:
+          title: CSP 詞彙賓果遊戲
+        csp-exam:
+          description_short: 電腦科學原理AP測驗準備
+          description_student: 本頁含有所有多選評估問題的副本，這些問題在課程單元 1-5 出現。學生可能需要接受這些小測試，做為多選題考試的練習。
+          description_teacher: 本頁含有所有多選評估問題的副本，這些問題在課程單元 1-5 出現。學生可能需要接受這些小測試，做為多選題考試的練習。
+          title: 電腦科學原理AP測驗準備
+        csp-mid-survey:
+          description_short: CSP 學生年中問卷調查
+          description_student: 歡迎來到 Code.org 電腦科學原理年中問卷調查。本問卷調查需要大約 15 分鐘完成。你的回覆將會保持私密與匿名
+            -- 你的老師可看見全班的匿名匯總結果。這些結果對你的老師與 Code.org 都非常重要，目的是維持和改善課程的品質。感謝你的寶貴時間與關注。
+          description_teacher: 歡迎來到 Code.org 電腦科學原理年中問卷調查。本問卷調查需要大約 15 分鐘完成。你的回覆將會保持私密與匿名
+            -- 你的老師可看見全班的匿名匯總結果。這些結果對你的老師與 Code.org 都非常重要，目的是維持和改善課程的品質。感謝你的寶貴時間與關注。
+          title: CSP 學生年中問卷調查
+        csp-online-test:
+          description_short: 這是一個示例課程，用於測試 csp 在線 pd
+          description_student: 這是線上 pd 的測試空間。在這個課程中註冊什麼也不做。
+          description_teacher: 這是線上 pd 的測試空間。在這個課程中註冊什麼也不做。
+          title: csp 線上支援的測試空間
+        csp-playground:
+          description_short: 用於課程版本之間的課程或級別分階段更新
+          title: CSP 遊樂場
+        csp-pre-survey:
+          title: 計算機科學原理課前問卷調查
+        csp3-recovery:
+          title: CSP3 海底學生作品回復
+        csp3-research-mxghyt:
+          description_short: 以自上而下的設計方式，使用經典小海龜繪圖來學習 JavaScript 程式設計基礎。
+          description_student: 本單元介紹電腦運算的基礎概念，從而能夠製作內容豐富的互動應用程式。本課程使用 JavaScript 做為程式語言，並以
+            App Lab 做為程式設計環境來製作應用程式，但這些課堂中學到的概念，適用於所有程式語言和工具。
+          description_teacher: 本單元介紹電腦運算的基礎概念，從而能夠製作內容豐富的互動應用程式。本課程使用 JavaScript 做為程式語言，並以
+            App Lab 做為程式設計環境來製作應用程式，但這些課堂中學到的概念，適用於所有程式語言和工具。
+          title: CSP 單元 3 - 程式設計簡介（子目標）
+        csp3-staging:
+          description_short: 10 月 csp3 變更的臨時集結地
+          description_student: 這是 /s/csp3-2017 中實時關卡的副本，加入了全新和經修改的關卡。請勿編輯實時關卡。
+          description_teacher: 這是 /s/csp3-2017 中實時關卡的副本，加入了全新和經修改的關卡。請勿編輯實時關卡。
+          title: CSP 3 提議變更臨時集結地
+        csp3-virtual:
+          description_short: 以自上而下的設計方式，使用經典小海龜繪圖來學習 JavaScript 程式設計基礎。
+          description_student: 本單元介紹電腦運算的基礎概念，從而能夠製作內容豐富的互動應用程式。本課程使用 JavaScript 做為程式語言，並以
+            App Lab 做為程式設計環境來製作應用程式，但這些課堂中學到的概念，適用於所有程式語言和工具。
+          description_teacher: 本單元介紹電腦運算的基礎概念，從而能夠製作內容豐富的互動應用程式。本課程使用 JavaScript 做為程式語言，並以
+            App Lab 做為程式設計環境來製作應用程式，但這些課堂中學到的概念，適用於所有程式語言和工具。
+          title: 自我進度介紹海龜編程在應用實驗室
+        csp5-virtual:
+          description_short: 透過製作豐富的互動式應用程式，學習 JavaScript 中電腦程式設計的基本概念。
+          description_student: 這個自主進度模組介紹了電腦程式設計的基礎概念，釋放製作豐富、互動式應用程式的能力。本單元使用 JavaScript
+            作為編程語言，並使用 App Lab 作為構建應用程序的編程環境，但在這些課程中學到的概念涵蓋了所有編程語言和工具。
+          description_teacher: 這個自主進度模組介紹了電腦程式設計的基礎概念，釋放製作豐富、互動式應用程式的能力。本單元使用 JavaScript
+            作為編程語言，並使用 App Lab 作為構建應用程序的編程環境，但在這些課程中學到的概念涵蓋了所有編程語言和工具。
+          title: 應用實驗室中的事件驅動編程
+        csp5-virtual-part2:
+          description_short: 透過製作豐富的互動式應用程式，學習 JavaScript 中電腦程式設計的基本概念。
+          description_student: 本單元介紹電腦運算的基礎概念，從而能夠製作內容豐富的互動應用程式。本單元使用 JavaScript 做為程式語言，並以
+            App Lab 做為程式設計環境來製作應用程式，但這些課堂中學到的概念，適用於所有程式語言和工具。
+          description_teacher: 本單元介紹電腦運算的基礎概念，從而能夠製作內容豐富的互動應用程式。本單元使用 JavaScript 做為程式語言，並以
+            App Lab 做為程式設計環境來製作應用程式，但這些課堂中學到的概念，適用於所有程式語言和工具。
+          title: 自學 App Lab 簡介
+        csp6:
+          description_short: 課程指導學生準備和完成 AP 效能任務。
+          description_student: 本單元涵蓋建立和探索效能任務的準備和完成。
+          description_teacher: 本單元涵蓋建立和探索效能任務的準備和完成。
+          title: CSP 單元 6 – AP 效能任務
+        cspassessment:
+          description_short: 本評估已被棄用，並計劃於 2017 年夏季移除。
+          description_student: 本評估已被棄用，並計劃於 2017 年夏季移除。學生可以在完成測試後查看結果，但教師將無法在學習小組中查看學生的結果。請使用大學理事會的官方
+            CSP 模擬考試。[這個包含 55 條多項選擇題的評估，涵蓋計算機科學的 7 大重要概念：創意、抽象、數據、演算法、程式設計、互聯網及全球影響。]
+          description_teacher: 本評估已被棄用，並計劃於 2017 年夏季移除。學生可以在完成測試後查看結果，但教師將無法在學習小組中查看學生的結果。請使用大學理事會的官方
+            CSP 模擬考試。[這個包含 55 條多項選擇題的評估，涵蓋計算機科學的 7 大重要概念：創意、抽象、數據、演算法、程式設計、互聯網及全球影響。]
+          title: "[Deprecated] 計算機科學原理總結評量"
+        cspexam1-mwu7ildym9:
+          description_short: 這個多項選擇評估所包含的問題，函括電腦科學的 7 大概念。這是共有兩部分的考試第 1 部分，共 50 條問題。
+          description_student: 這個包含 25 條多項選擇題的評估，涵蓋了計算機科學的 7 個重要概念：創意、抽象、數據、演算法、程式設計、互聯網及全球影響。
+          description_teacher: 這個包含 25 條多項選擇題的評估，涵蓋了計算機科學的 7 個重要概念：創意、抽象、數據、演算法、程式設計、互聯網及全球影響。
+          title: 計算機科學原理最終評估 - 第 1 部分
+        cspexam2-akwgah1ac5:
+          description_short: 這個多項選擇評估所包含的問題，函括電腦科學的 7 大概念。這是共有兩部分的考試第 2 部分，共 50 條問題。
+          description_student: 這個包含 25 條多項選擇題的評估，涵蓋了計算機科學的 7 個重要概念：創意、抽象、數據、演算法、程式設計、互聯網及全球影響。這是
+            50 題考試的兩部分中的第 2 部分。
+          description_teacher: 這個包含 25 條多項選擇題的評估，涵蓋了計算機科學的 7 個重要概念：創意、抽象、數據、演算法、程式設計、互聯網及全球影響。這是
+            50 題考試的兩部分中的第 2 部分。
+          title: 計算機科學原理最終評估 - 第 2 部分
+        csplessonsamples:
+          description_short: CSP 的課程範例
+          description_student: CSP 的課程範例
+          description_teacher: CSP 的課程範例
+          title: CSP 課程範例
+        cspoptional:
+          description_short: 可選
+          description_student: 這裡列出了計算機科學原理課程中可選修的單元和內容
+          description_teacher: 這裡列出了計算機科學原理課程中可選修的單元和內容
+          title: 計算機科學原理選修單元
+        cspunit1:
+          description_short: 本單元為試驗版本，不再受支援或更新。你可以在 code.org/educate/csp 找到新的單元。
+          description_student: 本單元探討因需要使用電腦表達數位資訊，並在人與運算設備之間傳輸訊息，而引申的各項技術挑戰與問題。本單元為試驗版本，並不再受支援或更新。你可以在
+            code.org/educate/csp 找到新的單元。
+          description_teacher: 本單元探討因需要使用電腦表達數位資訊，並在人與運算設備之間傳輸訊息，而引申的各項技術挑戰與問題。本單元為試驗版本，並不再受支援或更新。你可以在
+            code.org/educate/csp 找到新的單元。
+          title: "（舊）計算機科學原理 單元 1 - 數位資訊"
+        cspunit1-support:
+          description_student: 這是一個測試的專業學習課程
+          description_teacher: 這是一個測試的專業學習課程
+          title: CSP 單元 1 的網上支援
+        cspunit1-support-test:
+          description_student: CSP 單元 1 的網上支援
+          description_teacher: CSP 單元 1 的網上支援
+          title: CSP 單元 1 教師支援
+        cspunit2:
+          description_short: 本單元為試驗版本，不再受支援或更新。你可以在 code.org/educate/csp 找到新的單元。
+          description_student: 在本單元中，學生累積從單元一學到的概念，來拓展對網際網路及其功能的理解。本單元為試驗版本，不再獲支援或更新。你可以移步至
+            code.org/educate/csp 找到新的單元。
+          description_teacher: 在本單元中，學生累積從單元一學到的概念，來拓展對網際網路及其功能的理解。本單元為試驗版本，不再獲支援或更新。你可以移步至
+            code.org/educate/csp 找到新的單元。
+          title: "（舊）計算機科學原理 單元 2 - 網際網路"
+        cspunit3:
+          description_short: 本單元為試驗版本，不再受支援或更新。你可以在 code.org/educate/csp 找到新的單元。
+          description_student: 本單元介紹電腦運算的基礎概念，從而能夠製作內容豐富的互動應用程式。本課程使用 JavaScript 做為程式語言，並以
+            App Lab 做為程式設計環境來製作應用程式，但這些課堂中學到的概念，適用於所有程式語言和工具。
+          description_teacher: 本單元介紹電腦運算的基礎概念，從而能夠製作內容豐富的互動應用程式。本課程使用 JavaScript 做為程式語言，並以
+            App Lab 做為程式設計環境來製作應用程式，但這些課堂中學到的概念，適用於所有程式語言和工具。
+          title: "（舊）計算機科學原理 單元 3 - 程式設計"
+        cspunit3temp:
+          description_short: 本單元為試驗版本，不再受支援或更新。你可以在 code.org/educate/csp 找到新的單元。
+          description_student: 本單元介紹電腦運算的基礎概念，從而能夠製作內容豐富的互動應用程式。本課程使用 JavaScript 做為程式語言，並以
+            App Lab 做為程式設計環境來製作應用程式，但這些課堂中學到的概念，適用於所有程式語言和工具。
+          description_teacher: 本單元介紹電腦運算的基礎概念，從而能夠製作內容豐富的互動應用程式。本課程使用 JavaScript 做為程式語言，並以
+            App Lab 做為程式設計環境來製作應用程式，但這些課堂中學到的概念，適用於所有程式語言和工具。
+          title: "（舊）計算機科學原理 單元 3 - 程式設計"
+        cspunit4:
+          description_short: 本單元為試驗版本，不再受支援或更新。你可以在 code.org/educate/csp 找到新的單元。
+          description_student: 以數位方式處理數據，將資料視覺化，並找出規律、趨勢和含義，是重要和實用的技能，也是電腦科學家每天都要做的事情。我們生活在充滿數據的世界，也帶來了許多與公共政策、法律、道德和社會影響相關的複雜難題。了解數據的來源，對可以從數據中學習和擷取甚麼有直覺，以及能夠使用運算工具來處理和交流數據，是本單元所強調的首要技能。
+          description_teacher: 以數位方式處理數據，將資料視覺化，並找出規律、趨勢和含義，是重要和實用的技能，也是電腦科學家每天都要做的事情。我們生活在充滿數據的世界，也帶來了許多與公共政策、法律、道德和社會影響相關的複雜難題。了解數據的來源，對可以從數據中學習和擷取甚麼有直覺，以及能夠使用運算工具來處理和交流數據，是本單元所強調的首要技能。
+          title: "（舊）計算機科學原理 單元 4 - 數據"
+        cspunit4draft:
+          description_short: 數據
+          description_student: 透過程式設計和製作應用程式，從數據中收集、分析和取得知識。處理從其他來源匯入的數據，並從實時數據 API
+            取得數據。
+          description_teacher: 透過程式設計和製作應用程式，從數據中收集、分析和取得知識。處理從其他來源匯入的數據，並從實時數據 API
+            取得數據。
+          title: 計算機科學原理 單元 4 - 數據
+        cspunit5:
+          description_short: 本單元為試驗版本，不再受支援或更新。你可以在 code.org/educate/csp 找到新的單元。
+          description_student: 本單元涵蓋探索和建立效能任務的準備和完成。
+          description_teacher: 本單元涵蓋探索和建立效能任務的準備和完成。
+          title: "（舊）計算機科學原理 單元 5 - 效能任務"
+        cspunit6:
+          description_short: 學習在 App Lab 應用程式中收集與使用資料。
+          description_student: App Lab 有許多工具可讓你在應用程式中收集和使用數據。以下的資源概述了這些工具的運作原理，提供了以這些工具來建立的範例專案的樣本，以及有一個讓你建立和提交期末專案的空間。
+          description_teacher: App Lab 有許多工具可讓你在應用程式中收集和使用數據。以下的資源概述了這些工具的運作原理，提供了以這些工具來建立的範例專案的樣本，以及有一個讓你建立和提交期末專案的空間。
+          title: CSP AP 試後資料 – 數據庫和在應用程式中使用數據
+        cspunit6draft:
+          description_short: 數據應用程式
+          description_student: App Lab 有許多工具可讓你在應用程式中收集和使用數據。以下的資源概述了這些工具的運作原理，最後還包含使用這些工具建立的範例專案的樣本。
+          description_teacher: App Lab 有許多工具可讓你在應用程式中收集和使用數據。以下的資源概述了這些工具的運作原理，最後還包含使用這些工具建立的範例專案的樣本。
+          title: CSP AP 試後資料 – 數據庫和在應用程式中使用數據
+        curriculum-sandbox-levels:
+          description_short: '直接在課程計劃中連結但不會出現在其他指令集中的層級。 '
+          title: 課程沙箱層級
+        cybersecurity-and-global-impacts-2025:
+          title: 網路安全與全球影響
+        dance:
+          description_short: 精選 Katy Perry、Madonna、J. Balvin, Sia、Keith Urban、Ciara
+            和其他 25 位名人！
+          description_student: 寫個你自己的舞蹈程式，並分享給朋友們！
+          description_teacher: 寫個你自己的舞蹈程式，並分享給朋友們！
+          title: 舞蹈派對 2018
+        dance-2019:
+          description_short: 編寫一個舞蹈派對與你的朋友分享。裏面有碧昂絲、哈利·史泰爾斯、麗佐、納斯小子、塞萊娜·戈麥斯、迪士尼魔法滿屋的音樂等等！
+          description_student: 寫個你自己的舞蹈程式，並分享給朋友們！
+          description_teacher: 寫個你自己的舞蹈程式，並分享給朋友們！
+          title: 舞蹈派對
+        dance-ai-2023:
+          title: 舞蹈派對：AI版
+        dance-draft:
+          title: 請勿使用
+        dance-extras:
+          description_short: 跳出一小時玩程式活動 - 參加這項 Code.org 舞蹈派對教程的跟進活動。
+          description_student: 在一小時之後嘗試更多奇思妙想。
+          description_teacher: 在一小時之後嘗試更多奇思妙想。
+          title: 繼續跳舞 2018
+        dance-extras-2019:
+          description_short: 跳出一小時玩程式活動 - 參加這項 Code.org 舞蹈派對教程的跟進活動。
+          description_student: 在一小時之後嘗試更多奇思妙想。
+          description_teacher: 在一小時之後嘗試更多奇思妙想。
+          title: 繼續跳舞
+        dance-extras-gallery:
+          description_short: 跳出一小時玩程式活動 - 參加這項 Code.org 舞蹈派對教程的跟進活動。
+          description_student: 在一小時之後嘗試更多奇思妙想。
+          description_teacher: 在一小時之後嘗試更多奇思妙想。
+          title: 繼續跳舞
+        dance-low:
+          description_short: 編寫你自己的舞蹈派對，然後分享給好友！（此版本用於連線速度較慢的情況）
+          title: 舞蹈派對（低網路頻寬）
+        dance-unplugged:
+          description_short: '所有年齡段的學習者都可以在安全、支持的環境中獲得編碼和計算機科學的入門經驗，並學習如何使用事件控制行動。 '
+          description_student: 學習如何考慮使用事件控制動作。事件被廣泛應用於編程，本課後應該很容易識別。
+          description_teacher: 學生將了解到事件是控制動作何時發生的有用方法，甚至可以用來使多個事物同步運作。在編程中，您可以使用事件來響應控制它的用戶（如按下按鈕或單擊鼠標）。活動可以讓你的節目更有趣和互動。
+          title: 舞蹈派對不插電活動
+        data-society-2023:
+          description_short: 瞭解大家怎樣使用電腦解決資料問題。
+          description_student: 單元 5 用於說明資料在解決問題中有多重要，並強調電腦在此流程中如何提供協助。第 1 章旨在探索有哪些不同系統用來表示電腦中的資訊，以及使用這些系統會有哪些挑戰與限制。在第
+            2 章中，你會學習收集到的資料如何用來解決問題，以及電腦怎樣協助把這個流程自動化。在第 2 章的末尾處會做出總結，思考資料問題解決流程可怎樣應用於你選擇的範疇。
+          title: 數據與社會 ('23-'24)
+        data-society-2024:
+          description_short: 瞭解大家怎樣使用電腦解決資料問題。
+          description_student: 單元 5 用於說明資料在解決問題中有多重要，並強調電腦在此流程中如何提供協助。第 1 章旨在探索有哪些不同系統用來表示電腦中的資訊，以及使用這些系統會有哪些挑戰與限制。在第
+            2 章中，你會學習收集到的資料如何用來解決問題，以及電腦怎樣協助把這個流程自動化。在第 2 章的末尾處會做出總結，思考資料問題解決流程可怎樣應用於你選擇的範疇。
+        data-society-2025:
+          description_short: 瞭解大家怎樣使用電腦解決資料問題。
+          description_student: 單元 5 用於說明資料在解決問題中有多重要，並強調電腦在此流程中如何提供協助。第 1 章旨在探索有哪些不同系統用來表示電腦中的資訊，以及使用這些系統會有哪些挑戰與限制。在第
+            2 章中，你會學習收集到的資料如何用來解決問題，以及電腦怎樣協助把這個流程自動化。在第 2 章的末尾處會做出總結，思考資料問題解決流程可怎樣應用於你選擇的範疇。
+        deepdive-debugging:
+          title: 供教師使用的除錯課堂
+        denny-science:
+          title: 地震探測器
+        denny-science-8:
+          title: 碰撞偵測器
+        design-process-2023:
+          description_student: 單元 4 會介紹電腦運算對社會產生的更廣泛影響。在一系列的設計挑戰中，你會學習怎樣更瞭解別人的需要，同時制定一套解決方案去處理問題。單元的下半部分含有反覆改良的專案，期間團隊有機會確認他們關注的需要、在紙上和
+            App Lab 中製作原型，然後讓真實的使用者測試解決方案，從而取得回饋意見並推動反覆改良。
+          title: 設計過程（「23 年 24 月 24 日」）
+        design-process-2024:
+          description_student: 單元 4 會介紹電腦運算對社會產生的更廣泛影響。在一系列的設計挑戰中，你會學習怎樣更瞭解別人的需要，同時制定一套解決方案去處理問題。單元的下半部分含有反覆改良的專案，期間團隊有機會確認他們關注的需要、在紙上和
+            App Lab 中製作原型，然後讓真實的使用者測試解決方案，從而取得回饋意見並推動反覆改良。
+        design-process-2025:
+          description_teacher: 單元 4 會介紹電腦運算對社會產生的更廣泛影響。在一系列的設計挑戰中，你會學習怎樣更瞭解別人的需要，同時制定一套解決方案去處理問題。單元的下半部分含有反覆改良的專案，期間團隊有機會確認他們關注的需要、在紙上和
+            App Lab 中製作原型，然後讓真實的使用者測試解決方案，從而取得回饋意見並推動反覆改良。
+        devices-2022:
+          description_student: 本單元探討硬體平台在運算中的作用，以及不同的感測器如何比傳統鍵盤、滑鼠和顯示器提供更有效的輸入和輸出。使用
+            App Lab 和 Adafruit 的 Circuit 遊樂場，您將開發使用與智能設備中相同的硬件輸入和輸出的程序，以查看簡單的粗略原型如何導致成品。該單位最後面臨的設計挑戰，以使用
+            Circuit 遊樂場作為您自己設計創新的基礎。
+          title: 使用設備創建應用程序（電路遊樂場）
+        devices-2023:
+          description_student: 本單元探討硬體平台在運算中的作用，以及不同的感測器如何比傳統鍵盤、滑鼠和顯示器提供更有效的輸入和輸出。使用
+            App Lab 和 Adafruit 的 Circuit 遊樂場，您將開發使用與智能設備中相同的硬件輸入和輸出的程序，以查看簡單的粗略原型如何導致成品。該單位最後面臨的設計挑戰，以使用
+            Circuit 遊樂場作為您自己設計創新的基礎。
+          title: 使用設備創建應用程序-電路遊樂場（'23 年 24 月）
+        devices-2024:
+          description_student: 本單元探討硬體平台在運算中的作用，以及不同的感測器如何比傳統鍵盤、滑鼠和顯示器提供更有效的輸入和輸出。使用
+            App Lab 和 Adafruit 的 Circuit 遊樂場，您將開發使用與智能設備中相同的硬件輸入和輸出的程序，以查看簡單的粗略原型如何導致成品。該單位最後面臨的設計挑戰，以使用
+            Circuit 遊樂場作為您自己設計創新的基礎。
+        devices-2025:
+          description_student: 本單元探討硬體平台在運算中的作用，以及不同的感測器如何比傳統鍵盤、滑鼠和顯示器提供更有效的輸入和輸出。使用
+            App Lab 和 Adafruit 的 Circuit 遊樂場，您將開發使用與智能設備中相同的硬件輸入和輸出的程序，以查看簡單的粗略原型如何導致成品。該單位最後面臨的設計挑戰，以使用
+            Circuit 遊樂場作為您自己設計創新的基礎。
+        dlp-core-2023:
+          description_teacher: "＃ 歡迎來到 2023 CEeper 學習：核心基礎課程"
+          title: 2023 更深入的學習核心基礎
+        dlp-csd-mod4-2022:
+          title: 2022 CS 為工作坊 4 發現更深入的學習單元 4
+        dlp-csp-mod4-2022:
+          title: 2022 CS 原則更深入學習單元四（工作坊四）
+        drafting:
+          title: 雲端服務提供者草案更新
+        duino:
+          description_student: 測試一些使用 Arduinos 進行教學的工具
+          description_teacher: 測試一些使用 Arduinos 進行教學的工具
+          title: 嘗試使用 Arduino 的東西
+        e-f-ramp:
+          title: 課程 E & F（提升）
+        edit-code:
+          description_short: 編輯程式碼
+          description_student: 編輯程式碼
+          description_teacher: 編輯程式碼
+          title: 編輯程式碼
+        events:
+          description_short: 事件
+          description_student: 事件
+          description_teacher: 事件
+          title: 事件
+        explore-data-1-2021:
+          title: 資料視覺化
+        express-2017:
+          description_short: 電腦科學簡介：結合我們最優秀的國小課程內容，供年齡較大的學生學習。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          title: 速學課程
+        express-2018:
+          description_short: 電腦科學簡介：結合我們最優秀的國小課程內容，供年齡較大的學生學習。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          title: 速學課程
+        express-2019:
+          description_short: 電腦科學簡介：結合我們最優秀的國小課程內容，供年齡較大的學生學習。
+          description_student: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          description_teacher: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          title: 速學課程（2019）
+        express-2020:
+          description_short: 電腦科學簡介：結合我們最優秀的國小課程內容，供年齡較大的學生學習。
+          description_student: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          description_teacher: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          title: 速學課程（2019）
+        express-2021:
+          description_short: 電腦科學簡介：結合我們最優秀的國小課程內容，供年齡較大的學生學習。
+          description_student: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          description_teacher: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          title: 特快課程
+        express-2022:
+          description_short: 電腦科學簡介：結合我們最優秀的國小課程內容，供年齡較大的學生學習。
+          description_student: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          description_teacher: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          title: 特快課程
+        express-2023:
+          description_short: 電腦科學簡介：結合我們最優秀的國小課程內容，供年齡較大的學生學習。
+          description_student: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          description_teacher: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          title: 特快課程
+        express-2024:
+          description_short: 電腦科學簡介：結合我們最優秀的國小課程內容，供年齡較大的學生學習。
+          description_student: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          description_teacher: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+        express-2025:
+          title: 快遞
+        fancygeometry-pilot:
+          description_short: " 在本單元中，學生將探索不同的幾何形狀，探索不同的幾何形狀，探索不同的幾何形狀。他們還將比較使用不同工具完成藝術任務的不同承受能力。"
+          description_teacher: "\\*\\* 概述 \\*\\*\n藝術家工具是一個特別具有探索性和創意的平台，用於構建和分解複雜的幾何圖案。四年級數學標準著重於培養學生幾何學的能力，鼓勵學生發現不同形狀的角度，側面和長度之間的關係。借助藝術家，教師可以幫助這些幾何關係栩栩如生。 "
+          title: 花式幾何
+        fit2019-apprentice-course:
+          description_short: 提供給 2019 年受訓中輔導員的學徒反思材料
+          description_student: 這是為 Code.org 受訓中輔導員提供的學徒反思套裝，用於輔導員的 5 天夏日工作坊。你將在這裡找到實體
+            5 天夏日工作坊的每日反思提示。這些問題將會是我們在輔導員培訓工作坊中執行工作的基礎。
+          description_teacher: 這是為 Code.org 受訓中輔導員提供的學徒反思套裝，用於輔導員的 5 天夏日工作坊。你將在這裡找到實體
+            5 天夏日工作坊的每日反思提示。這些問題將會是我們在輔導員培訓工作坊中執行工作的基礎。
+          title: 夏日工作坊 2019 學徒反思
+        flappy:
+          description_short: 寫個你自己的像素鳥遊戲！
+          description_student: 想要在 10 分鐘內寫個你自己的遊戲嗎？試試我們的像素鳥程式教程！
+          description_teacher: 想要在 10 分鐘內寫個你自己的遊戲嗎？試試我們的像素鳥程式教程！
+          title: 像素鳥程式
+        flappy-impact-study:
+          description_short: 在 10 分鐘內寫個你自己的像素鳥遊戲！
+          description_student: 想要在 10 分鐘內寫出你自己的遊戲程式嗎？試試我們的「一小時玩 Flapply」教程！這個版本包含了課前和課後的問卷調查，以幫助我們持續改善一小時玩程式活動。麻煩要求你的班級在課堂結束前
+            10 分鐘移到課後問卷頁面。
+          description_teacher: 想要在 10 分鐘內寫出你自己的遊戲程式嗎？試試我們的「一小時玩 Flapply」教程！這個版本包含了課前和課後的問卷調查，以幫助我們持續改善一小時玩程式活動。麻煩要求你的班級在課堂結束前
+            10 分鐘移到課後問卷頁面。
+          title: 帶調查的輕鬆代碼
+        fmscsd3preview:
+          title: CSD - 用 Game Lab 繪圖
+        frequency-analysis:
+          description_short: 運用頻率分析小工具，分析文字內容中使用字母的頻率預與期頻率相比的差異。破解凱撒密碼與代換密碼。
+          description_student: 運用頻率分析小工具，分析和比較輸入文字中的字母頻率與標準英語的預期頻率，使用該比較來嘗試破解移位和替換密碼。
+          description_teacher: 運用頻率分析小工具，分析和比較輸入文字中的字母頻率與標準英語的預期頻率，使用該比較來嘗試破解移位和替換密碼。
+          title: 頻率分析小工具
+        frozen:
+          description_short: 讓我們使用程式碼，與安娜和艾莎一同探索美麗且神奇的冰。
+          description_student: 讓我們使用程式碼，與安娜和艾莎一同探索美麗且神奇的冰。你可以利用在雪上溜冰製造出雪花等圖案，然後打造一個冬季仙境並分享給你的朋友！
+          description_teacher: 讓我們使用程式碼，與安娜和艾莎一同探索美麗且神奇的冰。你可以利用在雪上溜冰製造出雪花等圖案，然後打造一個冬季仙境並分享給你的朋友！
+          title: 與安娜與艾莎一同玩程式
+        frozen-2018:
+          title: 新冰雪奇緣腳本
+        frozen-2018-test:
+          title: 新冰雪奇緣腳本
+        frozen-2018-test-b:
+          title: 新冰雪奇緣腳本
+        gamelab:
+          description_student: 為教師提供的教程，用於在 Game Lab 中進行開發。這些教程會超出 CSD 中涵括的概念。
+          description_teacher: 為教師提供的教程，用於在 Game Lab 中進行開發。這些教程會超出 CSD 中涵括的概念。
+          title: Game Lab
+        gamelab-hackathon:
+          description_short: Gamelab 黑客松
+          description_student: 在 Game Lab 裡把東西試驗出來的地方
+          description_teacher: 在 Game Lab 裡把東西試驗出來的地方
+          title: Gamelab 黑客松
+        glj-behavior-test:
+          title: Game Lab Jr. 測試 - 行為
+        grade5:
+          description_short: 適用於 CSF 2.0 的規劃指令碼
+          description_student: 適用於 CSF 2.0 的規劃指令碼
+          description_teacher: 適用於 CSF 2.0 的規劃指令碼
+          title: 年級 5
+        gumball:
+          description_short: 用陶阿甘的 Play Lab 來創作一個故事或遊戲！
+          description_student: 用陶阿甘的 Play Lab 來創作一個故事或遊戲！
+          description_teacher: 用陶阿甘的 Play Lab 來創作一個故事或遊戲！
+          title: 陶阿甘的 Play Lab
+        haikubot-pilot:
+          description_short: '在本單元中，學生將使用他們對詩歌、詞彙和編碼元素的了解，以變量創建一個 Mad Libs 風格的俳句詩詞生成器。 '
+          description_student: 使用雪碧實驗室製作俳句機器人！
+          description_teacher: "\\*\\* 概述：\\*\\* \n在本單元中，學生將創建一個詩歌機器人，朗誦他們所寫的俳句詩的不同版本。首先，學生將通過一起讀詩，將俳句詩分解為部分，並寫俳句來學習俳句的結構和元素。然後，學生將學習如何計算機可以接受用戶輸入並將其存儲在其內存中，並將構建一個
+            Poem Bot。一旦他們構建了他們的 Pove Bot，他們將與同學一起測試他們的節目，並通過在詩歌圈中分享用戶生成的詩歌來完成項目。"
+          title: 詩博特（飛行員）
+        hello-world-animals-2021:
+          title: 你好世界：動物
+        hello-world-batman:
+          title: 你好世界
+        hello-world-csc:
+          title: 你好世界
+        hello-world-draft:
+          title: 你好，世界！
+        hello-world-emoji-2021:
+          title: 你好世界：表情符號
+        hello-world-food-2021:
+          title: 你好世界：食物
+        hello-world-retro-2021:
+          title: 你好世界：復古
+        hello-world-soccer-2022:
+          title: 你好世界：足球
+        hello-world-space-2022:
+          title: 你好世界：太空
+        hero:
+          description_short: Minecraft 回來啦，而且帶來了嶄新的一小時玩程式活動！
+          description_student: 全新的一小時玩 Minecraft 活動來了！用程式暢遊 Minecraft 世界吧。
+          description_teacher: 全新的一小時玩 Minecraft 活動來了！用程式暢遊 Minecraft 世界吧。
+          title: Minecraft：英雄之旅
+        hoc-encryption:
+          description_short: 在本課程中，學生將介紹加密和簡單技巧來破解（或破解）秘密信息的需求。
+          description_student: 在本課程中，學生將介紹加密和簡單技巧來破解（或破解）秘密信息的需求。
+          description_teacher: 在本課程中，學生將介紹加密和簡單技巧來破解（或破解）秘密信息的需求。
+          title: 一小時玩程式：簡單加密
+        hoc-impact-study:
+          description_short: 和許多有趣的角色一塊兒學學計算機科學基礎！
+          description_student: 試試我們的基礎計算機科學吧，和憤怒鳥和植物大戰殭屍的主角們一起！這個版本包含課前和課後的問卷調查，以幫助我們持續改善一小時玩程式活動。麻煩要求你的班級在課堂結束前
+            10 分鐘移到課後問卷頁面。
+          description_teacher: 試試我們的基礎計算機科學吧，和憤怒鳥和植物大戰殭屍的主角們一起！這個版本包含課前和課後的問卷調查，以幫助我們持續改善一小時玩程式活動。麻煩要求你的班級在課堂結束前
+            10 分鐘移到課後問卷頁面。
+          title: 經典迷宮與調查
+        hour-of-code:
+          description_short: 和許多有趣的角色一塊兒學學計算機科學基礎！
+          description_student: 跟著憤怒鳥、植物大戰殭屍的角色們一起進入計算機科學的世界吧！
+          description_teacher: 跟著憤怒鳥、植物大戰殭屍的角色們一起進入計算機科學的世界吧！
+          title: 一小時玩程式 2013
+        hourofcode:
+          description_short: 和許多有趣的角色一塊兒學學計算機科學基礎！
+          description_student: 和來自憤怒鳥、植物大戰殭屍、冰原歷險記的角色一起學習計算機科學的基礎知識！
+          description_teacher: 和來自憤怒鳥、植物大戰殭屍、冰原歷險記的角色一起學習計算機科學的基礎知識！
+          title: 經典迷宮
+        how-ai-works-2023:
+          title: 人工智慧是如何運作的
+        iceage:
+          description_short: 用冰原歷險記的 Play Lab 來創作一個故事或遊戲!！
+          description_student: 用冰原歷險記的 Play Lab 來創作一個故事或遊戲!！
+          description_teacher: 用冰原歷險記的 Play Lab 來創作一個故事或遊戲!！
+          title: 冰原歷險記 Play Lab
+        infinity:
+          description_short: 用 Play Lab 創作一個由迪士尼角色主演的故事或遊戲。
+          description_student: 用 Play Lab 創作一個由迪士尼角色主演的故事或遊戲。
+          description_teacher: 用 Play Lab 創作一個由迪士尼角色主演的故事或遊戲。
+          title: 迪士尼無限 Play Lab
+        interactive-games-animations-2023:
+          description_student: 在單元 3 中，你將會以自己的程式設計經驗為基礎，在 Game Lab 中設計動畫、互動藝術與遊戲程式。單元開始時會供各種簡單圖形，並製作成為更高級的角色遊戲，其中會使用與電腦科學家每天使用的相同程式設計概念與設計流程。在期末專案中，你將會開發個人化的互動程式。
+          title: 互動動畫及遊戲 ('23-'24)
+        interactive-games-animations-2024:
+          description_student: 在單元 3 中，你將會以自己的程式設計經驗為基礎，在 Game Lab 中設計動畫、互動藝術與遊戲程式。單元開始時會供各種簡單圖形，並製作成為更高級的角色遊戲，其中會使用與電腦科學家每天使用的相同程式設計概念與設計流程。在期末專案中，你將會開發個人化的互動程式。
+        interactive-games-animations-2025:
+          description_student: 在單元 3 中，你將會以自己的程式設計經驗為基礎，在 Game Lab 中設計動畫、互動藝術與遊戲程式。單元開始時會供各種簡單圖形，並製作成為更高級的角色遊戲，其中會使用與電腦科學家每天使用的相同程式設計概念與設計流程。在期末專案中，你將會開發個人化的互動程式。
+        jess-test-script:
+          title: 傑西的劇本
+        jigsaw:
+          description_short: 試試我們的拼圖教程。
+          description_student: 試試我們的拼圖教程。
+          description_teacher: 試試我們的拼圖教程。
+          title: 拼圖
+        k1hoc2017:
+          title: 2017 年 K-1 一小時玩程式
+        k5-onlinepd:
+          description_short: 透過免費、可自訂進度的網上課程，學習如何使用 Code.org 的計算機科學基礎知識，來教授計算機科學。
+          description_student: 透過免費、可自訂進度的網上課程，學習如何使用 Code.org 的計算機科學基礎知識，來教授計算機科學。
+          description_teacher: 透過免費、可自訂進度的網上課程，學習如何使用 Code.org 的計算機科學基礎知識，來教授計算機科學。
+          title: 計算機科學基礎的教授
+        k5-onlinepd-2019:
+          description_short: 透過免費、可自訂進度的網上課程，學習如何使用 Code.org 的計算機科學基礎知識，來教授計算機科學。
+          description_student: 使用 Code.org 的電腦科學基礎 - 免費的自訂進度線上課程，學習怎樣教授電腦科學！
+          description_teacher: 使用 Code.org 的電腦科學基礎 - 免費的自訂進度線上課程，學習怎樣教授電腦科學！
+          title: 計算機科學基礎的教授
+        k5-onlinepd-2020:
+          description_short: 透過免費、可自訂進度的網上課程，學習如何使用 Code.org 的計算機科學基礎知識，來教授計算機科學。
+          description_student: 使用 Code.org 的電腦科學基礎 - 免費的自訂進度線上課程，學習怎樣教授電腦科學！
+          description_teacher: 使用 Code.org 的電腦科學基礎 - 免費的自訂進度線上課程，學習怎樣教授電腦科學！
+          title: 計算機科學基礎的教授
+        k5-onlinepd-2021:
+          description_short: '歡迎來到 Code.org 免費的自主進度線上教育工作者課程，以開始使用電腦科學基礎知識！ '
+          description_student: '歡迎來到 Code.org 的 CS 基礎知識免費線上教育工作者課程！ '
+          description_teacher: '歡迎來到 Code.org 免費的自主進度線上教育工作者課程，以開始使用電腦科學基礎知識！ '
+          title: 教授計算機科學基礎（'21-'22）
+        k5-onlinepd-2022:
+          description_short: '歡迎來到 Code.org 免費的自主進度線上教育工作者課程，以開始使用電腦科學基礎知識！ '
+          description_student: '歡迎來到 Code.org 的 CS 基礎知識免費線上教育工作者課程！ '
+          description_teacher: '歡迎來到 Code.org 免費的自主進度線上教育工作者課程，以開始使用電腦科學基礎知識！ '
+          title: 教授計算機科學基礎知識（'22-'23）
+        k5-onlinepd-2023:
+          description_short: '歡迎來到 Code.org 免費的自主進度線上教育工作者課程，以開始使用電腦科學基礎知識！ '
+          description_student: '歡迎來到 Code.org 的 CS 基礎知識免費線上教育工作者課程！ '
+          description_teacher: '歡迎來到 Code.org 免費的自主進度線上教育工作者課程，以開始使用電腦科學基礎知識！ '
+        k5-onlinepd-2024:
+          description_short: '歡迎來到 Code.org 免費的自主進度線上教育工作者課程，以開始使用電腦科學基礎知識！ '
+          description_student: '歡迎來到 Code.org 的 CS 基礎知識免費線上教育工作者課程！ '
+          description_teacher: '歡迎來到 Code.org 免費的自主進度線上教育工作者課程，以開始使用電腦科學基礎知識！ '
+          title: 教授計算機科學基礎知識（'23-'24）
+        k5concepts:
+          title: K5 概念
+        katies-playground:
+          title: 凱蒂\\「做東西的地方
+        kodea-pd-2021:
+          description_short: 透過免費、可自訂進度的網上課程，學習如何使用 Code.org 的計算機科學基礎知識，來教授計算機科學。
+          description_student: 透過免費、可自訂進度的網上課程，學習如何使用 Code.org 的計算機科學基礎知識，來教授計算機科學。
+          description_teacher: 透過免費、可自訂進度的網上課程，學習如何使用 Code.org 的計算機科學基礎知識，來教授計算機科學。
+          title: CSF 在線 PD-科迪亞
+        mc:
+          description_short: 透過程式碼探索 Minecraft 世界。
+          description_student: 使用程式積木，幫助 Steve 或 Alex 在 Minecraft 裡完成探險。
+          description_teacher: 使用程式積木，幫助 Steve 或 Alex 在 Minecraft 裡完成探險。
+          title: Minecraft 探險家
+        microbit-2022:
+          title: 使用裝置建立應用程式 (微:位元)
+        microbit-2023:
+          description_student: '本單元探討硬體平台在運算中的作用，以及不同的感測器如何比傳統鍵盤、滑鼠和顯示器提供更有效的輸入和輸出。使用
+            App Lab 和 BBC micro: bit，您將開發使用與智能設備相同的硬件輸入和輸出的程序，以查看簡單的粗略原型如何導致成品。該單元以設計挑戰為結束，要使用
+            micro: bit 作為您自己設計創新的基礎。'
+          title: 使用裝置建立應用程式 (微:位元) ('23-'24)
+        microbit-2024:
+          description_student: '本單元探討硬體平台在運算中的作用，以及不同的感測器如何比傳統鍵盤、滑鼠和顯示器提供更有效的輸入和輸出。使用
+            App Lab 和 BBC micro: bit，您將開發使用與智能設備相同的硬件輸入和輸出的程序，以查看簡單的粗略原型如何導致成品。該單元以設計挑戰為結束，要使用
+            micro: bit 作為您自己設計創新的基礎。'
+        microbit-2025:
+          description_student: '本單元探討硬體平台在運算中的作用，以及不同的感測器如何比傳統鍵盤、滑鼠和顯示器提供更有效的輸入和輸出。使用
+            App Lab 和 BBC micro: bit，您將開發使用與智能設備相同的硬件輸入和輸出的程序，以查看簡單的粗略原型如何導致成品。該單元以設計挑戰為結束，要使用
+            micro: bit 作為您自己設計創新的基礎。'
+        mike-test:
+          title: 計算機科學基礎
+        minecraft:
+          description_short: 在 Minecraft 上為動物等其他生物編寫程式，打造屬於你自己的世界。
+          description_student: 在 Minecraft 上為動物等其他生物編寫程式，打造屬於你自己的世界。
+          description_teacher: 在 Minecraft 上為動物等其他生物編寫程式，打造屬於你自己的世界。
+          title: Minecraft 設計師
+        ml-playground:
+          description_short: ML/AI 單元
+          description_student: 為 CSD 開發，ML/AI 單元的腦力激盪/遊戲場區域。今後有關這方面的問題，請向 Dan Schneider
+            詢問。
+          description_teacher: 為 CSD 開發，ML/AI 單元的腦力激盪/遊戲場區域。今後有關這方面的問題，請向 Dan Schneider
+            詢問。
+          title: ML/AI 單元 - CSD
+        music-extras-2024:
+          title: 繼續即興玩音樂
+        music-intro-2024:
+          description_short: 音樂實驗室介紹。
+        music-intro-elementary-2024:
+          description_short: 適合小學生的音樂實驗室介紹。
+          description_teacher: 工作進行中。
+          title: 音樂實驗室 - 小學
+        music-jam-2024:
+          description_teacher: 透過我們的Music Lab：Jam Session教學，將音樂和編碼結合在一起！在這個有趣的自主學習活動中，學生將重新混合
+            Sabrina Carpenter、Lady Gaga 和 Shakira 等熱門藝人的曲目，學習編碼基礎知識，例如排序和函數，同時探索由人工智慧驅動的節拍創作。非常適合激發創造力和自信！
+          title: Music Lab：即興音樂創作
+        music-onboard:
+          title: 音樂實驗室介紹
+        music-tutorial-2024:
+          description_short: 在這個引人入勝的課程中，學生使用Music Lab來發展編碼技能，撰寫歌曲，並將技術與創造力聯繫起來。
+          description_student: 在這個引人入勝的課程中，學生使用Music Lab來發展編碼技能，撰寫歌曲，並將技術與創造力聯繫起來。
+          description_teacher: 在這個引人入勝的互動課程中，學生將通過編碼深入探索音樂創作的世界。Music Lab是一個基於模組的集成開發環境（IDE），學習者可以用它來探索編程的力量，製作自己獨特的聲音，創作歌曲，並演奏現場音樂。在本課程結束時，學生不僅將發展基礎編碼技能，還可以體會音樂與科技之間的跨學科聯繫。在這個教程中他們學到的所有技能將使他們在進入[Music
+            Lab項目](https://studio.code.org/projects/music/new)時取得成功，這是一個供學生創作他們想要的任何歌曲的開放空間！
+          title: Music Lab教程
+        netsim:
+          description_short: 學習有關網際網路的工作原理。
+          description_student: 學習有關網際網路的工作原理。
+          description_teacher: 學習有關網際網路的工作原理。
+          title: 網路模擬器
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: 學習計算機科學的基礎概念，並創建自己的藝術、故事、遊戲作品。
+          description_teacher: 我們為五年級的學生創建了 F 課程。課程從研究使用者如何在他們使用的應用程式中做出選擇開始。然後，學生學習製作各種
+            Sprite Lab 應用程序，這些應用程序也為用戶提供選擇。在課程後期的課程中，學生將學習各種情境中的變數。在整個課程中，學生將獲得更大的自主權和更多選擇。在課程結束時，學生將創建互動項目，與他們的朋友和家人分享。
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: 學習計算機科學的基礎概念，並創建自己的藝術、故事、遊戲作品。
+          description_student: 學習使用精靈和變量進行編碼，並討論計算和互聯網對社會的影響。在本課程結束時，設計並創建一個可以與朋友和家人分享的項目。
+          description_teacher: 我們為五年級的學生創建了 F 課程。課程從研究使用者如何在他們使用的應用程式中做出選擇開始。然後，學生學習製作各種
+            Sprite Lab 應用程序，這些應用程序也為用戶提供選擇。在課程後期的課程中，學生將學習各種情境中的變數。在整個課程中，學生將獲得更大的自主權和更多選擇。在課程結束時，學生將創建互動項目，與他們的朋友和家人分享。
+        nevada-standards-aligned-first-grade-2023:
+          description_short: 為學前兒童準備的電腦科學介紹。類似課程 A，但採用更深入的概念。
+          description_teacher: 我們開發了課程 B，考慮到一年級學生。雖然 B 課程中的概念與 A 課程中的概念相同，但學生可以學習更複雜的不插電活動，並通過更多種類的謎題進行工作。學生將學習編程的基礎知識，協作技巧，調查和批判性思維能力，面對困難的堅持和互聯網安全。在本課程結束時，學生在
+            Play Lab 編程環境中創建遊戲。
+        nevada-standards-aligned-fourth-grade-2023:
+          description_short: 學習精靈，嵌套循環和函數的基礎知識。
+          description_teacher: 我們為四年級的學生創建了 E 課程。課程從 Sprite 實驗室程式設計工具的簡介開始。學生將學習製作有趣的互動項目，以強化他們將學習到的在線安全知識。在這些課程之後，學生將參與更複雜的編碼。學生將學習嵌套循環，函數和條件。在課程結束時，學生將結合這些概念來解決具有挑戰性的難題。課程以開放式專案結束，學生可以在其中創作遊戲或繪圖。
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: 為學齡前兒童設計的計算機科學指引。
+          description_teacher: 課程 A 為初學者提供計算機科學課程，包括幼稚園學生。學生將學習使用循環和事件等命令進行編程。本課程的課程還教導學生與他人進行有意義的合作，研究不同的解決問題的技巧，堅持面對具有挑戰性的任務，並了解互聯網安全。
+        nevada-standards-aligned-second-grade-2023:
+          description_teacher: 我們為二年級的學生開發了 C 課程。學生將創建包含排序，循環和事件的程序。他們將研究解決問題的技術並制定策略，以建立在線和離線積極的社區。在課程結束時，學生將創建可以分享的互動遊戲。
+        nevada-standards-aligned-third-grade-2023:
+          description_short: 學習條件式陳述句。你可製作自己的藝術品、遊戲，甚至舞蹈派對！
+          description_teacher: 我們為三年級的學生創建了 D 課程。該課程從早期課程中找到的概念開始，包括循環和事件。之後，學生將發展他們對算法，嵌套循環，while
+            循環，條件等的理解。
+        new-d:
+          title: 新課程 D 腳本
+        new-e:
+          title: E 的新腳本
+        new-express:
+          title: 新的 Express Script
+        new-f:
+          title: F 的新腳本
+        new-stages-sept-2017:
+          title: 9/17 新舞台
+        novice-view:
+          description_short: NA
+          description_student: NA
+          description_teacher: NA
+          title: 檢視新任人員回覆
+        oceans:
+          description_short: 瞭解 AI（人工智慧）和機器學習，可以怎樣用來解決全球問題。
+          description_student: 瞭解 AI（人工智慧）和機器學習，可以怎樣用來解決全球問題。
+          description_teacher: 瞭解 AI（人工智慧）和機器學習，可以怎樣用來解決全球問題。
+          title: 在海洋中使用的 AI
+        odometer:
+          description_short: 使用里程錶小工具來控制不同基數做底數的里程錶。
+          description_student: 使用里程錶小工具來控制不同基數做底數的里程錶。二進制、十進制和十六進制是電腦科學中最常見的記數系統。
+          description_teacher: 使用里程錶小工具來控制不同基數做底數的里程錶。二進制、十進制和十六進制是電腦科學中最常見的記數系統。
+          title: 里程錶小工具
+        outbreak:
+          description_short: '使用精靈圖實驗室進行病毒爆發模擬程式設計。 '
+          description_student: '使用精靈圖實驗室進行病毒爆發模擬程式設計。 '
+          description_teacher: '使用精靈圖實驗室進行病毒爆發模擬程式設計。 '
+          title: 疫情爆發模擬
+        outbreak-csc:
+          title: 疫情爆發
+        outbreak-module:
+          title: 疫情爆發
+        outbreakmodule:
+          title: 疫情爆發模組\_V2
+        peru-2019:
+          title: 2019 年一小時玩程式（秘魯）
+        physcomp-temp:
+          description_student: 本單元探討硬體平台在運算中的作用，以及不同的感測器如何比傳統鍵盤、滑鼠和顯示器提供更有效的輸入和輸出。使用
+            App Lab 和 Adafruit 的 Circuit 遊樂場，您將開發使用與智能設備中相同的硬件輸入和輸出的程序，以查看簡單的粗略原型如何導致成品。該單位最後面臨的設計挑戰，以使用
+            Circuit 遊樂場作為您自己設計創新的基礎。
+        pixelation:
+          description_short: 以 bits 與 bytes 創造圖像
+          description_student: 以 bits 與 bytes 創造圖像
+          description_teacher: 以 bits 與 bytes 創造圖像
+          title: 像素化
+        pl-csd-bugs:
+          description_short: 在 Game Lab 中除錯 - 學年工作坊 1
+          title: CSD 工作坊 1 程式錯誤
+        pl-playground:
+          title: PL 遊樂場
+        playlab:
+          description_short: 在 Play Lab 上創作故事或是遊戲！
+          description_student: 在 Play Lab 上創作故事或是遊戲！
+          description_teacher: 在 Play Lab 上創作故事或是遊戲！
+          title: Play Lab
+        pluralsight:
+          title: 取得 Pluralsight One 的存取權
+        poem-art-2021:
+          title: 詩歌藝術
+        poembot:
+          title: 波姆博特
+        poembot-springforum21:
+          title: 詩機器人春季論壇 2021
+        poemmaker-2023:
+          title: 詩歌製作者
+        poetry-2021:
+          title: 用詩歌編碼
+        poetry-2023:
+          title: 用詩歌編碼
+        poetry-hoc:
+          description_short: '一小時玩程式活動 - V2 '
+          title: Poetry HoC
+        poetry-hoc3:
+          title: Poetry HoC v3
+        poster:
+          description_short: "（需要更改名稱）HoC-V1 的「關於我」格式的交互式海報項目 "
+          title: V1\_ 互動海報：自我表達
+        poster-draft:
+          description_student: "（需要更改名稱）HoC-V1 的「關於我」格式的交互式海報項目 "
+        pre-express-2017:
+          description_short: 為學前兒童提供的電腦科學簡介：結合我們的最佳幼稚園與一年級課程。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          title: 學前預讀
+        pre-express-2018:
+          description_short: 為學前兒童提供的電腦科學簡介：結合我們的最佳幼稚園與一年級課程。
+          description_student: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          description_teacher: 學習計算機科學以及網路安全的基礎知識，在課程結束後，創造並分享屬於你自己的遊戲或故事。
+          title: 學前兒童的速學課程（2018）
+        pre-express-2019:
+          description_short: 為學前兒童提供的電腦科學簡介：結合我們的最佳幼稚園與一年級課程。
+          description_student: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          description_teacher: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          title: 學前兒童的速學課程（2019）
+        pre-express-2020:
+          description_short: 為學前兒童提供的電腦科學簡介：結合我們的最佳幼稚園與一年級課程。
+          description_student: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          description_teacher: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          title: 學前兒童的速學課程（2020）
+        pre-express-2021:
+          description_short: 為學前兒童提供的電腦科學簡介：結合我們的最佳幼稚園與一年級課程。
+          description_student: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          description_teacher: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          title: 預先閱讀速遞 (2021)
+        pre-express-2022:
+          description_short: 為學前兒童提供的電腦科學簡介：結合我們的最佳幼稚園與一年級課程。
+          description_student: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          description_teacher: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+        pre-express-2023:
+          description_short: 為學前兒童提供的電腦科學簡介：結合我們的最佳幼稚園與一年級課程。
+          description_student: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          description_teacher: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          title: 預先閱讀速遞服務 (2023)
+        pre-express-2024:
+          description_short: 為學前兒童提供的電腦科學簡介：結合我們的最佳幼稚園與一年級課程。
+          description_student: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+          description_teacher: 按照自己的節奏嘗試以下課程來學習計算機科學！學習創建計算機程序，發展解決問題的能力，並通過有趣的挑戰工作！製作遊戲和創意專案，與朋友、家人和教師分享。
+        problem-solving-computing-2023:
+          description_student: 問題解決和計算是對計算機科學領域的高度互動性和協作性的介紹，框架在解決問題的更廣泛追求中。您將練習使用問題解決過程來解決一系列難題，挑戰和現實世界場景。接下來，您將瞭解電腦如何輸入、輸出、儲存和處理資訊，以協助人類解決問題。該單元結束了一個項目，您在其中設計了一個應用程序，有助於解決您選擇的問題。
+          title: 問題解決與計算 ('23-'24)
+        problem-solving-computing-2024:
+          description_student: 問題解決和計算是對計算機科學領域的高度互動性和協作性的介紹，框架在解決問題的更廣泛追求中。您將練習使用問題解決過程來解決一系列難題，挑戰和現實世界場景。接下來，您將瞭解電腦如何輸入、輸出、儲存和處理資訊，以協助人類解決問題。該單元結束了一個項目，您在其中設計了一個應用程序，有助於解決您選擇的問題。
+        problem-solving-computing-2025:
+          description_student: 問題解決和計算是對計算機科學領域的高度互動性和協作性的介紹，框架在解決問題的更廣泛追求中。您將練習使用問題解決過程來解決一系列難題，挑戰和現實世界場景。接下來，您將瞭解電腦如何輸入、輸出、儲存和處理資訊，以協助人類解決問題。該單元結束了一個項目，您在其中設計了一個應用程序，有助於解決您選擇的問題。
+        public-key-cryptography:
+          title: 公開金鑰加密小工具
+        pwc:
+          description_student: PwC 相信，所有學生都有潛質成為科技主導勞動力量的明日領袖。「存取你的潛能」是我們的承諾，協助拉近機會缺口，方法是讓年青人（尤其是弱勢社群人士）獲得所需的財務、科技與事業選擇技能，以改變他們的生活軌跡。做為我們承諾的一部分，我們很高興推出「存取你的潛能」國中科技與事業課程。
+          description_teacher: PwC 相信，所有學生都有潛質成為科技主導勞動力量的明日領袖。「存取你的潛能」是我們的承諾，協助拉近機會缺口，方法是讓年青人（尤其是弱勢社群人士）獲得所需的財務、科技與事業選擇技能，以改變他們的生活軌跡。做為我們承諾的一部分，我們很高興推出「存取你的潛能」國中科技與事業課程。
+          title: PwC「存取你的潛能」課程
+        rbo-reference:
+          description_short: rbo-reference
+          description_student: rbo-reference
+          description_teacher: rbo-reference
+          title: rbo-reference
+        removed19:
+          title: 已從 2019 年 CSF 中移除
+        sb-chardev-v1:
+          title: 故事板角色發展
+        sconyers:
+          title: 翠絲的遊樂場
+        seesaw-adaptations:
+          title: 蹺蹺板-動物改編
+        self-paced-pl-csc-2023:
+          description_student: "這個專業學習單元旨在幫助您準備教授 Code.org 的 CS 連線。 \n\n取得 CS 連線的概觀。\n\n建立計劃以實施
+            CS 連接模塊。\n\n練習課程中包含的關鍵概念。\n\n\\-預覽功能和資源。\n\n考慮創建積極的 CS 學習體驗的策略。\n\n\\*\\*
+            建議時間：\\*\\* 75 分鐘"
+          description_teacher: "## \\*\\* 這個自主進度的線上模組僅供主持人使用。\\*\\*\n\n這個專業學習單元旨在幫助您準備教授
+            Code.org 的 CS 連線。 \n\n\\-獲取 CS 連接的概述。\n\n\\-建立計劃以實施 CS 連接模塊。\n\n\\-練習課程中包含的關鍵概念。\n\n\\-預覽功能和資源。\n\n\\-考慮創建積極的
+            CS 學習經驗的策略。\n\n\\*\\* 建議時間：\\*\\* 75 分鐘"
+          title: 僅為主持人教授 CS 連接
+        self-paced-pl-csd-unit1-2023:
+          title: 問題解決與計算教學
+        self-paced-pl-csd-unit1-2024:
+          title: 問題解決與計算教學
+        self-paced-pl-csd-unit1-2025:
+          title: 問題解決與計算教學
+        self-paced-pl-csd-unit2-2023:
+          title: Web開發教學
+        self-paced-pl-csd-unit2-2024:
+          title: Web開發教學
+        self-paced-pl-csd-unit2-2025:
+          title: Web開發教學
+        self-paced-pl-csd-unit5-2023:
+          title: 數據教學與社會
+        self-paced-pl-csd-unit5-2024:
+          title: 數據教學與社會
+        self-paced-pl-csd-unit5-2025:
+          title: 數據教學與社會
+        self-paced-pl-csd5-2021:
+          description_student: "這個專業學習單元旨在幫助您準備教授 Code.org 的人工智慧和機器學習單元。  \n\n\\*\\*
+            在本專業學習模塊中，您將：\\*\\*\n\n\\-獲取人工智能和機器學習的介紹。 \n\\-使用 AI 實驗室訓練機器學習模型。\n\\-與機器學習應用程序互動。
+            \n\\-考慮 AI 和機器學習的真實世界影響。 \n\\-探索章節項目的結束。\n\n\\*\\* 建議時間：\\*\\* 120 分鐘"
+          description_teacher: "這個專業學習單元旨在幫助您準備教授 Code.org 的人工智慧和機器學習單元。  \n\n\\*\\*
+            在本專業學習模塊中，您將：\\*\\*\n\n\\-獲取人工智能和機器學習的介紹。 \n\\-練習單元中包含的關鍵概念。\n\\-參與 AI
+            實驗室和應用實驗室。\n\\-探索章節項目的結束。 \n\\-制定與學生一起實施該單元的計劃。\n\n\\*\\* 建議時間：\\*\\*
+            120 分鐘"
+          title: 教授人工智慧與機器學習
+        self-paced-pl-csd5-2022:
+          description_student: "這個專業學習單元旨在幫助您準備教授 Code.org 的人工智慧和機器學習單元。  \n\n\\*\\*
+            在本專業學習模塊中，您將：\\*\\*\n\n\\-獲取人工智能和機器學習的介紹。 \n\\-練習單元中包含的關鍵概念。\n\\-參與 AI
+            實驗室和應用實驗室。\n\\-探索章節項目的結束。 \n\\-制定與學生一起實施該單元的計劃。\n\n\\*\\* 建議時間：\\*\\*
+            120 分鐘"
+          description_teacher: "這個專業學習單元旨在幫助您準備教授 Code.org 的人工智慧和機器學習單元。  \n\n\\*\\*
+            在本專業學習模塊中，您將：\\*\\*\n\n\\-獲取人工智能和機器學習的介紹。 \n\\-練習單元中包含的關鍵概念。\n\\-參與 AI
+            實驗室和應用實驗室。\n\\-探索章節項目的結束。 \n\\-制定與學生一起實施該單元的計劃。\n\n\\*\\* 建議時間：\\*\\*
+            120 分鐘"
+        self-paced-pl-csd6-2021:
+          description_teacher: "這個專業學習單元旨在幫助您準備教授 Code.org 的人工智慧和機器學習單元。  \n\n\\*\\*
+            在本專業學習模塊中，您將：\\*\\*\n\n\\-獲取人工智能和機器學習的介紹。 \n\\-使用 AI 實驗室訓練機器學習模型。\n\\-與機器學習應用程序互動。
+            \n\\-考慮 AI 和機器學習的真實世界影響。 \n\\-探索章節項目的結束。\n\n\\*\\* 建議時間：\\*\\* 120 分鐘"
+          title: '教授人工智慧與機器學習 '
+        self-paced-pl-k5-2025:
+          description_short: '歡迎來到 Code.org 免費的自主進度線上教育工作者課程，以開始使用電腦科學基礎知識！ '
+          description_student: '歡迎來到 Code.org 的 CS 基礎知識免費線上教育工作者課程！ '
+        soccer:
+          description_short: 製作足球遊戲
+          description_teacher: 製作足球遊戲
+          title: 編寫你自己的足球遊戲
+        special-fun:
+          description_short: 對於知道它的存在的人來說，這些都是特別的東西。這些關卡也許不會存在很久，所以盡情享受它們吧！
+          title: 特別的樂趣
+        specialseries:
+          description_short: 對於知道它的存在的人來說，這些都是特別的東西。這些關卡也許不會存在很久，所以盡情享受它們吧！
+          description_student: 對於知道它的存在的人來說，這些都是特別的東西。這些關卡也許不會存在很久，所以盡情享受它們吧！
+          description_teacher: 對於知道它的存在的人來說，這些都是特別的東西。這些關卡也許不會存在很久，所以盡情享受它們吧！
+          title: 特別關卡
+        spelling-bee-2021:
+          title: 拼寫與蜜蜂
+        sports:
+          description_short: 搞個混搭的運動遊戲
+          description_student: 搞個混搭的運動遊戲
+          description_teacher: 搞個混搭的運動遊戲
+          title: 編寫一個你自己的運動遊戲程式
+        spritelab:
+          description_short: 這是 Code.org 最新工具 Sprite Lab 的試行課程，用於課程 E 與 F
+          description_student: 這是 Code.org 最新工具 Sprite Lab 的試行課程，用於課程 E 與 F
+          description_teacher: 這是 Code.org 最新工具 Sprite Lab 的試行課程，用於課程 E 與 F
+          title: Sprite Lab 簡介（試行）
+        spritelab-ee:
+          title: Sprite Lab 簡介（EE）
+        spritelab-simple:
+          description_short: 這是 Code.org 最新工具 Sprite Lab 的試行課程，用於課程 E 與 F
+          description_student: 這是 Code.org 最新工具 Sprite Lab 的試行課程，用於課程 E 與 F
+          description_teacher: 這是 Code.org 最新工具 Sprite Lab 的試行課程，用於課程 E 與 F
+          title: Sprite Lab 簡介（EE）
+        starwars:
+          description_short: 學習用程式控制機器人，並創造你自己的星際大戰遊戲…在那很遠很遠的銀河系…
+          description_student: 學習用程式控制機器人，並創造你自己的星際大戰遊戲…在那很遠很遠的銀河系…
+          description_teacher: 學習用程式控制機器人，並創造你自己的星際大戰遊戲…在那很遠很遠的銀河系…
+          title: 星際大戰：用程式建立一個銀河系（JavaScript）
+        starwarsblocks:
+          description_short: 學習用程式控制機器人，並創造你自己的星際大戰遊戲…在那很遠很遠的銀河系…
+          description_student: 學習用程式控制機器人，並創造你自己的星際大戰遊戲…在那很遠很遠的銀河系…
+          description_teacher: 學習用程式控制機器人，並創造你自己的星際大戰遊戲…在那很遠很遠的銀河系…
+          title: 星際大戰：用程式碼建立銀河系（Blockly）
+        step:
+          description_short: 步驟教程
+          description_student: 步驟教程
+          description_teacher: 步驟教程
+          title: 步進
+        subgoal-labels-opt-in:
+          title: 選擇加入子目標標籤研究
+        teachercon:
+          description_short: 我們將在 TeacherCon 期間使用此功能來為會議提供支持和材料
+          description_student: 我們將在 TeacherCon 期間使用此功能來為會議提供支持和材料
+          description_teacher: 我們將在 TeacherCon 期間使用此功能來為會議提供支持和材料
+          title: 教師支援
+        teaching-csd-unit1-2025:
+          title: 問題解決與計算教學
+        teaching-csd-unit2-2025:
+          title: Web開發教學
+        teaching-csd-unit3-2025:
+          description_student: "這個專業學習模組旨在幫助你準備Code.org的互動動畫和遊戲單元教學。 \n\n**在這個專業學習模組中，你將：**\n\n-
+            \  認識互動動畫和遊戲。\n-   實踐單元中包含的關鍵概念。\n-   參與遊戲實驗室。\n-   探索章節結尾項目。\n\n**建議時間：**
+            120分鐘"
+          description_teacher: "這個專業學習模組旨在幫助你準備Code.org的互動動畫和遊戲單元教學。 \n\n**在這個專業學習模組中，你將：**\n\n-
+            \  認識互動動畫和遊戲。\n-   實踐單元中包含的關鍵概念。\n-   參與遊戲實驗室。\n-   探索章節結尾項目。\n\n**建議時間：**
+            120分鐘"
+          title: 準備互動動畫和遊戲教學
+        teaching-csd-unit5-2025:
+          title: 數據教學與社會
+        teaching-csf-2025:
+          description_student: '歡迎來到 Code.org 的 CS 基礎知識免費線上教育工作者課程！ '
+          description_teacher: '歡迎來到 Code.org 的 CS 基礎知識免費線上教育工作者課程！ '
+        tess-testing-problem-solving-2023:
+          title: 問題解決
+        test-teaching-ap-cs-unit-1:
+          title: 測試 CPS 專業發展
+        test-wednesday:
+          description_short: 測試星期三
+          description_student: 測試星期三
+          description_teacher: 測試星期三
+          title: 測試星期三
+        testing:
+          description_short: 測試階段
+          description_student: 測試階段
+          description_teacher: 測試階段
+          title: 測試階段
+        text-compression:
+          description_short: 透過識別重複的規律來壓縮文字。
+          description_student: 透過識別重複的規律來壓縮文字。
+          description_teacher: 透過識別重複的規律來壓縮文字。
+          title: 文字壓縮
+        textbook:
+          title: CSF 課本頁面
+        time4csdemo:
+          description_short: 本模組集中說明四年級學生的科學與社會科標準。在科學上，他們會檢視各種生態標準，範圍涵蓋棲息地、生態系統、原生物種與入侵物種。在社會學中，學生會以佛羅里達州政府部門做為思考對象，並思考日常生活中的市民可怎樣影響當地與州的政策。
+          description_student: 本模組集中說明四年級學生的科學與社會科標準。在科學上，他們會檢視各種生態標準，範圍涵蓋棲息地、生態系統、原生物種與入侵物種。在社會學中，學生會以佛羅里達州政府部門做為思考對象，並思考日常生活中的市民可怎樣影響當地與州的政策。
+          description_teacher: 本模組集中說明四年級學生的科學與社會科標準。在科學上，他們會檢視各種生態標準，範圍涵蓋棲息地、生態系統、原生物種與入侵物種。在社會學中，學生會以佛羅里達州政府部門做為思考對象，並思考日常生活中的市民可怎樣影響當地與州的政策。
+          title: Time4CS 佛羅里達州的多樣性
+        tutorial-video---code-studio-puzzle-challenge:
+          description_short: 挑戰自己 ！
+          description_student: 試試這些有趣的編碼拼圖。盡力 ！
+          description_teacher: 試試這些有趣的編碼拼圖。盡力 ！
+          title: 教程 – Code Studio 關卡挑戰
+        usability:
+          description_student: 課程 4 級別的一個選項，用來測試可行性。
+          description_teacher: 課程 4 級別的一個選項，用來測試可行性。
+          title: 可用性測試
+        valentine:
+          description_short: 享受製作情人節內容
+          title: 情人節特別內容
+        vigenere:
+          description_short: 運用維吉尼亞密碼（Vigenere Cipher）小工具，瞭解如何使用維吉尼亞密碼加密與解密訊息。
+          description_student: 運用維吉尼亞密碼（Vigenere Cipher）小工具，瞭解如何使用維吉尼亞密碼加密與解密訊息。
+          description_teacher: 運用維吉尼亞密碼（Vigenere Cipher）小工具，瞭解如何使用維吉尼亞密碼加密與解密訊息。
+          title: 維吉尼亞密碼小工具
+        virustest:
+          description_short: '使用精靈圖實驗室創建一個病毒爆發模擬。 '
+          title: 模擬疫情爆發
+        vpl-csa-2022:
+          title: CSA 虛擬專業學習
+        vpl-csa-2023:
+          title: CSA 虛擬專業學習
+        vpl-csa-2024:
+          title: CSA 虛擬專業學習
+        vpl-csd-2020:
+          title: 政務司司長發現虛擬專業學習
+        vpl-csd-2021:
+          title: 政務司司長發現虛擬專業學習
+        vpl-csd-2022:
+          title: 政務司司長發現虛擬專業學習
+        vpl-csp-2020:
+          title: CS 原則虛擬專業學習
+        vpl-csp-2021:
+          title: CS 原則虛擬專業學習 21-22
+        vpl-csp-2022:
+          title: 政務司司長原理虛擬專業學習 22-23
+        web-development-2023:
+          description_student: In Unit 2, you’ll learn how to create and share the
+            content on your own web pages. After deciding what content you want to
+            share with the world, you’ll learn how to structure and style your pages
+            using HTML and CSS. You’ll also practice valuable programming skills such
+            as debugging and commenting.  By the end of the unit, you’ll have a personal
+            website that you can publish to the Internet.
+          title: Web 開發
+        workshop-gamelab:
+          description_short: 設有階段規劃配合面對面的 Game Lab 工作坊
+          description_student: 這個階段規劃旨在配合面對面的 Game Lab 工作坊。這並非為了教授工具或 CS 概念，而是為了支援工作坊主持人向出席者介紹
+            Game Lab 的廣泛性。
+          description_teacher: 這個階段規劃旨在配合面對面的 Game Lab 工作坊。這並非為了教授工具或 CS 概念，而是為了支援工作坊主持人向出席者介紹
+            Game Lab 的廣泛性。
+          title: Game Lab 工作坊
+        workshop-maker:
+          description_short: Maker Toolkit 工作坊的階段規劃
+          description_student: 這是要提供給 Maker 親自動手做的工作坊的階段規劃，不是工具使用或是計算機科學概念的教程，內容是介紹
+            App Lab 和 Maker Toolkit 的應用廣度。
+          description_teacher: 這是要提供給 Maker 親自動手做的工作坊的階段規劃，不是工具使用或是計算機科學概念的教程，內容是介紹
+            App Lab 和 Maker Toolkit 的應用廣度。
+          title: Maker Toolkit 工作坊
+    resources:
+      csd_guide_to_curriculum_videos/csd/2023:
+        url: https://docs.google.com/document/d/1IAUdYWbayicz2LVqoK4miPsIoG79rlXFHxaJiKwk-wE
+      csd_guide_to_curriculum_videos_1/csd/2024:
+        url: https://docs.google.com/document/d/1IAUdYWbayicz2LVqoK4miPsIoG79rlXFHxaJiKwk-wE
+      csd_guide_to_curriculum_videos_1/csd/2025:
+        url: https://docs.google.com/document/d/1IAUdYWbayicz2LVqoK4miPsIoG79rlXFHxaJiKwk-wE
+      curriculum/csd/2017:
+        name: 課程
+      curriculum/csd/2018:
+        name: 課程
+      curriculum/csd/2019:
+        name: 課程
+      curriculum/csd/2020:
+        name: 課程
+      getting_started_with_csd/csd/2021:
+        name: 計算機科學發現入門
+      teacher_forum/csd/2019:
+        name: 教師論壇
+      teacher_forum/csd/2020:
+        name: 教師論壇
+      teacher_forum_6/csd/2017:
+        name: 教師論壇
+      teacher_forum_6/csd/2018:
+        name: 教師論壇

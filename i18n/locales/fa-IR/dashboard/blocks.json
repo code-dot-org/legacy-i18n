@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "یک اسپرایت جدید {ANIMATION_NAME} در محل {LOCATION} بساز"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "تنظیم اندازه‌ی تمام اسپرایتها به {SIZE}",
+    "options": {
+      "SIZE": {
+        "0.50": "بسیار کوچک",
+        "0.75": "کوچک",
+        "1.00": "متوسط",
+        "2.00": "بزرگ",
+        "3.00": "بسیار بزرگ"
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "تنظیم اندازه {SPRITE} به {SIZE}",
+    "options": {
+      "SIZE": {
+        "0.50": "بسیار کوچک",
+        "0.75": "کوچک",
+        "1.00": "متوسط",
+        "2.00": "بزرگ",
+        "3.00": "بسیار بزرگ"
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": "{IMAGE} جلوه {VALUE} ایجاد کنید"
+  },
+  "Dancelab_alternateMoves": {
+    "text": "{GROUP} هر {N} بار \nبین {MOVE1} و {MOVE2} تغییر موضع می‌دهد",
+    "options": {
+      "GROUP": {
+        "sprites": "همه",
+        "\"ALIEN\"": "آدم فضایی‌ها",
+        "\"BEAR\"": "خرسها",
+        "\"CAT\"": "گربه ها",
+        "\"DOG\"": "",
+        "\"DUCK\"": "اردکها",
+        "\"FROG\"": "قورباغه‌ها",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناسها",
+        "\"ROBOT\"": "روبات‌ها",
+        "\"SHARK\"": "کوسه‌ها",
+        "\"SLOTH\"": "خرس تنبلها",
+        "\"UNICORN\"": "تک‌شاخها"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "بادی رول - خم شدن (رقص)",
+        "MOVES.ClapHigh": "کلپ های (رقص)",
+        "MOVES.Dab": "داب (رقص)",
+        "MOVES.DoubleJam": "پریدن با دو پا روی زمین - دابل داون (رقص)",
+        "MOVES.Drop": "انداختن",
+        "MOVES.Floss": "فلاس - قر دادن (رقص)",
+        "MOVES.Fresh": "فِرِش (رقص)",
+        "MOVES.Clown": "گنگام (رقص)",
+        "MOVES.Kick": "ستاره",
+        "MOVES.ThisOrThat": "دیس اور دت (رقص)",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "هیچکدام"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "بادی رول - خم شدن (رقص)",
+        "MOVES.ClapHigh": "کلپ های (رقص)",
+        "MOVES.Dab": "داب (رقص)",
+        "MOVES.DoubleJam": "پریدن با دو پا روی زمین - دابل داون (رقص)",
+        "MOVES.Drop": "انداختن",
+        "MOVES.Floss": "فلاس - قر دادن (رقص)",
+        "MOVES.Fresh": "فِرِش (رقص)",
+        "MOVES.Clown": "گنگام (رقص)",
+        "MOVES.Kick": "ستاره",
+        "MOVES.ThisOrThat": "دیس اور دت (رقص)",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "هیچکدام"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "بعد از {TIMESTAMP}{UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "میزان",
+        "\"seconds\"": "ثانیه"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "میزان",
+        "\"seconds\"": "ثانیه"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "تغییر {COLOR}{METHOD} به اندازه {AMOUNT}",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "چرده‌ی رنگ",
+        "\"saturation\"": "اشباع رنگ",
+        "\"brightness\"": "روشنایی"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "{GROUP} برای همیشه {MOVE}{DIR} را انجام می‌دهد",
+    "options": {
+      "GROUP": {
+        "sprites": "همه",
+        "\"ALIEN\"": "آدم فضایی‌ها",
+        "\"BEAR\"": "خرسها",
+        "\"CAT\"": "گربه ها",
+        "\"DOG\"": "",
+        "\"DUCK\"": "اردکها",
+        "\"FROG\"": "قورباغه‌ها",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناسها",
+        "\"ROBOT\"": "روبات‌ها",
+        "\"SHARK\"": "کوسه‌ها",
+        "\"SLOTH\"": "خرس تنبلها",
+        "\"UNICORN\"": "تک‌شاخها"
+      },
+      "MOVE": {
+        "\"next\"": "(بعدی)",
+        "\"prev\"": "(قبلی)",
+        "\"rand\"": "(تصادفی)",
+        "MOVES.Roll": "بادی رول - خم شدن (رقص)",
+        "MOVES.ClapHigh": "کلپ های (رقص)",
+        "MOVES.Dab": "داب (رقص)",
+        "MOVES.DoubleJam": "پریدن با دو پا روی زمین - دابل داون (رقص)",
+        "MOVES.Drop": "انداختن",
+        "MOVES.Floss": "فلاس - قر دادن (رقص)",
+        "MOVES.Fresh": "فِرِش (رقص)",
+        "MOVES.Clown": "گنگام (رقص)",
+        "MOVES.Kick": "ستاره",
+        "MOVES.ThisOrThat": "دیس اور دت (رقص)",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "هیچکدام"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "{GROUP} برای همیشه {MOVE}{DIR} را انجام می‌دهد",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "گربه ها",
+        "\"SLOTH\"": "خرس تنبلها"
+      },
+      "MOVE": {
+        "MOVES.Roll": "بادی رول - خم شدن (رقص)",
+        "MOVES.ClapHigh": "کلپ های (رقص)",
+        "MOVES.Dab": "داب (رقص)",
+        "MOVES.DoubleJam": "پریدن با دو پا روی زمین - دابل داون (رقص)",
+        "MOVES.Drop": "انداختن",
+        "MOVES.Floss": "فلاس - قر دادن (رقص)",
+        "MOVES.Fresh": "فِرِش (رقص)",
+        "MOVES.Clown": "گنگام (رقص)",
+        "MOVES.Kick": "ستاره",
+        "MOVES.ThisOrThat": "دیس اور دت (رقص)",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "هیچکدام",
+        "\"next\"": "(بعدی)",
+        "\"prev\"": "(قبلی)",
+        "\"rand\"": "(تصادفی)"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "{SPRITE} برای همیشه {MOVE}{DIR} را انجام بدهد",
+    "options": {
+      "MOVE": {
+        "\"next\"": "(بعدی)",
+        "\"prev\"": "(قبلی)",
+        "\"rand\"": "(تصادفی)",
+        "MOVES.Roll": "بادی رول - خم شدن (رقص)",
+        "MOVES.ClapHigh": "کلپ های (رقص)",
+        "MOVES.Dab": "داب (رقص)",
+        "MOVES.DoubleJam": "پریدن با دو پا روی زمین - دابل داون (رقص)",
+        "MOVES.Drop": "انداختن",
+        "MOVES.Floss": "فلاس - قر دادن (رقص)",
+        "MOVES.Fresh": "فِرِش (رقص)",
+        "MOVES.Clown": "گنگام (رقص)",
+        "MOVES.Kick": "ستاره",
+        "MOVES.ThisOrThat": "دیس اور دت (رقص)",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "هیچکدام"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "تغییر {SPRITE}{PROPERTY} به اندازه {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"width\"": "",
+        "\"height\"": "ارتفاع",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت افقی",
+        "\"y\"": "موقعیت عمودی"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "تغییر {GROUP}{PROPERTY} به اندازه {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "همه",
+        "\"ALIEN\"": "آدم فضایی‌ها",
+        "\"BEAR\"": "خرسها",
+        "\"CAT\"": "گربه ها",
+        "\"DOG\"": "",
+        "\"DUCK\"": "اردکها",
+        "\"FROG\"": "قورباغه‌ها",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناسها",
+        "\"ROBOT\"": "روبات‌ها",
+        "\"SHARK\"": "کوسه‌ها",
+        "\"SLOTH\"": "خرس تنبلها",
+        "\"UNICORN\"": "تک‌شاخها"
+      },
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"width\"": "",
+        "\"height\"": "ارتفاع",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت افقی",
+        "\"y\"": "موقعیت عمودی"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "{GROUP} برای یکبار {MOVE}{DIR} را انجام دهد",
+    "options": {
+      "GROUP": {
+        "sprites": "همه",
+        "\"ALIEN\"": "آدم فضایی‌ها",
+        "\"BEAR\"": "خرسها",
+        "\"CAT\"": "گربه ها",
+        "\"DOG\"": "",
+        "\"DUCK\"": "اردکها",
+        "\"FROG\"": "قورباغه‌ها",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناسها",
+        "\"ROBOT\"": "روبات‌ها",
+        "\"SHARK\"": "کوسه‌ها",
+        "\"SLOTH\"": "خرس تنبلها",
+        "\"UNICORN\"": "تک‌شاخها"
+      },
+      "MOVE": {
+        "\"rand\"": "(تصادفی)",
+        "MOVES.XBend": "خم شدن",
+        "MOVES.Roll": "بادی رول - خم شدن (رقص)",
+        "MOVES.XClapSide": "دست زدن",
+        "MOVES.ClapHigh": "کلپ های (رقص)",
+        "MOVES.Dab": "داب (رقص)",
+        "MOVES.XFever": "دیسکو",
+        "MOVES.DoubleJam": "پریدن با دو پا روی زمین - دابل داون (رقص)",
+        "MOVES.Drop": "انداختن",
+        "MOVES.Floss": "فلاس - قر دادن (رقص)",
+        "MOVES.Fresh": "فِرِش (رقص)",
+        "MOVES.Clown": "گنگام (رقص)",
+        "MOVES.XHeadHips": "سر + رانها",
+        "MOVES.XHop": "جست و خیز",
+        "MOVES.XHighKick": "شوت",
+        "MOVES.XKnee": "زانو",
+        "MOVES.XKneel": "زانو زدن",
+        "MOVES.XOle": "اوله (رقص فلامنکو)",
+        "MOVES.XArmsSide": "ریچ (رقص)",
+        "MOVES.XSlide": "اسلاید (رقص)",
+        "MOVES.Kick": "ستاره",
+        "MOVES.XArmsUp": "کشش دست",
+        "MOVES.ThisOrThat": "دیس اور دت (رقص)",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "هیچکدام"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "{SPRITE} یکبار {MOVE}{DIR} را انجام دهد",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "(تصادفی)",
+        "MOVES.XBend": "خم شدن",
+        "MOVES.Roll": "بادی رول - خم شدن (رقص)",
+        "MOVES.XClapSide": "دست زدن",
+        "MOVES.ClapHigh": "کلپ های (رقص)",
+        "MOVES.Dab": "داب (رقص)",
+        "MOVES.XFever": "دیسکو",
+        "MOVES.DoubleJam": "پریدن با دو پا روی زمین - دابل داون (رقص)",
+        "MOVES.Drop": "انداختن",
+        "MOVES.Floss": "فلاس - قر دادن (رقص)",
+        "MOVES.Fresh": "فِرِش (رقص)",
+        "MOVES.Clown": "گنگام (رقص)",
+        "MOVES.XHeadHips": "سر + رانها",
+        "MOVES.XHop": "جست و خیز",
+        "MOVES.XHighKick": "شوت",
+        "MOVES.XKnee": "زانو",
+        "MOVES.XKneel": "زانو زدن",
+        "MOVES.XOle": "اوله (رقص فلامنکو)",
+        "MOVES.XArmsSide": "ریچ (رقص)",
+        "MOVES.XSlide": "اسلاید (رقص)",
+        "MOVES.Kick": "ستاره",
+        "MOVES.XArmsUp": "کشش دست",
+        "MOVES.ThisOrThat": "دیس اور دت (رقص)",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "هیچکدام"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "هر {N}{UNIT} تکرار کن",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "میزان",
+        "\"seconds\"": "ثانیه"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "دریافت {RANGE}",
+    "options": {
+      "RANGE": {
+        "\"low\"": "صدای بم",
+        "\"mid\"": "صدای متوسط",
+        "\"high\"": "صدای زیر"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "زمان حاضر به {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "میزان",
+        "\"seconds\"": "ثانیه"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "اگر {SPRITE} ، {DANCE} را انجام می‌دهد {DO1}{DO2}",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "کلپ های (رقص)",
+        "MOVES.Clown": "گنگام (رقص)",
+        "MOVES.Dab": "داب (رقص)",
+        "MOVES.DoubleJam": "پریدن با دو پا روی زمین - دابل داون (رقص)",
+        "MOVES.Drop": "انداختن",
+        "MOVES.Floss": "فلاس - قر دادن (رقص)",
+        "MOVES.Fresh": "فِرِش (رقص)",
+        "MOVES.Roll": "بادی رول - خم شدن (رقص)",
+        "MOVES.Kick": "ستاره",
+        "MOVES.ThisOrThat": "دیس اور دت (رقص)",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "هیچکدام"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "{SPRITE} به {LOCATION} پرش می‌کند",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "بالا",
+        "{x: 200, y: 300}": "پایین",
+        "{x: 100, y: 200}": "سمت چپ",
+        "{x: 300, y: 200}": "سمت راست",
+        "{x: 200, y: 200}": "مرکز",
+        "{x: 100, y: 100}": "بالا چپ",
+        "{x: 300, y: 100}": "بالا راست",
+        "{x: 100, y: 300}": "پایین چپ",
+        "{x: 300, y: 300}": "سمت راست پایین",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "تصادفی"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "{GROUP} به {LOCATION} پرش می‌کند",
+    "options": {
+      "GROUP": {
+        "sprites": "همه",
+        "\"ALIEN\"": "آدم فضایی‌ها",
+        "\"BEAR\"": "خرسها",
+        "\"CAT\"": "گربه ها",
+        "\"DOG\"": "",
+        "\"DUCK\"": "اردکها",
+        "\"FROG\"": "قورباغه‌ها",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناسها",
+        "\"ROBOT\"": "روبات‌ها",
+        "\"SHARK\"": "کوسه‌ها",
+        "\"SLOTH\"": "خرس تنبلها",
+        "\"UNICORN\"": "تک‌شاخها"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "بالا",
+        "{x: 200, y: 300}": "پایین",
+        "{x: 100, y: 200}": "سمت چپ",
+        "{x: 300, y: 200}": "سمت راست",
+        "{x: 200, y: 200}": "مرکز",
+        "{x: 100, y: 100}": "بالا چپ",
+        "{x: 300, y: 100}": "بالا راست",
+        "{x: 100, y: 300}": "پایین چپ",
+        "{x: 300, y: 300}": "سمت راست پایین",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "تصادفی"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "{GROUP} را به شکل {FORMAT} طراحی کن",
+    "options": {
+      "GROUP": {
+        "sprites": "همه",
+        "\"ALIEN\"": "آدم فضایی‌ها",
+        "\"BEAR\"": "خرسها",
+        "\"CAT\"": "گربه ها",
+        "\"DOG\"": "",
+        "\"DUCK\"": "اردکها",
+        "\"FROG\"": "قورباغه‌ها",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناسها",
+        "\"ROBOT\"": "روبات‌ها",
+        "\"SHARK\"": "کوسه‌ها",
+        "\"SLOTH\"": "خرس تنبلها",
+        "\"UNICORN\"": "تک‌شاخها"
+      },
+      "FORMAT": {
+        "\"border\"": "حاشیه",
+        "\"inner\"": "داخل مربع",
+        "\"diamond\"": "الماس",
+        "\"circle\"": "دایره‌",
+        "\"grid\"": "شبکه",
+        "\"top\"": "ردیف بالا",
+        "\"row\"": "کلاس",
+        "\"bottom\"": "ردیف پایین",
+        "\"left\"": "ستون چپ",
+        "\"column\"": "ستون",
+        "\"right\"": "ستون راست",
+        "\"x\"": "کریس کراس (ضربدری)",
+        "\"plus\"": "بعلاوه",
+        "\"spiral\"": "مارپیچ",
+        "\"infinity\"": "خط بینهایت",
+        "\"random\"": "تصادفی"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "یک {COSTUME} در {LOCATION} بساز",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "بیگانه",
+        "\"BEAR\"": "خرس",
+        "\"CAT\"": "گربه",
+        "\"DOG\"": "سگ",
+        "\"DUCK\"": "اردک",
+        "\"FROG\"": "قورباغه",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناس",
+        "\"ROBOT\"": "ربات",
+        "\"SHARK\"": "کوسه",
+        "\"SLOTH\"": "خرس تنبل",
+        "\"UNICORN\"": "تک‌شاخ"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "بالا",
+        "{x: 200, y: 300}": "پایین",
+        "{x: 100, y: 200}": "سمت چپ",
+        "{x: 300, y: 200}": "سمت راست",
+        "{x: 200, y: 200}": "مرکز",
+        "{x: 100, y: 100}": "بالا چپ",
+        "{x: 300, y: 100}": "بالا راست",
+        "{x: 100, y: 300}": "پایین چپ",
+        "{x: 300, y: 300}": "سمت راست پایین",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "تصادفی"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "یک {COSTUME} جدید بساز به نام {NAME} در محل {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "بیگانه",
+        "\"BEAR\"": "خرس",
+        "\"CAT\"": "گربه",
+        "\"DOG\"": "سگ",
+        "\"DUCK\"": "اردک",
+        "\"FROG\"": "قورباغه",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناس",
+        "\"ROBOT\"": "ربات",
+        "\"SHARK\"": "کوسه",
+        "\"SLOTH\"": "خرس تنبل",
+        "\"UNICORN\"": "تک‌شاخ"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "بالا",
+        "{x: 200, y: 300}": "پایین",
+        "{x: 100, y: 200}": "سمت چپ",
+        "{x: 300, y: 200}": "سمت راست",
+        "{x: 200, y: 200}": "مرکز",
+        "{x: 100, y: 100}": "بالا چپ",
+        "{x: 300, y: 100}": "بالا راست",
+        "{x: 100, y: 300}": "پایین چپ",
+        "{x: 300, y: 300}": "سمت راست پایین",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "تصادفی"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "{N} {COSTUME} جدید بساز با {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "21",
+        "22": "22",
+        "23": "23",
+        "24": "24",
+        "25": "25",
+        "26": "26",
+        "27": "27",
+        "28": "28",
+        "29": "29",
+        "30": "30",
+        "31": "31",
+        "32": "32",
+        "33": "33",
+        "34": "34",
+        "35": "35",
+        "36": "36",
+        "37": "37",
+        "38": "38",
+        "39": "39",
+        "40": "40"
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "آدم فضایی‌ها",
+        "\"BEAR\"": "خرسها",
+        "\"CAT\"": "گربه ها",
+        "\"DOG\"": "",
+        "\"DUCK\"": "اردکها",
+        "\"FROG\"": "قورباغه‌ها",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناسها",
+        "\"ROBOT\"": "روبات‌ها",
+        "\"SHARK\"": "کوسه‌ها",
+        "\"SLOTH\"": "خرس تنبلها",
+        "\"UNICORN\"": "تک‌شاخها"
+      },
+      "LAYOUT": {
+        "\"border\"": "حاشیه",
+        "\"inner\"": "داخل مربع",
+        "\"diamond\"": "الماس",
+        "\"circle\"": "دایره‌",
+        "\"grid\"": "شبکه",
+        "\"top\"": "ردیف بالا",
+        "\"row\"": "کلاس",
+        "\"bottom\"": "ردیف پایین",
+        "\"left\"": "ستون چپ",
+        "\"column\"": "ستون",
+        "\"right\"": "ستون راست",
+        "\"x\"": "کریس کراس (ضربدری)",
+        "\"plus\"": "بعلاوه",
+        "\"spiral\"": "مارپیچ",
+        "\"infinity\"": "خط بینهایت",
+        "\"random\"": "تصادفی"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": "ترکیب {COLOR1} و {COLOR2}"
+  },
+  "Dancelab_randomColor": {
+    "text": "رنگ تصادفی"
+  },
+  "Dancelab_setBackground": {
+    "text": "تنظیم رنگ پس‌زمینه روی {COLOR}"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "تنظیم افکت پس‌زمینه روی {EFFECT}{PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "هیچکدام",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "(تصادفی)",
+        "\"circles\"": "دایره‌ها",
+        "\"color_cycle\"": "رنگ‌ها",
+        "\"diamonds\"": "لوزی‌ها",
+        "\"disco_ball\"": "دسکو بال",
+        "\"fireworks\"": "آتش‌بازی",
+        "\"swirl\"": "هیپنو (افکت)",
+        "\"kaleidoscope\"": "هزار رنگ (افکت)",
+        "\"lasers\"": "نور لیزر سالن رقص (افکت)",
+        "\"splatter\"": "رنگ پاشی (افکت)",
+        "\"rainbow\"": "رنگین‌کمان (افکت)",
+        "\"snowflakes\"": "برف (افکت)",
+        "\"text\"": "اسم آواز (افکت)",
+        "\"galaxy\"": "فضا",
+        "\"sparkles\"": "درخشش (افکت)",
+        "\"spiral\"": "مارپیچ (افکت)",
+        "\"disco\"": "مربع (افکت)",
+        "\"stars\"": "ستاره  (افکت)"
+      },
+      "PALETTE": {
+        "\"rave\"": "سیاه و سفید (افکت)",
+        "\"cool\"": "جالب (پالت رنگ)",
+        "\"electronic\"": "الکترونیکی (پالت)",
+        "\"iceCream\"": "بستنی (پالت)",
+        "\"default\"": "روشن (پالت)",
+        "\"neon\"": "نئون (پالت)",
+        "\"tropical\"": "استوایی (پالت)",
+        "\"vintage\"": "آنتیک (پالت)",
+        "\"warm\"": "گرم (پالت)"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "تنظیم افکت پس‌زمینه روی {PALETTE}{EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "هیچکدام",
+        "\"rand\"": "(تصادفی)",
+        "\"circles\"": "دایره‌ها",
+        "\"quads\"": "زاویه‌ (افکت)",
+        "\"color_cycle\"": "رنگ‌ها",
+        "\"diamonds\"": "لوزی‌ها",
+        "\"disco_ball\"": "دسکو بال",
+        "\"fireworks\"": "آتش‌بازی",
+        "\"flowers\"": "گلها (افکت)",
+        "\"growing_stars\"": "ستاره‌های بزرگ شونده (افکت)",
+        "\"higher_power\"": "",
+        "\"swirl\"": "هیپنو (افکت)",
+        "\"kaleidoscope\"": "هزار رنگ (افکت)",
+        "\"lasers\"": "نور لیزر سالن رقص (افکت)",
+        "\"splatter\"": "رنگ پاشی (افکت)",
+        "\"rainbow\"": "رنگین‌کمان (افکت)",
+        "\"ripples_random\"": "شنهای تصادفی (افکت)",
+        "\"ripples\"": "شن (افکت)",
+        "\"snowflakes\"": "برف (افکت)",
+        "\"text\"": "اسم آواز (افکت)",
+        "\"squiggles\"": "موج موج (افکت)",
+        "\"galaxy\"": "فضا",
+        "\"sparkles\"": "درخشش (افکت)",
+        "\"spiral\"": "مارپیچ (افکت)",
+        "\"disco\"": "مربع (افکت)",
+        "\"stars\"": "ستاره  (افکت)",
+        "\"music_wave\"": "امواج (افکت)"
+      },
+      "PALETTE": {
+        "\"rave\"": "سیاه و سفید (افکت)",
+        "\"cool\"": "جالب (پالت رنگ)",
+        "\"electronic\"": "الکترونیکی (پالت)",
+        "\"iceCream\"": "بستنی (پالت)",
+        "\"default\"": "روشن (پالت)",
+        "\"neon\"": "نئون (پالت)",
+        "\"tropical\"": "استوایی (پالت)",
+        "\"vintage\"": "آنتیک (پالت)",
+        "\"warm\"": "گرم (پالت)"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "تنظیم افکت پس‌زمینه روی {PALETTE}{EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "هیچکدام",
+        "\"rand\"": "(تصادفی)",
+        "\"quads\"": "زاویه‌ (افکت)",
+        "\"blooming_petals\"": "گلبرگ‌های شکوفا",
+        "\"circles\"": "دایره‌ها",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "رنگ‌ها",
+        "\"diamonds\"": "لوزی‌ها",
+        "\"disco_ball\"": "دسکو بال",
+        "\"fireworks\"": "آتش‌بازی",
+        "\"flowers\"": "گلها (افکت)",
+        "\"frosted_grid\"": "شبکه مات",
+        "\"growing_stars\"": "ستاره‌های بزرگ شونده (افکت)",
+        "\"higher_power\"": "",
+        "\"swirl\"": "هیپنو (افکت)",
+        "\"kaleidoscope\"": "هزار رنگ (افکت)",
+        "\"lasers\"": "نور لیزر سالن رقص (افکت)",
+        "\"splatter\"": "رنگ پاشی (افکت)",
+        "\"rainbow\"": "رنگین‌کمان (افکت)",
+        "\"ripples_random\"": "شنهای تصادفی (افکت)",
+        "\"ripples\"": "شن (افکت)",
+        "\"snowflakes\"": "برف (افکت)",
+        "\"text\"": "اسم آواز (افکت)",
+        "\"galaxy\"": "فضا",
+        "\"sparkles\"": "درخشش (افکت)",
+        "\"spiral\"": "مارپیچ (افکت)",
+        "\"disco\"": "مربع (افکت)",
+        "\"squiggles\"": "موج موج (افکت)",
+        "\"starburst\"": "استارباست (افکت)",
+        "\"stars\"": "ستاره  (افکت)",
+        "\"music_wave\"": "امواج (افکت)"
+      },
+      "PALETTE": {
+        "\"autumn\"": "پاییز (پالت)",
+        "\"rave\"": "سیاه و سفید (افکت)",
+        "\"cool\"": "جالب (پالت رنگ)",
+        "\"electronic\"": "الکترونیکی (پالت)",
+        "\"grayscale\"": "سایه‌خاکستری (پالت)",
+        "\"iceCream\"": "بستنی (پالت)",
+        "\"default\"": "روشن (پالت)",
+        "\"neon\"": "نئون (پالت)",
+        "\"ocean\"": "اقیانوس",
+        "\"rainbow\"": "رنگین‌کمان (افکت)",
+        "\"roses\"": "سرخ (پالت)",
+        "\"sky\"": "آسمان",
+        "\"spring\"": "بهار",
+        "\"summer\"": "تابستانی (پالت)",
+        "\"sunrise\"": "طلوع آفتاب",
+        "\"sunset\"": "غروب آفتاب",
+        "\"tropical\"": "استوایی (پالت)",
+        "\"twinkling\"": "چشمک‌زن (افکت)",
+        "\"vintage\"": "آنتیک (پالت)",
+        "\"warm\"": "گرم (پالت)",
+        "\"winter\"": "زمستان"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "تنظیم سرعت رقص {SPRITE} روی {SPEED}",
+    "options": {
+      "SPEED": {
+        "4": "بسیار سریع",
+        "2": "سریع",
+        "1": "عادی",
+        "0.5": "آرام",
+        "0.25": "بسیار آهسته"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "تنظیم سرعت رقص {GROUP} روی {SPEED}",
+    "options": {
+      "GROUP": {
+        "sprites": "همه",
+        "\"ALIEN\"": "آدم فضایی‌ها",
+        "\"BEAR\"": "خرسها",
+        "\"CAT\"": "گربه ها",
+        "\"DOG\"": "",
+        "\"DUCK\"": "اردکها",
+        "\"FROG\"": "قورباغه‌ها",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناسها",
+        "\"ROBOT\"": "روبات‌ها",
+        "\"SHARK\"": "کوسه‌ها",
+        "\"SLOTH\"": "خرس تنبلها",
+        "\"UNICORN\"": "تک‌شاخها"
+      },
+      "SPEED": {
+        "4": "بسیار سریع",
+        "2": "سریع",
+        "1": "عادی",
+        "0.5": "آرام",
+        "0.25": "بسیار آهسته"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "تنظیم افکت پیش‌زمینه روی {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "هیچکدام",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "(تصادفی)",
+        "\"bubbles\"": "حباب (افکت)",
+        "\"confetti\"": "کاغذ رنگی (افکت)",
+        "\"hearts_red\"": "قلب (افکت)",
+        "\"music_notes\"": "نتهای موسیقی (افکت)",
+        "\"pineapples\"": "آناناسها (افکت)",
+        "\"pizzas\"": "پیتزاها (افکت)",
+        "\"smiling_poop\"": "اسمایلینگ پوپ (افکت)",
+        "\"rain\"": "باران (افکت)",
+        "\"floating_rainbows\"": "رنگین‌کمان (افکت)",
+        "\"smile_face\"": "صورت خندان (افکت)",
+        "\"spotlight\"": "نورافکن (افکت)",
+        "\"color_lights\"": "نور صحنه (افکت)",
+        "\"raining_tacos\"": "تاکو (افکت)"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "تنظیم افکت پیش‌زمینه روی {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "هیچکدام",
+        "\"rand\"": "(تصادفی)",
+        "\"bubbles\"": "حباب (افکت)",
+        "\"hearts_colorful\"": "قلب رنگی (افکت)",
+        "\"confetti\"": "کاغذ رنگی (افکت)",
+        "\"emojis\"": "شکلک (افکت)",
+        "\"hearts_red\"": "قلب (افکت)",
+        "\"music_notes\"": "نتهای موسیقی (افکت)",
+        "\"paint_drip\"": "قطره رنگ (افکت)",
+        "\"pineapples\"": "آناناسها (افکت)",
+        "\"pizzas\"": "پیتزاها (افکت)",
+        "\"smiling_poop\"": "اسمایلینگ پوپ (افکت)",
+        "\"rain\"": "باران (افکت)",
+        "\"floating_rainbows\"": "رنگین‌کمان (افکت)",
+        "\"smile_face\"": "صورت خندان (افکت)",
+        "\"spotlight\"": "نورافکن (افکت)",
+        "\"color_lights\"": "نور صحنه (افکت)",
+        "\"exploding_stars\"": "استارباست (افکت)",
+        "\"raining_tacos\"": "تاکو (افکت)"
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "بادی رول - خم شدن (رقص)",
+        "\"clap_high\"": "کلپ های (رقص)",
+        "\"dab\"": "داب (رقص)",
+        "\"double_jam\"": "پریدن با دو پا روی زمین - دابل داون (رقص)",
+        "\"drop\"": "انداختن",
+        "\"floss\"": "فلاس - قر دادن (رقص)",
+        "\"fresh\"": "فِرِش (رقص)",
+        "\"clown\"": "گنگام (رقص)",
+        "\"kick\"": "ستاره",
+        "\"this_or_that\"": "دیس اور دت (رقص)",
+        "\"thriller\"": "",
+        "\"rest\"": "هیچکدام"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "{SPRITE}{PROPERTY} را روی {VAL} تنظیم کن",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"width\"": "",
+        "\"height\"": "ارتفاع",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت افقی",
+        "\"y\"": "موقعیت عمودی"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "{GROUP}{PROPERTY} را روی {VAL} تنظیم کن",
+    "options": {
+      "GROUP": {
+        "sprites": "همه",
+        "\"ALIEN\"": "آدم فضایی‌ها",
+        "\"BEAR\"": "خرسها",
+        "\"CAT\"": "گربه ها",
+        "\"DOG\"": "",
+        "\"DUCK\"": "اردکها",
+        "\"FROG\"": "قورباغه‌ها",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناسها",
+        "\"ROBOT\"": "روبات‌ها",
+        "\"SHARK\"": "کوسه‌ها",
+        "\"SLOTH\"": "خرس تنبلها",
+        "\"UNICORN\"": "تک‌شاخها"
+      },
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"width\"": "",
+        "\"height\"": "ارتفاع",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت افقی",
+        "\"y\"": "موقعیت عمودی",
+        "\"tint\"": "ته رنگ"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "{SPRITE}{PROPERTY} را بهم بریز",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"width\"": "",
+        "\"height\"": "ارتفاع",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت افقی",
+        "\"y\"": "موقعیت عمودی",
+        "\"tint\"": "ته رنگ"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "{GROUP}{PROPERTY} را بهم بریز",
+    "options": {
+      "GROUP": {
+        "sprites": "همه",
+        "\"ALIEN\"": "آدم فضایی‌ها",
+        "\"BEAR\"": "خرسها",
+        "\"CAT\"": "گربه ها",
+        "\"DOG\"": "",
+        "\"DUCK\"": "اردکها",
+        "\"FROG\"": "قورباغه‌ها",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناسها",
+        "\"ROBOT\"": "روبات‌ها",
+        "\"SHARK\"": "کوسه‌ها",
+        "\"SLOTH\"": "خرس تنبلها",
+        "\"UNICORN\"": "تک‌شاخها"
+      },
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"width\"": "",
+        "\"height\"": "ارتفاع",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت افقی",
+        "\"y\"": "موقعیت عمودی",
+        "\"tint\"": "ته رنگ"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "تنظیم مقدار رنگ {SPRITE} به {VAL}"
+  },
+  "Dancelab_setTintEach": {
+    "text": "تنظیم مقدار رنگ {THIS} به {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "همه",
+        "\"ALIEN\"": "آدم فضایی‌ها",
+        "\"BEAR\"": "خرسها",
+        "\"CAT\"": "گربه ها",
+        "\"DOG\"": "",
+        "\"DUCK\"": "اردکها",
+        "\"FROG\"": "قورباغه‌ها",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناسها",
+        "\"ROBOT\"": "روبات‌ها",
+        "\"SHARK\"": "کوسه‌ها",
+        "\"SLOTH\"": "خرس تنبلها",
+        "\"UNICORN\"": "تک‌شاخها"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "تنظیم مقدار رنگ {THIS} به {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "همه",
+        "\"ALIEN\"": "آدم فضایی‌ها",
+        "\"BEAR\"": "خرسها",
+        "\"CAT\"": "گربه ها",
+        "\"DOG\"": "",
+        "\"DUCK\"": "اردکها",
+        "\"FROG\"": "قورباغه‌ها",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناسها",
+        "\"ROBOT\"": "روبات‌ها",
+        "\"SHARK\"": "کوسه‌ها",
+        "\"SLOTH\"": "خرس تنبلها",
+        "\"UNICORN\"": "تک‌شاخها"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "تنظیم مقدار رنگ {SPRITE} به {VAL}"
+  },
+  "Dancelab_setVisible": {
+    "text": "تنظیم مشاهده {SPRITE} به {VISIBILITY}",
+    "options": {
+      "VISIBILITY": {
+        "true": "نمایان",
+        "false": "نامرئی"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "تنظیم مشاهده {THIS} به {VISIBILITY}",
+    "options": {
+      "THIS": {
+        "sprites": "همه",
+        "\"ALIEN\"": "آدم فضایی‌ها",
+        "\"BEAR\"": "خرسها",
+        "\"CAT\"": "گربه ها",
+        "\"DOG\"": "",
+        "\"DUCK\"": "اردکها",
+        "\"FROG\"": "قورباغه‌ها",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناسها",
+        "\"ROBOT\"": "روبات‌ها",
+        "\"SHARK\"": "کوسه‌ها",
+        "\"SLOTH\"": "خرس تنبلها",
+        "\"UNICORN\"": "تک‌شاخها"
+      },
+      "VISIBILITY": {
+        "true": "نمایان",
+        "false": "نامرئی"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "{SPRITE} بعد از {RANGE} ، {PROPERTY} را شروع میکند",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"width\"": "",
+        "\"height\"": "ارتفاع",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت افقی",
+        "\"y\"": "موقعیت عمودی",
+        "\"tint\"": "ته رنگ"
+      },
+      "RANGE": {
+        "\"bass\"": "صدای بم",
+        "\"mid\"": "صدای متوسط",
+        "\"treble\"": "صدای زیر"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "{GROUP} بعد از {RANGE} ، {PROPERTY} را شروع میکند",
+    "options": {
+      "GROUP": {
+        "sprites": "همه",
+        "\"ALIEN\"": "آدم فضایی‌ها",
+        "\"BEAR\"": "خرسها",
+        "\"CAT\"": "گربه ها",
+        "\"DOG\"": "",
+        "\"DUCK\"": "اردکها",
+        "\"FROG\"": "قورباغه‌ها",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناسها",
+        "\"ROBOT\"": "روبات‌ها",
+        "\"SHARK\"": "کوسه‌ها",
+        "\"SLOTH\"": "خرس تنبلها",
+        "\"UNICORN\"": "تک‌شاخها"
+      },
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"width\"": "",
+        "\"height\"": "ارتفاع",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت افقی",
+        "\"y\"": "موقعیت عمودی",
+        "\"tint\"": "ته رنگ"
+      },
+      "RANGE": {
+        "\"bass\"": "صدای بم",
+        "\"mid\"": "صدای متوسط",
+        "\"treble\"": "صدای زیر"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "{SPRITE} بعد از {RANGE} ، {PROPERTY} را متوقف می‌سازد",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"width\"": "",
+        "\"height\"": "ارتفاع",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت افقی",
+        "\"y\"": "موقعیت عمودی",
+        "\"direction\"": "جهت حرکت",
+        "\"tint\"": "ته رنگ"
+      },
+      "RANGE": {
+        "\"bass\"": "صدای بم",
+        "\"mid\"": "صدای متوسط",
+        "\"treble\"": "صدای زیر"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "{GROUP} بعد از {RANGE} ، {PROPERTY} را متوقف می‌سازد",
+    "options": {
+      "GROUP": {
+        "sprites": "همه",
+        "\"ALIEN\"": "آدم فضایی‌ها",
+        "\"BEAR\"": "خرسها",
+        "\"CAT\"": "گربه ها",
+        "\"DOG\"": "",
+        "\"DUCK\"": "اردکها",
+        "\"FROG\"": "قورباغه‌ها",
+        "\"MOOSE\"": "گوزن بزرگ",
+        "\"PINEAPPLE\"": "آناناسها",
+        "\"ROBOT\"": "روبات‌ها",
+        "\"SHARK\"": "کوسه‌ها",
+        "\"SLOTH\"": "خرس تنبلها",
+        "\"UNICORN\"": "تک‌شاخها"
+      },
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"width\"": "",
+        "\"height\"": "ارتفاع",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت افقی",
+        "\"y\"": "موقعیت عمودی",
+        "\"direction\"": "جهت حرکت",
+        "\"tint\"": "ته رنگ"
+      },
+      "RANGE": {
+        "\"bass\"": "صدای بم",
+        "\"mid\"": "صدای متوسط",
+        "\"treble\"": "صدای زیر"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "ترجمه {STRING}",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "امواج (افکت)",
+        "\"ripples\"": "شن (افکت)",
+        "\"ripples_random\"": "شنهای تصادفی (افکت)",
+        "\"quads\"": "زاویه‌ (افکت)",
+        "\"flowers\"": "گلها (افکت)",
+        "\"popsicles\"": "پاپ سیکل (بستنی یخی)",
+        "\"squiggles\"": "موج موج (افکت)",
+        "\"growing_stars\"": "ستاره‌های بزرگ شونده (افکت)",
+        "\"emojis\"": "شکلک (افکت)",
+        "\"hearts_colorful\"": "قلب (افکت)",
+        "\"paint_drio\"": "قطره رنگ (افکت)",
+        "\"exploding_stars\"": "استارباست (افکت)",
+        "\"row_top\"": "ردیف بالا",
+        "\"row_bottom\"": "ردیف پایین",
+        "\"column_left\"": "ستون چپ",
+        "\"column_right\"": "ستون راست",
+        "\"diamond\"": "الماس",
+        "\"mural\"": "نقاشی دیواری",
+        "\"safari\"": "سافاری",
+        "\"network\"": "شبکه",
+        "\"highway\"": "بزرگراه",
+        "\"stream\"": "جریان",
+        "\"tile\"": "موزاییک",
+        "\"shadow\"": "سایه",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "طول (x)",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "وقتی {KEY} زده شد",
+    "options": {
+      "KEY": {
+        "\"up\"": "بالا",
+        "\"left\"": "سمت چپ",
+        "\"down\"": "پایین",
+        "\"right\"": "سمت راست",
+        "\"space\"": "فضا",
+        "\"enter\"": "دکمه اینتر",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "طول (x)",
+        "\"y\"": "y",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "وقتی {RANGE} به نقطه اوج رسید",
+    "options": {
+      "RANGE": {
+        "0": "صدای بم",
+        "1": "صدای متوسط",
+        "2": "صدای زیر"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "تنظیمات"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "تنظیمات"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "ترانه Can't Hold Us از Macklemore",
+        "\"hammer\"": "MC Hammer - U Can't Touch This",
+        "\"peas\"": "آهنگ The Black Eyed Peas - I Got a Feeling"
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "میکروسکوپ {INPUT1} دارد",
+    "options": {
+      "INPUT1": {
+        "1": "آب لیمو",
+        "3": "جوش شیرین",
+        "5": "هر دو"
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "اجرای افکت {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "حباب (افکت)",
+        "\"confetti\"": "کاغذ رنگی (افکت)",
+        "\"hearts\"": "قلب‌ها",
+        "\"emojis\"": "شکلک خوشحال (افکت)",
+        "\"rain\"": "بارانی",
+        "\"starburst\"": "استارباست (افکت)",
+        "\"glass\"": "شیشه شکسته (افکت)",
+        "\"twinkling\"": "چشمک زن (افکت)"
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "میکروسکوپ را روی [0][null] تنظیم کنید",
+    "options": {
+      "INPUT1": {
+        "1": "آب لیمو",
+        "3": "جوش شیرین",
+        "5": "هر دو"
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": "ایجاد مستطیل x: {X} y: {Y} w: {W} h: {H} رنگ: {COLOR}"
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "بزرگ",
+        "\"small\"": "کوچک"
+      },
+      "COLOR": {
+        "\"blue\"": "آبی",
+        "\"red\"": "قرمز"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": "8 واحد اضافه کنید"
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": "5 واحد اضافه کنید"
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": "4 واحد اضافه کنید"
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": "9 واحد اضافه کنید"
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": "1 واحد اضافه کنید"
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": "7 واحد اضافه کنید"
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": "6 واحد اضافه کنید"
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": "3 واحد اضافه کنید"
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": "2 واحد اضافه کنید"
+  },
+  "FunctionBlocks_communicate": {
+    "text": "ارتباط {VAR1} با {SPRITE1COSTUME}"
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": "ایجاد {NUM} اسپرایت جدید که {BEHAVIOR}"
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": "نماینده [BEHAVIOR][2] {NUM} اسپرایت {ANIMATION_NAME} جدید"
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": "[testing] نشان دهنده[0][NUM] جدید[1][ANIMATION_NAME] اسپرایتها"
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": "{SPRITE} میگوید: {TEXT1}"
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "{SPRITE}{PROPERTY}",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "کم",
+        "-0.5": "متوسط",
+        "-1": "بالا"
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "{SOUND} را پخش کن",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "صدای بوئینگ",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "حباب",
+        "'sound://category_collect/clicky_crunch.mp3'": "خرد شدن",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "ساز چنگ",
+        "'sound://category_digital/jump_7.mp3'": "پرش",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "صدای جادویی",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "ترکیدن (افکت)",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "صدای استار داست",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "صدای نت",
+        "'sound://category_collect/trill_stings.mp3'": "صدای سازهای زهی",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "صدای توینکل"
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "کوچک",
+        "13": "متوسط",
+        "17": "بزرگ"
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "بازیکن",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "بازیکن",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "بازیکن",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "اسپرایت {SPRITE} ، {BEHAVIOR} را شروع می‌کند"
+  },
+  "gamelab_addTarget": {
+    "text": "[SPRITE] ، هدف [0][TARGET] را به [1]{OPT} می‌برد",
+    "options": {
+      "OPT": {
+        "\"follow\"": "دنبال کن",
+        "\"avoid\"": "جلوگیری"
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "در {N}{UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "ثانیه",
+        "\"frames\"": "فریم"
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": "دوری از هدفها"
+  },
+  "gamelab_beginCollectingData": {
+    "text": "آغاز جمع‌آوری داده {BREAK} با مقدار {VALUE} با برچسب {LABEL}"
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": "{SPRITE} به {TARGET} می‌رسد و برمی‌گردد"
+  },
+  "gamelab_changePropBy": {
+    "text": "تغییر {SPRITE}{PROPERTY} به اندازه {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت x",
+        "\"y\"": "موقعیت y",
+        "\"direction\"": "جهت حرکت",
+        "\"speed\"": "سرعت"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION}{SPRITE1} با {SPRITE2} برخورد می‌کند",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "وقتی",
+        "\"while\"": "هنگامی‌که"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "وقتی {SPRITE} کلیک شد"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "چرخش به سمت راست",
+        "new Behavior(spinning_left, [])": "چرخش به سمت چپ",
+        "new Behavior(fluttering, [])": "بال زدن",
+        "new Behavior(jittering, [])": "با عصبانیت رفتار کردن",
+        "new Behavior(wobbling, [])": "تلوتلو خوردن",
+        "new Behavior(wandering, [])": "گردش کردن",
+        "new Behavior(patrolling, [])": "گشت‌زنی",
+        "new Behavior(moving_west_and_looping, [])": "حرکت به سمت غرب و درست کردن حلقه‏",
+        "new Behavior(moving_east_and_looping, [])": "حرکت به سمت شرق و درست کردن حلقه‏",
+        "new Behavior(moving_north_and_looping, [])": "حرکت به سمت شمال و درست کردن حلقه‏",
+        "new Behavior(moving_south_and_looping, [])": "حرکت به سمت جنوب و درست کردن حلقه‏"
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "توضیح: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": "تعداد {SPRITE}"
+  },
+  "gamelab_createNewSprite": {
+    "text": "یک اسپرایت جدید بساز \n نام آن را {NAME} بگذار \n لباس آن {COSTUME} \n در مکان {LOCATION}"
+  },
+  "gamelab_destroy": {
+    "text": "{THIS} را حذف کن"
+  },
+  "gamelab_draggable": {
+    "text": "قابل کشیدن باشد"
+  },
+  "gamelab_drawLine": {
+    "text": "کشیدن خط {COLOR} {LOC1} {LOC2}"
+  },
+  "gamelab_edgesDisplace": {
+    "text": "کناره‌ها {SPRITE} را از حرکت باز می‌دارند"
+  },
+  "gamelab_everyInterval": {
+    "text": "هر {N}{UNIT} تکرار کن",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "ثانیه",
+        "\"frames\"": "فریم"
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": "دنبال کردن هدفها"
+  },
+  "gamelab_getAllSprites": {
+    "text": "تمام اسپرایتها"
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "{SPRITE}{PROPERTY}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت x",
+        "\"y\"": "موقعیت y",
+        "\"direction\"": "جهت حرکت",
+        "\"tint\"": "ته رنگ",
+        "\"speed\"": "سرعت"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "اسپرایت {CHOICE}",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "این",
+        "\"other\"": "سایر"
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "زمان به {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "ثانیه",
+        "\"frames\"": "فریم"
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": "{SPRITE} آرام به {LOCATION} می‌رود"
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "مخفی کردن صفحه عنوان"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": "اگر {NUM} = {VAL}\n{STATEMENT}"
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": "لباس {SPRITE} {COSTUME} است"
+  },
+  "gamelab_isKeyPressed": {
+    "text": "{KEY} زده شده است",
+    "options": {
+      "KEY": {
+        "\"up\"": "بالا",
+        "\"down\"": "پایین",
+        "\"left\"": "سمت چپ",
+        "\"right\"": "سمت راست",
+        "\"space\"": "فضا",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "طول (x)",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} با کناره‌ها برخورد کرده است"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": "{SPRITE} با {TARGET} برخورد کرده است"
+  },
+  "gamelab_jumpTo": {
+    "text": "{SPRITE} به {LOCATION} پرش می‌کند"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION}{KEY} فشرده شده است",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "وقتی",
+        "\"while\"": "هنگامی‌که"
+      },
+      "KEY": {
+        "\"up\"": "بالا",
+        "\"down\"": "پایین",
+        "\"left\"": "سمت چپ",
+        "\"right\"": "سمت راست",
+        "\"space\"": "فضا",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "طول (x)",
+        "\"y\"": "y",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": "اسپرایتها را به شکل شبکه منظم کن"
+  },
+  "gamelab_layoutSprites": {
+    "text": "{GROUP} را به شکل {FORMAT} طراحی کن",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "حاشیه",
+        "\"circle\"": "دایره‌",
+        "\"grid\"": "شبکه",
+        "\"top\"": "ردیف بالا",
+        "\"row\"": "کلاس",
+        "\"bottom\"": "ردیف پایین",
+        "\"left\"": "ستون چپ",
+        "\"column\"": "ستون",
+        "\"right\"": "ستون راست"
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": "مختصات x: {X} , y: {Y}"
+  },
+  "gamelab_locationModifier": {
+    "text": "{DISTANCE} پیکسل {DIRECTION} از {LOCATION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "شمال",
+        "\"East\"": "شرق",
+        "\"South\"": "جنوب",
+        "\"West\"": "غرب"
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "مکان ماوس"
+  },
+  "gamelab_locationOf": {
+    "text": "مکان {SPRITE}"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "ایجاد افکت {EFFECT} با {NUM}{ANIMATION_NAME} اسپرایت",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "انفجار",
+        "\"pop\"": "ترکیدن (افکت)",
+        "\"rain\"": "بارانی",
+        "\"spiral\"": "مارپیچ"
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "یک اسپرایت جدید {ANIMATION_NAME} در محل {LOCATION} بساز"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "حاشیه",
+        "\"circle\"": "دایره‌",
+        "\"grid\"": "شبکه",
+        "\"top\"": "ردیف بالا",
+        "\"row\"": "کلاس",
+        "\"bottom\"": "ردیف پایین",
+        "\"left\"": "ستون چپ",
+        "\"column\"": "ستون",
+        "\"right\"": "ستون راست"
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": "{NUM} اسپرایت جدید {ANIMATION_NAME} بساز"
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "پرتابه {ANIMATION_NAME} را در مکان {LOCATION} با سرعت {SPEED} و جهت {DIRECTION} ایجاد کن",
+    "options": {
+      "DIRECTION": {
+        "270": "بالا",
+        "90": "پایین",
+        "180": "سمت چپ",
+        "0": "سمت راست"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "{NUM} اسپرایت جدید {SIZE}{COSTUME} بساز",
+    "options": {
+      "SIZE": {
+        "100": "بزرگ",
+        "50": "متوسط",
+        "30": "کوچک"
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "{SPRITE} به سمت {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "سمت راست",
+        "\"left\"": "سمت چپ"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "مکان ماوس"
+  },
+  "gamelab_moveBackward": {
+    "text": "{SPRITE} را به اندازه {DISTANCE} پیکسل به عقب حرکت بده"
+  },
+  "gamelab_moveForward": {
+    "text": "{SPRITE} را به اندازه {DISTANCE} پیکسل به جلو حرکت بده"
+  },
+  "gamelab_moveInDirection": {
+    "text": "{SPRITE} را به اندازه {DISTANCE} پیکسل به {DIRECTION} حرکت بده",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "شمال",
+        "\"East\"": "شرق",
+        "\"South\"": "جنوب",
+        "\"West\"": "غرب"
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": "{SPRITE} را به اندازه {DISTANCE} پیکسل به سمت {TARGET} حرکت بده"
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": "گشت زنی در بالا و پایین"
+  },
+  "gamelab_playSound": {
+    "text": "{SOUND} را پخش کن"
+  },
+  "gamelab_playSoundOptions": {
+    "text": "{SOUND} را پخش کن",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "تن صدا",
+        "'sound://category_digital/boing_2.mp3'": "صدای بوئینگ",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "ترکیدن (افکت)",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "صدای توینکل",
+        "'sound://category_app/app_button_1.mp3'": "دکمه",
+        "'sound://category_collect/clicky_crunch.mp3'": "خرد شدن",
+        "'sound://category_swish/quick_swing.mp3'": "صدای تاب خوردن",
+        "'sound://category_nature/summer_night_loop.mp3'": "آهنگ سامر نایت (شب تابستان)",
+        "'sound://category_background/ocean_waves.mp3'": "صدای امواج",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "صدای شنهای ساحل",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "حباب",
+        "'sound://category_animals/bear.mp3'": "خرس",
+        "'sound://category_animals/cat.mp3'": "گربه",
+        "'sound://category_animals/cow.mp3'": "گاو",
+        "'sound://category_animals/pig.mp3'": "خوک",
+        "'sound://category_animals/sheep.mp3'": "گوسفند",
+        "'sound://category_animals/goat.mp3'": "بز",
+        "'sound://category_animals/chicken.mp3'": "مرغ",
+        "'sound://category_animals/rooster.mp3'": "خروس",
+        "'sound://category_animals/elephant.mp3'": "فیل",
+        "'sound://category_animals/dolphin.mp3'": "دلفین",
+        "'sound://category_nature/thunderstorm_1.mp3'": "صدای رعد و برق",
+        "'sound://category_animals/chick.mp3'": "جوجه",
+        "'sound://category_animals/dog.mp3'": "سگ",
+        "'sound://category_animals/tiger.mp3'": "ببر",
+        "'sound://category_collect/trill_stings.mp3'": "صدای سازهای زهی",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "ساز چنگ",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "صدای ضربه زدن",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "صدای نت",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "صدای تغییر وضعیت ربات",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "صدای استار داست",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "صدای سفینه فضایی",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "صدای جادویی",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "انتخاب",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "صدای باس",
+        "'sound://category_digital/jump_7.mp3'": "پرش"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "{SOUND} را پخش کن",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "شیپور",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "صدای تشویق",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "آوازخواندن",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "صدای تشویق",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "صدای شوت کردن",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "صدای دو سوت",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": "سوت"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "{SOUND} را پخش کن",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "صدای سیاه‌چاله",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "صدای شلیک",
+        "'sound://category_space/Carina_SFX.mp3'": "صدای کارینا",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "صدای کاسیوپیا (cassiopeia)",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "صدای سحابی خرچنگ",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "صدای مرکز کهکشان",
+        "'sound://category_space/Launch_SFX.mp3'": "صدای پرتاب موشک",
+        "'sound://category_space/Lift_Off.mp3'": "صدای بلند شدن موشک",
+        "'sound://category_space/Pillars_SFX.mp3'": "صدای سحابی عقاب",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "صدای حلقه جنوبی (فضا)",
+        "'sound://category_space/Supernova_SFX.mp3'": "ابرنواختر (supernova) (صدا)",
+        "'sound://category_space/Tycho_SFX.mp3'": "تایکو (tycho) (صدا)",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": "صدای کهکشان مارپیچی"
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "حرکت با کلیدهای جهت‌دار",
+        "new Behavior(driving_with_arrow_keys, [])": "رانندگی با کلیدهای جهت‌دار",
+        "draggable()": "قابل کشیدن باشد"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "{SPRITE} در جهت {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "شمال",
+        "\"East\"": "شرق",
+        "\"South\"": "جنوب",
+        "\"West\"": "غرب"
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "چاپ {TEXT}"
+  },
+  "gamelab_randColor": {
+    "text": "رنگ تصادفی"
+  },
+  "gamelab_randomColor": {
+    "text": "رنگ تصادفی"
+  },
+  "gamelab_randomLocation": {
+    "text": "مکان تصادفی"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "{SPRITE} همه‌چیز را متوقف می‌کند"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "اسپرایت {SPRITE} ، {BEHAVIOR} را متوقف می‌کند"
+  },
+  "gamelab_removeTint": {
+    "text": "حذف رنگ از {THIS}"
+  },
+  "gamelab_repeatForever": {
+    "text": "تکرار همیشگی"
+  },
+  "gamelab_resetTimer": {
+    "text": "ریست کردن زمانسنج"
+  },
+  "gamelab_setAnimation": {
+    "text": "لباس {THIS} را به {ANIMATION} تغییر بده"
+  },
+  "gamelab_setBackground": {
+    "text": "تنظیم رنگ پس‌زمینه روی {COLOR}"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "تنظیم پس‌زمینه روی {IMG}",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "غار",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "شهر",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "چمن سراسری",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "دادگاه",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "بیابان",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "جاده بیابانی",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "مزرعه",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "علف",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "جلوی خانه",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "کهکشان",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "شبکه",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "آشپزخانه",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "اتاق نشیمن",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "چمنزار",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "چشم‌انداز پارک",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "درختان کاج",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "رنگین کمان",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "علمی تخیلی",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "زمین فوتبال",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "مرحله",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "ستاره‌ها",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "مترو",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "خورشید و رنگین کمان (تصویر)",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "نور خورشید",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "زمین تنیس",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "جزیره همراه با درخت",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "زیر زمین",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "زیر آب",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "زمستان",
+        "undefined": "هیچکدام"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "تنظیم پس‌زمینه روی {IMG}"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "تنظیم اندازه‌ی پیشفرض اسپرایت جدید به {SIZE}",
+    "options": {
+      "SIZE": {
+        "100": "بزرگ",
+        "75": "متوسط",
+        "50": "کوچک",
+        "25": "بسیار کوچک"
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "اجرای افکت {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "حباب (افکت)",
+        "\"confetti\"": "کاغذ رنگی (افکت)",
+        "\"hearts\"": "قلب‌ها",
+        "\"emojis\"": "شکلک خوشحال (افکت)",
+        "\"rain\"": "بارانی",
+        "\"starburst\"": "استارباست (افکت)",
+        "\"glass\"": "شیشه شکسته (افکت)",
+        "\"twinkling\"": "چشمک زن (افکت)"
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": "به کاربر برای متغیر {VAR} سوال {QUESTION} بفرست"
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": "به کاربر برای متغیر {VAR} سوال {QUESTION} با انتخابهای {A}{B} را بفرست"
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": "به کاربر برای متغیر {VAR} سوال {QUESTION} با انتخابهای {A}{B}{C} را بفرست"
+  },
+  "gamelab_setProp": {
+    "text": "{SPRITE}{PROPERTY} را روی {VAL} تنظیم کن",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت x",
+        "\"y\"": "موقعیت y",
+        "\"direction\"": "جهت حرکت",
+        "\"speed\"": "سرعت"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "{SPRITE}{PROPERTY} را روی {SIZE} تنظیم کن",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "اندازه"
+      },
+      "SIZE": {
+        "100": "بزرگ",
+        "75": "متوسط",
+        "50": "کوچک",
+        "25": "بسیار کوچک"
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "{SPRITE}{PROPERTY} را روی {N}% تنظیم کن",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"width\"": "",
+        "\"height\"": "ارتفاع"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "تنظیم سرعت {SPRITE} به {SIZE}",
+    "options": {
+      "SIZE": {
+        "1": "خیلی آهسته",
+        "3": "آرام",
+        "5": "عادی",
+        "7": "سریع",
+        "9": "خیلی سریع"
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "تغییر رنگ {THIS} به {COLOR}"
+  },
+  "gamelab_setupScoreboard": {
+    "text": "ترسیم برگه امتیاز \n{SPRITE1COSTUME} امتیاز{VAR1}{SPRITE2COSTUME}امتیاز{VAR2}هدف{SPRITE3COSTUME}"
+  },
+  "gamelab_setupSim": {
+    "text": "راه‌اندازی شبیه‌سازی با\n{SPRITE1N}{SPRITE1COSTUME}سرعت{SPRITE1SPEED}\n{SPRITE2N}{SPRITE2COSTUME}سرعت{SPRITE2SPEED}\nجمع‌آوری\n{SPRITE3N}{SPRITE3COSTUME}"
+  },
+  "gamelab_showTitleScreen": {
+    "text": "نمایش صفحه عنوان {BREAK} عنوان {TITLE} عنوان فرعی {SUBTITLE}"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION}{SPRITE} کلیک شد",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "وقتی",
+        "\"while\"": "هنگامی‌که"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": "{SPRITE} میگوید: {SPEECH}"
+  },
+  "gamelab_spriteSayTime": {
+    "text": "{SPRITE} برای {NUM} ثانیه میگوید: {TEXT1}"
+  },
+  "gamelab_spriteThink": {
+    "text": "{SPRITE} فکر می‌کند به {SPEECH}"
+  },
+  "gamelab_spriteThinkTime": {
+    "text": "{SPRITE} برای {NUM} ثانیه به {TEXT1} فکر میکند"
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "{SPRITE} فکر می‌کند به {THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "در حال فکر...",
+        "\"Time to make friends with the sheep.\"": "وقتشه با گوسفندها دوست بشم.",
+        "\"She'll never recognize me now.\"": "با این وضع منو نمیشناسه",
+        "\"This costume keeps me warm.\"": "این لباس گرم نگهم میداره",
+        "\"I am actually a wolf.\"": "من در اصل یه گرگم."
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "{SPRITE} فکر می‌کند به {THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "در حال فکر...",
+        "\"I'm feeling sleepy.\"": "خواب‌آلودم.",
+        "\"No one could ever beat me.\"": "هیچکس نمیتونه منو شکست بده.",
+        "\"I've done this race before.\"": "من قبلاً این مسابقه رو داده‌م.",
+        "\"My feet are bigger than Turtle's feet.\"": "پاهای من از پاهای لاکپشت هم بزرگتره."
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "{SPRITE} فکر می‌کند به {THOUGHT}",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "در حال فکر...",
+        "\"I'm so hungry.\"": "خیلی گرسنه‌ام.",
+        "\"I'm a visitor in this town.\"": "من تو این شهر غریبم.",
+        "\"If we share, we'll all have something to eat. \"": "اگه باهم شریک بشیم یه چیزی برای خوردن خواهیم داشت.",
+        "\"I'll trick everyone into giving me their food.\"": "من همه رو گول میزنم تا غذاشون رو بدن بهم."
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": "{SPRITE} مراقب است با {TARGET} برخورد نکند"
+  },
+  "gamelab_startFollowing": {
+    "text": "{SPRITE} {TARGET} را دنبال میکند"
+  },
+  "gamelab_startGliding": {
+    "text": "{SPRITE} شروع به حرکت آرام میکند"
+  },
+  "gamelab_stopAvoiding": {
+    "text": "{SPRITE}مراقب برخورد با اسپرایتهای دیگر است"
+  },
+  "gamelab_stopCollectingData": {
+    "text": "توقف در جمع‌آوری داده‌ها"
+  },
+  "gamelab_stopFollowing": {
+    "text": "{SPRITE} تعقیب [TARGET][1] را متوقف میکند"
+  },
+  "gamelab_stopGliding": {
+    "text": "{SPRITE} حرکت آرامش را متوقف میکند"
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": "جست و خیز کردن"
+  },
+  "gamelab_turn": {
+    "text": "{SPRITE} را به سمت {DIRECTION} {N} درجه تغییر جهت بده",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "سمت راست",
+        "\"left\"": "سمت چپ"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": "نمایش صفحه عنوان {BREAK} عنوان [TITLE] رنگ [1]{COLOR}"
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": "وقتی تمام دستورات پاسخ داده شدند"
+  },
+  "gamelab_whenDownArrow": {
+    "text": "وقتی دکمه پایین فشرده شد"
+  },
+  "gamelab_whenKey": {
+    "text": "وقتی {KEY} زده شد",
+    "options": {
+      "KEY": {
+        "\"up\"": "بالا",
+        "\"down\"": "پایین",
+        "\"left\"": "سمت چپ",
+        "\"right\"": "سمت راست",
+        "\"space\"": "فضا",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "وقتی دکمه چپ فشرده شد"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": "وقتی {VAR} پاسخ داده شد"
+  },
+  "gamelab_whenRightArrow": {
+    "text": "وقتی دکمه راست فشرده شد"
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": "وقتی {SPRITE} ایجاد شد"
+  },
+  "gamelab_whenTouching": {
+    "text": "تا زمانیکه {SPRITE1} با {SPRITE2} در تماس است"
+  },
+  "gamelab_whenUpArrow": {
+    "text": "وقتی دکمه بالا فشرده شد"
+  },
+  "gamelab_whileDownArrow": {
+    "text": "وقتی دکمه پایین فشرده شده"
+  },
+  "gamelab_whileKey": {
+    "text": "وقتی {KEY} زده شد",
+    "options": {
+      "KEY": {
+        "\"up\"": "بالا",
+        "\"down\"": "پایین",
+        "\"left\"": "سمت چپ",
+        "\"right\"": "سمت راست",
+        "\"space\"": "فضا",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "وقتی دکمه چپ فشرده شده"
+  },
+  "gamelab_whileRightArrow": {
+    "text": "وقتی دکمه راست فشرده شده"
+  },
+  "gamelab_whileTouching": {
+    "text": "تا زمانیکه {SPRITE1} با {SPRITE2} در تماس است"
+  },
+  "gamelab_whileUpArrow": {
+    "text": "تا زمانیکه دکمه بالا فشرده شده"
+  },
+  "gamelab_withPercentChance": {
+    "text": "اگر شانس {NUM}% است {STATEMENT}"
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": "برای شانس {NUM}% {STATEMENT}",
+    "options": {
+      "NUM": {
+        "90": "خیلی بالا",
+        "75": "بالا",
+        "50": "پنجاه پنجاه",
+        "25": "کم",
+        "10": "خیلی کم"
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": "مختصات x مربوط به {SPRITE}"
+  },
+  "gamelab_yLocationOf": {
+    "text": "مختصات y مربوط به {SPRITE}"
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "{GROUP} هر {N} بار \nبین {MOVE1} و {MOVE2} تغییر موضع می‌دهد",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "بادی رول - خم شدن (رقص)",
+        "MOVES.ClapHigh": "کلپ های (رقص)",
+        "MOVES.Dab": "داب (رقص)",
+        "MOVES.DoubleJam": "پریدن با دو پا روی زمین - دابل داون (رقص)",
+        "MOVES.Drop": "انداختن",
+        "MOVES.Floss": "فلاس - قر دادن (رقص)",
+        "MOVES.Fresh": "فِرِش (رقص)",
+        "MOVES.Clown": "گنگام (رقص)",
+        "MOVES.Kick": "ستاره",
+        "MOVES.ThisOrThat": "دیس اور دت (رقص)",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "هیچکدام"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "بادی رول - خم شدن (رقص)",
+        "MOVES.ClapHigh": "کلپ های (رقص)",
+        "MOVES.Dab": "داب (رقص)",
+        "MOVES.DoubleJam": "پریدن با دو پا روی زمین - دابل داون (رقص)",
+        "MOVES.Drop": "انداختن",
+        "MOVES.Floss": "فلاس - قر دادن (رقص)",
+        "MOVES.Fresh": "فِرِش (رقص)",
+        "MOVES.Clown": "گنگام (رقص)",
+        "MOVES.Kick": "ستاره",
+        "MOVES.ThisOrThat": "دیس اور دت (رقص)",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "هیچکدام"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "(بعدی)",
+        "\"prev\"": "(قبلی)",
+        "\"rand\"": "(تصادفی)",
+        "MOVES.Roll": "بادی رول - خم شدن (رقص)",
+        "MOVES.ClapHigh": "کلپ های (رقص)",
+        "MOVES.Dab": "داب (رقص)",
+        "MOVES.DoubleJam": "پریدن با دو پا روی زمین - دابل داون (رقص)",
+        "MOVES.Drop": "انداختن",
+        "MOVES.Floss": "فلاس - قر دادن (رقص)",
+        "MOVES.Fresh": "فِرِش (رقص)",
+        "MOVES.Clown": "گنگام (رقص)",
+        "MOVES.Kick": "ستاره",
+        "MOVES.ThisOrThat": "دیس اور دت (رقص)",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "هیچکدام"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "تغییر {GROUP}{PROPERTY} به اندازه {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"width\"": "",
+        "\"height\"": "ارتفاع",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت افقی",
+        "\"y\"": "موقعیت عمودی"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "مرکز",
+        "{x: 200, y: 100}": "بالا",
+        "{x: 200, y: 300}": "پایین",
+        "{x: 100, y: 200}": "سمت چپ",
+        "{x: 300, y: 200}": "سمت راست",
+        "{x: 100, y: 100}": "بالا چپ",
+        "{x: 300, y: 100}": "بالا راست",
+        "{x: 100, y: 300}": "پایین چپ",
+        "{x: 300, y: 300}": "سمت راست پایین",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "تصادفی"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "{N} {COSTUME} جدید بساز با {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "21",
+        "22": "22",
+        "23": "23",
+        "24": "24",
+        "25": "25",
+        "26": "26",
+        "27": "27",
+        "28": "28",
+        "29": "29",
+        "30": "30",
+        "31": "31",
+        "32": "32",
+        "33": "33",
+        "34": "34",
+        "35": "35",
+        "36": "36",
+        "37": "37",
+        "38": "38",
+        "39": "39",
+        "40": "40"
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "حاشیه",
+        "\"inner\"": "داخل مربع",
+        "\"diamond\"": "الماس",
+        "\"circle\"": "دایره‌",
+        "\"grid\"": "شبکه",
+        "\"top\"": "ردیف بالا",
+        "\"row\"": "کلاس",
+        "\"bottom\"": "ردیف پایین",
+        "\"left\"": "ستون چپ",
+        "\"column\"": "ستون",
+        "\"right\"": "ستون راست",
+        "\"x\"": "کریس کراس (ضربدری)",
+        "\"plus\"": "بعلاوه",
+        "\"spiral\"": "مارپیچ",
+        "\"infinity\"": "خط بینهایت",
+        "\"random\"": "تصادفی"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "تنظیم افکت پس‌زمینه روی {PALETTE}{EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "هیچکدام",
+        "\"rand\"": "(تصادفی)",
+        "\"quads\"": "زاویه‌ (افکت)",
+        "\"disco_ball\"": "دسکو بال",
+        "\"fireworks\"": "آتش‌بازی",
+        "\"growing_stars\"": "ستاره‌های بزرگ شونده (افکت)",
+        "\"higher_power\"": "",
+        "\"swirl\"": "هیپنو (افکت)",
+        "\"kaleidoscope\"": "هزار رنگ (افکت)",
+        "\"lasers\"": "نور لیزر سالن رقص (افکت)",
+        "\"splatter\"": "رنگ پاشی (افکت)",
+        "\"snowflakes\"": "برف (افکت)",
+        "\"squiggles\"": "موج موج (افکت)",
+        "\"galaxy\"": "فضا",
+        "\"sparkles\"": "درخشش (افکت)",
+        "\"spiral\"": "مارپیچ (افکت)",
+        "\"stars\"": "ستاره  (افکت)"
+      },
+      "PALETTE": {
+        "\"rave\"": "سیاه و سفید (افکت)",
+        "\"cool\"": "جالب (پالت رنگ)",
+        "\"electronic\"": "الکترونیکی (پالت)",
+        "\"iceCream\"": "بستنی (پالت)",
+        "\"default\"": "روشن (پالت)",
+        "\"neon\"": "نئون (پالت)",
+        "\"tropical\"": "استوایی (پالت)",
+        "\"vintage\"": "آنتیک (پالت)",
+        "\"warm\"": "گرم (پالت)"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "{GROUP}{PROPERTY} را روی {VAL} تنظیم کن",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"width\"": "",
+        "\"height\"": "ارتفاع",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت افقی",
+        "\"y\"": "موقعیت عمودی",
+        "\"tint\"": "ته رنگ"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "{GROUP}{PROPERTY} را بهم بریز",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"width\"": "",
+        "\"height\"": "ارتفاع",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت افقی",
+        "\"y\"": "موقعیت عمودی",
+        "\"tint\"": "ته رنگ"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "اسپرایت {SPRITE} ، {BEHAVIOR} را شروع می‌کند"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت x",
+        "\"y\"": "موقعیت y",
+        "\"direction\"": "جهت حرکت"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "بالا",
+        "{x: 200, y: 300}": "پایین",
+        "{x: 100, y: 200}": "سمت چپ",
+        "{x: 300, y: 200}": "سمت راست",
+        "{x: 200, y: 200}": "مرکز",
+        "{x: 100, y: 100}": "بالا چپ",
+        "{x: 300, y: 100}": "بالا راست",
+        "{x: 100, y: 300}": "پایین چپ",
+        "{x: 300, y: 300}": "سمت راست پایین",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "تصادفی"
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت x",
+        "\"y\"": "موقعیت y",
+        "\"direction\"": "جهت حرکت"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": "{SPRITE} در حال حاضر {BEHAVIOR}"
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "رنگ تصادفی"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "اسپرایت {SPRITE} ، {BEHAVIOR} را متوقف می‌کند"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "شهر",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "چمن سراسری",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "جاده بیابانی",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "مزرعه",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "علف",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "جلوی خانه",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "آشپزخانه",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "اتاق نشیمن",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "چمنزار",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "چشم‌انداز پارک",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "درختان کاج",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "زمین فوتبال",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "مرحله",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "مترو",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "خورشید و رنگین کمان (تصویر)",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "نور خورشید",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "زمین تنیس",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "جزیره همراه با درخت",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "زیر زمین"
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "اندازه",
+        "\"rotation\"": "چرخش",
+        "\"x\"": "موقعیت x",
+        "\"y\"": "موقعیت y",
+        "\"direction\"": "جهت حرکت"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "سمت راست",
+        "\"left\"": "سمت چپ"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "بالا",
+        "\"below\"": "زیر"
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "یک اسپرایت جدید {COSTUME} در محل {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "بالا",
+        "{x: 200, y: 300}": "پایین",
+        "{x: 100, y: 200}": "سمت چپ",
+        "{x: 300, y: 200}": "سمت راست",
+        "{x: 200, y: 200}": "مرکز",
+        "{x: 100, y: 100}": "بالا چپ",
+        "{x: 300, y: 100}": "بالا راست",
+        "{x: 100, y: 300}": "پایین چپ",
+        "{x: 300, y: 300}": "سمت راست پایین",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "تصادفی"
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "وقتی {SPRITE} کلیک شد"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "وقتی {KEY} زده شد",
+    "options": {
+      "KEY": {
+        "\"up\"": "فلش سمت بالا",
+        "\"down\"": "فلش سمت پایین",
+        "\"left\"": "فلش سمت چپ",
+        "\"right\"": "فلش سمت راست",
+        "\"space\"": "کلید اسپیس",
+        "\"w\"": "غرب",
+        "\"a\"": "الف",
+        "\"s\"": "جنوب",
+        "\"d\"": "د"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "فلش سمت بالا",
+        "\"down\"": "فلش سمت پایین",
+        "\"left\"": "فلش سمت چپ",
+        "\"right\"": "فلش سمت راست",
+        "\"space\"": "کلید اسپیس",
+        "\"w\"": "غرب",
+        "\"a\"": "الف",
+        "\"s\"": "جنوب",
+        "\"d\"": "د"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": "وقتی ماوس کلیک کرد"
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "فلش سمت بالا",
+        "\"down\"": "فلش سمت پایین",
+        "\"left\"": "فلش سمت چپ",
+        "\"right\"": "فلش سمت راست",
+        "\"space\"": "کلید اسپیس"
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "میکروسکوپ {INPUT1} دارد",
+    "options": {
+      "INPUT1": {
+        "1": "آب لیمو",
+        "3": "جوش شیرین",
+        "5": "هر دو"
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "میکروسکوپ را روی [0][null] تنظیم کنید",
+    "options": {
+      "INPUT1": {
+        "1": "آب لیمو",
+        "3": "جوش شیرین",
+        "5": "هر دو"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "جامد",
+        "new Behavior(liquid, [])": "مایع",
+        "new Behavior(wandering, [])": "گاز"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "رفتار {COSTUME} تا {BEHAVIOR} را تنظیم کنید",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "ذرات جامد ",
+        "\"liquid\"": "ذرات مایع",
+        "\"gas\"": "ذرات گاز"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "[Testing] تنظیم [0][COSTUME] به [1][BEHAVIOR] رفتار",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "ذرات جامد ",
+        "\"liquid\"": "ذرات مایع",
+        "\"gas\"": "ذرات گاز"
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "قاب را روی {BRUSH} تنظیم کن",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "بامبو (برس)",
+        "\"beaded\"": "مهره مهره (برس)",
+        "\"brick\"": "آجر",
+        "\"decorative\"": "تزئینی",
+        "\"donuts\"": "دونات",
+        "\"fire\"": "آتش",
+        "\"flowers\"": "گل‌ها",
+        "\"gilded\"": "طلاکاری شده",
+        "\"hearts\"": "قلب‌ها",
+        "\"iceCream\"": "بستنی",
+        "\"leaves\"": "برگ‌ها",
+        "\"metal\"": "قاب فلزی",
+        "\"pawPrints\"": "رد پا",
+        "\"rainbow\"": "رنگین کمان",
+        "\"stars\"": "ستاره‌ها",
+        "\"swirls\"": "چرخشی",
+        "\"waves\"": "امواج",
+        "\"wood\"": "قاب چوبی",
+        "\"zigzag\"": "زیگزاگ"
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": "افزودن خط {LINE}"
+  },
+  "Poetry_addTextHighlight": {
+    "text": "افزودن متن هایلایت {COLOR}"
+  },
+  "Poetry_animateText": {
+    "text": "متن متحرک"
+  },
+  "Poetry_destroy": {
+    "text": "حذف {ANIMATION_NAME}"
+  },
+  "Poetry_glideTo": {
+    "text": "{SPRITE} آرام به {LOCATION} می‌رود"
+  },
+  "Poetry_hideText": {
+    "text": "مخفی کردن متن"
+  },
+  "Poetry_makeBurst": {
+    "text": "ایجاد افکت {EFFECT} با {NUM}{ANIMATION_NAME} اسپرایت",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "انفجار",
+        "\"pop\"": "ترکیدن (افکت)",
+        "\"rain\"": "بارانی",
+        "\"spiral\"": "مارپیچ"
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "یک اسپرایت جدید {ANIMATION_NAME} در محل {LOCATION} بساز"
+  },
+  "Poetry_makeNumSprites": {
+    "text": "{NUM} اسپرایت جدید {ANIMATION_NAME} بساز"
+  },
+  "Poetry_playMusic": {
+    "text": "پخش {SOUND}",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "درخشان (صدا)",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "آرام (صدا)",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "آتش کمپینگ",
+        "\"sound://category_nature/rain_loop.mp3\"": "نم‌نم باران (صدا)",
+        "\"sound://category_background/fire_burning.mp3\"": "کنار آتش (صدا)",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "جنگل",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "ساز چنگ (صدا)",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "تسخیر شده (صدا)",
+        "\"sound://category_background/inside_plane.mp3\"": "وزوز (صدا)",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "ماموریت (صدا)",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "شب",
+        "\"sound://category_background/ocean_waves.mp3\"": "اقیانوس",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "بارانی (صدا)",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "جنگل بارانی",
+        "\"sound://category_background/repitition.mp3\"": "رانندگی (صدا)",
+        "\"sound://category_background/wavering_wind.mp3\"": "خواب آلود",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "آرام",
+        "\"sound://category_background/waterfall.mp3\"": "آبشار (صدا)"
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "{SOUND} را پخش کن",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "زنگ",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "جادویی (صدا)",
+        "\"sound://category_digital/boing_2.mp3\"": "صدای بوئینگ",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "حباب",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "حرف زدن (صدا)",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "خالی شدن باد (صدا)",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "شکست (صدا)",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "لرزش (صدا)",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "پرش",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "نور",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "پوف (صدا)",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "اسکن (صدا)",
+        "\"sound://category_background/typewriter.mp3\"": "ماشین تایپ (صدا)",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "پر طراوت (صدا)",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "برنده (صدا)",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "گردباد (صدا)",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": "لوله‌های فلزی  (صدا)"
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": "نویسنده: {AUTHOR}"
+  },
+  "Poetry_setBackground": {
+    "text": "تنظیم پس‌زمینه روی {COLOR}"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "تنظیم پس‌زمینه روی {EFFECT}{PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "گل کردن (افکت)",
+        "\"bubbles\"": "حباب (افکت)",
+        "\"clouds\"": "ابری",
+        "\"confetti\"": "کاغذ رنگی (افکت)",
+        "\"darkCircles\"": "محو شدن (افکت)",
+        "\"fadeColors\"": "یخ زدن (افکت)",
+        "\"hearts\"": "قلب‌ها",
+        "\"space\"": "حس سرعت (افکت)",
+        "\"rain\"": "بارانی",
+        "\"ripples\"": "حرکت موجی (افکت)",
+        "\"colors\"": "تغییر رنگ (افکت)",
+        "\"stars\"": "ستاره‌ای (افکت)",
+        "\"squiggles\"": "موجی (افکت)"
+      },
+      "PALETTE": {
+        "\"autumn\"": "پاییز (پالت)",
+        "\"sunrise\"": "سپیده‌دم (پالت)",
+        "\"sunset\"": "غروب (پالت)",
+        "\"grayscale\"": "خاکستری (پالت)",
+        "\"ocean\"": "اقیانوس",
+        "\"rainbow\"": "رنگین کمان",
+        "\"roses\"": "سرخ (پالت)",
+        "\"sky\"": "آسمانی (پالت)",
+        "\"spring\"": "بهار",
+        "\"summer\"": "تابستانی (پالت)",
+        "\"winter\"": "زمستان"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "تنظیم پس‌زمینه روی {IMG}"
+  },
+  "Poetry_setFont": {
+    "text": "تنظیم فونت: {FONT}",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "Arial",
+        "\"Arial Black\"": "Arial Black",
+        "\"Courier\"": "Courier",
+        "\"Cursive\"": "دستخط",
+        "\"Impact\"": "Impact",
+        "\"Georgia\"": "Georgia",
+        "\"Times\"": "Times"
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": "تنظیم رنگ متن: {FILL}"
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "اجرای افکت {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "حباب (افکت)",
+        "\"confetti\"": "کاغذ رنگی (افکت)",
+        "\"hearts\"": "قلب‌ها",
+        "\"emojis\"": "شکلک خوشحال (افکت)",
+        "\"rain\"": "بارانی",
+        "\"starburst\"": "استارباست (افکت)",
+        "\"glass\"": "شیشه شکسته (افکت)",
+        "\"twinkling\"": "چشمک زن (افکت)"
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": "تنظیم اندازه {SPRITE} به {VAL}"
+  },
+  "Poetry_setTextEffect": {
+    "text": "تنظیم افکت متن روی {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "محو شدن (افکت)",
+        "\"flyLeft\"": "پرواز از چپ (افکت)",
+        "\"flyRight\"": "پرواز از راست (افکت)",
+        "\"flyTop\"": "پرواز از بالا (افکت)",
+        "\"flyBottom\"": "پرواز از پایین (افکت)",
+        "\"typewriter\"": "ماشین تایپ (صدا)"
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": "تنظیم عنوان: {TITLE}"
+  },
+  "Poetry_startBehavior": {
+    "text": "اسپرایت {ANIMATION_NAME} ، {BEHAVIOR} را شروع می‌کند ",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "بال زدن",
+        "\"growing\"": "رشد کردن",
+        "\"jittering\"": "با عصبانیت رفتار کردن",
+        "\"moving_north_and_looping\"": "حرکت حلقوی به سمت شمال",
+        "\"moving_south_and_looping\"": "حرکت حلقوی به سمت جنوب",
+        "\"moving_east_and_looping\"": "حرکت حلقوی به سمت شرق",
+        "\"moving_west_and_looping\"": "حرکت حلقوی به سمت غرب",
+        "\"shrinking\"": "کوچک شدن",
+        "\"spinning_left\"": "چرخش به سمت چپ",
+        "\"spinning_right\"": "چرخش به سمت راست",
+        "\"swimming_left_and_right\"": "شنا",
+        "\"wandering\"": "گردش کردن",
+        "\"wobbling\"": "تلوتلو خوردن"
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "اسپرایت {ANIMATION_NAME} ، {BEHAVIOR} را متوقف می‌کند ",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "بال زدن",
+        "\"growing\"": "رشد کردن",
+        "\"jittering\"": "با عصبانیت رفتار کردن",
+        "\"moving_north_and_looping\"": "حرکت حلقوی به سمت شمال",
+        "\"moving_south_and_looping\"": "حرکت حلقوی به سمت جنوب",
+        "\"moving_east_and_looping\"": "حرکت حلقوی به سمت شرق",
+        "\"moving_west_and_looping\"": "حرکت حلقوی به سمت غرب",
+        "\"shrinking\"": "کوچک شدن",
+        "\"spinning_left\"": "چرخش به سمت چپ",
+        "\"spinning_right\"": "چرخش به سمت راست",
+        "\"swimming_left_and_right\"": "شنا",
+        "\"wandering\"": "گردش کردن",
+        "\"wobbling\"": "تلوتلو خوردن",
+        "\"all\"": "- تمام کارها -"
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "وقتی خط {N} نمایش داده شد",
+    "options": {
+      "N": {
+        "0": "",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "چرخش به سمت راست",
+        "new Behavior(spinning_left, [])": "چرخش به سمت چپ",
+        "new Behavior(fluttering, [])": "بال زدن",
+        "new Behavior(jittering, [])": "با عصبانیت رفتار کردن",
+        "new Behavior(wobbling, [])": "تلوتلو خوردن",
+        "new Behavior(wandering, [])": "گردش کردن",
+        "new Behavior(patrolling, [])": "گشت‌زنی"
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": "کشیدن دودویی: {BIN}"
+  },
+  "binary_drawBinScreen": {
+    "text": "صفحه را رسم کن:\n{B1}\n{B2}\n{B3}\n{B4}\n{B5}\n{B6}\n{B7}\n{B8}"
+  },
+  "binary_drawDec": {
+    "text": "کشیدن اعشاری: {DEC}"
+  },
+  "binary_drawPixelHere": {
+    "text": "تنظیم پیکسل: {VAL}",
+    "options": {
+      "VAL": {
+        "1": "فعال",
+        "0": "خاموش",
+        "\"toggle\"": "تغییر وضع دادن"
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": "کشیدن رشته: {STR}"
+  },
+  "binary_goTo": {
+    "text": "پرش به: {LOC}"
+  },
+  "binary_goToHome": {
+    "text": "پرش به بالا و سمت چپ"
+  },
+  "binary_gridSize": {
+    "text": "تنظیم اندازه چهارخانه روی {SIZE}"
+  },
+  "binary_move": {
+    "text": "حرکت به {DIR}",
+    "options": {
+      "DIR": {
+        "\"up\"": "بالا",
+        "\"down\"": "پایین",
+        "\"left\"": "سمت چپ",
+        "\"right\"": "سمت راست"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "وقتی {KEY} زده شد",
+    "options": {
+      "KEY": {
+        "\"up\"": "بالا",
+        "\"down\"": "پایین",
+        "\"left\"": "سمت چپ",
+        "\"right\"": "سمت راست",
+        "\"space\"": "فضا",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "اگر مسیر {DIR} باشد\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "جلو",
+        "'right'": "به سمت راست",
+        "'left'": "به سمت چپ"
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "اگر روی {TYPE} ایستاده است\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "مرجان آبی‌رنگ",
+        "'redCoralBlock'": "مرجان قرمز رنگ",
+        "'sand'": "شن",
+        "'wool_blue'": "دریای آبی عمیق",
+        "'planksOak'": "چوب بلوط",
+        "'seaLantern'": "فانوس زیردریایی"
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "اگر روی {TYPE} ایستاده است\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'sand'": "شن",
+        "'darkPrismarine'": "بلوک سبزآبی تیره",
+        "'seaLantern'": "فانوس زیردریایی"
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "حرکت به جلو"
+  },
+  "craft_placeBlock": {
+    "text": "قرار بده: {blockType}",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "درخت بلوط بدون پوست",
+        "\"strippedDarkOak\"": "درخت بلوط تیره‌ی بدون پوست",
+        "\"stoneBricks\"": "آجرهای سنگی",
+        "\"mossyStoneBricks\"": "آجرهای سنگی خزه گرفته",
+        "\"crackedStoneBricks\"": "آجرهای سنگی شکسته",
+        "\"chiseledStoneBricks\"": "آجرهای سنگی تزئینی",
+        "\"blueCoralBlock\"": "بلوک مرجان آبی",
+        "\"pinkCoralBlock\"": "بلوک مرجان صورتی",
+        "\"magentaCoralBlock\"": "بلوک مرجان سرخابی",
+        "\"redCoralBlock\"": "بلوک مرجان قرمز",
+        "\"yellowCoralBlock\"": "بلوک مرجان زرد",
+        "\"blueDeadCoralBlock\"": "بلوک مرجان مرده‌ی آبی رنگ",
+        "\"pinkDeadCoralBlock\"": "بلوک مرجان مرده‌ی صورتی رنگ",
+        "\"magentaDeadCoralBlock\"": "بلوک مرجان مرده‌ی سرخابی",
+        "\"readDeadCoralBlock\"": "بلوک مرجان مرده‌ی قرمز",
+        "\"yellowDeadCoralBlock\"": "بلوک مرجان مرده‌ی زرد",
+        "\"prismarine\"": "بلوک سبزآبی",
+        "\"darkPrismarine\"": "بلوک سبزآبی تیره",
+        "\"seaLantern\"": "فانوس زیردریایی",
+        "\"packedIce\"": "بلوک یخی",
+        "\"blueIce\"": "بلوک یخی آبی",
+        "\"blackConcrete\"": "بلوک بتون سیاه",
+        "\"seaGrass\"": "بلوک علف دریایی",
+        "\"kelp\"": "بلوک کتانجک (نوعی گیاه دریایی)",
+        "\"polishedGranite\"": "گرانیت پولیش خورده"
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "قرار دادن بلوک سبزآبی"
+  },
+  "craft_placeTorch": {
+    "text": "مشعل را قرار بده"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "تکرار کن تا زمانیکه کانال کامل شود:\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "تکرار کنید تا زمانی که به هدف برسیم:\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "{ENTITY} را تولید مثل کن",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "ماهی کاد",
+        "\"dolphin\"": "دلفین",
+        "\"salmon\"": "ماهی آزاد",
+        "\"seaTurtle\"": "لاکپشت دریایی",
+        "\"squid\"": "ماهی مرکب",
+        "\"tropicalFish\"": "ماهی استوایی"
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "چرخش به {DIR}",
+    "options": {
+      "DIR": {
+        "right": "راست ↻",
+        "left": "چپ ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": ""
+  },
+  "ecosystems_eat": {
+    "text": ""
+  },
+  "ecosystems_goldilocks": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "",
+        "\"just right\"": "",
+        "\"too little\"": ""
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "",
+        "{x1:0, x2:400, y1:150, y2:250}": "",
+        "{x1:0, x2:400, y1:0, y2:200}": ""
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": "پاک کردن عنوانها"
+  },
+  "storylab_printText": {
+    "text": "چاپ {TEXT}"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "اجرای افکت {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "حباب (افکت)",
+        "\"confetti\"": "کاغذ رنگی (افکت)",
+        "\"hearts\"": "قلب‌ها",
+        "\"rain\"": "بارانی",
+        "\"starburst\"": "استارباست (افکت)",
+        "\"twinkling\"": "چشمک زن (افکت)"
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": "عنوان را تنظیم کن: {HEADING}"
+  },
+  "storylab_setPromptWithChoice": {
+    "text": "به کاربر برای متغیر {VAR} سوال {QUESTION} با انتخاب {A} را بفرست"
+  },
+  "storylab_setSubheading": {
+    "text": "عنوان فرعی را تنظیم کن: {SUBHEADING}"
+  },
+  "transformers_playSoundOptions": {
+    "text": "{SOUND} را پخش کن",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "گلیچ",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": "کراش"
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "تنظیم اندازه‌ی تمام اسپرایتها به {SIZE}",
+    "options": {
+      "SIZE": {
+        "0.50": "کوچک",
+        "0.75": "متوسط",
+        "1.00": "بزرگ",
+        "2.00": "بسیار بزرگ",
+        "0": "تصادفی"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "تنظیم اندازه {SPRITE} به {SIZE}",
+    "options": {
+      "SIZE": {
+        "0.50": "کوچک",
+        "0.75": "متوسط",
+        "1.00": "بزرگ",
+        "2.00": "بسیار بزرگ",
+        "0": "تصادفی"
+      }
+    }
+  }
+}

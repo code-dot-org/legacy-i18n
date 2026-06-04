@@ -1,0 +1,126 @@
+{
+  "nl-NL": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "20-uur Intro cursus"
+        },
+        "algebra": {
+          "display_name": "Informatica in Algebra"
+        },
+        "allthethingscourse": {
+          "display_name": "alledingencursus"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Aquatische reis"
+        },
+        "artist": {
+          "display_name": "Kunstenaar"
+        },
+        "course1": {
+          "display_name": "Cursus 1"
+        },
+        "course2": {
+          "display_name": "Cursus 2"
+        },
+        "course3": {
+          "display_name": "Cursus 3"
+        },
+        "course4": {
+          "display_name": "Les 4"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "Navigeen door Code.org voor leraren van de CSA Pilot"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csd": {
+          "display_name": "Ontdekkingen in de informatica"
+        },
+        "csp": {
+          "display_name": "Basisprincipes uit de informatica"
+        },
+        "dance-unplugged": {
+          "display_name": "Unplugged dansfeest"
+        },
+        "edit-code": {
+          "display_name": "Code Bewerken"
+        },
+        "flappy": {
+          "display_name": "Flappy Code"
+        },
+        "frozen": {
+          "display_name": "Code met Anna en Elsa"
+        },
+        "gumball": {
+          "display_name": "Kauwgom Speel Lab"
+        },
+        "hello-world-soccer": {
+          "display_name": "Hello World: Voetbal"
+        },
+        "hello-world-space": {
+          "display_name": "Hallo World: Space"
+        },
+        "hero": {
+          "display_name": "Minecraft: Heldenreis"
+        },
+        "hourofcode": {
+          "description": "Probeer de grondbeginselen van de informatica met figuren uit angry Birds, Plant vs. Zombies en Scrat van Ice Age!",
+          "display_name": "Klassiek doolhof"
+        },
+        "how-ai-works": {
+          "display_name": "Hoe AI werkt"
+        },
+        "iceage": {
+          "display_name": "Ijs tijd Speel Lab"
+        },
+        "infinity": {
+          "display_name": "Disney Infinity Play Lab"
+        },
+        "jigsaw": {
+          "display_name": "Legpuzzel"
+        },
+        "mc": {
+          "display_name": "Minecraft avonturier"
+        },
+        "minecraft": {
+          "display_name": "Minecraft Ontwerper"
+        },
+        "oceans": {
+          "display_name": "AI voor oceanen"
+        },
+        "outbreak": {
+          "display_name": "Uitbraaksimulator"
+        },
+        "outbreak-csc": {
+          "display_name": "Uitbraak"
+        },
+        "pixelation": {
+          "display_name": "Pixelachtig"
+        },
+        "playlab": {
+          "display_name": "Speel Lab"
+        },
+        "poem-art": {
+          "display_name": "Poëzie"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "soccer": {
+          "display_name": "voetbal"
+        },
+        "step": {
+          "display_name": "stap"
+        },
+        "text-compression": {
+          "display_name": "Tekstcompressie"
+        }
+      }
+    }
+  }
+}

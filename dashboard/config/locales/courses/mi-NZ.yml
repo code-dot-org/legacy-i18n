@@ -1,0 +1,240 @@
+---
+mi:
+  data:
+    course:
+      name:
+        20-hour:
+          description_short: Ka whakaakona i tēnei akoranga 20-haora te roa ngā ariā
+            uho o te pūtaiao rorohiko me te tuhiwaehere i ngā akoranga 2-4.
+          description_student: Ka whakaakona i tēnei akoranga 10-haora te roa i ngā
+            ariā uho o te pūtaiao rorohiko me te tuhiwaehere i ngā akoranga 2-4. I
+            whakahoahoatia tēnei akoranga hei mahi mā ngā tau 10-18 te pakeke. Tirohia
+            ngā akoranga 2-4 kia whānui ake te wheako!
+          description_teacher: Ka whakaakona i tēnei akoranga 10-haora te roa i ngā
+            ariā uho o te pūtaiao rorohiko me te tuhiwaehere i ngā akoranga 2-4. I
+            whakahoahoatia tēnei akoranga hei mahi mā ngā tau 10-18 te pakeke. Tirohia
+            ngā akoranga 2-4 kia whānui ake te wheako!
+          title: Whakataki Whakatere ki te Akoranga CS
+        aquatic:
+          description_short: Me whakamahi i to whakaaro hangarau me nga pukenga whakaoti
+            ki te torotoro, ki te hanga ao ki raro moana i te waehere!
+          title: 'Toihuke: Rerenga Moana'
+        artist:
+          description_short: Tātuhia ngā pikitia me ngā hoahoa rawe me te Rehetoi!
+          description_student: Tātuhia ngā pikitia me ngā hoahoa rawe me te Rehetoi!
+          description_teacher: Tātuhia ngā pikitia me ngā hoahoa rawe me te Rehetoi!
+          title: Rehetoi
+        basketball:
+          description_short: Hangaia tētahi kēmu poitūkohu
+          description_student: Hangaia tētahi kēmu poitūkohu
+          description_teacher: Hangaia tētahi kēmu poitūkohu
+          title: Hangaia tētahi kēmu poitūkohu
+        course1:
+          description_short: Tīmataria ki te Akoranga 1 mō ngā kaipānui pīpī.
+          description_student: Mō ngā kaipānui hou, me tīmata i Akoranga 1. Mā ngā
+            akonga e hanga ngā papatono rorohiko hei āwhina i a rātou ki te ako ki
+            te mahi tahi, me te whanake i ā rātou pukenga rapanga, me te manawanui
+            ki te whakaoti i ngā mahi uaua. Hei te mutunga o te Akoranga ka hangaia
+            e ngā akonga i ō rātou ake kēmu, kōrero paki rānei, ka taea hoki te tuari
+            atu. Pai mō ngā tamariki tau 1-2 i te kura.
+          description_teacher: Mō ngā kaipānui hou, me tīmata i Akoranga 1. Mā ngā
+            akonga e hanga ngā papatono rorohiko hei āwhina i a rātou ki te ako ki
+            te mahi tahi, me te whanake i ā rātou pukenga rapanga, me te manawanui
+            ki te whakaoti i ngā mahi uaua. Hei te mutunga o te Akoranga ka hangaia
+            e ngā akonga i ō rātou ake kēmu, kōrero paki rānei, ka taea hoki te tuari
+            atu. Pai mō ngā tamariki tau 1-2 i te kura.
+          title: Akoranga 1
+        course2:
+          description_short: Tīmataria ki te Akoranga 2 mō ngā ākonga e taea ana te
+            pānui.
+          description_student: Mō ngā ākonga e taea ana te pānui, ā, kāore ā rātou
+            wheako tuhiwaehere, me tīmata ki te Akoranga 2. I tēnei akoranga, ka waihangahia
+            e ngā ākonga ngā papatono kia whakaoti rapanga, kia whakawhanake kēmu
+            pāhekoheko, pūrākau rānei hei tiritiri. E manakohia ana mō ngā taumata
+            2-5.
+          description_teacher: Mō ngā ākonga e taea ana te pānui, ā, kāore ā rātou
+            wheako tuhiwaehere, me tīmata ki te Akoranga 2. I tēnei akoranga, ka waihangahia
+            e ngā ākonga ngā papatono kia whakaoti rapanga, kia whakawhanake kēmu
+            pāhekoheko, pūrākau rānei hei tiritiri. E manakohia ana mō ngā taumata
+            2-5.
+          title: Akoranga 2
+        course3:
+          description_short: Ka whai-ake te Akoranga 3 i te Akoranga 2.
+          description_student: I hoahoa ai te Akoranga 3 mō ngā ākonga kua puta kē
+            i te Akoranga 2. Ka whakawhānuitia te titiro a ngā ākonga ki ngā kaupapa
+            tuhiwaehere i tirohia i ngā akoranga o muri kia waihanga i ngā otinga
+            hangore mō ngā rapanga matatini. Kia tae ki te paunga o tēnei ākoranga,
+            ka waihangahia e ngā ākonga ngā pūrākau pāhekoheko me ngā kēmu hei tiritiri
+            ki te tangata ahakoa ko wai. E manakohia ana mō ngā taumata 4-5.
+          description_teacher: I hoahoa ai te Akoranga 3 mō ngā ākonga kua puta kē
+            i te Akoranga 2. Ka whakawhānuitia te titiro a ngā ākonga ki ngā kaupapa
+            tuhiwaehere i tirohia i ngā akoranga o muri kia waihanga i ngā otinga
+            hangore mō ngā rapanga matatini. Kia tae ki te paunga o tēnei ākoranga,
+            ka waihangahia e ngā ākonga ngā pūrākau pāhekoheko me ngā kēmu hei tiritiri
+            ki te tangata ahakoa ko wai. E manakohia ana mō ngā taumata 4-5.
+          title: Akoranga 3
+        course4:
+          description_short: Me puta kē ngā ihu o ngā ākonga i ngā Akoranga 2 me te
+            3 i mua i te whai Akoranga 4.
+          description_student: I hoahoa ai te Akoranga 4 mō ngā ākonga kua puta kē
+            i ngā Akoranga 2 me te 3. Ka ako ngā ākonga me pēhea te whakaoti rapanga
+            matatini rawa i a rātou e ako ana ki te tōpū i ngā tini ariā ina whakaoti
+            ana i ia wero. Kia mutu te Akoranga nei, ka taea e ngā ākonga te waihanga
+            papatono hei whakaatu i ngā tini pūkenga, tae atu ki ngā koromeke me ngā
+            taumahi whai tawhā. E manakohia ana mō ngā taumata 4-8.
+          description_teacher: I hoahoa ai te Akoranga 4 mō ngā ākonga kua puta kē
+            i ngā Akoranga 2 me te 3. Ka ako ngā ākonga me pēhea te whakaoti rapanga
+            matatini rawa i a rātou e ako ana ki te tōpū i ngā tini ariā ina whakaoti
+            ana i ia wero. Kia mutu te Akoranga nei, ka taea e ngā ākonga te waihanga
+            papatono hei whakaatu i ngā tini pūkenga, tae atu ki ngā koromeke me ngā
+            taumahi whai tawhā. E manakohia ana mō ngā taumata 4-8.
+          title: Akoranga 4
+        course4pre:
+          description_short: He akoranga poto o ngā ariā mā ngā ākonga kāore anō kia
+            whāia te Akoranga 2 me te 3.
+          description_student: He akoranga poto o ngā ariā mā ngā ākonga kāore anō
+            kia whāia te Akoranga 2 me te 3.
+          description_teacher: He akoranga poto o ngā ariā mā ngā ākonga kāore anō
+            kia whāia te Akoranga 2 me te 3.
+          title: Akoranga 4 Tōmua
+        dance:
+          description_short: Me ngā waiata a Katy Perry, Madonna, J. Balvin, Keith
+            Urban, Ciara me etahi atu!
+        dance-2019:
+          title: Te Pāti Kanikani
+        dance-extras:
+          description_student: Neke atu i te kotahi haora, anei ethahi wero ano.
+          description_teacher: Neke atu i te kotahi haora, anei ethahi wero ano.
+        dance-extras-2019:
+          description_student: Neke atu i te kotahi haora, anei ethahi wero ano.
+          description_teacher: Neke atu i te kotahi haora, anei ethahi wero ano.
+          title: Me Kanikani Tonu
+        dance-extras-gallery:
+          description_student: Neke atu i te kotahi haora, anei ethahi wero ano.
+          description_teacher: Neke atu i te kotahi haora, anei ethahi wero ano.
+          title: Me Kanikani Tonu
+        dance-unplugged:
+          title: Te Pāti Kanikani Purukore
+        events:
+          description_short: Ngā Takunetanga
+          description_student: Ngā Takunetanga
+          description_teacher: Ngā Takunetanga
+          title: Ngā Takunetanga
+        flappy:
+          description_short: Tuhia tō ake kēmu Flappy i te 10 meneti iti iho!
+          description_student: E hiahia ana koe te ki te tuhi i tō ake kēmu i roto
+            iho i te tekau miniti? Whakamātauria tā mātou whakaakoranga Waehere Flappy!
+          description_teacher: E hiahia ana koe te ki te tuhi i tō ake kēmu i roto
+            iho i te tekau miniti? Whakamātauria tā mātou whakaakoranga Waehere Flappy!
+          title: Waehere Flappy
+        frozen:
+          description_student: Me whakamahi i te tuhiwaehere kia hono atu ki a Anna
+            rāua ko Elsa i a rāua e tūhura ana i te wana me te ihi o te tio. Ka waihangahia
+            e koe ngā whā hukarere me ngā tauira i a koe e reti hukapapa ana, ā, ka
+            waihangahia tētahi ao hōtoke hei tiritiri atu ki ō hoa!
+          description_teacher: Me whakamahi i te tuhiwaehere kia hono atu ki a Anna
+            rāua ko Elsa i a rāua e tūhura ana i te wana me te ihi o te tio. Ka waihangahia
+            e koe ngā whā hukarere me ngā tauira i a koe e reti hukapapa ana, ā, ka
+            waihangahia tētahi ao hōtoke hei tiritiri atu ki ō hoa!
+          title: Tuhia te waehere ki tō Anna me Elsa taha
+        gumball:
+          description_short: Waihangahia tētahi pūrākau, tētahi kēmu rānei me te Taiwhanga
+            Tākaro Gumball!
+          description_student: Waihangahia tētahi pūrākau, tētahi kēmu rānei me te
+            Taiwhanga Tākaro Gumball!
+          description_teacher: Waihangahia tētahi pūrākau, tētahi kēmu rānei me te
+            Taiwhanga Tākaro Gumball!
+          title: Taiwhanga Tākaro Gumball
+        hero:
+          description_short: Kua hoki mai a  Te Mahimaina me tetahi mahi hou mo te
+            Haora Waehere!
+        hoc-impact-study:
+          description_short: Whakamātauhia ngā mahi taketake o te pūtaiao rorohiko
+            me ngā tini pūāhua ngahau!
+        hour-of-code:
+          description_short: Whakamātauhia ngā mahi taketake o te pūtaiao rorohiko
+            me ngā tini pūāhua ngahau!
+          description_student: Whakamātauhia ngā mahi taketake o te pūtaiao rorohiko
+            me ngā pūāhua o Angry Birds me Plants vs. Zombies!
+          description_teacher: Whakamātauhia ngā mahi taketake o te pūtaiao rorohiko
+            me ngā pūāhua o Angry Birds me Plants vs. Zombies!
+          title: Hour of Code 2013
+        hourofcode:
+          description_short: Whakamātauhia ngā mahi taketake o te pūtaiao rorohiko
+            me ngā tini pūāhua ngahau!
+          description_student: Whakamātauhia ngā mahi taketake o te pūtaiao rorohiko
+            me ngā pūāhua o Angry Birds, Plants vs. zombies, me Scrat nō Ice Age!
+          description_teacher: Whakamātauhia ngā mahi taketake o te pūtaiao rorohiko
+            me ngā pūāhua o Angry Birds, Plants vs. zombies, me Scrat nō Ice Age!
+          title: Rīrapa Tauhira
+        iceage:
+          description_short: Waihangahia tētahi pūrākau, tētahi kēmu rānei me te Taiwhanga
+            Tākaro Ice Age!
+          description_student: Waihangahia tētahi pūrākau, tētahi kēmu rānei me te
+            Taiwhanga Tākaro Ice Age!
+          description_teacher: Waihangahia tētahi pūrākau, tētahi kēmu rānei me te
+            Taiwhanga Tākaro Ice Age!
+          title: Taiwhanga Tākaro Ice Age
+        infinity:
+          description_short: Whakamahia te Taiwhanga Tākaro kia waihanga i tētahi
+            pūrākau, kēmu rānei e whakaatu ana i ngā pūāhua Disney Infinity.
+          description_student: Whakamahia te Taiwhanga Tākaro kia waihanga i tētahi
+            pūrākau, kēmu rānei e whakaatu ana i ngā pūāhua Disney Infinity.
+          description_teacher: Whakamahia te Taiwhanga Tākaro kia waihanga i tētahi
+            pūrākau, kēmu rānei e whakaatu ana i ngā pūāhua Disney Infinity.
+          title: Taiwhanga Tākaro Disney Infinity
+        jigsaw:
+          description_short: Whakamātauhia tā mātou akoranga Pangahono.
+          description_student: Whakamātauhia tā mātou akoranga Pangahono.
+          description_teacher: Whakamātauhia tā mātou akoranga Pangahono.
+          title: Pangahono
+        mc:
+          description_short: Tūhura i te Minecraft ao i roto i te tohu pūmanawa
+          description_student: Whakamahia ngā paraka tuhiwaehere hei kawe i a Steve,
+            i a Alex rānei i tētahi mahi mātātoa mā tēnei ao Mahimaina
+          description_teacher: Whakamahia ngā paraka tuhiwaehere hei kawe i a Steve,
+            i a Alex rānei i tētahi mahi mātātoa mā tēnei ao Mahimaina
+          title: Kiri Māia Mahimaina
+        minecraft:
+          description_short: Papatonotia ngā kararehe me ētahi atu koiora o Mahimaina
+            i tāu ake whakaputanga Mahimaina.
+          description_student: Papatonotia ngā kararehe me ētahi atu koiora o Mahimaina
+            i tāu ake whakaputanga Mahimaina.
+          description_teacher: Papatonotia ngā kararehe me ētahi atu koiora o Mahimaina
+            i tāu ake whakaputanga Mahimaina.
+          title: Pūhoahoa Mahimaina
+        netsim:
+          title: Pūtaruna ā-Ipurangi
+        playlab:
+          description_short: Waihangahia tētahi pūrākau, tētahi kēmu rānei me te Taiwhanga
+            Tākaro!
+          description_student: Waihangahia tētahi pūrākau, tētahi kēmu rānei me te
+            Taiwhanga Tākaro!
+          description_teacher: Waihangahia tētahi pūrākau, tētahi kēmu rānei me te
+            Taiwhanga Tākaro!
+          title: Taiwhanga Tākaro
+        sports:
+          description_short: Tuhia te waehere o tō ake hākinakina
+          description_student: Tuhia te waehere o tō ake hākinakina
+          description_teacher: Tuhia te waehere o tō ake hākinakina
+          title: Ngā Hākinakina
+        starwars:
+          description_short: Ako pēhea te whakahaere karetao, me te waihanga i tōhou
+            ake kēmu Star Wars ki tētahi ikarangi tawhiti rawa.
+          description_student: Ako pēhea te whakahaere karetao, me te waihanga i tōhou
+            ake kēmu Star Wars ki tētahi ikarangi tawhiti rawa.
+          description_teacher: Ako pēhea te whakahaere karetao, me te waihanga i tōhou
+            ake kēmu Star Wars ki tētahi ikarangi tawhiti rawa.
+          title: 'Star Wars: Te Hanga Ikarangi me te Waehere (JavaScript)'
+        starwarsblocks:
+          description_short: Ako pēhea te whakahaere karetao, me te waihanga i tōhou
+            ake kēmu Star Wars ki tētahi ikarangi tawhiti rawa.
+          description_student: Ako pēhea te whakahaere karetao, me te waihanga i tōhou
+            ake kēmu Star Wars ki tētahi ikarangi tawhiti rawa.
+          description_teacher: Ako pēhea te whakahaere karetao, me te waihanga i tōhou
+            ake kēmu Star Wars ki tētahi ikarangi tawhiti rawa.
+        step:
+          description_short: Akoranga Hātepe
+          description_student: Akoranga Hātepe
+          description_teacher: Akoranga Hātepe
+          title: Hipanga

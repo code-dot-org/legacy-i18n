@@ -1,0 +1,62 @@
+---
+tg-TJ:
+  data:
+    course:
+      name:
+        course4pre:
+          description_short: He akoranga poto o ngā ariā mā ngā ākonga kāore anō kia
+            whāia te Akoranga 2 me te 3.
+          description_student: He akoranga poto o ngā ariā mā ngā ākonga kāore anō
+            kia whāia te Akoranga 2 me te 3.
+          description_teacher: He akoranga poto o ngā ariā mā ngā ākonga kāore anō
+            kia whāia te Akoranga 2 me te 3.
+          title: Akoranga 4 Tōmua
+        dance-extras:
+          description_student: Neke atu i te kotahi haora, anei ethahi wero ano.
+          description_teacher: Neke atu i te kotahi haora, anei ethahi wero ano.
+        dance-extras-2019:
+          description_student: Neke atu i te kotahi haora, anei ethahi wero ano.
+          description_teacher: Neke atu i te kotahi haora, anei ethahi wero ano.
+          title: Me Kanikani Tonu
+        dance-extras-gallery:
+          description_student: Neke atu i te kotahi haora, anei ethahi wero ano.
+          description_teacher: Neke atu i te kotahi haora, anei ethahi wero ano.
+          title: Me Kanikani Tonu
+        dance-unplugged:
+          title: Te Pāti Kanikani Purukore
+        events:
+          description_short: Ngā Takunetanga
+          description_student: Ngā Takunetanga
+          description_teacher: Ngā Takunetanga
+          title: Ngā Takunetanga
+        hoc-impact-study:
+          description_short: Whakamātauhia ngā mahi taketake o te pūtaiao rorohiko
+            me ngā tini pūāhua ngahau!
+        hour-of-code:
+          description_short: Whakamātauhia ngā mahi taketake o te pūtaiao rorohiko
+            me ngā tini pūāhua ngahau!
+          description_student: Whakamātauhia ngā mahi taketake o te pūtaiao rorohiko
+            me ngā pūāhua o Angry Birds me Plants vs. Zombies!
+          description_teacher: Whakamātauhia ngā mahi taketake o te pūtaiao rorohiko
+            me ngā pūāhua o Angry Birds me Plants vs. Zombies!
+          title: Hour of Code 2013
+        jigsaw:
+          description_short: Whakamātauhia tā mātou akoranga Pangahono.
+          description_student: Whakamātauhia tā mātou akoranga Pangahono.
+          description_teacher: Whakamātauhia tā mātou akoranga Pangahono.
+          title: Pangahono
+        netsim:
+          title: Pūtaruna ā-Ipurangi
+        playlab:
+          description_short: Waihangahia tētahi pūrākau, tētahi kēmu rānei me te Taiwhanga
+            Tākaro!
+          description_student: Waihangahia tētahi pūrākau, tētahi kēmu rānei me te
+            Taiwhanga Tākaro!
+          description_teacher: Waihangahia tētahi pūrākau, tētahi kēmu rānei me te
+            Taiwhanga Tākaro!
+          title: Taiwhanga Tākaro
+        step:
+          description_short: Akoranga Hātepe
+          description_student: Akoranga Hātepe
+          description_teacher: Akoranga Hātepe
+          title: Hipanga

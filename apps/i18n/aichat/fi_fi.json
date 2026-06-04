@@ -1,0 +1,16 @@
+{
+  "addCustomizationButtonText": "Lisää",
+  "addCustomizationCompletionText": "Lisätty",
+  "continue": "Jatka",
+  "editModeButtonText": "Muokkaa",
+  "modelCard_descriptionHeader": "Kuvaus",
+  "modelComparisonCompletionButton": "Valmis",
+  "modelCustomizationSaveButtonText": "Tallenna",
+  "modelCustomizationTab_modelPublishText": "Julkaise",
+  "modelCustomization_updateButtonText": "Päivitä",
+  "remove": "Poista",
+  "saveChangesSucessAlert": "Tallennettu galleriaan!",
+  "startOverAichatModelCustomizations": "Tämä palauttaa tämän tason aloitustilaansa ja poistaa kaikki lisäämäsi tai muuttamasi mallin mukauttamiset tai mallikorttitiedot.",
+  "technicalInfoHeader_overview": "Yleiskatsaus",
+  "whatIsPersonalInformation": "Mitä pidetään henkilökohtaisina tietoina?"
+}

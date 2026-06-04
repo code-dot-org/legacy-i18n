@@ -1,0 +1,125 @@
+---
+lv:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: AP® Datorzinātņu Principi
+        csp-2018:
+          assignment_family_title: AP® Datorzinātņu Principi
+        csp-2025:
+          title: AP® Datorzinātņu Principi
+        step:
+          title: Solis
+        course4pre:
+          title: 4.  kursa priekšnoteikums
+          description_short: Īss jēdzienu kopsavilkums skolēniem, kas nav pildījuši 2. un 3. kursu.
+          description_student: Īss jēdzienu kopsavilkums skolēniem, kas nav pildījuši 2. un 3. kursu.
+          description_teacher: Īss jēdzienu kopsavilkums skolēniem, kas nav pildījuši 2. un 3. kursu.
+        usability:
+          title: lietojamības testēšana
+          description_student: Atlasīti 4. kuras līmeņi lietošanas testēšanai.
+          description_teacher: Atlasīti 4. kuras līmeņi lietošanas testēšanai.
+        algebra:
+          title: Datorzinātne Algebrā
+        hoc-impact-study:
+          description_short: Izmēģini datrzinību pamatus ar daudz jaukiem tēliem!
+        edit-code:
+          title: rediģēt kodu
+          description_short: rediģēt kodu
+          description_student: rediģēt kodu
+          description_teacher: rediģēt kodu
+        netsim:
+          title: Interneta simulators
+        events:
+          title: Pasākumi
+          description_short: Pasākumi
+          description_student: Pasākumi
+          description_teacher: Pasākumi
+        jigsaw:
+          title: Puzle
+        playlab:
+          title: Spēles laboratorija
+          description_short: Izveidot stāstu vai spēli ar Spēles laboratoriju!
+          description_student: Izveidot stāstu vai spēli ar Spēles laboratoriju!
+          description_teacher: Izveidot stāstu vai spēli ar Spēles laboratoriju!
+        hour-of-code:
+          description_short: Izmēģini datrzinību pamatus ar daudz jaukiem tēliem!
+        coursef-2017:
+          title: F kurss
+        artist:
+          title: Mākslinieks
+          description_short: Uzzīmēt foršus attēlus un dizainus ar Izpildītāju!
+          description_student: Uzzīmēt foršus attēlus un dizainus ar Izpildītāju!
+          description_teacher: Uzzīmēt foršus attēlus un dizainus ar Izpildītāju!
+        frozen:
+          title: Programmē ar Annu un Elzu
+          description_short: Kodē, lai kopā ar Annu un Elzu iepazītu ledus skaistumu un burvību.
+          description_student: Izmantosim kodu, lai piebiedrotos Annai un Elzai pētīt ledus burvību un skaistumu. Tu izdveidosi sniegprāslas un paraugus slidojot un taisot ziemas brīnumpasauli, ar kuru pēc tam vari dalīties ar draugiem!
+          description_teacher: Izmantosim kodu, lai piebiedrotos Annai un Elzai pētīt ledus burvību un skaistumu. Tu izdveidosi sniegprāslas un paraugus slidojot un taisot ziemas brīnumpasauli, ar kuru pēc tam vari dalīties ar draugiem!
+        course4:
+          title: 4.  kurss
+          description_short: Skolēniem, kas pilda 4. kursu vajadzēja pabeigt 2. un 3. kursu.
+        flappy:
+          title: Flappy kods
+          description_student: Vēlies izveidot pats savu spēli mazāk nekā 10 minūtēs? Izmēģini Flappy koda apmācību!
+          description_teacher: Vēlies izveidot pats savu spēli mazāk nekā 10 minūtēs? Izmēģini Flappy koda apmācību!
+        mc:
+          description_short: Iepazīsti Minecraft pasauli, izmantojot kodu
+        course3:
+          title: Kurss 3
+          description_short: 3.  kurss seko 2. kursam.
+          description_student: 3.  kurss ir paredzēts skolēniem, kas ir pabeiguši 2. kursu. Skolēni vairāk iedziļinās programmēšanas tēmās, ar kurām iepazinās iepriekšējos kursos, lai atrastu vairāk atbildes grūtākām problēmām. Šī kursa beigās, skolēni izveido interaktīvus stāstus un spēles, lai dalītos ar pārējiem. Ieteicams no 4.-5. klasei.
+          description_teacher: 3.  kurss ir paredzēts skolēniem, kas ir pabeiguši 2. kursu. Skolēni vairāk iedziļinās programmēšanas tēmās, ar kurām iepazinās iepriekšējos kursos, lai atrastu vairāk atbildes grūtākām problēmām. Šī kursa beigās, skolēni izveido interaktīvus stāstus un spēles, lai dalītos ar pārējiem. Ieteicams no 4.-5. klasei.
+        course2:
+          title: Kurss 2
+          description_short: 2.  kurss paredzēts skolēniem, kuri prot lasīt.
+          description_student: 2.  kurss ir veidots skolēniem, kuri prot lasīt un kuriem nav ieprieksējās programmēšnas pieredzes. Šajā kursā skolēni veidos programmas, kas risina problēmas, un radīs interaktīvas spēles vai stāstus ar kuriem var dalīties vai publicēt. Iteicams no 2.-5. klasei.
+          description_teacher: 2.  kurss ir veidots skolēniem, kuri prot lasīt un kuriem nav ieprieksējās programmēšnas pieredzes. Šajā kursā skolēni veidos programmas, kas risina problēmas, un radīs interaktīvas spēles vai stāstus ar kuriem var dalīties vai publicēt. Iteicams no 2.-5. klasei.
+        course1:
+          title: Kurss 1
+          description_short: 1.  kurss piemērots ar nelielu lasītprasmi.
+          description_student: Kurss 1 ir radīts, lai ļautu jaunākiem lasītājiem radīt datorprogrammas, kas palīdzēs viņiem apgūt sadarbību ar kolēģiem, attīstīt problēmu risināšanas prasmes un neatlaisties no sarežģītiem uzdevumiem. Šī kursa beigās skolēni radīs paši savu spēli vai stāstu ar ko varēs dalīties vai publicēt. Ieteicams klasēm K-1.
+          description_teacher: Kurss 1 ir radīts, lai ļautu jaunākiem lasītājiem radīt datorprogrammas, kas palīdzēs viņiem apgūt sadarbību ar kolēģiem, attīstīt problēmu risināšanas prasmes un neatlaisties no sarežģītiem uzdevumiem. Šī kursa beigās skolēni radīs paši savu spēli vai stāstu ar ko varēs dalīties vai publicēt. Ieteicams klasēm K-1.
+        20-hour:
+          description_student: šis 20 stundu kurss iepazīstina ar datorzinību un programmēšanas pamatiem. Kurss ir izveidots, lai to varētu izmantot pamatskolas klasēs, bet tas sagādās prieku mācīties visos vecumos.
+          description_teacher: šis 20 stundu kurss iepazīstina ar datorzinību un programmēšanas pamatiem. Kurss ir izveidots, lai to varētu izmantot pamatskolas klasēs, bet tas sagādās prieku mācīties visos vecumos.
+        hourofcode:
+          description_short: Izmēģini datrzinību pamatus ar daudz jaukiem tēliem!
+          description_student: Mēģiniet datorzinātņu pamatus ar tēliem no dusmīgajiem putniem, augiem pret zombijiem un Skretu no Ledus laikmeta!
+          description_teacher: Mēģiniet datorzinātņu pamatus ar tēliem no dusmīgajiem putniem, augiem pret zombijiem un Skretu no Ledus laikmeta!
+        coursea-2017:
+          title: A kurss
+        coursee-2017:
+          title: E kurss
+        courseb-2017:
+          title: B kurss
+        coursec-2017:
+          title: C kurss
+        coursed-2017:
+          title: D kurss
+        express-2017:
+          title: Ekspress kurss
+        express-2018:
+          title: Ekspress kurss
+        coursea-2025:
+          title: A kurss
+        courseb-2025:
+          title: B kurss
+        coursec-2025:
+          title: C kurss
+        coursed-2025:
+          title: D kurss
+        coursee-2025:
+          title: E kurss
+        coursef-2025:
+          title: F kurss
+    resources:
+      curriculum/csd/2017:
+        name: Mācību programmas
+      curriculum/csd/2018:
+        name: Mācību programmas
+      curriculum/csd/2019:
+        name: Mācību programmas
+      curriculum/csd/2020:
+        name: Mācību programmas

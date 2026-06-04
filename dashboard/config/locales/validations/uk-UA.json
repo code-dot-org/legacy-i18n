@@ -1,0 +1,125 @@
+{
+  "uk-UA": {
+    "data": {
+      "validations": {
+        "mix-move-ai-play-together": {
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "Ці звуки чудово поєднуються!"
+        },
+        "mix-move-ai-sequence": {
+          "music-ai-skill-sequence2_3_0f4e2e3e-fbf3-4fb6-98f7-890d38a2e280": "Звучить чудово! ",
+          "music-ai-skill-sequence2_3_1aca0f88-2ab4-41e0-a026-8a3bbbd5cbd4": "Звучить чудово! ",
+          "music-ai-skill-sequence2_3_4116f123-a6d2-499e-bd1e-aa81bdb77b6d": "Звучить чудово! ",
+          "music-ai-skill-sequence2_3_42073586-a6b1-4601-8537-f251f003dbd4": "Звучить чудово! ",
+          "music-ai-skill-sequence2_3_a73de379-9a46-4c14-8cbf-e4af5ec56370": "Звучить чудово! ",
+          "music-ai-skill-sequence2_3_ab984b1f-77bb-4212-b9b2-7f01679e3bca": "Звучить чудово! ",
+          "music-ai-skill-sequence2_3_bdf7ebe3-6e7c-41e2-950c-e7fbeaffeff2": "Звучить чудово! ",
+          "music-ai-skill-sequence2_3_cc846575-fc94-438c-a446-41ca46e828a2": "Звучить чудово! ",
+          "music-ai-skill-sequence_d6a47c71-67df-4b83-950a-71b503c6cdb6": "Звучить чудово! "
+        },
+        "music-jam-ai": {
+          "music-ai-skill-aibeats_2ec51257-daa4-40af-b5d4-4b42a2cfaf11": "Жодного звуку ще не відтворено. ",
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "Звучить чудово!",
+          "music-ai-skill-sequence_a0f44420-3323-439a-be62-f0aa67dbcbe1": "Натисніть на порожнє поле в блоці [грати на барабанах](#clickable=id-left:play_pattern_ai_at_current_location_simple2), щоб згенерувати новий такт.",
+          "music-jam-ai_aa2b5bf0-1d71-4dbe-b835-888f9fde291c": "Клацніть порожнє поле в блоці [грати на барабанах ШІ](#clickable=id-left:play_pattern_ai_at_current_location_simple2), виберіть кілька тактів, а потім натисніть «Генерувати»."
+        },
+        "music-jam-ai-temperature": {
+          "music-ai-skill-aibeats-temperature_1_1a17f661-6104-4b40-a4b9-aa577b660683": "Виберіть кілька тактів у [грати на барабанах ШІ](#clickable=id-left:play_pattern_ai_at_current_location_simple2), щоб почати. Потім натисніть «Згенерувати». ",
+          "music-ai-skill-aibeats_2ec51257-daa4-40af-b5d4-4b42a2cfaf11": "Жодного звуку ще не відтворено. ",
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "Звучить чудово!",
+          "music-ai-skill-sequence_a0f44420-3323-439a-be62-f0aa67dbcbe1": "Клацніть на порожнє поле в блоці [грати на барабанах](#clickable=id-left:play_pattern_ai_at_current_location_simple2), змініть повзунок температури і згенеруйте новий такт."
+        },
+        "music-jam-functions-chorus": {
+          "music-ai-functions-chorus_e1d6c731-90ed-4e26-a2cd-040bfc5c373f": "З'єднайте блоки [intro](#clickable=flyout-first-block) та [приспів](#clickable=flyout-second-block) під блоком [коли гра починається](#clickable=when-run-block) щоб зігнати звуки кожної функції.",
+          "music-ai-functions-doubleChorus_2_211ec330-8549-468a-9359-6f58deb212a2": "Майже готово! Переконайтеся, що ви додали блок [вступ](#clickable=flyout-first-block) до [коли гра починається](#clickable=when-run-block).",
+          "music-ai-functions-doubleChorus_2_8596d526-19f0-43f3-bc07-02366a151f2a": "Ви використали обидві функції! Функції допомагають швидко повторно використовувати код. Чудова робота! ",
+          "music-ai-functions-doubleChorus_2_d72de94c-fc7b-4fa8-a9bf-4c67ec49841c": "Чи додано обидва блоки функцій? Переконайтеся, що ви додали блок [приспів](#clickable=flyout-second-block) у [коли гра починається](#clickable=when-run-block). "
+        },
+        "music-jam-functions-intro": {
+          "music-ai-functions-chorus_40e32b8b-3591-4266-82c8-cc24049aa1a0": "Гарна робота.  Ви успішно використали функцію для відтворення звуку.",
+          "music-ai-functions-chorus_e1d6c731-90ed-4e26-a2cd-040bfc5c373f": "Підключіть блок [вступ](#clickable=flyout-first-block) до блоку [коли гра починається](#clickable=when-run-block) для відтворення звуків у функції."
+        },
+        "music-jam-functions-verse": {
+          "music-ai-skill-function-verse_03ed3be5-172e-4df5-97cb-075d4032388f": "Цей приспів звучить чудово! Тепер додайте звуки до функції [куплет](#clickable=id:verse_workspace). ",
+          "music-ai-skill-function-verse_fc9881f2-7571-49f1-8971-dcab68a657a9": "Чудова робота! Ви впорядкували свій код за допомогою функцій!",
+          "music-ai-skill-sequence_a0f44420-3323-439a-be62-f0aa67dbcbe1": "Жодного звуку ще не відтворено."
+        },
+        "music-jam-playtogether": {
+          "music-ai-skill-playtogether_36540a11-c67f-47da-bb3a-e2bb6181e9d1": "Жодного звуку ще не відтворено. Додайте два блоки [грати](#clickable=play-sound-block) до блоку [грати разом](#clickable=play-sounds-together-block-workspace).",
+          "music-ai-skill-playtogether_795b9999-0f45-441c-bd81-23af6c157f81": "Спробуйте зіграти два різних [звуки](#clickable=play-sound-block) у блоці [грати разом](#clickable=id-up-left:play_sounds_together).",
+          "music-ai-skill-playtogether_7d85508c-951f-4734-8c97-9c67745a4207": "Додайте ще один блок [звук](#clickable=#clickable=id-left:play_sound_at_current_location_simple2) до блоку [грати разом](#clickable=play-sounds-together-block-workspace). ",
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "Ці звуки чудово поєднуються!"
+        },
+        "music-jam-playtogether-preview": {
+          "music-ai-preview-playtogether_c0220337-0f75-4cdb-b35b-6132fe792482": "Виберіть два різних звуки. Блок [грати разом](#clickable=id:play_sounds_together) найкраще працює, коли грають різні [звуки](#clickable=play-sound-block-workspace). ",
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "За допомогою блоку [грати разом](#clickable=id:play_sounds_together) можна відтворювати кілька звуків одночасно."
+        },
+        "music-jam-playtogether-sequence": {
+          "music-ai-skill-playtogether_36540a11-c67f-47da-bb3a-e2bb6181e9d1": "Жодного звуку ще не відтворено. Додайте кілька блоків [звук](#clickable=play-sound-block) до кожного блоку [грати разом](#clickable=id-left:play_sounds_together). ",
+          "music-ai-skill-playtogether_sequence_3_8db01d98-40e3-4fb3-bcee-0f59b17262bb": "Грайте різні звуки в кожному блоці [грати разом](#clickable=id-up-left:play_sounds_together).",
+          "music-ai-skill-playtogether_sequence_524d0be3-14c2-4736-bdbf-d709eda13ff1": "Грайте різні звуки в кожному блоці [грати разом](#clickable=id-up-left:play_sounds_together_block_2).",
+          "music-ai-skill-playtogether_sequence_7e5b311d-9f61-4fdf-8431-5b05e71bcc8e": "Ці звуки чудово поєднуються!"
+        },
+        "music-jam-sequence": {
+          "music-ai-skill-sequence2_3_0f4e2e3e-fbf3-4fb6-98f7-890d38a2e280": "Звучить чудово! ",
+          "music-ai-skill-sequence2_3_1aca0f88-2ab4-41e0-a026-8a3bbbd5cbd4": "Звучить чудово! ",
+          "music-ai-skill-sequence2_3_1e873460-2b14-4dd3-b75a-a97489b29c58": " Чи знаєте ви, що можете змінити звук? Натисніть на назву [звуку](#clickable=play-sound-block-workspace). ",
+          "music-ai-skill-sequence2_3_4116f123-a6d2-499e-bd1e-aa81bdb77b6d": "Звучить чудово! ",
+          "music-ai-skill-sequence2_3_42073586-a6b1-4601-8537-f251f003dbd4": "Звучить чудово! ",
+          "music-ai-skill-sequence2_3_a73de379-9a46-4c14-8cbf-e4af5ec56370": "Звучить чудово! ",
+          "music-ai-skill-sequence2_3_ab984b1f-77bb-4212-b9b2-7f01679e3bca": "Звучить чудово! ",
+          "music-ai-skill-sequence2_3_bdf7ebe3-6e7c-41e2-950c-e7fbeaffeff2": "Звучить чудово! ",
+          "music-ai-skill-sequence2_3_cc846575-fc94-438c-a446-41ca46e828a2": "Звучить чудово! ",
+          "music-ai-skill-sequence2_e3a14922-603d-4ea2-8eaf-4e9ce817f651": " Ви відтворили один звук, тепер додайте ще один [звук](#clickable=play-sound-block). ",
+          "music-ai-skill-sequence_100f6390-0a0c-4ff7-bc67-2979e4beed57": " Перетягніть принаймні два блоки [грати](#clickable=play-sound-block) під [коли гра починається](#clickable=when-run-block). ",
+          "music-ai-skill-sequence_d6a47c71-67df-4b83-950a-71b503c6cdb6": "Звучить чудово! "
+        },
+        "music-jam-sound": {
+          "music-ai-skill-sequence_100f6390-0a0c-4ff7-bc67-2979e4beed57": " Ви знайшли кнопку Запустити! Тепер підключіть блок [грати](#clickable=play-sound-block) до [коли гра починається](#clickable=when-run-block). ",
+          "music-ai-skill-sequence_d6a47c71-67df-4b83-950a-71b503c6cdb6": "Хороша робота. Ви відтворили звук!"
+        },
+        "musiclab_intro_change_sound": {
+          "musiclab_intro_change_sound_38551dcf-dfaf-4e47-8774-bd9f02621036": "Чудова робота. Звук успішно змінено.",
+          "musiclab_intro_change_sound_7a7f2fdb-0458-4b63-9a0a-7a19180b67f2": "Чудова робота. Звук успішно змінено.",
+          "musiclab_intro_change_sound_7eda7f13-3a56-42b1-a717-825eb8b01acf": "Будь ласка, [зміни] [0] звук.",
+          "musiclab_intro_change_sound_e63fb4ba-f0d0-495e-bea2-82f0d20f0477": "Чудова робота. Звук успішно змінено.",
+          "musiclab_intro_change_sound_f2594aee-b7e0-461e-95c5-8edab4d0c41a": "Чудова робота. Звук успішно змінено."
+        },
+        "musiclab_intro_function": {
+          "musiclab_intro_function_46d4cb8f-7dcf-4b78-b963-ca78d8cb439f": "Будь ласка, відтворіть звук за допомогою функції.",
+          "musiclab_intro_function_b6e6f37e-268f-42d2-bef5-62968613af46": "Гарна робота.  Ви успішно використали функцію для відтворення звуку."
+        },
+        "musiclab_intro_play_sound": {
+          "musiclab_intro_play_sound_10152a9d-29b4-46e9-9080-9ad7a8937433": "Перетягніть блок [грати](#clickable=play-sound-block) і приєднайте його до блоку [коли гра починається](#clickable=when-run-block).",
+          "musiclab_intro_play_sound_34517aac-bcf5-4183-a71d-fafd0498e499": "Гарна робота.  Ви успішно відтворили звук."
+        },
+        "musiclab_intro_play_together": {
+          "musiclab_intro_play_together_5c2b8269-32d0-4798-b3e8-d679cb2a4be6": "Чудова робота.  Ви успішно зіграли два звуки разом.",
+          "musiclab_intro_play_together_92348942-2028-4cc9-bd77-bc96b4ce57a9": "Звісно, добре, що ви зіграли один звук, але вам потрібно зіграти два звуки разом.",
+          "musiclab_intro_play_together_ca6210c5-fb7e-473e-9428-d50c81e6faca": "Будь ласка, зіграйте два звуки разом."
+        },
+        "musiclab_intro_repeat": {
+          "musiclab_intro_repeat_28936cc0-3bfc-4c00-8319-5886b587b29c": "Добре, що ви відтворили звук двічі.  Будь ласка, програйте його  тричі.",
+          "musiclab_intro_repeat_41276380-4fc4-48cb-be28-b6be5dfb8dd5": "Ви відтворили звук один раз.  Будь ласка, відтворіть його тричі, використовуючи блок [повторити](#clickable=repeat-block).",
+          "musiclab_intro_repeat_b2a9ed31-f16f-45ac-9aaa-ab45620d6cd6": "Будь ласка, відтворіть звук тричі.  Прикріпіть блок [повторити](#clickable=repeat-block) до [коли гра починається](#clickable=when-run-block). Потім додайте до нього блок [грати](#clickable=play-sound-block).",
+          "musiclab_intro_repeat_eaf348ed-21a0-499e-89a8-2f5beff52dd7": "Відмінна робота.  Ви успішно відтворили три звуки."
+        },
+        "musiclab_intro_trigger": {
+          "musiclab_intro_trigger_063936aa-e4fc-4654-b695-1cb2f1ad989d": "Будь ласка, відтворіть звук за допомогою тригера.",
+          "musiclab_intro_trigger_5a0ba9ef-12ef-42eb-8377-c80ef540bbb0": "Хороша робота.  Ви успішно відтворили звук за допомогою тригера."
+        },
+        "musiclab_tutorial_drums": {
+          "musiclab_intro_drums_v2_d5c7c777-c009-470d-99b6-1a2e60be22df": "Звучить чудово!"
+        },
+        "musiclab_tutorial_function": {
+          "musiclab_intro_function_elementary_328ae4f1-4120-4555-bfba-4654bd618fd8": "Гарна робота.  Ви успішно використали функцію для відтворення звуку."
+        },
+        "musiclab_tutorial_play_sound": {
+          "musiclab_intro_play_sound_34517aac-bcf5-4183-a71d-fafd0498e499": "Хороша робота. Ви відтворили звук!"
+        },
+        "musiclab_tutorial_trigger": {
+          "musiclab_intro_trigger_elementary_7d8f341d-9582-4fc8-8622-464260ce978c": "Хороша робота.  Ви успішно відтворили звук за допомогою тригера."
+        }
+      }
+    }
+  }
+}

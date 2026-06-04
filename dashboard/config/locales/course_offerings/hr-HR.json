@@ -1,0 +1,69 @@
+{
+  "hr-HR": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "20-satni ubrzani tečaj - Uvod u informatiku"
+        },
+        "algebra": {
+          "display_name": "Informatika u algebri"
+        },
+        "artist": {
+          "display_name": "Umjetnik"
+        },
+        "course1": {
+          "display_name": "Tečaj 1"
+        },
+        "course2": {
+          "display_name": "Tečaj 2"
+        },
+        "course3": {
+          "display_name": "Tečaj 3"
+        },
+        "course4": {
+          "display_name": "Tečaj 4"
+        },
+        "edit-code": {
+          "display_name": "Uredi kôd"
+        },
+        "flappy": {
+          "display_name": "Flappy kôd"
+        },
+        "frozen": {
+          "display_name": "Kodiraj s Annom i Elsom"
+        },
+        "gumball": {
+          "display_name": "Gumball Play Lab"
+        },
+        "hello-world-soccer": {
+          "display_name": "Pozdrav svijetu: Nogomet"
+        },
+        "hello-world-space": {
+          "display_name": "Hello World: Prostor"
+        },
+        "hourofcode": {
+          "description": "Isprobaj osnove informatike s likovima kao što su Angry Birds, Plants vs. Zombies i vjeverac Scrat iz Ledenog doba!",
+          "display_name": "Klasični labirint"
+        },
+        "iceage": {
+          "display_name": "Ice Age Play Lab"
+        },
+        "infinity": {
+          "display_name": "Disney Infinity Laboratorij igara"
+        },
+        "jigsaw": {
+          "display_name": "Slagalica"
+        },
+        "playlab": {
+          "display_name": "Laboratorij igara"
+        },
+        "soccer": {
+          "display_name": "nogomet"
+        },
+        "step": {
+          "display_name": "korak"
+        }
+      }
+    }
+  }
+}

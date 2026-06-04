@@ -1,0 +1,20 @@
+{
+  "addCustomizationButtonText": "添加",
+  "addCustomizationCompletionText": "已加入",
+  "aria_flag": "旗幟",
+  "aria_startOver": "重新開始",
+  "continue": "繼續",
+  "editModeButtonText": "编辑",
+  "modelCard_descriptionHeader": "描述",
+  "modelComparisonCompletionButton": "完成",
+  "modelCustomization_updateButtonText": "更新",
+  "modelCustomizationTab_modelPublishText": "發佈",
+  "modelCustomizationSaveButtonText": "儲存",
+  "remove": "移除",
+  "saveChangesSucessAlert": "已儲存",
+  "startOverAichatModelCustomizations": "這將重置此關卡至其起始狀態，並移除您添加或更改的任何模型自定義或模型卡片信息。",
+  "technicalInfoHeader_overview": "概覽",
+  "technicalInfoHeader_trainingData": "訓練數據",
+  "upload": "上傳",
+  "waitingForChatResponse": "正在等待回應..."
+}

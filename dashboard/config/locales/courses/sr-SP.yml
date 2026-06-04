@@ -1,0 +1,202 @@
+---
+sr:
+  data:
+    course:
+      name:
+        20-hour:
+          description_short: This 20-hour course covers the core computer science
+            and programming concepts in courses 2-4.
+          description_student: Овај 20-часовни  курс представља срж компјутерских
+            наука и програмерских основа. Курс је дизајниран за употребу у учионицама
+            за разреде К-8, али је забавно учити у било којем животном периоду.
+          description_teacher: Овај 20-часовни  курс представља срж компјутерских
+            наука и програмерских основа. Курс је дизајниран за употребу у учионицама
+            за разреде К-8, али је забавно учити у било којем животном периоду.
+          title: Accelerated Intro to CS Course
+        algebra:
+          title: Наука информатике у Алгебри
+        artist:
+          description_short: Цртај слике са уметником!
+          description_student: Цртај слике са уметником!
+          description_teacher: Цртај слике са уметником!
+          title: Уметник
+        course1:
+          description_short: Курс је намењен узрасту од 4 до 6 година.
+          description_student: Почни са првим курсем за ученике који су тек научили
+            да читају. Препоручујемо за узраст до првог разреда.
+          description_teacher: Почни са првим курсем за ученике који су тек научили
+            да читају. Препоручујемо за узраст до првог разреда.
+          title: Курс 1
+        course2:
+          description_short: Курс 2 могу да раде ученици који знају да читају .
+          description_student: Курс 2 могу да раде ученици који знају да читају и
+            немају искуства са програмирањем. У овом курсу ученици ће писати програме
+            који решавају проблеме и развијати интерактивне игре и приче које могу
+            да деле са другима. Препоручено за ученике до петог разреда.
+          description_teacher: Курс 2 могу да раде ученици који знају да читају и
+            немају искуства са програмирањем. У овом курсу ученици ће писати програме
+            који решавају проблеме и развијати интерактивне игре и приче које могу
+            да деле са другима. Препоручено за ученике до петог разреда.
+          title: Курс 2
+        course3:
+          description_short: Курс 3 је наставак курса 2.
+          description_student: Курс 3 је дизајниран за ученике који су прошли курс
+            2. До краја овог курса, студенти стварају интерактивне приче и игре могу
+            да деле са другима. Препоручује се за разреде 4-5.
+          description_teacher: Курс 3 је дизајниран за ученике који су прошли курс
+            2. До краја овог курса, студенти стварају интерактивне приче и игре могу
+            да деле са другима. Препоручује се за разреде 4-5.
+          title: Курс 3
+        course4:
+          description_short: Ученици који пробају курс 4 би требало пре тога да прођу
+            курсеве 2 и 3.
+          description_student: Курс 4 је направљен за ученике који су прошли курсеве
+            2 и 3. Ученици ће научити како да решавају сложеније проблеме док уче
+            како да комбинују различите наредбе којима могу да решавају различите
+            проблеме. Када заврше курс 4, ученици ће бити способни да праве програме
+            са понављањима (петљама), функцијама са параметрима, итд. Препоручено
+            за ученике од 4. до 8. разреда.
+          description_teacher: Курс 4 је направљен за ученике који су прошли курсеве
+            2 и 3. Ученици ће научити како да решавају сложеније проблеме док уче
+            како да комбинују различите наредбе којима могу да решавају различите
+            проблеме. Када заврше курс 4, ученици ће бити способни да праве програме
+            са понављањима (петљама), функцијама са параметрима, итд. Препоручено
+            за ученике од 4. до 8. разреда.
+          title: Course 4
+        course4pre:
+          description_short: A brief rampup of concepts for students who have not
+            taken Course 2 and 3.
+          description_student: A brief rampup of concepts for students who have not
+            taken Course 2 and 3.
+          description_teacher: A brief rampup of concepts for students who have not
+            taken Course 2 and 3.
+          title: Предуслови за курс 4
+        csd-2017:
+          version_title: 2017-2018
+        csp-2017:
+          assignment_family_title: AP® Принципи информатичких наука
+          title: Принципи информатичких наука (2017-2018)
+          version_title: 2017-2018
+        csp-2018:
+          assignment_family_title: AP® Принципи информатичких наука
+        csp-2025:
+          title: AP® Принципи информатичких наука
+        dance-extras:
+          description_student: Иди даље од првог часа са новим идејама за пројекте.
+          description_teacher: Иди даље од првог часа са новим идејама за пројекте.
+        dance-extras-2019:
+          description_student: Иди даље од првог часа са новим идејама за пројекте.
+          description_teacher: Иди даље од првог часа са новим идејама за пројекте.
+          title: Настави плес
+        dance-extras-gallery:
+          description_student: Иди даље од првог часа са новим идејама за пројекте.
+          description_teacher: Иди даље од првог часа са новим идејама за пројекте.
+          title: Настави плес
+        dance-unplugged:
+          title: Плесна журка без интернета
+        edit-code:
+          description_short: Уреди код
+          description_student: Уреди код
+          description_teacher: Уреди код
+          title: Уреди код
+        events:
+          description_short: Догађаји
+          description_student: Догађаји
+          description_teacher: Догађаји
+          title: Догађаји
+        flappy:
+          description_short: Направи своју Флапи игру за мање од 10 минута!
+        frozen:
+          description_short: Хајде да искористимо програмирање да би се придружили
+            Ани и Елзи у истраживању магије и лепоте леда.
+          description_student: Хајде да искористимо програмирање да би се придружили
+            Ани и Елзи у истраживању магије и лепоте леда. Креираћете пахуљице и обрасце
+            док клижете по леду и направићете зимску чаролију коју можете поделити
+            са својим пријатељима!
+          description_teacher: Хајде да искористимо програмирање да би се придружили
+            Ани и Елзи у истраживању магије и лепоте леда. Креираћете пахуљице и обрасце
+            док клижете по леду и направићете зимску чаролију коју можете поделити
+            са својим пријатељима!
+          title: Програмирај са Аном и Елзом
+        gumball:
+          description_short: Create a story or make a game with Gumball Играоница!
+          description_student: Create a story or make a game with Gumball Играоница!
+          description_teacher: Create a story or make a game with Gumball Играоница!
+          title: Gumball Играоница
+        hoc-impact-study:
+          description_short: Try the basics of computer science with many fun characters!
+        hour-of-code:
+          description_short: Try the basics of computer science with many fun characters!
+          description_student: Try the basics of computer science with characters
+            from Angry Birds and Plants vs. Zombies!
+          description_teacher: Try the basics of computer science with characters
+            from Angry Birds and Plants vs. Zombies!
+          title: Час кода 2013
+        hourofcode:
+          description_short: Try the basics of computer science with many fun characters!
+          description_student: Испробај основе рачунарских наука са љутим птичицама,
+            цвећем против зомбија, и Скречом из леденог доба!
+          description_teacher: Испробај основе рачунарских наука са љутим птичицама,
+            цвећем против зомбија, и Скречом из леденог доба!
+        iceage:
+          description_short: Create a story or make a game with Ice Age Играоница!
+          description_student: Create a story or make a game with Ice Age Играоница!
+          description_teacher: Create a story or make a game with Ice Age Играоница!
+          title: Ледено доба - Играоница
+        infinity:
+          description_short: Креирај приче и игре са Дизнијевим ликовима у Играоници.
+          description_student: Креирај приче и игре са Дизнијевим ликовима у Играоници.
+          description_teacher: Креирај приче и игре са Дизнијевим ликовима у Играоници.
+          title: Дизнијева Играоница
+        jigsaw:
+          description_short: Пробај нашу слагалицу.
+          description_student: Пробај нашу слагалицу.
+          description_teacher: Пробај нашу слагалицу.
+          title: Слагалица
+        mc:
+          description_short: Истражите Мајнкрафт свет кроз кôд
+          description_student: Користите блокове кода да поведете Стива или Алекс
+            у авантуру кроз овај Мајнкрафт свет.
+          description_teacher: Користите блокове кода да поведете Стива или Алекс
+            у авантуру кроз овај Мајнкрафт свет.
+        minecraft:
+          description_short: Програмирај животиње и друга Minecraft створења у својој
+            верзији Minecraft-а.
+          description_student: Програмирај животиње и друга Minecraft створења у својој
+            верзији Minecraft-а.
+          description_teacher: Програмирај животиње и друга Minecraft створења у својој
+            верзији Minecraft-а.
+          title: Дизајнер игрице Minecraft
+        playlab:
+          description_short: Направи причу или игру у Играоници!
+          description_student: Направи причу или игру у Играоници!
+          description_teacher: Направи причу или игру у Играоници!
+          title: Играоница
+        starwars:
+          description_short: Научите да програмирате дроиде и креирате сопствену игру
+            Ратова звезда у галаксији далеко, далеко.
+          description_student: Научите да програмирате дроиде и креирате сопствену
+            игру Ратова звезда у галаксији далеко, далеко.
+          description_teacher: Научите да програмирате дроиде и креирате сопствену
+            игру Ратова звезда у галаксији далеко, далеко.
+        starwarsblocks:
+          description_short: Научите да програмирате дроиде и креирате сопствену игру
+            Ратова звезда у галаксији далеко, далеко.
+          description_student: Научите да програмирате дроиде и креирате сопствену
+            игру Ратова звезда у галаксији далеко, далеко.
+          description_teacher: Научите да програмирате дроиде и креирате сопствену
+            игру Ратова звезда у галаксији далеко, далеко.
+        step:
+          description_short: Step tutorial
+          description_student: Step tutorial
+          description_teacher: Step tutorial
+          title: Корак
+    resources:
+      curriculum/csd/2017:
+        name: Наставни план
+      curriculum/csd/2018:
+        name: Наставни план
+      curriculum/csd/2019:
+        name: Наставни план
+      curriculum/csd/2020:
+        name: Наставни план

@@ -1,0 +1,1145 @@
+{
+  "ko-KR": {
+    "data": {
+      "mini_rubric": {
+        "CSD Games properties assessment_2021": {
+          "rubric_key_concept": "점 표기법을 사용하여 스프라이트의 속성을 업데이트하세요.",
+          "rubric_performance_level_1": "스프라이트의 배열이 지침에 제공된 예시와 동일합니다.",
+          "rubric_performance_level_2": "스프라이트가 원 안에 맞도록 크기가 조정되었습니다. 학생의 작업과 제공된 예시 사이에는 약간의 차이가 있을 수 있습니다.",
+          "rubric_performance_level_3": "스프라이트의 크기가 조정되었지만 여전히 원 안에 들어가기에는 너무 큽니다.",
+          "rubric_performance_level_4": "코드가 동일하거나 과제와 관련 없는 방식으로 변경되었습니다."
+        },
+        "CSD Games properties assessment_2022": {
+          "rubric_key_concept": "점 표기법을 사용하여 스프라이트의 속성을 업데이트하세요.",
+          "rubric_performance_level_1": "스프라이트의 배열이 지침에 제공된 예시와 동일합니다.",
+          "rubric_performance_level_2": "스프라이트가 원 안에 맞도록 크기가 조정되었습니다. 학생의 작업과 제공된 예시 사이에는 약간의 차이가 있을 수 있습니다.",
+          "rubric_performance_level_3": "스프라이트의 크기가 조정되었지만 여전히 원 안에 들어가기에는 너무 큽니다.",
+          "rubric_performance_level_4": "코드가 동일하거나 과제와 관련 없는 방식으로 변경되었습니다."
+        },
+        "CSD Games properties assessment_2023": {
+          "rubric_key_concept": "점 표기법을 사용하여 스프라이트의 속성을 업데이트하세요.",
+          "rubric_performance_level_1": "스프라이트의 배열이 지침에 제공된 예시와 동일합니다.",
+          "rubric_performance_level_2": "스프라이트가 원 안에 맞도록 크기가 조정되었습니다. 학생의 작업과 제공된 예시 사이에는 약간의 차이가 있을 수 있습니다.",
+          "rubric_performance_level_3": "스프라이트의 크기가 조정되었지만 여전히 원 안에 들어가기에는 너무 큽니다.",
+          "rubric_performance_level_4": "코드가 동일하거나 과제와 관련 없는 방식으로 변경되었습니다."
+        },
+        "CSD U2 HTML Adding Paragraphs pt 2_2019": {
+          "rubric_performance_level_2": "단락 태그를 적절히 사용하여 적어도 일부 텍스트가 단락으로 분리되었습니다.",
+          "rubric_performance_level_3": "텍스트에 단락 태그가 하나 이상 있지만 제대로 사용되지 않을 수 있습니다 (예: 닫기 태그 누락, 본문 요소 외부에서 생성된 단락).",
+          "rubric_performance_level_4": "텍스트에는 단락 태그가 없습니다."
+        },
+        "CSD U2 HTML Adding Paragraphs pt 2_2021": {
+          "rubric_performance_level_2": "단락 태그를 적절히 사용하여 적어도 일부 텍스트가 단락으로 분리되었습니다.",
+          "rubric_performance_level_3": "텍스트에 단락 태그가 하나 이상 있지만 제대로 사용되지 않을 수 있습니다 (예: 닫기 태그 누락, 본문 요소 외부에서 생성된 단락).",
+          "rubric_performance_level_4": "텍스트에는 단락 태그가 없습니다."
+        },
+        "CSD U2 HTML Adding Paragraphs pt 2_2022": {
+          "rubric_key_concept": "HTML을 사용하여 계층적 제목, 단락, 목록 및 이미지가 포함된 웹 페이지를 만듭니다. 컴퓨터 언어를 사용할 때 정확성의 필요성을 이해하고 적절한 구문을 사용합니다.\n",
+          "rubric_performance_level_1": "모든 텍스트는 단락 태그 내에 포함됩니다. 단락 태그를 적절히 사용하여 만든 단락이 두 개 이상 있습니다.",
+          "rubric_performance_level_2": "단락 태그를 적절히 사용하여 적어도 일부 텍스트가 단락으로 분리되었습니다.",
+          "rubric_performance_level_3": "텍스트에 단락 태그가 하나 이상 있지만 제대로 사용되지 않을 수 있습니다(예: 닫기 태그 누락, 본문 요소 외부에서 생성된 단락).",
+          "rubric_performance_level_4": "텍스트에는 단락 태그가 없습니다."
+        },
+        "CSD U2 Heading Test_2018": {
+          "rubric_performance_level_3": "대부분의 콘텐츠는 태그에 포함되어 있습니다. 제목 태그가 하나 이상 사용됩니다."
+        },
+        "CSD U2 Heading Test_2019": {
+          "rubric_performance_level_3": "대부분의 콘텐츠는 태그에 포함되어 있습니다. 제목 태그가 하나 이상 사용됩니다."
+        },
+        "CSD U2 Heading Test_2021": {
+          "rubric_performance_level_3": "대부분의 콘텐츠는 태그에 포함되어 있습니다. 제목 태그가 하나 이상 사용됩니다."
+        },
+        "CSD U2 Heading Test_2022": {
+          "rubric_key_concept": "HTML을 사용하여 계층적 제목, 단락, 목록 및 이미지가 포함된 웹 페이지를 만들 수 있습니다.\n\n컴퓨터 언어를 사용할 때 정확성이 필요하다는 점을 이해하고 적절한 구문을 사용하세요.\n",
+          "rubric_performance_level_1": "모든 콘텐츠는 태그에 포함되며 논리적으로 일관된 방식으로 단락 태그와 여러 크기의 제목을 사용합니다.",
+          "rubric_performance_level_2": "모든 콘텐츠는 태그에 포함되며 적절한 방식으로 단락 및 제목 태그를 사용합니다.",
+          "rubric_performance_level_3": "대부분의 콘텐츠는 태그에 포함되어 있습니다. 제목 태그가 하나 이상 사용됩니다.",
+          "rubric_performance_level_4": "태그에 포함된 콘텐츠가 거의 없거나 전혀 없습니다."
+        },
+        "CSD U2 Heading Test_2023": {
+          "rubric_performance_level_3": "대부분의 콘텐츠는 태그에 포함되어 있습니다. 제목 태그가 하나 이상 사용됩니다."
+        },
+        "CSD U2 Heading Test_2024": {
+          "rubric_performance_level_3": "대부분의 콘텐츠는 태그에 포함되어 있습니다. 제목 태그가 하나 이상 사용됩니다."
+        },
+        "CSD U2 Image assessment_2021": {
+          "rubric_key_concept": "HTML을 사용하여 웹 페이지의 콘텐츠를 구조화합니다(웹 페이지에 이미지 추가). 다른 사람의 저작물을 사용할 때  출처를 정확하게 표시하세요. ",
+          "rubric_performance_level_2": "이미지가 제대로 표시되며 저작권 사용 설명에 따라 사용되고 있습니다.",
+          "rubric_performance_level_3": "`img` 태그를 사용하고 이미지의 소스 주소를 제공하지만 이미지가 제대로 표시되지 않는 사소한 구문 오류나 맞춤법 오류가 있을 수 있습니다. 이미지는 웹 페이지에서 합법적으로 사용할 수 없을 수도 있습니다."
+        },
+        "CSD U2 Image assessment_2022": {
+          "rubric_key_concept": "HTML을 사용하여 웹 페이지의 콘텐츠를 구조화합니다(웹 페이지에 이미지 추가). 다른 사람의 저작물을 사용할 때  출처를 정확하게 표시하세요. ",
+          "rubric_performance_level_1": "이미지가 제대로 표시되고 'alt' 속성은 이미지에 대한 적절한 텍스트 설명을 제공합니다. `img` 태그에는 불필요한 코드가 포함되어 있지 않습니다. 출처가 정확하며 이미지 이름이 적절하게 지정되어 있습니다.",
+          "rubric_performance_level_2": "이미지가 제대로 표시되며 저작권 사용 설명에 따라 사용되고 있습니다.",
+          "rubric_performance_level_3": "`img` 태그를 사용하고 이미지의 소스 주소를 제공하지만 이미지가 제대로 표시되지 않는 사소한 구문 오류나 맞춤법 오류가 있을 수 있습니다. 이미지는 웹 페이지에서 합법적으로 사용할 수 없을 수도 있습니다.",
+          "rubric_performance_level_4": "`img` 태그가 사용되지 않거나 이미지 소스의 주소가 제공되지 않습니다."
+        },
+        "CSD U2 Image assessment_2023": {
+          "rubric_key_concept": "HTML을 사용하여 웹 페이지의 콘텐츠를 구조화합니다(웹 페이지에 이미지 추가). 다른 사람의 저작물을 사용할 때  출처를 정확하게 표시하세요. ",
+          "rubric_performance_level_1": "이미지가 제대로 표시되고 'alt' 속성은 이미지에 대한 적절한 텍스트 설명을 제공합니다. `img` 태그에는 불필요한 코드가 포함되어 있지 않습니다. 출처가 정확하며 이미지 이름이 적절하게 지정되어 있습니다.",
+          "rubric_performance_level_2": "이미지가 제대로 표시되며 저작권 사용 설명에 따라 사용되고 있습니다.",
+          "rubric_performance_level_3": "`img` 태그를 사용하고 이미지의 소스 주소를 제공하지만 이미지가 제대로 표시되지 않는 사소한 구문 오류나 맞춤법 오류가 있을 수 있습니다. 이미지는 웹 페이지에서 합법적으로 사용할 수 없을 수도 있습니다.",
+          "rubric_performance_level_4": "`img` 태그가 사용되지 않거나 이미지 소스의 주소가 제공되지 않습니다."
+        },
+        "CSD U2 Image assessment_2024": {
+          "rubric_key_concept": "HTML을 사용하여 웹 페이지의 콘텐츠를 구조화합니다(웹 페이지에 이미지 추가). 다른 사람의 저작물을 사용할 때  출처를 정확하게 표시하세요. ",
+          "rubric_performance_level_1": "이미지가 제대로 표시되고 'alt' 속성은 이미지에 대한 적절한 텍스트 설명을 제공합니다. `img` 태그에는 불필요한 코드가 포함되어 있지 않습니다. 출처가 정확하며 이미지 이름이 적절하게 지정되어 있습니다.",
+          "rubric_performance_level_2": "이미지가 제대로 표시되며 저작권 사용 설명에 따라 사용되고 있습니다.",
+          "rubric_performance_level_3": "`img` 태그를 사용하고 이미지의 소스 주소를 제공하지만 이미지가 제대로 표시되지 않는 사소한 구문 오류나 맞춤법 오류가 있을 수 있습니다. 이미지는 웹 페이지에서 합법적으로 사용할 수 없을 수도 있습니다.",
+          "rubric_performance_level_4": "`img` 태그가 사용되지 않거나 이미지 소스의 주소가 제공되지 않습니다."
+        },
+        "CSD U2 add style_2022": {
+          "rubric_key_concept": "전체 요소 그룹에 영향을 주는 규칙을 만들고 CSS를 사용하여 웹 페이지에 서식을 적용할 수 있습니다.",
+          "rubric_performance_level_1": "배경, 이미지 및 텍스트는 모두 지침에 설명된 대로 스타일이 지정되었습니다. 스타일시트에는 구문 오류나 작동하지 않는 추가 코드(작동하지 않음)가 없습니다.",
+          "rubric_performance_level_2": "배경, 이미지 및 텍스트는 모두 지침에 설명된 대로 스타일이 지정되었지만 스타일시트에 최소한의 오류나 작동하지 않는 코드가 있을 수 있습니다.",
+          "rubric_performance_level_3": "배경, 이미지 및 텍스트의 스타일을 지정하기 위해 스타일 시트에 규칙 집합이 만들어졌지만 코드가 제대로 작동하지 못하게 하는 중대한 오류가 있습니다.",
+          "rubric_performance_level_4": "스타일시트에 규칙 집합이 없거나 규칙 집합에 페이지의 배경이나 이미지에 스타일을 지정하는 데 필요한 선택기가 없습니다."
+        },
+        "CSD U2 adding pages_2021": {
+          "rubric_key_concept": "여러 페이지 사이트 내에서 링크하는 디지털 아티팩트 만들기",
+          "rubric_performance_level_1": "새 페이지가 생성되었으며 “.html”로 끝나는 고유하고 설명적인 이름이 지정되었습니다. index.html 페이지에서 새 페이지로 연결되는 링크가 있고 새 페이지에서 index.html 페이지로 돌아가는 링크가 있습니다.",
+          "rubric_performance_level_2": "한 HTML 페이지에서 다른 HTML 페이지로 연결되는 작동 링크가 하나 이상 있습니다.\n",
+          "rubric_performance_level_3": "`<a>` 태그가 있지만 구문 오류나 페이지 이름 문제로 인해 작동하지 않을 수 있습니다\n",
+          "rubric_performance_level_4": "새 페이지가 생성되지 않았고 링크도 없습니다.\n"
+        },
+        "CSD U2 adding pages_2022": {
+          "rubric_key_concept": "여러 페이지 사이트 내에서 링크하는 디지털 아티팩트 만들기",
+          "rubric_performance_level_1": "새 페이지가 생성되었으며 “.html”로 끝나는 고유하고 설명적인 이름이 지정되었습니다. index.html 페이지에서 새 페이지로 연결되는 링크가 있고 새 페이지에서 index.html 페이지로 돌아가는 링크가 있습니다.",
+          "rubric_performance_level_2": "한 HTML 페이지에서 다른 HTML 페이지로 연결되는 작동 링크가 하나 이상 있습니다.\n",
+          "rubric_performance_level_3": "`<a>` 태그가 있지만 구문 오류나 페이지 이름 문제로 인해 작동하지 않을 수 있습니다\n",
+          "rubric_performance_level_4": "새 페이지가 생성되지 않았고 링크도 없습니다.\n"
+        },
+        "CSD U2 adding pages_2023": {
+          "rubric_key_concept": "여러 페이지 사이트 내에서 링크하는 디지털 아티팩트 만들기",
+          "rubric_performance_level_1": "새 페이지가 생성되었으며 “.html”로 끝나는 고유하고 설명적인 이름이 지정되었습니다. index.html 페이지에서 새 페이지로 연결되는 링크가 있고 새 페이지에서 index.html 페이지로 돌아가는 링크가 있습니다.",
+          "rubric_performance_level_2": "한 HTML 페이지에서 다른 HTML 페이지로 연결되는 작동 링크가 하나 이상 있습니다.\n",
+          "rubric_performance_level_3": "`<a>` 태그가 있지만 구문 오류나 페이지 이름 문제로 인해 작동하지 않을 수 있습니다\n",
+          "rubric_performance_level_4": "새 페이지가 생성되지 않았고 링크도 없습니다.\n"
+        },
+        "CSD U2 adding pages_2024": {
+          "rubric_key_concept": "여러 페이지 사이트 내에서 링크하는 디지털 아티팩트 만들기",
+          "rubric_performance_level_1": "새 페이지가 생성되었으며 “.html”로 끝나는 고유하고 설명적인 이름이 지정되었습니다. index.html 페이지에서 새 페이지로 연결되는 링크가 있고 새 페이지에서 index.html 페이지로 돌아가는 링크가 있습니다.",
+          "rubric_performance_level_2": "한 HTML 페이지에서 다른 HTML 페이지로 연결되는 작동 링크가 하나 이상 있습니다.\n",
+          "rubric_performance_level_3": "`<a>` 태그가 있지만 구문 오류나 페이지 이름 문제로 인해 작동하지 않을 수 있습니다\n",
+          "rubric_performance_level_4": "새 페이지가 생성되지 않았고 링크도 없습니다.\n"
+        },
+        "CSD U2 classes haikus_2021": {
+          "rubric_performance_level_1": "클래스와 규칙 집합이 올바르게 생성되고 선택한 하이쿠(일본의 전통 시) 의 모든 요소가 포함되며 규칙 집합에 규칙이 세 개 이상 있습니다.",
+          "rubric_performance_level_2": "클래스와 규칙 집합이 만들어지고 웹 사이트에서 선택한 하이쿠 섹션에 있는 대부분의 요소가 이 클래스의 영향을 받지만, 텍스트의 일부에 약간의 사소한 오류가 있거나 규칙 집합에 세 개 미만의 규칙이 있을 수 있습니다.",
+          "rubric_performance_level_4": "클래스나 규칙 세트가 생성되지 않거나 클래스에 포함된 웹 사이트 요소가 없습니다."
+        },
+        "CSD U2 classes haikus_2022": {
+          "rubric_key_concept": "그룹으로 참조하고 영향을 받을 수 있는 클래스를 생성합니다.",
+          "rubric_performance_level_1": "클래스와 규칙 집합이 올바르게 생성되고 선택한 하이쿠(일본의 전통 시) 의 모든 요소가 포함되며 규칙 집합에 규칙이 세 개 이상 있습니다.",
+          "rubric_performance_level_2": "클래스와 규칙 집합이 만들어지고 웹 사이트에서 선택한 하이쿠 섹션에 있는 대부분의 요소가 이 클래스의 영향을 받지만, 텍스트의 일부에 약간의 사소한 오류가 있거나 규칙 집합에 세 개 미만의 규칙이 있을 수 있습니다.",
+          "rubric_performance_level_3": "클래스와 규칙 집합이 만들어지고 웹 사이트의 일부 요소가 해당 클래스에 포함되지만 텍스트의 스타일을 지정하는 데 방해가 되는 중대한 오류가 있을 수 있습니다.",
+          "rubric_performance_level_4": "클래스나 규칙 세트가 생성되지 않거나 클래스에 포함된 웹 사이트 요소가 없습니다."
+        },
+        "CSD U2 classes haikus_2023": {
+          "rubric_performance_level_2": "클래스와 규칙 집합이 만들어지고 웹 사이트에서 선택한 하이쿠 섹션에 있는 대부분의 요소가 이 클래스의 영향을 받지만, 텍스트의 일부에 약간의 사소한 오류가 있거나 규칙 집합에 세 개 미만의 규칙이 있을 수 있습니다.",
+          "rubric_performance_level_3": "클래스와 규칙 집합이 만들어지고 웹 사이트의 일부 요소가 해당 클래스에 포함되지만 텍스트의 스타일을 지정하는 데 방해가 되는 중대한 오류가 있을 수 있습니다.",
+          "rubric_performance_level_4": "클래스나 규칙 세트가 생성되지 않거나 클래스에 포함된 웹 사이트 요소가 없습니다."
+        },
+        "CSD U2 classes haikus_2024": {
+          "rubric_performance_level_2": "클래스와 규칙 집합이 만들어지고 웹 사이트에서 선택한 하이쿠 섹션에 있는 대부분의 요소가 이 클래스의 영향을 받지만, 텍스트의 일부에 약간의 사소한 오류가 있거나 규칙 집합에 세 개 미만의 규칙이 있을 수 있습니다.",
+          "rubric_performance_level_3": "클래스와 규칙 집합이 만들어지고 웹 사이트의 일부 요소가 해당 클래스에 포함되지만 텍스트의 스타일을 지정하는 데 방해가 되는 중대한 오류가 있을 수 있습니다.",
+          "rubric_performance_level_4": "클래스나 규칙 세트가 생성되지 않거나 클래스에 포함된 웹 사이트 요소가 없습니다."
+        },
+        "CSD U2 text style h3_2019": {
+          "rubric_performance_level_1": "`h3` 제목은 새 색상(검은색 아님)입니다. 스타일시트에는 추가 코드가 없으며 코드에 구문 오류가 없습니다.",
+          "rubric_performance_level_2": "`h3` 제목은 새 색상(검은색 아님)입니다."
+        },
+        "CSD U2 text style h3_2021": {
+          "rubric_performance_level_1": "`h3` 제목은 새 색상(검은색 아님)입니다. 스타일시트에는 추가 코드가 없으며 코드에 구문 오류가 없습니다.",
+          "rubric_performance_level_2": "`h3` 제목은 새 색상(검은색 아님)입니다."
+        },
+        "CSD U2 text style h3_2022": {
+          "rubric_key_concept": "CSS를 사용하여 웹 페이지에 서식 적용",
+          "rubric_performance_level_1": "`h3` 제목은 새 색상(검은색 아님)입니다. 스타일시트에는 추가 코드가 없으며 코드에 구문 오류가 없습니다.",
+          "rubric_performance_level_2": "`h3` 제목은 새 색상(검은색 아님)입니다.",
+          "rubric_performance_level_3": "`h3` 제목에는 스타일시트에 특수 규칙 세트가 있고 색상 속성이 사용되지만 텍스트의 색상이 변경되지 않을 정도로 오류가 많습니다.",
+          "rubric_performance_level_4": "'h3' 제목에 대한 특별한 규칙 집합이 없거나 규칙 집합에서 색상 속성이 사용되지 않습니다."
+        },
+        "CSD U2 text style h3_2023": {
+          "rubric_performance_level_1": "`h3` 제목은 새 색상(검은색 아님)입니다. 스타일시트에는 추가 코드가 없으며 코드에 구문 오류가 없습니다.",
+          "rubric_performance_level_2": "`h3` 제목은 새 색상(검은색 아님)입니다."
+        },
+        "CSD U2 text style h3_2024": {
+          "rubric_performance_level_1": "`h3` 제목은 새 색상(검은색 아님)입니다. 스타일시트에는 추가 코드가 없으며 코드에 구문 오류가 없습니다.",
+          "rubric_performance_level_2": "`h3` 제목은 새 색상(검은색 아님)입니다."
+        },
+        "CSD U2L2 - PracC_2023": {
+          "rubric_performance_level_3": "텍스트에 단락 태그가 하나 이상 있지만 제대로 사용되지 않을 수 있습니다 (예: 닫기 태그 누락, 본문 요소 외부에서 생성된 단락).",
+          "rubric_performance_level_4": "텍스트에는 단락 태그가 없습니다."
+        },
+        "CSD U2L2 - PracC_2024": {
+          "rubric_performance_level_3": "텍스트에 단락 태그가 하나 이상 있지만 제대로 사용되지 않을 수 있습니다 (예: 닫기 태그 누락, 본문 요소 외부에서 생성된 단락).",
+          "rubric_performance_level_4": "텍스트에는 단락 태그가 없습니다."
+        },
+        "CSD U3 Conditionals Apple 2_2018_2019": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어합니다.",
+          "rubric_performance_level_1": "스프라이트의 크기가 2에 도달하면, 스프라이트의 이미지가 사과에서 배로 변경됩니다.",
+          "rubric_performance_level_2": "draw 루프 안에 스프라이트의 크기가 2에 도달했는지 확인하는 조건문이 있습니다.",
+          "rubric_performance_level_3": "draw 루프에는 부울문의 값을 확인하는 조건문이 있습니다.",
+          "rubric_performance_level_4": "draw 루프에는 조건문이 없습니다."
+        },
+        "CSD U3 Conditionals Apple 2_2021": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어합니다.",
+          "rubric_performance_level_1": "스프라이트의 크기가 2에 도달하면, 스프라이트의 이미지가 사과에서 배로 변경됩니다.",
+          "rubric_performance_level_2": "draw 루프 안에 스프라이트의 크기가 2에 도달했는지 확인하는 조건문이 있습니다.",
+          "rubric_performance_level_3": "draw 루프에는 부울문의 값을 확인하는 조건문이 있습니다.",
+          "rubric_performance_level_4": "draw 루프에는 조건문이 없습니다."
+        },
+        "CSD U3 Conditionals Apple 2_2022": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어합니다.",
+          "rubric_performance_level_1": "스프라이트의 크기가 2에 도달하면, 스프라이트의 이미지가 사과에서 배로 변경됩니다.",
+          "rubric_performance_level_2": "draw 루프 안에 스프라이트의 크기가 2에 도달했는지 확인하는 조건문이 있습니다.",
+          "rubric_performance_level_3": "draw 루프에는 부울문의 값을 확인하는 조건문이 있습니다.",
+          "rubric_performance_level_4": "draw 루프에는 조건문이 없습니다."
+        },
+        "CSD U3 Conditionals Apple 2_2023": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어합니다.",
+          "rubric_performance_level_1": "스프라이트의 크기가 2에 도달하면, 스프라이트의 이미지가 사과에서 배로 변경됩니다.",
+          "rubric_performance_level_2": "draw 루프 안에 스프라이트의 크기가 2에 도달했는지 확인하는 조건문이 있습니다.",
+          "rubric_performance_level_3": "draw 루프에는 부울문의 값을 확인하는 조건문이 있습니다.",
+          "rubric_performance_level_4": "draw 루프에는 조건문이 없습니다."
+        },
+        "CSD U3 Direction Arrows_2018_2019": {
+          "rubric_key_concept": "키보드에서 사용자 입력을 감지하고 응답합니다.",
+          "rubric_performance_level_1": "스프라이트는 네 개의 화살표 키에 모두 반응하여 올바르게 움직입니다. 추가 if 문은 없습니다.",
+          "rubric_performance_level_2": "스프라이트가 여러 개의 화살표 키 입력에 반응하여 이동하지만, 몇 가지 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "프로그램은 if 문을 사용하여 사용자 입력을 감지합니다.",
+          "rubric_performance_level_4": "해당 프로그램이 사용자 입력을 감지하지 못합니다."
+        },
+        "CSD U3 Direction Arrows_2021": {
+          "rubric_key_concept": "키보드에서 사용자 입력을 감지하고 응답합니다.",
+          "rubric_performance_level_1": "스프라이트는 네 개의 화살표 키에 모두 반응하여 올바르게 움직입니다. 추가 if 문은 없습니다.",
+          "rubric_performance_level_2": "스프라이트가 여러 개의 화살표 키 입력에 반응하여 이동하지만, 몇 가지 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "프로그램은 if 문을 사용하여 사용자 입력을 감지합니다.",
+          "rubric_performance_level_4": "해당 프로그램이 사용자 입력을 감지하지 못합니다."
+        },
+        "CSD U3 Direction Arrows_2022": {
+          "rubric_key_concept": "키보드에서 사용자 입력을 감지하고 응답합니다.",
+          "rubric_performance_level_1": "스프라이트는 네 개의 화살표 키에 모두 반응하여 올바르게 움직입니다. 추가 if 문은 없습니다.",
+          "rubric_performance_level_2": "스프라이트가 여러 개의 화살표 키 입력에 반응하여 이동하지만, 몇 가지 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "프로그램은 if 문을 사용하여 사용자 입력을 감지합니다.",
+          "rubric_performance_level_4": "해당 프로그램이 사용자 입력을 감지하지 못합니다."
+        },
+        "CSD U3 Direction Arrows_2023": {
+          "rubric_key_concept": "키보드에서 사용자 입력을 감지하고 응답합니다.",
+          "rubric_performance_level_1": "스프라이트는 네 개의 화살표 키에 모두 반응하여 올바르게 움직입니다. 추가 if 문은 없습니다.",
+          "rubric_performance_level_2": "스프라이트가 여러 개의 화살표 키 입력에 반응하여 이동하지만, 몇 가지 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "프로그램은 if 문을 사용하여 사용자 입력을 감지합니다.",
+          "rubric_performance_level_4": "해당 프로그램이 사용자 입력을 감지하지 못합니다."
+        },
+        "CSD U3 Draw Loop Plugged update your scene_2019": {
+          "rubric_key_concept": "루프를 사용하면 프로그램 내에서 동작을 반복할 수 있습니다.",
+          "rubric_performance_level_1": "스프라이트는 지침대로 애니메이션이 실행됩니다.  스프라이트 생성과 같은 설정은 draw 루프 외부에서 이루어지며, 불필요한 블록은 없습니다.",
+          "rubric_performance_level_2": "스프라이트가 애니메이션화되지만, 장면에 잘못된 스프라이트나 텍스트가 앞에 있는 것과 같은 작은 문제가 있을 수 있습니다. 그리기 루프 내부에 스프라이트를 생성하거나 `드루우스프라이트`에 대한 추가 호출이나 다른 추가 코드가 있는 것과 같은 다른 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "스프라이트는 애니메이션화되지만 이전 위치나 텍스트 또는 장면의 다른 부분에 \"\"trails\"이 남는 등 주요 문제가 있습니다.",
+          "rubric_performance_level_4": "스프라이트는 애니메이션이 적용되지 않습니다."
+        },
+        "CSD U3 Draw Loop Plugged update your scene_2021": {
+          "rubric_key_concept": "루프를 사용하면 프로그램 내에서 동작을 반복할 수 있습니다.",
+          "rubric_performance_level_1": "스프라이트는 지침대로 애니메이션이 실행됩니다.  스프라이트 생성과 같은 설정은 draw 루프 외부에서 이루어지며, 불필요한 블록은 없습니다.",
+          "rubric_performance_level_2": "스프라이트가 애니메이션화되지만, 장면에 잘못된 스프라이트나 텍스트가 앞에 있는 것과 같은 작은 문제가 있을 수 있습니다. 그리기 루프 내부에 스프라이트를 생성하거나 `드루우스프라이트`에 대한 추가 호출이나 다른 추가 코드가 있는 것과 같은 다른 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "스프라이트는 애니메이션화되지만 이전 위치나 텍스트 또는 장면의 다른 부분에 \"\"trails\"이 남는 등 주요 문제가 있습니다.",
+          "rubric_performance_level_4": "스프라이트는 애니메이션이 적용되지 않습니다."
+        },
+        "CSD U3 Draw Loop Plugged update your scene_2022": {
+          "rubric_key_concept": "루프를 사용하여 프로그램 내에서 동작을 반복합니다.",
+          "rubric_performance_level_1": "스프라이트가 설명에 따라 애니메이션이 작동합니다. 스프라이트 생성과 같은 다른 설정은 드로우 루프 외부에서 이루어지며, 불필요한 블록은 없습니다.",
+          "rubric_performance_level_2": "스프라이트가 애니메이션화되지만, 장면에 잘못된 스프라이트나 텍스트가 앞에 있는 것과 같은 작은 문제가 있을 수 있습니다. 그리기 루프 내부에 스프라이트를 생성하거나 `드루우스프라이트`에 대한 추가 호출이나 다른 추가 코드가 있는 것과 같은 다른 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "스프라이트는 애니메이션화되지만 이전 위치나 텍스트 또는 장면의 다른 부분에 \"\"trails\"이 남는 등 주요 문제가 있습니다.",
+          "rubric_performance_level_4": "\n스프라이트가 애니메이션되지 않습니다."
+        },
+        "CSD U3 Draw Loop Plugged update your scene_2023": {
+          "rubric_key_concept": "루프를 사용하면 프로그램 내에서 동작을 반복할 수 있습니다.",
+          "rubric_performance_level_1": "스프라이트는 지침대로 애니메이션이 실행됩니다.  스프라이트 생성과 같은 설정은 draw 루프 외부에서 이루어지며, 불필요한 블록은 없습니다.",
+          "rubric_performance_level_2": "스프라이트가 애니메이션화되지만, 장면에 잘못된 스프라이트나 텍스트가 앞에 있는 것과 같은 작은 문제가 있을 수 있습니다. 그리기 루프 내부에 스프라이트를 생성하거나 `드루우스프라이트`에 대한 추가 호출이나 다른 추가 코드가 있는 것과 같은 다른 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "스프라이트는 애니메이션화되지만 이전 위치나 텍스트 또는 장면의 다른 부분에 \"\"trails\"이 남는 등 주요 문제가 있습니다.",
+          "rubric_performance_level_4": "스프라이트는 애니메이션이 적용되지 않습니다."
+        },
+        "CSD U3 Draw Loop Plugged wiggle sprite y_2021": {
+          "rubric_key_concept": "루프를 사용하면 프로그램 내에서 동작을 반복할 수 있습니다.",
+          "rubric_performance_level_1": "스프라이트는 지침대로 애니메이션이 실행됩니다.  스프라이트 생성과 같은 설정은 draw 루프 외부에서 이루어지며, 불필요한 블록은 없습니다.",
+          "rubric_performance_level_2": "스프라이트에 애니메이션이 적용되지만, 그리기 루프에 스프라이트를 생성하거나 `드로우스프라이트`에 대한 추가 호출이나 다른 추가 코드가 발생하는 등 작은 문제가 있을 수 있습니다.",
+          "rubric_performance_level_3": "스프라이트는 애니메이션을 실행하지만, 이전 위치의 \"trails\"가 남거나 장면의 다른 부분이 사라지는 등 큰 문제가 있습니다.",
+          "rubric_performance_level_4": "스프라이트는 애니메이션이 적용되지 않습니다."
+        },
+        "CSD U3 Draw Loop Plugged wiggle sprite y_2022": {
+          "rubric_key_concept": "루프를 사용하면 프로그램 내에서 동작을 반복할 수 있습니다.",
+          "rubric_performance_level_1": "스프라이트는 지침대로 애니메이션이 실행됩니다.  스프라이트 생성과 같은 설정은 draw 루프 외부에서 이루어지며, 불필요한 블록은 없습니다.",
+          "rubric_performance_level_2": "스프라이트에 애니메이션이 적용되지만, 그리기 루프에 스프라이트를 생성하거나 `드로우스프라이트`에 대한 추가 호출이나 다른 추가 코드가 발생하는 등 작은 문제가 있을 수 있습니다.",
+          "rubric_performance_level_3": "스프라이트는 애니메이션을 실행하지만, 이전 위치의 \"trails\"가 남거나 장면의 다른 부분이 사라지는 등 큰 문제가 있습니다.",
+          "rubric_performance_level_4": "스프라이트는 애니메이션이 적용되지 않습니다."
+        },
+        "CSD U3 Draw Loop Plugged wiggle sprite y_2023": {
+          "rubric_key_concept": "루프를 사용하면 프로그램 내에서 동작을 반복할 수 있습니다.",
+          "rubric_performance_level_1": "스프라이트는 지침대로 애니메이션이 실행됩니다.  스프라이트 생성과 같은 설정은 draw 루프 외부에서 이루어지며, 불필요한 블록은 없습니다.",
+          "rubric_performance_level_2": "스프라이트에 애니메이션이 적용되지만, 그리기 루프에 스프라이트를 생성하거나 `드로우스프라이트`에 대한 추가 호출이나 다른 추가 코드가 발생하는 등 작은 문제가 있을 수 있습니다.",
+          "rubric_performance_level_3": "스프라이트는 애니메이션을 실행하지만, 이전 위치의 \"trails\"가 남거나 장면의 다른 부분이 사라지는 등 큰 문제가 있습니다.",
+          "rubric_performance_level_4": "스프라이트는 애니메이션이 적용되지 않습니다."
+        },
+        "CSD U3 Else_2019": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어하고, 사용자 입력을 감지하여 이에 응답하세요.",
+          "rubric_performance_level_1": "스페이스 바가 눌리지 않았을 때 기어가 반대 방향으로 회전하며, 기어의 이빨이 제대로 맞물립니다.",
+          "rubric_performance_level_2": "최소한 하나의 기어가 스페이스 바를 누르지 않았을 때 반대 방향으로 회전하지만, 모든 기어가 회전하지 못하게 하는 사소한 오류가 프로그램에 있을 수 있습니다.",
+          "rubric_performance_level_3": "else 절이 사용되었지만, 프로그램에 큰 오류가 있어 기어가 회전하지 않습니다.",
+          "rubric_performance_level_4": "else 절이 없습니다."
+        },
+        "CSD U3 Else_2021": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어하고, 사용자 입력을 감지하여 이에 응답하세요.",
+          "rubric_performance_level_1": "스페이스 바가 눌리지 않았을 때 기어가 반대 방향으로 회전하며, 기어의 이빨이 제대로 맞물립니다.",
+          "rubric_performance_level_2": "최소한 하나의 기어가 스페이스 바를 누르지 않았을 때 반대 방향으로 회전하지만, 모든 기어가 회전하지 못하게 하는 사소한 오류가 프로그램에 있을 수 있습니다.",
+          "rubric_performance_level_3": "else 절이 사용되었지만, 프로그램에 큰 오류가 있어 기어가 회전하지 않습니다.",
+          "rubric_performance_level_4": "else 절이 없습니다."
+        },
+        "CSD U3 Else_2022": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어하고, 사용자 입력을 감지하여 이에 응답하세요.",
+          "rubric_performance_level_1": "스페이스 바가 눌리지 않았을 때 기어가 반대 방향으로 회전하며, 기어의 이빨이 제대로 맞물립니다.",
+          "rubric_performance_level_2": "최소한 하나의 기어가 스페이스 바를 누르지 않았을 때 반대 방향으로 회전하지만, 모든 기어가 회전하지 못하게 하는 사소한 오류가 프로그램에 있을 수 있습니다.",
+          "rubric_performance_level_3": "else 절이 사용되었지만, 프로그램에 큰 오류가 있어 기어가 회전하지 않습니다.",
+          "rubric_performance_level_4": "else 절이 없습니다."
+        },
+        "CSD U3 Else_2023": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어하고, 사용자 입력을 감지하여 이에 응답하세요.",
+          "rubric_performance_level_1": "스페이스 바가 눌리지 않았을 때 기어가 반대 방향으로 회전하며, 기어의 이빨이 제대로 맞물립니다.",
+          "rubric_performance_level_2": "최소한 하나의 기어가 스페이스 바를 누르지 않았을 때 반대 방향으로 회전하지만, 모든 기어가 회전하지 못하게 하는 사소한 오류가 프로그램에 있을 수 있습니다.",
+          "rubric_performance_level_3": "else 절이 사용되었지만, 프로그램에 큰 오류가 있어 기어가 회전하지 않습니다.",
+          "rubric_performance_level_4": "else 절이 없습니다."
+        },
+        "CSD U3 Functions Add Change Background_2019": {
+          "rubric_key_concept": "함수를 정의하고 호출하여 코드를 구성하고 더 쉽게 재사용할 수 있습니다.",
+          "rubric_performance_level_1": "두 함수는 지시에 따라 if 문 내에서 정의되고 호출되어 현재 점수에 따라 다른 배경이 표시됩니다. 코드는 드로우 루프 내부와 외부에 적절히 정리되어 있으며, 추가 블록이 없습니다.",
+          "rubric_performance_level_2": "프로그램 내에서 하나 이상의 새로운 백그라운드 함수가 정의되고 성공적으로 호출되었지만 지시대로 정확하게 작동하지 않을 수 있습니다.코드가 드로우 루프 내부와 외부에서 올바르게 구성되어 있습니다.",
+          "rubric_performance_level_3": "함수는 프로그램 내에서 정의되고 호출되지만 중대한 오류로 인해 제대로 실행되지 않거나 코드가 드로우 루프에 잘못 배치되었을 수 있습니다.",
+          "rubric_performance_level_4": "프로그램에는 새로운 기능이 없습니다."
+        },
+        "CSD U3 Functions Add Change Background_2021": {
+          "rubric_key_concept": "함수를 정의하고 호출하여 코드를 구성하고 더 쉽게 재사용할 수 있습니다.",
+          "rubric_performance_level_1": "두 함수는 지시에 따라 if 문 내에서 정의되고 호출되어 현재 점수에 따라 다른 배경이 표시됩니다. 코드는 드로우 루프 내부와 외부에 적절히 정리되어 있으며, 추가 블록이 없습니다.",
+          "rubric_performance_level_2": "프로그램 내에서 하나 이상의 새로운 백그라운드 함수가 정의되고 성공적으로 호출되었지만 지시대로 정확하게 작동하지 않을 수 있습니다.코드가 드로우 루프 내부와 외부에서 올바르게 구성되어 있습니다.",
+          "rubric_performance_level_3": "함수는 프로그램 내에서 정의되고 호출되지만 중대한 오류로 인해 제대로 실행되지 않거나 코드가 드로우 루프에 잘못 배치되었을 수 있습니다.",
+          "rubric_performance_level_4": "프로그램에는 새로운 기능이 없습니다."
+        },
+        "CSD U3 Functions Add Change Background_2022": {
+          "rubric_key_concept": "함수를 정의하고 호출하여 코드를 구성하고 더 쉽게 재사용할 수 있습니다.",
+          "rubric_performance_level_1": "두 함수는 지시에 따라 if 문 내에서 정의되고 호출되어 현재 점수에 따라 다른 배경이 표시됩니다. 코드는 드로우 루프 내부와 외부에 적절히 정리되어 있으며, 추가 블록이 없습니다.",
+          "rubric_performance_level_2": "프로그램 내에서 하나 이상의 새로운 백그라운드 함수가 정의되고 성공적으로 호출되었지만 지시대로 정확하게 작동하지 않을 수 있습니다.코드가 드로우 루프 내부와 외부에서 올바르게 구성되어 있습니다.",
+          "rubric_performance_level_3": "함수는 프로그램 내에서 정의되고 호출되지만 중대한 오류로 인해 제대로 실행되지 않거나 코드가 드로우 루프에 잘못 배치되었을 수 있습니다.",
+          "rubric_performance_level_4": "프로그램에는 새로운 기능이 없습니다."
+        },
+        "CSD U3 Functions Add Change Background_2023": {
+          "rubric_key_concept": "함수를 정의하고 호출하여 코드를 구성하고 더 쉽게 재사용할 수 있습니다.",
+          "rubric_performance_level_1": "두 함수는 지시에 따라 if 문 내에서 정의되고 호출되어 현재 점수에 따라 다른 배경이 표시됩니다. 코드는 드로우 루프 내부와 외부에 적절히 정리되어 있으며, 추가 블록이 없습니다.",
+          "rubric_performance_level_2": "프로그램 내에서 하나 이상의 새로운 백그라운드 함수가 정의되고 성공적으로 호출되었지만 지시대로 정확하게 작동하지 않을 수 있습니다.코드가 드로우 루프 내부와 외부에서 올바르게 구성되어 있습니다.",
+          "rubric_performance_level_3": "함수는 프로그램 내에서 정의되고 호출되지만 중대한 오류로 인해 제대로 실행되지 않거나 코드가 드로우 루프에 잘못 배치되었을 수 있습니다.",
+          "rubric_performance_level_4": "프로그램에는 새로운 기능이 없습니다."
+        },
+        "CSD U3 Movement Fish_2021": {
+          "rubric_key_concept": "카운터 패턴을 사용하여 스프라이트 속성을 증가시키거나 감소시키세요.",
+          "rubric_performance_level_1": "학생의 애니메이션이 지침에 제공된 예시와 동일합니다.",
+          "rubric_performance_level_2": "모든 물고기가 지침에 의해 지정된 순서대로 화면을 가로지릅니다.",
+          "rubric_performance_level_3": "카운터 패턴이 draw 루프 안에서 사용되어 파란색과 초록색 물고기의 x 위치를 감소시킵니다. 모든 물고기가 화면을 가로질러 왼쪽으로 이동하지만, 반드시 지시된 속도로 이동하지는 않습니다.",
+          "rubric_performance_level_4": "카운터 패턴이 draw 루프 외부에서 사용되었거나 전혀 사용되지 않았습니다."
+        },
+        "CSD U3 Movement Fish_2022": {
+          "rubric_key_concept": "카운터 패턴을 사용하여 스프라이트 속성을 증가시키거나 감소시키세요.",
+          "rubric_performance_level_1": "학생의 애니메이션이 지침에 제공된 예시와 동일합니다.",
+          "rubric_performance_level_2": "모든 물고기가 지침에 의해 지정된 순서대로 화면을 가로지릅니다.",
+          "rubric_performance_level_3": "카운터 패턴이 draw 루프 안에서 사용되어 파란색과 초록색 물고기의 x 위치를 감소시킵니다. 모든 물고기가 화면을 가로질러 왼쪽으로 이동하지만, 반드시 지시된 속도로 이동하지는 않습니다.",
+          "rubric_performance_level_4": "카운터 패턴이 draw 루프 외부에서 사용되었거나 전혀 사용되지 않았습니다."
+        },
+        "CSD U3 Movement Fish_2023": {
+          "rubric_key_concept": "카운터 패턴을 사용하여 스프라이트 속성을 증가시키거나 감소시키세요.",
+          "rubric_performance_level_1": "학생의 애니메이션이 지침에 제공된 예시와 동일합니다.",
+          "rubric_performance_level_2": "모든 물고기가 지침에 의해 지정된 순서대로 화면을 가로지릅니다.",
+          "rubric_performance_level_3": "카운터 패턴이 draw 루프 안에서 사용되어 파란색과 초록색 물고기의 x 위치를 감소시킵니다. 모든 물고기가 화면을 가로질러 왼쪽으로 이동하지만, 반드시 지시된 속도로 이동하지는 않습니다.",
+          "rubric_performance_level_4": "카운터 패턴이 draw 루프 외부에서 사용되었거나 전혀 사용되지 않았습니다."
+        },
+        "CSD U3 Random Debug Cloud_2018_2019": {
+          "rubric_performance_level_1": "프로그래밍으로 그린 그림이 예시와 정확히 동일하게 나타납니다.",
+          "rubric_performance_level_2": "프로그래밍으로 그린 그림은 그림과 거의 동일하며, 클라우드의 너비와 높이가 변경되었습니다.",
+          "rubric_performance_level_3": "클라우드의 높이, 너비 또는 위치가 변경되었지만, 너비가 높이보다 클 수 없거나 화면의 다른 곳으로 이동될 수 있습니다.",
+          "rubric_performance_level_4": "코드에는 변경 사항이 없거나, 변경 사항이 지침과 관련이 없습니다."
+        },
+        "CSD U3 Random Debug Cloud_2021": {
+          "rubric_key_concept": "매개변수를 사용하여 메서드나 명령의 실행 방식을 바꿉니다.",
+          "rubric_performance_level_1": "프로그래밍으로 그린 그림이 예시와 정확히 동일하게 나타납니다.",
+          "rubric_performance_level_2": "프로그래밍으로 그린 그림은 그림과 거의 동일하며, 클라우드의 너비와 높이가 변경되었습니다.",
+          "rubric_performance_level_3": "클라우드의 높이, 너비 또는 위치가 변경되었지만, 너비가 높이보다 클 수 없거나 화면의 다른 곳으로 이동될 수 있습니다.",
+          "rubric_performance_level_4": "코드에는 변경 사항이 없거나, 변경 사항이 지침과 관련이 없습니다."
+        },
+        "CSD U3 Random Debug Cloud_2022": {
+          "rubric_key_concept": "매개변수를 사용하여 메서드나 명령의 실행 방식을 바꿉니다.",
+          "rubric_performance_level_1": "프로그래밍으로 그린 그림이 예시와 정확히 동일하게 나타납니다.",
+          "rubric_performance_level_2": "프로그래밍으로 그린 그림은 그림과 거의 동일하며, 클라우드의 너비와 높이가 변경되었습니다.",
+          "rubric_performance_level_3": "클라우드의 높이, 너비 또는 위치가 변경되었지만, 너비가 높이보다 클 수 없거나 화면의 다른 곳으로 이동될 수 있습니다.",
+          "rubric_performance_level_4": "코드에는 변경 사항이 없거나, 변경 사항이 지침과 관련이 없습니다."
+        },
+        "CSD U3 Random Debug Cloud_2023": {
+          "rubric_key_concept": "매개변수를 사용하여 메서드나 명령의 실행 방식을 바꿉니다.",
+          "rubric_performance_level_1": "프로그래밍으로 그린 그림이 예시와 정확히 동일하게 나타납니다.",
+          "rubric_performance_level_2": "프로그래밍으로 그린 그림은 그림과 거의 동일하며, 클라우드의 너비와 높이가 변경되었습니다.",
+          "rubric_performance_level_3": "클라우드의 높이, 너비 또는 위치가 변경되었지만, 너비가 높이보다 클 수 없거나 화면의 다른 곳으로 이동될 수 있습니다.",
+          "rubric_performance_level_4": "코드에는 변경 사항이 없거나, 변경 사항이 지침과 관련이 없습니다."
+        },
+        "CSD U3 Random rainbow snake_2018_2019": {
+          "rubric_key_concept": "프로그램에서 난수를 생성하고 사용하며, 인수를 사용하여 메서드나 명령어의 실행 방식을 변경하세요.",
+          "rubric_performance_level_1": "모든 원은 수평 위치가 적당하고 색상이 다르며 수직 위치가 무작위로 나타납니다. 일부 원은 크기가 무작위입니다.",
+          "rubric_performance_level_2": "모든 원은 적절한 수평 위치, 다양한 색상을 갖고 있으며 무작위적인 수직 위치에 나타납니다.",
+          "rubric_performance_level_3": "학생이 만든 원 중 최소한 하나는 새로운 색을 가지며, 무작위로 세로 위치에 나타나고, 다른 원들과는 다른 가로 위치에 있습니다.",
+          "rubric_performance_level_4": "학생이 만든 원이 없거나, 새로 생성된 원이 원래 코드에서 생성된 원과 색상이나 가로 위치를 공유하고 있습니다."
+        },
+        "CSD U3 Random rainbow snake_2021": {
+          "rubric_key_concept": "프로그램에서 난수를 생성하고 사용하며, 인수를 사용하여 메서드나 명령어의 실행 방식을 변경하세요.",
+          "rubric_performance_level_1": "모든 원은 수평 위치가 적당하고 색상이 다르며 수직 위치가 무작위로 나타납니다. 일부 원은 크기가 무작위입니다.",
+          "rubric_performance_level_2": "모든 원은 적절한 수평 위치, 다양한 색상을 갖고 있으며 무작위적인 수직 위치에 나타납니다.",
+          "rubric_performance_level_3": "학생이 만든 원 중 최소한 하나는 새로운 색을 가지며, 무작위로 세로 위치에 나타나고, 다른 원들과는 다른 가로 위치에 있습니다.",
+          "rubric_performance_level_4": "학생이 만든 원이 없거나, 새로 생성된 원이 원래 코드에서 생성된 원과 색상이나 가로 위치를 공유하고 있습니다."
+        },
+        "CSD U3 Random rainbow snake_2022": {
+          "rubric_key_concept": "프로그램에서 난수를 생성하고 사용하며, 인수를 사용하여 메서드나 명령어의 실행 방식을 변경하세요.",
+          "rubric_performance_level_1": "모든 원은 수평 위치가 적당하고 색상이 다르며 수직 위치가 무작위로 나타납니다. 일부 원은 크기가 무작위입니다.",
+          "rubric_performance_level_2": "모든 원은 적절한 수평 위치, 다양한 색상을 갖고 있으며 무작위적인 수직 위치에 나타납니다.",
+          "rubric_performance_level_3": "학생이 만든 원 중 최소한 하나는 새로운 색을 가지며, 무작위로 세로 위치에 나타나고, 다른 원들과는 다른 가로 위치에 있습니다.",
+          "rubric_performance_level_4": "학생이 만든 원이 없거나, 새로 생성된 원이 원래 코드에서 생성된 원과 색상이나 가로 위치를 공유하고 있습니다."
+        },
+        "CSD U3 Random rainbow snake_2023": {
+          "rubric_key_concept": "프로그램에서 난수를 생성하고 사용하며, 인수를 사용하여 메서드나 명령어의 실행 방식을 변경하세요.",
+          "rubric_performance_level_2": "학생이 만든 원 중 최소한 하나는 새로운 색을 가지며, 무작위로 세로 위치에 나타나고, 다른 원들과는 다른 가로 위치에 있습니다.",
+          "rubric_performance_level_4": "학생이 만든 원이 없거나, 새로 생성된 원이 원래 코드에서 생성된 원과 색상이나 가로 위치를 공유하고 있습니다."
+        },
+        "CSD U3 Sprites assessment_2021": {
+          "rubric_key_concept": "스프라이트를 생성하고 사용하세요.",
+          "rubric_performance_level_1": "두 개 이상의 스프라이트가 서로 다른 애니메이션과 함께 생성되어 캔버스의 서로 다른 위치에 그려졌습니다. 각 스프라이트에는 고유하고 의미 있는 이름이 지정되었습니다",
+          "rubric_performance_level_2": "최소 두 개의 스프라이트가 서로 다른 애니메이션과 함께 생성되어 캔버스의 서로 다른 위치에 그려졌습니다.",
+          "rubric_performance_level_3": "최소 한 개의 스프라이트가 애니메이션과 함께 생성되어 캔버스에 그려졌습니다.",
+          "rubric_performance_level_4": "스프라이트가 생성되지 않았거나 애니메이션 없이 생성되었습니다(회색 사각형으로 표시됨)."
+        },
+        "CSD U3 Sprites assessment_2022": {
+          "rubric_key_concept": "스프라이트를 생성하고 사용하세요.",
+          "rubric_performance_level_1": "두 개 이상의 스프라이트가 서로 다른 애니메이션과 함께 생성되어 캔버스의 서로 다른 위치에 그려졌습니다. 각 스프라이트에는 고유하고 의미 있는 이름이 지정되었습니다",
+          "rubric_performance_level_2": "최소 두 개의 스프라이트가 서로 다른 애니메이션과 함께 생성되어 캔버스의 서로 다른 위치에 그려졌습니다.",
+          "rubric_performance_level_3": "최소 한 개의 스프라이트가 애니메이션과 함께 생성되어 캔버스에 그려졌습니다.",
+          "rubric_performance_level_4": "스프라이트가 생성되지 않았거나 애니메이션 없이 생성되었습니다(회색 사각형으로 표시됨)."
+        },
+        "CSD U3 Sprites assessment_2023": {
+          "rubric_key_concept": "스프라이트를 생성하고 사용하세요.",
+          "rubric_performance_level_3": "최소 한 개의 스프라이트가 애니메이션과 함께 생성되어 캔버스에 그려졌습니다.",
+          "rubric_performance_level_4": "스프라이트가 생성되지 않았거나 애니메이션 없이 생성되었습니다(회색 사각형으로 표시됨)."
+        },
+        "CSD U3 Variables assessment_2021": {
+          "rubric_key_concept": "변수를 사용하여 정보를 저장하고 업데이트합니다.",
+          "rubric_performance_level_1": "eyeSize 변수가 사용되어 두 눈이 eyeSize로 정의된 동일한 크기를 가지며, 다른 예상치 못한 변경은 없습니다. 프로그램에는 문법 오류가 없습니다.",
+          "rubric_performance_level_2": "eyeSize 변수가 사용되어 두 눈이 eyeSize로 정의된 동일한 크기를 가지지만, 코드에 다른 변경이 있어 예상치 못한 동작이 발생할 수 있거나, 코드 실행을 방해하지 않는 작은 문법 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "eyeSize 변수가 프로그램에서 사용되었지만 명령한대로 실행되지는 않았습니다.",
+          "rubric_performance_level_4": "코드에 변경 사항이 없거나, 변경 사항이 변수와 관련이 없거나, 변수가 프로그램 실행을 방해하는 방식으로 사용되었습니다."
+        },
+        "CSD U3 Variables assessment_2022": {
+          "rubric_key_concept": "변수를 사용하여 정보를 저장하고 업데이트합니다.",
+          "rubric_performance_level_1": "eyeSize 변수가 사용되어 두 눈이 eyeSize로 정의된 동일한 크기를 가지며, 다른 예상치 못한 변경은 없습니다. 프로그램에는 문법 오류가 없습니다.",
+          "rubric_performance_level_2": "eyeSize 변수가 사용되어 두 눈이 eyeSize로 정의된 동일한 크기를 가지지만, 코드에 다른 변경이 있어 예상치 못한 동작이 발생할 수 있거나, 코드 실행을 방해하지 않는 작은 문법 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "eyeSize 변수가 프로그램에서 사용되었지만 명령한대로 실행되지는 않았습니다.",
+          "rubric_performance_level_4": "코드에 변경 사항이 없거나, 변경 사항이 변수와 관련이 없거나, 변수가 프로그램 실행을 방해하는 방식으로 사용되었습니다."
+        },
+        "CSD U3 Variables assessment_2023": {
+          "rubric_key_concept": "변수를 사용하여 정보를 저장하고 업데이트합니다.",
+          "rubric_performance_level_1": "eyeSize 변수가 사용되어 두 눈이 eyeSize로 정의된 동일한 크기를 가지며, 다른 예상치 못한 변경은 없습니다. 프로그램에는 문법 오류가 없습니다.",
+          "rubric_performance_level_2": "eyeSize 변수가 사용되어 두 눈이 eyeSize로 정의된 동일한 크기를 가지지만, 코드에 다른 변경이 있어 예상치 못한 동작이 발생할 수 있거나, 코드 실행을 방해하지 않는 작은 문법 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "eyeSize 변수가 프로그램에서 사용되었지만 명령한대로 실행되지는 않았습니다.",
+          "rubric_performance_level_4": "코드에 변경 사항이 없거나, 변경 사항이 변수와 관련이 없거나, 변수가 프로그램 실행을 방해하는 방식으로 사용되었습니다."
+        },
+        "CSD U3 Variables random with assignment_2019": {
+          "rubric_key_concept": "변수를 사용하여 정보를 저장하고 업데이트합니다.",
+          "rubric_performance_level_3": "eyeSize 변수가 프로그램에서 사용되었지만 명령한대로 실행되지는 않았습니다."
+        },
+        "CSD U3 abstraction decelerateY_2019": {
+          "rubric_key_concept": "좌표 평면에서 복잡한 움직임을 모델링하세",
+          "rubric_performance_level_1": "바위 스프라이트가 화면 위로 올라가면서 속도가 느려졌다가, 다시 아래로 떨어지면서 속도가 빨라집니다. 바위가 적절한 높이에 도달하며, 불필요한 코드 블록은 없습니다.",
+          "rubric_performance_level_2": "바위 스프라이트가 화면 위로 올라갈 때 속도가 느려졌다가, 다시 아래로 떨어지면서 속도가 빨라집니다.",
+          "rubric_performance_level_3": "바위가 화면 위로 움직이기 시작하며, 프로그램이 실행되는 동안 속도가 지속적으로 변화합니다.",
+          "rubric_performance_level_4": "프로그램이 실행되는 동안 암석의 속도에는 변화가 없습니다."
+        },
+        "CSD U3 abstraction decelerateY_2021": {
+          "rubric_key_concept": "좌표 평면에서 복잡한 움직임을 모델링하세",
+          "rubric_performance_level_1": "바위 스프라이트가 화면 위로 올라가면서 속도가 느려졌다가, 다시 아래로 떨어지면서 속도가 빨라집니다. 바위가 적절한 높이에 도달하며, 불필요한 코드 블록은 없습니다.",
+          "rubric_performance_level_2": "바위 스프라이트가 화면 위로 올라갈 때 속도가 느려졌다가, 다시 아래로 떨어지면서 속도가 빨라집니다.",
+          "rubric_performance_level_3": "바위가 화면 위로 움직이기 시작하며, 프로그램이 실행되는 동안 속도가 지속적으로 변화합니다.",
+          "rubric_performance_level_4": "프로그램이 실행되는 동안 암석의 속도에는 변화가 없습니다."
+        },
+        "CSD U3 abstraction decelerateY_2022": {
+          "rubric_key_concept": "좌표 평면에서 복잡한 움직임을 모델링하세",
+          "rubric_performance_level_1": "바위 스프라이트가 화면 위로 올라가면서 속도가 느려졌다가, 다시 아래로 떨어지면서 속도가 빨라집니다. 바위가 적절한 높이에 도달하며, 불필요한 코드 블록은 없습니다.",
+          "rubric_performance_level_2": "바위 스프라이트가 화면 위로 올라갈 때 속도가 느려졌다가, 다시 아래로 떨어지면서 속도가 빨라집니다.",
+          "rubric_performance_level_3": "바위가 화면 위로 움직이기 시작하며, 프로그램이 실행되는 동안 속도가 지속적으로 변화합니다.",
+          "rubric_performance_level_4": "프로그램이 실행되는 동안 암석의 속도에는 변화가 없습니다."
+        },
+        "CSD U3 abstraction decelerateY_2023": {
+          "rubric_key_concept": "좌표 평면에서 복잡한 움직임을 모델링하세",
+          "rubric_performance_level_1": "바위 스프라이트가 화면 위로 올라가면서 속도가 느려졌다가, 다시 아래로 떨어지면서 속도가 빨라집니다. 바위가 적절한 높이에 도달하며, 불필요한 코드 블록은 없습니다.",
+          "rubric_performance_level_2": "바위 스프라이트가 화면 위로 올라갈 때 속도가 느려졌다가, 다시 아래로 떨어지면서 속도가 빨라집니다.",
+          "rubric_performance_level_3": "바위가 화면 위로 움직이기 시작하며, 프로그램이 실행되는 동안 속도가 지속적으로 변화합니다.",
+          "rubric_performance_level_4": "프로그램이 실행되는 동안 암석의 속도에는 변화가 없습니다."
+        },
+        "CSD U3 abstraction velocityX control_2019": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어하고, 좌표 평면에서 2차원 이동을 모델링하세요."
+        },
+        "CSD U3 abstraction velocityX control_2021": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어하고, 좌표 평면에서 2차원 이동을 모델링하세요.",
+          "rubric_performance_level_1": "물고기가 화면의 오른쪽으로 헤엄쳐 가다가 방향을 바꾸어 왼쪽으로 헤엄쳐 가며, 그 후 반복됩니다. 스프라이트는 항상 적절한 방향을 향하고 있습니다. 프로그램에 불필요한 블록이 없으며, 카운터 패턴은 사용되지 않았습니다.",
+          "rubric_performance_level_2": "물고기가 화면의 오른쪽으로 헤엄쳐 가다가 방향을 바꿔 왼쪽으로 헤엄쳐 가지만, 이동 중에 올바른 방향을 향하고 있지 않을 수 있습니다. 카운터 패턴은 사용되지 않았습니다.",
+          "rubric_performance_level_3": "물고기가 화면의 오른쪽으로 헤엄쳐 가다가 방향을 바꾸어 왼쪽으로 헤엄쳐 가지만, 반복되지 않습니다. 학생은 제공된 첫 번째 조건문을 사용하여 속도만 변경했습니다.",
+          "rubric_performance_level_4": "물고기가 화면을 가로질러 이동한 다음 사라집니다."
+        },
+        "CSD U3 abstraction velocityX control_2022": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어하고, 좌표 평면에서 2차원 이동을 모델링하세요.",
+          "rubric_performance_level_1": "물고기가 화면의 오른쪽으로 헤엄쳐 가다가 방향을 바꾸어 왼쪽으로 헤엄쳐 가며, 그 후 반복됩니다. 스프라이트는 항상 적절한 방향을 향하고 있습니다. 프로그램에 불필요한 블록이 없으며, 카운터 패턴은 사용되지 않았습니다.",
+          "rubric_performance_level_2": "물고기가 화면의 오른쪽으로 헤엄쳐 가다가 방향을 바꿔 왼쪽으로 헤엄쳐 가지만, 이동 중에 올바른 방향을 향하고 있지 않을 수 있습니다. 카운터 패턴은 사용되지 않았습니다.",
+          "rubric_performance_level_3": "물고기가 화면의 오른쪽으로 헤엄쳐 가다가 방향을 바꾸어 왼쪽으로 헤엄쳐 가지만, 반복되지 않습니다. 학생은 제공된 첫 번째 조건문을 사용하여 속도만 변경했습니다.",
+          "rubric_performance_level_4": "물고기가 화면을 가로질러 이동한 다음 사라집니다."
+        },
+        "CSD U3 abstraction velocityX control_2023": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어하고, 좌표 평면에서 2차원 이동을 모델링하세요.",
+          "rubric_performance_level_1": "물고기가 화면의 오른쪽으로 헤엄쳐 가다가 방향을 바꾸어 왼쪽으로 헤엄쳐 가며, 그 후 반복됩니다. 스프라이트는 항상 적절한 방향을 향하고 있습니다. 프로그램에 불필요한 블록이 없으며, 카운터 패턴은 사용되지 않았습니다.",
+          "rubric_performance_level_2": "물고기가 화면의 오른쪽으로 헤엄쳐 가다가 방향을 바꿔 왼쪽으로 헤엄쳐 가지만, 이동 중에 올바른 방향을 향하고 있지 않을 수 있습니다. 카운터 패턴은 사용되지 않았습니다.",
+          "rubric_performance_level_3": "물고기가 화면의 오른쪽으로 헤엄쳐 가다가 방향을 바꾸어 왼쪽으로 헤엄쳐 가지만, 반복되지 않습니다. 학생은 제공된 첫 번째 조건문을 사용하여 속도만 변경했습니다.",
+          "rubric_performance_level_4": "물고기가 화면을 가로질러 이동한 다음 사라집니다."
+        },
+        "CSD U3 collisions flyman make it your own_2019": {
+          "rubric_key_concept": "좌표 평면에서의 복잡한 움직임을 모델링합니다."
+        },
+        "CSD U3 collisions horse_2019": {
+          "rubric_key_concept": "화면 요소의 복잡성을 관리하기 위해 객체(스프라이트)를 만들고 수정합니다.",
+          "rubric_performance_level_1": "무지개가 말을 만지면 말은 유니콘으로 변합니다. 프로그램에는 추가 블록이 없습니다.",
+          "rubric_performance_level_2": "무지개가 말에 닿으면 프로그램이 어떤 식으로든 반응합니다.",
+          "rubric_performance_level_3": "이 프로그램은 조건문을 사용하여 무지개가 말에 닿는 순간을 감지하지만, 아무런 반응도 하지 않을 만큼 오류가 많습니다.",
+          "rubric_performance_level_4": "프로그램이 무지개가 말을 터치할 때를 감지하지 못하거나, 프로그램에 조건문이 없습니다."
+        },
+        "CSD U3 collisions horse_2021": {
+          "rubric_key_concept": "화면 요소의 복잡성을 관리하기 위해 객체(스프라이트)를 만들고 수정합니다.",
+          "rubric_performance_level_1": "무지개가 말을 만지면 말은 유니콘으로 변합니다. 프로그램에는 추가 블록이 없습니다.",
+          "rubric_performance_level_2": "무지개가 말에 닿으면 프로그램이 어떤 식으로든 반응합니다.",
+          "rubric_performance_level_3": "이 프로그램은 조건문을 사용하여 무지개가 말에 닿는 순간을 감지하지만, 아무런 반응도 하지 않을 만큼 오류가 많습니다.",
+          "rubric_performance_level_4": "프로그램이 무지개가 말을 터치할 때를 감지하지 못하거나, 프로그램에 조건문이 없습니다."
+        },
+        "CSD U3 collisions horse_2022": {
+          "rubric_key_concept": "화면 요소의 복잡성을 관리하기 위해 객체(스프라이트)를 만들고 수정합니다.",
+          "rubric_performance_level_1": "무지개가 말을 만지면 말은 유니콘으로 변합니다. 프로그램에는 추가 블록이 없습니다.",
+          "rubric_performance_level_2": "무지개가 말에 닿으면 프로그램이 어떤 식으로든 반응합니다.",
+          "rubric_performance_level_3": "이 프로그램은 조건문을 사용하여 무지개가 말에 닿는 순간을 감지하지만, 아무런 반응도 하지 않을 만큼 오류가 많습니다.",
+          "rubric_performance_level_4": "프로그램이 무지개가 말을 터치할 때를 감지하지 못하거나, 프로그램에 조건문이 없습니다."
+        },
+        "CSD U3 collisions horse_2023": {
+          "rubric_key_concept": "화면 요소의 복잡성을 관리하기 위해 객체(스프라이트)를 만들고 수정합니다.",
+          "rubric_performance_level_1": "무지개가 말을 만지면 말은 유니콘으로 변합니다. 프로그램에는 추가 블록이 없습니다.",
+          "rubric_performance_level_2": "무지개가 말에 닿으면 프로그램이 어떤 식으로든 반응합니다.",
+          "rubric_performance_level_3": "이 프로그램은 조건문을 사용하여 무지개가 말에 닿는 순간을 감지하지만, 아무런 반응도 하지 않을 만큼 오류가 많습니다.",
+          "rubric_performance_level_4": "프로그램이 무지개가 말을 터치할 때를 감지하지 못하거나, 프로그램에 조건문이 없습니다."
+        },
+        "CSD U3 debug_2019": {
+          "rubric_key_concept": "좌표계를 사용하여 화면에 요소를 배치하고, 객체 크기와 겹침을 고려하세요.",
+          "rubric_performance_level_1": "프로그래밍으로 그린 그림이 예시와 동일하며, 코드가 7줄 이내에 포함되어 있습니다.",
+          "rubric_performance_level_2": "프로그래밍으로 그린 그림이 대부분 예시와 동일하지만, 약간의 위치 오류가 있거나 코드에 추가된 줄이 있을 수 있습니다.",
+          "rubric_performance_level_3": "사각형이 이동되어서 원 앞에 보라색으로 나타납니다.",
+          "rubric_performance_level_4": "그림이 동일하거나 과제와 관련이 없는 변경 사항이 있는 것 같습니다."
+        },
+        "CSD U3 debug_2021": {
+          "rubric_key_concept": "좌표계를 사용하여 화면에 요소를 배치하고, 객체 크기와 겹침을 고려하세요.",
+          "rubric_performance_level_1": "프로그래밍으로 그린 그림이 예시와 동일하며, 코드가 7줄 이내에 포함되어 있습니다.",
+          "rubric_performance_level_2": "프로그래밍으로 그린 그림이 대부분 예시와 동일하지만, 약간의 위치 오류가 있거나 코드에 추가된 줄이 있을 수 있습니다.",
+          "rubric_performance_level_3": "사각형이 이동되어서 원 앞에 보라색으로 나타납니다.",
+          "rubric_performance_level_4": "그림이 동일하거나 과제와 관련이 없는 변경 사항이 있는 것 같습니다."
+        },
+        "CSD U3 debug_2022": {
+          "rubric_key_concept": "좌표계를 사용하여 화면에 요소를 배치하고, 객체 크기와 겹침을 고려하세요.",
+          "rubric_performance_level_1": "프로그래밍으로 그린 그림이 예시와 동일하며, 코드가 7줄 이내에 포함되어 있습니다.",
+          "rubric_performance_level_2": "프로그래밍으로 그린 그림이 대부분 예시와 동일하지만, 약간의 위치 오류가 있거나 코드에 추가된 줄이 있을 수 있습니다.",
+          "rubric_performance_level_3": "사각형이 이동되어서 원 앞에 보라색으로 나타납니다.",
+          "rubric_performance_level_4": "그림이 동일하거나 과제와 관련이 없는 변경 사항이 있는 것 같습니다."
+        },
+        "CSD U3 debug_2023": {
+          "rubric_key_concept": "좌표계를 사용하여 화면에 요소를 배치하고, 객체 크기와 겹침을 고려하세요.",
+          "rubric_performance_level_2": "프로그래밍으로 그린 그림이 대부분 예시와 동일하지만, 약간의 위치 오류가 있거나 코드에 추가된 줄이 있을 수 있습니다.",
+          "rubric_performance_level_3": "사각형이 이동되어서 원 앞에 보라색으로 나타납니다.",
+          "rubric_performance_level_4": "그림이 동일하거나 과제와 관련이 없는 변경 사항이 있는 것 같습니다."
+        },
+        "CSD U3 platform challenge_2019": {
+          "rubric_key_concept": "체계적인 프로세스를 사용하여 프로그램을 계획하고 개발합니다.",
+          "rubric_performance_level_1": "프로젝트 가이드는 예제와 학생이 작성한 코드 모두에서 프로그램을 정확하게 반영하고 있습니다. 관련 함수, 변수, 스프라이트가 프로젝트 가이드와 실제 프로젝트 간에 거의 일관되게 유지되고 있으며, 예외는 거의 없습니다.",
+          "rubric_performance_level_2": "프로젝트 가이드는 대체로 샘플 프로젝트와 학생 프로젝트와 일치하며, 주요 함수와 스프라이트가 포함되어 있습니다. 다소 불일치한 부분이 있을 수 있습니다.",
+          "rubric_performance_level_3": "프로젝트 가이드에는 프로그램의 일부 기능과 관련 함수 및 스프라이트가 언급되어 있지만 가이드에는 프로그램의 주요 부분이 빠져 있습니다.",
+          "rubric_performance_level_4": "프로젝트 가이드가 불완전하거나 프로그램을 제대로 설명하지 않는 것 같습니다."
+        },
+        "CSD U3 platform review_2021": {
+          "rubric_key_concept": "체계적인 프로세스를 사용하여 프로그램을 계획하고 개발합니다.",
+          "rubric_performance_level_1": "프로젝트 가이드는 예제와 학생이 작성한 코드 모두에서 프로그램을 정확하게 반영하고 있습니다. 관련 함수, 변수, 스프라이트가 프로젝트 가이드와 실제 프로젝트 간에 거의 일관되게 유지되고 있으며, 예외는 거의 없습니다.",
+          "rubric_performance_level_2": "프로젝트 가이드는 대체로 샘플 프로젝트와 학생 프로젝트와 일치하며, 주요 함수와 스프라이트가 포함되어 있습니다. 다소 불일치한 부분이 있을 수 있습니다.",
+          "rubric_performance_level_3": "프로젝트 가이드에는 프로그램의 일부 기능과 관련 함수 및 스프라이트가 언급되어 있지만 가이드에는 프로그램의 주요 부분이 빠져 있습니다.",
+          "rubric_performance_level_4": "프로젝트 가이드가 불완전하거나 프로그램을 제대로 설명하지 않는 것 같습니다."
+        },
+        "CSD U3 platform review_2022": {
+          "rubric_key_concept": "체계적인 프로세스를 사용하여 프로그램을 계획하고 개발합니다.",
+          "rubric_performance_level_1": "프로젝트 가이드는 예제와 학생이 작성한 코드 모두에서 프로그램을 정확하게 반영하고 있습니다. 관련 함수, 변수, 스프라이트가 프로젝트 가이드와 실제 프로젝트 간에 거의 일관되게 유지되고 있으며, 예외는 거의 없습니다.",
+          "rubric_performance_level_2": "프로젝트 가이드는 대체로 샘플 프로젝트와 학생 프로젝트와 일치하며, 주요 함수와 스프라이트가 포함되어 있습니다. 다소 불일치한 부분이 있을 수 있습니다.",
+          "rubric_performance_level_3": "프로젝트 가이드에는 프로그램의 일부 기능과 관련 함수 및 스프라이트가 언급되어 있지만 가이드에는 프로그램의 주요 부분이 빠져 있습니다.",
+          "rubric_performance_level_4": "프로젝트 가이드가 불완전하거나 프로그램을 제대로 설명하지 않는 것 같습니다."
+        },
+        "CSD U3 platform review_2023": {
+          "rubric_key_concept": "체계적인 프로세스를 사용하여 프로그램을 계획하고 개발합니다.",
+          "rubric_performance_level_1": "프로젝트 가이드는 예제와 학생이 작성한 코드 모두에서 프로그램을 정확하게 반영하고 있습니다. 관련 함수, 변수, 스프라이트가 프로젝트 가이드와 실제 프로젝트 간에 거의 일관되게 유지되고 있으며, 예외는 거의 없습니다.",
+          "rubric_performance_level_2": "프로젝트 가이드는 대체로 샘플 프로젝트와 학생 프로젝트와 일치하며, 주요 함수와 스프라이트가 포함되어 있습니다. 다소 불일치한 부분이 있을 수 있습니다.",
+          "rubric_performance_level_3": "프로젝트 가이드에는 프로그램의 일부 기능과 관련 함수 및 스프라이트가 언급되어 있지만 가이드에는 프로그램의 주요 부분이 빠져 있습니다.",
+          "rubric_performance_level_4": "프로젝트 가이드가 불완전하거나 프로그램을 제대로 설명하지 않는 것 같습니다."
+        },
+        "CSD U4 - Design Mode Project_2019": {
+          "rubric_key_concept": "애플리케이션 화면을 위한 디지털 프로토타입을 만들 수 있습니다.",
+          "rubric_performance_level_1": "디지털 프로토타입은 아주 사소한 불일치만 제외하고 종이 프로토타입을 잘 재현한 것입니다.",
+          "rubric_performance_level_2": "종이 프로토타입의 요소 대부분은 디지털 프로토타입에서 다시 생성되었지만 레이아웃, 크기 또는 일부 누락된 요소가 있을 수 있습니다. 불일치는 프로토타입의 기능에는 영향을 주지 않습니다.",
+          "rubric_performance_level_3": "종이 프로토타입의 일부 요소가 디지털 프로토타입에서 다시 생성되었지만 프로토타입의 기능에 영향을 미칠 정도로 불일치가 있습니다.",
+          "rubric_performance_level_4": "디지털 프로토타입에 요소가 없거나 요소가 종이 프로토타입과 일치하지 않습니다."
+        },
+        "CSD U4 - Design Mode Project_2021": {
+          "rubric_key_concept": "애플리케이션 화면을 위한 디지털 프로토타입을 만들 수 있습니다.",
+          "rubric_performance_level_1": "디지털 프로토타입은 아주 사소한 불일치만 제외하고 종이 프로토타입을 잘 재현한 것입니다.",
+          "rubric_performance_level_2": "종이 프로토타입의 요소 대부분은 디지털 프로토타입에서 다시 생성되었지만 레이아웃, 크기 또는 일부 누락된 요소가 있을 수 있습니다. 불일치는 프로토타입의 기능에는 영향을 주지 않습니다.",
+          "rubric_performance_level_3": "종이 프로토타입의 일부 요소가 디지털 프로토타입에서 다시 생성되었지만 프로토타입의 기능에 영향을 미칠 정도로 불일치가 있습니다.",
+          "rubric_performance_level_4": "디지털 프로토타입에 요소가 없거나 요소가 종이 프로토타입과 일치하지 않습니다."
+        },
+        "CSD U4 - Design Mode Project_2022": {
+          "rubric_key_concept": "애플리케이션 화면을 위한 디지털 프로토타입을 만들 수 있습니다.",
+          "rubric_performance_level_1": "디지털 프로토타입은 아주 사소한 불일치만 제외하고 종이 프로토타입을 잘 재현한 것입니다.",
+          "rubric_performance_level_2": "종이 프로토타입의 요소 대부분은 디지털 프로토타입에서 다시 생성되었지만 레이아웃, 크기 또는 일부 누락된 요소가 있을 수 있습니다. 불일치는 프로토타입의 기능에는 영향을 주지 않습니다.",
+          "rubric_performance_level_3": "종이 프로토타입의 일부 요소가 디지털 프로토타입에서 다시 생성되었지만 프로토타입의 기능에 영향을 미칠 정도로 불일치가 있습니다.",
+          "rubric_performance_level_4": "디지털 프로토타입에 요소가 없거나 요소가 종이 프로토타입과 일치하지 않습니다."
+        },
+        "CSD U4 - Design Mode Project_2023": {
+          "rubric_key_concept": "애플리케이션 화면을 위한 디지털 프로토타입을 만들 수 있습니다.",
+          "rubric_performance_level_1": "디지털 프로토타입은 아주 사소한 불일치만 제외하고 종이 프로토타입을 잘 재현한 것입니다.",
+          "rubric_performance_level_2": "종이 프로토타입의 요소 대부분은 디지털 프로토타입에서 다시 생성되었지만 레이아웃, 크기 또는 일부 누락된 요소가 있을 수 있습니다. 불일치는 프로토타입의 기능에는 영향을 주지 않습니다.",
+          "rubric_performance_level_3": "종이 프로토타입의 일부 요소가 디지털 프로토타입에서 다시 생성되었지만 프로토타입의 기능에 영향을 미칠 정도로 불일치가 있습니다.",
+          "rubric_performance_level_4": "디지털 프로토타입에 요소가 없거나 요소가 종이 프로토타입과 일치하지 않습니다."
+        },
+        "CSD U6 - Accelerometer - A_2023": {
+          "rubric_key_concept": "이벤트에서 가속도계를 데이터와 함께 사용하여 앱 만들기",
+          "rubric_performance_level_1": "앱은 OnboardEvent를 사용하여 가속도계 움직임을 감지하여 설명을 일치시키고 변수와 GetOrientation 블록을 사용하여 x 및 y 위치를 변경합니다.",
+          "rubric_performance_level_2": "앱은 OnboardEvent를 사용하지만 포인터의 x 및 y 위치를 변경하지 않습니다.",
+          "rubric_performance_level_3": "앱이 올바른 이벤트 블록을 사용하지 않으며 포인터 위치를 변경하지 않습니다.",
+          "rubric_performance_level_4": "앱이 업데이트되지 않았습니다"
+        },
+        "CSD U6 - Accelerometer - A_2222": {
+          "rubric_key_concept": "이벤트에서 가속도계를 데이터와 함께 사용하여 앱 만들기",
+          "rubric_performance_level_1": "앱은 OnboardEvent를 사용하여 가속도계 움직임을 감지하여 설명을 일치시키고 변수와 GetOrientation 블록을 사용하여 x 및 y 위치를 변경합니다.",
+          "rubric_performance_level_2": "앱은 OnboardEvent를 사용하지만 포인터의 x 및 y 위치를 변경하지 않습니다.",
+          "rubric_performance_level_3": "앱이 올바른 이벤트 블록을 사용하지 않으며 포인터 위치를 변경하지 않습니다.",
+          "rubric_performance_level_4": "앱이 업데이트되지 않았습니다"
+        },
+        "CSD U6 - Accelerometer - A_mb2022": {
+          "rubric_key_concept": "이벤트에서 가속도계를 데이터와 함께 사용하여 앱 만들기",
+          "rubric_performance_level_1": "앱은 OnboardEvent를 사용하여 가속도계 움직임을 감지하여 설명을 일치시키고 변수와 GetOrientation 블록을 사용하여 x 및 y 위치를 변경합니다.",
+          "rubric_performance_level_2": "앱은 OnboardEvent를 사용하지만 포인터의 x 및 y 위치를 변경하지 않습니다.",
+          "rubric_performance_level_3": "앱이 올바른 이벤트 블록을 사용하지 않으며 포인터 위치를 변경하지 않습니다.",
+          "rubric_performance_level_4": "앱이 업데이트되지 않았습니다"
+        },
+        "CSD U6 - Board Inputs - A_2023": {
+          "rubric_key_concept": "서킷 플레이그라운드의 버튼과 토글 스위치를 사용하여 앱을 만드세요.",
+          "rubric_performance_level_1": "앱은 설명대로 작동하며 사용자 입력에 맞게 이모티콘이 변경됩니다.\n",
+          "rubric_performance_level_2": "대부분의 앱은 설명대로 작동하지만 크기 변경 또는 이모티콘 변경과 같은 일부 동작이 설명과 일치하지 않습니다.",
+          "rubric_performance_level_3": "앱이 화면의 요소를 변경하지만 프로그램 설명과 일치하지 않습니다.",
+          "rubric_performance_level_4": "앱이 설명과 일치하도록 업데이트되지 않았습니다"
+        },
+        "CSD U6 - Board Inputs - A_2222": {
+          "rubric_key_concept": "서킷 플레이그라운드의 버튼과 토글 스위치를 사용하여 앱을 만드세요.",
+          "rubric_performance_level_1": "앱은 설명대로 작동하며 사용자 입력에 맞게 이모티콘이 변경됩니다.\n",
+          "rubric_performance_level_2": "대부분의 앱은 설명대로 작동하지만 크기 변경 또는 이모티콘 변경과 같은 일부 동작이 설명과 일치하지 않습니다.",
+          "rubric_performance_level_3": "앱이 화면의 요소를 변경하지만 프로그램 설명과 일치하지 않습니다.",
+          "rubric_performance_level_4": "앱이 설명과 일치하도록 업데이트되지 않았습니다"
+        },
+        "CSD U6 - Board Inputs - PracB_mb2022": {
+          "rubric_performance_level_1": "앱은 설명대로 작동하며 사용자 입력에 맞게 이모티콘이 변경됩니다.\n",
+          "rubric_performance_level_3": "앱이 화면의 요소를 변경하지만 프로그램 설명과 일치하지 않습니다.",
+          "rubric_performance_level_4": "앱이 설명과 일치하도록 업데이트되지 않았습니다"
+        },
+        "CSD U6 - Board Outputs - A_2023": {
+          "rubric_key_concept": "회로 플레이그라운드의 LED 및 버저를 사용하여 사용자 입력에 응답합니다.\n",
+          "rubric_performance_level_1": "각 버튼은 LED와 부저 블록을 사용하여 해당 감정의 설명과 정확하게 일치합니다.",
+          "rubric_performance_level_2": "각 버튼은 LED와 부저 블록을 사용하지만, 매개변수가 올바른 설명과 일치하지 않을 수 있습니다 (예: 모든 버튼이 동일한 지속 시간을 가짐).",
+          "rubric_performance_level_3": "일부 버튼에는 전체 LED 또는 버저 블록이 없습니다.",
+          "rubric_performance_level_4": "프로그램에 추가 LED 또는 버저 블록이 추가되지 않았습니다."
+        },
+        "CSD U6 - Board Outputs - A_2222": {
+          "rubric_key_concept": "회로 플레이그라운드의 LED 및 버저를 사용하여 사용자 입력에 응답합니다.\n",
+          "rubric_performance_level_1": "각 버튼은 LED와 부저 블록을 사용하여 해당 감정의 설명과 정확하게 일치합니다.",
+          "rubric_performance_level_2": "각 버튼은 LED와 부저 블록을 사용하지만, 매개변수가 올바른 설명과 일치하지 않을 수 있습니다 (예: 모든 버튼이 동일한 지속 시간을 가짐).",
+          "rubric_performance_level_3": "일부 버튼에는 전체 LED 또는 버저 블록이 없습니다.",
+          "rubric_performance_level_4": "프로그램에 추가 LED 또는 버저 블록이 추가되지 않았습니다."
+        },
+        "CSD U6 - Color LEDs - A_2023": {
+          "rubric_key_concept": "컬러 LED를 사용하여 회로 플레이그라운드에 패턴을 만드세요",
+          "rubric_performance_level_1": "조명 패턴은 최소 3가지 다른 색상을 사용하며 일부 LED의 강도를 변경합니다.",
+          "rubric_performance_level_2": "조명 패턴은 2가지 색상만 사용하거나 3가지 색상을 사용하지만 LED의 밝기는 변경하지 않습니다.",
+          "rubric_performance_level_3": "조명 패턴은 한 가지 색상 또는 두 가지 색상을 사용하지만 LED의 밝기는 변하지 않습니다.",
+          "rubric_performance_level_4": "패턴이 사용되지 않음"
+        },
+        "CSD U6 - Color LEDs - A_2222": {
+          "rubric_key_concept": "컬러 LED를 사용하여 회로 플레이그라운드에 패턴을 만드세요",
+          "rubric_performance_level_1": "조명 패턴은 최소 3가지 다른 색상을 사용하며 일부 LED의 강도를 변경합니다.",
+          "rubric_performance_level_2": "조명 패턴은 2가지 색상만 사용하거나 3가지 색상을 사용하지만 LED의 밝기는 변경하지 않습니다.",
+          "rubric_performance_level_3": "조명 패턴은 한 가지 색상 또는 두 가지 색상을 사용하지만 LED의 밝기는 변하지 않습니다.",
+          "rubric_performance_level_4": "패턴이 사용되지 않음"
+        },
+        "CSD U6 - Combine Inputs - A_2023": {
+          "rubric_key_concept": "회로 플레이그라운드와 화면의 입력 및 출력 요소를 결합하여 앱을 만듭니다.",
+          "rubric_performance_level_1": "앱은 화면에서 값을 가져오고 올바른 방향으로 회로 플레이그라운드의 LED를 켜는 데 사용되는 변수를 사용하여 설명된 대로 작동합니다.",
+          "rubric_performance_level_2": "앱이 LED를 켤 수 있지만 입력 (방향, 색상 또는 밝기) 중 하나가 제대로 작동하지 않습니다.",
+          "rubric_performance_level_3": "LED는 켜지지만 사용자가 입력한 값에 반응하지 않습니다.프로그램에서 변수가 제대로 사용되지 않습니다.",
+          "rubric_performance_level_4": "앱이 변경되지 않았습니다."
+        },
+        "CSD U6 - Combine Inputs - A_2222": {
+          "rubric_key_concept": "회로 플레이그라운드와 화면의 입력 및 출력 요소를 결합하여 앱을 만듭니다.",
+          "rubric_performance_level_1": "앱은 화면에서 값을 가져오고 올바른 방향으로 회로 플레이그라운드의 LED를 켜는 데 사용되는 변수를 사용하여 설명된 대로 작동합니다.",
+          "rubric_performance_level_2": "앱이 LED를 켤 수 있지만 입력 (방향, 색상 또는 밝기) 중 하나가 제대로 작동하지 않습니다.",
+          "rubric_performance_level_3": "LED는 켜지지만 사용자가 입력한 값에 반응하지 않습니다.프로그램에서 변수가 제대로 사용되지 않습니다.",
+          "rubric_performance_level_4": "앱이 변경되지 않았습니다."
+        },
+        "CSD U6 - Combine Inputs - A_mb2022": {
+          "rubric_performance_level_4": "앱이 변경되지 않았습니다."
+        },
+        "CSD U6 - Functions - A_2023": {
+          "rubric_key_concept": "파라미터가 있는 함수를 사용하여 앱을 구성하세요",
+          "rubric_performance_level_1": "앱은 이동할 이름과 양에 해당하는 두 개의 매개변수가 있는 함수를 사용합니다.파라미터는 각각의 원래 눈 이름과 양 값을 올바르게 대체합니다.서킷 플레이그라운드가 이동하면 눈 요소 10개가 모두 이동합니다.",
+          "rubric_performance_level_2": "앱은 매개변수가 하나뿐인 함수를 사용하거나, 매개변수가 2개인 함수를 사용하지만 일부 값이 매개변수를 사용하여 업데이트되지는 않습니다.서킷 플레이그라운드가 이동하면 눈 요소 10개가 모두 이동합니다.",
+          "rubric_performance_level_3": "앱은 함수를 사용하지만 매개변수를 사용하지 않거나 모든 눈 요소가 화면에서 움직이지 않습니다.",
+          "rubric_performance_level_4": "코드는 원래 앱에서 변경되지 않았습니다."
+        },
+        "CSD U6 - Functions - A_2222": {
+          "rubric_key_concept": "파라미터가 있는 함수를 사용하여 앱을 구성하세요",
+          "rubric_performance_level_1": "앱은 이동할 이름과 양에 해당하는 두 개의 매개변수가 있는 함수를 사용합니다.파라미터는 각각의 원래 눈 이름과 양 값을 올바르게 대체합니다.서킷 플레이그라운드가 이동하면 눈 요소 10개가 모두 이동합니다.",
+          "rubric_performance_level_2": "앱은 매개변수가 하나뿐인 함수를 사용하거나, 매개변수가 2개인 함수를 사용하지만 일부 값이 매개변수를 사용하여 업데이트되지는 않습니다.서킷 플레이그라운드가 이동하면 눈 요소 10개가 모두 이동합니다.",
+          "rubric_performance_level_3": "앱은 함수를 사용하지만 매개변수를 사용하지 않거나 모든 눈 요소가 화면에서 움직이지 않습니다.",
+          "rubric_performance_level_4": "코드는 원래 앱에서 변경되지 않았습니다."
+        },
+        "CSD U6 - Functions - A_mb2022": {
+          "rubric_key_concept": "파라미터가 있는 함수를 사용하여 앱을 구성하세요",
+          "rubric_performance_level_3": "앱은 함수를 사용하지만 매개변수를 사용하지 않거나 모든 눈 요소가 화면에서 움직이지 않습니다.",
+          "rubric_performance_level_4": "코드는 원래 앱에서 변경되지 않았습니다."
+        },
+        "CSD U6 - If Variables - A_2023": {
+          "rubric_key_concept": "변수와 if문을 사용하여 회로 플레이그라운드를 사용하는 앱 만들기",
+          "rubric_performance_level_1": "프로그램은 설명대로 작동합니다. 변수를 사용하여 크기를 추적하고 if 문을 사용하여 정확한 시간에 버저를 재생합니다.",
+          "rubric_performance_level_2": "변수는 요소의 크기를 추적하는 데 사용되지만 올바른 크기에 도달하면 버저가 울리지 않습니다.",
+          "rubric_performance_level_3": "변수는 크기에 사용되지만 버튼을 눌러도 커지지 않습니다.",
+          "rubric_performance_level_4": "코드는 변경되지 않았습니다."
+        },
+        "CSD U6 - If Variables - A_2222": {
+          "rubric_key_concept": "변수와 if문을 사용하여 회로 플레이그라운드를 사용하는 앱 만들기",
+          "rubric_performance_level_1": "프로그램은 설명대로 작동합니다. 변수를 사용하여 크기를 추적하고 if 문을 사용하여 정확한 시간에 버저를 재생합니다.",
+          "rubric_performance_level_2": "변수는 요소의 크기를 추적하는 데 사용되지만 올바른 크기에 도달하면 버저가 울리지 않습니다.",
+          "rubric_performance_level_3": "변수는 크기에 사용되지만 버튼을 눌러도 커지지 않습니다.",
+          "rubric_performance_level_4": "코드는 변경되지 않았습니다."
+        },
+        "CSD U6 - If Variables - A_mb2022": {
+          "rubric_performance_level_3": "변수는 크기에 사용되지만 버튼을 눌러도 커지지 않습니다.",
+          "rubric_performance_level_4": "코드는 변경되지 않았습니다."
+        },
+        "CSD U6 - Music - A_2023": {
+          "rubric_key_concept": "서킷 플레이그라운드에서 음악을 재생하는 앱 만들기",
+          "rubric_performance_level_1": "앱에는 서로 다른 노래를 재생하는 두 개의 PlaySong () 블록이 있습니다.각 곡은 최소 네 개의 음으로 구성되며 나머지 음표가 하나 이상 포함되어 있습니다.",
+          "rubric_performance_level_2": "앱에는 서로 다른 노래를 재생하는 두 개의 PlaySong () 블록이 있지만, 곡 중 하나 이상이 네 음보다 짧거나 나머지 곡을 포함하지 않습니다.",
+          "rubric_performance_level_3": "앱에는 이모티콘 중 하나에 대한 PlaySong () 블록이 하나 있지만 두 이모티콘 모두에 대한 것은 아닙니다.",
+          "rubric_performance_level_4": "이 앱에는 PlaySong () 블록이 없습니다."
+        },
+        "CSD U6 - Music - A_2222": {
+          "rubric_key_concept": "서킷 플레이그라운드에서 음악을 재생하는 앱 만들기",
+          "rubric_performance_level_1": "앱에는 서로 다른 노래를 재생하는 두 개의 PlaySong () 블록이 있습니다.각 곡은 최소 네 개의 음으로 구성되며 나머지 음표가 하나 이상 포함되어 있습니다.",
+          "rubric_performance_level_2": "앱에는 서로 다른 노래를 재생하는 두 개의 PlaySong () 블록이 있지만, 곡 중 하나 이상이 네 음보다 짧거나 나머지 곡을 포함하지 않습니다.",
+          "rubric_performance_level_3": "앱에는 이모티콘 중 하나에 대한 PlaySong () 블록이 하나 있지만 두 이모티콘 모두에 대한 것은 아닙니다.",
+          "rubric_performance_level_4": "이 앱에는 PlaySong () 블록이 없습니다."
+        },
+        "CSD U6 - Physical Input - A_2023": {
+          "rubric_key_concept": "외부 버튼을 회로 플레이그라운드에 연결하고 외부 버튼을 사용하는 앱을 만드세요",
+          "rubric_performance_level_1": "프로그램은 설명을 앱의 파란색 사각형을 숨기는 3개의 이벤트와 일치시킵니다.각 버튼에 신호를 보내는 접지선 하나를 사용하여 버튼이 올바르게 연결되었습니다.",
+          "rubric_performance_level_2": "일부 버튼은 파란색 사각형을 숨기지만 모든 버튼이 제대로 작동하지는 않습니다.또는 단추가 제대로 연결되어 있지만 접지선을 하나만 사용하는 대신 여러 개의 접지선을 사용할 수도 있습니다.",
+          "rubric_performance_level_3": "버튼은 연결되어 있지만 버튼을 눌렀을 때 파란색 사각형은 숨겨지지 않습니다.",
+          "rubric_performance_level_4": "앱이 시작되지 않았거나 서킷 플레이그라운드에 연결된 버튼이 없습니다"
+        },
+        "CSD U6 - Physical Input - A_2222": {
+          "rubric_key_concept": "외부 버튼을 회로 플레이그라운드에 연결하고 외부 버튼을 사용하는 앱을 만드세요",
+          "rubric_performance_level_1": "프로그램은 설명을 앱의 파란색 사각형을 숨기는 3개의 이벤트와 일치시킵니다.각 버튼에 신호를 보내는 접지선 하나를 사용하여 버튼이 올바르게 연결되었습니다.",
+          "rubric_performance_level_2": "일부 버튼은 파란색 사각형을 숨기지만 모든 버튼이 제대로 작동하지는 않습니다.또는 단추가 제대로 연결되어 있지만 접지선을 하나만 사용하는 대신 여러 개의 접지선을 사용할 수도 있습니다.",
+          "rubric_performance_level_3": "버튼은 연결되어 있지만 버튼을 눌렀을 때 파란색 사각형은 숨겨지지 않습니다.",
+          "rubric_performance_level_4": "앱이 시작되지 않았거나 서킷 플레이그라운드에 연결된 버튼이 없습니다"
+        },
+        "CSD U6 - Physical Input - A_mb2022": {
+          "rubric_performance_level_1": "프로그램은 설명을 앱의 파란색 사각형을 숨기는 3개의 이벤트와 일치시킵니다.각 버튼에 신호를 보내는 접지선 하나를 사용하여 버튼이 올바르게 연결되었습니다.",
+          "rubric_performance_level_2": "일부 버튼은 파란색 사각형을 숨기지만 모든 버튼이 제대로 작동하지는 않습니다.또는 단추가 제대로 연결되어 있지만 접지선을 하나만 사용하는 대신 여러 개의 접지선을 사용할 수도 있습니다.",
+          "rubric_performance_level_3": "버튼은 연결되어 있지만 버튼을 눌렀을 때 파란색 사각형은 숨겨지지 않습니다.",
+          "rubric_performance_level_4": "앱이 시작되지 않았거나 서킷 플레이그라운드에 연결된 버튼이 없습니다"
+        },
+        "CSD U6 - Physical Output - A_2023": {
+          "rubric_key_concept": "외부 LED를 회로 플레이그라운드에 연결하고 외부 LED를 사용하는 앱을 만드세요",
+          "rubric_performance_level_1": "프로그램은 올바른 위치의 on (), blink () 및 off () 블록을 사용하여 앱 설명을 일치시킵니다.LED가 올바르게 연결되어 있습니다.",
+          "rubric_performance_level_2": "프로그램은 앱 설명과 거의 일치하지만 블록 중 하나가 잘못된 이벤트와 일치할 수 있습니다.LED가 제대로 연결되어 있습니다.\n",
+          "rubric_performance_level_3": "프로그램에 필요한 블록 중 일부가 없거나 LED가 제대로 연결되지 않았습니다.",
+          "rubric_performance_level_4": "프로그램이 시작되지 않았거나 LED가 없습니다"
+        },
+        "CSD U6 - Physical Output - A_2222": {
+          "rubric_key_concept": "외부 LED를 회로 플레이그라운드에 연결하고 외부 LED를 사용하는 앱을 만드세요",
+          "rubric_performance_level_1": "프로그램은 올바른 위치의 on (), blink () 및 off () 블록을 사용하여 앱 설명을 일치시킵니다.LED가 올바르게 연결되어 있습니다.",
+          "rubric_performance_level_2": "프로그램은 앱 설명과 거의 일치하지만 블록 중 하나가 잘못된 이벤트와 일치할 수 있습니다.LED가 제대로 연결되어 있습니다.\n",
+          "rubric_performance_level_3": "프로그램에 필요한 블록 중 일부가 없거나 LED가 제대로 연결되지 않았습니다.",
+          "rubric_performance_level_4": "프로그램이 시작되지 않았거나 LED가 없습니다"
+        },
+        "CSD U6 - Physical Output - A_mb2022": {
+          "rubric_performance_level_1": "프로그램은 올바른 위치의 on (), blink () 및 off () 블록을 사용하여 앱 설명을 일치시킵니다.LED가 올바르게 연결되어 있습니다.",
+          "rubric_performance_level_2": "프로그램은 앱 설명과 거의 일치하지만 블록 중 하나가 잘못된 이벤트와 일치할 수 있습니다.LED가 제대로 연결되어 있습니다.\n",
+          "rubric_performance_level_3": "프로그램에 필요한 블록 중 일부가 없거나 LED가 제대로 연결되지 않았습니다.",
+          "rubric_performance_level_4": "프로그램이 시작되지 않았거나 LED가 없습니다"
+        },
+        "CSD U6 - Screen Inputs - A_2023": {
+          "rubric_key_concept": "화면에서 사용자 입력 가져오기 및 앱 업데이트에 사용",
+          "rubric_performance_level_1": "각 디자인 요소는 앱 설명에 따라 올바르게 사용자 지정되었으며 코드는 사용자 입력을 받아 앱을 업데이트하는 데 사용합니다.",
+          "rubric_performance_level_2": "코드는 사용자 입력을 받아 앱을 업데이트하는 데 사용하지만 앱 설명에 따라 디자인 요소가 올바르게 사용자 지정되지 않을 수 있습니다.",
+          "rubric_performance_level_3": "텍스트 입력, 드롭다운 또는 슬라이더에서 값을 가져오려고 할 때 오류가 발생하거나 앱이 불완전하여 모든 입력 요소를 가져오지 못하는 경우가 있습니다.",
+          "rubric_performance_level_4": "앱은 화면의 어떤 요소에서도 입력을 받지 않습니다."
+        },
+        "CSD U6 - Screen Inputs - A_2222": {
+          "rubric_key_concept": "화면에서 사용자 입력 가져오기 및 앱 업데이트에 사용",
+          "rubric_performance_level_1": "각 디자인 요소는 앱 설명에 따라 올바르게 사용자 지정되었으며 코드는 사용자 입력을 받아 앱을 업데이트하는 데 사용합니다.",
+          "rubric_performance_level_2": "코드는 사용자 입력을 받아 앱을 업데이트하는 데 사용하지만 앱 설명에 따라 디자인 요소가 올바르게 사용자 지정되지 않을 수 있습니다.",
+          "rubric_performance_level_3": "텍스트 입력, 드롭다운 또는 슬라이더에서 값을 가져오려고 할 때 오류가 발생하거나 앱이 불완전하여 모든 입력 요소를 가져오지 못하는 경우가 있습니다.",
+          "rubric_performance_level_4": "앱은 화면의 어떤 요소에서도 입력을 받지 않습니다."
+        },
+        "CSD U6 - Screen Inputs - A_mb2022": {
+          "rubric_key_concept": "화면에서 사용자 입력 가져오기 및 앱 업데이트에 사용",
+          "rubric_performance_level_1": "각 디자인 요소는 앱 설명에 따라 올바르게 사용자 지정되었으며 코드는 사용자 입력을 받아 앱을 업데이트하는 데 사용합니다.",
+          "rubric_performance_level_2": "코드는 사용자 입력을 받아 앱을 업데이트하는 데 사용하지만 앱 설명에 따라 디자인 요소가 올바르게 사용자 지정되지 않을 수 있습니다.",
+          "rubric_performance_level_3": "텍스트 입력, 드롭다운 또는 슬라이더에서 값을 가져오려고 할 때 오류가 발생하거나 앱이 불완전하여 모든 입력 요소를 가져오지 못하는 경우가 있습니다.",
+          "rubric_performance_level_4": "앱은 화면의 어떤 요소에서도 입력을 받지 않습니다."
+        },
+        "CSD U6 - Screen Outputs - ChalB_2023": {
+          "rubric_key_concept": "코드를 사용하여 디자인 요소의 속성 및 텍스트 업데이트",
+          "rubric_performance_level_1": "완성된 앱은 설명과 일치하며, 각 버튼은 아이콘과 텍스트를 올바르게 업데이트합니다.",
+          "rubric_performance_level_2": "완성된 앱은 설명과 비슷하지만 불완전한 요소가 하나 이상 있습니다 (예: 텍스트를 업데이트하지 않거나 아이콘 색상을 업데이트하지 않음).",
+          "rubric_performance_level_3": "완성된 앱에는 올바르게 보이는 일부 요소가 있을 수 있지만 대부분의 요소가 제대로 업데이트되지 않거나 앱이 일부만 완성되었습니다.\n",
+          "rubric_performance_level_4": "앱이 설명과 일치하도록 업데이트되지 않았습니다"
+        },
+        "CSD U6 - Screen Outputs - ChalB_2222": {
+          "rubric_key_concept": "코드를 사용하여 디자인 요소의 속성 및 텍스트 업데이트",
+          "rubric_performance_level_1": "완성된 앱은 설명과 일치하며, 각 버튼은 아이콘과 텍스트를 올바르게 업데이트합니다.",
+          "rubric_performance_level_2": "완성된 앱은 설명과 비슷하지만 불완전한 요소가 하나 이상 있습니다 (예: 텍스트를 업데이트하지 않거나 아이콘 색상을 업데이트하지 않음).",
+          "rubric_performance_level_3": "완성된 앱에는 올바르게 보이는 일부 요소가 있을 수 있지만 대부분의 요소가 제대로 업데이트되지 않거나 앱이 일부만 완성되었습니다.\n",
+          "rubric_performance_level_4": "앱이 설명과 일치하도록 업데이트되지 않았습니다"
+        },
+        "CSD U6 - Screen Outputs - ChalB_mb2022": {
+          "rubric_key_concept": "코드를 사용하여 디자인 요소의 속성 및 텍스트 업데이트",
+          "rubric_performance_level_1": "완성된 앱은 설명과 일치하며, 각 버튼은 아이콘과 텍스트를 올바르게 업데이트합니다.",
+          "rubric_performance_level_2": "완성된 앱은 설명과 비슷하지만 불완전한 요소가 하나 이상 있습니다 (예: 텍스트를 업데이트하지 않거나 아이콘 색상을 업데이트하지 않음).",
+          "rubric_performance_level_3": "완성된 앱에는 올바르게 보이는 일부 요소가 있을 수 있지만 대부분의 요소가 제대로 업데이트되지 않거나 앱이 일부만 완성되었습니다.\n",
+          "rubric_performance_level_4": "앱이 설명과 일치하도록 업데이트되지 않았습니다"
+        },
+        "CSD U6 - Sensors - A_2023": {
+          "rubric_key_concept": "서킷 플레이그라운드의 센서를 사용하여 앱을 만드세요",
+          "rubric_performance_level_1": "앱은 각 센서 값을 실시간으로 표시하며 조명 및 음향 센서는 0-10으로 조정됩니다.",
+          "rubric_performance_level_2": "앱은 각 센서 값을 표시하지만 실시간이 아닐 수도 있고 센서가 0-10이 아닌 0-1023일 수도 있습니다.",
+          "rubric_performance_level_3": "앱에 센서 값 중 하나 이상이 누락되었습니다.",
+          "rubric_performance_level_4": "앱이 업데이트되지 않았습니다"
+        },
+        "CSD U6 - Sensors - A_2222": {
+          "rubric_key_concept": "서킷 플레이그라운드의 센서를 사용하여 앱을 만드세요",
+          "rubric_performance_level_1": "앱은 각 센서 값을 실시간으로 표시하며 조명 및 음향 센서는 0-10으로 조정됩니다.",
+          "rubric_performance_level_2": "앱은 각 센서 값을 표시하지만 실시간이 아닐 수도 있고 센서가 0-10이 아닌 0-1023일 수도 있습니다.",
+          "rubric_performance_level_3": "앱에 센서 값 중 하나 이상이 누락되었습니다.",
+          "rubric_performance_level_4": "앱이 업데이트되지 않았습니다"
+        },
+        "CSD U6 - Sensors - A_mb2022": {
+          "rubric_performance_level_3": "앱에 센서 값 중 하나 이상이 누락되었습니다.",
+          "rubric_performance_level_4": "앱이 업데이트되지 않았습니다"
+        },
+        "CSD Web CSS Assessment_2021": {
+          "rubric_key_concept": "스타일시트를 만들고 HTML의 시트에 연결합니다.스타일시트에는 웹 페이지의 단락 요소를 변경하는 규칙이 포함되어 있습니다.",
+          "rubric_performance_level_1": "단락의 색상과 크기가 새로워졌으며 HTML 또는 CSS 코드에 오류나 불일치가 없습니다.",
+          "rubric_performance_level_2": "단락의 색상 또는 크기가 새로워졌습니다.",
+          "rubric_performance_level_3": "스타일시트에는 단락의 특수 규칙 집합이 있고 color 또는 size 속성이 사용되지만 텍스트의 색상이나 크기가 변경되지 않을 정도로 오류가 많습니다. 스타일시트를 웹 페이지에 연결하려고 하는 HTML 코드가 있습니다.",
+          "rubric_performance_level_4": "단락에 대한 특별한 규칙 집합이 없거나 색상 또는 크기 속성이 규칙 집합에 사용되지 않습니다. 스타일시트를 웹 페이지에 연결하는 코드는 없습니다."
+        },
+        "CSD Web CSS Assessment_2022": {
+          "rubric_key_concept": "스타일시트를 만들고 HTML의 시트에 연결합니다. 스타일시트에는 웹 페이지의 단락 요소를 변경하는 규칙이 포함되어 있습니다.",
+          "rubric_performance_level_1": "단락의 색상과 크기가 새로워졌으며 HTML 또는 CSS 코드에 오류나 불일치가 없습니다.",
+          "rubric_performance_level_2": "단락의 색상 또는 크기가 새로워졌습니다.",
+          "rubric_performance_level_3": "스타일시트에는 단락의 특수 규칙 집합이 있고 color 또는 size 속성이 사용되지만 텍스트의 색상이나 크기가 변경되지 않을 정도로 오류가 많습니다. 스타일시트를 웹 페이지에 연결하려고 하는 HTML 코드가 있습니다.",
+          "rubric_performance_level_4": "단락에 대한 특별한 규칙 집합이 없거나 색상 또는 크기 속성이 규칙 집합에 사용되지 않습니다. 스타일시트를 웹 페이지에 연결하는 코드는 없습니다."
+        },
+        "CSD Web CSS Assessment_2023": {
+          "rubric_key_concept": "스타일시트를 만들고 HTML의 시트에 연결합니다. 스타일시트에는 웹 페이지의 단락 요소를 변경하는 규칙이 포함되어 있습니다.",
+          "rubric_performance_level_1": "단락의 색상과 크기가 새로워졌으며 HTML 또는 CSS 코드에 오류나 불일치가 없습니다.",
+          "rubric_performance_level_2": "단락의 색상 또는 크기가 새로워졌습니다.",
+          "rubric_performance_level_3": "스타일시트에는 단락의 특수 규칙 집합이 있고 color 또는 size 속성이 사용되지만 텍스트의 색상이나 크기가 변경되지 않을 정도로 오류가 많습니다. 스타일시트를 웹 페이지에 연결하려고 하는 HTML 코드가 있습니다.",
+          "rubric_performance_level_4": "단락에 대한 특별한 규칙 집합이 없거나 색상 또는 크기 속성이 규칙 집합에 사용되지 않습니다. 스타일시트를 웹 페이지에 연결하는 코드는 없습니다."
+        },
+        "CSD Web CSS Assessment_2024": {
+          "rubric_key_concept": "스타일시트를 만들고 HTML의 시트에 연결합니다. 스타일시트에는 웹 페이지의 단락 요소를 변경하는 규칙이 포함되어 있습니다.",
+          "rubric_performance_level_3": "스타일시트에는 단락의 특수 규칙 집합이 있고 color 또는 size 속성이 사용되지만 텍스트의 색상이나 크기가 변경되지 않을 정도로 오류가 많습니다. 스타일시트를 웹 페이지에 연결하려고 하는 HTML 코드가 있습니다.",
+          "rubric_performance_level_4": "단락에 대한 특별한 규칙 집합이 없거나 색상 또는 크기 속성이 규칙 집합에 사용되지 않습니다. 스타일시트를 웹 페이지에 연결하는 코드는 없습니다."
+        },
+        "CSD games collisions assessment_2021": {
+          "rubric_key_concept": "좌표 평면에서의 복잡한 움직임을 모델링합니다.",
+          "rubric_performance_level_1": "프로그램은 대상 이미지에서와 똑같이 실행되며 모든 스프라이트 상호 작용이 표시되고 코드에 오류가 없습니다.",
+          "rubric_performance_level_2": "프로그램에는 여러 스프라이트 상호작용이 포함되어 있으며, 그 중 최소 두 개는 대상 이미지에 표시된 것과 같습니다",
+          "rubric_performance_level_3": "스프라이트 상호작용이 하나 이상 있지만 대상 이미지에 표시된 것과 다를 수 있습니다.",
+          "rubric_performance_level_4": "프로그램에는 스프라이트 상호작용이 없습니다."
+        },
+        "CSD games collisions assessment_2022": {
+          "rubric_key_concept": "좌표 평면에서의 복잡한 움직임을 모델링합니다.",
+          "rubric_performance_level_1": "프로그램은 대상 이미지에서와 똑같이 실행되며 모든 스프라이트 상호 작용이 표시되고 코드에 오류가 없습니다.",
+          "rubric_performance_level_2": "프로그램에는 여러 스프라이트 상호작용이 포함되어 있으며, 그 중 최소 두 개는 대상 이미지에 표시된 것과 같습니다",
+          "rubric_performance_level_3": "스프라이트 상호작용이 하나 이상 있지만 대상 이미지에 표시된 것과 다를 수 있습니다.",
+          "rubric_performance_level_4": "프로그램에는 스프라이트 상호작용이 없습니다."
+        },
+        "CSD games collisions assessment_2023": {
+          "rubric_key_concept": "좌표 평면에서의 복잡한 움직임을 모델링합니다.",
+          "rubric_performance_level_1": "프로그램은 대상 이미지에서와 똑같이 실행되며 모든 스프라이트 상호 작용이 표시되고 코드에 오류가 없습니다.",
+          "rubric_performance_level_2": "프로그램에는 여러 스프라이트 상호작용이 포함되어 있으며, 그 중 최소 두 개는 대상 이미지에 표시된 것과 같습니다",
+          "rubric_performance_level_3": "스프라이트 상호작용이 하나 이상 있지만 대상 이미지에 표시된 것과 다를 수 있습니다.",
+          "rubric_performance_level_4": "프로그램에는 스프라이트 상호작용이 없습니다."
+        },
+        "CSD games mousedown intro_2021": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어하고, 사용자 입력을 감지하여 이에 응답하세요.",
+          "rubric_performance_level_1": "스페이스 바가 눌리지 않았을 때 기어가 반대 방향으로 회전하며, 기어의 이빨이 제대로 맞물립니다.",
+          "rubric_performance_level_2": "최소한 하나의 기어가 스페이스 바를 누르지 않았을 때 반대 방향으로 회전하지만, 모든 기어가 회전하지 못하게 하는 사소한 오류가 프로그램에 있을 수 있습니다.",
+          "rubric_performance_level_3": "else 절이 사용되었지만, 프로그램에 큰 오류가 있어 기어가 회전하지 않습니다.",
+          "rubric_performance_level_4": "else 절이 없습니다."
+        },
+        "CSD games mousedown intro_2022": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어하고, 사용자 입력을 감지하여 응답하세요.",
+          "rubric_performance_level_1": "스페이스 바가 눌리지 않을 때 기어는 반대 방향으로 회전하며, 기어의 톱니가 올바르게 맞물립니다.",
+          "rubric_performance_level_2": "최소한 하나의 기어가 스페이스 바를 누르지 않았을 때 반대 방향으로 회전하지만, 모든 기어가 회전하지 못하게 하는 사소한 오류가 프로그램에 있을 수 있습니다.",
+          "rubric_performance_level_3": "`else` 절이 사용되었지만, 프로그램에 주요 오류가 있어 기어가 회전하지 않습니다.",
+          "rubric_performance_level_4": "`else` 절이 없습니다."
+        },
+        "CSD games mousedown intro_2023": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어하고, 사용자 입력을 감지하여 이에 응답하세요.",
+          "rubric_performance_level_1": "스페이스 바가 눌리지 않았을 때 기어가 반대 방향으로 회전하며, 기어의 이빨이 제대로 맞물립니다.",
+          "rubric_performance_level_2": "최소한 하나의 기어가 스페이스 바를 누르지 않았을 때 반대 방향으로 회전하지만, 모든 기어가 회전하지 못하게 하는 사소한 오류가 프로그램에 있을 수 있습니다.",
+          "rubric_performance_level_3": "else 절이 사용되었지만, 프로그램에 큰 오류가 있어 기어가 회전하지 않습니다.",
+          "rubric_performance_level_4": "else 절이 없습니다."
+        },
+        "CSD web conditionals assessment_2021": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어합니다.",
+          "rubric_performance_level_1": "스프라이트가 하늘에 도달하면, 스프라이트의 이미지가 티라노사우르스에서 프테로닥틸로 변경됩니다.",
+          "rubric_performance_level_2": "draw 루프 안에 스프라이트가 하늘에 도달했는지 확인하는 조건문이 있습니다.",
+          "rubric_performance_level_3": "draw 루프에는 부울문의 값을 확인하는 조건문이 있습니다.",
+          "rubric_performance_level_4": "draw 루프에는 조건문이 없습니다."
+        },
+        "CSD web conditionals assessment_2022": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어하세요.",
+          "rubric_performance_level_1": "스프라이트가 하늘에 도달하면, 스프라이트의 이미지가 티라노사우르스에서 프테로닥틸로 변경됩니다.",
+          "rubric_performance_level_2": "draw 루프 안에 스프라이트가 하늘에 도달했는지 확인하는 조건문이 있습니다.",
+          "rubric_performance_level_3": "draw 루프에는 부울문의 값을 확인하는 조건문이 있습니다.",
+          "rubric_performance_level_4": "draw 루프에는 조건문이 없습니다."
+        },
+        "CSD web conditionals assessment_2023": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어합니다.",
+          "rubric_performance_level_1": "스프라이트가 하늘에 도달하면, 스프라이트의 이미지가 티라노사우르스에서 프테로닥틸로 변경됩니다.",
+          "rubric_performance_level_2": "draw 루프 안에 스프라이트가 하늘에 도달했는지 확인하는 조건문이 있습니다.",
+          "rubric_performance_level_3": "draw 루프에는 부울문의 값을 확인하는 조건문이 있습니다.",
+          "rubric_performance_level_4": "draw 루프에는 조건문이 없습니다."
+        },
+        "CSD web mouse assessment_2021": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어하고, 사용자 입력을 감지하여 이에 응답하세요.",
+          "rubric_performance_level_1": "생명체는 사용자가 마우스를 누를 때만 흔들리고, 텍스트는 사용자가 마우스를 누르지 않을 때만 나타납니다. 조건 블록은 하나만 사용되며, 프로그램은 오류가 없습니다.",
+          "rubric_performance_level_2": "생명체는 사용자가 마우스를 누를 때만 흔들리고, 텍스트는 사용자가 마우스를 누르지 않을 때만 나타나지만, 텍스트 크기나 생물의 위치 문제 등 사소한 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "else 절이 사용되었지만, 프로그램이 올바르게 실행되지 않게 하는 큰 오류가 있습니다.",
+          "rubric_performance_level_4": "else 절이 없습니다."
+        },
+        "CSD web mouse assessment_2022": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어하고, 사용자 입력을 감지하여 이에 응답하세요.",
+          "rubric_performance_level_1": "생명체는 사용자가 마우스를 누를 때만 흔들리고, 텍스트는 사용자가 마우스를 누르지 않을 때만 나타납니다. 조건 블록은 하나만 사용되며, 프로그램은 오류가 없습니다.",
+          "rubric_performance_level_2": "생명체는 사용자가 마우스를 누를 때만 흔들리고, 텍스트는 사용자가 마우스를 누르지 않을 때만 나타나지만, 텍스트 크기나 생물의 위치 문제 등 사소한 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "else 절이 사용되었지만, 프로그램이 올바르게 실행되지 않게 하는 큰 오류가 있습니다.",
+          "rubric_performance_level_4": "else 절이 없습니다."
+        },
+        "CSD web mouse assessment_2023": {
+          "rubric_key_concept": "조건문을 사용하여 프로그램의 흐름을 제어하고, 사용자 입력을 감지하여 이에 응답하세요.",
+          "rubric_performance_level_1": "생명체는 사용자가 마우스를 누를 때만 흔들리고, 텍스트는 사용자가 마우스를 누르지 않을 때만 나타납니다. 조건 블록은 하나만 사용되며, 프로그램은 오류가 없습니다.",
+          "rubric_performance_level_2": "생명체는 사용자가 마우스를 누를 때만 흔들리고, 텍스트는 사용자가 마우스를 누르지 않을 때만 나타나지만, 텍스트 크기나 생물의 위치 문제 등 사소한 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "else 절이 사용되었지만, 프로그램이 올바르게 실행되지 않게 하는 큰 오류가 있습니다.",
+          "rubric_performance_level_4": "else 절이 없습니다."
+        },
+        "CSD web text assessment_2021": {
+          "rubric_key_concept": "좌표 평면을 사용하여 화면에 텍스트를 배치하고, 인수를 사용하여 텍스트의 모양을 변경하세요.",
+          "rubric_performance_level_1": "두 개의 텍스트가 화면에 적절한 위치에 표시되며, 각각의 텍스트 크기가 다릅니다.",
+          "rubric_performance_level_2": "텍스트 블록이 사용되었으며, 화면의 적절한 위치에 나타납니다.",
+          "rubric_performance_level_3": "텍스트 블록이 사용되었지만, 텍스트가 화면에 완전히 나타나지 않습니다.",
+          "rubric_performance_level_4": "텍스트 블록이 사용되었으며, 화면에서 적절한 위치에 나타납니다."
+        },
+        "CSD web text assessment_2022": {
+          "rubric_key_concept": "좌표 평면을 사용하여 화면에 텍스트를 배치하고, 인수를 사용하여 텍스트의 모양을 변경하세요.",
+          "rubric_performance_level_1": "두 개의 텍스트가 화면에 적절한 위치에 표시되며, 각각의 텍스트 크기가 다릅니다.",
+          "rubric_performance_level_2": "텍스트 블록이 사용되었으며, 화면의 적절한 위치에 나타납니다.",
+          "rubric_performance_level_3": "텍스트 블록이 사용되었지만, 텍스트가 화면에 완전히 나타나지 않습니다.",
+          "rubric_performance_level_4": "텍스트 블록이 사용되었으며, 화면에서 적절한 위치에 나타납니다."
+        },
+        "CSD web text assessment_2023": {
+          "rubric_key_concept": "좌표 평면을 사용하여 화면에 텍스트를 배치하고, 인수를 사용하여 텍스트의 모양을 변경하세요.",
+          "rubric_performance_level_1": "두 개의 텍스트가 화면에 적절한 위치에 표시되며, 각각의 텍스트 크기가 다릅니다.",
+          "rubric_performance_level_2": "텍스트 블록이 사용되었으며, 화면의 적절한 위치에 나타납니다.",
+          "rubric_performance_level_3": "텍스트 블록이 사용되었지만, 텍스트가 화면에 완전히 나타나지 않습니다.",
+          "rubric_performance_level_4": "텍스트 블록이 사용되었으며, 화면에서 적절한 위치에 나타납니다."
+        },
+        "CSDU4 Project Events_2019": {
+          "rubric_performance_level_1": "각 팀 구성원의 모든 화면이 프로젝트에 포함되며 각 버튼은 해당 화면으로 연결됩니다.",
+          "rubric_performance_level_2": "각 팀 구성원의 모든 화면이 프로젝트에 포함되며 대부분의 버튼은 해당 화면으로 연결되지만 모든 버튼이 작동하지 않는 사소한 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "여러 팀 구성원의 화면이 프로젝트에 통합되었으며 하나 이상의 단추가 다른 화면으로 연결됩니다.",
+          "rubric_performance_level_4": "프로젝트의 다른 화면으로 연결되는 버튼이 없습니다."
+        },
+        "CSDU4 Project Events_2021": {
+          "rubric_performance_level_1": "각 팀 구성원의 모든 화면이 프로젝트에 포함되며 각 버튼은 해당 화면으로 연결됩니다.",
+          "rubric_performance_level_2": "각 팀 구성원의 모든 화면이 프로젝트에 포함되며 대부분의 버튼은 해당 화면으로 연결되지만 모든 버튼이 작동하지 않는 사소한 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "여러 팀 구성원의 화면이 프로젝트에 통합되었으며 하나 이상의 단추가 다른 화면으로 연결됩니다.",
+          "rubric_performance_level_4": "프로젝트의 다른 화면으로 연결되는 버튼이 없습니다."
+        },
+        "CSDU4 Project Events_2022": {
+          "rubric_key_concept": "공동 작업의 모든 구성 요소를 최종 계산 아티팩트에 통합합니다.",
+          "rubric_performance_level_1": "각 팀 구성원의 모든 화면이 프로젝트에 포함되며 각 버튼은 해당 화면으로 연결됩니다.",
+          "rubric_performance_level_2": "각 팀 구성원의 모든 화면이 프로젝트에 포함되며 대부분의 버튼은 해당 화면으로 연결되지만 모든 버튼이 작동하지 않는 사소한 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "여러 팀 구성원의 화면이 프로젝트에 통합되었으며 하나 이상의 단추가 다른 화면으로 연결됩니다.",
+          "rubric_performance_level_4": "프로젝트의 다른 화면으로 연결되는 버튼이 없습니다."
+        },
+        "CSDU4 Project Events_2023": {
+          "rubric_performance_level_1": "각 팀 구성원의 모든 화면이 프로젝트에 포함되며 각 버튼은 해당 화면으로 연결됩니다.",
+          "rubric_performance_level_2": "각 팀 구성원의 모든 화면이 프로젝트에 포함되며 대부분의 버튼은 해당 화면으로 연결되지만 모든 버튼이 작동하지 않는 사소한 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "여러 팀 구성원의 화면이 프로젝트에 통합되었으며 하나 이상의 단추가 다른 화면으로 연결됩니다.",
+          "rubric_performance_level_4": "프로젝트의 다른 화면으로 연결되는 버튼이 없습니다."
+        },
+        "SP-VPL-21-mod3-CSD U3 Variables assessment_2024": {
+          "rubric_key_concept": "변수를 사용하여 정보를 저장하고 업데이트합니다.",
+          "rubric_performance_level_1": "eyeSize 변수가 사용되어 두 눈이 eyeSize로 정의된 동일한 크기를 가지며, 다른 예상치 못한 변경은 없습니다. 프로그램에는 문법 오류가 없습니다.",
+          "rubric_performance_level_2": "eyeSize 변수가 사용되어 두 눈이 eyeSize로 정의된 동일한 크기를 가지지만, 코드에 다른 변경이 있어 예상치 못한 동작이 발생할 수 있거나, 코드 실행을 방해하지 않는 작은 문법 오류가 있을 수 있습니다.",
+          "rubric_performance_level_3": "eyeSize 변수가 프로그램에서 사용되었지만 명령한대로 실행되지는 않았습니다.",
+          "rubric_performance_level_4": "코드에 변경 사항이 없거나, 변경 사항이 변수와 관련이 없거나, 변수가 프로그램 실행을 방해하는 방식으로 사용되었습니다."
+        },
+        "U4 Model Design 7_2019": {
+          "rubric_key_concept": "주어진 정보 유형에 적합한 입력 요소를 선택합니다.",
+          "rubric_performance_level_1": "주어진 모든 요소가 화면에 포함되며, 화면이 예제 이미지와 매우 유사하게 보이도록 해당 속성이 설정되었습니다.",
+          "rubric_performance_level_2": "시작 프로젝트에 없었던 적어도 하나의 텍스트 요소, 버튼, 텍스트 입력, 이미지 및 체크박스를 포함하여 주어진 거의 모든 요소가 화면에 포함됩니다.",
+          "rubric_performance_level_3": "시작 프로젝트에 없었던 적어도 하나의 텍스트 요소와 하나의 버튼을 포함하여 지정된 요소 중 일부가 화면에 포함됩니다.",
+          "rubric_performance_level_4": "주어진 요소 중 화면에 포함된 요소는 거의 없습니다."
+        },
+        "U4 Model Design 7_2021": {
+          "rubric_key_concept": "주어진 정보 유형에 적합한 입력 요소를 선택합니다.",
+          "rubric_performance_level_1": "주어진 모든 요소가 화면에 포함되며, 화면이 예제 이미지와 매우 유사하게 보이도록 해당 속성이 설정되었습니다.",
+          "rubric_performance_level_2": "시작 프로젝트에 없었던 적어도 하나의 텍스트 요소, 버튼, 텍스트 입력, 이미지 및 체크박스를 포함하여 주어진 거의 모든 요소가 화면에 포함됩니다.",
+          "rubric_performance_level_3": "시작 프로젝트에 없었던 적어도 하나의 텍스트 요소와 하나의 버튼을 포함하여 지정된 요소 중 일부가 화면에 포함됩니다.",
+          "rubric_performance_level_4": "주어진 요소 중 화면에 포함된 요소는 거의 없습니다."
+        },
+        "U4 Model Design 7_2022": {
+          "rubric_key_concept": "주어진 정보 유형에 적합한 입력 요소를 선택합니다.",
+          "rubric_performance_level_1": "주어진 모든 요소가 화면에 포함되며, 화면이 예제 이미지와 매우 유사하게 보이도록 해당 속성이 설정되었습니다.",
+          "rubric_performance_level_2": "시작 프로젝트에 없었던 적어도 하나의 텍스트 요소, 버튼, 텍스트 입력, 이미지 및 체크박스를 포함하여 주어진 거의 모든 요소가 화면에 포함됩니다.",
+          "rubric_performance_level_3": "시작 프로젝트에 없었던 적어도 하나의 텍스트 요소와 하나의 버튼을 포함하여 지정된 요소 중 일부가 화면에 포함됩니다.",
+          "rubric_performance_level_4": "주어진 요소 중 화면에 포함된 요소는 거의 없습니다."
+        },
+        "U4 Model Design 7_2023": {
+          "rubric_key_concept": "주어진 정보 유형에 적합한 입력 요소를 선택합니다.",
+          "rubric_performance_level_1": "주어진 모든 요소가 화면에 포함되며, 화면이 예제 이미지와 매우 유사하게 보이도록 해당 속성이 설정되었습니다.",
+          "rubric_performance_level_2": "시작 프로젝트에 없었던 적어도 하나의 텍스트 요소, 버튼, 텍스트 입력, 이미지 및 체크박스를 포함하여 주어진 거의 모든 요소가 화면에 포함됩니다.",
+          "rubric_performance_level_3": "시작 프로젝트에 없었던 적어도 하나의 텍스트 요소와 하나의 버튼을 포함하여 지정된 요소 중 일부가 화면에 포함됩니다.",
+          "rubric_performance_level_4": "주어진 요소 중 화면에 포함된 요소는 거의 없습니다."
+        },
+        "U4 Model Program 5_2019": {
+          "rubric_performance_level_1": "각 버튼은 프로토타입의 올바른 화면으로 연결됩니다.",
+          "rubric_performance_level_2": "프로토타입의 여러 버튼이 해당 화면으로 연결됩니다.",
+          "rubric_performance_level_3": "프로토타입에는 일종의 응답을 생성하도록 트리거할 수 있는 이벤트가 하나 이상 있습니다.",
+          "rubric_performance_level_4": "프로토타입에는 이벤트가 없습니다."
+        },
+        "U4 Model Program 5_2021": {
+          "rubric_performance_level_1": "각 버튼은 프로토타입의 올바른 화면으로 연결됩니다.",
+          "rubric_performance_level_2": "프로토타입의 여러 버튼이 해당 화면으로 연결됩니다.",
+          "rubric_performance_level_3": "프로토타입에는 일종의 응답을 생성하도록 트리거할 수 있는 이벤트가 하나 이상 있습니다.",
+          "rubric_performance_level_4": "프로토타입에는 이벤트가 없습니다."
+        },
+        "U4 Model Program 5_2022": {
+          "rubric_key_concept": "사용자 입력을 감지하고 이에 응답하는 이벤트 만들기",
+          "rubric_performance_level_1": "각 버튼은 프로토타입의 올바른 화면으로 연결됩니다.",
+          "rubric_performance_level_2": "프로토타입의 여러 버튼이 해당 화면으로 연결됩니다.",
+          "rubric_performance_level_3": "프로토타입에는 일종의 응답을 생성하도록 트리거할 수 있는 이벤트가 하나 이상 있습니다.",
+          "rubric_performance_level_4": "프로토타입에는 이벤트가 없습니다."
+        },
+        "U4 Model Program 5_2023": {
+          "rubric_performance_level_1": "각 버튼은 프로토타입의 올바른 화면으로 연결됩니다.",
+          "rubric_performance_level_2": "프로토타입의 여러 버튼이 해당 화면으로 연결됩니다.",
+          "rubric_performance_level_3": "프로토타입에는 일종의 응답을 생성하도록 트리거할 수 있는 이벤트가 하나 이상 있습니다.",
+          "rubric_performance_level_4": "프로토타입에는 이벤트가 없습니다."
+        },
+        "allthethings-mini-rubric-gamelab": {
+          "rubric_key_concept": "주요 컨셉"
+        },
+        "ml-club app-review submit": {
+          "rubric_key_concept": "머신 러닝을 사용하는 사용자 친화적인 앱 만들기",
+          "rubric_performance_level_1": "모델을 가져왔고 앱이 제대로 작동합니다. 앱에는 테마가 있으며 각 드롭다운의 프롬프트는 질문으로 편집되었습니다. 앱에는 시작 화면과 화면을 올바르게 변경하는 버튼이 있습니다.",
+          "rubric_performance_level_2": "모델을 가져왔고 앱이 제대로 작동합니다. 앱에는 테마가 있으며 드롭다운 프롬프트가 질문으로 편집되었습니다. 하지만 시작 화면이 불완전하거나 제대로 작동하지 않습니다.",
+          "rubric_performance_level_3": "모델을 가져와서 앱이 제대로 작동하지만 화면 산의 디자인이나 텍스트가 변경되지 않았습니다. 시작 화면이 없습니다.",
+          "rubric_performance_level_4": "앱이 업데이트되지 않았습니다"
+        },
+        "ml-club app-review submit_2022": {
+          "rubric_key_concept": "머신 러닝을 사용하는 사용자 친화적인 앱 만들기",
+          "rubric_performance_level_1": "모델을 가져왔고 앱이 제대로 작동합니다. 앱에는 테마가 있으며 각 드롭다운의 프롬프트는 질문으로 편집되었습니다. 앱에는 시작 화면과 화면을 올바르게 변경하는 버튼이 있습니다.",
+          "rubric_performance_level_2": "모델을 가져왔고 앱이 제대로 작동합니다. 앱에는 테마가 있으며 드롭다운 프롬프트가 질문으로 편집되었습니다. 하지만 시작 화면이 불완전하거나 제대로 작동하지 않습니다.",
+          "rubric_performance_level_3": "모델을 가져와서 앱이 제대로 작동하지만 화면 산의 디자인이나 텍스트가 변경되지 않았습니다. 시작 화면이 없습니다.",
+          "rubric_performance_level_4": "앱이 업데이트되지 않았습니다"
+        },
+        "ml-club app-review submit_2023": {
+          "rubric_key_concept": "머신 러닝을 사용하는 사용자 친화적인 앱 만들기",
+          "rubric_performance_level_1": "모델을 가져왔고 앱이 제대로 작동합니다. 앱에는 테마가 있으며 각 드롭다운의 프롬프트는 질문으로 편집되었습니다. 앱에는 시작 화면과 화면을 올바르게 변경하는 버튼이 있습니다.",
+          "rubric_performance_level_2": "모델을 가져왔고 앱이 제대로 작동합니다. 앱에는 테마가 있으며 드롭다운 프롬프트가 질문으로 편집되었습니다. 하지만 시작 화면이 불완전하거나 제대로 작동하지 않습니다.",
+          "rubric_performance_level_3": "모델을 가져와서 앱이 제대로 작동하지만 화면 산의 디자인이나 텍스트가 변경되지 않았습니다. 시작 화면이 없습니다.",
+          "rubric_performance_level_4": "앱이 업데이트되지 않았습니다"
+        },
+        "ml-intro app lab-book recommender 4-2021": {
+          "rubric_key_concept": "머신 러닝을 사용하는 사용자 친화적인 앱 만들기",
+          "rubric_performance_level_1": "모델을 가져왔고 앱이 제대로 작동합니다. 앱에는 테마가 있으며 각 드롭다운의 프롬프트는 질문으로 편집되었습니다. 앱에는 시작 화면과 화면을 올바르게 변경하는 버튼이 있습니다.",
+          "rubric_performance_level_2": "모델을 가져왔고 앱이 제대로 작동합니다. 앱에는 테마가 있으며 드롭다운 프롬프트가 질문으로 편집되었습니다. 하지만 시작 화면이 불완전하거나 제대로 작동하지 않습니다.",
+          "rubric_performance_level_3": "모델을 가져와서 앱이 제대로 작동하지만 화면 산의 디자인이나 텍스트가 변경되지 않았습니다. 시작 화면이 없습니다.",
+          "rubric_performance_level_4": "앱이 업데이트되지 않았습니다"
+        },
+        "ml-intro app lab-book recommender 4_2022": {
+          "rubric_key_concept": "머신 러닝을 사용하는 사용자 친화적인 앱 만들기",
+          "rubric_performance_level_1": "모델을 가져왔고 앱이 제대로 작동합니다. 앱에는 테마가 있으며 각 드롭다운의 프롬프트는 질문으로 편집되었습니다. 앱에는 시작 화면과 화면을 올바르게 변경하는 버튼이 있습니다.",
+          "rubric_performance_level_2": "모델을 가져왔고 앱이 제대로 작동합니다. 앱에는 테마가 있으며 드롭다운 프롬프트가 질문으로 편집되었습니다. 하지만 시작 화면이 불완전하거나 제대로 작동하지 않습니다.",
+          "rubric_performance_level_3": "모델을 가져와서 앱이 제대로 작동하지만 화면 산의 디자인이나 텍스트가 변경되지 않았습니다. 시작 화면이 없습니다.",
+          "rubric_performance_level_4": "앱이 업데이트되지 않았습니다"
+        },
+        "ml-intro app lab-book recommender 4_2023": {
+          "rubric_key_concept": "머신 러닝을 사용하는 사용자 친화적인 앱 만들기",
+          "rubric_performance_level_1": "모델을 가져왔고 앱이 제대로 작동합니다. 앱에는 테마가 있으며 각 드롭다운의 프롬프트는 질문으로 편집되었습니다. 앱에는 시작 화면과 화면을 올바르게 변경하는 버튼이 있습니다.",
+          "rubric_performance_level_2": "모델을 가져왔고 앱이 제대로 작동합니다. 앱에는 테마가 있으며 드롭다운 프롬프트가 질문으로 편집되었습니다. 하지만 시작 화면이 불완전하거나 제대로 작동하지 않습니다.",
+          "rubric_performance_level_3": "모델을 가져와서 앱이 제대로 작동하지만 화면 산의 디자인이나 텍스트가 변경되지 않았습니다. 시작 화면이 없습니다.",
+          "rubric_performance_level_4": "앱이 업데이트되지 않았습니다"
+        },
+        "ml-models in applab-zoo assessment": {
+          "rubric_key_concept": "모델 카드를 사용하여 앱을 업데이트하고 if-문을 사용하여 앱의 화면을 변경합니다.",
+          "rubric_performance_level_1": "예측 화면에는 각 특징에 대한 전체 문장이 표시되며, if-문은 예측된 값을 기반으로 화면을 변경하기 위해 사용됩니다.",
+          "rubric_performance_level_2": "예측 화면에는 전체 문장이 있고, 일부 if 문은 예측된 값을 기반으로 화면을 변경하는데 사용되지만 앱은 불완전합니다.",
+          "rubric_performance_level_3": "예측 화면에 전체 문장이 없거나 화면을 변경하기 위한 if-문에 오류가 있습니다.",
+          "rubric_performance_level_4": "앱이 업데이트되지 않았습니다."
+        },
+        "ml-models in applab-zoo assessment_2022": {
+          "rubric_key_concept": "모델 카드를 사용하여 앱을 업데이트하고 if-문을 사용하여 앱의 화면을 변경합니다.",
+          "rubric_performance_level_1": "예측 화면에는 각 특징에 대한 전체 문장이 표시되며, if-문은 예측된 값을 기반으로 화면을 변경하기 위해 사용됩니다.",
+          "rubric_performance_level_2": "예측 화면에는 전체 문장이 있고, 일부 if 문은 예측된 값을 기반으로 화면을 변경하는데 사용되지만 앱은 불완전합니다.",
+          "rubric_performance_level_3": "예측 화면에 전체 문장이 없거나 화면을 변경하기 위한 if-문에 오류가 있습니다.",
+          "rubric_performance_level_4": "앱이 업데이트되지 않았습니다."
+        },
+        "ml-models in applab-zoo assessment_2023": {
+          "rubric_key_concept": "모델 카드를 사용하여 앱을 업데이트하고 if-문을 사용하여 앱의 화면을 변경합니다.",
+          "rubric_performance_level_1": "예측 화면에는 각 특징에 대한 전체 문장이 표시되며, if-문은 예측된 값을 기반으로 화면을 변경하기 위해 사용됩니다.",
+          "rubric_performance_level_2": "예측 화면에는 전체 문장이 있고, 일부 if 문은 예측된 값을 기반으로 화면을 변경하는데 사용되지만 앱은 불완전합니다.",
+          "rubric_performance_level_3": "예측 화면에 전체 문장이 없거나 화면을 변경하기 위한 if-문에 오류가 있습니다.",
+          "rubric_performance_level_4": "앱이 업데이트되지 않았습니다."
+        }
+      }
+    }
+  }
+}

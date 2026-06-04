@@ -1,0 +1,20 @@
+{
+  "addCustomizationButtonText": "जोडें",
+  "addCustomizationCompletionText": "जोड़ा गया",
+  "aria_flag": "फ्लैग",
+  "aria_startOver": "शुरू करें",
+  "continue": "जारी रखें",
+  "editModeButtonText": "संपादित करें",
+  "modelCard_descriptionHeader": "विवरण ",
+  "modelComparisonCompletionButton": "समाप्त करें",
+  "modelCustomizationSaveButtonText": "सहेजें",
+  "modelCustomizationTab_modelPublishText": "प्रकाशित करें",
+  "modelCustomization_updateButtonText": "अद्यतन करें",
+  "remove": "हटाएँ",
+  "saveChangesSucessAlert": "सहेजा गया",
+  "startOverAichatModelCustomizations": "यह इस स्तर को इसकी प्रारंभिक स्थिति में रीसेट करेगा और आपने जो भी मॉडल अनुकूलन या मॉडल कार्ड सूचना जोड़ी या बदली है, उसे हटा देगा।",
+  "technicalInfoHeader_overview": "रूपरेखा",
+  "technicalInfoHeader_trainingData": "प्रशिक्षण डेटा",
+  "upload": "अपलोड करें",
+  "waitingForChatResponse": "प्रतिक्रिया की प्रतीक्षा में..."
+}

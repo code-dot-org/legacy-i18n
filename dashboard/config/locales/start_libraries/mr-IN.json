@@ -1,0 +1,75 @@
+{
+  "mr-IN": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "noun1": "जंगल",
+            "noun11": "पेन्सिल",
+            "noun17": "सरदार",
+            "noun21": "किल्ला",
+            "noun25": "वाळवंट",
+            "noun26": "पुस्तके",
+            "noun27": "दुर्बीण",
+            "noun28": "मेणबत्ती",
+            "noun29": "रोबॉट",
+            "noun30": "पुस्तक",
+            "noun32": "स्टीकर",
+            "noun33": "बाग",
+            "noun37": "महासागर",
+            "noun4": "टूथब्रश",
+            "noun43": "निवडुंग",
+            "noun45": "दगड",
+            "noun46": "अननस",
+            "noun47": "कुकी",
+            "noun48": "दरी",
+            "noun5": "कोल्हा",
+            "noun50": "छत्री",
+            "noun52": "ड्रॅगन",
+            "noun60": "बेट",
+            "noun63": "कीबोर्ड",
+            "noun64": "समुद्री चाचा",
+            "noun66": "चहादाणी",
+            "noun67": "गॉगल",
+            "noun68": "नदी",
+            "noun69": "औषध",
+            "noun7": "स्पॅच्युला",
+            "noun71": "बुडबुडा",
+            "noun8": "सँडविच",
+            "noun9": "गुहा",
+            "probabilityContinueButton_24": "सुरू ठेवा"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "मागे"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "अन्न",
+            "PEOPLE": "लोक",
+            "allButtonText": "सर्व"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "अन्न",
+            "PEOPLE": "लोक",
+            "allButtonText": "सर्व"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "रिसेट करा"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "probabilityContinueButton_24": "सुरू ठेवा"
+          }
+        }
+      }
+    }
+  }
+}

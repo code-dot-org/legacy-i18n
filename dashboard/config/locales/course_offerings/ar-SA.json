@@ -1,0 +1,412 @@
+{
+  "ar-SA": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "مقدمة سريعة عن دورة علوم الكمبيوتر"
+        },
+        "2021drafting": {
+          "display_name": "سيناريو التخطيط لـ CI و CSF 2021"
+        },
+        "ai-classroom-test": {
+          "display_name": "اختبار الذكاء الاصطناعي في الفصل الدراسي"
+        },
+        "ai-ethics": {
+          "display_name": "مدونة أخلاقيات الذكاء الاصطناعي الخاصة بنا"
+        },
+        "ai-temp": {
+          "display_name": "درجة حرارة الهواء"
+        },
+        "ai-unit-pilot": {
+          "display_name": "طيار وحدة الذكاء الاصطناعي"
+        },
+        "aiml": {
+          "display_name": "الذكاء الاصطناعي والتعلم الآلي"
+        },
+        "algebra": {
+          "display_name": "علم الحاسوب في الجبر"
+        },
+        "algebraa": {
+          "display_name": "علوم الكمبيوتر في الجبر: الدورة أ"
+        },
+        "algebrab": {
+          "display_name": "علوم الكمبيوتر في الجبر: الدورة \"ب\""
+        },
+        "alltheblocklythings": {
+          "display_name": "كل الأشياء المحجوبة"
+        },
+        "alltheselfpacedplthings": {
+          "display_name": "جميع أشياء PL ذاتية الحركة"
+        },
+        "allthesurveys": {
+          "display_name": "جميع الاستطلاعات"
+        },
+        "allthethingscourse": {
+          "display_name": "الدورة الشاملة لكل شيء"
+        },
+        "allthevalidation": {
+          "display_name": "جميع عمليات التحقق"
+        },
+        "andrea-test": {
+          "display_name": "اختبار أندريا"
+        },
+        "angelina-playground": {
+          "display_name": "ملعب أنجلينا"
+        },
+        "applab-intro": {
+          "display_name": "مقدمة عن مختبر التطبيقات"
+        },
+        "aquatic": {
+          "display_name": "ماينكرافت: الرحلة المائية"
+        },
+        "artist": {
+          "display_name": "الرسام"
+        },
+        "code-break": {
+          "display_name": "استراحة مع البرمجة"
+        },
+        "code-break-younger": {
+          "display_name": "استراحة مع البرمجة للطلاب الأصغر سنًا"
+        },
+        "contagion-guided-practice": {
+          "display_name": "الممارسة الموجهة للعدوى [المعلم فقط]"
+        },
+        "course1": {
+          "display_name": "الدرس الأول"
+        },
+        "course2": {
+          "display_name": "الدورة الثانية"
+        },
+        "course3": {
+          "display_name": "الدورة الثالثة"
+        },
+        "course4": {
+          "display_name": "الدورة 4"
+        },
+        "coursea": {
+          "display_name": "أساسيات علوم الكمبيوتر: الدورة أ"
+        },
+        "courseb": {
+          "display_name": "أساسيات علوم الكمبيوتر: الدورة B"
+        },
+        "coursec": {
+          "display_name": "أساسيات علوم الكمبيوتر: الدورة C"
+        },
+        "coursed": {
+          "display_name": "أساسيات علوم الكمبيوتر: الدورة D"
+        },
+        "coursee": {
+          "display_name": "أساسيات علوم الكمبيوتر: الدورة E"
+        },
+        "coursee-ramp": {
+          "display_name": "منحدر الدورة"
+        },
+        "coursef": {
+          "display_name": "أساسيات علوم الكمبيوتر: الدورة F"
+        },
+        "coursef-2022-pilot": {
+          "display_name": "الدورة التدريبية لعام 2022 - البرنامج التجريبي"
+        },
+        "csa-backpack-2022": {
+          "display_name": "حقيبة ظهر CSA-2022"
+        },
+        "csa-preview": {
+          "display_name": "معاينة CSA"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "تصفح موقع Code.org لمعلمي CSA التجريبيين"
+        },
+        "csa-u6-dev": {
+          "display_name": "CSA-u6-ديف"
+        },
+        "csa-u7-dev": {
+          "display_name": "CSA-u7-ديف"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa1-exemplars": {
+          "display_name": "نماذج CSA1"
+        },
+        "csa2-exemplars": {
+          "display_name": "نماذج CSA2"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csa6-exemplars": {
+          "display_name": "نماذج CS6"
+        },
+        "csa7-exemplars": {
+          "display_name": "نماذج CS7"
+        },
+        "csa8-exemplars": {
+          "display_name": "نماذج CS8"
+        },
+        "csc-pilot-fa2022-ecosystem": {
+          "display_name": "csc-pilot-fa2022 - النظام البيئي"
+        },
+        "csc-pilot-fa2022-particles": {
+          "display_name": "جسيمات سي إس سي بايلوت - فا 2022"
+        },
+        "csc-pilot-fa2022-timecapsule": {
+          "display_name": "كبسولة csc-pilot-FA 2022 بتوقيت"
+        },
+        "csd": {
+          "display_name": "مقدمات علم الحاسوب"
+        },
+        "csd-post-survey": {
+          "display_name": "استطلاع رأي للطلاب بعد انتهاء دورة استكشافات علم الحاسوب (CSD) (2018-2019)"
+        },
+        "csd3-virtual": {
+          "display_name": "مقدمة ذاتية عن مختبر الألعاب"
+        },
+        "csd4-preview-2021": {
+          "display_name": "وحدة CSD 4 - عملية التصميم (معاينة تجريبية لـ 21-22)"
+        },
+        "csd5-preview-2021": {
+          "display_name": "وحدة CSD 5 - البيانات والمجتمع (معاينة تجريبية لـ 21-22)"
+        },
+        "csd6-pilot": {
+          "display_name": "برنامج تجريبي للحوسبة الفيزيائية (2022)"
+        },
+        "csf-2021-pilot": {
+          "display_name": "الإصدار التجريبي لأساسيات علوم الكمبيوتر لعام 2021"
+        },
+        "csp": {
+          "display_name": "مبادئ علم الحاسوب"
+        },
+        "csp-mid-survey": {
+          "display_name": "استطلاع رأي الطلاب لمنتصف السنة في مبادئ علم الحاسوب (CSP)"
+        },
+        "csp-playground": {
+          "display_name": "ملعب csp"
+        },
+        "csp3-virtual": {
+          "display_name": "مقدمة ذاتية عن برمجة السلحفاة في مختبر التطبيقات"
+        },
+        "csp5-virtual": {
+          "display_name": "مقدمة ذاتية إلى مختبر التطبيقات"
+        },
+        "curriculum-sandbox-levels": {
+          "display_name": "مستويات المنهاج الدراسي"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "الأمن السيبراني والآثار العالمية"
+        },
+        "dance": {
+          "display_name": "حفلة رقص"
+        },
+        "dance-ai": {
+          "display_name": "حفلة الرقص: إصدار الذكاء الاصطناعي"
+        },
+        "dance-extras": {
+          "display_name": "استمر في الرقص (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "حفلة راقصة مُسجلة بأدوات صوتية"
+        },
+        "deepdive-debugging": {
+          "display_name": "دروس تصحيح الأخطاء للمعلمين"
+        },
+        "design-process": {
+          "display_name": "عملية التصميم"
+        },
+        "devices": {
+          "display_name": "إنشاء تطبيقات باستخدام الأجهزة (ملعب الدائرة)"
+        },
+        "edit-code": {
+          "display_name": "تعديل كود البرنامج"
+        },
+        "emmas-playground": {
+          "display_name": "ملعب إيما"
+        },
+        "fancygeometry-pilot": {
+          "display_name": "الهندسة الفاخرة - الطيار"
+        },
+        "fit2019-apprentice": {
+          "display_name": "تأملات المستجدين في ورشة العمل الصيفية لعام 2019"
+        },
+        "flappy": {
+          "display_name": "رمز لعبة flappy"
+        },
+        "frozen": {
+          "display_name": "برمج مع آنا و إلسا"
+        },
+        "gumball": {
+          "display_name": "مختبر اللّعب غامبول"
+        },
+        "halloween": {
+          "display_name": "عيد الهالوين"
+        },
+        "hello-world-animals": {
+          "display_name": "مرحبًا بالعالم: الحيوانات"
+        },
+        "hello-world-emoji": {
+          "display_name": "مرحبًا بالعالم: الرموز التعبيرية"
+        },
+        "hello-world-food": {
+          "display_name": "مرحبًا بالعالم: الطعام"
+        },
+        "hello-world-retro": {
+          "display_name": "مرحبًا بالعالم: ريترو"
+        },
+        "hello-world-soccer": {
+          "display_name": "مرحبا بالعالم: كرة القدم"
+        },
+        "hello-world-space": {
+          "display_name": "مرحبا بالعالم: الفضاء"
+        },
+        "hero": {
+          "display_name": "ماين كرافت: رحلة البطل"
+        },
+        "hoc-encryption": {
+          "display_name": "ساعة البرمجة: تشفير بسيط"
+        },
+        "hourofcode": {
+          "description": "جرب تعلم مبادئ الحاسب الآلي من خلال شخصيات لعبة الطيور الغاضبة (Angry Birds) ، ولعبة المزروعات ضذ الزومبي (Plants vs. Zombies) ، وشخصية القنفذ سكارت من فيلم عصر الجليد (Ice Age) !",
+          "display_name": "المتاهة الكلاسيكية"
+        },
+        "how-ai-works": {
+          "display_name": "كيف يعمل الذكاء الاصطناعي"
+        },
+        "iceage": {
+          "display_name": "مختبر لعبة العصر الجليدي"
+        },
+        "infinity": {
+          "display_name": "مختبر اللعب ديزني إنفينيتي"
+        },
+        "jess-test-script": {
+          "display_name": "جيس-تيست سكريبت"
+        },
+        "jigsaw": {
+          "display_name": "بانوراما"
+        },
+        "kaitie-test-script": {
+          "display_name": "سيناريو اختبار كايتي"
+        },
+        "kodea-pd-2021": {
+          "display_name": "CSF للكمبيوتر الشخصي عبر الإنترنت - كوريا"
+        },
+        "mc": {
+          "display_name": "مغامر في Minecraft"
+        },
+        "minecraft": {
+          "display_name": "مصمم Minecraft"
+        },
+        "ml-playground": {
+          "display_name": "ملعب ml"
+        },
+        "music-jam": {
+          "display_name": "Music Lab: Jam Session"
+        },
+        "music-tutorial-2024": {
+          "description": "في هذا الدرس المشوق، يستخدم الطلاب مختبر الموسيقى Music Lab لتطوير مهارات البرمجة، وتأليف الأغاني، وربط التكنولوجيا بالإبداع.",
+          "display_name": "الدرس التعليمي لمختبر الموسيقى Music Lab"
+        },
+        "oceans": {
+          "display_name": "الذكاء الاصطناعي للمحيطات"
+        },
+        "outbreak": {
+          "display_name": "محاكي الانتشار"
+        },
+        "outbreak-csc": {
+          "display_name": "تفشي المرض"
+        },
+        "outbreak-module": {
+          "display_name": "وحدة تفشي"
+        },
+        "outbreakmodule": {
+          "display_name": "وحدة تفشي"
+        },
+        "pixelation": {
+          "display_name": "البيكسل"
+        },
+        "pl-playground": {
+          "display_name": "ملعب"
+        },
+        "playlab": {
+          "display_name": "مختبر اللعب"
+        },
+        "poem-art": {
+          "display_name": "فن القصيدة"
+        },
+        "poembot": {
+          "display_name": "بويمبوت"
+        },
+        "poembot-springforum21": {
+          "display_name": "قصيدة - منتدى الربيع 21"
+        },
+        "poetry": {
+          "display_name": "الترميز بالشعر"
+        },
+        "poetry-hoc3": {
+          "display_name": "الشعر الخاص 3"
+        },
+        "poster": {
+          "display_name": "ملصق"
+        },
+        "poster-draft": {
+          "display_name": "مسودة ملصق"
+        },
+        "rbo-reference": {
+          "display_name": "المرجع الروبوتي"
+        },
+        "seesaw-adaptations": {
+          "display_name": "التكيفات المتأرجحة"
+        },
+        "self-paced-pl-csc": {
+          "display_name": "تعليم اتصالات علوم الكمبيوتر"
+        },
+        "self-paced-pl-csd-unit1": {
+          "display_name": "تعليم حل المشكلات والحوسبة"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "تدريس تطوير المواقع الإلكترونية"
+        },
+        "self-paced-pl-csd-unit5": {
+          "display_name": "بيانات التدريس والمجتمع"
+        },
+        "soccer": {
+          "display_name": "كرة القدم"
+        },
+        "sports": {
+          "display_name": "صمِّم لعبتك الرياضية الخاصة"
+        },
+        "starwars": {
+          "display_name": "حرب النجوم: بناء مجرة باستعمال البرمجة (جافا سكريبت)"
+        },
+        "starwarsblocks": {
+          "display_name": "حرب النجوم: بناء مجرة باستعمال البرمجة"
+        },
+        "step": {
+          "display_name": "خطوة"
+        },
+        "teaching-csd-unit1": {
+          "display_name": "تعليم حل المشكلات والحوسبة"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "تدريس تطوير المواقع الإلكترونية"
+        },
+        "teaching-csd-unit5": {
+          "display_name": "بيانات التدريس والمجتمع"
+        },
+        "tesstest921": {
+          "display_name": "tesstest921"
+        },
+        "testtess": {
+          "display_name": "خصية"
+        },
+        "text-compression": {
+          "display_name": "ضغط النص"
+        },
+        "valentine": {
+          "display_name": "عيد الحب"
+        },
+        "web-development": {
+          "display_name": "تطوير الويب"
+        }
+      }
+    }
+  }
+}

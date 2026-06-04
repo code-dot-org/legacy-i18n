@@ -1,0 +1,71 @@
+{
+  "sl-SI": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "noun1": "gozd",
+            "noun11": "svinčnik",
+            "noun17": "vitez",
+            "noun21": "grad",
+            "noun25": "puščava",
+            "noun26": "knjige",
+            "noun27": "teleskop",
+            "noun28": "sveča",
+            "noun29": "robot",
+            "noun30": "knjiga",
+            "noun32": "nalepka",
+            "noun33": "vrt",
+            "noun37": "ocean",
+            "noun4": "zobna ščetka",
+            "noun43": "kaktus",
+            "noun45": "kamen",
+            "noun46": "ananas",
+            "noun47": "Piškotek",
+            "noun48": "dolina",
+            "noun5": "lisica",
+            "noun50": "dežnik",
+            "noun52": "zmaj",
+            "noun60": "otok",
+            "noun63": "tipkovnica",
+            "noun64": "pirat",
+            "noun66": "čajnik",
+            "noun67": "sončna očala",
+            "noun68": "reka",
+            "noun69": "napoj",
+            "noun7": "lopatica",
+            "noun71": "mehurček",
+            "noun8": "sendvič",
+            "noun9": "votlina",
+            "probabilityContinueButton_24": "Nadaljuj"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Nazaj"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "allButtonText": "Vse"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "allButtonText": "Vse"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "resetiraj"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "probabilityContinueButton_24": "Nadaljuj"
+          }
+        }
+      }
+    }
+  }
+}

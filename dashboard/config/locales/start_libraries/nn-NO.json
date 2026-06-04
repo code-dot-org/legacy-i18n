@@ -1,0 +1,49 @@
+{
+  "nn-NO": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "noun17": "riddar",
+            "noun25": "ørken",
+            "noun29": "robot",
+            "noun30": "Bok",
+            "noun45": "stein",
+            "noun46": "ananas",
+            "noun52": "drage",
+            "noun64": "pirat",
+            "noun71": "Bobble",
+            "noun8": "smørbrød",
+            "noun9": "hole",
+            "probabilityContinueButton_24": "Hald fram"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Tilbake"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "allButtonText": "Alle"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "allButtonText": "Alle"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Nullstill"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "probabilityContinueButton_24": "Hald fram"
+          }
+        }
+      }
+    }
+  }
+}

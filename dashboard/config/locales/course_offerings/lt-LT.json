@@ -1,0 +1,72 @@
+{
+  "lt-LT": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "20-ties valandų įvadiniai kursai"
+        },
+        "algebra": {
+          "display_name": "Informatika algebroje"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Kelionės vandeniu"
+        },
+        "artist": {
+          "display_name": "Menininkas"
+        },
+        "course1": {
+          "display_name": "Kursas 1"
+        },
+        "course2": {
+          "display_name": "Kursas 2"
+        },
+        "course3": {
+          "display_name": "Kursas 3"
+        },
+        "course4": {
+          "display_name": "Kursas 4"
+        },
+        "edit-code": {
+          "display_name": "Redaguoti kodą"
+        },
+        "flappy": {
+          "display_name": "Flappy Kodas"
+        },
+        "frozen": {
+          "display_name": "Programuokite kartu su Ana ir Elze"
+        },
+        "gumball": {
+          "display_name": "Gumball laboratorija"
+        },
+        "hourofcode": {
+          "description": "Išmėginkite programavimo pradmenis kartu su personažais iš Angry Birds, Plants vs. Zombies ir vovere iš Ledynmečio!",
+          "display_name": "Klasikinis labirintas"
+        },
+        "iceage": {
+          "display_name": "Ledynmečio laboratorija"
+        },
+        "infinity": {
+          "display_name": "Disnėjaus Infinity laboratorija"
+        },
+        "jigsaw": {
+          "display_name": "Dėlionės"
+        },
+        "pixelation": {
+          "display_name": "Pikseliavimas"
+        },
+        "playlab": {
+          "display_name": "Laboratorija"
+        },
+        "soccer": {
+          "display_name": "futbolas"
+        },
+        "starwars": {
+          "display_name": "Žvaigždžių karai: Programuojame galaktiką (JavaScript kalba)"
+        },
+        "step": {
+          "display_name": "žingsnis"
+        }
+      }
+    }
+  }
+}

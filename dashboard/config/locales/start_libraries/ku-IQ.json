@@ -1,0 +1,22 @@
+{
+  "ku-IQ": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "noun25": "بیابان",
+            "noun45": "بەرد",
+            "noun46": "ئەناناس",
+            "noun9": "ئەشكەوت",
+            "probabilityContinueButton_24": "بەردەوام بە"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "probabilityContinueButton_24": "بەردەوام بە"
+          }
+        }
+      }
+    }
+  }
+}

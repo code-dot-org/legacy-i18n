@@ -1,0 +1,29 @@
+{
+  "my-MM": {
+    "data": {
+      "course_offerings": {
+        "flappy": {
+          "display_name": "ဖလပ်ပီ ကုပ်"
+        },
+        "hero": {
+          "display_name": "Minecraft: လူစွမ်းကောင်း၏ ခရီးစဉ်"
+        },
+        "hourofcode": {
+          "display_name": "ဂန္တဝင် ဝင်္ကပါ"
+        },
+        "mc": {
+          "display_name": "Minecraft စွန့်စားခန်း"
+        },
+        "minecraft": {
+          "display_name": "Minecraft ဒီဇိုင်းနာ"
+        },
+        "soccer": {
+          "display_name": "ဘောလုံး"
+        },
+        "starwars": {
+          "display_name": "Star Wars : ကုဒ် (JavaScript) ဖြင့် Galaxy တစ်ခုကို တည်ဆောက်ခြင်း"
+        }
+      }
+    }
+  }
+}

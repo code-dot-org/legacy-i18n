@@ -1,0 +1,242 @@
+{
+  "de-DE": {
+    "data": {
+      "dynamic_instructions": {
+        "SP-VPL-CSD-Mod5-ml-intro ai lab-shapes v1_2024": {
+          "dataDisplayLabel": "[empty string]",
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "SP-VPL-CSD-Mod5-ml-intro ai lab-shapes v1_23": {
+          "dataDisplayLabel": "[empty string]",
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "SP-VPL-CSD-Mod5-ml-intro categorical-pizza_2024": {
+          "dataDisplayLabel": "[empty string]",
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "SP-VPL-CSD-Mod5-ml-intro categorical-pizza_23": {
+          "dataDisplayLabel": "[empty string]",
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-bad data-club investigations": {
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-bad data-club investigations_2022": {
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-bad data-club investigations_2023": {
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-bad data-loneliness all": {
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-bad data-loneliness all_2022": {
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-bad data-loneliness all_2023": {
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-data decisions-zoo1-2021": {
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-data decisions-zoo1_2022": {
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-data decisions-zoo1_2023": {
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-data decisions-zoo2-2021": {
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-data decisions-zoo2_2022": {
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-data decisions-zoo2_2023": {
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-data decisions-zoo3-2021": {
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-data decisions-zoo3_2022": {
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-data decisions-zoo3_2023": {
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-good data-upload isaac csv": {
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]"
+        },
+        "ml-good data-upload isaac csv_2022": {
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]"
+        },
+        "ml-good data-upload isaac csv_2023": {
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]"
+        },
+        "ml-intro ai lab-shapes v1": {
+          "dataDisplayLabel": "[empty string]",
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-intro ai lab-shapes v1_2022": {
+          "dataDisplayLabel": "[empty string]",
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-intro ai lab-shapes v1_2023": {
+          "dataDisplayLabel": "[empty string]",
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-intro categorical-food choices-2021": {
+          "dataDisplayLabel": "[empty string]",
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-intro categorical-food choices_2022": {
+          "dataDisplayLabel": "[empty string]",
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-intro categorical-food choices_2023": {
+          "dataDisplayLabel": "[empty string]",
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-intro categorical-pizza-2021": {
+          "dataDisplayLabel": "[empty string]",
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-intro categorical-pizza_2022": {
+          "dataDisplayLabel": "[empty string]",
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-intro categorical-pizza_2023": {
+          "dataDisplayLabel": "[empty string]",
+          "modelSummary": "[empty string]",
+          "saveModel": "[empty string]",
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "selectedFeatureNumerical": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-mini project-ai lab 2": {
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-mini project-ai lab 2_2022": {
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-mini project-ai lab 2_2023": {
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-numerical ai lab-safari 1-2021": {
+          "dataDisplayLabel": "[empty string]",
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-numerical ai lab-safari 1_2022": {
+          "dataDisplayLabel": "[empty string]",
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        },
+        "ml-numerical ai lab-safari 1_2023": {
+          "dataDisplayLabel": "[empty string]",
+          "selectDataset": "[empty string]",
+          "selectedDataset": "[empty string]",
+          "uploadedDataset": "[empty string]"
+        }
+      }
+    }
+  }
+}

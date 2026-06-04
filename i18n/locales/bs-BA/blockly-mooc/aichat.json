@@ -1,0 +1,14 @@
+{
+  "addCustomizationButtonText": "dodaj",
+  "addCustomizationCompletionText": "Dodano",
+  "continue": "Nastavi",
+  "editModeButtonText": "Uredi",
+  "modelCard_descriptionHeader": "Opis",
+  "modelComparisonCompletionButton": "Završi",
+  "modelCustomization_updateButtonText": "Osvježi",
+  "modelCustomizationTab_modelPublishText": "Objavi",
+  "modelCustomizationSaveButtonText": "Snimi",
+  "remove": "Ukloni",
+  "saveChangesSucessAlert": "Spremljeno",
+  "technicalInfoHeader_overview": "Pregled"
+}

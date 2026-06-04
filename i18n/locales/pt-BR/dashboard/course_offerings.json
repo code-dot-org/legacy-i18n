@@ -1,0 +1,2208 @@
+{
+  "20-hour": {
+    "display_name": "Introdução acelerada para o curso de CC",
+    "description": ""
+  },
+  "2018hoc-ab": {
+    "display_name": ""
+  },
+  "2021-cs-discoveries-deeper-learning-": {
+    "display_name": ""
+  },
+  "2021-cs-principles-deeper-learning": {
+    "display_name": ""
+  },
+  "2021drafting": {
+    "display_name": "Roteiro de planejamento para CI e CSF 2021"
+  },
+  "2021drafting-1": {
+    "display_name": ""
+  },
+  "3-5gamedesign": {
+    "display_name": "",
+    "description": ""
+  },
+  "6-12-dev-playground": {
+    "display_name": ""
+  },
+  "ai-and-the-systems-that-power-it": {
+    "display_name": "",
+    "description": ""
+  },
+  "ai-classroom-test": {
+    "display_name": ""
+  },
+  "ai-ethics": {
+    "display_name": "Nosso Código de Ética da I.A.",
+    "description": ""
+  },
+  "ai-lab": {
+    "display_name": ""
+  },
+  "ai-powered-threats-and-defenses": {
+    "display_name": ""
+  },
+  "ai-temp": {
+    "display_name": ""
+  },
+  "ai-tutor-test": {
+    "display_name": ""
+  },
+  "ai-unit-pilot": {
+    "display_name": ""
+  },
+  "aichat": {
+    "display_name": ""
+  },
+  "aif-testing-modularity": {
+    "display_name": ""
+  },
+  "aiml": {
+    "display_name": "I.A. e Aprendizagem de máquina",
+    "description": ""
+  },
+  "algebra": {
+    "display_name": "Ciência da computação em álgebra"
+  },
+  "algebraa": {
+    "display_name": "Ciência da Computação em Álgebra: Curso A"
+  },
+  "algebrab": {
+    "display_name": "Ciência da computação em álgebra"
+  },
+  "algebrademo": {
+    "display_name": ""
+  },
+  "all-the-plc-things": {
+    "display_name": ""
+  },
+  "alloftheplaygrounds": {
+    "display_name": ""
+  },
+  "alltheblocklythings": {
+    "display_name": ""
+  },
+  "allthelessonplans": {
+    "display_name": ""
+  },
+  "alltheselfpacedplthings": {
+    "display_name": ""
+  },
+  "allthesurveys": {
+    "display_name": ""
+  },
+  "allthethingscourse": {
+    "display_name": "cursodetodasascoisas"
+  },
+  "allthettsthings": {
+    "display_name": ""
+  },
+  "allthevalidation": {
+    "display_name": ""
+  },
+  "amy-playground": {
+    "display_name": ""
+  },
+  "amys-playground": {
+    "display_name": ""
+  },
+  "andrea-test": {
+    "display_name": "andrea-teste"
+  },
+  "andrea-test-dlp": {
+    "display_name": ""
+  },
+  "angelina-playground": {
+    "display_name": ""
+  },
+  "applab-1hour": {
+    "display_name": ""
+  },
+  "applab-2hour": {
+    "display_name": ""
+  },
+  "applab-intro": {
+    "display_name": "Introdução Laboratório de Aplicativos",
+    "description": ""
+  },
+  "applab-intro-staging": {
+    "display_name": ""
+  },
+  "apps-for-good": {
+    "display_name": ""
+  },
+  "aquatic": {
+    "display_name": "Minecraft: Viagem Aquática",
+    "description": ""
+  },
+  "artificial-intelligence-foundations": {
+    "display_name": "",
+    "description": ""
+  },
+  "artificial-intelligence-foundations-semester2": {
+    "display_name": ""
+  },
+  "artificial-intelligence-foundations-v2": {
+    "display_name": ""
+  },
+  "artist": {
+    "display_name": "Artista",
+    "description": ""
+  },
+  "artist-and-bb8": {
+    "display_name": ""
+  },
+  "artistexemplar": {
+    "display_name": ""
+  },
+  "aryanna-sandbox": {
+    "display_name": ""
+  },
+  "asunplugged": {
+    "display_name": ""
+  },
+  "aws-demo": {
+    "display_name": ""
+  },
+  "baruch-pilot-v1": {
+    "display_name": ""
+  },
+  "basketball": {
+    "display_name": "",
+    "description": ""
+  },
+  "bingo": {
+    "display_name": ""
+  },
+  "blockchain": {
+    "display_name": "",
+    "description": ""
+  },
+  "career-journey-pilot-a": {
+    "display_name": ""
+  },
+  "career-journey-pilot-b": {
+    "display_name": ""
+  },
+  "career-journeys-for-elementary": {
+    "display_name": "",
+    "description": ""
+  },
+  "code-break": {
+    "display_name": "",
+    "description": ""
+  },
+  "code-break-staging": {
+    "display_name": ""
+  },
+  "code-break-younger": {
+    "display_name": "",
+    "description": ""
+  },
+  "code-break-younger-staging": {
+    "display_name": ""
+  },
+  "codebridge-ascii": {
+    "display_name": ""
+  },
+  "codechella2025": {
+    "display_name": ""
+  },
+  "codestudiopuzzlechallenge": {
+    "display_name": ""
+  },
+  "coding-with-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "coding-with-music": {
+    "display_name": "",
+    "description": ""
+  },
+  "colehoc17": {
+    "display_name": ""
+  },
+  "colehoc2017": {
+    "display_name": ""
+  },
+  "computer-science-and-artificial-intelligence-foundations": {
+    "display_name": ""
+  },
+  "computer-systems-and-devices": {
+    "display_name": ""
+  },
+  "computer-systems-and-devices-no-device": {
+    "display_name": ""
+  },
+  "computer-systems-nondevice-playground": {
+    "display_name": ""
+  },
+  "computer-systems-playground": {
+    "display_name": ""
+  },
+  "computer-vision": {
+    "display_name": "Visão Computacional",
+    "description": ""
+  },
+  "computer-vision-pilot": {
+    "display_name": ""
+  },
+  "computing-foundations-for-a-digital-age": {
+    "display_name": "",
+    "description": ""
+  },
+  "contagion-guided-practice": {
+    "display_name": ""
+  },
+  "contagion-guided-practice-1": {
+    "display_name": ""
+  },
+  "contagion-pilot": {
+    "display_name": ""
+  },
+  "contagion-pilot-1": {
+    "display_name": ""
+  },
+  "counting-csc": {
+    "display_name": "",
+    "description": ""
+  },
+  "course-e-2018": {
+    "display_name": ""
+  },
+  "course-f-2018": {
+    "display_name": ""
+  },
+  "course1": {
+    "display_name": "Curso 1",
+    "description": ""
+  },
+  "course2": {
+    "display_name": "Curso 2",
+    "description": ""
+  },
+  "course3": {
+    "display_name": "Curso 3",
+    "description": ""
+  },
+  "course4": {
+    "display_name": "Curso 4",
+    "description": ""
+  },
+  "course4pre": {
+    "display_name": ""
+  },
+  "coursea": {
+    "display_name": "Fundamentos da CC: Curso A",
+    "description": ""
+  },
+  "coursea-draft": {
+    "display_name": ""
+  },
+  "courseb": {
+    "display_name": "Fundamentos da CC: Curso B",
+    "description": ""
+  },
+  "courseb-draft": {
+    "display_name": ""
+  },
+  "coursec": {
+    "display_name": "Fundamentos da CC: Curso C",
+    "description": ""
+  },
+  "coursec-draft": {
+    "display_name": ""
+  },
+  "coursec-maker": {
+    "display_name": ""
+  },
+  "coursec-maker-2024-pilot": {
+    "display_name": ""
+  },
+  "coursec-maker-pilot": {
+    "display_name": ""
+  },
+  "coursed": {
+    "display_name": "Fundamentos da CC: Curso D",
+    "description": ""
+  },
+  "coursed-draft": {
+    "display_name": ""
+  },
+  "coursed-maker": {
+    "display_name": ""
+  },
+  "coursed-maker-2024-pilot": {
+    "display_name": ""
+  },
+  "coursed-maker-pilot": {
+    "display_name": ""
+  },
+  "coursed-ramp": {
+    "display_name": ""
+  },
+  "coursee": {
+    "display_name": "Fundamentos da CC: Curso E",
+    "description": ""
+  },
+  "coursee-draft": {
+    "display_name": ""
+  },
+  "coursee-maker": {
+    "display_name": ""
+  },
+  "coursee-ramp": {
+    "display_name": "percurso"
+  },
+  "coursef": {
+    "display_name": "Fundamentos da CC: Curso F",
+    "description": ""
+  },
+  "coursef-2022-pilot": {
+    "display_name": ""
+  },
+  "coursef-draft": {
+    "display_name": ""
+  },
+  "coursef-maker": {
+    "display_name": ""
+  },
+  "coursef-ramp": {
+    "display_name": ""
+  },
+  "craft17": {
+    "display_name": ""
+  },
+  "craft17-kiki": {
+    "display_name": ""
+  },
+  "craft18": {
+    "display_name": ""
+  },
+  "creativity-with-ai": {
+    "display_name": ""
+  },
+  "creativity-with-ai-playground": {
+    "display_name": ""
+  },
+  "cs-discoveries-deeper-learning-2019---2020": {
+    "display_name": ""
+  },
+  "cs-discoveries-deeper-learning-2021": {
+    "display_name": ""
+  },
+  "cs-discoveries-facilitator-in-training": {
+    "display_name": ""
+  },
+  "cs-discoveries-facilitator-in-training-2018-2019": {
+    "display_name": ""
+  },
+  "cs-discoveries-facilitators-in-training-2018-2019": {
+    "display_name": ""
+  },
+  "cs-discoveries-teachercon-novice": {
+    "display_name": ""
+  },
+  "cs-discoviers-teachercon-novice": {
+    "display_name": ""
+  },
+  "cs-in-algebra-legacy": {
+    "display_name": ""
+  },
+  "cs-in-algebra-support": {
+    "display_name": ""
+  },
+  "cs-in-science": {
+    "display_name": ""
+  },
+  "cs-in-science-legacy": {
+    "display_name": ""
+  },
+  "cs-in-science-support": {
+    "display_name": ""
+  },
+  "cs-principles-curriculum-training-for-facilitators": {
+    "display_name": ""
+  },
+  "cs-principles-deeper-learning-2019---2020": {
+    "display_name": ""
+  },
+  "cs-principles-deeper-learning-2021": {
+    "display_name": ""
+  },
+  "cs-principles-facilitator-in-training": {
+    "display_name": ""
+  },
+  "cs-principles-facilitator-in-training-2018-2019": {
+    "display_name": ""
+  },
+  "cs-principles-facilitators-in-training-2018-2019": {
+    "display_name": ""
+  },
+  "cs-principles-support": {
+    "display_name": ""
+  },
+  "cs-principles-teachercon-novice": {
+    "display_name": ""
+  },
+  "cs4all-invasive-species": {
+    "display_name": ""
+  },
+  "csa": {
+    "display_name": "",
+    "description": ""
+  },
+  "csa-alt": {
+    "display_name": "",
+    "description": ""
+  },
+  "csa-async": {
+    "display_name": ""
+  },
+  "csa-backpack-2022": {
+    "display_name": ""
+  },
+  "csa-celebrity-lab": {
+    "display_name": "",
+    "description": ""
+  },
+  "csa-collegeboard-labs": {
+    "display_name": "",
+    "description": ""
+  },
+  "csa-data-lab": {
+    "display_name": "",
+    "description": ""
+  },
+  "csa-draft-pl": {
+    "display_name": ""
+  },
+  "csa-examples-21": {
+    "display_name": ""
+  },
+  "csa-examples-22": {
+    "display_name": ""
+  },
+  "csa-frq-practice": {
+    "display_name": ""
+  },
+  "csa-frq-practice-2019": {
+    "display_name": ""
+  },
+  "csa-frq-practice-2021": {
+    "display_name": ""
+  },
+  "csa-frq-practice-2022": {
+    "display_name": ""
+  },
+  "csa-frq-practice-2023": {
+    "display_name": ""
+  },
+  "csa-frq-practice-pre2019": {
+    "display_name": ""
+  },
+  "csa-labs": {
+    "display_name": ""
+  },
+  "csa-pilot": {
+    "display_name": ""
+  },
+  "csa-pilot-extra": {
+    "display_name": ""
+  },
+  "csa-pilot-facilitator": {
+    "display_name": ""
+  },
+  "csa-pl-standalone-code-2022": {
+    "display_name": ""
+  },
+  "csa-preview": {
+    "display_name": ""
+  },
+  "csa-self-paced-pl": {
+    "display_name": "Navegação pelo Code.org para professores-piloto do CSA"
+  },
+  "csa-software-engineering": {
+    "display_name": "",
+    "description": ""
+  },
+  "csa-u6-dev": {
+    "display_name": ""
+  },
+  "csa-u7-dev": {
+    "display_name": ""
+  },
+  "csa-u8-dev": {
+    "display_name": "csa-u8-dev"
+  },
+  "csa-validation-pilot": {
+    "display_name": ""
+  },
+  "csa-videos": {
+    "display_name": ""
+  },
+  "csa1-2022-exemplars": {
+    "display_name": ""
+  },
+  "csa1-exemplars": {
+    "display_name": ""
+  },
+  "csa2-2022-exemplars": {
+    "display_name": ""
+  },
+  "csa2-exemplars": {
+    "display_name": ""
+  },
+  "csa3-exemplars": {
+    "display_name": ""
+  },
+  "csa4-exemplars": {
+    "display_name": ""
+  },
+  "csa5-exemplars": {
+    "display_name": "csa5-exemplars"
+  },
+  "csa6-exemplars": {
+    "display_name": ""
+  },
+  "csa7-exemplars": {
+    "display_name": ""
+  },
+  "csa8-exemplars": {
+    "display_name": ""
+  },
+  "csaif-preview": {
+    "display_name": ""
+  },
+  "csc-adaptations": {
+    "display_name": "",
+    "description": ""
+  },
+  "csc-bookcover": {
+    "display_name": ""
+  },
+  "csc-bookcovers": {
+    "display_name": "",
+    "description": ""
+  },
+  "csc-ecosystems": {
+    "display_name": "",
+    "description": ""
+  },
+  "csc-ecosystems-1": {
+    "display_name": ""
+  },
+  "csc-fables": {
+    "display_name": ""
+  },
+  "csc-function-machines-pilot": {
+    "display_name": ""
+  },
+  "csc-landmarks-pilot": {
+    "display_name": ""
+  },
+  "csc-mappinglandmarks": {
+    "display_name": "",
+    "description": ""
+  },
+  "csc-particles": {
+    "display_name": ""
+  },
+  "csc-pilot-2022-ecosystems": {
+    "display_name": ""
+  },
+  "csc-pilot-2022-fables": {
+    "display_name": ""
+  },
+  "csc-pilot-2022-starquilts": {
+    "display_name": ""
+  },
+  "csc-pilot-2022-timecapsule": {
+    "display_name": ""
+  },
+  "csc-pilot-fa2022-ecosystem": {
+    "display_name": ""
+  },
+  "csc-pilot-fa2022-particles": {
+    "display_name": ""
+  },
+  "csc-pilot-fa2022-timecapsule": {
+    "display_name": ""
+  },
+  "csc-starquilts": {
+    "display_name": "",
+    "description": ""
+  },
+  "csc-timecapsule": {
+    "display_name": "",
+    "description": ""
+  },
+  "csd": {
+    "display_name": "Descobertas da Ciência da Computação",
+    "description": ""
+  },
+  "csd-ayw1-debugging": {
+    "display_name": ""
+  },
+  "csd-bugs": {
+    "display_name": ""
+  },
+  "csd-playground": {
+    "display_name": ""
+  },
+  "csd-post-survey": {
+    "display_name": "CSD pesquisa pós-curso de estudantes ('18'19)"
+  },
+  "csd-programming-with-music-lab-2025-pilot": {
+    "display_name": ""
+  },
+  "csd-sample-online": {
+    "display_name": ""
+  },
+  "csd-summer-puertorico-2024": {
+    "display_name": ""
+  },
+  "csd-test-saving-state": {
+    "display_name": ""
+  },
+  "csd-tests": {
+    "display_name": ""
+  },
+  "csd-videos": {
+    "display_name": ""
+  },
+  "csd-web-dev-beta-2024": {
+    "display_name": ""
+  },
+  "csd1": {
+    "display_name": ""
+  },
+  "csd1-old": {
+    "display_name": ""
+  },
+  "csd2": {
+    "display_name": ""
+  },
+  "csd2-old": {
+    "display_name": ""
+  },
+  "csd2-projects-temp": {
+    "display_name": ""
+  },
+  "csd2-virtual": {
+    "display_name": ""
+  },
+  "csd3": {
+    "display_name": ""
+  },
+  "csd3-1819draft": {
+    "display_name": ""
+  },
+  "csd3-old": {
+    "display_name": ""
+  },
+  "csd3-virtual": {
+    "display_name": "Introdução ao Laboratório de Jogos no ritmo de cada aluno",
+    "description": "Siga seu próprio ritmo nesta introdução ao nosso ambiente de Game Lab enquanto programa animações, arte interativa e jogos."
+  },
+  "csd4": {
+    "display_name": ""
+  },
+  "csd4-draft": {
+    "display_name": ""
+  },
+  "csd4-old": {
+    "display_name": ""
+  },
+  "csd4-preview-2021": {
+    "display_name": ""
+  },
+  "csd4-preview-2021-1": {
+    "display_name": ""
+  },
+  "csd5": {
+    "display_name": ""
+  },
+  "csd5-draft": {
+    "display_name": ""
+  },
+  "csd5-old": {
+    "display_name": ""
+  },
+  "csd5-preview-2021": {
+    "display_name": ""
+  },
+  "csd5-preview-2021-1": {
+    "display_name": ""
+  },
+  "csd6": {
+    "display_name": ""
+  },
+  "csd6-draft": {
+    "display_name": ""
+  },
+  "csd6-old": {
+    "display_name": ""
+  },
+  "csd6-pilot": {
+    "display_name": ""
+  },
+  "csd6-projects": {
+    "display_name": ""
+  },
+  "csd7": {
+    "display_name": ""
+  },
+  "csdgraveyard": {
+    "display_name": ""
+  },
+  "csf-2021-pilot": {
+    "display_name": ""
+  },
+  "csf-2021-pilot-1": {
+    "display_name": ""
+  },
+  "csf-pilot": {
+    "display_name": ""
+  },
+  "csf-sandbox": {
+    "display_name": ""
+  },
+  "csf-secret-sample": {
+    "display_name": ""
+  },
+  "csf-secret-sample-story": {
+    "display_name": ""
+  },
+  "csf2harvey": {
+    "display_name": ""
+  },
+  "csl-vn": {
+    "display_name": ""
+  },
+  "csp": {
+    "display_name": "Princípios da ciência da computação",
+    "description": ""
+  },
+  "csp-ap": {
+    "display_name": ""
+  },
+  "csp-ca-a": {
+    "display_name": ""
+  },
+  "csp-exam": {
+    "display_name": ""
+  },
+  "csp-mid-survey": {
+    "display_name": "CSP Pesquisa semestral de estudantes"
+  },
+  "csp-online-test": {
+    "display_name": ""
+  },
+  "csp-playground": {
+    "display_name": ""
+  },
+  "csp-pre-survey": {
+    "display_name": ""
+  },
+  "csp-support": {
+    "display_name": ""
+  },
+  "csp3-recovery": {
+    "display_name": ""
+  },
+  "csp3-research-mxghyt": {
+    "display_name": ""
+  },
+  "csp3-staging": {
+    "display_name": ""
+  },
+  "csp3-virtual": {
+    "display_name": "",
+    "description": "Desbloqueie a capacidade de criar aplicativos ricos e interativos com JavaScript no App Lab!"
+  },
+  "csp5-virtual": {
+    "display_name": "Programação definida por eventos no Laboratório de Aplicativos",
+    "description": ""
+  },
+  "csp5-virtual-part2": {
+    "display_name": ""
+  },
+  "csp6": {
+    "display_name": ""
+  },
+  "cspassessment": {
+    "display_name": ""
+  },
+  "cspexam1-mwu7ildym9": {
+    "display_name": ""
+  },
+  "cspexam2-akwgah1ac5": {
+    "display_name": ""
+  },
+  "csplessonsamples": {
+    "display_name": ""
+  },
+  "cspoptional": {
+    "display_name": ""
+  },
+  "cspunit1": {
+    "display_name": ""
+  },
+  "cspunit1-support": {
+    "display_name": ""
+  },
+  "cspunit1-support-test": {
+    "display_name": ""
+  },
+  "cspunit2": {
+    "display_name": ""
+  },
+  "cspunit3": {
+    "display_name": ""
+  },
+  "cspunit3temp": {
+    "display_name": ""
+  },
+  "cspunit4": {
+    "display_name": ""
+  },
+  "cspunit4draft": {
+    "display_name": ""
+  },
+  "cspunit5": {
+    "display_name": ""
+  },
+  "cspunit6": {
+    "display_name": ""
+  },
+  "cspunit6draft": {
+    "display_name": ""
+  },
+  "curriculum-sandbox-levels": {
+    "display_name": "níveis curriculares e sandbox"
+  },
+  "customizing-llms": {
+    "display_name": "",
+    "description": ""
+  },
+  "customizing-llms-latm-pilot": {
+    "display_name": ""
+  },
+  "cybersecurity-and-global-impacts": {
+    "display_name": "Cibersegurança e Impactos Globais",
+    "description": ""
+  },
+  "dan-test": {
+    "display_name": ""
+  },
+  "dance": {
+    "display_name": "Festa dançante",
+    "description": ""
+  },
+  "dance-2019": {
+    "display_name": "",
+    "description": ""
+  },
+  "dance-ai": {
+    "display_name": "Festa dançante: edição IA",
+    "description": ""
+  },
+  "dance-draft": {
+    "display_name": ""
+  },
+  "dance-extras": {
+    "display_name": "Continue Dançando (2018)",
+    "description": ""
+  },
+  "dance-extras-2019": {
+    "display_name": "",
+    "description": ""
+  },
+  "dance-extras-gallery": {
+    "display_name": ""
+  },
+  "dance-low": {
+    "display_name": ""
+  },
+  "dance-unplugged": {
+    "display_name": "Festa de dança desconectada",
+    "description": ""
+  },
+  "dani-june-2020-test": {
+    "display_name": ""
+  },
+  "dani-test": {
+    "display_name": ""
+  },
+  "data-science": {
+    "display_name": "",
+    "description": ""
+  },
+  "data-science-2024-pilot": {
+    "display_name": ""
+  },
+  "data-science-beta": {
+    "display_name": ""
+  },
+  "data-science-playground": {
+    "display_name": ""
+  },
+  "data-science-with-python-pilot": {
+    "display_name": ""
+  },
+  "data-society": {
+    "display_name": "",
+    "description": ""
+  },
+  "deepdive-debugging": {
+    "display_name": "Lições de depuração para educadores"
+  },
+  "default": {
+    "display_name": ""
+  },
+  "denny-science": {
+    "display_name": ""
+  },
+  "denny-science-8": {
+    "display_name": ""
+  },
+  "denny-science-copy": {
+    "display_name": ""
+  },
+  "design-process": {
+    "display_name": "O Processo de Design",
+    "description": ""
+  },
+  "devices": {
+    "display_name": "Criação de aplicativos com dispositivos (Playground de Circuitos)",
+    "description": ""
+  },
+  "dlp-core": {
+    "display_name": ""
+  },
+  "dlp-csd-mod4": {
+    "display_name": ""
+  },
+  "dlp-csp-mod4": {
+    "display_name": ""
+  },
+  "draft-hoc-dp": {
+    "display_name": ""
+  },
+  "draft-hoc-dp-2": {
+    "display_name": ""
+  },
+  "draft-hoc-dp-2-": {
+    "display_name": ""
+  },
+  "draft-hoc-dp-2-a": {
+    "display_name": ""
+  },
+  "draft-hoc-dp-2-b": {
+    "display_name": ""
+  },
+  "drafting": {
+    "display_name": ""
+  },
+  "duino": {
+    "display_name": ""
+  },
+  "e-f-ramp": {
+    "display_name": ""
+  },
+  "ecs-support": {
+    "display_name": ""
+  },
+  "ecs-support-legacy": {
+    "display_name": ""
+  },
+  "edit-code": {
+    "display_name": "Edite o código"
+  },
+  "edit-code-1": {
+    "display_name": ""
+  },
+  "elem-game-design": {
+    "display_name": ""
+  },
+  "elementaryai": {
+    "display_name": "",
+    "description": ""
+  },
+  "emma": {
+    "display_name": ""
+  },
+  "emmas-playground": {
+    "display_name": ""
+  },
+  "equity-support": {
+    "display_name": ""
+  },
+  "events": {
+    "display_name": ""
+  },
+  "explore-data-1": {
+    "display_name": "",
+    "description": ""
+  },
+  "exploring-gen-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "express": {
+    "display_name": "",
+    "description": ""
+  },
+  "ey-ecosystems": {
+    "display_name": ""
+  },
+  "faciliators-ea-pl-python": {
+    "display_name": ""
+  },
+  "facilitator-access-2-csaif": {
+    "display_name": ""
+  },
+  "facilitator-access-csaif": {
+    "display_name": ""
+  },
+  "facilitator-onboarding": {
+    "display_name": "Integração de facilitadores"
+  },
+  "facilitator-training": {
+    "display_name": "",
+    "description": ""
+  },
+  "facilitators-in-training-summer-2019": {
+    "display_name": ""
+  },
+  "facilitators-in-training-summer-reflections-2019": {
+    "display_name": ""
+  },
+  "fancygeometry-pilot": {
+    "display_name": ""
+  },
+  "fit-weekend-in-person": {
+    "display_name": ""
+  },
+  "fit2019-apprentice": {
+    "display_name": "Workshop de Reflexões para Aprendizes de Verão 2019"
+  },
+  "fit2019-apprentice-1": {
+    "display_name": ""
+  },
+  "fit2019-apprentice-old": {
+    "display_name": ""
+  },
+  "flappy": {
+    "display_name": "Código do Flappy bird",
+    "description": ""
+  },
+  "flappy-impact-study": {
+    "display_name": ""
+  },
+  "fmscsd3preview": {
+    "display_name": ""
+  },
+  "focus-on-coding": {
+    "display_name": "",
+    "description": ""
+  },
+  "focus-on-creativity": {
+    "display_name": "",
+    "description": ""
+  },
+  "focus-on-data": {
+    "display_name": "",
+    "description": ""
+  },
+  "focus-on-design-with-purpose": {
+    "display_name": "",
+    "description": ""
+  },
+  "focus-on-hardware": {
+    "display_name": "",
+    "description": ""
+  },
+  "focus-on-impact-in-society": {
+    "display_name": "",
+    "description": ""
+  },
+  "for-screenshots-only": {
+    "display_name": ""
+  },
+  "foundations-gen-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "foundations-generative-ai-unplugged": {
+    "display_name": "",
+    "description": ""
+  },
+  "foundations-of-ai-programming": {
+    "display_name": "",
+    "description": ""
+  },
+  "foundations-of-ai-programming-tutor-pilot": {
+    "display_name": ""
+  },
+  "foundations-of-cs-beta": {
+    "display_name": "",
+    "description": ""
+  },
+  "frequency-analysis": {
+    "display_name": ""
+  },
+  "frozen": {
+    "display_name": "Programação com Anna e Elsa",
+    "description": ""
+  },
+  "frozen-2018": {
+    "display_name": ""
+  },
+  "frozen-2018-test": {
+    "display_name": ""
+  },
+  "frozen-2018-test-b": {
+    "display_name": ""
+  },
+  "gamelab": {
+    "display_name": ""
+  },
+  "gamelab-demo": {
+    "display_name": ""
+  },
+  "gamelab-hackathon": {
+    "display_name": ""
+  },
+  "gamelabprojects": {
+    "display_name": ""
+  },
+  "gen-ai-customizing-draft": {
+    "display_name": ""
+  },
+  "gen-ai-customizing-pilot-v1": {
+    "display_name": ""
+  },
+  "gen-ai-customizing-pilot-v2": {
+    "display_name": ""
+  },
+  "gen-ai-foudations-pilot-v1": {
+    "display_name": "",
+    "description": ""
+  },
+  "gen-ai-foundations-draft": {
+    "display_name": ""
+  },
+  "gen-ai-humanities": {
+    "display_name": "",
+    "description": ""
+  },
+  "gen-ai-spanish-test-a": {
+    "display_name": ""
+  },
+  "gen-ai-staging": {
+    "display_name": ""
+  },
+  "gen-ai-standalone": {
+    "display_name": ""
+  },
+  "genai-temp": {
+    "display_name": ""
+  },
+  "getting-started": {
+    "display_name": "",
+    "description": ""
+  },
+  "gettingstarted-k5": {
+    "display_name": ""
+  },
+  "glj-behavior-test": {
+    "display_name": ""
+  },
+  "grade2-maker": {
+    "display_name": ""
+  },
+  "grade3-maker": {
+    "display_name": ""
+  },
+  "grade4-maker": {
+    "display_name": ""
+  },
+  "grade5": {
+    "display_name": ""
+  },
+  "grade5-maker": {
+    "display_name": ""
+  },
+  "gumball": {
+    "display_name": "Laboratório do Gumball",
+    "description": ""
+  },
+  "haikubot-pilot": {
+    "display_name": ""
+  },
+  "halloween": {
+    "display_name": "Dia das bruxas"
+  },
+  "hello-world-animals": {
+    "display_name": "Olá, mundo: Animais",
+    "description": ""
+  },
+  "hello-world-batman": {
+    "display_name": ""
+  },
+  "hello-world-csc": {
+    "display_name": ""
+  },
+  "hello-world-emoji": {
+    "display_name": "Olá, Mundo: Emoji",
+    "description": ""
+  },
+  "hello-world-food": {
+    "display_name": "",
+    "description": ""
+  },
+  "hello-world-retro": {
+    "display_name": "\"Olá, mundo: Retrô",
+    "description": ""
+  },
+  "hello-world-soccer": {
+    "display_name": "Olá, mundo: Futebol",
+    "description": ""
+  },
+  "hello-world-space": {
+    "display_name": "Olá, Mundo: Espaço",
+    "description": ""
+  },
+  "hello-world-transformers-one": {
+    "display_name": ""
+  },
+  "hero": {
+    "display_name": "Minecraft: Jornada do Herói",
+    "description": ""
+  },
+  "hoai-dance-5": {
+    "display_name": ""
+  },
+  "hoai-dance-pilot1": {
+    "display_name": ""
+  },
+  "hoai-dance-pilot2-course": {
+    "display_name": ""
+  },
+  "hoai-dance-pilot3": {
+    "display_name": ""
+  },
+  "hoai-dance-pilot4": {
+    "display_name": ""
+  },
+  "hoai-pilot-6": {
+    "display_name": ""
+  },
+  "hoai-pilot-7": {
+    "display_name": ""
+  },
+  "hoai2025-dev": {
+    "display_name": ""
+  },
+  "hoc-amazon-poc": {
+    "display_name": ""
+  },
+  "hoc-dp-oct-beta": {
+    "display_name": ""
+  },
+  "hoc-dp-oct-beta-b": {
+    "display_name": ""
+  },
+  "hoc-encryption": {
+    "display_name": "Hora do Código - Encriptação Simples",
+    "description": ""
+  },
+  "hoc-impact-study": {
+    "display_name": ""
+  },
+  "hoc-music-ai-pilot": {
+    "display_name": ""
+  },
+  "hoc-music-ai-pilot-1": {
+    "display_name": ""
+  },
+  "hoc-music-ai-pilot-2": {
+    "display_name": ""
+  },
+  "hoc-music-ai-pilot-3": {
+    "display_name": ""
+  },
+  "hoc-music-ai-pilot-4": {
+    "display_name": ""
+  },
+  "hour-of-code": {
+    "display_name": ""
+  },
+  "hourofcode": {
+    "display_name": "Labirinto clássico",
+    "description": "Conheça os conceitos básicos da ciência da computação com os personagens do Angry Birds, Plants vs. Zombies e com o Scrat, da Era do Gelo!"
+  },
+  "how-ai-works": {
+    "display_name": "Como funciona a IA",
+    "description": ""
+  },
+  "iceage": {
+    "display_name": "Laboratório da Era do Gelo",
+    "description": ""
+  },
+  "idaho-digital-literacy": {
+    "display_name": "",
+    "description": ""
+  },
+  "infinity": {
+    "display_name": "Laboratório de jogos Disney Infinity",
+    "description": ""
+  },
+  "insights-from-data-and-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "interactive-games-animations": {
+    "display_name": "",
+    "description": ""
+  },
+  "intro-to-programming-playground": {
+    "display_name": ""
+  },
+  "intro-to-programming-python": {
+    "display_name": ""
+  },
+  "introduction-to-programming-in-music-lab-for-elementary": {
+    "display_name": ""
+  },
+  "jamila-sandbox": {
+    "display_name": ""
+  },
+  "jess-test-script": {
+    "display_name": ""
+  },
+  "jess-test-script-1": {
+    "display_name": ""
+  },
+  "jigsaw": {
+    "display_name": "Quebra-cabeça",
+    "description": ""
+  },
+  "joi-sandbox": {
+    "display_name": ""
+  },
+  "jr-test": {
+    "display_name": ""
+  },
+  "k1hoc2017": {
+    "display_name": ""
+  },
+  "k5-ai-data": {
+    "display_name": ""
+  },
+  "k5-maker-pilot": {
+    "display_name": ""
+  },
+  "k5-onlinepd": {
+    "display_name": "",
+    "description": ""
+  },
+  "k5-support": {
+    "display_name": ""
+  },
+  "k5-unplugged": {
+    "display_name": ""
+  },
+  "k5aisandbox": {
+    "display_name": ""
+  },
+  "k5concepts": {
+    "display_name": ""
+  },
+  "k5gamedesignsandbox": {
+    "display_name": ""
+  },
+  "kaitie-test-script": {
+    "display_name": "script de teste kaitie"
+  },
+  "katie-practice": {
+    "display_name": ""
+  },
+  "katies-playground": {
+    "display_name": ""
+  },
+  "kindertest": {
+    "display_name": ""
+  },
+  "kodea-pd-2021": {
+    "display_name": ""
+  },
+  "kt-test-1": {
+    "display_name": ""
+  },
+  "lesson-plan-feedback-v1": {
+    "display_name": ""
+  },
+  "lori-sandbox": {
+    "display_name": ""
+  },
+  "lorisandbox": {
+    "display_name": ""
+  },
+  "mc": {
+    "display_name": "Aventureiro de Minecraft",
+    "description": ""
+  },
+  "melissa-cloning-sandbox": {
+    "display_name": ""
+  },
+  "melissasandbox": {
+    "display_name": ""
+  },
+  "microbit": {
+    "display_name": "",
+    "description": ""
+  },
+  "microbit-temp": {
+    "display_name": ""
+  },
+  "microbitmakermodule": {
+    "display_name": "",
+    "description": ""
+  },
+  "mike-test": {
+    "display_name": ""
+  },
+  "minecraft": {
+    "display_name": "Designer de Minecraft",
+    "description": ""
+  },
+  "mix-move-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "mix-move-ai-educators": {
+    "display_name": ""
+  },
+  "ml-playground": {
+    "display_name": "ml-playground"
+  },
+  "moneppo-1": {
+    "display_name": ""
+  },
+  "mt-playground": {
+    "display_name": ""
+  },
+  "music-accessibility": {
+    "display_name": ""
+  },
+  "music-ai-2024": {
+    "display_name": ""
+  },
+  "music-extras": {
+    "display_name": ""
+  },
+  "music-intro": {
+    "display_name": ""
+  },
+  "music-intro-elementary": {
+    "display_name": ""
+  },
+  "music-jam": {
+    "display_name": "Music Lab: sessão de composição musical",
+    "description": ""
+  },
+  "music-keyboard-accessibility": {
+    "display_name": ""
+  },
+  "music-keyboard-navigation-onboarding": {
+    "display_name": ""
+  },
+  "music-lab-advanced-model-sandbox": {
+    "display_name": ""
+  },
+  "music-onboard": {
+    "display_name": ""
+  },
+  "music-pilot-gj": {
+    "display_name": ""
+  },
+  "music-tutorial-2024": {
+    "display_name": "Tutorial do Music Lab",
+    "description": "Nesta envolvente lição, os alunos utilizam o Music Lab para desenvolver suas competências em codificação, compor músicas e se conectar à tecnologia com criatividade."
+  },
+  "musiclab": {
+    "display_name": ""
+  },
+  "musiclab-instructions-bash": {
+    "display_name": ""
+  },
+  "musiclab-pdx-test": {
+    "display_name": ""
+  },
+  "musiclab-pilot": {
+    "display_name": ""
+  },
+  "net-int": {
+    "display_name": ""
+  },
+  "netsim": {
+    "display_name": ""
+  },
+  "networks-and-internet-playground": {
+    "display_name": ""
+  },
+  "networks-and-the-internet": {
+    "display_name": ""
+  },
+  "nevada-standards-aligned-fifth-grade": {
+    "display_name": ""
+  },
+  "nevada-standards-aligned-fifth-grade-2023": {
+    "display_name": ""
+  },
+  "nevada-standards-aligned-first-grade": {
+    "display_name": ""
+  },
+  "nevada-standards-aligned-fourth-grade": {
+    "display_name": ""
+  },
+  "nevada-standards-aligned-kindergarten": {
+    "display_name": ""
+  },
+  "nevada-standards-aligned-second-grade": {
+    "display_name": ""
+  },
+  "nevada-standards-aligned-third-grade": {
+    "display_name": ""
+  },
+  "new-d": {
+    "display_name": ""
+  },
+  "new-e": {
+    "display_name": ""
+  },
+  "new-express": {
+    "display_name": ""
+  },
+  "new-f": {
+    "display_name": ""
+  },
+  "new-stages-sept-2017": {
+    "display_name": ""
+  },
+  "none-none": {
+    "display_name": ""
+  },
+  "novice-view": {
+    "display_name": ""
+  },
+  "oceans": {
+    "display_name": "IA para oceanos",
+    "description": ""
+  },
+  "odometer": {
+    "display_name": ""
+  },
+  "original-allthelessonplans-course": {
+    "display_name": ""
+  },
+  "original-alltheselfpacedplthings-course": {
+    "display_name": ""
+  },
+  "original-allthethings-course": {
+    "display_name": ""
+  },
+  "original-allthettsthings-course": {
+    "display_name": ""
+  },
+  "other-plc-course": {
+    "display_name": ""
+  },
+  "outbreak": {
+    "display_name": "Simulador de Epidemia",
+    "description": ""
+  },
+  "outbreak-csc": {
+    "display_name": "Epidemia"
+  },
+  "outbreak-module": {
+    "display_name": ""
+  },
+  "outbreakmodule": {
+    "display_name": ""
+  },
+  "peru": {
+    "display_name": ""
+  },
+  "petgame": {
+    "display_name": ""
+  },
+  "physcomp-temp": {
+    "display_name": ""
+  },
+  "pilot-coursec-maker-2024": {
+    "display_name": ""
+  },
+  "pilot-coursed-maker-2024": {
+    "display_name": ""
+  },
+  "pilot-coursee-maker-2024": {
+    "display_name": ""
+  },
+  "pilot-coursef-maker-2024": {
+    "display_name": ""
+  },
+  "pilot-elem-music-lab": {
+    "display_name": ""
+  },
+  "pilot-k5-ai": {
+    "display_name": ""
+  },
+  "pilot-k5-game-design": {
+    "display_name": ""
+  },
+  "pilot-pl-teaching-k5-music-lab": {
+    "display_name": ""
+  },
+  "pilot5": {
+    "display_name": ""
+  },
+  "pixelation": {
+    "display_name": "Pixelização",
+    "description": ""
+  },
+  "pl-csd-bugs": {
+    "display_name": ""
+  },
+  "pl-csd-summer": {
+    "display_name": ""
+  },
+  "pl-playground": {
+    "display_name": ""
+  },
+  "pl-sandbox-aif-sem-2": {
+    "display_name": ""
+  },
+  "pl-team-design-guide": {
+    "display_name": ""
+  },
+  "playground": {
+    "display_name": ""
+  },
+  "playlab": {
+    "display_name": "Laboratório",
+    "description": ""
+  },
+  "plc-bugbash-course": {
+    "display_name": ""
+  },
+  "pluralsight": {
+    "display_name": ""
+  },
+  "poem-art": {
+    "display_name": "Arte Poética",
+    "description": ""
+  },
+  "poembot": {
+    "display_name": ""
+  },
+  "poembot-hoc": {
+    "display_name": ""
+  },
+  "poembot-springforum21": {
+    "display_name": ""
+  },
+  "poemmaker": {
+    "display_name": ""
+  },
+  "poetry": {
+    "display_name": "Codificação com Poesia",
+    "description": ""
+  },
+  "poetry-hoc3": {
+    "display_name": "poetry-hoc3"
+  },
+  "poster": {
+    "display_name": ""
+  },
+  "poster-1": {
+    "display_name": ""
+  },
+  "poster-draft": {
+    "display_name": ""
+  },
+  "poster-experiment": {
+    "display_name": ""
+  },
+  "pre-express": {
+    "display_name": "",
+    "description": ""
+  },
+  "problem-solving-computing": {
+    "display_name": "",
+    "description": ""
+  },
+  "problem-solving-with-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "programming-fundamentals": {
+    "display_name": ""
+  },
+  "programming-fundamentals-aitutor": {
+    "display_name": ""
+  },
+  "programming-with-music-lab": {
+    "display_name": "",
+    "description": ""
+  },
+  "programming-with-music-lab-playground": {
+    "display_name": ""
+  },
+  "public-key-cryptography": {
+    "display_name": ""
+  },
+  "pwc": {
+    "display_name": ""
+  },
+  "python-adlibs": {
+    "display_name": ""
+  },
+  "python-madlibs": {
+    "display_name": ""
+  },
+  "rbo-reference": {
+    "display_name": "referência robóloga"
+  },
+  "removed19": {
+    "display_name": ""
+  },
+  "sandbox-coding-with-ai": {
+    "display_name": ""
+  },
+  "sandbox-csaif-pl": {
+    "display_name": ""
+  },
+  "sandbox-csf": {
+    "display_name": ""
+  },
+  "sandbox-data-science-pl": {
+    "display_name": ""
+  },
+  "sandbox-hoai-pl": {
+    "display_name": ""
+  },
+  "sandbox-java-pl": {
+    "display_name": ""
+  },
+  "sandbox-pl-cv": {
+    "display_name": ""
+  },
+  "sb-chardev-v1": {
+    "display_name": ""
+  },
+  "sb-pt-cont": {
+    "display_name": ""
+  },
+  "sb-pt-exp": {
+    "display_name": ""
+  },
+  "sconyers": {
+    "display_name": ""
+  },
+  "seesaw-adaptations": {
+    "display_name": ""
+  },
+  "self-paced-exploring-gen-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-foundations-cs": {
+    "display_name": ""
+  },
+  "self-paced-gen-ai": {
+    "display_name": ""
+  },
+  "self-paced-pl-ai-101": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-ai-districts": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-ai-foundations": {
+    "display_name": ""
+  },
+  "self-paced-pl-aiml": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-coding-with-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-computer-vision": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-computer-vision-2024": {
+    "display_name": ""
+  },
+  "self-paced-pl-csa": {
+    "display_name": ""
+  },
+  "self-paced-pl-csc": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-csd": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-csd-2021": {
+    "display_name": ""
+  },
+  "self-paced-pl-csd-unit1": {
+    "display_name": ""
+  },
+  "self-paced-pl-csd-unit2": {
+    "display_name": "Ensino de desenvolvimento via internet"
+  },
+  "self-paced-pl-csd-unit3": {
+    "display_name": ""
+  },
+  "self-paced-pl-csd-unit4": {
+    "display_name": ""
+  },
+  "self-paced-pl-csd-unit5": {
+    "display_name": ""
+  },
+  "self-paced-pl-csd5": {
+    "display_name": ""
+  },
+  "self-paced-pl-csd6-2021": {
+    "display_name": ""
+  },
+  "self-paced-pl-csd7-2021": {
+    "display_name": ""
+  },
+  "self-paced-pl-csd8-2021": {
+    "display_name": ""
+  },
+  "self-paced-pl-csp": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-csp-2021": {
+    "display_name": ""
+  },
+  "self-paced-pl-equitymodule": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-k5": {
+    "display_name": "",
+    "description": ""
+  },
+  "self-paced-pl-microbit": {
+    "display_name": ""
+  },
+  "self-paced-pl-physical-computing": {
+    "display_name": ""
+  },
+  "self-paced-pl-teaching-computer-science-discoveries-music-lab": {
+    "display_name": "",
+    "description": ""
+  },
+  "soccer": {
+    "display_name": "futebol"
+  },
+  "special-fun": {
+    "display_name": ""
+  },
+  "specialseries": {
+    "display_name": ""
+  },
+  "spelling-bee": {
+    "display_name": "",
+    "description": ""
+  },
+  "sports": {
+    "display_name": "Codifique seu próprio jogo esportivo",
+    "description": ""
+  },
+  "spritelab": {
+    "display_name": ""
+  },
+  "spritelab-ee": {
+    "display_name": ""
+  },
+  "spritelab-simple": {
+    "display_name": ""
+  },
+  "spritelab-validated": {
+    "display_name": ""
+  },
+  "starwars": {
+    "display_name": "Star Wars: Construa uma galáxia com a programação (JavaScript)",
+    "description": ""
+  },
+  "starwarsblocks": {
+    "display_name": "Star Wars: Construindo uma Galáxia com Código (Blockly)",
+    "description": ""
+  },
+  "step": {
+    "display_name": "passo"
+  },
+  "subgoal-labels-opt-in": {
+    "display_name": ""
+  },
+  "subgoals-assessment-staging": {
+    "display_name": ""
+  },
+  "teachercon": {
+    "display_name": ""
+  },
+  "teaching-ai-foundations": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-ai-foundations-semester2": {
+    "display_name": ""
+  },
+  "teaching-ai-powered-theats-and-defenses": {
+    "display_name": ""
+  },
+  "teaching-ai-systems-that-power-it": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-coding-with-music": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-csd-aiml": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-csd-microbit": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-csd-physical-computing": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-csd-unit1": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-csd-unit2": {
+    "display_name": "Ensino de desenvolvimento via internet",
+    "description": ""
+  },
+  "teaching-csd-unit3": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-csd-unit4": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-csd-unit5": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-csf": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-cyber-and-global-impacts": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-data-science-pilot": {
+    "display_name": ""
+  },
+  "teaching-exp-gen-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-fabric-of-internet": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-foundations-ai-programming": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-insights-from-data-and-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-intro-java": {
+    "display_name": "",
+    "description": ""
+  },
+  "teaching-k5-music-lab": {
+    "display_name": ""
+  },
+  "teaching-problem-solving-with-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "tess-modular": {
+    "display_name": ""
+  },
+  "tess-modularity": {
+    "display_name": ""
+  },
+  "tess-test-course": {
+    "display_name": ""
+  },
+  "tess-testing-coding-with-music": {
+    "display_name": ""
+  },
+  "tess-testing-focus-on-creativity": {
+    "display_name": ""
+  },
+  "tess-testing-problem-solving": {
+    "display_name": ""
+  },
+  "tesselementaryai": {
+    "display_name": ""
+  },
+  "tessnew": {
+    "display_name": ""
+  },
+  "tesspltest23": {
+    "display_name": ""
+  },
+  "tesstest921": {
+    "display_name": "tesstest921"
+  },
+  "tesstesting": {
+    "display_name": ""
+  },
+  "test--csp-online-teacher-support": {
+    "display_name": ""
+  },
+  "test-nv-coursea": {
+    "display_name": ""
+  },
+  "test-teaching-ap-cs-unit-1": {
+    "display_name": ""
+  },
+  "test-wednesday": {
+    "display_name": ""
+  },
+  "testing": {
+    "display_name": ""
+  },
+  "testing-digital-information": {
+    "display_name": ""
+  },
+  "testing-modular": {
+    "display_name": ""
+  },
+  "teststandard": {
+    "display_name": ""
+  },
+  "testtess": {
+    "display_name": ""
+  },
+  "text-compression": {
+    "display_name": "Compressão de texto",
+    "description": ""
+  },
+  "textbook": {
+    "display_name": ""
+  },
+  "the-fabric-of-the-internet-and-ai": {
+    "display_name": "",
+    "description": ""
+  },
+  "time4cs-control": {
+    "display_name": ""
+  },
+  "time4cs-experiment": {
+    "display_name": ""
+  },
+  "time4csdemo": {
+    "display_name": ""
+  },
+  "transferring-over": {
+    "display_name": ""
+  },
+  "tutorial-video---code-studio-puzzle-challenge": {
+    "display_name": ""
+  },
+  "ui-test-versioned-script": {
+    "display_name": ""
+  },
+  "usability": {
+    "display_name": ""
+  },
+  "valentine": {
+    "display_name": "namorado"
+  },
+  "vigenere": {
+    "display_name": ""
+  },
+  "virtual-holding-place": {
+    "display_name": ""
+  },
+  "virtual-pl-csa-summer": {
+    "display_name": ""
+  },
+  "virtual-pl-csd-summer": {
+    "display_name": ""
+  },
+  "virtual-pl-csp-summer": {
+    "display_name": ""
+  },
+  "virtual-pl-csp-summer-day1": {
+    "display_name": ""
+  },
+  "virustest": {
+    "display_name": ""
+  },
+  "vpl-csa": {
+    "display_name": ""
+  },
+  "vpl-csd": {
+    "display_name": ""
+  },
+  "vpl-csd-ayw-pilot": {
+    "display_name": ""
+  },
+  "vpl-csd-summer-ci": {
+    "display_name": ""
+  },
+  "vpl-csd-summer-pilot": {
+    "display_name": ""
+  },
+  "vpl-csd-summer-pilot-ci": {
+    "display_name": ""
+  },
+  "vpl-csp": {
+    "display_name": ""
+  },
+  "web-development": {
+    "display_name": "Desenvolvimento na Web",
+    "description": ""
+  },
+  "workshop-gamelab": {
+    "display_name": ""
+  },
+  "workshop-maker": {
+    "display_name": ""
+  },
+  "yaddayadda": {
+    "display_name": ""
+  }
+}

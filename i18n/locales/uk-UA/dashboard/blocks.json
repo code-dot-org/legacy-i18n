@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "створити новий спрайт {ANIMATION_NAME} у {LOCATION}"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "встановити розмір усіх спрайтів у значення {SIZE}",
+    "options": {
+      "SIZE": {
+        "0.50": "дуже маленький",
+        "0.75": "маленький",
+        "1.00": "середньо",
+        "2.00": "великий",
+        "3.00": ""
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "встановити для {SPRITE} розмір у значення {SIZE}",
+    "options": {
+      "SIZE": {
+        "0.50": "дуже маленький",
+        "0.75": "маленький",
+        "1.00": "середньо",
+        "2.00": "великий",
+        "3.00": ""
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": "{IMAGE}генерує ефект {VALUE}"
+  },
+  "Dancelab_alternateMoves": {
+    "text": "{GROUP} чергують кожні {N} \nтакти {MOVE1} та {MOVE2}",
+    "options": {
+      "GROUP": {
+        "sprites": "усі",
+        "\"ALIEN\"": "інопланетяни",
+        "\"BEAR\"": "ведмеді",
+        "\"CAT\"": "коти",
+        "\"DOG\"": "собаки",
+        "\"DUCK\"": "качки",
+        "\"FROG\"": "жаби",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананаси",
+        "\"ROBOT\"": "роботи",
+        "\"SHARK\"": "акули",
+        "\"SLOTH\"": "лінивці",
+        "\"UNICORN\"": "єдинороги"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Хвиля",
+        "MOVES.ClapHigh": "Плескання вгорі",
+        "MOVES.Dab": "Деб",
+        "MOVES.DoubleJam": "Подвійний вниз",
+        "MOVES.Drop": "Відпустити",
+        "MOVES.Floss": "Флосс",
+        "MOVES.Fresh": "Фреш",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Kick": "Зірка",
+        "MOVES.ThisOrThat": "Це або те",
+        "MOVES.Thriller": "Зомбі",
+        "MOVES.Rest": "Немає"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Хвиля",
+        "MOVES.ClapHigh": "Плескання вгорі",
+        "MOVES.Dab": "Деб",
+        "MOVES.DoubleJam": "Подвійний вниз",
+        "MOVES.Drop": "Відпустити",
+        "MOVES.Floss": "Флосс",
+        "MOVES.Fresh": "Фреш",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Kick": "Зірка",
+        "MOVES.ThisOrThat": "Це або те",
+        "MOVES.Thriller": "Зомбі",
+        "MOVES.Rest": "Немає"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "після {TIMESTAMP} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "такти",
+        "\"seconds\"": "секунди"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "після {TIMESTAMP} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "такти",
+        "\"seconds\"": "секунди"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "змінити {COLOR} {METHOD} на {AMOUNT}",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "відтінок",
+        "\"saturation\"": "насиченість",
+        "\"brightness\"": "яскравість"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "{GROUP} виконувати рух {MOVE} {DIR} постійно",
+    "options": {
+      "GROUP": {
+        "sprites": "усі",
+        "\"ALIEN\"": "інопланетяни",
+        "\"BEAR\"": "ведмеді",
+        "\"CAT\"": "коти",
+        "\"DOG\"": "собаки",
+        "\"DUCK\"": "качки",
+        "\"FROG\"": "жаби",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананаси",
+        "\"ROBOT\"": "роботи",
+        "\"SHARK\"": "акули",
+        "\"SLOTH\"": "лінивці",
+        "\"UNICORN\"": "єдинороги"
+      },
+      "MOVE": {
+        "\"next\"": "(Наступний)",
+        "\"prev\"": "(Попередній)",
+        "\"rand\"": "(Випадковий)",
+        "MOVES.Roll": "Хвиля",
+        "MOVES.ClapHigh": "Плескання вгорі",
+        "MOVES.Dab": "Деб",
+        "MOVES.DoubleJam": "Подвійний вниз",
+        "MOVES.Drop": "Відпустити",
+        "MOVES.Floss": "Флосс",
+        "MOVES.Fresh": "Фреш",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Kick": "Зірка",
+        "MOVES.ThisOrThat": "Це або те",
+        "MOVES.Thriller": "Зомбі",
+        "MOVES.Rest": "Немає"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "{GROUP} виконувати рух {MOVE} {DIR} постійно",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "коти",
+        "\"SLOTH\"": "лінивці"
+      },
+      "MOVE": {
+        "MOVES.Roll": "Хвиля",
+        "MOVES.ClapHigh": "Плескання вгорі",
+        "MOVES.Dab": "Деб",
+        "MOVES.DoubleJam": "Подвійний вниз",
+        "MOVES.Drop": "Відпустити",
+        "MOVES.Floss": "Флосс",
+        "MOVES.Fresh": "Фреш",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Kick": "Зірка",
+        "MOVES.ThisOrThat": "Це або те",
+        "MOVES.Thriller": "Зомбі",
+        "MOVES.Rest": "Немає",
+        "\"next\"": "(Наступний)",
+        "\"prev\"": "(Попередній)",
+        "\"rand\"": "(Випадковий)"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "{SPRITE} виконувати рух {MOVE} {DIR} постійно",
+    "options": {
+      "MOVE": {
+        "\"next\"": "(Наступний)",
+        "\"prev\"": "(Попередній)",
+        "\"rand\"": "(Випадковий)",
+        "MOVES.Roll": "Хвиля",
+        "MOVES.ClapHigh": "Плескання вгорі",
+        "MOVES.Dab": "Деб",
+        "MOVES.DoubleJam": "Подвійний вниз",
+        "MOVES.Drop": "Відпустити",
+        "MOVES.Floss": "Флосс",
+        "MOVES.Fresh": "Фреш",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Kick": "Зірка",
+        "MOVES.ThisOrThat": "Це або те",
+        "MOVES.Thriller": "Зомбі",
+        "MOVES.Rest": "Немає"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "змінити {SPRITE} {PROPERTY} на {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"width\"": "ширина",
+        "\"height\"": "висота",
+        "\"rotation\"": "поворот",
+        "\"x\"": "горизонтальне положення",
+        "\"y\"": "вертикальне положення"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "змінити {GROUP} {PROPERTY} на {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "усі",
+        "\"ALIEN\"": "інопланетяни",
+        "\"BEAR\"": "ведмеді",
+        "\"CAT\"": "коти",
+        "\"DOG\"": "собаки",
+        "\"DUCK\"": "качки",
+        "\"FROG\"": "жаби",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананаси",
+        "\"ROBOT\"": "роботи",
+        "\"SHARK\"": "акули",
+        "\"SLOTH\"": "лінивці",
+        "\"UNICORN\"": "єдинороги"
+      },
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"width\"": "ширина",
+        "\"height\"": "висота",
+        "\"rotation\"": "поворот",
+        "\"x\"": "горизонтальне положення",
+        "\"y\"": "вертикальне положення"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "{GROUP} виконують рух {MOVE} {DIR} один раз",
+    "options": {
+      "GROUP": {
+        "sprites": "усі",
+        "\"ALIEN\"": "інопланетяни",
+        "\"BEAR\"": "ведмеді",
+        "\"CAT\"": "коти",
+        "\"DOG\"": "собаки",
+        "\"DUCK\"": "качки",
+        "\"FROG\"": "жаби",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананаси",
+        "\"ROBOT\"": "роботи",
+        "\"SHARK\"": "акули",
+        "\"SLOTH\"": "лінивці",
+        "\"UNICORN\"": "єдинороги"
+      },
+      "MOVE": {
+        "\"rand\"": "(Випадковий)",
+        "MOVES.XBend": "Вигин",
+        "MOVES.Roll": "Хвиля",
+        "MOVES.XClapSide": "Плескання",
+        "MOVES.ClapHigh": "Плескання вгорі",
+        "MOVES.Dab": "Деб",
+        "MOVES.XFever": "Диско",
+        "MOVES.DoubleJam": "Подвійний вниз",
+        "MOVES.Drop": "Відпустити",
+        "MOVES.Floss": "Флосс",
+        "MOVES.Fresh": "Фреш",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.XHeadHips": "Голова + стегна",
+        "MOVES.XHop": "Стрибок",
+        "MOVES.XHighKick": "Удар",
+        "MOVES.XKnee": "Коліно",
+        "MOVES.XKneel": "На коліно",
+        "MOVES.XOle": "Оле",
+        "MOVES.XArmsSide": "Руки вбік",
+        "MOVES.XSlide": "Слайд",
+        "MOVES.Kick": "Зірка",
+        "MOVES.XArmsUp": "Руки вгору",
+        "MOVES.ThisOrThat": "Це або те",
+        "MOVES.Thriller": "Зомбі",
+        "MOVES.Rest": "Немає"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "{SPRITE} виконує рух {MOVE} {DIR} один раз",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "(Випадковий)",
+        "MOVES.XBend": "Вигин",
+        "MOVES.Roll": "Хвиля",
+        "MOVES.XClapSide": "Плескання",
+        "MOVES.ClapHigh": "Плескання вгорі",
+        "MOVES.Dab": "Деб",
+        "MOVES.XFever": "Диско",
+        "MOVES.DoubleJam": "Подвійний вниз",
+        "MOVES.Drop": "Відпустити",
+        "MOVES.Floss": "Флосс",
+        "MOVES.Fresh": "Фреш",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.XHeadHips": "Голова + стегна",
+        "MOVES.XHop": "Стрибок",
+        "MOVES.XHighKick": "Удар",
+        "MOVES.XKnee": "Коліно",
+        "MOVES.XKneel": "На коліно",
+        "MOVES.XOle": "Оле",
+        "MOVES.XArmsSide": "Руки вбік",
+        "MOVES.XSlide": "Слайд",
+        "MOVES.Kick": "Зірка",
+        "MOVES.XArmsUp": "Руки вгору",
+        "MOVES.ThisOrThat": "Це або те",
+        "MOVES.Thriller": "Зомбі",
+        "MOVES.Rest": "Немає"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "повторювати кожні {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "такти",
+        "\"seconds\"": "секунди"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "отримати {RANGE}",
+    "options": {
+      "RANGE": {
+        "\"low\"": "низькі тони",
+        "\"mid\"": "середні тони",
+        "\"high\"": "високі тони"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "поточний час {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "такти",
+        "\"seconds\"": "секунди"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "якщо {SPRITE} виконує рух {DANCE}\n{DO1} {DO2}",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "Плескання вгорі",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Dab": "Деб",
+        "MOVES.DoubleJam": "Подвійний вниз",
+        "MOVES.Drop": "Відпустити",
+        "MOVES.Floss": "Флосс",
+        "MOVES.Fresh": "Фреш",
+        "MOVES.Roll": "Хвиля",
+        "MOVES.Kick": "Зірка",
+        "MOVES.ThisOrThat": "Це або те",
+        "MOVES.Thriller": "Зомбі",
+        "MOVES.Rest": "Немає"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "{SPRITE} стрибає до {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "вгорі",
+        "{x: 200, y: 300}": "вниз",
+        "{x: 100, y: 200}": "ліворуч",
+        "{x: 300, y: 200}": "праворуч",
+        "{x: 200, y: 200}": "посередині",
+        "{x: 100, y: 100}": "верхній лівий кут",
+        "{x: 300, y: 100}": "верхній правий кут",
+        "{x: 100, y: 300}": "нижній лівий кут",
+        "{x: 300, y: 300}": "нижній правий кут",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "випадковий"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "стрибнути {GROUP} до {LOCATION}",
+    "options": {
+      "GROUP": {
+        "sprites": "усі",
+        "\"ALIEN\"": "інопланетяни",
+        "\"BEAR\"": "ведмеді",
+        "\"CAT\"": "коти",
+        "\"DOG\"": "собаки",
+        "\"DUCK\"": "качки",
+        "\"FROG\"": "жаби",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананаси",
+        "\"ROBOT\"": "роботи",
+        "\"SHARK\"": "акули",
+        "\"SLOTH\"": "лінивці",
+        "\"UNICORN\"": "єдинороги"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "вгорі",
+        "{x: 200, y: 300}": "вниз",
+        "{x: 100, y: 200}": "ліворуч",
+        "{x: 300, y: 200}": "праворуч",
+        "{x: 200, y: 200}": "посередині",
+        "{x: 100, y: 100}": "верхній лівий кут",
+        "{x: 300, y: 100}": "верхній правий кут",
+        "{x: 100, y: 300}": "нижній лівий кут",
+        "{x: 300, y: 300}": "нижній правий кут",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "випадковий"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "розмістити {GROUP} у формі {FORMAT}",
+    "options": {
+      "GROUP": {
+        "sprites": "усі",
+        "\"ALIEN\"": "інопланетяни",
+        "\"BEAR\"": "ведмеді",
+        "\"CAT\"": "коти",
+        "\"DOG\"": "собаки",
+        "\"DUCK\"": "качки",
+        "\"FROG\"": "жаби",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананаси",
+        "\"ROBOT\"": "роботи",
+        "\"SHARK\"": "акули",
+        "\"SLOTH\"": "лінивці",
+        "\"UNICORN\"": "єдинороги"
+      },
+      "FORMAT": {
+        "\"border\"": "рамка",
+        "\"inner\"": "внутрішній квадрат",
+        "\"diamond\"": "діамант",
+        "\"circle\"": "коло",
+        "\"grid\"": "сітка",
+        "\"top\"": "верхня шеренга",
+        "\"row\"": "клас",
+        "\"bottom\"": "нижня шеренга",
+        "\"left\"": "ліва колона",
+        "\"column\"": "колона",
+        "\"right\"": "права колона",
+        "\"x\"": "хрестик",
+        "\"plus\"": "плюс",
+        "\"spiral\"": "",
+        "\"infinity\"": "безконечна лінія",
+        "\"random\"": "випадковий"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "створити нового {COSTUME} в {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "інопланетянина",
+        "\"BEAR\"": "ведмідь",
+        "\"CAT\"": "кіт",
+        "\"DOG\"": "собаку",
+        "\"DUCK\"": "качку",
+        "\"FROG\"": "жаба",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананас",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "Акула",
+        "\"SLOTH\"": "лінивець",
+        "\"UNICORN\"": "єдиноріг"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "вгорі",
+        "{x: 200, y: 300}": "вниз",
+        "{x: 100, y: 200}": "ліворуч",
+        "{x: 300, y: 200}": "праворуч",
+        "{x: 200, y: 200}": "посередині",
+        "{x: 100, y: 100}": "верхній лівий кут",
+        "{x: 300, y: 100}": "верхній правий кут",
+        "{x: 100, y: 300}": "нижній лівий кут",
+        "{x: 300, y: 300}": "нижній правий кут",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "випадковий"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "створити новий {COSTUME}\nз іменем {NAME} розмістивши у {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "інопланетянина",
+        "\"BEAR\"": "ведмідь",
+        "\"CAT\"": "кіт",
+        "\"DOG\"": "собаку",
+        "\"DUCK\"": "качку",
+        "\"FROG\"": "жаба",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананас",
+        "\"ROBOT\"": "робот",
+        "\"SHARK\"": "Акула",
+        "\"SLOTH\"": "лінивець",
+        "\"UNICORN\"": "єдиноріг"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "вгорі",
+        "{x: 200, y: 300}": "вниз",
+        "{x: 100, y: 200}": "ліворуч",
+        "{x: 300, y: 200}": "праворуч",
+        "{x: 200, y: 200}": "посередині",
+        "{x: 100, y: 100}": "верхній лівий кут",
+        "{x: 300, y: 100}": "верхній правий кут",
+        "{x: 100, y: 300}": "нижній лівий кут",
+        "{x: 300, y: 300}": "нижній правий кут",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "випадковий"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "створити {N} нових {COSTUME}\nу {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "інопланетяни",
+        "\"BEAR\"": "ведмеді",
+        "\"CAT\"": "коти",
+        "\"DOG\"": "собаки",
+        "\"DUCK\"": "качки",
+        "\"FROG\"": "жаби",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананаси",
+        "\"ROBOT\"": "роботи",
+        "\"SHARK\"": "акули",
+        "\"SLOTH\"": "лінивці",
+        "\"UNICORN\"": "єдинороги"
+      },
+      "LAYOUT": {
+        "\"border\"": "рамка",
+        "\"inner\"": "внутрішній квадрат",
+        "\"diamond\"": "діамант",
+        "\"circle\"": "коло",
+        "\"grid\"": "сітка",
+        "\"top\"": "верхня шеренга",
+        "\"row\"": "клас",
+        "\"bottom\"": "нижня шеренга",
+        "\"left\"": "ліва колона",
+        "\"column\"": "колона",
+        "\"right\"": "права колона",
+        "\"x\"": "хрестик",
+        "\"plus\"": "плюс",
+        "\"spiral\"": "",
+        "\"infinity\"": "безконечна лінія",
+        "\"random\"": "випадковий"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": "змішати {COLOR1} та {COLOR2}"
+  },
+  "Dancelab_randomColor": {
+    "text": "випадковий колір"
+  },
+  "Dancelab_setBackground": {
+    "text": "встановити колір тла {COLOR}"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "встановити ефект тла\n{EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Немає",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "(Випадковий)",
+        "\"circles\"": "Коло",
+        "\"color_cycle\"": "Кольори",
+        "\"diamonds\"": "Ромби",
+        "\"disco_ball\"": "Дискокуля",
+        "\"fireworks\"": "Феєрверк",
+        "\"swirl\"": "Гіпноз",
+        "\"kaleidoscope\"": "Калейдоскоп",
+        "\"lasers\"": "Лазерний танцпол",
+        "\"splatter\"": "Бульбашки",
+        "\"rainbow\"": "Веселка",
+        "\"snowflakes\"": "Сніг",
+        "\"text\"": "Назва пісні",
+        "\"galaxy\"": "Відступ",
+        "\"sparkles\"": "Блискітки",
+        "\"spiral\"": "спіраль",
+        "\"disco\"": "Квадрати",
+        "\"stars\"": "Зірки"
+      },
+      "PALETTE": {
+        "\"rave\"": "Чорний та білий",
+        "\"cool\"": "Холодний",
+        "\"electronic\"": "Електронний",
+        "\"iceCream\"": "Морозиво",
+        "\"default\"": "Світлий",
+        "\"neon\"": "Неоновий",
+        "\"tropical\"": "Тропічний",
+        "\"vintage\"": "Вінтажний",
+        "\"warm\"": "Теплий"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "установити фоновий ефект\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Немає",
+        "\"rand\"": "(Випадковий)",
+        "\"circles\"": "Коло",
+        "\"quads\"": "Кути",
+        "\"color_cycle\"": "Кольори",
+        "\"diamonds\"": "Ромби",
+        "\"disco_ball\"": "Дискокуля",
+        "\"fireworks\"": "Феєрверк",
+        "\"flowers\"": "Квіти",
+        "\"growing_stars\"": "Зірки, які ростуть",
+        "\"higher_power\"": "Вища сила",
+        "\"swirl\"": "Гіпноз",
+        "\"kaleidoscope\"": "Калейдоскоп",
+        "\"lasers\"": "Лазерний танцпол",
+        "\"splatter\"": "Бульбашки",
+        "\"rainbow\"": "Веселка",
+        "\"ripples_random\"": "Випадкові брижі",
+        "\"ripples\"": "Брижі",
+        "\"snowflakes\"": "Сніг",
+        "\"text\"": "Назва пісні",
+        "\"squiggles\"": "Звивання",
+        "\"galaxy\"": "Відступ",
+        "\"sparkles\"": "Блискітки",
+        "\"spiral\"": "спіраль",
+        "\"disco\"": "Квадрати",
+        "\"stars\"": "Зірки",
+        "\"music_wave\"": "Хвилі"
+      },
+      "PALETTE": {
+        "\"rave\"": "Чорний та білий",
+        "\"cool\"": "Холодний",
+        "\"electronic\"": "Електронний",
+        "\"iceCream\"": "Морозиво",
+        "\"default\"": "Світлий",
+        "\"neon\"": "Неоновий",
+        "\"tropical\"": "Тропічний",
+        "\"vintage\"": "Вінтажний",
+        "\"warm\"": "Теплий"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "установити фоновий ефект\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Немає",
+        "\"rand\"": "(Випадковий)",
+        "\"quads\"": "Кути",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "Коло",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "Кольори",
+        "\"diamonds\"": "Ромби",
+        "\"disco_ball\"": "Дискокуля",
+        "\"fireworks\"": "Феєрверк",
+        "\"flowers\"": "Квіти",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "Зірки, які ростуть",
+        "\"higher_power\"": "Вища сила",
+        "\"swirl\"": "Гіпноз",
+        "\"kaleidoscope\"": "Калейдоскоп",
+        "\"lasers\"": "Лазерний танцпол",
+        "\"splatter\"": "Бульбашки",
+        "\"rainbow\"": "Веселка",
+        "\"ripples_random\"": "Випадкові брижі",
+        "\"ripples\"": "Брижі",
+        "\"snowflakes\"": "Сніг",
+        "\"text\"": "Назва пісні",
+        "\"galaxy\"": "Відступ",
+        "\"sparkles\"": "Блискітки",
+        "\"spiral\"": "спіраль",
+        "\"disco\"": "Квадрати",
+        "\"squiggles\"": "Звивання",
+        "\"starburst\"": "Вибухаюча зірка",
+        "\"stars\"": "Зірки",
+        "\"music_wave\"": "Хвилі"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "Чорний та білий",
+        "\"cool\"": "Холодний",
+        "\"electronic\"": "Електронний",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "Морозиво",
+        "\"default\"": "Світлий",
+        "\"neon\"": "Неоновий",
+        "\"ocean\"": "",
+        "\"rainbow\"": "Веселка",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "Тропічний",
+        "\"twinkling\"": "",
+        "\"vintage\"": "Вінтажний",
+        "\"warm\"": "Теплий",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "змінити для {SPRITE} швидкість танцю на {SPEED}",
+    "options": {
+      "SPEED": {
+        "4": "дуже швидко",
+        "2": "швидко",
+        "1": "нормально",
+        "0.5": "повільно",
+        "0.25": "дуже повільно"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "встановити для {GROUP} швидкість танцю в {SPEED}",
+    "options": {
+      "GROUP": {
+        "sprites": "усі",
+        "\"ALIEN\"": "інопланетяни",
+        "\"BEAR\"": "ведмеді",
+        "\"CAT\"": "коти",
+        "\"DOG\"": "собаки",
+        "\"DUCK\"": "качки",
+        "\"FROG\"": "жаби",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананаси",
+        "\"ROBOT\"": "роботи",
+        "\"SHARK\"": "акули",
+        "\"SLOTH\"": "лінивці",
+        "\"UNICORN\"": "єдинороги"
+      },
+      "SPEED": {
+        "4": "дуже швидко",
+        "2": "швидко",
+        "1": "нормально",
+        "0.5": "повільно",
+        "0.25": "дуже повільно"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "встановити ефект переднього плану {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Немає",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "(Випадковий)",
+        "\"bubbles\"": "Бульбашки",
+        "\"confetti\"": "Конфеті",
+        "\"hearts_red\"": "Серця",
+        "\"music_notes\"": "Музичні ноти",
+        "\"pineapples\"": "ананаси",
+        "\"pizzas\"": "Піцци",
+        "\"smiling_poop\"": "Какашка",
+        "\"rain\"": "Дощ",
+        "\"floating_rainbows\"": "Райдуги",
+        "\"smile_face\"": "Смайли",
+        "\"spotlight\"": "Прожектор",
+        "\"color_lights\"": "Софіти",
+        "\"raining_tacos\"": "Тако"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "встановити ефект переднього плану {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Немає",
+        "\"rand\"": "(Випадковий)",
+        "\"bubbles\"": "Бульбашки",
+        "\"hearts_colorful\"": "Різнокольорові серця",
+        "\"confetti\"": "Конфеті",
+        "\"emojis\"": "Емодзі",
+        "\"hearts_red\"": "Серця",
+        "\"music_notes\"": "Музичні ноти",
+        "\"paint_drip\"": "Патьоки фарби",
+        "\"pineapples\"": "ананаси",
+        "\"pizzas\"": "Піцци",
+        "\"smiling_poop\"": "Какашка",
+        "\"rain\"": "Дощ",
+        "\"floating_rainbows\"": "Райдуги",
+        "\"smile_face\"": "Смайли",
+        "\"spotlight\"": "Прожектор",
+        "\"color_lights\"": "Софіти",
+        "\"exploding_stars\"": "Вибухаюча зірка",
+        "\"raining_tacos\"": "Тако"
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "Хвиля",
+        "\"clap_high\"": "Плескання вгорі",
+        "\"dab\"": "Деб",
+        "\"double_jam\"": "Подвійний вниз",
+        "\"drop\"": "Відпустити",
+        "\"floss\"": "Флосс",
+        "\"fresh\"": "Фреш",
+        "\"clown\"": "Гангнам",
+        "\"kick\"": "Зірка",
+        "\"this_or_that\"": "Це або те",
+        "\"thriller\"": "Зомбі",
+        "\"rest\"": "Немає"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "встановити {SPRITE} {PROPERTY} у {VAL} ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"width\"": "ширина",
+        "\"height\"": "висота",
+        "\"rotation\"": "поворот",
+        "\"x\"": "горизонтальне положення",
+        "\"y\"": "вертикальне положення"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "встановити {GROUP} {PROPERTY} у {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "усі",
+        "\"ALIEN\"": "інопланетяни",
+        "\"BEAR\"": "ведмеді",
+        "\"CAT\"": "коти",
+        "\"DOG\"": "собаки",
+        "\"DUCK\"": "качки",
+        "\"FROG\"": "жаби",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананаси",
+        "\"ROBOT\"": "роботи",
+        "\"SHARK\"": "акули",
+        "\"SLOTH\"": "лінивці",
+        "\"UNICORN\"": "єдинороги"
+      },
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"width\"": "ширина",
+        "\"height\"": "висота",
+        "\"rotation\"": "поворот",
+        "\"x\"": "горизонтальне положення",
+        "\"y\"": "вертикальне положення",
+        "\"tint\"": "відтінок"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "випадково {SPRITE} {PROPERTY}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"width\"": "ширина",
+        "\"height\"": "висота",
+        "\"rotation\"": "поворот",
+        "\"x\"": "горизонтальне положення",
+        "\"y\"": "вертикальне положення",
+        "\"tint\"": "відтінок"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "рандомізувати {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "sprites": "усі",
+        "\"ALIEN\"": "інопланетяни",
+        "\"BEAR\"": "ведмеді",
+        "\"CAT\"": "коти",
+        "\"DOG\"": "собаки",
+        "\"DUCK\"": "качки",
+        "\"FROG\"": "жаби",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананаси",
+        "\"ROBOT\"": "роботи",
+        "\"SHARK\"": "акули",
+        "\"SLOTH\"": "лінивці",
+        "\"UNICORN\"": "єдинороги"
+      },
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"width\"": "ширина",
+        "\"height\"": "висота",
+        "\"rotation\"": "поворот",
+        "\"x\"": "горизонтальне положення",
+        "\"y\"": "вертикальне положення",
+        "\"tint\"": "відтінок"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "встановити для {SPRITE} відтінок {VAL}"
+  },
+  "Dancelab_setTintEach": {
+    "text": "встановити для {THIS} відтінок у {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "усі",
+        "\"ALIEN\"": "інопланетяни",
+        "\"BEAR\"": "ведмеді",
+        "\"CAT\"": "коти",
+        "\"DOG\"": "собаки",
+        "\"DUCK\"": "качки",
+        "\"FROG\"": "жаби",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананаси",
+        "\"ROBOT\"": "роботи",
+        "\"SHARK\"": "акули",
+        "\"SLOTH\"": "лінивці",
+        "\"UNICORN\"": "єдинороги"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "встановити для {THIS} відтінок у {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "усі",
+        "\"ALIEN\"": "інопланетяни",
+        "\"BEAR\"": "ведмеді",
+        "\"CAT\"": "коти",
+        "\"DOG\"": "собаки",
+        "\"DUCK\"": "качки",
+        "\"FROG\"": "жаби",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананаси",
+        "\"ROBOT\"": "роботи",
+        "\"SHARK\"": "акули",
+        "\"SLOTH\"": "лінивці",
+        "\"UNICORN\"": "єдинороги"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "встановити для {SPRITE} відтінок {VAL}"
+  },
+  "Dancelab_setVisible": {
+    "text": "встановити для {SPRITE} видимість у {VISIBILITY}",
+    "options": {
+      "VISIBILITY": {
+        "true": "видимий",
+        "false": "невидимий"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "встановити для {THIS} видимість {VISIBILITY}",
+    "options": {
+      "THIS": {
+        "sprites": "усі",
+        "\"ALIEN\"": "інопланетяни",
+        "\"BEAR\"": "ведмеді",
+        "\"CAT\"": "коти",
+        "\"DOG\"": "собаки",
+        "\"DUCK\"": "качки",
+        "\"FROG\"": "жаби",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананаси",
+        "\"ROBOT\"": "роботи",
+        "\"SHARK\"": "акули",
+        "\"SLOTH\"": "лінивці",
+        "\"UNICORN\"": "єдинороги"
+      },
+      "VISIBILITY": {
+        "true": "видимий",
+        "false": "невидимий"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "{SPRITE} змінює {PROPERTY} відповідно {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"width\"": "ширина",
+        "\"height\"": "висота",
+        "\"rotation\"": "поворот",
+        "\"x\"": "горизонтальне положення",
+        "\"y\"": "вертикальне положення",
+        "\"tint\"": "відтінок"
+      },
+      "RANGE": {
+        "\"bass\"": "низькі тони",
+        "\"mid\"": "середні тони",
+        "\"treble\"": "високі тони"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "{GROUP} починають {PROPERTY} після {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "усі",
+        "\"ALIEN\"": "інопланетяни",
+        "\"BEAR\"": "ведмеді",
+        "\"CAT\"": "коти",
+        "\"DOG\"": "собаки",
+        "\"DUCK\"": "качки",
+        "\"FROG\"": "жаби",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананаси",
+        "\"ROBOT\"": "роботи",
+        "\"SHARK\"": "акули",
+        "\"SLOTH\"": "лінивці",
+        "\"UNICORN\"": "єдинороги"
+      },
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"width\"": "ширина",
+        "\"height\"": "висота",
+        "\"rotation\"": "поворот",
+        "\"x\"": "горизонтальне положення",
+        "\"y\"": "вертикальне положення",
+        "\"tint\"": "відтінок"
+      },
+      "RANGE": {
+        "\"bass\"": "низькі тони",
+        "\"mid\"": "середні тони",
+        "\"treble\"": "високі тони"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "{SPRITE} припиняє {PROPERTY} після {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"width\"": "ширина",
+        "\"height\"": "висота",
+        "\"rotation\"": "поворот",
+        "\"x\"": "горизонтальне положення",
+        "\"y\"": "вертикальне положення",
+        "\"direction\"": "напрямок руху",
+        "\"tint\"": "відтінок"
+      },
+      "RANGE": {
+        "\"bass\"": "низькі тони",
+        "\"mid\"": "середні тони",
+        "\"treble\"": "високі тони"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "{GROUP} припиняють {PROPERTY} після {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "усі",
+        "\"ALIEN\"": "інопланетяни",
+        "\"BEAR\"": "ведмеді",
+        "\"CAT\"": "коти",
+        "\"DOG\"": "собаки",
+        "\"DUCK\"": "качки",
+        "\"FROG\"": "жаби",
+        "\"MOOSE\"": "лось",
+        "\"PINEAPPLE\"": "ананаси",
+        "\"ROBOT\"": "роботи",
+        "\"SHARK\"": "акули",
+        "\"SLOTH\"": "лінивці",
+        "\"UNICORN\"": "єдинороги"
+      },
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"width\"": "ширина",
+        "\"height\"": "висота",
+        "\"rotation\"": "поворот",
+        "\"x\"": "горизонтальне положення",
+        "\"y\"": "вертикальне положення",
+        "\"direction\"": "напрямок руху",
+        "\"tint\"": "відтінок"
+      },
+      "RANGE": {
+        "\"bass\"": "низькі тони",
+        "\"mid\"": "середні тони",
+        "\"treble\"": "високі тони"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "перекладіть {STRING}",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "Хвилі",
+        "\"ripples\"": "Брижі",
+        "\"ripples_random\"": "Випадкові брижі",
+        "\"quads\"": "Кути",
+        "\"flowers\"": "Квіти",
+        "\"popsicles\"": "Морозиво на паличці",
+        "\"squiggles\"": "Звивання",
+        "\"growing_stars\"": "Зірки, які ростуть",
+        "\"emojis\"": "Емодзі",
+        "\"hearts_colorful\"": "Серця",
+        "\"paint_drio\"": "Патьоки фарби",
+        "\"exploding_stars\"": "Вибухаюча зірка",
+        "\"row_top\"": "верхня шеренга",
+        "\"row_bottom\"": "нижня шеренга",
+        "\"column_left\"": "ліва колона",
+        "\"column_right\"": "права колона",
+        "\"diamond\"": "діамант",
+        "\"mural\"": "Розпис стін",
+        "\"safari\"": "Сафарі",
+        "\"network\"": "Мережа",
+        "\"highway\"": "Шосе",
+        "\"stream\"": "Потік",
+        "\"tile\"": "Плитка",
+        "\"shadow\"": "Тінь",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "у",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "коли натиснуто {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "вгору",
+        "\"left\"": "ліворуч",
+        "\"down\"": "вниз",
+        "\"right\"": "праворуч",
+        "\"space\"": "пробіл",
+        "\"enter\"": "enter",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "у",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "коли досягаємо кінця {RANGE}",
+    "options": {
+      "RANGE": {
+        "0": "низькі тони",
+        "1": "середні тони",
+        "2": "високі тони"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "налаштування"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "налаштування"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "",
+        "\"hammer\"": "",
+        "\"peas\"": ""
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "Мікроскоп має {INPUT1}",
+    "options": {
+      "INPUT1": {
+        "1": "лимонний сік",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "[Don't Use] виконувати ефект {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Бульбашки",
+        "\"confetti\"": "Конфеті",
+        "\"hearts\"": "серця",
+        "\"emojis\"": "",
+        "\"rain\"": "дощ",
+        "\"starburst\"": "Вибухаюча зірка",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "лимонний сік",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "великий",
+        "\"small\"": "маленький"
+      },
+      "COLOR": {
+        "\"blue\"": "синій",
+        "\"red\"": "червоний"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": "Спілкуйтеся з {VAR1} з {SPRITE1COSTUME}"
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": "створити {NUM} нових {ANIMATION_NAME} спрайтів {BEHAVIOR}"
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": "представити {NUM} нових {ANIMATION_NAME} спрайтів [BEHAVIOR][2]"
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": "[testing] представляти {NUM} нових {ANIMATION_NAME} спрайтів"
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": "{SPRITE} говорить {TEXT1}"
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "",
+        "-0.5": "середньо",
+        "-1": ""
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "грати звук {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "бульбашка",
+        "'sound://category_collect/clicky_crunch.mp3'": "хрускіт",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "",
+        "'sound://category_digital/jump_7.mp3'": "стрибнути",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": ""
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "маленький",
+        "13": "середньо",
+        "17": "великий"
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "гравець",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "гравець",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "гравець",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "спрайт {SPRITE} починає {BEHAVIOR}"
+  },
+  "gamelab_addTarget": {
+    "text": "{SPRITE} дістався до цілі {TARGET}",
+    "options": {
+      "OPT": {
+        "\"follow\"": "",
+        "\"avoid\"": "уникати"
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "через {N} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "секунди",
+        "\"frames\"": "кадри"
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": ""
+  },
+  "gamelab_beginCollectingData": {
+    "text": "почати збір даних [BREAK] [0] значення [VALUE] [1] з міткою [LABEL] [2]"
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": "{SPRITE} відбивається від {TARGET}"
+  },
+  "gamelab_changePropBy": {
+    "text": "змінити {SPRITE} {PROPERTY} на {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"rotation\"": "поворот",
+        "\"x\"": "позиція по осі x",
+        "\"y\"": "позиція по осі y",
+        "\"direction\"": "напрямок руху",
+        "\"speed\"": "швидкість"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION} {SPRITE1} торкається {SPRITE2}",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "коли",
+        "\"while\"": "поки"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "коли клацнули {SPRITE}"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "обертання праворуч",
+        "new Behavior(spinning_left, [])": "обертання ліворуч",
+        "new Behavior(fluttering, [])": "пурхання",
+        "new Behavior(jittering, [])": "тремтіння",
+        "new Behavior(wobbling, [])": "хитання",
+        "new Behavior(wandering, [])": "бродіння",
+        "new Behavior(patrolling, [])": "патрулювання",
+        "new Behavior(moving_west_and_looping, [])": "рух на захід у циклі",
+        "new Behavior(moving_east_and_looping, [])": "рух на схід у циклі",
+        "new Behavior(moving_north_and_looping, [])": "рух на північ у циклі",
+        "new Behavior(moving_south_and_looping, [])": "рух на південь у циклі"
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "коментар: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": "кількість {SPRITE}"
+  },
+  "gamelab_createNewSprite": {
+    "text": "створити новий спрайт \n з іменем {NAME} \n з костюмом {COSTUME} \n у {LOCATION}"
+  },
+  "gamelab_destroy": {
+    "text": "видалити {THIS}"
+  },
+  "gamelab_draggable": {
+    "text": "при перетягуванні"
+  },
+  "gamelab_drawLine": {
+    "text": "малювати лінію {COLOR}  {LOC1}  {LOC2}"
+  },
+  "gamelab_edgesDisplace": {
+    "text": "краї блокують рух {SPRITE}"
+  },
+  "gamelab_everyInterval": {
+    "text": "повторювати кожні {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "секунди",
+        "\"frames\"": "кадри"
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": "наступні цілі"
+  },
+  "gamelab_getAllSprites": {
+    "text": "всі спрайти"
+  },
+  "gamelab_getCostume": {
+    "text": "спрайти з костюмом {SPRITE}"
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"rotation\"": "поворот",
+        "\"x\"": "позиція по осі x",
+        "\"y\"": "позиція по осі y",
+        "\"direction\"": "напрямок руху",
+        "\"tint\"": "відтінок",
+        "\"speed\"": "швидкість"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "[CHOICE] спрайт [0]",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "це",
+        "\"other\"": "інше"
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "час у {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "секунди",
+        "\"frames\"": "кадри"
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": "{SPRITE} ковзати до {LOCATION}"
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "приховати заголовок екрана"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": "якщо {NUM} ={VAL}\n{STATEMENT}"
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": "{SPRITE} костюм є {COSTUME}"
+  },
+  "gamelab_isKeyPressed": {
+    "text": "{KEY} натиснуто",
+    "options": {
+      "KEY": {
+        "\"up\"": "вгору",
+        "\"down\"": "вниз",
+        "\"left\"": "ліворуч",
+        "\"right\"": "праворуч",
+        "\"space\"": "пробіл",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "у",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} торкається країв"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": "{SPRITE} торкається {TARGET}"
+  },
+  "gamelab_jumpTo": {
+    "text": "{SPRITE} стрибає до {LOCATION}"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} {KEY} натиснуто",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "коли",
+        "\"while\"": "поки"
+      },
+      "KEY": {
+        "\"up\"": "вгору",
+        "\"down\"": "вниз",
+        "\"left\"": "ліворуч",
+        "\"right\"": "праворуч",
+        "\"space\"": "пробіл",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "у",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "розмістити {GROUP} у формі {FORMAT}",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "рамка",
+        "\"circle\"": "коло",
+        "\"grid\"": "сітка",
+        "\"top\"": "верхня шеренга",
+        "\"row\"": "клас",
+        "\"bottom\"": "нижня шеренга",
+        "\"left\"": "ліва колона",
+        "\"column\"": "колона",
+        "\"right\"": "права колона"
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": "місце розташування x: {X} Y: {Y}"
+  },
+  "gamelab_locationModifier": {
+    "text": "{DISTANCE} пікселів {DIRECTION} з {LOCATION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Північ",
+        "\"East\"": "Схід",
+        "\"South\"": "Південь",
+        "\"West\"": "Захід"
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "розташування миші"
+  },
+  "gamelab_locationOf": {
+    "text": "розташування {SPRITE}"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "створити ефект {EFFECT} з {NUM} спрайтами {ANIMATION_NAME}",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "вибух",
+        "\"pop\"": "",
+        "\"rain\"": "дощ",
+        "\"spiral\"": ""
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "створити новий спрайт {ANIMATION_NAME} у {LOCATION}"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "рамка",
+        "\"circle\"": "коло",
+        "\"grid\"": "сітка",
+        "\"top\"": "верхня шеренга",
+        "\"row\"": "клас",
+        "\"bottom\"": "нижня шеренга",
+        "\"left\"": "ліва колона",
+        "\"column\"": "колона",
+        "\"right\"": "права колона"
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": "створити {NUM} нових {ANIMATION_NAME} спрайтів"
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "270": "вгору",
+        "90": "вниз",
+        "180": "ліворуч",
+        "0": "праворуч"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "створити {NUM} нових {SIZE} спрайтів {COSTUME}",
+    "options": {
+      "SIZE": {
+        "100": "великий",
+        "50": "середньо",
+        "30": "маленький"
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "повернути {SPRITE} у напрямку {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "праворуч",
+        "\"left\"": "ліворуч"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "розташування миші"
+  },
+  "gamelab_moveBackward": {
+    "text": "перемістити {SPRITE} на {DISTANCE} пікселів назад"
+  },
+  "gamelab_moveForward": {
+    "text": "перемістити {SPRITE} на {DISTANCE} пікселів вперед"
+  },
+  "gamelab_moveInDirection": {
+    "text": "перемістити {SPRITE} на {DISTANCE} пікселів {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Північ",
+        "\"East\"": "Схід",
+        "\"South\"": "Південь",
+        "\"West\"": "Захід"
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": "перемістити {SPRITE} на {DISTANCE} пікселів до {TARGET}"
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": "патрулювання вгору та вниз"
+  },
+  "gamelab_playSound": {
+    "text": "грати звук {SOUND}"
+  },
+  "gamelab_playSoundOptions": {
+    "text": "грати звук {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "акцент",
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "",
+        "'sound://category_app/app_button_1.mp3'": "кнопка",
+        "'sound://category_collect/clicky_crunch.mp3'": "хрускіт",
+        "'sound://category_swish/quick_swing.mp3'": "",
+        "'sound://category_nature/summer_night_loop.mp3'": "",
+        "'sound://category_background/ocean_waves.mp3'": "",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "бульбашка",
+        "'sound://category_animals/bear.mp3'": "ведмідь",
+        "'sound://category_animals/cat.mp3'": "кіт",
+        "'sound://category_animals/cow.mp3'": "корова",
+        "'sound://category_animals/pig.mp3'": "свиня",
+        "'sound://category_animals/sheep.mp3'": "вівця",
+        "'sound://category_animals/goat.mp3'": "коза",
+        "'sound://category_animals/chicken.mp3'": "курка",
+        "'sound://category_animals/rooster.mp3'": "півень",
+        "'sound://category_animals/elephant.mp3'": "слон",
+        "'sound://category_animals/dolphin.mp3'": "дельфін",
+        "'sound://category_nature/thunderstorm_1.mp3'": "",
+        "'sound://category_animals/chick.mp3'": "пташеня",
+        "'sound://category_animals/dog.mp3'": "собаку",
+        "'sound://category_animals/tiger.mp3'": "тигр",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "",
+        "'sound://category_digital/jump_7.mp3'": "стрибнути"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "грати звук {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "звуковий сигнал",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "оплески",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "спів",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "вітальний вигук",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "удар",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "два свистки",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": "свисток"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "грати звук {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "чорна діра",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "скупчення галактик Куля",
+        "'sound://category_space/Carina_SFX.mp3'": "Кіль",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "Кассіопея",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "Крабоподібна туманність",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "",
+        "'sound://category_space/Launch_SFX.mp3'": "запуск",
+        "'sound://category_space/Lift_Off.mp3'": "зліт",
+        "'sound://category_space/Pillars_SFX.mp3'": "стовпи",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "Південна кільцева туманність",
+        "'sound://category_space/Supernova_SFX.mp3'": "наднова зірка",
+        "'sound://category_space/Tycho_SFX.mp3'": "Тихо",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "рух за стрілками",
+        "new Behavior(driving_with_arrow_keys, [])": "рух за стрілками",
+        "draggable()": "при перетягуванні"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "повернути {SPRITE} на {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Північ",
+        "\"East\"": "Схід",
+        "\"South\"": "Південь",
+        "\"West\"": "Захід"
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "друкувати {TEXT}"
+  },
+  "gamelab_randColor": {
+    "text": "випадковий колір"
+  },
+  "gamelab_randomColor": {
+    "text": "випадковий колір"
+  },
+  "gamelab_randomLocation": {
+    "text": "випадкове розташування"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "{SPRITE} припиняє все"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "спрайт {SPRITE} припиняє {BEHAVIOR}"
+  },
+  "gamelab_removeTint": {
+    "text": "зняти колір з {THIS}"
+  },
+  "gamelab_repeatForever": {
+    "text": "повторювати постійно"
+  },
+  "gamelab_resetTimer": {
+    "text": "скинути таймер"
+  },
+  "gamelab_setAnimation": {
+    "text": "змінити {THIS} костюм на {ANIMATION}"
+  },
+  "gamelab_setBackground": {
+    "text": "встановити колір тла {COLOR}"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "встановити тло {IMG}",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "печера",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "місто",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "суду",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "пустеля",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "пустельна дорога",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "сільськогосподарська земля",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "галактики",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "сітка",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "кухня",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "вітальня",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "луг",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "веселка",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "науково-фантастичного",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "зірки",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "сонце і веселка",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "підводний",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "зима",
+        "undefined": "немає"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "встановити тло {IMG}"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "встановити новий розмір спрайта за замовчуванням як [SIZE] [0]",
+    "options": {
+      "SIZE": {
+        "100": "великий",
+        "75": "середньо",
+        "50": "маленький",
+        "25": "дуже маленький"
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Бульбашки",
+        "\"confetti\"": "Конфеті",
+        "\"hearts\"": "серця",
+        "\"emojis\"": "",
+        "\"rain\"": "дощ",
+        "\"starburst\"": "Вибухаюча зірка",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": "запитати користувача {QUESTION} для значення змінної {VAR}"
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": ""
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": "запитати користувача {QUESTION} для значення змінної {VAR} з варіантів {A}{B}{C}"
+  },
+  "gamelab_setProp": {
+    "text": "встановити {SPRITE} властивість {PROPERTY} у значення {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"rotation\"": "поворот",
+        "\"x\"": "позиція по осі x",
+        "\"y\"": "позиція по осі y",
+        "\"direction\"": "напрямок руху",
+        "\"speed\"": "швидкість"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "встановити {SPRITE} властивість {PROPERTY} у значення {SIZE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "розмір"
+      },
+      "SIZE": {
+        "100": "великий",
+        "75": "середньо",
+        "50": "маленький",
+        "25": "дуже маленький"
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "встановити {SPRITE} властивість {PROPERTY} у значення {N}%",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"width\"": "ширина",
+        "\"height\"": "висота"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "встановити швидкість {SPRITE} у значення {SIZE}",
+    "options": {
+      "SIZE": {
+        "1": "",
+        "3": "повільно",
+        "5": "нормально",
+        "7": "швидко",
+        "9": ""
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "змінити колір {THIS} на {COLOR}"
+  },
+  "gamelab_setupScoreboard": {
+    "text": "малювати табло \n{SPRITE1COSTUME}бал{VAR1}{SPRITE2COSTUME}бал{VAR2}мета{SPRITE3COSTUME}"
+  },
+  "gamelab_setupSim": {
+    "text": "налаштувати модель для\n{SPRITE1N}{SPRITE1COSTUME}швидкість{SPRITE1SPEED}\n{SPRITE2N}{SPRITE2COSTUME}швидкість{SPRITE2SPEED}\nщоб зібрати\n{SPRITE3N}{SPRITE3COSTUME}"
+  },
+  "gamelab_showTitleScreen": {
+    "text": "показати титульний екран {BREAK} Заголовок {TITLE} Текст {SUBTITLE}"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION} {SPRITE} клацнули",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "коли",
+        "\"while\"": "поки"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": "{SPRITE} говорить {SPEECH}"
+  },
+  "gamelab_spriteSayTime": {
+    "text": "{SPRITE}говорить{TEXT1}протягом{NUM}секунд"
+  },
+  "gamelab_spriteThink": {
+    "text": ""
+  },
+  "gamelab_spriteThinkTime": {
+    "text": "{SPRITE}думає{TEXT1}протягом{NUM}секунд"
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"Time to make friends with the sheep.\"": "",
+        "\"She'll never recognize me now.\"": "",
+        "\"This costume keeps me warm.\"": "",
+        "\"I am actually a wolf.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm feeling sleepy.\"": "",
+        "\"No one could ever beat me.\"": "",
+        "\"I've done this race before.\"": "",
+        "\"My feet are bigger than Turtle's feet.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm so hungry.\"": "",
+        "\"I'm a visitor in this town.\"": "",
+        "\"If we share, we'll all have something to eat. \"": "",
+        "\"I'll trick everyone into giving me their food.\"": "Я обману всіх, щоб отримати їжу."
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": ""
+  },
+  "gamelab_startFollowing": {
+    "text": ""
+  },
+  "gamelab_startGliding": {
+    "text": ""
+  },
+  "gamelab_stopAvoiding": {
+    "text": "{SPRITE} припиняє уникати інших спрайтів"
+  },
+  "gamelab_stopCollectingData": {
+    "text": "припинити збір даних"
+  },
+  "gamelab_stopFollowing": {
+    "text": "{SPRITE} припиняє рухатись за іншими спрайтами"
+  },
+  "gamelab_stopGliding": {
+    "text": "{SPRITE} припиняє ковзання"
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": "припиняє"
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": "спотикатись"
+  },
+  "gamelab_turn": {
+    "text": "повернути {SPRITE} {DIRECTION} на  {N} градусів",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "праворуч",
+        "\"left\"": "ліворуч"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": "показати початковий екран {BREAK} заголовок {TITLE} колір {COLOR}"
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": "коли відповіли на всі питання"
+  },
+  "gamelab_whenDownArrow": {
+    "text": "при натисканні стрілки вниз"
+  },
+  "gamelab_whenKey": {
+    "text": "коли натиснуто {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "вгору",
+        "\"down\"": "вниз",
+        "\"left\"": "ліворуч",
+        "\"right\"": "праворуч",
+        "\"space\"": "пробіл",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "коли натиснуто стрілку ліворуч"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": "коли отримано відповідь {VAR}"
+  },
+  "gamelab_whenRightArrow": {
+    "text": "при натисканні стрілки праворуч"
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": "коли створено {SPRITE}"
+  },
+  "gamelab_whenTouching": {
+    "text": "коли {SPRITE1} торкається {SPRITE2}"
+  },
+  "gamelab_whenUpArrow": {
+    "text": "при натисканні стрілки вгору"
+  },
+  "gamelab_whileDownArrow": {
+    "text": "при натисканні стрілки вниз"
+  },
+  "gamelab_whileKey": {
+    "text": "в той час як [KEY]натиснуто[0]",
+    "options": {
+      "KEY": {
+        "\"up\"": "вгору",
+        "\"down\"": "вниз",
+        "\"left\"": "ліворуч",
+        "\"right\"": "праворуч",
+        "\"space\"": "пробіл",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "у той час як натиснута ліва стрілка"
+  },
+  "gamelab_whileRightArrow": {
+    "text": "у той час як натиснута стрілка праворуч"
+  },
+  "gamelab_whileTouching": {
+    "text": "Хоча {SPRITE1} зворушливо {SPRITE2}"
+  },
+  "gamelab_whileUpArrow": {
+    "text": "у той час як натиснута стрілка вгору"
+  },
+  "gamelab_withPercentChance": {
+    "text": "якщо {NUM}% ймовірність\n{STATEMENT}"
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": " {NUM} ймовірність\n {STATEMENT}",
+    "options": {
+      "NUM": {
+        "90": "дуже висока",
+        "75": "",
+        "50": "",
+        "25": "",
+        "10": "дуже низька"
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": "x координата {SPRITE}"
+  },
+  "gamelab_yLocationOf": {
+    "text": "y координата {SPRITE}"
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "{GROUP} чергують кожні {N} \nтакти {MOVE1} та {MOVE2}",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Хвиля",
+        "MOVES.ClapHigh": "Плескання вгорі",
+        "MOVES.Dab": "Деб",
+        "MOVES.DoubleJam": "Подвійний вниз",
+        "MOVES.Drop": "Відпустити",
+        "MOVES.Floss": "Флосс",
+        "MOVES.Fresh": "Фреш",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Kick": "Зірка",
+        "MOVES.ThisOrThat": "Це або те",
+        "MOVES.Thriller": "Зомбі",
+        "MOVES.Rest": "Немає"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Хвиля",
+        "MOVES.ClapHigh": "Плескання вгорі",
+        "MOVES.Dab": "Деб",
+        "MOVES.DoubleJam": "Подвійний вниз",
+        "MOVES.Drop": "Відпустити",
+        "MOVES.Floss": "Флосс",
+        "MOVES.Fresh": "Фреш",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Kick": "Зірка",
+        "MOVES.ThisOrThat": "Це або те",
+        "MOVES.Thriller": "Зомбі",
+        "MOVES.Rest": "Немає"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "(Наступний)",
+        "\"prev\"": "(Попередній)",
+        "\"rand\"": "(Випадковий)",
+        "MOVES.Roll": "Хвиля",
+        "MOVES.ClapHigh": "Плескання вгорі",
+        "MOVES.Dab": "Деб",
+        "MOVES.DoubleJam": "Подвійний вниз",
+        "MOVES.Drop": "Відпустити",
+        "MOVES.Floss": "Флосс",
+        "MOVES.Fresh": "Фреш",
+        "MOVES.Clown": "Гангнам",
+        "MOVES.Kick": "Зірка",
+        "MOVES.ThisOrThat": "Це або те",
+        "MOVES.Thriller": "Зомбі",
+        "MOVES.Rest": "Немає"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "змінити {GROUP} {PROPERTY} на {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"width\"": "ширина",
+        "\"height\"": "висота",
+        "\"rotation\"": "поворот",
+        "\"x\"": "горизонтальне положення",
+        "\"y\"": "вертикальне положення"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "посередині",
+        "{x: 200, y: 100}": "вгорі",
+        "{x: 200, y: 300}": "вниз",
+        "{x: 100, y: 200}": "ліворуч",
+        "{x: 300, y: 200}": "праворуч",
+        "{x: 100, y: 100}": "верхній лівий кут",
+        "{x: 300, y: 100}": "верхній правий кут",
+        "{x: 100, y: 300}": "нижній лівий кут",
+        "{x: 300, y: 300}": "нижній правий кут",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "випадковий"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "створити {N} нових {COSTUME}\nу {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "рамка",
+        "\"inner\"": "внутрішній квадрат",
+        "\"diamond\"": "діамант",
+        "\"circle\"": "коло",
+        "\"grid\"": "сітка",
+        "\"top\"": "верхня шеренга",
+        "\"row\"": "клас",
+        "\"bottom\"": "нижня шеренга",
+        "\"left\"": "ліва колона",
+        "\"column\"": "колона",
+        "\"right\"": "права колона",
+        "\"x\"": "хрестик",
+        "\"plus\"": "плюс",
+        "\"spiral\"": "",
+        "\"infinity\"": "безконечна лінія",
+        "\"random\"": "випадковий"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "установити фоновий ефект\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Немає",
+        "\"rand\"": "(Випадковий)",
+        "\"quads\"": "Кути",
+        "\"disco_ball\"": "Дискокуля",
+        "\"fireworks\"": "Феєрверк",
+        "\"growing_stars\"": "Зірки, які ростуть",
+        "\"higher_power\"": "Вища сила",
+        "\"swirl\"": "Гіпноз",
+        "\"kaleidoscope\"": "Калейдоскоп",
+        "\"lasers\"": "Лазерний танцпол",
+        "\"splatter\"": "Бульбашки",
+        "\"snowflakes\"": "Сніг",
+        "\"squiggles\"": "Звивання",
+        "\"galaxy\"": "Відступ",
+        "\"sparkles\"": "Блискітки",
+        "\"spiral\"": "спіраль",
+        "\"stars\"": "Зірки"
+      },
+      "PALETTE": {
+        "\"rave\"": "Чорний та білий",
+        "\"cool\"": "Холодний",
+        "\"electronic\"": "Електронний",
+        "\"iceCream\"": "Морозиво",
+        "\"default\"": "Світлий",
+        "\"neon\"": "Неоновий",
+        "\"tropical\"": "Тропічний",
+        "\"vintage\"": "Вінтажний",
+        "\"warm\"": "Теплий"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "встановити {GROUP} {PROPERTY} у {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"width\"": "ширина",
+        "\"height\"": "висота",
+        "\"rotation\"": "поворот",
+        "\"x\"": "горизонтальне положення",
+        "\"y\"": "вертикальне положення",
+        "\"tint\"": "відтінок"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "рандомізувати {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"width\"": "ширина",
+        "\"height\"": "висота",
+        "\"rotation\"": "поворот",
+        "\"x\"": "горизонтальне положення",
+        "\"y\"": "вертикальне положення",
+        "\"tint\"": "відтінок"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "спрайт {SPRITE} починає {BEHAVIOR}"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"rotation\"": "поворот",
+        "\"x\"": "позиція по осі x",
+        "\"y\"": "позиція по осі y",
+        "\"direction\"": "напрямок руху"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "вгорі",
+        "{x: 200, y: 300}": "вниз",
+        "{x: 100, y: 200}": "ліворуч",
+        "{x: 300, y: 200}": "праворуч",
+        "{x: 200, y: 200}": "посередині",
+        "{x: 100, y: 100}": "верхній лівий кут",
+        "{x: 300, y: 100}": "верхній правий кут",
+        "{x: 100, y: 300}": "нижній лівий кут",
+        "{x: 300, y: 300}": "нижній правий кут",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"rotation\"": "поворот",
+        "\"x\"": "позиція по осі x",
+        "\"y\"": "позиція по осі y",
+        "\"direction\"": "напрямок руху"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": "{SPRITE} в даний час {BEHAVIOR}"
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "випадковий колір"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "спрайт {SPRITE} припиняє {BEHAVIOR}"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "місто",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "пустельна дорога",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "сільськогосподарська земля",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "кухня",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "вітальня",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "луг",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "сонце і веселка",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": ""
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "розмір",
+        "\"rotation\"": "поворот",
+        "\"x\"": "позиція по осі x",
+        "\"y\"": "позиція по осі y",
+        "\"direction\"": "напрямок руху"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "праворуч",
+        "\"left\"": "ліворуч"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "",
+        "\"below\"": "нижче"
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "Новий {COSTUME} спрайт на {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "вгорі",
+        "{x: 200, y: 300}": "вниз",
+        "{x: 100, y: 200}": "ліворуч",
+        "{x: 300, y: 200}": "праворуч",
+        "{x: 200, y: 200}": "посередині",
+        "{x: 100, y: 100}": "верхній лівий кут",
+        "{x: 300, y: 100}": "верхній правий кут",
+        "{x: 100, y: 300}": "нижній лівий кут",
+        "{x: 300, y: 300}": "нижній правий кут",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "коли клацнули {SPRITE}"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "коли натиснуто {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "стрілка вгору",
+        "\"down\"": "стрілка вниз",
+        "\"left\"": "стрілка ліворуч",
+        "\"right\"": "стрілка праворуч",
+        "\"space\"": "",
+        "\"w\"": "Зх",
+        "\"a\"": "А",
+        "\"s\"": "Пд",
+        "\"d\"": "Г"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "стрілка вгору",
+        "\"down\"": "стрілка вниз",
+        "\"left\"": "стрілка ліворуч",
+        "\"right\"": "стрілка праворуч",
+        "\"space\"": "",
+        "\"w\"": "Зх",
+        "\"a\"": "А",
+        "\"s\"": "Пд",
+        "\"d\"": "Г"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": "при натисканні миші"
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "стрілка вгору",
+        "\"down\"": "стрілка вниз",
+        "\"left\"": "стрілка ліворуч",
+        "\"right\"": "стрілка праворуч",
+        "\"space\"": ""
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "Мікроскоп має {INPUT1}",
+    "options": {
+      "INPUT1": {
+        "1": "лимонний сік",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "лимонний сік",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "твердий",
+        "new Behavior(liquid, [])": "рідкий",
+        "new Behavior(wandering, [])": "газ"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "Встановіть для {COSTUME} поведінку {BEHAVIOR}",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "тверда частинка ",
+        "\"liquid\"": "рідка частинка",
+        "\"gas\"": "газова частинка"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "тверда частинка ",
+        "\"liquid\"": "рідка частинка",
+        "\"gas\"": "газова частинка"
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "",
+        "\"beaded\"": "",
+        "\"brick\"": "цеглина",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "вогонь",
+        "\"flowers\"": "квіти",
+        "\"gilded\"": "",
+        "\"hearts\"": "серця",
+        "\"iceCream\"": "Морозиво",
+        "\"leaves\"": "листя",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "веселка",
+        "\"stars\"": "зірки",
+        "\"swirls\"": "",
+        "\"waves\"": "хвилі",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": ""
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": ""
+  },
+  "Poetry_destroy": {
+    "text": ""
+  },
+  "Poetry_glideTo": {
+    "text": "{SPRITE} ковзати до {LOCATION}"
+  },
+  "Poetry_hideText": {
+    "text": ""
+  },
+  "Poetry_makeBurst": {
+    "text": "створити ефект {EFFECT} з {NUM} спрайтами {ANIMATION_NAME}",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "вибух",
+        "\"pop\"": "",
+        "\"rain\"": "дощ",
+        "\"spiral\"": ""
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "створити новий спрайт {ANIMATION_NAME} у {LOCATION}"
+  },
+  "Poetry_makeNumSprites": {
+    "text": "створити {NUM} нових {ANIMATION_NAME} спрайтів"
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "багаття",
+        "\"sound://category_nature/rain_loop.mp3\"": "",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "ліс",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "арфи",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "",
+        "\"sound://category_background/inside_plane.mp3\"": "",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "ніч",
+        "\"sound://category_background/ocean_waves.mp3\"": "океан",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "тропічний ліс",
+        "\"sound://category_background/repitition.mp3\"": "",
+        "\"sound://category_background/wavering_wind.mp3\"": "сонний",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "повільно",
+        "\"sound://category_background/waterfall.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "грати звук {SOUND}",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "дзвоник",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "бульбашка",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "стрибнути",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "світло",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "",
+        "\"sound://category_background/typewriter.mp3\"": "",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": ""
+  },
+  "Poetry_setBackground": {
+    "text": "встановити колір тла {COLOR}"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "",
+        "\"bubbles\"": "Бульбашки",
+        "\"clouds\"": "хмарно",
+        "\"confetti\"": "Конфеті",
+        "\"darkCircles\"": "",
+        "\"fadeColors\"": "",
+        "\"hearts\"": "серця",
+        "\"space\"": "Відступ",
+        "\"rain\"": "дощ",
+        "\"ripples\"": "Брижі",
+        "\"colors\"": "Кольори",
+        "\"stars\"": "Зірки",
+        "\"squiggles\"": "Звивання"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"grayscale\"": "",
+        "\"ocean\"": "океан",
+        "\"rainbow\"": "веселка",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "весна",
+        "\"summer\"": "",
+        "\"winter\"": "зима"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "встановити тло {IMG}"
+  },
+  "Poetry_setFont": {
+    "text": "",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "",
+        "\"Arial Black\"": "",
+        "\"Courier\"": "",
+        "\"Cursive\"": "",
+        "\"Impact\"": "",
+        "\"Georgia\"": "",
+        "\"Times\"": ""
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": ""
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Бульбашки",
+        "\"confetti\"": "Конфеті",
+        "\"hearts\"": "серця",
+        "\"emojis\"": "",
+        "\"rain\"": "дощ",
+        "\"starburst\"": "Вибухаюча зірка",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": ""
+  },
+  "Poetry_setTextEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "",
+        "\"flyLeft\"": "",
+        "\"flyRight\"": "",
+        "\"flyTop\"": "",
+        "\"flyBottom\"": "",
+        "\"typewriter\"": ""
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": ""
+  },
+  "Poetry_startBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "пурхання",
+        "\"growing\"": "ріст",
+        "\"jittering\"": "тремтіння",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "стиснення",
+        "\"spinning_left\"": "обертання ліворуч",
+        "\"spinning_right\"": "обертання праворуч",
+        "\"swimming_left_and_right\"": "плавання",
+        "\"wandering\"": "бродіння",
+        "\"wobbling\"": "хитання"
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "пурхання",
+        "\"growing\"": "ріст",
+        "\"jittering\"": "тремтіння",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "стиснення",
+        "\"spinning_left\"": "обертання ліворуч",
+        "\"spinning_right\"": "обертання праворуч",
+        "\"swimming_left_and_right\"": "плавання",
+        "\"wandering\"": "бродіння",
+        "\"wobbling\"": "хитання",
+        "\"all\"": ""
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "",
+    "options": {
+      "N": {
+        "0": "",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "обертання праворуч",
+        "new Behavior(spinning_left, [])": "обертання ліворуч",
+        "new Behavior(fluttering, [])": "пурхання",
+        "new Behavior(jittering, [])": "тремтіння",
+        "new Behavior(wobbling, [])": "хитання",
+        "new Behavior(wandering, [])": "бродіння",
+        "new Behavior(patrolling, [])": "патрулювання"
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "{SPRITE} говорить {SPEECH}",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": "припиняє"
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": "малювати двійково {BIN}"
+  },
+  "binary_drawBinScreen": {
+    "text": "намалювати екран\n{B1}\n{B2}\n{B3}\n{B4}\n{B5}\n{B6}\n{B7}\n{B8}"
+  },
+  "binary_drawDec": {
+    "text": "малювати десятково {DEC}"
+  },
+  "binary_drawPixelHere": {
+    "text": "встановити піксел {VAL}",
+    "options": {
+      "VAL": {
+        "1": "далі",
+        "0": "вимкнено",
+        "\"toggle\"": "перемикач"
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": "малювати рядок {STR}"
+  },
+  "binary_goTo": {
+    "text": "перейти до {LOC}"
+  },
+  "binary_goToHome": {
+    "text": "перейти до верхньої лівої частини"
+  },
+  "binary_gridSize": {
+    "text": "набір розмір сітки {SIZE}"
+  },
+  "binary_move": {
+    "text": "рухатися {DIR}",
+    "options": {
+      "DIR": {
+        "\"up\"": "вгору",
+        "\"down\"": "вниз",
+        "\"left\"": "ліворуч",
+        "\"right\"": "праворуч"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "коли натиснуто {KEY}",
+    "options": {
+      "KEY": {
+        "\"up\"": "вгору",
+        "\"down\"": "вниз",
+        "\"left\"": "ліворуч",
+        "\"right\"": "праворуч",
+        "\"space\"": "пробіл",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "якщо є шлях {DIR}\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "попереду",
+        "'right'": "праворуч",
+        "'left'": "ліворуч"
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "якщо стою на {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "синій корал",
+        "'redCoralBlock'": "червоний корал",
+        "'sand'": "пісок",
+        "'wool_blue'": "глибока вода",
+        "'planksOak'": "дубові дошки",
+        "'seaLantern'": "морський ліхтар"
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "якщо стою на {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'sand'": "пісок",
+        "'darkPrismarine'": "темний призмарин",
+        "'seaLantern'": "морський ліхтар"
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "рухатись вперед"
+  },
+  "craft_placeBlock": {
+    "text": "поставити {blockType}",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "очищений дуб",
+        "\"strippedDarkOak\"": "очищений темний дуб",
+        "\"stoneBricks\"": "кам'яні цеглини",
+        "\"mossyStoneBricks\"": "кам'яні цеглини з мохом",
+        "\"crackedStoneBricks\"": "тріснуті кам'яні цеглини",
+        "\"chiseledStoneBricks\"": "декоративні кам'яні цеглини",
+        "\"blueCoralBlock\"": "блок синього коралу",
+        "\"pinkCoralBlock\"": "блок рожевого коралу",
+        "\"magentaCoralBlock\"": "блок фіолетового коралу",
+        "\"redCoralBlock\"": "блок червоного коралу",
+        "\"yellowCoralBlock\"": "блок жовтого коралу",
+        "\"blueDeadCoralBlock\"": "блок темно-синього коралу",
+        "\"pinkDeadCoralBlock\"": "блок темно-рожевого коралу",
+        "\"magentaDeadCoralBlock\"": "блок темно-фіолетового коралу",
+        "\"readDeadCoralBlock\"": "блок темно-червоного коралу",
+        "\"yellowDeadCoralBlock\"": "блок темно-жовтого коралу",
+        "\"prismarine\"": "призмарин",
+        "\"darkPrismarine\"": "темний призмарин",
+        "\"seaLantern\"": "морський ліхтар",
+        "\"packedIce\"": "пакет льоду",
+        "\"blueIce\"": "синій лід",
+        "\"blackConcrete\"": "чорний бетон",
+        "\"seaGrass\"": "морська трава",
+        "\"kelp\"": "ламінарія",
+        "\"polishedGranite\"": "полірований граніт"
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "поставити призмарин"
+  },
+  "craft_placeTorch": {
+    "text": "поставити факел"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "повторювати до завершення трубопроводу\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "повторювати до досягнення цілі\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "плодити {ENTITY}",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "тріска",
+        "\"dolphin\"": "дельфін",
+        "\"salmon\"": "лосось",
+        "\"seaTurtle\"": "морська черепаха",
+        "\"squid\"": "кальмар",
+        "\"tropicalFish\"": "тропічна риба"
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "повернути {DIR}",
+    "options": {
+      "DIR": {
+        "right": "праворуч ↻",
+        "left": "ліворуч ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": ""
+  },
+  "ecosystems_eat": {
+    "text": ""
+  },
+  "ecosystems_goldilocks": {
+    "text": "якщо {CONDITION}{SPRITE}\n{STATEMENT}",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "",
+        "\"just right\"": "",
+        "\"too little\"": ""
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "",
+        "{x1:0, x2:400, y1:150, y2:250}": "",
+        "{x1:0, x2:400, y1:0, y2:200}": ""
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": "друкувати {TEXT}"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Бульбашки",
+        "\"confetti\"": "Конфеті",
+        "\"hearts\"": "серця",
+        "\"rain\"": "дощ",
+        "\"starburst\"": "Вибухаюча зірка",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": "встановити заголовок {HEADING}"
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": "встановити підзаголовок {SUBHEADING}"
+  },
+  "transformers_playSoundOptions": {
+    "text": "грати звук {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": ""
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "встановити розмір усіх спрайтів у значення {SIZE}",
+    "options": {
+      "SIZE": {
+        "0.50": "маленький",
+        "0.75": "середньо",
+        "1.00": "великий",
+        "2.00": "",
+        "0": "випадковий"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "встановити для {SPRITE} розмір у значення {SIZE}",
+    "options": {
+      "SIZE": {
+        "0.50": "маленький",
+        "0.75": "середньо",
+        "1.00": "великий",
+        "2.00": "",
+        "0": "випадковий"
+      }
+    }
+  }
+}

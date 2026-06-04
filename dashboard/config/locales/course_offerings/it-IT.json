@@ -1,0 +1,248 @@
+{
+  "it-IT": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Fondamenti di informatica - Corso rapido da 20 ore"
+        },
+        "ai-ethics": {
+          "display_name": "Il nostro codice etico sulla IA"
+        },
+        "aiml": {
+          "display_name": "Intelligenza artificiale (AI) e Apprendimento automatico (Machine Learning)"
+        },
+        "algebra": {
+          "display_name": "Informatica in Algebra"
+        },
+        "allthethingscourse": {
+          "display_name": "corso globale"
+        },
+        "applab-intro": {
+          "display_name": "Introduzione a Sviluppo App"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Viaggio Acquatico"
+        },
+        "artist": {
+          "display_name": "Artista"
+        },
+        "computer-vision": {
+          "display_name": "Visione artificiale"
+        },
+        "course1": {
+          "display_name": "Corso 1"
+        },
+        "course2": {
+          "display_name": "Corso 2"
+        },
+        "course3": {
+          "display_name": "Corso 3"
+        },
+        "course4": {
+          "display_name": "Corso 4"
+        },
+        "coursea": {
+          "display_name": "Fondamenti di informatica - Corso A"
+        },
+        "courseb": {
+          "display_name": "Fondamenti di informatica - Corso B"
+        },
+        "coursec": {
+          "display_name": "Fondamenti di informatica - Corso C"
+        },
+        "coursed": {
+          "display_name": "Fondamenti di informatica - Corso D"
+        },
+        "coursee": {
+          "display_name": "Fondamenti di informatica - Corso E"
+        },
+        "coursef": {
+          "display_name": "Fondamenti di informatica - Corso F"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "Navigare nel sito Code.org per gli Insegnanti di CSA Pilota"
+        },
+        "csa-u8-dev": {
+          "display_name": "svi-csa-u8"
+        },
+        "csa5-exemplars": {
+          "display_name": "esemplari-csa5"
+        },
+        "csd": {
+          "display_name": "Alla scoperta dell'informatica"
+        },
+        "csd-post-survey": {
+          "display_name": "Sondaggio post-corso per studenti ('18-'19)"
+        },
+        "csd3-virtual": {
+          "description": "Muoviti al tuo ritmo in questa introduzione al nostro ambiente Game Lab mentre programmi animazioni, grafica interattiva e giochi.",
+          "display_name": "Introduzione autodidattica a Game Lab"
+        },
+        "csp": {
+          "display_name": "Princìpi di informatica"
+        },
+        "csp3-virtual": {
+          "description": "Sblocca la possibilità di creare app ricche e interattive con JavaScript nell'App Lab!"
+        },
+        "csp5-virtual": {
+          "display_name": "Programmazione guidata degli eventi in App Lab"
+        },
+        "dance": {
+          "display_name": "Ballando col codice (2018)"
+        },
+        "dance-ai": {
+          "display_name": "Ballando col codice: edizione IA"
+        },
+        "dance-extras": {
+          "display_name": "Continua a ballare (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Ballando col Codice Unplugged (lezione tradizionale)"
+        },
+        "data-science": {
+          "display_name": "Scienza dei dati"
+        },
+        "design-process": {
+          "display_name": "Il Processo di Progettazione"
+        },
+        "devices": {
+          "display_name": "Creazione di app con dispositivi (Circuit Playground)"
+        },
+        "edit-code": {
+          "display_name": "Modifica il Codice"
+        },
+        "facilitator-onboarding": {
+          "display_name": "Onboarding del facilitatore"
+        },
+        "flappy": {
+          "display_name": "Flappy"
+        },
+        "frozen": {
+          "display_name": "Programma con Anna ed Elsa"
+        },
+        "gumball": {
+          "display_name": "Laboratorio con Gumball"
+        },
+        "halloween": {
+          "display_name": "halloween"
+        },
+        "hello-world-animals": {
+          "display_name": "Ciao mondo - Animali"
+        },
+        "hello-world-emoji": {
+          "display_name": "Ciao mondo - Emoji"
+        },
+        "hello-world-food": {
+          "display_name": "Ciao mondo - Cibo"
+        },
+        "hello-world-retro": {
+          "display_name": "Ciao mondo - Retrò"
+        },
+        "hello-world-soccer": {
+          "display_name": "Ciao mondo - Calcio"
+        },
+        "hello-world-space": {
+          "display_name": "Ciao mondo - Spazio"
+        },
+        "hero": {
+          "display_name": "Minecraft: Il viaggio dell'eroe"
+        },
+        "hourofcode": {
+          "description": "Impara i concetti base dell'informatica con i personaggi di Angry Birds, Plant vs. Zombies, e Scrat di L'Era Glaciale!",
+          "display_name": "Labirinto Classico"
+        },
+        "how-ai-works": {
+          "display_name": "Come funziona l'IA"
+        },
+        "iceage": {
+          "display_name": "Laboratorio con L'Era Glaciale"
+        },
+        "infinity": {
+          "display_name": "Disney Infinity"
+        },
+        "jigsaw": {
+          "display_name": "Puzzle"
+        },
+        "mc": {
+          "display_name": "Un'avventura con Minecraft"
+        },
+        "minecraft": {
+          "display_name": "Programma il tuo Minecraft"
+        },
+        "music-jam": {
+          "display_name": "Laboratorio musicale - Jam Session"
+        },
+        "music-tutorial-2024": {
+          "description": "In questa coinvolgente lezione, gli studenti usano il Laboratorio musicale per sviluppare capacità di programmazione e comporre canzoni,  collegando tecnologia e creatività.",
+          "display_name": "Esercitazione con il Laboratorio musicale"
+        },
+        "oceans": {
+          "display_name": "L'Intelligenza Artificiale per il mare"
+        },
+        "outbreak": {
+          "display_name": "Simulazione di epidemia"
+        },
+        "outbreak-csc": {
+          "display_name": "Simulazione di epidemia"
+        },
+        "pixelation": {
+          "display_name": "Conversione di pixel"
+        },
+        "playlab": {
+          "display_name": "Laboratorio"
+        },
+        "poem-art": {
+          "display_name": "L'arte della poesia"
+        },
+        "poetry": {
+          "display_name": "Informatica e poesia"
+        },
+        "poetry-hoc3": {
+          "display_name": "Ora del codice L'arte della poesia"
+        },
+        "self-paced-pl-aiml": {
+          "display_name": "Insegnare IA e Apprendimento Automatico"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "Insegnamento dello Sviluppo Web"
+        },
+        "self-paced-pl-csp": {
+          "display_name": "Insegnare i Principi Informatici"
+        },
+        "soccer": {
+          "display_name": "calcio"
+        },
+        "sports": {
+          "display_name": "Programma il tuo Sport Game"
+        },
+        "starwars": {
+          "display_name": "Guerre Stellari: Costruisci una galassia con il codice ( JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "Guerre Stellari: Costruisci una galassia con il codice (Blockly)"
+        },
+        "step": {
+          "display_name": "passo"
+        },
+        "teaching-csd-aiml": {
+          "display_name": "Insegnare IA e Apprendimento Automatico"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "Insegnamento dello Sviluppo Web"
+        },
+        "tesstest921": {
+          "display_name": "tesstest921"
+        },
+        "text-compression": {
+          "display_name": "Compressione del testo"
+        },
+        "valentine": {
+          "display_name": "sanvalentino"
+        },
+        "web-development": {
+          "display_name": "Sviluppo Web"
+        }
+      }
+    }
+  }
+}

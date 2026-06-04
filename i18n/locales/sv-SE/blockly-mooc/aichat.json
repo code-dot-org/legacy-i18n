@@ -1,0 +1,16 @@
+{
+  "addCustomizationButtonText": "Lägg till",
+  "addCustomizationCompletionText": "Tillagd",
+  "aria_startOver": "Börja om",
+  "continue": "Fortsätt",
+  "editModeButtonText": "Redigera",
+  "modelCard_descriptionHeader": "Beskrivning",
+  "modelComparisonCompletionButton": "Avsluta",
+  "modelCustomization_updateButtonText": "Uppdatera",
+  "modelCustomizationTab_modelPublishText": "Publicera",
+  "modelCustomizationSaveButtonText": "Spara",
+  "remove": "Ta bort",
+  "saveChangesSucessAlert": "Sparade",
+  "technicalInfoHeader_overview": "Översikt",
+  "upload": "Ladda upp"
+}

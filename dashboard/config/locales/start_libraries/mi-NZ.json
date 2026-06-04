@@ -1,0 +1,37 @@
+{
+  "mi-NZ": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "noun17": "tā",
+            "noun25": "koraha",
+            "noun29": "karetao",
+            "noun45": "kōhatu",
+            "noun46": "painaporo",
+            "noun52": "tarākona",
+            "noun64": "katiora",
+            "noun8": "hanawiti",
+            "noun9": "ana",
+            "probabilityContinueButton_24": "Haere tonu"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Ki Muri"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Tautuhi Anō"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "probabilityContinueButton_24": "Haere tonu"
+          }
+        }
+      }
+    }
+  }
+}

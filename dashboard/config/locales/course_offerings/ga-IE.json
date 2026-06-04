@@ -1,0 +1,99 @@
+{
+  "ga-IE": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Bunchúrsa Luathaithe Ríomheolaíochta"
+        },
+        "algebra": {
+          "display_name": "An Ríomheolaíocht san Ailgéabar"
+        },
+        "allthethingscourse": {
+          "display_name": "cúrsauilechuimsitheach"
+        },
+        "applab-intro": {
+          "display_name": "Buneolas ar an tSaotharlann Aipeanna"
+        },
+        "artist": {
+          "display_name": "Ealaíontóir"
+        },
+        "course1": {
+          "display_name": "Cúrsa 1"
+        },
+        "course2": {
+          "display_name": "Cúrsa 2"
+        },
+        "course3": {
+          "display_name": "Cúrsa 3"
+        },
+        "course4": {
+          "display_name": "Cúrsa 4"
+        },
+        "csd": {
+          "display_name": "Fionnachtana sa Ríomheolaíocht"
+        },
+        "csp": {
+          "display_name": "Foras Feasa ar an Ríomheolaíocht"
+        },
+        "dance": {
+          "display_name": "Cóisir Dhamhsa (2018)"
+        },
+        "dance-extras": {
+          "display_name": "Lean ort a damhsa (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Cóisir Dhamhsa Dhíphlugáilte"
+        },
+        "edit-code": {
+          "display_name": "Cuir an Cód in Eagar"
+        },
+        "flappy": {
+          "display_name": "Cód Flappy"
+        },
+        "frozen": {
+          "display_name": "Códáil in éindí le hAnna agus Elsa"
+        },
+        "gumball": {
+          "display_name": "Spraotharlann: Gumball"
+        },
+        "hoc-encryption": {
+          "display_name": "An Uair Chódála: Criptiú Simplí"
+        },
+        "hourofcode": {
+          "description": "Foghlaim buntús na ríomheolaíochta le carachtair ó Angry Birds, Plants vs. Zombies, agus Scrat ó Ice Age!",
+          "display_name": "Cathair Ghríobháin Chlasaiceach"
+        },
+        "iceage": {
+          "display_name": "Spraotharlann: Ice Age"
+        },
+        "infinity": {
+          "display_name": "Spraotharlann Disney Infinity"
+        },
+        "jigsaw": {
+          "display_name": "Míreanna Mearaí"
+        },
+        "mc": {
+          "display_name": "Eachtránaí Minecraft"
+        },
+        "minecraft": {
+          "display_name": "Dearthóir Minecraft"
+        },
+        "oceans": {
+          "display_name": "AI ar son an Aigéin"
+        },
+        "playlab": {
+          "display_name": "Spraotharlann"
+        },
+        "soccer": {
+          "display_name": "sacar"
+        },
+        "starwars": {
+          "display_name": "Star Wars: Tóg do Réaltra Féin le Cód (JavaScript)"
+        },
+        "step": {
+          "display_name": "céim"
+        }
+      }
+    }
+  }
+}

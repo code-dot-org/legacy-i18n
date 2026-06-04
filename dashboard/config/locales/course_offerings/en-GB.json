@@ -1,0 +1,23 @@
+{
+  "en-GB": {
+    "data": {
+      "course_offerings": {
+        "course1": {
+          "display_name": "Course 1"
+        },
+        "course2": {
+          "display_name": "Course 2"
+        },
+        "course3": {
+          "display_name": "Course 3"
+        },
+        "course4": {
+          "display_name": "Course 4"
+        },
+        "step": {
+          "display_name": "Step"
+        }
+      }
+    }
+  }
+}

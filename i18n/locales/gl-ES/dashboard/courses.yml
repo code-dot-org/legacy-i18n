@@ -1,0 +1,160 @@
+---
+gl:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: AP® Principios da informática
+          title: Principios da informática ('17-'18)
+          version_title: "'17-'18"
+        csd-2017:
+          assignment_family_title: Descubrimentos da informática
+          title: Descubrimentos da informática ('17-'18)
+          version_title: "'17-'18"
+          description_short: Un curso introdutorio da ciencias da información que permite os estudantes crear artefactos auténticos.
+        allthethingscourse:
+          title: allthethingscourse
+          description_short: Este é un curso para allthethings
+          description_student: Este é un curso para allthethings e ten unha descrición máis longa para o alumnado
+          description_teacher: Este é un curso para allthethings e ten unha descrición máis longa para o profesorado
+        csd-2018:
+          assignment_family_title: Descubrimentos da informática
+          title: Descubrimentos da informática ('18-'19)
+          version_title: "'18-'19"
+          description_short: Un curso introdutorio da ciencias da información que permite os estudantes crear artefactos auténticos.
+        csp-2018:
+          assignment_family_title: AP® Principios da informática
+          title: Principios da informática ('18-'19)
+          version_title: "'18-'19"
+        csd-2019:
+          description_short: Un curso introdutorio da ciencias da información que permite os estudantes crear artefactos auténticos.
+        csd-2020:
+          description_short: Un curso introdutorio da ciencias da información que permite os estudantes crear artefactos auténticos.
+        mike-test:
+          title: Fundamentos de Informática
+        csd-2023:
+          title: Descubrimentos da informática
+        csp-2025:
+          title: AP® Principios da informática
+        step:
+          title: Paso
+          description_short: Titorial paso a paso
+          description_student: Titorial paso a paso
+          description_teacher: Titorial paso a paso
+        course4pre:
+          title: Prerequisitos do Curso 4
+          description_short: Un breve resumo de conceptos para os estudantes que non deron os cursos 2 e 3.
+          description_student: Un breve resumo de conceptos para os estudantes que non deron os cursos 2 e 3.
+          description_teacher: Un breve resumo de conceptos para os estudantes que non deron os cursos 2 e 3.
+        algebra:
+          title: Informática na álxebra
+        hoc-impact-study:
+          description_short: Proba os fundamentos da informa\*tica con moitos personaxes divertidos!
+        edit-code:
+          title: Editar código
+          description_short: Editar código
+          description_student: Editar código
+          description_teacher: Editar código
+        netsim:
+          title: Simulador de internet
+        events:
+          title: Eventos
+          description_short: Eventos
+          description_student: Eventos
+          description_teacher: Eventos
+        jigsaw:
+          title: Crebacabezas
+          description_short: Proba o noso titorial de Jigsaw.
+          description_student: Proba o noso titorial de Jigsaw.
+          description_teacher: Proba o noso titorial de Jigsaw.
+        playlab:
+          title: Laboratorio de Xogos
+          description_short: Crea unha historia ou fai un xogo con Laboratorio de Xogos!
+          description_student: Crea unha historia ou fai un xogo con Laboratorio de Xogos!
+          description_teacher: Crea unha historia ou fai un xogo con Laboratorio de Xogos!
+        hour-of-code:
+          title: Hora de Código 2013
+          description_short: Proba os fundamentos da informa\*tica con moitos personaxes divertidos!
+          description_student: Proba os fundamentos da informa\*tica con personaxes de Angry Birds e Plantas vs. Zombis!
+          description_teacher: Proba os fundamentos da informa\*tica con personaxes de Angry Birds e Plantas vs. Zombis!
+        iceage:
+          title: O xogo de laboratorio da Idade de xeo
+          description_short: Crea unha historia ou crea un xogo co laboratorio de xogo da Idade de Xeo!
+          description_student: Crea unha historia ou crea un xogo co laboratorio de xogo da Idade de Xeo!
+          description_teacher: Crea unha historia ou crea un xogo co laboratorio de xogo da Idade de Xeo!
+        gumball:
+          title: Laboratorio de xogo de Gumball
+          description_short: Crea unha historia ou fai un xogo co laboratorio de xogo de Gumball!
+          description_student: Crea unha historia ou fai un xogo co laboratorio de xogo de Gumball!
+          description_teacher: Crea unha historia ou fai un xogo co laboratorio de xogo de Gumball!
+        infinity:
+          title: Laboratorio de Xogo Disney Infinity
+          description_short: Utiliza o laboratorio de xogos para crear unha historia ou xogo protagonizada por personaxes de Disney Infinity.
+          description_student: Utiliza o laboratorio de xogos para crear unha historia ou xogo protagonizada por personaxes de Disney Infinity.
+          description_teacher: Utiliza o laboratorio de xogos para crear unha historia ou xogo protagonizada por personaxes de Disney Infinity.
+        starwars:
+          description_short: Aprende a programar androides e crea o teu propio xogo Star Wars nunha galaxia moi, moi afastada.
+          description_student: Aprende a programar androides e crea o teu propio xogo Star Wars nunha galaxia moi, moi afastada.
+          description_teacher: Aprende a programar androides e crea o teu propio xogo Star Wars nunha galaxia moi, moi afastada.
+        artist:
+          title: Artista
+          description_short: Debuxa imaxes estupendas e deseños co Artista!
+          description_student: Debuxa imaxes estupendas e deseños co Artista!
+          description_teacher: Debuxa imaxes estupendas e deseños co Artista!
+        starwarsblocks:
+          description_short: Aprende a programar androides e crea o teu propio xogo Star Wars nunha galaxia moi, moi afastada.
+          description_student: Aprende a programar androides e crea o teu propio xogo Star Wars nunha galaxia moi, moi afastada.
+          description_teacher: Aprende a programar androides e crea o teu propio xogo Star Wars nunha galaxia moi, moi afastada.
+        frozen:
+          title: Programa con Ana e Elsa
+          description_short: Usa a programación para explorar a maxia e a beleza do xeo con Anna e Elsa.
+          description_student: Imos usar código para unirnos a Ana e Elsa mentres exploran a maxia e a beleza do xeo. Crearás flocos de neve e padróns a medida que patinas sobre xeo e farás unha paisaxe invernal que logo podes compartir cos teus amigos!
+          description_teacher: Imos usar código para unirnos a Ana e Elsa mentres exploran a maxia e a beleza do xeo. Crearás flocos de neve e padróns a medida que patinas sobre xeo e farás unha paisaxe invernal que logo podes compartir cos teus amigos!
+        course4:
+          title: Curso 4
+          description_short: Os alumnos que fan o curso 4 deben ter feitos xa os cursos 2 e 3.
+          description_student: O Curso 4 está deseñado para estudantes que fixeron os cursos 2 e 3. O alumnado aprenderá a resolver problemas de maior complexidade segundo vaian aprendendo a combinar varios conceptos para cada desafío. Ao remate do curso, os estudantes serán quen de crear programas que amosen habilidades múltiples, incluídos bucles e funcións con parámetros. Recomendado dende 4º de Primaria a 2º de ESO.
+          description_teacher: O Curso 4 está deseñado para estudantes que fixeron os cursos 2 e 3. O alumnado aprenderá a resolver problemas de maior complexidade segundo vaian aprendendo a combinar varios conceptos para cada desafío. Ao remate do curso, os estudantes serán quen de crear programas que amosen habilidades múltiples, incluídos bucles e funcións con parámetros. Recomendado dende 4º de Primaria a 2º de ESO.
+        flappy:
+          title: Código do Flappy bird
+          description_short: Escribe o teu propio xogo Flappy en menos de 10 minutos!
+          description_student: Queer crear o seu proprio xogo en menos de 10 minutos? Experimente o noso titorial sobre o Código do Flappy bird!
+          description_teacher: Queer crear o seu proprio xogo en menos de 10 minutos? Experimente o noso titorial sobre o Código do Flappy bird!
+        mc:
+          description_short: Explora o mundo de Minecraft a través do código
+          description_student: Usa bloques de código para acompañar a Steve ou a Alex nunha aventura polo mundo de Minecraft
+          description_teacher: Usa bloques de código para acompañar a Steve ou a Alex nunha aventura polo mundo de Minecraft
+        course3:
+          title: Curso 3
+          description_short: O Curso 3 e\* unha continuacio\*n do Curso 2.
+          description_student: O Curso 3 está deseñado para estudantes que fixeron o Curso 2. Profundarase en temas de programación xa presentados nos cursos anteriores, e que dan solucións flexíbeis a problemas máis complexos. Ao remate do curso, os estudantes son quen de crear historias e xogos interactivos que poden compartir con calquera. Recomendado para os cursos 4º a 5º de Primaria.
+          description_teacher: O Curso 3 está deseñado para estudantes que fixeron o Curso 2. Profundarase en temas de programación xa presentados nos cursos anteriores, e que dan solucións flexíbeis a problemas máis complexos. Ao remate do curso, os estudantes son quen de crear historias e xogos interactivos que poden compartir con calquera. Recomendado para os cursos 4º a 5º de Primaria.
+        course2:
+          title: Curso 2
+          description_short: O Curso 2 esta\* desenh\*ado para estudantes que poden ler.
+          description_student: O Curso 2 está deseñado para estudantes que poden ler e non teñen experiencia previa en programación. Neste curso os estudantes crearán programas para resolver problemas e desenvolver xogos interactivos ou historias que poden compartir. Recoméndase para os cursos 2 a 5 de primaria.
+          description_teacher: O Curso 2 está deseñado para estudantes que poden ler e non teñen experiencia previa en programación. Neste curso os estudantes crearán programas para resolver problemas e desenvolver xogos interactivos ou historias que poden compartir. Recoméndase para os cursos 2 a 5 de primaria.
+        course1:
+          title: Curso 1
+          description_short: O Curso 1 esta\* desenh_ado para lectores tempera_ns.
+          description_student: O Curso 1 esta deseñado para permitir aos lectores primeirizos crear programas de computador que lles axuden a aprender a colaborar con outros, desenvolver habilidades de solución de problemas, e persistir en tarefas difíciles. Para o final deste curso, os estudantes crean o seu propio xogo personalizado ou historia que poden compartir. Recomendado para primeiro grao de primaria.
+          description_teacher: O Curso 1 esta deseñado para permitir aos lectores primeirizos crear programas de computador que lles axuden a aprender a colaborar con outros, desenvolver habilidades de solución de problemas, e persistir en tarefas difíciles. Para o final deste curso, os estudantes crean o seu propio xogo personalizado ou historia que poden compartir. Recomendado para primeiro grao de primaria.
+        20-hour:
+          title: Curso acelerado de Introdución a programación informática
+          description_short: Este curso de 20 horas cobre os conceptos ba_sicos de informa_tica e programacio\*n dos cursos 2-4.
+          description_student: Este curso de 20 horas introduce o núcleo da informática e os conceptos da programación. O curso está deseñado para o seu uso en clase para os cursos de primaria pero é divertido aprender con calquera idade!
+          description_teacher: Este curso de 20 horas introduce o núcleo da informática e os conceptos da programación. O curso está deseñado para o seu uso en clase para os cursos de primaria pero é divertido aprender con calquera idade!
+        hourofcode:
+          title: Labirinto clásico
+          description_short: Proba os fundamentos da informa\*tica con moitos personaxes divertidos!
+          description_student: Proba os fundamentos da informática cos personaxes de Angry Birds, Plantas vs Zombies e o Scrat da Era do Xeo!
+          description_teacher: Proba os fundamentos da informática cos personaxes de Angry Birds, Plantas vs Zombies e o Scrat da Era do Xeo!
+    resources:
+      curriculum/csd/2017:
+        name: Currículo
+      curriculum/csd/2018:
+        name: Currículo
+      curriculum/csd/2019:
+        name: Currículo
+      curriculum/csd/2020:
+        name: Currículo

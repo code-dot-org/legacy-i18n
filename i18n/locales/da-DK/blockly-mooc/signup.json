@@ -1,0 +1,10 @@
+{
+  "email_address": "Email adresse",
+  "password": "Adgangskode",
+  "parent": "Forældre",
+  "other": "Andre",
+  "educator": "Underviser",
+  "admin": "Administrator",
+  "go_to_my_account": "Gå til min konto",
+  "female": "Kvinde"
+}

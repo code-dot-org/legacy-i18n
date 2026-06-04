@@ -1,0 +1,297 @@
+{
+  "sq-AL": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Hyrje në kurset e shkencave kompjuterike"
+        },
+        "2021drafting": {
+          "display_name": "Skripti i planifikimit për CSF 2021"
+        },
+        "ai-classroom-test": {
+          "display_name": "testi-ai-nëklasë"
+        },
+        "ai-ethics": {
+          "display_name": "Kodi ynë i etikës AI"
+        },
+        "aiml": {
+          "display_name": "IA dhe Mësimi i Makinerisë"
+        },
+        "algebra": {
+          "display_name": "Shkenëa Kompjuterike në Algjebër"
+        },
+        "algebraa": {
+          "display_name": "Shkenca kompjuterike në algjebrë: Kursi A"
+        },
+        "algebrab": {
+          "display_name": "Shkenca kompjuterike në algjebrë: Kursi B"
+        },
+        "allthesurveys": {
+          "display_name": "tëgjithëpyetësorët"
+        },
+        "allthethingscourse": {
+          "display_name": "Kursi i përmbledhur me të gjitha mësimet"
+        },
+        "andrea-test": {
+          "display_name": "Andrea-test"
+        },
+        "applab-intro": {
+          "display_name": "Hyrje në App Lab"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Udhëtimi ujor"
+        },
+        "artist": {
+          "display_name": "Artisti"
+        },
+        "code-break": {
+          "display_name": "Shkëputja e kodit"
+        },
+        "code-break-younger": {
+          "display_name": "Code Break Inscenizimi për nxënësit e ri"
+        },
+        "course1": {
+          "display_name": "Kursi 1"
+        },
+        "course2": {
+          "display_name": "Kursi 2"
+        },
+        "course3": {
+          "display_name": "Kursi 3"
+        },
+        "course4": {
+          "display_name": "Kursi 4"
+        },
+        "coursea": {
+          "display_name": "Bazat e CS: Kursi A"
+        },
+        "courseb": {
+          "display_name": "Bazat e CS: Kursi B"
+        },
+        "coursec": {
+          "display_name": "Bazat e CS: Kursi C"
+        },
+        "coursed": {
+          "display_name": "Bazat e CS: Kursi D"
+        },
+        "coursee": {
+          "display_name": "Bazat e CS: Kursi E"
+        },
+        "coursee-ramp": {
+          "display_name": "kursie-ramp"
+        },
+        "coursef": {
+          "display_name": "Bazat e CS: Kursi F"
+        },
+        "coursef-2022-pilot": {
+          "display_name": "kursi-2022-pilot"
+        },
+        "csa-backpack-2022": {
+          "display_name": "çantë shpine csa-2022"
+        },
+        "csa-preview": {
+          "display_name": "csa-paraqitje"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "Navigimi i Code.org për mësimdhënësit pilot të CSA"
+        },
+        "csa-u6-dev": {
+          "display_name": "csa-u6-dev"
+        },
+        "csa-u7-dev": {
+          "display_name": "csa-u7-dev"
+        },
+        "csc-bookcover": {
+          "display_name": "csc-bookcover"
+        },
+        "csd": {
+          "display_name": "Zbulimet e Shkencave Kompjuterike"
+        },
+        "csd-post-survey": {
+          "display_name": "Anketa e nxxënësve CSD Pas Kursit ('18-'19)"
+        },
+        "csd3-virtual": {
+          "display_name": "Prezantim i Pavarur në Game Lab"
+        },
+        "csd4-preview-2021": {
+          "display_name": "CSD Njësia 4 - Procesi i Dizajnit ('21-'22 Beta Preview)"
+        },
+        "csd5-preview-2021": {
+          "display_name": "CSD Njësia 5 - Të dhënat dhe shoqëria ('21-'22 Beta Preview)"
+        },
+        "csf-2021-pilot": {
+          "display_name": "Bazat e CS 2021 Piloti"
+        },
+        "csp": {
+          "display_name": "Ap® Parimet e Shkencave Kompjuterike"
+        },
+        "csp-mid-survey": {
+          "display_name": "Anketa e nxënësve të CSP Pas Kursit"
+        },
+        "csp3-virtual": {
+          "display_name": "Hyrjen në Programin me Turtle në App Lab me ritëm të vetë-përshtatur\n\n"
+        },
+        "csp5-virtual": {
+          "display_name": "Programimi i drejtuar nga ngjarjet në App Lab"
+        },
+        "curriculum-sandbox-levels": {
+          "display_name": "kurrikula-sandbox-nivele"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "Siguria kibernetike dhe ndikimet globale"
+        },
+        "dance": {
+          "display_name": "Festa e vallëzimit (2018)"
+        },
+        "dance-extras": {
+          "display_name": "Vazhdoni të kërceni (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Festa e Vallëzimit: Aktivitet i shkëputur"
+        },
+        "deepdive-debugging": {
+          "display_name": "Mësimet e korrigjimit për edukatorët"
+        },
+        "edit-code": {
+          "display_name": "Ndrysho kodin"
+        },
+        "exploring-gen-ai": {
+          "display_name": "Eksplorimi i AI gjeneruese"
+        },
+        "fancygeometry-pilot": {
+          "display_name": "piloti-gjeomentrisësëavancuar"
+        },
+        "fit2019-apprentice": {
+          "display_name": "Reflektimet e nxënësve për punëtorinë verore 2019"
+        },
+        "flappy": {
+          "display_name": "Kodi Flappy"
+        },
+        "frozen": {
+          "display_name": "Kodo me Ann-en dhe Elsa-n"
+        },
+        "gumball": {
+          "display_name": "Laboratori i Luajtjes Gumball"
+        },
+        "halloween": {
+          "display_name": "Halloween"
+        },
+        "hello-world-animals": {
+          "display_name": "Hello World: Kafshët"
+        },
+        "hello-world-emoji": {
+          "display_name": "Hello World: Emoji"
+        },
+        "hello-world-food": {
+          "display_name": "Hello World: Ushqim"
+        },
+        "hello-world-retro": {
+          "display_name": "Hello World: Retro"
+        },
+        "hello-world-soccer": {
+          "display_name": "Përshëndetje Botërore: futboll"
+        },
+        "hero": {
+          "display_name": "Minecraft: Udhëtimi i Heroit"
+        },
+        "hoc-encryption": {
+          "display_name": "Ora e kodimit: Kriptimi i thjeshtë"
+        },
+        "hourofcode": {
+          "description": "Provo bazat e shkencës kompjuterike me karaktere nga Angry Birds, Plants vs. Zombies dhe Ketrit nga Ice Age!",
+          "display_name": "Labirint Klasik"
+        },
+        "iceage": {
+          "display_name": "Laboratori i lojës Epoka e Akullnajave"
+        },
+        "infinity": {
+          "display_name": "Larmishmeria e lojrave ne laboratorin e Disney"
+        },
+        "jess-test-script": {
+          "display_name": "test-skenari-jess"
+        },
+        "jigsaw": {
+          "display_name": "Jigsaw"
+        },
+        "kodea-pd-2021": {
+          "display_name": "Duke mësuar bazat e llogaritjes"
+        },
+        "mc": {
+          "display_name": "Aventurieri Minecraft"
+        },
+        "minecraft": {
+          "display_name": "Dizenjuesi i Minecraft"
+        },
+        "ml-playground": {
+          "display_name": "ml-këndi lojërave"
+        },
+        "oceans": {
+          "display_name": "IA për oqeanet"
+        },
+        "outbreak": {
+          "display_name": "Simulator shpërthimi"
+        },
+        "outbreak-csc": {
+          "display_name": "Shpërthimi"
+        },
+        "outbreakmodule": {
+          "display_name": "moduli i shpërthimit"
+        },
+        "pixelation": {
+          "display_name": "Pixelation"
+        },
+        "pl-playground": {
+          "display_name": "pl-këndi i lojërave"
+        },
+        "playlab": {
+          "display_name": "Play Lab"
+        },
+        "poem-art": {
+          "display_name": "Arti i poezisë"
+        },
+        "poembot": {
+          "display_name": "botipoetik"
+        },
+        "poembot-springforum21": {
+          "display_name": "botipoetik-forumiipranverës21"
+        },
+        "poetry": {
+          "display_name": "Kodimi me poezi"
+        },
+        "poster": {
+          "display_name": "poster"
+        },
+        "rbo-reference": {
+          "display_name": "rbo-referenca"
+        },
+        "self-paced-pl-csd": {
+          "display_name": "Mësimdhënia e Zbulimeve në Shkencat Kompjuterike"
+        },
+        "self-paced-pl-csp": {
+          "display_name": "Mësimdhënia e Parimeve të Shkencave Kompjuterike (CS Principles)"
+        },
+        "soccer": {
+          "display_name": "futboll"
+        },
+        "sports": {
+          "display_name": "Krijo lojën tënde sportive"
+        },
+        "starwars": {
+          "display_name": "Lufta e yjeve: Ndërtimi i një Galaxy me kod (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "Lufta e yjeve: Ndërtimi i Galaksisë me kod (blloqe)"
+        },
+        "step": {
+          "display_name": "hap"
+        },
+        "valentine": {
+          "display_name": "Shën Valentinit"
+        },
+        "web-development": {
+          "display_name": "Zhvillimi i Uebit"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "sq-AL": {
+    "data": {
+      "standards": {
+        "1.L.6": {
+          "description": "Përdorni fjalët dhe frazat e marra përmes bisedave, leximit dhe përgjigjes ndaj teksteve, duke përfshirë përdorimin e lidhjeve që ndodhin shpesh për të sinjalizuar marrëdhënie të thjeshta (p.sh., sepse)."
+        },
+        "1.SL.1": {
+          "description": "Merrni pjesë në biseda bashkëpunuese me shokë të ndryshëm në lidhje me tema dhe tekste të klasës 1 me bashkëmoshatarët dhe të rriturit në grupe të vogla dhe më të mëdha."
+        },
+        "11-12.RI.4": {
+          "description": "Përcaktoni kuptimin e fjalëve dhe frazave siç përdoren në një tekst, duke përfshirë kuptimet figurative, konotative dhe teknike; analizoni se si një autor përdor dhe rafinon kuptimin e një termi ose termave kyç gjatë një teksti (p.sh., si Madison përcakton"
+        },
+        "2.L.6": {
+          "description": "Përdorni fjalë dhe fraza të marra përmes bisedave, leximit dhe përgjigjjes ndaj teksteve, duke përfshirë përdorimin e mbiemrave dhe veprimrave për të përshkruar (p.sh., Kur fëmijët e tjerë janë të lumtur kjo më bën të lumtur)."
+        },
+        "3.L.6": {
+          "description": "Merrni dhe përdorni fjalë dhe fraza të përgjithshme të bisedës, të nivelit akademikë dhe specifikë për fushën, duke përfshirë ato që sinjalizojnë marrëdhëniet hapësinore dhe kohore (p.sh., Pas darkës atë natë shkuam t'i kërkojmë ato)."
+        },
+        "3.SL.1": {
+          "description": "Angazhohuni në mënyrë efektive në një sërë diskutimesh bashkëpunuese (një-në-një, në grupe dhe të udhëhequr nga mësuesit) me shokë të ndryshëm mbi tema dhe tekste të klasës 3, duke u mbështetur në idetë e të tjerëve dhe duke shprehur qartë veten e tyre."
+        },
+        "4.b": {
+          "description": "Planifikoni dhe menaxhoni aktivitetet për të zhvilluar një zgjidhje ose për të përfunduar një projekt."
+        },
+        "6.a": {
+          "description": "Kuptoni dhe përdorni sistemet e teknologjisë."
+        },
+        "6.c": {
+          "description": "Zgjidhja e problemeve të sistemeve dhe aplikacioneve."
+        },
+        "6.d": {
+          "description": "Transferimi i njohurive aktuale në mësimin e teknologjive të reja."
+        },
+        "CD.L1:3-01": {
+          "description": "Përdorni pajisjet standarde hyrëse dhe dalëse për të operuar me sukses kompjuterët dhe teknologjitë e lidhura."
+        },
+        "CI.L1:3-01": {
+          "description": "Praktikoni shtetësinë digjitale të përgjegjshme (sjelljet ligjore dhe etike) në përdorimin e sistemeve teknologjike dhe softuerit."
+        },
+        "CPP.L1:6-01": {
+          "description": "Përdorni burimet e teknologjisë (p.sh. kalkulatorë, sondat e mbledhjes së të dhënave, pajisjet mobile, video, softuer arsimor dhe mjete në internet) për zgjidhjen e problemeve dhe mësimin e vetë-drejtuar."
+        },
+        "CPP.L1:6-06": {
+          "description": "Zbatoni zgjidhjet e problemeve duke përdorur një gjuhë programimi vizual të bazuar në bllok."
+        },
+        "K.L.4": {
+          "description": "Përcaktoni ose sqaroni kuptimin e fjalëve dhe frazave të panjohura dhe me kuptim të shumëfishtë bazuar në leximin dhe përmbajtjen e parafillorit."
+        },
+        "K.SL.1": {
+          "description": "Merrni pjesë në biseda bashkëpunuese me partnerë të ndryshëm në lidhje me tema dhe tekste të kopshteve me kolegët dhe të rriturit në grupe të vogla dhe më të mëdha."
+        },
+        "MP.1": {
+          "description": "Kuptoni problemet dhe këmbëngulni në zgjidhjen e tyre."
+        },
+        "MP.2": {
+          "description": "Arsyetoni në mënyrë abstrakte dhe sasiore"
+        },
+        "MP.5": {
+          "description": "Përdorni mjetet e duhura në mënyrë strategjike."
+        },
+        "MP.6": {
+          "description": "Merrni parasysh saktësinë"
+        },
+        "MP.8": {
+          "description": "Identifiko dhe shprehi rregullshmëritë në arsyetimin e përsëritur"
+        }
+      }
+    }
+  }
+}

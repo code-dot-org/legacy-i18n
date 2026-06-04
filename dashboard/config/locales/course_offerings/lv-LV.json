@@ -1,0 +1,53 @@
+{
+  "lv-LV": {
+    "data": {
+      "course_offerings": {
+        "algebra": {
+          "display_name": "Datorzinātne Algebrā"
+        },
+        "artist": {
+          "display_name": "Mākslinieks"
+        },
+        "course1": {
+          "display_name": "Kurss 1"
+        },
+        "course2": {
+          "display_name": "Kurss 2"
+        },
+        "course3": {
+          "display_name": "Kurss 3"
+        },
+        "course4": {
+          "display_name": "4. kurss"
+        },
+        "csp": {
+          "display_name": "AP® Datorzinātņu Principi"
+        },
+        "edit-code": {
+          "display_name": "rediģēt kodu"
+        },
+        "flappy": {
+          "display_name": "Flappy kods"
+        },
+        "frozen": {
+          "display_name": "Programmē ar Annu un Elzu"
+        },
+        "hourofcode": {
+          "description": "Mēģiniet datorzinātņu pamatus ar tēliem no dusmīgajiem putniem, augiem pret zombijiem un Skretu no Ledus laikmeta!"
+        },
+        "jigsaw": {
+          "display_name": "Puzle"
+        },
+        "playlab": {
+          "display_name": "Spēles laboratorija"
+        },
+        "soccer": {
+          "display_name": "futbols"
+        },
+        "step": {
+          "display_name": "solis"
+        }
+      }
+    }
+  }
+}

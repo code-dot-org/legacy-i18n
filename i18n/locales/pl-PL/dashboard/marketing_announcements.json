@@ -1,0 +1,19 @@
+{
+  "banners": {
+    "superhero": {
+      "title": "Pomóż swoim uczniom stać się superbohaterami!",
+      "body": "Dołącz do naszego wysoce wspierającego programu rozwoju zawodowego dla nauczycieli.",
+      "buttonText": "Dowiedz się więcej"
+    },
+    "curriculum-launch-2024": {
+      "title": "Odkryj nowy i zaktualizowany program nauczania!",
+      "body": "Odkryj nasze najnowsze jednostki i materiały szkoleniowe, aby zainspirować przyszłych innowatorów technologicznych.",
+      "buttonText": "Zobacz, co nowego"
+    },
+    "user-research-aug-2024": {
+      "title": "",
+      "body": "",
+      "buttonText": ""
+    }
+  }
+}

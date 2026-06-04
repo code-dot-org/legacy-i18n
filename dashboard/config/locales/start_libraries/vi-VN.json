@@ -1,0 +1,79 @@
+{
+  "vi-VN": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Xem dữ liệu",
+            "dataViewButton_25": "Xem dữ liệu",
+            "noun1": "rừng",
+            "noun11": "bút chì",
+            "noun17": "hiệp sĩ",
+            "noun21": "lâu đài",
+            "noun25": "sa mạc",
+            "noun26": "những quyển sách",
+            "noun27": "kính viễn vọng",
+            "noun28": "nến",
+            "noun29": "robot",
+            "noun30": "quyển sách",
+            "noun32": "nhãn dán",
+            "noun33": "vườn",
+            "noun37": "đại dương",
+            "noun4": "Bàn chải đánh răng",
+            "noun43": "cây xương rồng",
+            "noun45": "đá",
+            "noun46": "Trái dứa",
+            "noun47": "bánh quy",
+            "noun48": "thung lũng",
+            "noun5": "cáo",
+            "noun50": "ô",
+            "noun52": "con rồng",
+            "noun60": "đảo",
+            "noun63": "bàn phím",
+            "noun64": "cướp biển",
+            "noun66": "ấm trà",
+            "noun67": "kính mát",
+            "noun68": "sông",
+            "noun69": "thuốc",
+            "noun7": "thìa",
+            "noun71": "bong bóng",
+            "noun8": "bánh sandwich",
+            "noun9": "hang động",
+            "probabilityContinueButton_24": "Tiếp tục"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Trở lại"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Món ăn",
+            "PEOPLE": "Người",
+            "allButtonText": "Tất cả"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Món ăn",
+            "PEOPLE": "Người",
+            "allButtonText": "Tất cả"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Thiết lập lại"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Xem dữ liệu",
+            "dataViewButton_25": "Xem dữ liệu",
+            "probabilityContinueButton_24": "Tiếp tục"
+          }
+        }
+      }
+    }
+  }
+}

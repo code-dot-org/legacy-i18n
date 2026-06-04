@@ -1,0 +1,22 @@
+{
+  "addCustomizationButtonText": "Adicionar",
+  "addCustomizationCompletionText": "Adicionado",
+  "aichatWorkspaceHeader": "Chat de Inteligência Artificial",
+  "aria_flag": "sinalizar",
+  "aria_startOver": "Recomeçar",
+  "continue": "Continuar",
+  "editModeButtonText": "Editar",
+  "modelCard_descriptionHeader": "Descrição",
+  "modelComparisonCompletionButton": "Terminar",
+  "modelCustomizationSaveButtonText": "Guardar",
+  "modelCustomizationTab_modelPublishText": "Publicar",
+  "modelCustomization_updateButtonText": "Atualizar",
+  "remove": "Excluir",
+  "saveChangesSucessAlert": "Guardado",
+  "startOverAichatModelCustomizations": "Esta ação retornará o nível a seu estado inicial e removerá quaisquer personalizações de modelo ou informações do cartão de modelo que você adicionou ou alterou.",
+  "technicalInfoHeader_overview": "Visão geral",
+  "technicalInfoHeader_trainingData": "Dados de treinamento",
+  "upload": "Fazer upload",
+  "waitingForChatResponse": "Esperando por uma resposta...",
+  "whatIsPersonalInformation": "O que são consideradas informações pessoais?"
+}

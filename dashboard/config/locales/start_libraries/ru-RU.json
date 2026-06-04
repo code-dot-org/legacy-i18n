@@ -1,0 +1,79 @@
+{
+  "ru-RU": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Просмотр данных",
+            "dataViewButton_25": "Просмотр данных",
+            "noun1": "лес",
+            "noun11": "карандаш",
+            "noun17": "рыцарь",
+            "noun21": "замок",
+            "noun25": "пустыня",
+            "noun26": "книги",
+            "noun27": "телескоп",
+            "noun28": "свеча",
+            "noun29": "робот",
+            "noun30": "книга",
+            "noun32": "наклейка",
+            "noun33": "сад",
+            "noun37": "океан",
+            "noun4": "зубная щетка",
+            "noun43": "кактус",
+            "noun45": "камень",
+            "noun46": "Ананас",
+            "noun47": "печенье",
+            "noun48": "долина",
+            "noun5": "лиса",
+            "noun50": "зонт",
+            "noun52": "дракон",
+            "noun60": "остров",
+            "noun63": "клавиатура",
+            "noun64": "пират",
+            "noun66": "чашка",
+            "noun67": "очки",
+            "noun68": "река",
+            "noun69": "зелье",
+            "noun7": "шпатель",
+            "noun71": "пузырик",
+            "noun8": "бутерброд",
+            "noun9": "пещера",
+            "probabilityContinueButton_24": "Продолжить"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Назад"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Еда",
+            "PEOPLE": "Люди",
+            "allButtonText": "Все"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Еда",
+            "PEOPLE": "Люди",
+            "allButtonText": "Все"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Сбросить"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Просмотр данных",
+            "dataViewButton_25": "Просмотр данных",
+            "probabilityContinueButton_24": "Продолжить"
+          }
+        }
+      }
+    }
+  }
+}

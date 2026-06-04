@@ -1,0 +1,96 @@
+{
+  "sv-SE": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "20 timmars Intro kurs"
+        },
+        "algebra": {
+          "display_name": "Datavetenskap i Algebra"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Resande vattenlevande"
+        },
+        "artist": {
+          "display_name": "Konstnären"
+        },
+        "course1": {
+          "display_name": "Kurs 1"
+        },
+        "course2": {
+          "display_name": "Kurs 2"
+        },
+        "course3": {
+          "display_name": "Kurs 3"
+        },
+        "course4": {
+          "display_name": "Kurs 4"
+        },
+        "csp": {
+          "display_name": "AP ® Computer Science principer"
+        },
+        "dance-unplugged": {
+          "display_name": "Dansparty akustiskt"
+        },
+        "edit-code": {
+          "display_name": "Redigera kod"
+        },
+        "flappy": {
+          "display_name": "Flappy kod"
+        },
+        "frozen": {
+          "display_name": "Koda med Anna och Elsa"
+        },
+        "gumball": {
+          "display_name": "Gumball Play Lab"
+        },
+        "halloween": {
+          "display_name": "halloween"
+        },
+        "hourofcode": {
+          "description": "Prova grunderna i datavetenskap med figurer från Angry Birds, Plants vs. Zombies och Scrat från Ice Age!",
+          "display_name": "Klassisk labyrint"
+        },
+        "how-ai-works": {
+          "display_name": "Hur AI fungerar"
+        },
+        "iceage": {
+          "display_name": "Ice Age Play Lab"
+        },
+        "infinity": {
+          "display_name": "Disney Infinity Play Lab"
+        },
+        "jigsaw": {
+          "display_name": "Pussel"
+        },
+        "outbreak": {
+          "display_name": "Utbrottssimulator"
+        },
+        "outbreak-csc": {
+          "display_name": "Utbrott"
+        },
+        "pixelation": {
+          "display_name": "Pixelering"
+        },
+        "playlab": {
+          "display_name": "Spel-labb"
+        },
+        "sb-pt-exp": {
+          "display_name": "sb-pt-exp"
+        },
+        "soccer": {
+          "display_name": "fotboll"
+        },
+        "starwars": {
+          "display_name": "Star Wars: Bygg en galax med kod i JavaScript"
+        },
+        "step": {
+          "display_name": "steg"
+        },
+        "text-compression": {
+          "display_name": "Text komprimering"
+        }
+      }
+    }
+  }
+}

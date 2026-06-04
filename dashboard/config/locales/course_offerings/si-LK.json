@@ -1,0 +1,75 @@
+{
+  "si-LK": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "CS පාඨමාලාව වෙත වේගවත් හැඳින්වීමක්"
+        },
+        "algebra": {
+          "display_name": "වීජ ගණිතය තුළින් පරිගණක විද්‍යාව"
+        },
+        "artist": {
+          "display_name": "කලාකරු"
+        },
+        "course1": {
+          "display_name": "පාඨමාලා අංක 1"
+        },
+        "course2": {
+          "display_name": "පාඨමාලාව 2"
+        },
+        "course3": {
+          "display_name": "පාඨමාලාව 3"
+        },
+        "course4": {
+          "display_name": "පාඨමාලාව 4"
+        },
+        "csp": {
+          "display_name": "AP® පරිගණක විද්‍යා මූලධර්ම"
+        },
+        "edit-code": {
+          "display_name": "කේතය සකසන්න"
+        },
+        "flappy": {
+          "display_name": "ෆ්ලැපි කේතය"
+        },
+        "frozen": {
+          "display_name": "ඇනා සහ එල්සා සමඟ කේතනය කරන්න"
+        },
+        "gumball": {
+          "display_name": "ගම්බෝල් ක්‍රීඩා විද්‍යාගාරය"
+        },
+        "hourofcode": {
+          "description": "Angry Birds, Plants vs. Zombies, Ice Age වල චරිත ඇසුරෙන් පරිගණක විද්‍යාවේ මූලික කරුණු ඉගෙනගන්න!",
+          "display_name": "සම්භාව්‍ය අවුල් ජාලය"
+        },
+        "iceage": {
+          "display_name": "අයිස් ඒජ් ක්‍රීඩා විද්‍යාගාරය"
+        },
+        "infinity": {
+          "display_name": "ඩිස්නි අසීමිත ක්‍රීඩා විද්‍යාගාරය"
+        },
+        "jigsaw": {
+          "display_name": "පින්තූර ප්‍රෙහේලිකාව"
+        },
+        "mc": {
+          "display_name": "Minecraft Adventurer"
+        },
+        "minecraft": {
+          "display_name": "Minecraft Designer"
+        },
+        "playlab": {
+          "display_name": "ක්‍රීඩා පරීක්ෂණාගාරය"
+        },
+        "soccer": {
+          "display_name": "පාපන්දු"
+        },
+        "starwars": {
+          "display_name": "Star Wars: කේත හරහා මන්දාකිනිය ගොඩනගන්න (JavaScript)"
+        },
+        "step": {
+          "display_name": "පියවර"
+        }
+      }
+    }
+  }
+}

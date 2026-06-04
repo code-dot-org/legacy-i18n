@@ -1,0 +1,15 @@
+{
+  "addCustomizationButtonText": "Toevoegen",
+  "addCustomizationCompletionText": "Toegevoegd",
+  "continue": "Doorgaan",
+  "editModeButtonText": "Bewerk",
+  "modelCard_descriptionHeader": "Omschrijving",
+  "modelComparisonCompletionButton": "Voltooien",
+  "modelCustomizationSaveButtonText": "Opslaan",
+  "modelCustomizationTab_modelPublishText": "Publiceren",
+  "modelCustomization_updateButtonText": "Bijwerken",
+  "remove": "Verwijderen",
+  "saveChangesSucessAlert": "Opgeslagen",
+  "technicalInfoHeader_overview": "Overzicht",
+  "upload": "Uploaden"
+}

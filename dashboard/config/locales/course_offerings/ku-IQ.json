@@ -1,0 +1,35 @@
+{
+  "ku-IQ": {
+    "data": {
+      "course_offerings": {
+        "allthethingscourse": {
+          "display_name": "خولی هەموو شتێک"
+        },
+        "course1": {
+          "display_name": "Ders 1"
+        },
+        "course2": {
+          "display_name": "Ders 2"
+        },
+        "course3": {
+          "display_name": "Ders 3"
+        },
+        "course4": {
+          "display_name": "Ders 4"
+        },
+        "csd": {
+          "display_name": "دۆزینەوەکانی زانستی کۆمپیوتەر"
+        },
+        "csp": {
+          "display_name": "بنەماکانی زانستی کۆمپیوتەر"
+        },
+        "jigsaw": {
+          "display_name": "مەتەڵە وێنە"
+        },
+        "soccer": {
+          "display_name": "یاری تۆپی پێ"
+        }
+      }
+    }
+  }
+}

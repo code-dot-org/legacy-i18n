@@ -1,0 +1,95 @@
+{
+  "ja-JP": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataLabelMouseover": "データ表示+ランダムマッドリブ-同じくマッドライブラリを完成させた1000人の未加工データを見ることができます。このデータセットのマッドライブラリをランダムに表示することもできます。",
+            "dataTitle_16": "データを表示",
+            "dataViewButton_25": "データを表示",
+            "detailsLabelMouseover": "Mad Libを生成-6つの単語を入力すると、クラスで使われている例と一致するMad libが生成されます。",
+            "madlibnumber": "マッド・リブ #",
+            "madlibsentence1": "むかしむかし、広大で神秘的な場所で ",
+            "madlibsentence2": "小さいけれど冒険好きな人が住んでいた ",
+            "madlibsentence3": "。毎朝、探検に出かけていました ",
+            "madlibsentence4": "隠された宝物や秘密を探して ",
+            "madlibsentence5": "。ある日、旅の途中、古代人に出くわした。 ",
+            "madlibsentence6": "ブドウの木と謎に覆われている。中には魔法のようなものがあった ",
+            "madlibsentence7": " それは発見者に心の底からの願いをかなえる約束だった。",
+            "noun1": "森",
+            "noun10": "剣",
+            "noun11": "鉛筆",
+            "noun17": "騎士",
+            "noun2": "通路",
+            "noun21": "お城",
+            "noun25": "さばく",
+            "noun26": "本",
+            "noun27": "望遠鏡",
+            "noun28": "ローソク",
+            "noun29": "ロボット",
+            "noun3": "パンケーキ",
+            "noun30": "本",
+            "noun32": "ステッカー",
+            "noun33": "ガーデン",
+            "noun37": "海",
+            "noun4": "歯ブラシ",
+            "noun43": "サボテン",
+            "noun45": "石",
+            "noun46": "パイナップル",
+            "noun47": "クッキー",
+            "noun48": "谷\n",
+            "noun5": "キツネ",
+            "noun50": "かさ",
+            "noun52": "ドラゴン",
+            "noun6": "地図",
+            "noun60": "島",
+            "noun63": "キーボード",
+            "noun64": "海賊",
+            "noun66": "ティーポット",
+            "noun67": "サングラス",
+            "noun68": "川",
+            "noun69": "部分\n",
+            "noun7": "へら",
+            "noun71": "泡",
+            "noun8": "サンドイッチ",
+            "noun9": "どうくつ",
+            "nounLabel": "名詞",
+            "probabilityContinueButton_24": "次へ",
+            "probabilityLabelMouseover": "Provability Mad Lib-1つの空欄に複数の可能性を入力すると、プログラムは同じマッドリブを完了した1000人の中から回答の中から最も人気のある単語を選択します。"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "戻る"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "食物\n",
+            "PEOPLE": "人物",
+            "allButtonText": "全て"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "食物\n",
+            "PEOPLE": "人物",
+            "allButtonText": "全て"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "リセット"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "データを表示",
+            "dataViewButton_25": "データを表示",
+            "probabilityContinueButton_24": "次へ"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "ms-MY": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Lihat Data",
+            "dataViewButton_25": "Lihat Data",
+            "noun1": "hutan",
+            "noun11": "pensel",
+            "noun17": "kesatria",
+            "noun21": "istana",
+            "noun25": "padang pasir",
+            "noun26": "buku",
+            "noun27": "teleskop",
+            "noun28": "lilin",
+            "noun29": "robot",
+            "noun30": "buku",
+            "noun32": "pelekat",
+            "noun33": "taman",
+            "noun37": "lautan",
+            "noun4": "berus gigi",
+            "noun43": "kaktus",
+            "noun45": "batu",
+            "noun46": "nenas",
+            "noun47": "biskut",
+            "noun48": "lembah",
+            "noun5": "rubah",
+            "noun50": "payung",
+            "noun52": "naga",
+            "noun60": "pulau",
+            "noun63": "papan kekunci",
+            "noun64": "lanun",
+            "noun66": "teko",
+            "noun67": "cermin mata hitam",
+            "noun68": "sungai",
+            "noun69": "ramuan",
+            "noun7": "spatula",
+            "noun71": "buih",
+            "noun8": "sandwic",
+            "noun9": "gua",
+            "probabilityContinueButton_24": "Teruskan"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Belakang"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Makanan",
+            "PEOPLE": "Individu",
+            "allButtonText": "Semua"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Makanan",
+            "PEOPLE": "Individu",
+            "allButtonText": "Semua"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Tetapkan semula"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Lihat Data",
+            "dataViewButton_25": "Lihat Data",
+            "probabilityContinueButton_24": "Teruskan"
+          }
+        }
+      }
+    }
+  }
+}

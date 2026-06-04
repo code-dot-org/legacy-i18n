@@ -1,0 +1,76 @@
+{
+  "te-IN": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "డేటా చూడండి",
+            "dataViewButton_25": "డేటా చూడండి",
+            "noun1": "అటవీ",
+            "noun11": "పెన్సిల్",
+            "noun17": "గుర్రం",
+            "noun21": "కోట",
+            "noun25": "ఎడారి",
+            "noun26": "పుస్తకాలు",
+            "noun27": "టెలిస్కోప్",
+            "noun28": "కొవ్వొత్తి",
+            "noun29": "రోబో",
+            "noun30": "పుస్తకం",
+            "noun32": "స్టికర్",
+            "noun33": "తోట",
+            "noun37": "సముద్ర",
+            "noun4": "టూత్ బ్రష్",
+            "noun43": "కాక్టస్",
+            "noun46": "పైన్‌ఆపిల్",
+            "noun47": "కుకీ",
+            "noun48": "లోయ",
+            "noun5": "నక్క",
+            "noun50": "ఛత్రం",
+            "noun52": "డ్రాగన్",
+            "noun60": "ద్వీపం",
+            "noun63": "కీబోర్డ్",
+            "noun64": "సముద్ర దొంగ",
+            "noun66": "టీకుండ",
+            "noun67": "సన్ గ్లాసెస్",
+            "noun68": "నది",
+            "noun69": "కషాయము",
+            "noun7": "గరిటెలాంటి",
+            "noun71": "బబ్బుల్స్",
+            "noun8": "శాండ్విచ్",
+            "noun9": "గుహలో",
+            "probabilityContinueButton_24": "కొనసాగండి"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "తిరిగి"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "ఆహార",
+            "PEOPLE": "ప్రజలు"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "ఆహార",
+            "PEOPLE": "ప్రజలు"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "రీసెట్"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "డేటా చూడండి",
+            "dataViewButton_25": "డేటా చూడండి",
+            "probabilityContinueButton_24": "కొనసాగండి"
+          }
+        }
+      }
+    }
+  }
+}

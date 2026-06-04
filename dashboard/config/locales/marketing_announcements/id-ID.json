@@ -1,0 +1,20 @@
+{
+  "id-ID": {
+    "data": {
+      "marketing_announcements": {
+        "banners": {
+          "curriculum-launch-2024": {
+            "body": "Jelajahi unit-unit terbaru kami dan sumber daya pembelajaran profesional untuk menginspirasi para inovator teknologi masa depan.",
+            "buttonText": "Lihat yang baru",
+            "title": "Temukan kurikulum baru dan diperbarui!"
+          },
+          "superhero": {
+            "body": "Bergabunglah dengan Program Pembelajaran Profesional yang sangat mendukung kami untuk para pendidik sekolah menengah dan atas.",
+            "buttonText": "Pelajari lebih banyak",
+            "title": "Bantu siswa-siswa Anda menjadi superhero!"
+          }
+        }
+      }
+    }
+  }
+}

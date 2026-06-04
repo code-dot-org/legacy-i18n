@@ -1,0 +1,23 @@
+{
+  "areYouSure": "Estàs segur?",
+  "consoleHeader": "Consola",
+  "delete": "Elimina",
+  "deleteFile": "Elimina",
+  "deleteFolder": "Elimina",
+  "downloadFile": "Descarregar",
+  "error": "Error",
+  "fontSizeMedium": "Mitjà",
+  "forTeachersOnlyHeader": "Només per a professors",
+  "instructionsHeader": "Instruccions",
+  "makeStarter": "Crear arxiu d'inici",
+  "makeSupport": "Crear arxiu de suport",
+  "makeValidation": "Crear arxiu de validació",
+  "newFile": "Fitxer nou",
+  "preview": "Vista prèvia",
+  "renameFile": "Canviar el nom",
+  "renameFolder": "Canviar el nom",
+  "replace": "Substituir",
+  "run": "Executar",
+  "saveToBackpackTitle": "Desar a la Motxilla",
+  "stop": "Parar"
+}

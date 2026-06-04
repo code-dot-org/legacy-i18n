@@ -1,0 +1,22 @@
+{
+  "blockly_blockPlaySoundTooltip": "дыбыс ойнау",
+  "blockly_blockPlaySoundAtMeasureTooltip": "дыбыс ойнау",
+  "blockly_blockWhenRun": "қосу кезінде",
+  "blockly_blockWhenRunTooltip": "қосу кезінде",
+  "blockly_controlsRepeatTitle": "%1 рет қайтала",
+  "blockly_controlsRepeatInputDo": "жасау",
+  "blockly_controlsRepeatTooltip": "Бұйрықты бірнеше рет орында",
+  "blockly_toolboxCategoryEvents": "Шаралар",
+  "blockly_toolboxCategoryFunctions": "Функциялар",
+  "blockly_toolboxCategoryLogic": "Логика",
+  "blockly_toolboxCategoryMath": "Математика",
+  "blockly_toolboxCategoryVariables": "Айнымалылар",
+  "share": "Бөлісу",
+  "startOver": "Басынан бастау",
+  "panelHeaderInstructions": "Нұсқаулар",
+  "panelHeaderWorkspace": "Жұмыс аумағы: ",
+  "continue": "Жалғастыру",
+  "select": "Таңдау",
+  "soundsFilterAll": "Барлығы",
+  "effectsLabelsMedium": "Орта"
+}

@@ -1,0 +1,33 @@
+sl:
+  data:
+    variable_names:
+      actor: igralec
+      age: starost
+      answer: odgovor
+      binary: binarno
+      birds: ptice
+      cats: muce
+      color: barva
+      counter: števec
+      dogs: kužki
+      health: zdravje
+      height: višina
+      honey: med
+      left: levo
+      length: dolžina
+      level: stopnja
+      name: ime
+      nectar: nektar
+      planet: planet
+      points: točk
+      random: naključno
+      repeat: ponovi
+      right: desno
+      score: rezultat
+      shout: kričati
+      size: velikost
+      speed: hitrost
+      type: Vrsta
+      variable: spremenljivka
+      wizard: čarovnik
+      x: x

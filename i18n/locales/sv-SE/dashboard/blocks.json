@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "skapa nya {ANIMATION_NAME} sprite vid {LOCATION}"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "extra liten",
+        "0.75": "liten",
+        "1.00": "medel",
+        "2.00": "stor",
+        "3.00": "extra stor"
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "extra liten",
+        "0.75": "liten",
+        "1.00": "medel",
+        "2.00": "stor",
+        "3.00": "extra stor"
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": ""
+  },
+  "Dancelab_alternateMoves": {
+    "text": "{GROUP} växla var {N}:e takt \nmellan {MOVE1} och {MOVE2}",
+    "options": {
+      "GROUP": {
+        "sprites": "alla",
+        "\"ALIEN\"": "alla aliens",
+        "\"BEAR\"": "björnar",
+        "\"CAT\"": "alla katter",
+        "\"DOG\"": "alla hundar",
+        "\"DUCK\"": "ankor",
+        "\"FROG\"": "grodor",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "alla robotar",
+        "\"SHARK\"": "hajar",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörningar"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Kroppsrullning",
+        "MOVES.ClapHigh": "Klappa högt",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dubbelt ner",
+        "MOVES.Drop": "Släpp",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Färsk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjärna",
+        "MOVES.ThisOrThat": "Det här eller det där",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Kroppsrullning",
+        "MOVES.ClapHigh": "Klappa högt",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dubbelt ner",
+        "MOVES.Drop": "Släpp",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Färsk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjärna",
+        "MOVES.ThisOrThat": "Det här eller det där",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "efter {TIMESTAMP} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "takter",
+        "\"seconds\"": "sekunder"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "takter",
+        "\"seconds\"": "sekunder"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "ändra {COLOR} {METHOD} via {AMOUNT}",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "nyans",
+        "\"saturation\"": "färgmättnad",
+        "\"brightness\"": "ljusstyrka"
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "{GROUP} gör {MOVE} {DIR} för alltid",
+    "options": {
+      "GROUP": {
+        "sprites": "alla",
+        "\"ALIEN\"": "alla aliens",
+        "\"BEAR\"": "björnar",
+        "\"CAT\"": "alla katter",
+        "\"DOG\"": "alla hundar",
+        "\"DUCK\"": "ankor",
+        "\"FROG\"": "grodor",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "alla robotar",
+        "\"SHARK\"": "hajar",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörningar"
+      },
+      "MOVE": {
+        "\"next\"": "(Nästa)",
+        "\"prev\"": "(Föregående)",
+        "\"rand\"": "(Slumpad)",
+        "MOVES.Roll": "Kroppsrullning",
+        "MOVES.ClapHigh": "Klappa högt",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dubbelt ner",
+        "MOVES.Drop": "Släpp",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Färsk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjärna",
+        "MOVES.ThisOrThat": "Det här eller det där",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "{GROUP} gör {MOVE} {DIR} för alltid",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "alla katter",
+        "\"SLOTH\"": "sengångare"
+      },
+      "MOVE": {
+        "MOVES.Roll": "Kroppsrullning",
+        "MOVES.ClapHigh": "Klappa högt",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dubbelt ner",
+        "MOVES.Drop": "Släpp",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Färsk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjärna",
+        "MOVES.ThisOrThat": "Det här eller det där",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen",
+        "\"next\"": "(Nästa)",
+        "\"prev\"": "(Föregående)",
+        "\"rand\"": "(Slumpad)"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "{SPRITE} gör {MOVE} {DIR} för alltid",
+    "options": {
+      "MOVE": {
+        "\"next\"": "(Nästa)",
+        "\"prev\"": "(Föregående)",
+        "\"rand\"": "(Slumpad)",
+        "MOVES.Roll": "Kroppsrullning",
+        "MOVES.ClapHigh": "Klappa högt",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dubbelt ner",
+        "MOVES.Drop": "Släpp",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Färsk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjärna",
+        "MOVES.ThisOrThat": "Det här eller det där",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "ändra {SPRITE} {PROPERTY} via {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"width\"": "bredd",
+        "\"height\"": "höjd",
+        "\"rotation\"": "rotation",
+        "\"x\"": "horisontellt läge",
+        "\"y\"": "vertikalt läge"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "ändra {GROUP} {PROPERTY} med {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "alla",
+        "\"ALIEN\"": "alla aliens",
+        "\"BEAR\"": "björnar",
+        "\"CAT\"": "alla katter",
+        "\"DOG\"": "alla hundar",
+        "\"DUCK\"": "ankor",
+        "\"FROG\"": "grodor",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "alla robotar",
+        "\"SHARK\"": "hajar",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörningar"
+      },
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"width\"": "bredd",
+        "\"height\"": "höjd",
+        "\"rotation\"": "rotation",
+        "\"x\"": "horisontellt läge",
+        "\"y\"": "vertikalt läge"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "{GROUP} gör {MOVE} {DIR} en gång",
+    "options": {
+      "GROUP": {
+        "sprites": "alla",
+        "\"ALIEN\"": "alla aliens",
+        "\"BEAR\"": "björnar",
+        "\"CAT\"": "alla katter",
+        "\"DOG\"": "alla hundar",
+        "\"DUCK\"": "ankor",
+        "\"FROG\"": "grodor",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "alla robotar",
+        "\"SHARK\"": "hajar",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörningar"
+      },
+      "MOVE": {
+        "\"rand\"": "(Slumpad)",
+        "MOVES.XBend": "Böj",
+        "MOVES.Roll": "Kroppsrullning",
+        "MOVES.XClapSide": "Klappa",
+        "MOVES.ClapHigh": "Klappa högt",
+        "MOVES.Dab": "Dabba",
+        "MOVES.XFever": "Disco",
+        "MOVES.DoubleJam": "Dubbelt ner",
+        "MOVES.Drop": "Släpp",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Färsk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.XHeadHips": "Huvud + Höfter",
+        "MOVES.XHop": "Hoppa",
+        "MOVES.XHighKick": "Sparka",
+        "MOVES.XKnee": "Knä",
+        "MOVES.XKneel": "Knäa",
+        "MOVES.XOle": "Olé",
+        "MOVES.XArmsSide": "Sträck dig",
+        "MOVES.XSlide": "Glid",
+        "MOVES.Kick": "Stjärna",
+        "MOVES.XArmsUp": "Sträck dig",
+        "MOVES.ThisOrThat": "Det här eller det där",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "{SPRITE} gör {MOVE} {DIR} en gång",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "(Slumpad)",
+        "MOVES.XBend": "Böj",
+        "MOVES.Roll": "Kroppsrullning",
+        "MOVES.XClapSide": "Klappa",
+        "MOVES.ClapHigh": "Klappa högt",
+        "MOVES.Dab": "Dabba",
+        "MOVES.XFever": "Disco",
+        "MOVES.DoubleJam": "Dubbelt ner",
+        "MOVES.Drop": "Släpp",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Färsk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.XHeadHips": "Huvud + Höfter",
+        "MOVES.XHop": "Hoppa",
+        "MOVES.XHighKick": "Sparka",
+        "MOVES.XKnee": "Knä",
+        "MOVES.XKneel": "Knäa",
+        "MOVES.XOle": "Olé",
+        "MOVES.XArmsSide": "Sträck dig",
+        "MOVES.XSlide": "Glid",
+        "MOVES.Kick": "Stjärna",
+        "MOVES.XArmsUp": "Sträck dig",
+        "MOVES.ThisOrThat": "Det här eller det där",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "varje {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "takter",
+        "\"seconds\"": "sekunder"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "få {RANGE}",
+    "options": {
+      "RANGE": {
+        "\"low\"": "bas",
+        "\"mid\"": "mellan",
+        "\"high\"": "diskant"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "{UNIT} har passerat",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "takter",
+        "\"seconds\"": "sekunder"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "om {SPRITE} gör {DANCE}\n{DO1} {DO2}",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "Klappa högt",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dubbelt ner",
+        "MOVES.Drop": "Släpp",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Färsk",
+        "MOVES.Roll": "Kroppsrullning",
+        "MOVES.Kick": "Stjärna",
+        "MOVES.ThisOrThat": "Det här eller det där",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "{SPRITE} hoppa till {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "topp",
+        "{x: 200, y: 300}": "botten",
+        "{x: 100, y: 200}": "vänster",
+        "{x: 300, y: 200}": "höger",
+        "{x: 200, y: 200}": "mittersta delen",
+        "{x: 100, y: 100}": "längst upp till vänster",
+        "{x: 300, y: 100}": "längst upp till höger",
+        "{x: 100, y: 300}": "längst ner till vänster",
+        "{x: 300, y: 300}": "längst ner till höger",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "slumpad"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "hoppa {GROUP} till {LOCATION}",
+    "options": {
+      "GROUP": {
+        "sprites": "alla",
+        "\"ALIEN\"": "alla aliens",
+        "\"BEAR\"": "björnar",
+        "\"CAT\"": "alla katter",
+        "\"DOG\"": "alla hundar",
+        "\"DUCK\"": "ankor",
+        "\"FROG\"": "grodor",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "alla robotar",
+        "\"SHARK\"": "hajar",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörningar"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "topp",
+        "{x: 200, y: 300}": "botten",
+        "{x: 100, y: 200}": "vänster",
+        "{x: 300, y: 200}": "höger",
+        "{x: 200, y: 200}": "mittersta delen",
+        "{x: 100, y: 100}": "längst upp till vänster",
+        "{x: 300, y: 100}": "längst upp till höger",
+        "{x: 100, y: 300}": "längst ner till vänster",
+        "{x: 300, y: 300}": "längst ner till höger",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "slumpad"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "utforma {GROUP} som en/ett {FORMAT}",
+    "options": {
+      "GROUP": {
+        "sprites": "alla",
+        "\"ALIEN\"": "alla aliens",
+        "\"BEAR\"": "björnar",
+        "\"CAT\"": "alla katter",
+        "\"DOG\"": "alla hundar",
+        "\"DUCK\"": "ankor",
+        "\"FROG\"": "grodor",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "alla robotar",
+        "\"SHARK\"": "hajar",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörningar"
+      },
+      "FORMAT": {
+        "\"border\"": "gräns",
+        "\"inner\"": "innanför kvadrat",
+        "\"diamond\"": "diamant",
+        "\"circle\"": "cirkel",
+        "\"grid\"": "rutnät",
+        "\"top\"": "översta raden",
+        "\"row\"": "klass",
+        "\"bottom\"": "nedersta raden",
+        "\"left\"": "vänstra kolumnen",
+        "\"column\"": "kolumn",
+        "\"right\"": "högra kolumnen",
+        "\"x\"": "korsvis",
+        "\"plus\"": "plus",
+        "\"spiral\"": "spiral",
+        "\"infinity\"": "oändlig linje",
+        "\"random\"": "slumpad"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "skapa en ny {COSTUME} på {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "alien",
+        "\"BEAR\"": "Björn",
+        "\"CAT\"": "katt",
+        "\"DOG\"": "hund",
+        "\"DUCK\"": "anka",
+        "\"FROG\"": "Groda",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "Haj",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörning"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "topp",
+        "{x: 200, y: 300}": "botten",
+        "{x: 100, y: 200}": "vänster",
+        "{x: 300, y: 200}": "höger",
+        "{x: 200, y: 200}": "mittersta delen",
+        "{x: 100, y: 100}": "längst upp till vänster",
+        "{x: 300, y: 100}": "längst upp till höger",
+        "{x: 100, y: 300}": "längst ner till vänster",
+        "{x: 300, y: 300}": "längst ner till höger",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "slumpad"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "skapa en ny {COSTUME}\nkallad {NAME} vid {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "alien",
+        "\"BEAR\"": "Björn",
+        "\"CAT\"": "katt",
+        "\"DOG\"": "hund",
+        "\"DUCK\"": "anka",
+        "\"FROG\"": "Groda",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "Ananas",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "Haj",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörning"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "topp",
+        "{x: 200, y: 300}": "botten",
+        "{x: 100, y: 200}": "vänster",
+        "{x: 300, y: 200}": "höger",
+        "{x: 200, y: 200}": "mittersta delen",
+        "{x: 100, y: 100}": "längst upp till vänster",
+        "{x: 300, y: 100}": "längst upp till höger",
+        "{x: 100, y: 300}": "längst ner till vänster",
+        "{x: 300, y: 300}": "längst ner till höger",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "slumpad"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "skapa {N} nya {COSTUME}\ni en {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "21",
+        "22": "22",
+        "23": "23",
+        "24": "24",
+        "25": "25",
+        "26": "26",
+        "27": "27",
+        "28": "28",
+        "29": "29",
+        "30": "30",
+        "31": "31",
+        "32": "32",
+        "33": "33",
+        "34": "34",
+        "35": "35",
+        "36": "36",
+        "37": "37",
+        "38": "38",
+        "39": "39",
+        "40": "40"
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "alla aliens",
+        "\"BEAR\"": "björnar",
+        "\"CAT\"": "alla katter",
+        "\"DOG\"": "alla hundar",
+        "\"DUCK\"": "ankor",
+        "\"FROG\"": "grodor",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "alla robotar",
+        "\"SHARK\"": "hajar",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörningar"
+      },
+      "LAYOUT": {
+        "\"border\"": "gräns",
+        "\"inner\"": "innanför kvadrat",
+        "\"diamond\"": "diamant",
+        "\"circle\"": "cirkel",
+        "\"grid\"": "rutnät",
+        "\"top\"": "översta raden",
+        "\"row\"": "klass",
+        "\"bottom\"": "nedersta raden",
+        "\"left\"": "vänstra kolumnen",
+        "\"column\"": "kolumn",
+        "\"right\"": "högra kolumnen",
+        "\"x\"": "korsvis",
+        "\"plus\"": "plus",
+        "\"spiral\"": "spiral",
+        "\"infinity\"": "oändlig linje",
+        "\"random\"": "slumpad"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": "blanda {COLOR1} och {COLOR2}"
+  },
+  "Dancelab_randomColor": {
+    "text": "slumpad färg"
+  },
+  "Dancelab_setBackground": {
+    "text": "ange bakgrundsfärg {COLOR}"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "täll in bakgrundseffekt {EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ingen",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "(Slumpad)",
+        "\"circles\"": "Tunnel",
+        "\"color_cycle\"": "Färger",
+        "\"diamonds\"": "Diamanter",
+        "\"disco_ball\"": "Discokula",
+        "\"fireworks\"": "Fyrverkerier",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kalejdoskop",
+        "\"lasers\"": "Laserdansgolv",
+        "\"splatter\"": "Färgstänk",
+        "\"rainbow\"": "Regnbåge",
+        "\"snowflakes\"": "Snö",
+        "\"text\"": "Låttitel",
+        "\"galaxy\"": "Rymd",
+        "\"sparkles\"": "Gnistror",
+        "\"spiral\"": "Spiral",
+        "\"disco\"": "Fyrkanter",
+        "\"stars\"": "Stjärnor"
+      },
+      "PALETTE": {
+        "\"rave\"": "Svartvitt",
+        "\"cool\"": "Blues",
+        "\"electronic\"": "Elektroniskt",
+        "\"iceCream\"": "Glass",
+        "\"default\"": "Ljus",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropisk",
+        "\"vintage\"": "Vintage",
+        "\"warm\"": "Röda"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "ställ in bakgrundseffekt\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ingen",
+        "\"rand\"": "(Slumpad)",
+        "\"circles\"": "Tunnel",
+        "\"quads\"": "Vinklar",
+        "\"color_cycle\"": "Färger",
+        "\"diamonds\"": "Diamanter",
+        "\"disco_ball\"": "Discokula",
+        "\"fireworks\"": "Fyrverkerier",
+        "\"flowers\"": "Blommor",
+        "\"growing_stars\"": "Växande Stjärnor",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kalejdoskop",
+        "\"lasers\"": "Laserdansgolv",
+        "\"splatter\"": "Färgstänk",
+        "\"rainbow\"": "Regnbåge",
+        "\"ripples_random\"": "Slumpmässiga Krusningar",
+        "\"ripples\"": "Krusningar",
+        "\"snowflakes\"": "Snö",
+        "\"text\"": "Låttitel",
+        "\"squiggles\"": "Krumelurer",
+        "\"galaxy\"": "Rymd",
+        "\"sparkles\"": "Gnistror",
+        "\"spiral\"": "Spiral",
+        "\"disco\"": "Fyrkanter",
+        "\"stars\"": "Stjärnor",
+        "\"music_wave\"": "Vågor"
+      },
+      "PALETTE": {
+        "\"rave\"": "Svartvitt",
+        "\"cool\"": "Blues",
+        "\"electronic\"": "Elektroniskt",
+        "\"iceCream\"": "Glass",
+        "\"default\"": "Ljus",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropisk",
+        "\"vintage\"": "Vintage",
+        "\"warm\"": "Röda"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "ställ in bakgrundseffekt\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ingen",
+        "\"rand\"": "(Slumpad)",
+        "\"quads\"": "Vinklar",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "Tunnel",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "Färger",
+        "\"diamonds\"": "Diamanter",
+        "\"disco_ball\"": "Discokula",
+        "\"fireworks\"": "Fyrverkerier",
+        "\"flowers\"": "Blommor",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "Växande Stjärnor",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kalejdoskop",
+        "\"lasers\"": "Laserdansgolv",
+        "\"splatter\"": "Färgstänk",
+        "\"rainbow\"": "Regnbåge",
+        "\"ripples_random\"": "Slumpmässiga Krusningar",
+        "\"ripples\"": "Krusningar",
+        "\"snowflakes\"": "Snö",
+        "\"text\"": "Låttitel",
+        "\"galaxy\"": "Rymd",
+        "\"sparkles\"": "Gnistror",
+        "\"spiral\"": "Spiral",
+        "\"disco\"": "Fyrkanter",
+        "\"squiggles\"": "Krumelurer",
+        "\"starburst\"": "Stjärnfall",
+        "\"stars\"": "Stjärnor",
+        "\"music_wave\"": "Vågor"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "Svartvitt",
+        "\"cool\"": "Blues",
+        "\"electronic\"": "Elektroniskt",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "Glass",
+        "\"default\"": "Ljus",
+        "\"neon\"": "Neon",
+        "\"ocean\"": "Hav",
+        "\"rainbow\"": "Regnbåge",
+        "\"roses\"": "Rosor",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "Tropisk",
+        "\"twinkling\"": "",
+        "\"vintage\"": "Vintage",
+        "\"warm\"": "Röda",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "ändra danshastigheten av {SPRITE} till {SPEED}",
+    "options": {
+      "SPEED": {
+        "4": "väldigt snabb",
+        "2": "snabb",
+        "1": "normal",
+        "0.5": "långsam",
+        "0.25": "väldigt långsam"
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "ställ in {GROUP} danshastighet till {SPEED}",
+    "options": {
+      "GROUP": {
+        "sprites": "alla",
+        "\"ALIEN\"": "alla aliens",
+        "\"BEAR\"": "björnar",
+        "\"CAT\"": "alla katter",
+        "\"DOG\"": "alla hundar",
+        "\"DUCK\"": "ankor",
+        "\"FROG\"": "grodor",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "alla robotar",
+        "\"SHARK\"": "hajar",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörningar"
+      },
+      "SPEED": {
+        "4": "väldigt snabb",
+        "2": "snabb",
+        "1": "normal",
+        "0.5": "långsam",
+        "0.25": "väldigt långsam"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "ställ in förgrundseffekt {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ingen",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "(Slumpad)",
+        "\"bubbles\"": "Bubblor",
+        "\"confetti\"": "Konfetti",
+        "\"hearts_red\"": "Hjärtan",
+        "\"music_notes\"": "Musiknoter",
+        "\"pineapples\"": "Ananaser",
+        "\"pizzas\"": "Pizzor",
+        "\"smiling_poop\"": "Bajs",
+        "\"rain\"": "Regn",
+        "\"floating_rainbows\"": "Regnbåge",
+        "\"smile_face\"": "Leenden",
+        "\"spotlight\"": "Strålkastare",
+        "\"color_lights\"": "Scenljus",
+        "\"raining_tacos\"": "Tacos"
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "ställ in förgrundseffekt {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ingen",
+        "\"rand\"": "(Slumpad)",
+        "\"bubbles\"": "Bubblor",
+        "\"hearts_colorful\"": "Färgglada hjärtan",
+        "\"confetti\"": "Konfetti",
+        "\"emojis\"": "Emojis",
+        "\"hearts_red\"": "Hjärtan",
+        "\"music_notes\"": "Musiknoter",
+        "\"paint_drip\"": "Droppande Färg",
+        "\"pineapples\"": "Ananaser",
+        "\"pizzas\"": "Pizzor",
+        "\"smiling_poop\"": "Bajs",
+        "\"rain\"": "Regn",
+        "\"floating_rainbows\"": "Regnbåge",
+        "\"smile_face\"": "Leenden",
+        "\"spotlight\"": "Strålkastare",
+        "\"color_lights\"": "Scenljus",
+        "\"exploding_stars\"": "Stjärnfall",
+        "\"raining_tacos\"": "Tacos"
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "Kroppsrullning",
+        "\"clap_high\"": "Klappa högt",
+        "\"dab\"": "Dabba",
+        "\"double_jam\"": "Dubbelt ner",
+        "\"drop\"": "Släpp",
+        "\"floss\"": "Flossa",
+        "\"fresh\"": "Färsk",
+        "\"clown\"": "Gangnam",
+        "\"kick\"": "Stjärna",
+        "\"this_or_that\"": "Det här eller det där",
+        "\"thriller\"": "",
+        "\"rest\"": "Ingen"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "ställ in {SPRITE} {PROPERTY} till {VAL} ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"width\"": "bredd",
+        "\"height\"": "höjd",
+        "\"rotation\"": "rotation",
+        "\"x\"": "horisontellt läge",
+        "\"y\"": "vertikalt läge"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "ställ in {GROUP} {PROPERTY} till {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "alla",
+        "\"ALIEN\"": "alla aliens",
+        "\"BEAR\"": "björnar",
+        "\"CAT\"": "alla katter",
+        "\"DOG\"": "alla hundar",
+        "\"DUCK\"": "ankor",
+        "\"FROG\"": "grodor",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "alla robotar",
+        "\"SHARK\"": "hajar",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörningar"
+      },
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"width\"": "bredd",
+        "\"height\"": "höjd",
+        "\"rotation\"": "rotation",
+        "\"x\"": "horisontellt läge",
+        "\"y\"": "vertikalt läge",
+        "\"tint\"": "färgton"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "slumpa {SPRITE} {PROPERTY}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"width\"": "bredd",
+        "\"height\"": "höjd",
+        "\"rotation\"": "rotation",
+        "\"x\"": "horisontellt läge",
+        "\"y\"": "vertikalt läge",
+        "\"tint\"": "färgton"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "slumpa {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "sprites": "alla",
+        "\"ALIEN\"": "alla aliens",
+        "\"BEAR\"": "björnar",
+        "\"CAT\"": "alla katter",
+        "\"DOG\"": "alla hundar",
+        "\"DUCK\"": "ankor",
+        "\"FROG\"": "grodor",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "alla robotar",
+        "\"SHARK\"": "hajar",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörningar"
+      },
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"width\"": "bredd",
+        "\"height\"": "höjd",
+        "\"rotation\"": "rotation",
+        "\"x\"": "horisontellt läge",
+        "\"y\"": "vertikalt läge",
+        "\"tint\"": "färgton"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "ställ in {SPRITE}s färgton till {VAL}"
+  },
+  "Dancelab_setTintEach": {
+    "text": "",
+    "options": {
+      "THIS": {
+        "sprites": "alla",
+        "\"ALIEN\"": "alla aliens",
+        "\"BEAR\"": "björnar",
+        "\"CAT\"": "alla katter",
+        "\"DOG\"": "alla hundar",
+        "\"DUCK\"": "ankor",
+        "\"FROG\"": "grodor",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "alla robotar",
+        "\"SHARK\"": "hajar",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörningar"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "",
+    "options": {
+      "THIS": {
+        "sprites": "alla",
+        "\"ALIEN\"": "alla aliens",
+        "\"BEAR\"": "björnar",
+        "\"CAT\"": "alla katter",
+        "\"DOG\"": "alla hundar",
+        "\"DUCK\"": "ankor",
+        "\"FROG\"": "grodor",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "alla robotar",
+        "\"SHARK\"": "hajar",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörningar"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "ställ in {SPRITE}s färgton till {VAL}"
+  },
+  "Dancelab_setVisible": {
+    "text": "ställ in synligheten på {SPRITE} till {VISIBILITY}",
+    "options": {
+      "VISIBILITY": {
+        "true": "synlig",
+        "false": "osynlig"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "Ställ in {THIS}s synlighetsgrad till {VISIBILITY}",
+    "options": {
+      "THIS": {
+        "sprites": "alla",
+        "\"ALIEN\"": "alla aliens",
+        "\"BEAR\"": "björnar",
+        "\"CAT\"": "alla katter",
+        "\"DOG\"": "alla hundar",
+        "\"DUCK\"": "ankor",
+        "\"FROG\"": "grodor",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "alla robotar",
+        "\"SHARK\"": "hajar",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörningar"
+      },
+      "VISIBILITY": {
+        "true": "synlig",
+        "false": "osynlig"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "{SPRITE} påbörjar {PROPERTY} följandes {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"width\"": "bredd",
+        "\"height\"": "höjd",
+        "\"rotation\"": "rotation",
+        "\"x\"": "horisontellt läge",
+        "\"y\"": "vertikalt läge",
+        "\"tint\"": "färgton"
+      },
+      "RANGE": {
+        "\"bass\"": "bas",
+        "\"mid\"": "mellan",
+        "\"treble\"": "diskant"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "{GROUP} begins {PROPERTY} following {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "alla",
+        "\"ALIEN\"": "alla aliens",
+        "\"BEAR\"": "björnar",
+        "\"CAT\"": "alla katter",
+        "\"DOG\"": "alla hundar",
+        "\"DUCK\"": "ankor",
+        "\"FROG\"": "grodor",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "alla robotar",
+        "\"SHARK\"": "hajar",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörningar"
+      },
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"width\"": "bredd",
+        "\"height\"": "höjd",
+        "\"rotation\"": "rotation",
+        "\"x\"": "horisontellt läge",
+        "\"y\"": "vertikalt läge",
+        "\"tint\"": "färgton"
+      },
+      "RANGE": {
+        "\"bass\"": "bas",
+        "\"mid\"": "mellan",
+        "\"treble\"": "diskant"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "{SPRITE} stoppar {PROPERTY} följandes {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"width\"": "bredd",
+        "\"height\"": "höjd",
+        "\"rotation\"": "rotation",
+        "\"x\"": "horisontellt läge",
+        "\"y\"": "vertikalt läge",
+        "\"direction\"": "rörelseriktning",
+        "\"tint\"": "färgton"
+      },
+      "RANGE": {
+        "\"bass\"": "bas",
+        "\"mid\"": "mellan",
+        "\"treble\"": "diskant"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "{GROUP} stops {PROPERTY} following {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "alla",
+        "\"ALIEN\"": "alla aliens",
+        "\"BEAR\"": "björnar",
+        "\"CAT\"": "alla katter",
+        "\"DOG\"": "alla hundar",
+        "\"DUCK\"": "ankor",
+        "\"FROG\"": "grodor",
+        "\"MOOSE\"": "alla älgar",
+        "\"PINEAPPLE\"": "ananaser",
+        "\"ROBOT\"": "alla robotar",
+        "\"SHARK\"": "hajar",
+        "\"SLOTH\"": "sengångare",
+        "\"UNICORN\"": "enhörningar"
+      },
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"width\"": "bredd",
+        "\"height\"": "höjd",
+        "\"rotation\"": "rotation",
+        "\"x\"": "horisontellt läge",
+        "\"y\"": "vertikalt läge",
+        "\"direction\"": "rörelseriktning",
+        "\"tint\"": "färgton"
+      },
+      "RANGE": {
+        "\"bass\"": "bas",
+        "\"mid\"": "mellan",
+        "\"treble\"": "diskant"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "översätt {STRING}",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "Vågor",
+        "\"ripples\"": "Krusningar",
+        "\"ripples_random\"": "Slumpmässiga Krusningar",
+        "\"quads\"": "Vinklar",
+        "\"flowers\"": "Blommor",
+        "\"popsicles\"": "Isglassar",
+        "\"squiggles\"": "Krumelurer",
+        "\"growing_stars\"": "Växande Stjärnor",
+        "\"emojis\"": "Emojis",
+        "\"hearts_colorful\"": "Hjärtan",
+        "\"paint_drio\"": "Droppande Färg",
+        "\"exploding_stars\"": "Stjärnfall",
+        "\"row_top\"": "översta raden",
+        "\"row_bottom\"": "nedersta raden",
+        "\"column_left\"": "vänstra kolumnen",
+        "\"column_right\"": "högra kolumnen",
+        "\"diamond\"": "diamant",
+        "\"mural\"": "Väggmålning",
+        "\"safari\"": "Safari",
+        "\"network\"": "Nätverk",
+        "\"highway\"": "Motorväg",
+        "\"stream\"": "Ström",
+        "\"tile\"": "Bricka",
+        "\"shadow\"": "Skugga",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "när {KEY} är intryckt",
+    "options": {
+      "KEY": {
+        "\"up\"": "upp",
+        "\"left\"": "vänster",
+        "\"down\"": "ner",
+        "\"right\"": "höger",
+        "\"space\"": "rymden",
+        "\"enter\"": "enter",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "",
+        "\"z\"": "z",
+        "\"0\"": "0",
+        "\"1\"": "1",
+        "\"2\"": "2",
+        "\"3\"": "3",
+        "\"4\"": "4",
+        "\"5\"": "5",
+        "\"6\"": "6",
+        "\"7\"": "7",
+        "\"8\"": "8",
+        "\"9\"": "9"
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "När {RANGE} är maximal",
+    "options": {
+      "RANGE": {
+        "0": "bas",
+        "1": "mellan",
+        "2": "diskant"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "uppställning"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "uppställning"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "",
+        "\"hammer\"": "",
+        "\"peas\"": ""
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "citronsaft",
+        "3": "bakpulver",
+        "5": "både"
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Bubblor",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "hjärtan",
+        "\"emojis\"": "",
+        "\"rain\"": "regn",
+        "\"starburst\"": "Stjärnfall",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "Ställ in mikroskop på {INPUT1}",
+    "options": {
+      "INPUT1": {
+        "1": "citronsaft",
+        "3": "bakpulver",
+        "5": "både"
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": "gör rektangel x: {X} y: {Y} b: {W} h: {H} färg: {COLOR}"
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "stor",
+        "\"small\"": "liten"
+      },
+      "COLOR": {
+        "\"blue\"": "blå",
+        "\"red\"": "röd"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": "läggTillÅtta"
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": "läggTillFem"
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": "läggTillFyra"
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": "läggTillNio"
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": "läggTillEtt"
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": "läggTillSju"
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": "läggTillSex"
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": "läggTillTre"
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": "läggTillTvå"
+  },
+  "FunctionBlocks_communicate": {
+    "text": ""
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": ""
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": ""
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": ""
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "låg",
+        "-0.5": "medel",
+        "-1": "hög"
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "spelljud {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "boing",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "Bubbla",
+        "'sound://category_collect/clicky_crunch.mp3'": "krasch",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "harpa",
+        "'sound://category_digital/jump_7.mp3'": "hoppa",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "magisk förtrollning",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "pop",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "stjärnstoff",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "ton hit",
+        "'sound://category_collect/trill_stings.mp3'": "drill",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "blinka"
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "liten",
+        "13": "medel",
+        "17": "stor"
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "spelare",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "spelare",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "spelare",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "sprite {SPRITE} börjar {BEHAVIOR}"
+  },
+  "gamelab_addTarget": {
+    "text": "{SPRITE} får mål {TARGET} till {OPT}",
+    "options": {
+      "OPT": {
+        "\"follow\"": "följ",
+        "\"avoid\"": "undvik"
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "vid {N} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "sekunder",
+        "\"frames\"": "ramar"
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": "undvik mål"
+  },
+  "gamelab_beginCollectingData": {
+    "text": "börja samla data {BREAK} värde {VALUE} med etikett {LABEL}"
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": "{SPRITE} studsar av {TARGET}"
+  },
+  "gamelab_changePropBy": {
+    "text": "ändra {SPRITE} {PROPERTY} via {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"rotation\"": "rotation",
+        "\"x\"": "x-position",
+        "\"y\"": "y-position",
+        "\"direction\"": "rörelseriktning",
+        "\"speed\"": "hastighet"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION} {SPRITE1} berör {SPRITE2}",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "när",
+        "\"while\"": "medan"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "när {SPRITE} klickade"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "",
+        "new Behavior(spinning_left, [])": "",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "",
+        "new Behavior(patrolling, [])": "patrullerar",
+        "new Behavior(moving_west_and_looping, [])": "flyttar västerut och loopar",
+        "new Behavior(moving_east_and_looping, [])": "flyttar österut och loopar",
+        "new Behavior(moving_north_and_looping, [])": "",
+        "new Behavior(moving_south_and_looping, [])": ""
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "kommentar: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": "nummer av {SPRITE}"
+  },
+  "gamelab_createNewSprite": {
+    "text": "gör en ny Sprite \n Kallas {NAME} \n med kostym {COSTUME} \n På {LOCATION}"
+  },
+  "gamelab_destroy": {
+    "text": "ta bort {THIS}"
+  },
+  "gamelab_draggable": {
+    "text": "vara dragbar"
+  },
+  "gamelab_drawLine": {
+    "text": "rita linje {COLOR}  {LOC1}  {LOC2}"
+  },
+  "gamelab_edgesDisplace": {
+    "text": "kanter blockera {SPRITE} från att flytta"
+  },
+  "gamelab_everyInterval": {
+    "text": "varje {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "sekunder",
+        "\"frames\"": "ramar"
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": "följ mål"
+  },
+  "gamelab_getAllSprites": {
+    "text": "alla sprites"
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"rotation\"": "rotation",
+        "\"x\"": "x-position",
+        "\"y\"": "y-position",
+        "\"direction\"": "rörelseriktning",
+        "\"tint\"": "färgton",
+        "\"speed\"": "hastighet"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "detta",
+        "\"other\"": ""
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "tid in {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "sekunder",
+        "\"frames\"": "ramar"
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": "{SPRITE} glid till {LOCATION}"
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "Dölj titel skärm"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": "om {NUM} ={VAL}\n{STATEMENT}"
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": "{SPRITE} kostym är {COSTUME}"
+  },
+  "gamelab_isKeyPressed": {
+    "text": "{KEY} är tryckt",
+    "options": {
+      "KEY": {
+        "\"up\"": "upp",
+        "\"down\"": "ner",
+        "\"left\"": "vänster",
+        "\"right\"": "höger",
+        "\"space\"": "rymden",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": "{SPRITE} är berörande kanter"
+  },
+  "gamelab_isTouchingSprite": {
+    "text": "{SPRITE} rör {TARGET}"
+  },
+  "gamelab_jumpTo": {
+    "text": "{SPRITE} hoppa till {LOCATION}"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} {KEY} tryckt",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "när",
+        "\"while\"": "medan"
+      },
+      "KEY": {
+        "\"up\"": "upp",
+        "\"down\"": "ner",
+        "\"left\"": "vänster",
+        "\"right\"": "höger",
+        "\"space\"": "rymden",
+        "\"a\"": "a",
+        "\"b\"": "b",
+        "\"c\"": "c",
+        "\"d\"": "d",
+        "\"e\"": "e",
+        "\"f\"": "f",
+        "\"g\"": "g",
+        "\"h\"": "h",
+        "\"i\"": "i",
+        "\"j\"": "j",
+        "\"k\"": "k",
+        "\"l\"": "l",
+        "\"m\"": "m",
+        "\"n\"": "n",
+        "\"o\"": "o",
+        "\"p\"": "p",
+        "\"q\"": "q",
+        "\"r\"": "r",
+        "\"s\"": "s",
+        "\"t\"": "t",
+        "\"u\"": "u",
+        "\"v\"": "v",
+        "\"w\"": "w",
+        "\"x\"": "x",
+        "\"y\"": "",
+        "\"z\"": "z"
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "utforma {GROUP} som en/ett {FORMAT}",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "gräns",
+        "\"circle\"": "cirkel",
+        "\"grid\"": "rutnät",
+        "\"top\"": "översta raden",
+        "\"row\"": "klass",
+        "\"bottom\"": "nedersta raden",
+        "\"left\"": "vänstra kolumnen",
+        "\"column\"": "kolumn",
+        "\"right\"": "högra kolumnen"
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": "plats x: {X} Y: {Y}"
+  },
+  "gamelab_locationModifier": {
+    "text": "{DISTANCE} bildpunkt {DIRECTION} av {LOCATION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Norr",
+        "\"East\"": "Öst",
+        "\"South\"": "Syd",
+        "\"West\"": "Väst"
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "mus plats"
+  },
+  "gamelab_locationOf": {
+    "text": "plats av {SPRITE}"
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "skapa {EFFECT} effekt med {NUM} {ANIMATION_NAME} sprites",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "brista",
+        "\"pop\"": "pop",
+        "\"rain\"": "regn",
+        "\"spiral\"": "spiral"
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "skapa nya {ANIMATION_NAME} sprite vid {LOCATION}"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "gräns",
+        "\"circle\"": "cirkel",
+        "\"grid\"": "rutnät",
+        "\"top\"": "översta raden",
+        "\"row\"": "klass",
+        "\"bottom\"": "nedersta raden",
+        "\"left\"": "vänstra kolumnen",
+        "\"column\"": "kolumn",
+        "\"right\"": "högra kolumnen"
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": "gör {NUM} ny {ANIMATION_NAME}sprites"
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": ""
+  },
+  "gamelab_makeProjectile": {
+    "text": "skapa projektil\n{ANIMATION_NAME} från {LOCATION} med fart {SPEED}riktning{DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "270": "upp",
+        "90": "ner",
+        "180": "vänster",
+        "0": "höger"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "stor",
+        "50": "medel",
+        "30": "liten"
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "{SPRITE} Ansikte {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "höger",
+        "\"left\"": "vänster"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "mus plats"
+  },
+  "gamelab_moveBackward": {
+    "text": "flytta  {SPRITE} {DISTANCE} bildpunkter bakåt"
+  },
+  "gamelab_moveForward": {
+    "text": "flytta {SPRITE} {DISTANCE} bildpunkter framåt"
+  },
+  "gamelab_moveInDirection": {
+    "text": "Flytta {SPRITE} {DISTANCE} Bildpunkter {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Norr",
+        "\"East\"": "Öst",
+        "\"South\"": "Syd",
+        "\"West\"": "Väst"
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": "flytta {SPRITE} bildpunkter {DISTANCE} mot {TARGET}"
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": "patrullerar upp och ner"
+  },
+  "gamelab_playSound": {
+    "text": "spelljud {SOUND}"
+  },
+  "gamelab_playSoundOptions": {
+    "text": "spelljud {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "brytning",
+        "'sound://category_digital/boing_2.mp3'": "boing",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "pop",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "blinka",
+        "'sound://category_app/app_button_1.mp3'": "knapp",
+        "'sound://category_collect/clicky_crunch.mp3'": "krasch",
+        "'sound://category_swish/quick_swing.mp3'": "sväng",
+        "'sound://category_nature/summer_night_loop.mp3'": "sommarnatt",
+        "'sound://category_background/ocean_waves.mp3'": "havsvågor",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "strand krusning",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "Bubbla",
+        "'sound://category_animals/bear.mp3'": "Björn",
+        "'sound://category_animals/cat.mp3'": "katt",
+        "'sound://category_animals/cow.mp3'": "ko",
+        "'sound://category_animals/pig.mp3'": "gris",
+        "'sound://category_animals/sheep.mp3'": "får",
+        "'sound://category_animals/goat.mp3'": "get",
+        "'sound://category_animals/chicken.mp3'": "höna",
+        "'sound://category_animals/rooster.mp3'": "tupp",
+        "'sound://category_animals/elephant.mp3'": "elefant",
+        "'sound://category_animals/dolphin.mp3'": "delfin",
+        "'sound://category_nature/thunderstorm_1.mp3'": "åskväder",
+        "'sound://category_animals/chick.mp3'": "kyckling",
+        "'sound://category_animals/dog.mp3'": "hund",
+        "'sound://category_animals/tiger.mp3'": "tiger",
+        "'sound://category_collect/trill_stings.mp3'": "drill",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "harpa",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "knacka",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "ton hit",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "robotövergång",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "stjärnstoff",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "rymdskepp",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "magisk förtrollning",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "knäpp bas",
+        "'sound://category_digital/jump_7.mp3'": "hoppa"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "spelljud {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "applåder",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "sång",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "jubel",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "två visselpipor",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "spelljud {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "svart hål",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "",
+        "'sound://category_space/Carina_SFX.mp3'": "",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "galaktiskt centrum",
+        "'sound://category_space/Launch_SFX.mp3'": "",
+        "'sound://category_space/Lift_Off.mp3'": "",
+        "'sound://category_space/Pillars_SFX.mp3'": "",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "",
+        "'sound://category_space/Supernova_SFX.mp3'": "",
+        "'sound://category_space/Tycho_SFX.mp3'": "",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "flytta med piltangenter",
+        "new Behavior(driving_with_arrow_keys, [])": "",
+        "draggable()": "vara dragbar"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "Punkt {SPRITE} {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "Norr",
+        "\"East\"": "Öst",
+        "\"South\"": "Syd",
+        "\"West\"": "Väst"
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "tryck {TEXT}"
+  },
+  "gamelab_randColor": {
+    "text": "slumpad färg"
+  },
+  "gamelab_randomColor": {
+    "text": "slumpad färg"
+  },
+  "gamelab_randomLocation": {
+    "text": "slumpmässig plats"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "{SPRITE} stoppar allt"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "Sprite {SPRITE} Stannar {BEHAVIOR}"
+  },
+  "gamelab_removeTint": {
+    "text": "ta bort färg från {THIS}"
+  },
+  "gamelab_repeatForever": {
+    "text": "upprepa för evigt"
+  },
+  "gamelab_resetTimer": {
+    "text": ""
+  },
+  "gamelab_setAnimation": {
+    "text": "Ändra {THIS} kostym till {ANIMATION}"
+  },
+  "gamelab_setBackground": {
+    "text": "ange bakgrundsfärg {COLOR}"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "ställa in bakgrunden till {IMG}",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "grotta",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "stad",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "kontinuerligt gräs",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "domstol",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "öken",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "ökenväg",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "jordbruksmark",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "flytande gräs",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "husets framsida",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "galax",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "rutnät",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "kök",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "vardagsrum",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "äng",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "parkutsikt",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "tall",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "regnbåge",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "sci-fi",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "fotbollsplan",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "stjärnor",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "sol och regnbåge",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "solduschar",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "tennisbana",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "träd ö",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "under vatten",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "vinter",
+        "undefined": "Ingen"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "ställa in bakgrunden till {IMG}"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "ställ in ny standardstorlek för sprite till {SIZE}",
+    "options": {
+      "SIZE": {
+        "100": "stor",
+        "75": "medel",
+        "50": "liten",
+        "25": "extra liten"
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Bubblor",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "hjärtan",
+        "\"emojis\"": "",
+        "\"rain\"": "regn",
+        "\"starburst\"": "Stjärnfall",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": "snabb användare{QUESTION} för variabel {VAR}"
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": ""
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": "snabb användare {QUESTION} för variabel {VAR} med val {A}{B}{C}"
+  },
+  "gamelab_setProp": {
+    "text": "ligger {SPRITE} {PROPERTY} Att {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"rotation\"": "rotation",
+        "\"x\"": "x-position",
+        "\"y\"": "y-position",
+        "\"direction\"": "rörelseriktning",
+        "\"speed\"": "hastighet"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "Ställ in {SPRITE} {PROPERTY} till {SIZE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "storlek"
+      },
+      "SIZE": {
+        "100": "stor",
+        "75": "medel",
+        "50": "liten",
+        "25": "extra liten"
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "ställ in {SPRITE} {PROPERTY} till {N} %",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"width\"": "bredd",
+        "\"height\"": "höjd"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "1": "extra långsam",
+        "3": "långsam",
+        "5": "normal",
+        "7": "snabb",
+        "9": "extra snabb"
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "ändra färg på {THIS} Att {COLOR}"
+  },
+  "gamelab_setupScoreboard": {
+    "text": "rita resultattavlan\n{SPRITE1COSTUME}resultat{VAR1}{SPRITE2COSTUME}resultat{VAR2}mål{SPRITE3COSTUME}"
+  },
+  "gamelab_setupSim": {
+    "text": "Ställ in simulering med\n{SPRITE1N}{SPRITE1COSTUME}Hastighet{SPRITE1SPEED}\n{SPRITE2N}{SPRITE2COSTUME}Hastighet{SPRITE2SPEED}\nSamla\n{SPRITE3N}{SPRITE3COSTUME}"
+  },
+  "gamelab_showTitleScreen": {
+    "text": "Visa titel skärm {BREAK} Titel {TITLE} Text {SUBTITLE}"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION} {SPRITE} klickade",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "när",
+        "\"while\"": "medan"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": "{SPRITE} säger {SPEECH}"
+  },
+  "gamelab_spriteSayTime": {
+    "text": "{SPRITE}säger{TEXT1}for{NUM}sekunder"
+  },
+  "gamelab_spriteThink": {
+    "text": ""
+  },
+  "gamelab_spriteThinkTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"Time to make friends with the sheep.\"": "",
+        "\"She'll never recognize me now.\"": "",
+        "\"This costume keeps me warm.\"": "",
+        "\"I am actually a wolf.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm feeling sleepy.\"": "",
+        "\"No one could ever beat me.\"": "",
+        "\"I've done this race before.\"": "",
+        "\"My feet are bigger than Turtle's feet.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm so hungry.\"": "",
+        "\"I'm a visitor in this town.\"": "",
+        "\"If we share, we'll all have something to eat. \"": "",
+        "\"I'll trick everyone into giving me their food.\"": ""
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": "{SPRITE} börjar undvika {TARGET}"
+  },
+  "gamelab_startFollowing": {
+    "text": "{SPRITE} börjar följa {TARGET}"
+  },
+  "gamelab_startGliding": {
+    "text": "{SPRITE} börjar glida"
+  },
+  "gamelab_stopAvoiding": {
+    "text": "{SPRITE} stoppar att undvika andra sprites"
+  },
+  "gamelab_stopCollectingData": {
+    "text": "stoppar att samla data"
+  },
+  "gamelab_stopFollowing": {
+    "text": "{SPRITE} stoppar att följa andra sprites"
+  },
+  "gamelab_stopGliding": {
+    "text": "{SPRITE} stoppar glidande"
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": "tumlande"
+  },
+  "gamelab_turn": {
+    "text": "Vända {SPRITE} {DIRECTION} {N} Grader",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "höger",
+        "\"left\"": "vänster"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": "visa titelskärm{BREAK} titel {TITLE} färg {COLOR}"
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": "när alla uppmaningar svarade"
+  },
+  "gamelab_whenDownArrow": {
+    "text": "när nedåtpilen trycks"
+  },
+  "gamelab_whenKey": {
+    "text": "när {KEY} är intryckt",
+    "options": {
+      "KEY": {
+        "\"up\"": "upp",
+        "\"down\"": "ner",
+        "\"left\"": "vänster",
+        "\"right\"": "höger",
+        "\"space\"": "rymden",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "när vänsterpil trycks"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": "när  {VAR} svarade"
+  },
+  "gamelab_whenRightArrow": {
+    "text": "när högerpil tryckte"
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": "när {SPRITE} skapade"
+  },
+  "gamelab_whenTouching": {
+    "text": "När {SPRITE1} Berör {SPRITE2}"
+  },
+  "gamelab_whenUpArrow": {
+    "text": "när uppåtpil tryckte"
+  },
+  "gamelab_whileDownArrow": {
+    "text": "medan nedåtpilen tryckte"
+  },
+  "gamelab_whileKey": {
+    "text": "medan {KEY} tryckte",
+    "options": {
+      "KEY": {
+        "\"up\"": "upp",
+        "\"down\"": "ner",
+        "\"left\"": "vänster",
+        "\"right\"": "höger",
+        "\"space\"": "rymden",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": "medan vänsterpil tryckte"
+  },
+  "gamelab_whileRightArrow": {
+    "text": "medan högerpil tryckte"
+  },
+  "gamelab_whileTouching": {
+    "text": "Medan {SPRITE1} är rörande {SPRITE2}"
+  },
+  "gamelab_whileUpArrow": {
+    "text": "medan uppåtpilen tryckte ned"
+  },
+  "gamelab_withPercentChance": {
+    "text": "om {NUM}% chance\n{STATEMENT}"
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": "",
+    "options": {
+      "NUM": {
+        "90": "mycket hög",
+        "75": "hög",
+        "50": "50/50",
+        "25": "låg",
+        "10": "mycket låg"
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": "x koordinat {SPRITE}"
+  },
+  "gamelab_yLocationOf": {
+    "text": "y koordinat {SPRITE}"
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "{GROUP} växla var {N}:e takt \nmellan {MOVE1} och {MOVE2}",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": "\""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "Kroppsrullning",
+        "MOVES.ClapHigh": "Klappa högt",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dubbelt ner",
+        "MOVES.Drop": "Släpp",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Färsk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjärna",
+        "MOVES.ThisOrThat": "Det här eller det där",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "Kroppsrullning",
+        "MOVES.ClapHigh": "Klappa högt",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dubbelt ner",
+        "MOVES.Drop": "Släpp",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Färsk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjärna",
+        "MOVES.ThisOrThat": "Det här eller det där",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "s",
+        "\"": "\""
+      },
+      "MOVE": {
+        "\"next\"": "(Nästa)",
+        "\"prev\"": "(Föregående)",
+        "\"rand\"": "(Slumpad)",
+        "MOVES.Roll": "Kroppsrullning",
+        "MOVES.ClapHigh": "Klappa högt",
+        "MOVES.Dab": "Dabba",
+        "MOVES.DoubleJam": "Dubbelt ner",
+        "MOVES.Drop": "Släpp",
+        "MOVES.Floss": "Flossa",
+        "MOVES.Fresh": "Färsk",
+        "MOVES.Clown": "Gangnam",
+        "MOVES.Kick": "Stjärna",
+        "MOVES.ThisOrThat": "Det här eller det där",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "Ingen"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "ändra {GROUP} {PROPERTY} med {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "\"",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"width\"": "bredd",
+        "\"height\"": "höjd",
+        "\"rotation\"": "rotation",
+        "\"x\"": "horisontellt läge",
+        "\"y\"": "vertikalt läge"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "mittersta delen",
+        "{x: 200, y: 100}": "topp",
+        "{x: 200, y: 300}": "botten",
+        "{x: 100, y: 200}": "vänster",
+        "{x: 300, y: 200}": "höger",
+        "{x: 100, y: 100}": "längst upp till vänster",
+        "{x: 300, y: 100}": "längst upp till höger",
+        "{x: 100, y: 300}": "längst ner till vänster",
+        "{x: 300, y: 300}": "längst ner till höger",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "slumpad"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "skapa {N} nya {COSTUME}\ni en {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20",
+        "21": "21",
+        "22": "22",
+        "23": "23",
+        "24": "24",
+        "25": "25",
+        "26": "26",
+        "27": "27",
+        "28": "28",
+        "29": "29",
+        "30": "30",
+        "31": "31",
+        "32": "32",
+        "33": "33",
+        "34": "34",
+        "35": "35",
+        "36": "36",
+        "37": "37",
+        "38": "38",
+        "39": "39",
+        "40": "40"
+      },
+      "COSTUME": {
+        "\"": "\""
+      },
+      "LAYOUT": {
+        "\"border\"": "gräns",
+        "\"inner\"": "innanför kvadrat",
+        "\"diamond\"": "diamant",
+        "\"circle\"": "cirkel",
+        "\"grid\"": "rutnät",
+        "\"top\"": "översta raden",
+        "\"row\"": "klass",
+        "\"bottom\"": "nedersta raden",
+        "\"left\"": "vänstra kolumnen",
+        "\"column\"": "kolumn",
+        "\"right\"": "högra kolumnen",
+        "\"x\"": "korsvis",
+        "\"plus\"": "plus",
+        "\"spiral\"": "spiral",
+        "\"infinity\"": "oändlig linje",
+        "\"random\"": "slumpad"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "ställ in bakgrundseffekt\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "Ingen",
+        "\"rand\"": "(Slumpad)",
+        "\"quads\"": "Vinklar",
+        "\"disco_ball\"": "Discokula",
+        "\"fireworks\"": "Fyrverkerier",
+        "\"growing_stars\"": "Växande Stjärnor",
+        "\"higher_power\"": "",
+        "\"swirl\"": "Hypno",
+        "\"kaleidoscope\"": "Kalejdoskop",
+        "\"lasers\"": "Laserdansgolv",
+        "\"splatter\"": "Färgstänk",
+        "\"snowflakes\"": "Snö",
+        "\"squiggles\"": "Krumelurer",
+        "\"galaxy\"": "Rymd",
+        "\"sparkles\"": "Gnistror",
+        "\"spiral\"": "Spiral",
+        "\"stars\"": "Stjärnor"
+      },
+      "PALETTE": {
+        "\"rave\"": "Svartvitt",
+        "\"cool\"": "Blues",
+        "\"electronic\"": "Elektroniskt",
+        "\"iceCream\"": "Glass",
+        "\"default\"": "Ljus",
+        "\"neon\"": "Neon",
+        "\"tropical\"": "Tropisk",
+        "\"vintage\"": "Vintage",
+        "\"warm\"": "Röda"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "ställ in {GROUP} {PROPERTY} till {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "\"",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"width\"": "bredd",
+        "\"height\"": "höjd",
+        "\"rotation\"": "rotation",
+        "\"x\"": "horisontellt läge",
+        "\"y\"": "vertikalt läge",
+        "\"tint\"": "färgton"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "slumpa {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "\"": "\"",
+        "s": "s"
+      },
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"width\"": "bredd",
+        "\"height\"": "höjd",
+        "\"rotation\"": "rotation",
+        "\"x\"": "horisontellt läge",
+        "\"y\"": "vertikalt läge",
+        "\"tint\"": "färgton"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "sprite {SPRITE} börjar {BEHAVIOR}"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"rotation\"": "rotation",
+        "\"x\"": "x-position",
+        "\"y\"": "y-position",
+        "\"direction\"": "rörelseriktning"
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "topp",
+        "{x: 200, y: 300}": "botten",
+        "{x: 100, y: 200}": "vänster",
+        "{x: 300, y: 200}": "höger",
+        "{x: 200, y: 200}": "mittersta delen",
+        "{x: 100, y: 100}": "längst upp till vänster",
+        "{x: 300, y: 100}": "längst upp till höger",
+        "{x: 100, y: 300}": "längst ner till vänster",
+        "{x: 300, y: 300}": "längst ner till höger",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": "ta bort {SPRITE}"
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"rotation\"": "rotation",
+        "\"x\"": "x-position",
+        "\"y\"": "y-position",
+        "\"direction\"": "rörelseriktning"
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": "{SPRITE} är för närvarande {BEHAVIOR}"
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "slumpad färg"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "Sprite {SPRITE} Stannar {BEHAVIOR}"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "stad",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "kontinuerligt gräs",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "ökenväg",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "jordbruksmark",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "flytande gräs",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "husets framsida",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "kök",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "vardagsrum",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "äng",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "parkutsikt",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "tall",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "fotbollsplan",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "sol och regnbåge",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "solduschar",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "tennisbana",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "träd ö",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": ""
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "storlek",
+        "\"rotation\"": "rotation",
+        "\"x\"": "x-position",
+        "\"y\"": "y-position",
+        "\"direction\"": "rörelseriktning"
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "höger",
+        "\"left\"": "vänster"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "över",
+        "\"below\"": "under"
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "Nya {COSTUME} Sprite på {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "topp",
+        "{x: 200, y: 300}": "botten",
+        "{x: 100, y: 200}": "vänster",
+        "{x: 300, y: 200}": "höger",
+        "{x: 200, y: 200}": "mittersta delen",
+        "{x: 100, y: 100}": "längst upp till vänster",
+        "{x: 300, y: 100}": "längst upp till höger",
+        "{x: 100, y: 300}": "längst ner till vänster",
+        "{x: 300, y: 300}": "längst ner till höger",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": ""
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "när {SPRITE} klickade"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "när {KEY} är intryckt",
+    "options": {
+      "KEY": {
+        "\"up\"": "pil upp",
+        "\"down\"": "pil ner",
+        "\"left\"": "vänster pil",
+        "\"right\"": "höger pil",
+        "\"space\"": "",
+        "\"w\"": "V",
+        "\"a\"": "A",
+        "\"s\"": "S",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "pil upp",
+        "\"down\"": "pil ner",
+        "\"left\"": "vänster pil",
+        "\"right\"": "höger pil",
+        "\"space\"": "",
+        "\"w\"": "V",
+        "\"a\"": "A",
+        "\"s\"": "S",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": "när musen klickade"
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "pil upp",
+        "\"down\"": "pil ner",
+        "\"left\"": "vänster pil",
+        "\"right\"": "höger pil",
+        "\"space\"": ""
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "citronsaft",
+        "3": "bakpulver",
+        "5": "både"
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "Ställ in mikroskop på {INPUT1}",
+    "options": {
+      "INPUT1": {
+        "1": "citronsaft",
+        "3": "bakpulver",
+        "5": "både"
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "",
+        "new Behavior(liquid, [])": "",
+        "new Behavior(wandering, [])": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "",
+        "\"liquid\"": "",
+        "\"gas\"": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "",
+        "\"liquid\"": "",
+        "\"gas\"": ""
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "bambu",
+        "\"beaded\"": "",
+        "\"brick\"": "tegelsten",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "brand",
+        "\"flowers\"": "blommor",
+        "\"gilded\"": "",
+        "\"hearts\"": "hjärtan",
+        "\"iceCream\"": "Glass",
+        "\"leaves\"": "löv",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "regnbåge",
+        "\"stars\"": "stjärnor",
+        "\"swirls\"": "",
+        "\"waves\"": "vågor",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": "lägg till rad {LINE}"
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": ""
+  },
+  "Poetry_destroy": {
+    "text": ""
+  },
+  "Poetry_glideTo": {
+    "text": "{SPRITE} glid till {LOCATION}"
+  },
+  "Poetry_hideText": {
+    "text": "dölj text"
+  },
+  "Poetry_makeBurst": {
+    "text": "skapa {EFFECT} effekt med {NUM} {ANIMATION_NAME} sprites",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "brista",
+        "\"pop\"": "pop",
+        "\"rain\"": "regn",
+        "\"spiral\"": "spiral"
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "skapa nya {ANIMATION_NAME} sprite vid {LOCATION}"
+  },
+  "Poetry_makeNumSprites": {
+    "text": "gör {NUM} ny {ANIMATION_NAME}sprites"
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "Lugn",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "lägereld",
+        "\"sound://category_nature/rain_loop.mp3\"": "Duggregn",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "skog",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "harpor",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "Hemsökt",
+        "\"sound://category_background/inside_plane.mp3\"": "Gnola",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "Uppdrag",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "natt",
+        "\"sound://category_background/ocean_waves.mp3\"": "hav",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "regnig",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "regnskog",
+        "\"sound://category_background/repitition.mp3\"": "Ridning",
+        "\"sound://category_background/wavering_wind.mp3\"": "sömnig",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "långsam",
+        "\"sound://category_background/waterfall.mp3\"": "vattenfall"
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "spelljud {SOUND}",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "klocka",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "boing",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "Bubbla",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "Prat",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "Tömma på luft",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "Misslyckas",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "Fladdra",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "hoppa",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "Poff",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "Avsöka",
+        "\"sound://category_background/typewriter.mp3\"": "skrivmaskin",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "Livfull",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "Vinna",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "Virvla",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": "Vindspel"
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": ""
+  },
+  "Poetry_setBackground": {
+    "text": "ange bakgrundsfärg {COLOR}"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "",
+        "\"bubbles\"": "Bubblor",
+        "\"clouds\"": "molnigt",
+        "\"confetti\"": "Konfetti",
+        "\"darkCircles\"": "",
+        "\"fadeColors\"": "",
+        "\"hearts\"": "hjärtan",
+        "\"space\"": "Mellanslag",
+        "\"rain\"": "regn",
+        "\"ripples\"": "Krusningar",
+        "\"colors\"": "Färger",
+        "\"stars\"": "Stjärnor",
+        "\"squiggles\"": "Krumelurer"
+      },
+      "PALETTE": {
+        "\"autumn\"": "höst",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"grayscale\"": "",
+        "\"ocean\"": "hav",
+        "\"rainbow\"": "regnbåge",
+        "\"roses\"": "rosor",
+        "\"sky\"": "himmel",
+        "\"spring\"": "",
+        "\"summer\"": "sommar",
+        "\"winter\"": "vinter"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "ställa in bakgrunden till {IMG}"
+  },
+  "Poetry_setFont": {
+    "text": "Ställ in teckensnitt  {FONT}",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "Arial",
+        "\"Arial Black\"": "Arial Black",
+        "\"Courier\"": "Courier",
+        "\"Cursive\"": "Skrivstil",
+        "\"Impact\"": "Impact",
+        "\"Georgia\"": "Georgia",
+        "\"Times\"": "Times"
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": "ställ in textfärg  {FILL}"
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Bubblor",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "hjärtan",
+        "\"emojis\"": "",
+        "\"rain\"": "regn",
+        "\"starburst\"": "Stjärnfall",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": ""
+  },
+  "Poetry_setTextEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "",
+        "\"flyLeft\"": "",
+        "\"flyRight\"": "",
+        "\"flyTop\"": "",
+        "\"flyBottom\"": "",
+        "\"typewriter\"": "skrivmaskin"
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": ""
+  },
+  "Poetry_startBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "växer",
+        "\"jittering\"": "",
+        "\"moving_north_and_looping\"": "loopar norrut",
+        "\"moving_south_and_looping\"": "loopar söderut",
+        "\"moving_east_and_looping\"": "loopar österut",
+        "\"moving_west_and_looping\"": "loopar västerut",
+        "\"shrinking\"": "krymper",
+        "\"spinning_left\"": "",
+        "\"spinning_right\"": "",
+        "\"swimming_left_and_right\"": "simmar",
+        "\"wandering\"": "",
+        "\"wobbling\"": ""
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "",
+        "\"growing\"": "växer",
+        "\"jittering\"": "",
+        "\"moving_north_and_looping\"": "loopar norrut",
+        "\"moving_south_and_looping\"": "loopar söderut",
+        "\"moving_east_and_looping\"": "loopar österut",
+        "\"moving_west_and_looping\"": "loopar västerut",
+        "\"shrinking\"": "krymper",
+        "\"spinning_left\"": "",
+        "\"spinning_right\"": "",
+        "\"swimming_left_and_right\"": "simmar",
+        "\"wandering\"": "",
+        "\"wobbling\"": "",
+        "\"all\"": ""
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "",
+    "options": {
+      "N": {
+        "0": "???",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15"
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "",
+        "new Behavior(spinning_left, [])": "",
+        "new Behavior(fluttering, [])": "",
+        "new Behavior(jittering, [])": "",
+        "new Behavior(wobbling, [])": "",
+        "new Behavior(wandering, [])": "",
+        "new Behavior(patrolling, [])": "patrullerar"
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": "rita binär {BIN}"
+  },
+  "binary_drawBinScreen": {
+    "text": "Rita skärm\n{B1}\n{B2}\n{B3}\n{B4}\n{B5}\n{B6}\n{B7}\n{B8}"
+  },
+  "binary_drawDec": {
+    "text": "dra decimal {DEC}"
+  },
+  "binary_drawPixelHere": {
+    "text": "ange pixel {VAL}",
+    "options": {
+      "VAL": {
+        "1": "på",
+        "0": "av",
+        "\"toggle\"": ""
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": "dra sträng {STR}"
+  },
+  "binary_goTo": {
+    "text": "hoppa till {LOC}"
+  },
+  "binary_goToHome": {
+    "text": "hoppa upp till vänster"
+  },
+  "binary_gridSize": {
+    "text": "set rutnät storlek {SIZE}"
+  },
+  "binary_move": {
+    "text": "flytta {DIR}",
+    "options": {
+      "DIR": {
+        "\"up\"": "upp",
+        "\"down\"": "ner",
+        "\"left\"": "vänster",
+        "\"right\"": "höger"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "när {KEY} är intryckt",
+    "options": {
+      "KEY": {
+        "\"up\"": "upp",
+        "\"down\"": "ner",
+        "\"left\"": "vänster",
+        "\"right\"": "höger",
+        "\"space\"": "rymden",
+        "\"a\"": "a",
+        "\"w\"": "w",
+        "\"s\"": "s",
+        "\"d\"": "d"
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "Vid väg {DIR}\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "framåt",
+        "'right'": "till höger",
+        "'left'": "till vänster"
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "om du står på {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "blå korall",
+        "'redCoralBlock'": "röd korall",
+        "'sand'": "sand",
+        "'wool_blue'": "djupt vatten",
+        "'planksOak'": "ekplankor",
+        "'seaLantern'": "havslykta"
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "om du står på {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'sand'": "sand",
+        "'darkPrismarine'": "mörk prismarin",
+        "'seaLantern'": "havslykta"
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "gå framåt"
+  },
+  "craft_placeBlock": {
+    "text": "placera {blockType}",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "avskalad ek",
+        "\"strippedDarkOak\"": "avskalad mörk ek",
+        "\"stoneBricks\"": "stenblock",
+        "\"mossyStoneBricks\"": "mossiga stenblock",
+        "\"crackedStoneBricks\"": "stenblock med sprickor",
+        "\"chiseledStoneBricks\"": "dekorativa stenblock",
+        "\"blueCoralBlock\"": "blå korallblock",
+        "\"pinkCoralBlock\"": "rosa korallblock",
+        "\"magentaCoralBlock\"": "lila korallblock",
+        "\"redCoralBlock\"": "röda korallblock",
+        "\"yellowCoralBlock\"": "gula korallblock",
+        "\"blueDeadCoralBlock\"": "blåa döda korallblock",
+        "\"pinkDeadCoralBlock\"": "rosa döda korallblock",
+        "\"magentaDeadCoralBlock\"": "lila döda korallblock",
+        "\"readDeadCoralBlock\"": "röda döda korallblock",
+        "\"yellowDeadCoralBlock\"": "gula döda korallblock",
+        "\"prismarine\"": "prismarin",
+        "\"darkPrismarine\"": "mörk prismarin",
+        "\"seaLantern\"": "havslykta",
+        "\"packedIce\"": "packad is",
+        "\"blueIce\"": "blå is",
+        "\"blackConcrete\"": "svart betong",
+        "\"seaGrass\"": "sjögräs",
+        "\"kelp\"": "",
+        "\"polishedGranite\"": "polerad granit"
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "placera prismarin"
+  },
+  "craft_placeTorch": {
+    "text": "placera fackla"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "upprepa tills kanalen är klar\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "upprepa till målet\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "skapa {ENTITY}",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "torsk",
+        "\"dolphin\"": "delfin",
+        "\"salmon\"": "lax",
+        "\"seaTurtle\"": "havssköldpadda",
+        "\"squid\"": "bläckfisk",
+        "\"tropicalFish\"": "tropisk fisk"
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "sväng {DIR}",
+    "options": {
+      "DIR": {
+        "right": "höger ↻",
+        "left": "vänster ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": "catch {THIS}"
+  },
+  "ecosystems_eat": {
+    "text": ""
+  },
+  "ecosystems_goldilocks": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "",
+        "\"just right\"": "",
+        "\"too little\"": ""
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "0",
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10"
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "",
+        "{x1:0, x2:400, y1:150, y2:250}": "",
+        "{x1:0, x2:400, y1:0, y2:200}": ""
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": "tryck {TEXT}"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "Bubblor",
+        "\"confetti\"": "Konfetti",
+        "\"hearts\"": "hjärtan",
+        "\"rain\"": "regn",
+        "\"starburst\"": "Stjärnfall",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": ""
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": ""
+  },
+  "transformers_playSoundOptions": {
+    "text": "spelljud {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "Puls",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "Puls",
+        "'sound://category_transformers/transforming15.mp3'": ""
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "liten",
+        "0.75": "medel",
+        "1.00": "stor",
+        "2.00": "extra stor",
+        "0": "slumpad"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "liten",
+        "0.75": "medel",
+        "1.00": "stor",
+        "2.00": "extra stor",
+        "0": "slumpad"
+      }
+    }
+  }
+}

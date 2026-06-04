@@ -1,0 +1,417 @@
+{
+  "fr-FR": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Introduction accélérée au cours d’informatique"
+        },
+        "2021drafting": {
+          "display_name": "Script de planification pour CI et CSF 2021"
+        },
+        "ai-classroom-test": {
+          "display_name": "test d'IA en classe"
+        },
+        "ai-ethics": {
+          "display_name": "Notre code d'éthique en matière d'IA"
+        },
+        "ai-temp": {
+          "display_name": "ai-temp"
+        },
+        "ai-unit-pilot": {
+          "display_name": "pilote d'unité d'intelligence artificielle"
+        },
+        "aiml": {
+          "display_name": "IA et apprentissage automatique"
+        },
+        "algebra": {
+          "display_name": "Informatique en algèbre"
+        },
+        "algebraa": {
+          "display_name": "Informatique en algèbre : cours A"
+        },
+        "algebrab": {
+          "display_name": "Informatique en algèbre"
+        },
+        "alltheblocklythings": {
+          "display_name": "toutes les choses bloquées"
+        },
+        "alltheselfpacedplthings": {
+          "display_name": "Tout ce que vous pouvez apprendre à votre rythme en matière de PL"
+        },
+        "allthesurveys": {
+          "display_name": "toutes les enquêtes"
+        },
+        "allthethingscourse": {
+          "display_name": "courstoutesleschoses"
+        },
+        "allthevalidation": {
+          "display_name": "toutes les validations"
+        },
+        "andrea-test": {
+          "display_name": "andrea-test"
+        },
+        "angelina-playground": {
+          "display_name": "aire de jeux Angelina"
+        },
+        "applab-intro": {
+          "display_name": "Introduction au Labo des Applis"
+        },
+        "aquatic": {
+          "display_name": "Minecraft : Voyage Aquatique"
+        },
+        "artist": {
+          "display_name": "Artiste"
+        },
+        "code-break": {
+          "display_name": "Rupture de code"
+        },
+        "code-break-younger": {
+          "display_name": "Code Break pour les jeunes étudiants"
+        },
+        "contagion-guided-practice": {
+          "display_name": "Pratique guidée de la contagion [pour enseignants uniquement]"
+        },
+        "course1": {
+          "display_name": "Cours 1"
+        },
+        "course2": {
+          "display_name": "Cours 2"
+        },
+        "course3": {
+          "display_name": "Cours 3"
+        },
+        "course4": {
+          "display_name": "Cours 4"
+        },
+        "coursea": {
+          "display_name": "Principes fondamentaux du CS : cours A"
+        },
+        "courseb": {
+          "display_name": "Principes fondamentaux du CS : cours B"
+        },
+        "coursec": {
+          "display_name": "Principes fondamentaux de CS : Cours C"
+        },
+        "coursed": {
+          "display_name": "Principes fondamentaux de CS : Cours D"
+        },
+        "coursee": {
+          "display_name": "Principes fondamentaux du CS : Cours E"
+        },
+        "coursee-ramp": {
+          "display_name": "cours - accéléré"
+        },
+        "coursef": {
+          "display_name": "Principes fondamentaux de CS : Cours F"
+        },
+        "coursef-2022-pilot": {
+          "display_name": "coursef-2022-pilot"
+        },
+        "csa-backpack-2022": {
+          "display_name": "sac à dos CSA - 2022"
+        },
+        "csa-preview": {
+          "display_name": "aperçu du CSA"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "Comment les enseignants du cours CSA pilot peuvent naviguer sur Code.org"
+        },
+        "csa-u6-dev": {
+          "display_name": "csa-u6-dev"
+        },
+        "csa-u7-dev": {
+          "display_name": "csa-u7-dev"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa1-exemplars": {
+          "display_name": "Exemplaires CSA1"
+        },
+        "csa2-exemplars": {
+          "display_name": "Exemplaires CSA2"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csa6-exemplars": {
+          "display_name": "Exemplaires CSA6"
+        },
+        "csa7-exemplars": {
+          "display_name": "Exemplaires CSA7"
+        },
+        "csa8-exemplars": {
+          "display_name": "Exemplaires CSA8"
+        },
+        "csc-pilot-fa2022-ecosystem": {
+          "display_name": "écosystème csc-pilot-fa2022"
+        },
+        "csc-pilot-fa2022-particles": {
+          "display_name": "particules csc-pilot-fa2022"
+        },
+        "csc-pilot-fa2022-timecapsule": {
+          "display_name": "capsule temporelle csc-pilot-fa 2022"
+        },
+        "csd": {
+          "display_name": "Les Découvertes de l’Informatique"
+        },
+        "csd-post-survey": {
+          "display_name": "Enquête Post-Cours Auprès des Étudiants de CSD (2018 - 2019)"
+        },
+        "csd3-virtual": {
+          "description": "Suivez votre propre rythme dans cette introduction à notre environnement Game Lab pendant que vous programmez des animations, des œuvres d'art interactives et des jeux.",
+          "display_name": "Initiation à Game Lab à votre rythme"
+        },
+        "csd4-preview-2021": {
+          "display_name": "Unité CSD 4 - Le processus de conception (aperçu bêta 21-2022)"
+        },
+        "csd5-preview-2021": {
+          "display_name": "Unité CSD 5 - Données et société (aperçu bêta 21-2022)"
+        },
+        "csd6-pilot": {
+          "display_name": "Projet pilote d'informatique physique (2022)"
+        },
+        "csf-2021-pilot": {
+          "display_name": "Projet pilote CS Fundamentals 2021"
+        },
+        "csp": {
+          "display_name": "Les Principes de l’Informatique"
+        },
+        "csp-mid-survey": {
+          "display_name": "CSP Enquête de Mi-année auprès des Étudiants"
+        },
+        "csp-playground": {
+          "display_name": "terrain de jeu csp-"
+        },
+        "csp3-virtual": {
+          "description": "Découvrez la possibilité de créer des applications riches et interactives avec JavaScript dans l'App Lab !",
+          "display_name": "Initiation à la programmation avec Turtle à votre rythme dans App Lab"
+        },
+        "csp5-virtual": {
+          "display_name": "Programmation pilotée par les événements dans App Lab"
+        },
+        "curriculum-sandbox-levels": {
+          "display_name": "niveaux du programme et des box"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "Cybersécurité et Impacts Mondiaux"
+        },
+        "dance": {
+          "display_name": "Soirée Dansante (2018)"
+        },
+        "dance-ai": {
+          "display_name": "Soirée dansante : Édition IA"
+        },
+        "dance-extras": {
+          "display_name": "Continuer de Danser (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Soirée Dansante Débranchée"
+        },
+        "deepdive-debugging": {
+          "display_name": "Leçons de Débogage pour les Éducateurs"
+        },
+        "design-process": {
+          "display_name": "Le Processus Du Concept"
+        },
+        "devices": {
+          "display_name": "Création d'applications avec des appareils (Circuit Playground)"
+        },
+        "edit-code": {
+          "display_name": "Modifier le Code"
+        },
+        "emmas-playground": {
+          "display_name": "terrain de jeu Emmas"
+        },
+        "facilitator-onboarding": {
+          "display_name": "Intégration des facilitateurs"
+        },
+        "fancygeometry-pilot": {
+          "display_name": "Fancy Geometry Pilot"
+        },
+        "fit2019-apprentice": {
+          "display_name": "Réflexions d'Apprentis pour l'Atelier D'été 2019"
+        },
+        "flappy": {
+          "display_name": "Flappy l'oiseau"
+        },
+        "frozen": {
+          "display_name": "Code avec Anna et Elsa"
+        },
+        "gumball": {
+          "display_name": "Labo de jeux Gumball"
+        },
+        "halloween": {
+          "display_name": "halloween"
+        },
+        "hello-world-animals": {
+          "display_name": "Bonjour tout le monde : Animaux"
+        },
+        "hello-world-csc": {
+          "display_name": "hello-world-csc"
+        },
+        "hello-world-emoji": {
+          "display_name": "Bonjour tout le monde : Emoji"
+        },
+        "hello-world-food": {
+          "display_name": "Hello World : Nourriture"
+        },
+        "hello-world-retro": {
+          "display_name": "Bonjour tout le monde : Rétro"
+        },
+        "hello-world-soccer": {
+          "display_name": "Bonjour tout le monde : Football"
+        },
+        "hello-world-space": {
+          "display_name": "Bonjour tout le monde : Espace"
+        },
+        "hero": {
+          "display_name": "Minecraft: Le voyage du héros"
+        },
+        "hoc-encryption": {
+          "display_name": "Heure de code : chiffrement simple"
+        },
+        "hourofcode": {
+          "description": "Découvre les bases des sciences informatiques grâce aux personnages de Angry Birds, de Plantes vs Zombies et Scrat de l'Âge de glace !",
+          "display_name": "Labyrinthe classique"
+        },
+        "how-ai-works": {
+          "display_name": "Comment fonctionne l'IA"
+        },
+        "iceage": {
+          "display_name": "Labo de jeux Âge de Glace"
+        },
+        "infinity": {
+          "display_name": "Labo de Jeux de Disney Infinity"
+        },
+        "jess-test-script": {
+          "display_name": "script de test jess"
+        },
+        "jigsaw": {
+          "display_name": "Casse-tête"
+        },
+        "kaitie-test-script": {
+          "display_name": "script de test kaitie"
+        },
+        "kodea-pd-2021": {
+          "display_name": "CSF Online PC - Corée"
+        },
+        "mc": {
+          "display_name": "Aventurier de Minecraft"
+        },
+        "minecraft": {
+          "display_name": "Concepteur de Minecraft"
+        },
+        "ml-playground": {
+          "display_name": "terrain de jeu ml-playground"
+        },
+        "music-jam": {
+          "display_name": "Music Lab : Jam Session"
+        },
+        "music-tutorial-2024": {
+          "description": "Dans cette leçon passionnante, les élèves utiliseront le Labo Musique pour développer leurs compétences en matière de code, composer des chansons et faire le lien entre la technologie et la créativité.",
+          "display_name": "Tutoriel Labo Musique "
+        },
+        "oceans": {
+          "display_name": "IA pour les Océans"
+        },
+        "outbreak": {
+          "display_name": "Simulateur d'épidémie"
+        },
+        "outbreak-csc": {
+          "display_name": "Épidémie"
+        },
+        "outbreak-module": {
+          "display_name": "module-d'épidémie"
+        },
+        "outbreakmodule": {
+          "display_name": "Module d'épidémie"
+        },
+        "pixelation": {
+          "display_name": "Pixellisation"
+        },
+        "pl-playground": {
+          "display_name": "pl-playground"
+        },
+        "playlab": {
+          "display_name": "Labo de jeux"
+        },
+        "poem-art": {
+          "display_name": "Art du poème"
+        },
+        "poembot": {
+          "display_name": "Poembot"
+        },
+        "poembot-springforum21": {
+          "display_name": "poembot-springforum21"
+        },
+        "poetry": {
+          "display_name": "Coder avec de la poésie"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "poster": {
+          "display_name": "affiche"
+        },
+        "poster-draft": {
+          "display_name": "brouillon d'affiche"
+        },
+        "rbo-reference": {
+          "display_name": "référence RBO"
+        },
+        "self-paced-pl-csc": {
+          "display_name": "Enseigner CS Connections"
+        },
+        "self-paced-pl-csd-unit1": {
+          "display_name": "Enseignement de la résolution de problèmes et de l'informatique"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "Formation au développement Web"
+        },
+        "self-paced-pl-csd-unit5": {
+          "display_name": "Enseigner, données et société"
+        },
+        "soccer": {
+          "display_name": "foot"
+        },
+        "sports": {
+          "display_name": "Coder ton propre jeu de sports"
+        },
+        "starwars": {
+          "display_name": "Star Wars : Construire une Galaxie avec du Code (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "Star Wars : Construire une galaxie avec du code (Blockly)"
+        },
+        "step": {
+          "display_name": "étape"
+        },
+        "teaching-csd-unit1": {
+          "display_name": "Enseignement de la résolution de problèmes et de l'informatique"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "Formation au développement Web"
+        },
+        "teaching-csd-unit5": {
+          "display_name": "Enseigner, données et société"
+        },
+        "tesstest921": {
+          "display_name": "tesstest921"
+        },
+        "testtess": {
+          "display_name": "testeur"
+        },
+        "text-compression": {
+          "display_name": "Compression de texte"
+        },
+        "valentine": {
+          "display_name": "valentine"
+        },
+        "web-development": {
+          "display_name": "Développement Web"
+        }
+      }
+    }
+  }
+}

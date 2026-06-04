@@ -1,0 +1,68 @@
+{
+  "sr-SP": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Accelerated Intro to CS Course"
+        },
+        "algebra": {
+          "display_name": "Наука информатике у Алгебри"
+        },
+        "artist": {
+          "display_name": "Уметник"
+        },
+        "course1": {
+          "display_name": "Курс 1"
+        },
+        "course2": {
+          "display_name": "Курс 2"
+        },
+        "course3": {
+          "display_name": "Курс 3"
+        },
+        "course4": {
+          "display_name": "Course 4"
+        },
+        "csp": {
+          "display_name": "AP® Принципи информатичких наука"
+        },
+        "dance-unplugged": {
+          "display_name": "Плесна журка без интернета"
+        },
+        "edit-code": {
+          "display_name": "Уреди код"
+        },
+        "frozen": {
+          "display_name": "Програмирај са Аном и Елзом"
+        },
+        "gumball": {
+          "display_name": "Gumball Играоница"
+        },
+        "hourofcode": {
+          "description": "Испробај основе рачунарских наука са љутим птичицама, цвећем против зомбија, и Скречом из леденог доба!"
+        },
+        "iceage": {
+          "display_name": "Ледено доба - Играоница"
+        },
+        "infinity": {
+          "display_name": "Дизнијева Играоница"
+        },
+        "jigsaw": {
+          "display_name": "Слагалица"
+        },
+        "minecraft": {
+          "display_name": "Дизајнер игрице Minecraft"
+        },
+        "playlab": {
+          "display_name": "Играоница"
+        },
+        "soccer": {
+          "display_name": "Фудбал"
+        },
+        "step": {
+          "display_name": "корак"
+        }
+      }
+    }
+  }
+}

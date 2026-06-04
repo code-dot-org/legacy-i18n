@@ -1,0 +1,65 @@
+{
+  "mk-MK": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Прикажи податоци",
+            "dataViewButton_25": "Прикажи податоци",
+            "noun1": "шума",
+            "noun11": "молив",
+            "noun21": "замок",
+            "noun26": "книги",
+            "noun27": "телескоп",
+            "noun28": "свеќа",
+            "noun30": "книга\n",
+            "noun32": "стикер",
+            "noun33": "градина",
+            "noun37": "океан",
+            "noun4": "четка за заби",
+            "noun43": "кактус",
+            "noun45": "камен",
+            "noun46": "ананас",
+            "noun47": "колач",
+            "noun48": "долина",
+            "noun5": "лисица",
+            "noun50": "чадор",
+            "noun60": "Остров",
+            "noun63": "тастатура",
+            "noun66": "чајник",
+            "noun67": "очила за сонце",
+            "noun68": "река",
+            "noun69": "напиток",
+            "noun7": "шпатула",
+            "noun71": "балонче\n",
+            "probabilityContinueButton_24": "Продолжи"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Храна",
+            "PEOPLE": "Луѓе"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Храна",
+            "PEOPLE": "Луѓе"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Од почеток ,Ресетирање"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Прикажи податоци",
+            "dataViewButton_25": "Прикажи податоци",
+            "probabilityContinueButton_24": "Продолжи"
+          }
+        }
+      }
+    }
+  }
+}

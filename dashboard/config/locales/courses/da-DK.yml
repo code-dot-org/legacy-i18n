@@ -1,0 +1,294 @@
+---
+da:
+  data:
+    course:
+      name:
+        20-hour:
+          description_short: Dette 20-timers kursus dækker centrale begreber indenfor
+            programmering og computerkendskab - svarende til kurserne 2-4.
+          description_student: Dette 20-timers kursus introducerer centrale computer
+            videnskabs og programmering begreber. Kurset er designet til brug i folkeskolens
+            klasseværelser, men det er sjovt at lære i alle aldre.
+          description_teacher: Dette 20-timers kursus introducerer centrale computer
+            videnskabs og programmering begreber. Kurset er designet til brug i folkeskolens
+            klasseværelser, men det er sjovt at lære i alle aldre.
+          title: Lyn-intro til Computer- og Programmeringskursus
+        algebra:
+          description_short: Lære funktionel programmering gennem Algebra.
+          description_student: Lære funktionel programmering gennem Algebra.
+          description_teacher: Lære funktionel programmering gennem Algebra.
+          title: Datalogi i Algebra
+        algebraa:
+          description_short: Lære funktionel programmering gennem Algebra
+          description_student: Lære funktionel programmering gennem Algebra
+          description_teacher: Lære funktionel programmering gennem Algebra
+        algebrab:
+          description_short: Lære funktionel programmering gennem Algebra
+          description_student: Lære funktionel programmering gennem Algebra
+          description_teacher: Lære funktionel programmering gennem Algebra
+        aquatic:
+          description_short: Minecraft er tilbage med en splinterny aktivitet for
+            En Times Kodning!
+          title: 'Minecraft: Akvatisk rejse'
+        artist:
+          description_short: Tegn seje billeder og designs!
+          description_student: Tegn seje billeder og designs!
+          description_teacher: Tegn seje billeder og designs!
+          title: Kunstner
+        contagion-pilot:
+          description_short: 'Brug Sprite Lab til at programmere en simulation ud
+            af et virusudbrud. '
+          description_student: 'Brug Sprite Lab til at programmere en simulation ud
+            af et virusudbrud. '
+          description_teacher: 'Brug Sprite Lab til at programmere en simulation ud
+            af et virusudbrud. '
+        course1:
+          description_short: Kursus 1 er designet til tidlige læsere.
+          description_student: Kursus 1 er designet til at give tidlige læsere mulighed
+            for at lave programmer, som vil hjælpe dem med at lære at samarbejde med
+            andre, løse problemer, og fortsætte gennem selv vanskelige opgaver. Ved
+            slutningen af dette kursus opretter eleven sit helt eget spil eller historie,
+            som kan deles med andre. Anbefales til elever i 1. klasse.
+          description_teacher: Kursus 1 er designet til at give tidlige læsere mulighed
+            for at lave programmer, som vil hjælpe dem med at lære at samarbejde med
+            andre, løse problemer, og fortsætte gennem selv vanskelige opgaver. Ved
+            slutningen af dette kursus opretter eleven sit helt eget spil eller historie,
+            som kan deles med andre. Anbefales til elever i 1. klasse.
+          title: Kursus 1
+        course2:
+          description_short: Kursus 2 er designet til elever, der kan læse.
+          description_student: Kursus 2 er designet til elever der kan læse, men uden
+            forudgående erfaring med programmering. I dette kursus vil elever løse
+            problemer ved at lave programmer, og udvikle interaktive spil eller historier
+            der kan deles. Anbefales til elever i 2.-5. klasse.
+          description_teacher: Kursus 2 er designet til elever der kan læse, men uden
+            forudgående erfaring med programmering. I dette kursus vil elever løse
+            problemer ved at lave programmer, og udvikle interaktive spil eller historier
+            der kan deles. Anbefales til elever i 2.-5. klasse.
+          title: Kursus 2
+        course3:
+          description_short: Kursus 3 bygger videre på kursus 2.
+          description_student: Kursus 3 er til elever, der har taget Kursus 2. Eleverne
+            kommer til at dykke dybere ned i emnerne introduceret i tidligere kurser,
+            for at finde fleksible løsninger til mere komplekse problemer. Ved slutningen
+            af dette kursus vil eleverne have produceret interaktive historier og
+            spil de kan dele. Anbefales til elever i 4. -5. klasse.
+          description_teacher: Kursus 3 er til elever, der har taget Kursus 2. Eleverne
+            kommer til at dykke dybere ned i emnerne introduceret i tidligere kurser,
+            for at finde fleksible løsninger til mere komplekse problemer. Ved slutningen
+            af dette kursus vil eleverne have produceret interaktive historier og
+            spil de kan dele. Anbefales til elever i 4. -5. klasse.
+          title: Kursus 3
+        course4:
+          description_short: Elever der tager kursus 4 skal allerede have gennemført
+            kursus 2 og 3.
+          description_student: Kursus 4 er til elever, der har taget Kursus 2 og Kursus
+            3. Eleverne kommer til lære at løse gåder med øget kompleksitet i takt
+            med at de lærer at kombinere flere koncepter når de løser en opgave. Når
+            dette kursus er afsluttet vil elever kunne lave programmer som fremviser
+            en række færdigheder, så som for-løkker og funktioner med parametre. Anbefales
+            til elever i 4. -8. klasse.
+          description_teacher: Kursus 4 er til elever, der har taget Kursus 2 og Kursus
+            3. Eleverne kommer til lære at løse gåder med øget kompleksitet i takt
+            med at de lærer at kombinere flere koncepter når de løser en opgave. Når
+            dette kursus er afsluttet vil elever kunne lave programmer som fremviser
+            en række færdigheder, så som for-løkker og funktioner med parametre. Anbefales
+            til elever i 4. -8. klasse.
+          title: Kursus 4
+        course4pre:
+          description_short: En kort opsamling af koncepter for elever, der ikke har
+            taget kursus 2 og 3.
+          description_student: En kort opsamling af koncepter for elever, der ikke
+            har taget kursus 2 og 3.
+          description_teacher: En kort opsamling af koncepter for elever, der ikke
+            har taget kursus 2 og 3.
+          title: Kursus 4 forudsætninger
+        csp-2017:
+          assignment_family_title: AP® Principper i Datalogi
+          title: Datalogi principperne ('17-'18)
+        csp-2018:
+          assignment_family_title: AP® Principper i Datalogi
+          title: Datalogi principperne ('18-'19)
+        csp-2025:
+          title: AP® Principper i Datalogi
+        dance:
+          description_short: Med Katy Perry, Madonna, J. Balvin, Sia, Keith Urban,
+            Ciara og 25 andre!
+          description_student: Lav din egen dansefest sammen med dine venner.
+          description_teacher: Lav din egen dansefest sammen med dine venner.
+        dance-2019:
+          description_student: Lav din egen dansefest sammen med dine venner.
+          description_teacher: Lav din egen dansefest sammen med dine venner.
+          title: Dance Party
+        dance-extras:
+          description_student: Overskrid den første time med udvidede projektideer.
+          description_teacher: Overskrid den første time med udvidede projektideer.
+        dance-extras-2019:
+          description_student: Overskrid den første time med udvidede projektideer.
+          description_teacher: Overskrid den første time med udvidede projektideer.
+          title: Bliv ved med at danse
+        dance-extras-gallery:
+          description_student: Overskrid den første time med udvidede projektideer.
+          description_teacher: Overskrid den første time med udvidede projektideer.
+          title: Bliv ved med at danse
+        dance-unplugged:
+          title: Dansefest unplugged
+        edit-code:
+          description_short: Redigér Kode
+          description_student: Redigér Kode
+          description_teacher: Redigér Kode
+          title: Redigér Kode
+        events:
+          description_short: Hændelser
+          description_student: Hændelser
+          description_teacher: Hændelser
+          title: Hændelser
+        flappy:
+          description_short: Lav dit eget Flappy-spil på mindre end 10 minutter!
+          description_student: Vil du skrive dit eget spil på mindre end 10 minutter?
+            Prøv vores Flappy kode undervisning!
+          description_teacher: Vil du skrive dit eget spil på mindre end 10 minutter?
+            Prøv vores Flappy kode undervisning!
+          title: Flappy kode
+        frozen:
+          description_short: Lad os bruge noget kode for at slutte os til Anna og
+            Elsa, når de går på opdagelse i magien og isens skønhed.
+          description_student: Lad os bruge kode til at udforske isens magi og skønhed
+            sammen med Anna og Elsa. Du kan tegne snefnug og mønstre, mens du skøjter
+            og laver et vinterlandskab, som du derefter kan dele med dine venner!
+          description_teacher: Lad os bruge kode til at udforske isens magi og skønhed
+            sammen med Anna og Elsa. Du kan tegne snefnug og mønstre, mens du skøjter
+            og laver et vinterlandskab, som du derefter kan dele med dine venner!
+          title: Kod med Anna og Elsa
+        gamelab:
+          title: Spil Laboratoriet
+        grade5:
+          title: 5.  klasse
+        gumball:
+          description_short: Lav en historie eller et spil med Gumball Play Lab!
+          description_student: Lav en historie eller et spil med Gumball Play Lab!
+          description_teacher: Lav en historie eller et spil med Gumball Play Lab!
+          title: Gumball Play Lab
+        hero:
+          description_student: Minecraft er tilbage med en splinterny aktivitet i
+            En Times Kodning! En rejse gennem Minecraft ved hjælp af kode.
+          description_teacher: Minecraft er tilbage med en splinterny aktivitet i
+            En Times Kodning! En rejse gennem Minecraft ved hjælp af kode.
+        hoc-impact-study:
+          description_short: Prøv grundlæggende programmering med masser af sjove
+            figurer!
+        hour-of-code:
+          description_short: Prøv grundlæggende programmering med masser af sjove
+            figurer!
+          description_student: Prøv det grundlæggende indenfor programmering med figurer
+            fra Angry Birds og Plants vs. Zombies!
+          description_teacher: Prøv det grundlæggende indenfor programmering med figurer
+            fra Angry Birds og Plants vs. Zombies!
+          title: Hour of Code 2013
+        hourofcode:
+          description_short: Prøv grundlæggende programmering med masser af sjove
+            figurer!
+          description_student: Prøv grundlæggende programmering med firgurer fra Angry
+            Birds, Plants vs. Zombies og Scrat fra Ice Age!
+          description_teacher: Prøv grundlæggende programmering med firgurer fra Angry
+            Birds, Plants vs. Zombies og Scrat fra Ice Age!
+          title: Klassisk labyrint
+        iceage:
+          description_short: Lav en historie eller et spil med Ice Age Play Lab!
+          description_student: Lav en historie eller et spil med Ice Age Play Lab!
+          description_teacher: Lav en historie eller et spil med Ice Age Play Lab!
+          title: Ice Age Play Lab
+        infinity:
+          description_short: Brug Play Lab til at skabe en historie eller et spil
+            med karakterer fra Disneys Infinity
+          description_student: Brug Play Lab til at skabe en historie eller et spil
+            med karakterer fra Disneys Infinity
+          description_teacher: Brug Play Lab til at skabe en historie eller et spil
+            med karakterer fra Disneys Infinity
+          title: Disney Infinity Play Lab
+        jigsaw:
+          description_short: Prøv vores Puslespils-øvelse.
+          description_student: Prøv vores Puslespils-øvelse.
+          description_teacher: Prøv vores Puslespils-øvelse.
+          title: Puslespil
+        mc:
+          description_short: Udforsk en Minecraft-verden gennem kode
+          description_student: Brug kodeblokke til at lede Steve eller Alex gennem
+            et eventyr i denne Minecraft-verden.
+          description_teacher: Brug kodeblokke til at lede Steve eller Alex gennem
+            et eventyr i denne Minecraft-verden.
+        minecraft:
+          description_short: Programmer dyr og andre Minecraft-væsner i din egen udgave
+            af Minecraft.
+          description_student: Programmer dyr og andre Minecraft-væsner i din egen
+            udgave af Minecraft.
+          description_teacher: Programmer dyr og andre Minecraft-væsner i din egen
+            udgave af Minecraft.
+          title: Minecraft Designer
+        netsim:
+          title: Internet Simulator
+        outbreak:
+          description_short: 'Brug Sprite Lab til at programmere en simulation ud
+            af et virusudbrud. '
+          description_student: 'Brug Sprite Lab til at programmere en simulation ud
+            af et virusudbrud. '
+          description_teacher: 'Brug Sprite Lab til at programmere en simulation ud
+            af et virusudbrud. '
+          title: Udbrud Simulator
+        outbreak-csc:
+          title: Udbrud
+        outbreak-module:
+          title: Udbrud
+        pixelation:
+          description_short: Skab billeder med bits og bytes.
+          description_student: Skab billeder med bits og bytes.
+          description_teacher: Skab billeder med bits og bytes.
+        playlab:
+          description_short: Opret en historie eller lav et spil med Play Lab!
+          description_student: Opret en historie eller lav et spil med Play Lab!
+          description_teacher: Opret en historie eller lav et spil med Play Lab!
+          title: Play Lab
+        starwars:
+          description_short: Lær at programmere droider, og lav dit eget Star Wars
+            spil i en galakse langt, langt herfra.
+          description_student: Lær at programmere droider, og lav dit eget Star Wars
+            spil i en galakse langt, langt herfra.
+          description_teacher: Lær at programmere droider, og lav dit eget Star Wars
+            spil i en galakse langt, langt herfra.
+        starwarsblocks:
+          description_short: Lær at programmere droider, og lav dit eget Star Wars
+            spil i en galakse langt, langt herfra.
+          description_student: Lær at programmere droider, og lav dit eget Star Wars
+            spil i en galakse langt, langt herfra.
+          description_teacher: Lær at programmere droider, og lav dit eget Star Wars
+            spil i en galakse langt, langt herfra.
+        step:
+          description_short: Trin-øvelse
+          description_student: Trin-øvelse
+          description_teacher: Trin-øvelse
+          title: Tip!
+        usability:
+          description_student: Et udvalg af øvelser med 4 niveauer til brugervenlighedstest.
+          description_teacher: Et udvalg af øvelser med 4 niveauer til brugervenlighedstest.
+          title: Usability test
+        virustest:
+          description_short: 'Brug Sprite Lab til at oprette en simulation ud af et
+            virusudbrud. '
+          title: Simulering af et udbrud
+    resources:
+      curriculum/csd/2017:
+        name: Læseplan
+      curriculum/csd/2018:
+        name: Læseplan
+      curriculum/csd/2019:
+        name: Læseplan
+      curriculum/csd/2020:
+        name: Læseplan
+      teacher_forum/csd/2019:
+        name: Teacher forum
+      teacher_forum/csd/2020:
+        name: Teacher forum
+      teacher_forum_6/csd/2017:
+        name: Teacher forum
+      teacher_forum_6/csd/2018:
+        name: Teacher forum

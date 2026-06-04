@@ -1,0 +1,158 @@
+{
+  "ur-PK": {
+    "data": {
+      "course_offerings": {
+        "ai-ethics": {
+          "display_name": "ہمارے AI کا ضابطہ اخلاق"
+        },
+        "aiml": {
+          "display_name": "AI اور مشین لرننگ"
+        },
+        "applab-intro": {
+          "display_name": "ایپ لیب کا تعارف"
+        },
+        "artist": {
+          "display_name": "آرٹسٹ"
+        },
+        "coursea": {
+          "display_name": "CS کے بنیادی اصول: کورس A"
+        },
+        "courseb": {
+          "display_name": "CS کے بنیادی اصول: کورس B"
+        },
+        "coursec": {
+          "display_name": "CS کے بنیادی اصول: کورس C"
+        },
+        "coursed": {
+          "display_name": "CS کے بنیادی اصول: کورس D"
+        },
+        "coursee": {
+          "display_name": "CS کے بنیادی اصول: کورس E"
+        },
+        "coursef": {
+          "display_name": "CS کے بنیادی اصول: کورس F"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "CSA پائلٹ اساتذہ کے لیے Code.org کا استعمال کرنا"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csd": {
+          "display_name": "کمپیوٹر سائنس ڈسکووریز"
+        },
+        "csd3-virtual": {
+          "display_name": "گیم لیب کے لیے ذاتی پیش رفت کا تعارف"
+        },
+        "csp": {
+          "display_name": "کمپیوٹر سائنس کے اصول"
+        },
+        "csp5-virtual": {
+          "display_name": "ایونٹ سے اخذ کردہ  پروگرامنگ کی ان ایپ لیب"
+        },
+        "dance": {
+          "display_name": "ڈانس پارٹی (2018)"
+        },
+        "dance-extras": {
+          "display_name": "ڈانس کرتے رہیں (2018)"
+        },
+        "design-process": {
+          "display_name": "ڈیزائن کا پراسیس"
+        },
+        "devices": {
+          "display_name": "ڈیوائسز کے ساتھ ایپس تخلیق کرنا (سرکٹ پلے گراؤنڈ)"
+        },
+        "flappy": {
+          "display_name": "فلاپی کوڈ"
+        },
+        "frozen": {
+          "display_name": "اینا اور ایلسا کے ساتھ کوڈ"
+        },
+        "gumball": {
+          "display_name": "Gumball Play Lab"
+        },
+        "halloween": {
+          "display_name": "ہالووین"
+        },
+        "hello-world-animals": {
+          "display_name": "Hello World: Animals"
+        },
+        "hello-world-retro": {
+          "display_name": "ہیلو دنیا: ریٹرو"
+        },
+        "hello-world-soccer": {
+          "display_name": "ہیلو ورلڈ: فٹ بال"
+        },
+        "hello-world-space": {
+          "display_name": "ہیلو ورلڈ: خلائی"
+        },
+        "hourofcode": {
+          "display_name": "کلاسک بھولبلییا"
+        },
+        "infinity": {
+          "display_name": "Disney Infinity Play Lab"
+        },
+        "jigsaw": {
+          "display_name": "پہیلیاں۔"
+        },
+        "oceans": {
+          "display_name": "AI فار اوشنز"
+        },
+        "outbreak": {
+          "display_name": "وباء کا سیمیولیٹر"
+        },
+        "outbreak-csc": {
+          "display_name": "وباء کا پھیلنا"
+        },
+        "pixelation": {
+          "display_name": "پکسلیشن"
+        },
+        "playlab": {
+          "display_name": "لیب کھیلیں"
+        },
+        "poem-art": {
+          "display_name": "نظم کا فن"
+        },
+        "poetry": {
+          "display_name": "شاعری کی حامل کوڈنگ"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "ویب ڈویلپمنٹ کی تعلیم"
+        },
+        "soccer": {
+          "display_name": "فٹ بال"
+        },
+        "sports": {
+          "display_name": "اپنی سپورٹس گیم کوڈ کریں"
+        },
+        "starwars": {
+          "display_name": "اسٹار وارز: کوڈ کے ساتھ کہکشاں بنانا (جاوا اسکرپٹ)"
+        },
+        "starwarsblocks": {
+          "display_name": "کوڈ کے ساتھ کہکشاں بنانا (بلاکلی)"
+        },
+        "step": {
+          "display_name": "اسٹیپ"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "ویب ڈویلپمنٹ کی تعلیم"
+        },
+        "text-compression": {
+          "display_name": "متن گٹھانا"
+        },
+        "valentine": {
+          "display_name": "ویلنٹائن"
+        },
+        "web-development": {
+          "display_name": "ویب ڈویلپمنٹ"
+        }
+      }
+    }
+  }
+}

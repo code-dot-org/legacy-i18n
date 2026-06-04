@@ -1,0 +1,19 @@
+{
+  "addCustomizationButtonText": "ا ضافہ کرنا",
+  "addCustomizationCompletionText": "اضافہ",
+  "aria_flag": "فلیگ",
+  "aria_startOver": "دوبارہ شروع کریں",
+  "continue": "جاری رکھیے",
+  "editModeButtonText": "تدوین کریں",
+  "modelCard_descriptionHeader": "تفصیل",
+  "modelCard_limitationsHeaader": "حدود اور انتباہ",
+  "modelComparisonCompletionButton": "اختتام",
+  "modelCustomization_updateButtonText": "اپ ڈیٹ کریں",
+  "modelCustomizationTab_modelPublishText": "شائع کریں",
+  "modelCustomizationSaveButtonText": "محفوظ کریں",
+  "remove": "ہٹائیں",
+  "saveChangesSucessAlert": "Saved",
+  "technicalInfoHeader_trainingData": "ٹریننگ ڈیٹا",
+  "upload": "اپلوڈ کریں",
+  "waitingForChatResponse": "جواب کا انتظار کر رہا ہے..."
+}

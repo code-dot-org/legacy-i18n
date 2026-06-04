@@ -1,0 +1,20 @@
+{
+  "blockly_blockWhenRun": "pri pokretanju",
+  "blockly_blockWhenRunTooltip": "pri pokretanju",
+  "blockly_controlsRepeatTitle": "ponovi %1 puta",
+  "blockly_controlsRepeatInputDo": "uradi",
+  "blockly_controlsRepeatTooltip": "Izvrši neke naredbe nekoliko puta.",
+  "blockly_toolboxCategoryEvents": "Događaji",
+  "blockly_toolboxCategoryFunctions": "Funkcije",
+  "blockly_toolboxCategoryLogic": "Logika",
+  "blockly_toolboxCategoryMath": "Matematika",
+  "blockly_toolboxCategoryVariables": "Varijable",
+  "documentation": "Dokumentacija",
+  "share": "Podijeli",
+  "startOver": "Počni Ponovo",
+  "panelHeaderInstructions": "Upute",
+  "panelHeaderWorkspace": "Radni prostor: ",
+  "continue": "Nastavi",
+  "select": "Odaberi",
+  "effectsLabelsMedium": "Srednje"
+}

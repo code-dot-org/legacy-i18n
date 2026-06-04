@@ -1,0 +1,95 @@
+{
+  "de-DE": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataLabelMouseover": "Daten anzeigen + Random Mad Lib - damit können Sie die Rohdaten von 1000 Personen einsehen, die auch diese Mad Lib abgeschlossen haben. Du kannst dir auch zufällig eine der verrückten Bibliotheken aus diesem Datensatz ansehen",
+            "dataTitle_16": "Daten ansehen",
+            "dataViewButton_25": "Daten ansehen",
+            "detailsLabelMouseover": "Generieren Sie eine Mad Lib - damit können Sie 6 Wörter eingeben, um eine Mad Lib zu generieren, die dem in der Klasse verwendeten Beispiel entspricht.",
+            "madlibnumber": "Verrückte Bibliothek #",
+            "madlibsentence1": "Es war einmal, in einer riesigen und mystischen ",
+            "madlibsentence2": ", da lebte ein kleines, aber abenteuerliches ",
+            "madlibsentence3": ". Jeden Morgen machte es sich auf den Weg, die zu erkunden ",
+            "madlibsentence4": ", auf der Suche nach verborgenen Schätzen und Geheimnissen ",
+            "madlibsentence5": ". Eines Tages, auf seinen Reisen, stieß es auf ein uraltes ",
+            "madlibsentence6": ", voller Weinreben und Geheimnisse. Drinnen herrschte ein magisches ",
+            "madlibsentence7": " das versprach, dem Finder den tiefsten Wunsch seines Herzens zu erfüllen.",
+            "noun1": "Wald",
+            "noun10": "Schwert",
+            "noun11": "Bleistift",
+            "noun17": "Ritter",
+            "noun2": "Durchgänge",
+            "noun21": "Schloss",
+            "noun25": "Wüste",
+            "noun26": "Bücher",
+            "noun27": "Teleskop",
+            "noun28": "Kerze",
+            "noun29": "Roboter",
+            "noun3": "Pfannkuchen",
+            "noun30": "Buch",
+            "noun32": "Aufkleber",
+            "noun33": "Garten",
+            "noun37": "Meer",
+            "noun4": "Zahnbürste",
+            "noun43": "Kaktus",
+            "noun45": "Stein",
+            "noun46": "Ananas",
+            "noun47": "Keks",
+            "noun48": "Tal",
+            "noun5": "Fuchs",
+            "noun50": "Regenschirm",
+            "noun52": "Drachen",
+            "noun6": "Karte",
+            "noun60": "Insel",
+            "noun63": "Tastatur",
+            "noun64": "Pirat",
+            "noun66": "Teekanne",
+            "noun67": "Sonnenbrille",
+            "noun68": "Fluss",
+            "noun69": "Zaubertrank",
+            "noun7": "Spachtel",
+            "noun71": "Blase",
+            "noun8": "Sandwich",
+            "noun9": "Höhle",
+            "nounLabel": "Substantiv",
+            "probabilityContinueButton_24": "Weiter",
+            "probabilityLabelMouseover": "Wahrscheinlichkeit Mad Lib — hier können Sie mehrere Möglichkeiten für ein einzelnes Leerzeichen eingeben, und dann wählt das Programm aus den 1000 Personen, die dieselbe verrückte Lib abgeschlossen haben, das beliebteste Wort aus."
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Zurück"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Essen",
+            "PEOPLE": "Personen",
+            "allButtonText": "Alle"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Essen",
+            "PEOPLE": "Personen",
+            "allButtonText": "Alle"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Zurücksetzen"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Daten ansehen",
+            "dataViewButton_25": "Daten ansehen",
+            "probabilityContinueButton_24": "Weiter"
+          }
+        }
+      }
+    }
+  }
+}

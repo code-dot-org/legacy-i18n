@@ -1,0 +1,72 @@
+{
+  "gl-ES": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Curso acelerado de Introdución a programación informática"
+        },
+        "algebra": {
+          "display_name": "Informática na álxebra"
+        },
+        "allthethingscourse": {
+          "display_name": "allthethingscourse"
+        },
+        "artist": {
+          "display_name": "Artista"
+        },
+        "course1": {
+          "display_name": "Curso 1"
+        },
+        "course2": {
+          "display_name": "Curso 2"
+        },
+        "course3": {
+          "display_name": "Curso 3"
+        },
+        "course4": {
+          "display_name": "Curso 4"
+        },
+        "csd": {
+          "display_name": "Descubrimentos da informática"
+        },
+        "csp": {
+          "display_name": "AP® Principios da informática"
+        },
+        "edit-code": {
+          "display_name": "Editar código"
+        },
+        "flappy": {
+          "display_name": "Código do Flappy bird"
+        },
+        "frozen": {
+          "display_name": "Programa con Ana e Elsa"
+        },
+        "gumball": {
+          "display_name": "Laboratorio de xogo de Gumball"
+        },
+        "hourofcode": {
+          "description": "Proba os fundamentos da informática cos personaxes de Angry Birds, Plantas vs Zombies e o Scrat da Era do Xeo!",
+          "display_name": "Labirinto clásico"
+        },
+        "iceage": {
+          "display_name": "O xogo de laboratorio da Idade de xeo"
+        },
+        "infinity": {
+          "display_name": "Laboratorio de Xogo Disney Infinity"
+        },
+        "jigsaw": {
+          "display_name": "Crebacabezas"
+        },
+        "playlab": {
+          "display_name": "Laboratorio de Xogos"
+        },
+        "soccer": {
+          "display_name": "fútbol"
+        },
+        "step": {
+          "display_name": "paso"
+        }
+      }
+    }
+  }
+}

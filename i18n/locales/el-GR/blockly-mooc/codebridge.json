@@ -1,0 +1,23 @@
+{
+  "areYouSure": "Είσαι σίγουρος;",
+  "consoleHeader": "Κονσόλα",
+  "delete": "Διαγραφή",
+  "deleteFile": "Διαγραφή",
+  "deleteFolder": "Διαγραφή",
+  "downloadFile": "Λήψη",
+  "error": "Σφάλμα",
+  "fontSizeMedium": "Μέτριο",
+  "forTeachersOnlyHeader": "Μόνο για εκπαιδευτικούς",
+  "instructionsHeader": "Οδηγίες",
+  "makeStarter": "Κάντε το αρχείο εκκίνησης",
+  "makeSupport": "Δημιουργήστε αρχείο υποστήριξης",
+  "makeValidation": "Δημιουργήστε αρχείο επικύρωσης",
+  "newFile": "Νέο αρχείο",
+  "preview": "Προεπισκόπηση",
+  "renameFile": "Μετονομασία",
+  "renameFolder": "Μετονομασία",
+  "replace": "Αντικαταστήστε",
+  "run": "Εκτέλεση",
+  "saveToBackpackTitle": "Αποθήκευση σε Σακίδιο",
+  "stop": "Σταμάτησε"
+}

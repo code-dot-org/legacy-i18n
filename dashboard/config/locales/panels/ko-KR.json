@@ -1,0 +1,82 @@
+{
+  "ko-KR": {
+    "data": {
+      "panels": {
+        "music-jam-panels-ai": {
+          "music_ai_panels_aibeatblock-2590f59d-fc81-460c-8499-036f2a1f5b60": "나만의 비트 4개를 추가하여 시작하세요. ",
+          "music_ai_panels_aibeatblock-6678c7d9-3f09-4960-9113-548c9cfb156e": "AI로 나만의 비트를 만들어 보세요. ",
+          "music_ai_panels_aibeatblock-dbb9516c-1147-4f1e-951a-4ef7e00c129f": "A.I.는 여러분이 시작한 비트를 기반으로 더 많은 비트를 생성합니다. ",
+          "music_ai_panels_aibeatblock_1-c7b18f33-4cd4-40e8-8904-42ec59b8c427": "어떻게 작동하나요?\n\nA.I.는 다양한 드럼 패턴을 학습했으며, 다음에 어떤 패턴이 나올지 예측하는 데 이를 활용합니다. ",
+          "music_ai_panels_function-973d8506-2906-4bdf-96c6-e08d64b1e677": "AI(인공지능)를 사용하여 새로운 비트를 생성할 수 있습니다!"
+        },
+        "music-jam-panels-ai-temperature": {
+          "music_ai_panels_aibeatblock-d2ba442b-68e2-47f1-abd5-15c49f5d243c": "온도가 높으면 A.I.가 더 놀라운 사운드를 생성합니다.",
+          "music_ai_panels_aibeatblock_temperature_1-10253ec1-46f6-4286-a421-f54b336a2489": "다양한 온도를 시도해 보면서 결과를 확인하세요!",
+          "music_ai_panels_aibeatblock_temperature_1-217131e9-522c-4f14-8fd4-0873ac2c1c75": "이제 A.I.의 온도를 변경해 예측을 더욱 변화무쌍하게 만들 수 있습니다. ",
+          "music_ai_panels_aibeatblock_temperature_3-4a5ea7cb-f73e-4ee8-9cf0-7c6681166f71": "온도가 낮으면 A.I.가 시작 온도에 가깝게 유지됩니다. "
+        },
+        "music-jam-panels-functions": {
+          "music_ai_panels_function_2-4c0067c6-4389-4f22-9bb1-9e80df2d3cf6": "이 함수를 사용하려면 '실행 시' 블록에서 호출합니다.",
+          "music_ai_panels_function_2-c8877cb4-6e4a-4df6-8f35-d07d428a37ed": "다음으로 **함수**를 보실 수 있습니다. 이것은 특정 목적을 가진 코드 조각입니다. \n\n'실행 시'와 어떻게 구분되는지 확인하세요. "
+        },
+        "music-jam-panels-outro": {
+          "music_ai_panels_function-973d8506-2906-4bdf-96c6-e08d64b1e677": "우와! 코드에서 함수를 사용했습니다. \n이제 전문 코더처럼 보이네요!",
+          "music_ai_panels_function-f164a0ad-f4a0-4fb7-a4a4-a0269980b587": "대학 시절, 저는 컴퓨터 과학을 공부하고 코딩 대회에 참가했습니다.",
+          "music_ai_panels_function_orlando_1-3f60bf55-4eee-4e42-ac18-3250154cb9ad": "함수들은 저의 창작 과정을 증폭시켜 줍니다.",
+          "music_ai_panels_function_orlando_1-6aa299b0-1069-49c8-817f-b450316e3ce7": "코딩을 계속하면 언젠가 수백만 명의 사람들에게 다가갈 수 있는 무언가를 만들 수 있습니다!",
+          "music_ai_panels_function_orlando_1-f035b103-9b30-4dfa-a757-f2a2c37c61bc": "오늘날 제 코드는 전 세계 수백만 명의 청취자에게 음악을 제공합니다.",
+          "music_ai_panels_function_orlando_3-2ab47291-490a-409a-87e7-22b140c0a9f3": "저는 10대 때 음악 듣는 것을 좋아했습니다.",
+          "music_ai_panels_function_orlando_3-37c593a7-2cf3-44e3-9b22-f8a2de64646f": "함수를 사용하면 작은 코드 블록으로 큰 프로젝트를 만들 수 있습니다.",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "소프트웨어 엔지니어로서 저는 항상 함수를 사용합니다."
+        },
+        "music-jam-panels-playtogether": {
+          "music_ai_panels_playtogether_1-91e352ba-fc4d-4157-96c8-ed0141f3387d": "이제 저는 음악 청취자를 연구하여 그들이 좋아하는 것과 그렇지 않은 것에 대해 배웁니다.",
+          "music_ai_panels_playtogether_1-c6032955-4743-4312-b604-df28a462dd77": "저는 이 지식과 상상력을 바탕으로 창의적인 해결책을 찾습니다.",
+          "music_ai_panels_playtogether_3-3f141e1d-8f98-458f-ab5e-d64387c3b87e": "대학 시절, 저는 사람들을 이해하기 위해 역사를 공부했습니다.",
+          "music_ai_panels_playtogether_3-b01a9362-2f56-4898-b3d6-983fe3eb598b": "저는 코더들과 협력해서 멋진 제품을 만듭니다. 저는 제품 관리자입니다.",
+          "music_ai_panels_playtogether_3-fa7e7e9c-4ae6-45a7-8248-bef386648cff": "잘하셨습니다! 이제 코드 첫 줄을 작성했습니다.",
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "다음으로 사운드 조합을 실험하여 창의력을 발휘하게 됩니다. "
+        },
+        "music_lab_intro_panels_start2": {
+          "musiclab_intro_panels_start_v2-415ec56a-f841-421b-adff-b680e8d4ca35": "#### ✨ Music Lab에 오신 걸 환영합니다 ✨\n\n코드로 음악을 만들 준비가 되셨나요! ",
+          "musiclab_intro_panels_start_v2-623c36d1-b475-414b-8e2f-da7d27012391": "### 사운드 변경\n\n사운드 블록을 클릭하면 사운드 라이브러리에 액세스할 수 있습니다. \n\n원하는 사운드는 무엇이든 선택해보세요!",
+          "musiclab_intro_panels_start_v2-d2e2064a-8f39-452f-81f5-aab175d5a165": "#### 튜토리얼 사용하기\n\n<p style=\"color: black;\"><span style=\"color: #009EB0;\">→</span> 1. 안내 사항을 읽어보세요.</p>\n\n<p style=\"color: black;\"><span style=\"color: #ED6060;\">→</span> 2. 블록을 작업 공간으로 드래그하세요.</p>\n\n<p style=\"color: black;\"><span style=\"color: #FFA400;\">→</span> 3. ▶ 실행을 누르면 노래가 시작됩니다.</p>\n\n<p style=\"color: black;\"><span style=\"color: #9660BF;\">→</span>  4. 다음 단계로 가려면 계속을 누르세요.</p>"
+        },
+        "musiclab_intro_panels_end_2": {
+          "musiclab_intro_panels_end-70b08fdd-abbf-42bb-bdc9-d406bb513faf": "#### 이제 직접 해보실 차례입니다!\n\n도구 상자에는 다음과 같은 새로운 기능이 추가됩니다.\n\n-   비트 메이킹 블록\n-   리버브 및 필터 등의 음향 효과\n-   신디사이저 블록\n-   재생할 사운드를 무작위로 지정할 수 있는 블록\n\n시작해 보세요!"
+        },
+        "musiclab_intro_panels_function": {
+          "musiclab_intro_panels_function-e62e1783-6e0c-4dfb-9300-5dd081a80614": "다음과 같이 이름이 일치하는 블록을 사용하여 새 함수를 “호출”할 수 있습니다."
+        },
+        "musiclab_intro_panels_function_2": {
+          "musiclab_intro_panels_function-b2da9c67-9c99-42b2-9c72-c2e576663899": "Music Lab의 멋진 기능은 블록 세트를 가져와 자신의 블록에 넣을 수 있다는 것입니다. 코딩에서는 이를 _함수_ 만들기라고 합니다.",
+          "musiclab_intro_panels_function-e62e1783-6e0c-4dfb-9300-5dd081a80614": "다음과 같이 이름이 일치하는 블록을 사용하여 새 함수를 “호출”할 수 있습니다."
+        },
+        "musiclab_intro_panels_start_2": {
+          "musiclab_intro_panels_start-421d64b2-c4db-42cb-ac1f-de66a4d22fa7": "#### Music Lab에 오신 것을 환영합니다!\n\nMusic Lab에서는 코드를 사용하여 음악을 믹스, 리믹스, 연주할 수 있습니다. 코드나 음악에 대해 잘 모르더라도 걱정하지 마세요! 약간의 시간과 어느 정도의 호기심만 있으면 나만의 창작물을 만들 수 있습니다."
+        },
+        "musiclab_tutorial_panels_function": {
+          "musiclab_intro_panels_function_pdx-952b5575-5487-40c6-8a7e-4e37339d81d3": "### 새 함수를 사용하세요!\n\n이제 함수 이름이 있는 블록을 선택하여 언제든지 새 함수를 사용할 수 있습니다. \n\n실행 키를 누르면 이 새 블록이 함수를 **호출**합니다. ",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "### 함수\n\n호출할 때마다 특정 코드 조각을 재생하는 **함수**를 생성하세요. \n\n**가장 먼저** 원하는 사운드를 사용하여 함수를 만드세요."
+        },
+        "musiclab_tutorial_panels_notes": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### 나만의 멜로디를 만들어보세요!\n\n**음표 재생** 블록을 사용하여 나만의 멜로디를 작곡해보세요.",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "### 나만의 비트를 만들어보세요!\n\n**드럼 재생** 블록을 사용하여 나만의 비트를 만들어보세요.\n\n즐거운 시간 보내세요!"
+        },
+        "musiclab_tutorial_panels_playtogether": {
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "### 함께 재생하세요\n\n사운드를 동시에 재생하세요! 두 개 이상의 사운드를 **함께 재생** 블록으로 드래그하세요."
+        },
+        "musiclab_tutorial_panels_repeat": {
+          "musiclab_intro_panels_playtogether_pdx-a0d88b4a-e9a8-4641-8ec9-3ce98e7a1cc4": "### 사운드 반복\n\n사운드를 선택하고 반복 블록을 사용하여 재생할 횟수를 설정합니다."
+        },
+        "musiclab_tutorial_panels_trigger": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### 라이브 음악 재생하기!\n\n트리거를 사용하여 라이브 음악을 재생할 수 있습니다. \n\n먼저, **트리거** 블록을 재생하려는 사운드로 코딩하세요.",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "그 다음 노래가 재생되는 동안 새 사운드를 **트리거**합니다."
+        },
+        "usiclab_tutorial_panels_end": {
+          "musiclab_intro_panels_end_pdx-88ca8817-6cb7-4c5b-a08a-69fc2267eb0b": "#### 🎶 잼을 할 준비가 되었나요?🎶\n\n기본을 배웠으니 이제 나만의 노래를 만들 준비가 되었네요! \n\n도구 상자에서 새로운 사운드와 커스터마이징을 모두 확인해 보세요. \n\n시작하려면 계속을 클릭하세요. "
+        }
+      }
+    }
+  }
+}

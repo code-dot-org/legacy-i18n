@@ -1,0 +1,18 @@
+{
+  "addCustomizationButtonText": "Qo‘sh",
+  "addCustomizationCompletionText": "Qo‘shildi",
+  "aria_flag": "bayroq",
+  "aria_startOver": "Boshlamoq",
+  "continue": "Davom etish",
+  "editModeButtonText": "tahrirlash",
+  "modelCard_descriptionHeader": "Ta‘rif",
+  "modelComparisonCompletionButton": "Tugatish",
+  "modelCustomization_updateButtonText": "Yangilash",
+  "modelCustomizationTab_modelPublishText": "Chop etish",
+  "modelCustomizationSaveButtonText": "Saqlash",
+  "remove": "O‘chirish",
+  "saveChangesSucessAlert": "Saqlangan",
+  "technicalInfoHeader_overview": "Overview",
+  "technicalInfoHeader_trainingData": "Trening ma'lumorlari",
+  "waitingForChatResponse": "Javobni kutish..."
+}

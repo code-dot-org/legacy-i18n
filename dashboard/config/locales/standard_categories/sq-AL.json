@@ -1,0 +1,59 @@
+{
+  "sq-AL": {
+    "data": {
+      "standard_categories": {
+        "1": {
+          "description": "Nxënësit demonstrojnë mendim krijues, ndërtojnë njohuri dhe zhvillojnë produkte dhe procese inovative duke përdorur teknologjinë."
+        },
+        "2.2": {
+          "description": "Shprehje Boolean"
+        },
+        "4": {
+          "description": "Nxënësit përdorin aftësitë e të menduarit kritik për të planifikuar dhe kryer kërkime, për të menaxhuar projekte, për të zgjidhur probleme dhe për të marrë vendime informuese duke përdorur mjete dhe burime të përshtatshme."
+        },
+        "6": {
+          "description": "Nxënësit demonstrojnë një kuptim të mirë të koncepteve, sistemeve dhe operacioneve të teknologjisë."
+        },
+        "BI-5": {
+          "description": "AI mund të ndikojë në shoqëri në mënyra pozitive dhe negative"
+        },
+        "CD": {
+          "description": "Kompjuterë & pajisje komunikimi"
+        },
+        "CI": {
+          "description": "Ndikimet e komunitetit, globale dhe etike"
+        },
+        "CPP": {
+          "description": "Praktika kompjuterike dhe programimi"
+        },
+        "CT": {
+          "description": "Te menduarit kompjuterik"
+        },
+        "D2.Geo": {
+          "description": "Gjeografi"
+        },
+        "D2.His": {
+          "description": "Histori"
+        },
+        "F": {
+          "description": "funksione"
+        },
+        "IC": {
+          "description": "Ndikimi i informatikës"
+        },
+        "L": {
+          "description": "Gjuha"
+        },
+        "OA": {
+          "description": "Operacionet dhe të menduarit algjebrik"
+        },
+        "RI": {
+          "description": "Leximi Informativ"
+        },
+        "SL": {
+          "description": "Të folurit & të dëgjuarit"
+        }
+      }
+    }
+  }
+}

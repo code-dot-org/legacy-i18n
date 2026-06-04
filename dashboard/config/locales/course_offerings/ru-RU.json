@@ -1,0 +1,225 @@
+{
+  "ru-RU": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Ускоренное введение в курс информатики"
+        },
+        "ai-ethics": {
+          "display_name": "Наш этический кодекс искусственного интеллекта"
+        },
+        "aiml": {
+          "display_name": "  ИИ и машинное обучение  "
+        },
+        "algebra": {
+          "display_name": "Информатика в алгебре"
+        },
+        "algebraa": {
+          "display_name": "Информатика в Алгебре: Курс A"
+        },
+        "algebrab": {
+          "display_name": "Информатика в Алгебре: Курс B"
+        },
+        "allthethingscourse": {
+          "display_name": "курс обо всём"
+        },
+        "applab-intro": {
+          "display_name": "Введение в Лабораторию приложений"
+        },
+        "aquatic": {
+          "display_name": "Майнкрафт: Водное путешествие"
+        },
+        "artist": {
+          "display_name": "Художник"
+        },
+        "course1": {
+          "display_name": "Курс 1"
+        },
+        "course2": {
+          "display_name": "Курс 2"
+        },
+        "course3": {
+          "display_name": "Курс 3"
+        },
+        "course4": {
+          "display_name": "Курс 4"
+        },
+        "coursea": {
+          "display_name": "Основы информатики: курс A"
+        },
+        "courseb": {
+          "display_name": "Основы информатики: курс B"
+        },
+        "coursec": {
+          "display_name": "Основы информатики: курс C"
+        },
+        "coursed": {
+          "display_name": "Основы информатики: курс D"
+        },
+        "coursee": {
+          "display_name": "Основы информатики: курс E"
+        },
+        "coursef": {
+          "display_name": "Основы информатики: курс F"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "Навигация по Code.org для пилотный учителей CSA"
+        },
+        "csa5-exemplars": {
+          "display_name": "экземпляры-csa5"
+        },
+        "csd": {
+          "display_name": "Открытия информатики"
+        },
+        "csd3-virtual": {
+          "display_name": "Самостоятельное знакомство с игровой лабораторией"
+        },
+        "csp": {
+          "display_name": "Принципы информатики"
+        },
+        "csp5-virtual": {
+          "display_name": "Событийно-управляемое программирование в «Лаборатории приложений»"
+        },
+        "dance": {
+          "display_name": "Танцевальная вечеринка (2018)"
+        },
+        "dance-extras": {
+          "display_name": "Танцуйте без остановки (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Танцевальная вечеринка без компьютера"
+        },
+        "design-process": {
+          "display_name": "Процесс разработки схемы"
+        },
+        "devices": {
+          "display_name": "Создание приложений с помощью устройств (Circuit Playground)"
+        },
+        "edit-code": {
+          "display_name": "Редактирование кода"
+        },
+        "flappy": {
+          "display_name": "Порхающий код"
+        },
+        "frozen": {
+          "display_name": "Программируй с Анной и Эльзой"
+        },
+        "gumball": {
+          "display_name": "Лаборатория игр Гамбола"
+        },
+        "halloween": {
+          "display_name": "хэллоуин"
+        },
+        "hello-world-animals": {
+          "display_name": "Привет, мир: животные"
+        },
+        "hello-world-retro": {
+          "display_name": "Привет, мир: Ретро"
+        },
+        "hello-world-soccer": {
+          "display_name": "Привет, мир: футбол"
+        },
+        "hello-world-space": {
+          "display_name": "Привет, мир: космос"
+        },
+        "hero": {
+          "display_name": "Майнкрафт: Путешествие Героя"
+        },
+        "hourofcode": {
+          "description": "Постигай азы программирования с персонажами Angry Birds, Plants vs. Zombies и белкой Скратом из Ледникового периода!",
+          "display_name": "Классический лабиринт"
+        },
+        "how-ai-works": {
+          "display_name": "Как ИИ Работает"
+        },
+        "iceage": {
+          "display_name": "Лаборатория игр Ледниковый период"
+        },
+        "infinity": {
+          "display_name": "Лаборатория игр Disney Infinity"
+        },
+        "jigsaw": {
+          "display_name": "Головоломки"
+        },
+        "mc": {
+          "display_name": "Приключение c Minecraft"
+        },
+        "minecraft": {
+          "display_name": "Дизайнер миров Minecraft"
+        },
+        "oceans": {
+          "display_name": "AI для океанов"
+        },
+        "outbreak": {
+          "display_name": "Симулятор эпидемии"
+        },
+        "outbreak-csc": {
+          "display_name": "Эпидемия"
+        },
+        "pixelation": {
+          "display_name": "Пикселизация"
+        },
+        "playlab": {
+          "display_name": "Лаборатория игр"
+        },
+        "poem-art": {
+          "display_name": "Поэтическое искусство"
+        },
+        "poetry": {
+          "display_name": "Программирование и поэзия"
+        },
+        "poetry-hoc3": {
+          "display_name": "поэзия-час кода3"
+        },
+        "rbo-reference": {
+          "display_name": "rbo-ссылка"
+        },
+        "self-paced-pl-aiml": {
+          "display_name": "Обучение ИИ и Машинному Обучению"
+        },
+        "self-paced-pl-csd": {
+          "display_name": "self-paced-pl-csd-2021"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "Преподавание по теме \"Веб-разработка\""
+        },
+        "self-paced-pl-csp": {
+          "display_name": "self-paced-pl-csp-2021"
+        },
+        "soccer": {
+          "display_name": "футбол"
+        },
+        "sports": {
+          "display_name": "Создайте свою собственную спортивную игру"
+        },
+        "starwars": {
+          "display_name": "Звездные войны: Создание галактики с помощью кода (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "Звездные Войны: Построение Галактики с Помощью Кода (Блокли)"
+        },
+        "step": {
+          "display_name": "шаг"
+        },
+        "teaching-csd-aiml": {
+          "display_name": "Обучение ИИ и Машинному Обучению"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "Преподавание по теме \"Веб-разработка\""
+        },
+        "tesstest921": {
+          "display_name": "tesstest921"
+        },
+        "text-compression": {
+          "display_name": "Сжатие текста"
+        },
+        "valentine": {
+          "display_name": "день святого валентина"
+        },
+        "web-development": {
+          "display_name": "Web-разработка"
+        }
+      }
+    }
+  }
+}

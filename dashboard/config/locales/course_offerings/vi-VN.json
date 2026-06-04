@@ -1,0 +1,226 @@
+{
+  "vi-VN": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "20 giờ giới thiệu khóa học"
+        },
+        "ai-ethics": {
+          "display_name": "Quy tắc đạo đức trí tuệ nhân tạo"
+        },
+        "aiml": {
+          "display_name": "Trí tuệ nhân tạo và Máy học"
+        },
+        "algebra": {
+          "display_name": "Khoa học máy tính trong đại số"
+        },
+        "algebrab": {
+          "display_name": "Khoa học máy tính trong Đại số: Khoá học B"
+        },
+        "allthethingscourse": {
+          "display_name": "allthethingscourse"
+        },
+        "applab-intro": {
+          "display_name": "Giới thiệu về AppLab"
+        },
+        "aquatic": {
+          "display_name": "Minecraft Chuyến thám hiểm đại dương"
+        },
+        "artist": {
+          "display_name": "Họa sĩ"
+        },
+        "course1": {
+          "display_name": "Khóa học 1"
+        },
+        "course2": {
+          "display_name": "Khóa học 2"
+        },
+        "course3": {
+          "display_name": "Khóa học 3"
+        },
+        "course4": {
+          "display_name": "Khóa học 4"
+        },
+        "coursea": {
+          "display_name": "Nguyên tắc cơ bản của KHMT: Khóa học A"
+        },
+        "courseb": {
+          "display_name": "Nguyên tắc cơ bản của KHMT: Khóa học B"
+        },
+        "coursec": {
+          "display_name": "Nguyên tắc cơ bản của KHMT: Khóa học C"
+        },
+        "coursed": {
+          "display_name": "Nguyên tắc cơ bản của KHMT: Khóa học D"
+        },
+        "coursee": {
+          "display_name": "Nguyên tắc cơ bản của KHMT: Khóa học E"
+        },
+        "coursee-ramp": {
+          "display_name": "coursee-ramp"
+        },
+        "coursef": {
+          "display_name": "Nguyên tắc cơ bản của KHMT: Khóa học F"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "Sử dụng Code.org cho KHMT A Bài mở đầu Giáo viên"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csd": {
+          "display_name": "Những khám phá Khoa học Máy tính"
+        },
+        "csd3-virtual": {
+          "display_name": "Bài giới thiệu tự học về Game Lab"
+        },
+        "csp": {
+          "display_name": "Nguyên tắc Khoa học Máy tính"
+        },
+        "csp5-virtual": {
+          "display_name": "Lập trình hướng sự kiện trong App Lab"
+        },
+        "dance": {
+          "display_name": "Bữa tiệc khiêu vũ (2018)"
+        },
+        "dance-extras": {
+          "display_name": "Nhảy tiếp đi (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "Bữa tiệc Khiêu vũ đã Ngắt kết nối"
+        },
+        "design-process": {
+          "display_name": "Quy trình thiết kế"
+        },
+        "devices": {
+          "display_name": "Tạo ứng dụng bằng thiết bị (Circuit Playground)"
+        },
+        "edit-code": {
+          "display_name": "Hiệu chỉnh mã"
+        },
+        "flappy": {
+          "display_name": "Lập trình Flappy"
+        },
+        "frozen": {
+          "display_name": "Lập trình với Anna và Elsa"
+        },
+        "gumball": {
+          "display_name": "Gumball Play Lab"
+        },
+        "halloween": {
+          "display_name": "halloween"
+        },
+        "hello-world-animals": {
+          "display_name": "Xin chào Thế giới: Động vật"
+        },
+        "hello-world-food": {
+          "display_name": "Xin chào Thế giới: Đồ ăn"
+        },
+        "hello-world-retro": {
+          "display_name": "Xin chào cả thế giới: Cổ điển"
+        },
+        "hello-world-soccer": {
+          "display_name": "Hello World: Bóng đá"
+        },
+        "hello-world-space": {
+          "display_name": "Xin chào Thế giới: vũ trụ"
+        },
+        "hero": {
+          "display_name": "Minecraft: Hero's Journey"
+        },
+        "hourofcode": {
+          "description": "Hãy thử những nền tảng của khoa học máy tính với các nhân vật từ Angry Birds, Plants vs Zombies và Scrat từ Ice Age!",
+          "display_name": "Mê cung cổ điển"
+        },
+        "how-ai-works": {
+          "display_name": "Cách thức hoạt động của AI"
+        },
+        "iceage": {
+          "display_name": "Kho dữ liệu trò chơi Kỷ băng hà"
+        },
+        "infinity": {
+          "display_name": "Chơi thử nghiệm Disney Infinity"
+        },
+        "jigsaw": {
+          "display_name": "Ghép hình"
+        },
+        "mc": {
+          "display_name": "Minecraft Chuyến phiêu lưu"
+        },
+        "minecraft": {
+          "display_name": "Nhà thiết kế Minecraft"
+        },
+        "music-tutorial-2024": {
+          "description": "Trong bài học hấp dẫn này, học sinh sẽ sử dụng Music Lab để phát triển kỹ năng lập trình, sáng tác bài hát và kết nối công nghệ với lĩnh vực sáng tạo.",
+          "display_name": "Hướng dẫn Music Lab"
+        },
+        "oceans": {
+          "display_name": "Trí Tuệ Nhân Tạo cho Đại Dương"
+        },
+        "outbreak": {
+          "display_name": "Trình mô phỏng dịch bệnh bùng phát"
+        },
+        "outbreak-csc": {
+          "display_name": "Dịch bệnh bùng phát"
+        },
+        "outbreak-module": {
+          "display_name": "mô-đun-dịch-bệnh-bùng-phát"
+        },
+        "outbreakmodule": {
+          "display_name": "môđundịchbệnhbùngphát"
+        },
+        "pixelation": {
+          "display_name": "Điểm ảnh"
+        },
+        "playlab": {
+          "display_name": "Phòng trò chơi"
+        },
+        "poem-art": {
+          "display_name": "Tranh thơ ca"
+        },
+        "poetry": {
+          "display_name": "Lập trình bằng bài thơ"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "Giảng dạy về Phát triển web"
+        },
+        "soccer": {
+          "display_name": "bóng đá"
+        },
+        "sports": {
+          "display_name": "Tự lập trình game thể thao"
+        },
+        "starwars": {
+          "display_name": "Star Wars: Tạo ra một ngân hà bằng mã lệnh (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "Chiến tranh giữa các vì sao: Xây dựng thiên hà bằng mã lệnh (Blockly)"
+        },
+        "step": {
+          "display_name": "bước/ từng bước"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "Giảng dạy về Phát triển web"
+        },
+        "tesstest921": {
+          "display_name": "tesstest921"
+        },
+        "text-compression": {
+          "display_name": "Nén văn bản"
+        },
+        "valentine": {
+          "display_name": "valentine"
+        },
+        "web-development": {
+          "display_name": "Phát triển web"
+        }
+      }
+    }
+  }
+}

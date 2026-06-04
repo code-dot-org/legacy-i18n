@@ -1,0 +1,20 @@
+{
+  "blockly_blockWhenRun": "kad izpilda",
+  "blockly_blockWhenRunTooltip": "kad izpilda",
+  "blockly_controlsRepeatTitle": "atkārtot %1 reizes",
+  "blockly_controlsRepeatInputDo": "darīt",
+  "blockly_controlsRepeatTooltip": "Izpildīt darbības vairākas reizes.",
+  "blockly_toolboxCategoryEvents": "Pasākumi",
+  "blockly_toolboxCategoryFunctions": "Funkcijas",
+  "blockly_toolboxCategoryLogic": "Loģika",
+  "blockly_toolboxCategoryMath": "Matemātika",
+  "blockly_toolboxCategoryVariables": "Mainīgie",
+  "documentation": "Dokumentācija",
+  "share": "Ieteikt",
+  "startOver": "Sākt no sākuma",
+  "panelHeaderInstructions": "Instrukcijas",
+  "panelHeaderWorkspace": "Darba virsma: ",
+  "continue": "Turpināt",
+  "select": "Izvēlēties",
+  "effectsLabelsMedium": "Vidējs"
+}

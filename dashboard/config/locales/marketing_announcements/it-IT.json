@@ -1,0 +1,20 @@
+{
+  "it-IT": {
+    "data": {
+      "marketing_announcements": {
+        "banners": {
+          "curriculum-launch-2024": {
+            "body": "Esplora le nostre ultime unità e risorse di apprendimento professionale per ispirare futuri innovatori della tecnologia.",
+            "buttonText": "Scopri le novità",
+            "title": "Scopri il curriculum nuovo e aggiornato!"
+          },
+          "superhero": {
+            "body": "Unisciti al nostro programma di apprendimento professionale di grande supporto per educatori delle scuole medie e superiori.",
+            "buttonText": "Ulteriori informazioni",
+            "title": "Aiuta i tuoi studenti a diventare supereroi!"
+          }
+        }
+      }
+    }
+  }
+}

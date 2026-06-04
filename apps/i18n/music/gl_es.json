@@ -1,0 +1,19 @@
+{
+  "blockly_blockWhenRun": "cando se executa",
+  "blockly_blockWhenRunTooltip": "cando se executa",
+  "blockly_controlsRepeatInputDo": "faga",
+  "blockly_controlsRepeatTitle": "repetir %1 veces",
+  "blockly_controlsRepeatTooltip": "Executar algunhas instrucións varias veces.",
+  "blockly_toolboxCategoryEvents": "Eventos",
+  "blockly_toolboxCategoryFunctions": "Funcións",
+  "blockly_toolboxCategoryLogic": "Lóxica",
+  "blockly_toolboxCategoryMath": "Matemáticas",
+  "blockly_toolboxCategoryVariables": "Variables",
+  "continue": "Continuar",
+  "effectsLabelsMedium": "Medio",
+  "panelHeaderInstructions": "Instrucións",
+  "panelHeaderWorkspace": "Espazo de traballo: ",
+  "select": "Seleccione",
+  "share": "Compartir",
+  "startOver": "Empezar de novo"
+}

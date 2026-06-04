@@ -1,0 +1,151 @@
+{
+  "pl-PL": {
+    "data": {
+      "validations": {
+        "mix-move-ai-play-together": {
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "Te dźwięki są świetne razem!"
+        },
+        "mix-move-ai-sequence": {
+          "music-ai-skill-sequence2_3_0f4e2e3e-fbf3-4fb6-98f7-890d38a2e280": "To brzmi świetnie! ",
+          "music-ai-skill-sequence2_3_1aca0f88-2ab4-41e0-a026-8a3bbbd5cbd4": "To brzmi świetnie! ",
+          "music-ai-skill-sequence2_3_4116f123-a6d2-499e-bd1e-aa81bdb77b6d": "To brzmi świetnie! ",
+          "music-ai-skill-sequence2_3_42073586-a6b1-4601-8537-f251f003dbd4": "To brzmi świetnie! ",
+          "music-ai-skill-sequence2_3_a73de379-9a46-4c14-8cbf-e4af5ec56370": "To brzmi świetnie! ",
+          "music-ai-skill-sequence2_3_ab984b1f-77bb-4212-b9b2-7f01679e3bca": "To brzmi świetnie! ",
+          "music-ai-skill-sequence2_3_bdf7ebe3-6e7c-41e2-950c-e7fbeaffeff2": "To brzmi świetnie! ",
+          "music-ai-skill-sequence2_3_cc846575-fc94-438c-a446-41ca46e828a2": "To brzmi świetnie! ",
+          "music-ai-skill-sequence_d6a47c71-67df-4b83-950a-71b503c6cdb6": "To brzmi świetnie! "
+        },
+        "music-jam-ai": {
+          "music-ai-skill-aibeats_2ec51257-daa4-40af-b5d4-4b42a2cfaf11": "Nie odtworzono jeszcze żadnych dźwięków. ",
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "To brzmi świetnie!",
+          "music-ai-skill-sequence_a0f44420-3323-439a-be62-f0aa67dbcbe1": "Kliknij puste pole w bloku [graj bebny AI](#clickable=id-left:play_pattern_ai_at_current_location_simple2), aby wygenerować nowy rytm. ",
+          "music-jam-ai_aa2b5bf0-1d71-4dbe-b835-888f9fde291c": "Kliknij puste pole w bloku [graj na perkusji AI](#clickable=id-left:play_pattern_ai_at_current_location_simple2), wybierz kilka uderzeń, a następnie kliknij „Generuj”."
+        },
+        "music-jam-ai-temperature": {
+          "music-ai-skill-aibeats-temperature_1_1a17f661-6104-4b40-a4b9-aa577b660683": "Wybierz kilka uderzeń [graj na bębnach AI](#clickable=id-left:play_pattern_ai_at_current_location_simple2), aby rozpocząć. Następnie kliknij „Generuj”.",
+          "music-ai-skill-aibeats_2ec51257-daa4-40af-b5d4-4b42a2cfaf11": "Nie odtworzono jeszcze żadnych dźwięków. ",
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "To brzmi świetnie!",
+          "music-ai-skill-sequence_a0f44420-3323-439a-be62-f0aa67dbcbe1": "Kliknij puste pole w bloku [graj na bębnach AI](#clickable=id-left:play_pattern_ai_at_current_location_simple2), przesuń suwak temperatury i wygeneruj nowy rytm."
+        },
+        "music-jam-functions-chorus": {
+          "music-ai-functions-chorus_e1d6c731-90ed-4e26-a2cd-040bfc5c373f": "Podłącz bloki [intro](#clickable=flyout-first-block) i [refren](#clickable=flyout-second-block) pod [podczas uruchomienia](#clickable=when-run-block), aby odtwarzać dźwięki w każdej funkcji.",
+          "music-ai-functions-doubleChorus_2_211ec330-8549-468a-9359-6f58deb212a2": "Podłącz bloki [intro](#clickable=flyout-first-block) i [refren](#clickable=when-run-block) pod [podczas uruchomienia][2], aby odtwarzać dźwięki w każdej funkcji.",
+          "music-ai-functions-doubleChorus_2_8596d526-19f0-43f3-bc07-02366a151f2a": "Użyłeś obu funkcji! Funkcje pomagają szybko ponownie wykorzystać kod. Świetna robota! ",
+          "music-ai-functions-doubleChorus_2_d72de94c-fc7b-4fa8-a9bf-4c67ec49841c": "Czy oba bloki funkcyjne są dodawane? Pamiętaj, aby dodać blok [chorus](#clickable=flyout-second-block) pod [podczas uruchamiania](#clickable=when-run-block). "
+        },
+        "music-jam-functions-intro": {
+          "music-ai-functions-chorus_40e32b8b-3591-4266-82c8-cc24049aa1a0": "Świetna praca. Udało ci się pomyślnie użyć funkcji do odtworzenia dźwięku.",
+          "music-ai-functions-chorus_e1d6c731-90ed-4e26-a2cd-040bfc5c373f": "Podłącz blok [intro](#clickable=flyout-first-block) pod [podczas działania](#clickable=when-run-block), aby odtwarzać dźwięki w funkcji."
+        },
+        "music-jam-functions-verse": {
+          "music-ai-skill-function-verse_03ed3be5-172e-4df5-97cb-075d4032388f": "Ten refren brzmi świetnie! Teraz dodaj dźwięki do funkcja [wersetu](#clickable=id:verse_workspace). ",
+          "music-ai-skill-function-verse_fc9881f2-7571-49f1-8971-dcab68a657a9": "Świetna praca! Organizujesz swój kod za pomocą funkcji!",
+          "music-ai-skill-sequence_a0f44420-3323-439a-be62-f0aa67dbcbe1": "Jeszcze nic nie grało. "
+        },
+        "music-jam-playtogether": {
+          "music-ai-skill-playtogether_36540a11-c67f-47da-bb3a-e2bb6181e9d1": "Nie odtworzono jeszcze żadnych dźwięków. Dodaj dwa bloki [play](#clickable=play-sound-block) _do_ bloku [graj razem](#clickable=play-sounds-together-block-workspace).",
+          "music-ai-skill-playtogether_795b9999-0f45-441c-bd81-23af6c157f81": "Odtwórz dwa różne [dźwięki](#clickable=play-sound-block) w bloku [graj razem](#clickable=id-up-left:play_sounds_together).",
+          "music-ai-skill-playtogether_7d85508c-951f-4734-8c97-9c67745a4207": "Dodaj kolejny blok [dźwięk] [0] do bloku [odtwarzaj razem] [1]. ",
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "Te dźwięki są świetne razem!"
+        },
+        "music-jam-playtogether-preview": {
+          "music-ai-preview-playtogether_c0220337-0f75-4cdb-b35b-6132fe792482": "Wybierz dwa różne dźwięki. Blok [odtwarzaj razem](#clickable=id:play_sounds_together) działa najlepiej, gdy grają różne [dźwięki](#clickable=play-sound-block-workspace). ",
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "Możesz odtwarzać więcej niż jeden dźwięk jednocześnie, gdy używasz bloku [odtwarzaj razem](#clickable=id:play_sounds_together)."
+        },
+        "music-jam-playtogether-sequence": {
+          "music-ai-skill-playtogether_36540a11-c67f-47da-bb3a-e2bb6181e9d1": "Nic jeszcze nie grało. Dodaj kilka bloków [dźwięk](#clickable=play-sound-block) do każdego bloku [ograj razem](#clickable=id-left:play_sounds_together). ",
+          "music-ai-skill-playtogether_sequence_3_8db01d98-40e3-4fb3-bcee-0f59b17262bb": "Odtwarzaj różne dźwięki w każdym bloku [graj razem](#clickable=id-up-left:play_sounds_together).",
+          "music-ai-skill-playtogether_sequence_524d0be3-14c2-4736-bdbf-d709eda13ff1": "Odtwarzaj różne dźwięki w każdym bloku [graj razem](#clickable=id-up-left:play_sounds_together_block_2).",
+          "music-ai-skill-playtogether_sequence_7e5b311d-9f61-4fdf-8431-5b05e71bcc8e": "Te dźwięki są świetne razem!"
+        },
+        "music-jam-sequence": {
+          "music-ai-skill-sequence2_3_0f4e2e3e-fbf3-4fb6-98f7-890d38a2e280": "To brzmi świetnie! ",
+          "music-ai-skill-sequence2_3_1aca0f88-2ab4-41e0-a026-8a3bbbd5cbd4": "To brzmi świetnie! ",
+          "music-ai-skill-sequence2_3_1e873460-2b14-4dd3-b75a-a97489b29c58": "Czy wiesz, że możesz zmienić dźwięk? Kliknij nazwę [dźwięku](#clickable=play-sound-block-workspace). ",
+          "music-ai-skill-sequence2_3_4116f123-a6d2-499e-bd1e-aa81bdb77b6d": "To brzmi świetnie! ",
+          "music-ai-skill-sequence2_3_42073586-a6b1-4601-8537-f251f003dbd4": "To brzmi świetnie! ",
+          "music-ai-skill-sequence2_3_a73de379-9a46-4c14-8cbf-e4af5ec56370": "To brzmi świetnie! ",
+          "music-ai-skill-sequence2_3_ab984b1f-77bb-4212-b9b2-7f01679e3bca": "To brzmi świetnie! ",
+          "music-ai-skill-sequence2_3_bdf7ebe3-6e7c-41e2-950c-e7fbeaffeff2": "To brzmi świetnie! ",
+          "music-ai-skill-sequence2_3_cc846575-fc94-438c-a446-41ca46e828a2": "To brzmi świetnie! ",
+          "music-ai-skill-sequence2_e3a14922-603d-4ea2-8eaf-4e9ce817f651": "Odtworzyłeś jeden dźwięk, a teraz dodaj kolejny [dźwięk](#clickable=play-sound-block). ",
+          "music-ai-skill-sequence_100f6390-0a0c-4ff7-bc67-2979e4beed57": "Przeciągnij co najmniej dwa bloki [graj](#clickable=play-sound-block) pod [po uruchomieniu](#clickable=when-run-block). ",
+          "music-ai-skill-sequence_d6a47c71-67df-4b83-950a-71b503c6cdb6": "To brzmi świetnie! "
+        },
+        "music-jam-sound": {
+          "music-ai-skill-sequence_100f6390-0a0c-4ff7-bc67-2979e4beed57": "Znalazłeś przycisk Uruchom! Teraz podłącz blok [graj](#clickable=play-sound-block) pod [po uruchomieniu](#clickable=when-run-block). ",
+          "music-ai-skill-sequence_d6a47c71-67df-4b83-950a-71b503c6cdb6": "Świetna praca.  Zagrałeś dźwięk!"
+        },
+        "musiclab_intro_change_sound": {
+          "musiclab_intro_change_sound_38551dcf-dfaf-4e47-8774-bd9f02621036": "Świetna praca. Udało ci się pomyślnie zmienić dźwięk.",
+          "musiclab_intro_change_sound_7a7f2fdb-0458-4b63-9a0a-7a19180b67f2": "Świetna praca. Udało ci się pomyślnie zmienić dźwięk.",
+          "musiclab_intro_change_sound_7eda7f13-3a56-42b1-a717-825eb8b01acf": "Proszę [zmień] [0] dźwięk.",
+          "musiclab_intro_change_sound_e63fb4ba-f0d0-495e-bea2-82f0d20f0477": "Świetna praca. Udało ci się pomyślnie zmienić dźwięk.",
+          "musiclab_intro_change_sound_f2594aee-b7e0-461e-95c5-8edab4d0c41a": "Świetna praca. Udało ci się pomyślnie zmienić dźwięk."
+        },
+        "musiclab_intro_function": {
+          "musiclab_intro_function_46d4cb8f-7dcf-4b78-b963-ca78d8cb439f": "Odtwórz dźwięk za pomocą funkcji.",
+          "musiclab_intro_function_b6e6f37e-268f-42d2-bef5-62968613af46": "Świetna praca. Udało ci się pomyślnie użyć funkcji do odtworzenia dźwięku."
+        },
+        "musiclab_intro_play_sound": {
+          "musiclab_intro_play_sound_10152a9d-29b4-46e9-9080-9ad7a8937433": "Przeciągnij blok [odtwórz](#clickable=play-sound-block) i dołącz go do [po uruchomieniu](#clickable=when-run-block).",
+          "musiclab_intro_play_sound_34517aac-bcf5-4183-a71d-fafd0498e499": "Świetna praca. Pomyślnie odtworzyłeś dźwięk."
+        },
+        "musiclab_intro_play_together": {
+          "musiclab_intro_play_together_5c2b8269-32d0-4798-b3e8-d679cb2a4be6": "Świetna praca. Pomyślnie odtworzyłeś dwa dźwięki razem.",
+          "musiclab_intro_play_together_92348942-2028-4cc9-bd77-bc96b4ce57a9": "Dobrze, że odtworzyłeś jeden dźwięk, ale musisz odtworzyć dwa dźwięki razem.",
+          "musiclab_intro_play_together_ca6210c5-fb7e-473e-9428-d50c81e6faca": "Odtwórz dwa dźwięki razem."
+        },
+        "musiclab_intro_repeat": {
+          "musiclab_intro_repeat_28936cc0-3bfc-4c00-8319-5886b587b29c": "Dobrze, że odtworzyłeś dźwięk dwukrotnie. Zagraj teraz trzy razy.",
+          "musiclab_intro_repeat_41276380-4fc4-48cb-be28-b6be5dfb8dd5": "Odtworzyłeś dźwięk raz. Proszę odtwórz go trzy razy, używając bloku [powtórz](#clickable=repeat-block).",
+          "musiclab_intro_repeat_b2a9ed31-f16f-45ac-9aaa-ab45620d6cd6": "Odtwórz dźwięk trzy razy. Dołącz blok [powtórz](#clickable=repeat-block) do [po uruchomieniu](#clickable=when-run-block). Następnie umieść blok [odtwórz](#clickable=play-sound-block) wewnątrz niego.",
+          "musiclab_intro_repeat_eaf348ed-21a0-499e-89a8-2f5beff52dd7": "Świetna praca. Udało Ci się zagrać trzy dźwięki."
+        },
+        "musiclab_intro_trigger": {
+          "musiclab_intro_trigger_063936aa-e4fc-4654-b695-1cb2f1ad989d": "Proszę odtwórz dźwięk za pomocą wyzwalacza.",
+          "musiclab_intro_trigger_5a0ba9ef-12ef-42eb-8377-c80ef540bbb0": "Świetna praca. Udało ci się pomyślnie odtworzyć dźwięk, używając wyzwalacza."
+        },
+        "musiclab_tutorial_change_sound": {
+          "musiclab_intro_change_sound_v2_6054328e-dc95-47fe-8c65-980ce00299f1": "Świetna praca! Dodałeś nowe dźwięki do swojej piosenki. ",
+          "musiclab_intro_change_sound_v2_9ddfc062-5d48-4090-aa06-ff26c4a75916": "Dodaj co najmniej jeden dźwięk."
+        },
+        "musiclab_tutorial_drums": {
+          "musiclab_intro_drums_v2_8a21d216-d589-4129-b695-bf32dd4440e8": "Dodaj blok [zagraj na perkusji](#clickable=play-drums-block) i stwórz własne rytmy!",
+          "musiclab_intro_drums_v2_d5c7c777-c009-470d-99b6-1a2e60be22df": "To brzmi świetnie!",
+          "musiclab_tutorial_drums_25bc1092-ffea-4236-b867-a7e47c85914c": "Kliknij blok [zagraj na perkusji] [0] i użyj narzędzia do tworzenia rytmu, aby utworzyć niestandardowy rytm."
+        },
+        "musiclab_tutorial_function": {
+          "musiclab_intro_function_elementary_328ae4f1-4120-4555-bfba-4654bd618fd8": "Świetna praca. Udało ci się pomyślnie użyć funkcji do odtworzenia dźwięku.",
+          "musiclab_intro_function_elementary_33cfaef2-2b2e-4e45-93b8-88632b06f78a": "Podłącz blok „refren” pod [podczas uruchamiania] [0], aby odtwarzać dźwięki w funkcji."
+        },
+        "musiclab_tutorial_notes": {
+          "musiclab_intro_notes_v2_a40492dc-818f-4e02-ba2e-e7de19e291df": "Wypróbuj blok [zagraj nuty](#clickable=play-notes-block) i skomponuj własną melodię.",
+          "musiclab_intro_notes_v2_ca10f1fe-8755-49d5-864f-83772a128e36": "Świetnie! Utworzyłeś własną melodię. ",
+          "musiclab_tutorial_notes_cdc6aa6b-b5a7-45d2-92e2-410eb5c4d3bc": "Kliknij blok [odtwarzania nut](#clickable=play-notes-block) i użyj klawiatury, aby utworzyć własną melodię. "
+        },
+        "musiclab_tutorial_play_sound": {
+          "musiclab_intro_play_sound_10152a9d-29b4-46e9-9080-9ad7a8937433": "Znalazłeś przycisk Uruchom! Teraz przeciągnij blok [play] [0] i podłącz go pod [podczas uruchomiania] [1]. ",
+          "musiclab_intro_play_sound_34517aac-bcf5-4183-a71d-fafd0498e499": "Świetna praca.  Zagrałeś dźwięk!"
+        },
+        "musiclab_tutorial_play_together": {
+          "musiclab_intro_play_together_elementary_a73d098d-932c-416e-9d5a-4585178fe866": "Świetna praca przy odtwarzaniu jednego dźwięku; teraz spróbuj odtworzyć dwa dźwięki razem. Dodaj dwa bloki [zagraj] [0] _do_ bloku [zagraj razem] [1].",
+          "musiclab_intro_play_together_elementary_b1ec52da-2b60-4e02-8512-60495bbb79e6": "Świetna robota. Te dwa dźwięki są świetne razem!",
+          "musiclab_intro_play_together_elementary_c5abfcf3-0d24-4405-9249-aeb85e0a01ce": "Zagraj razem dwa dźwięki. Wskazówka: Spróbuj użyć dwóch różnych rodzajów dźwięków do wspólnego odtworzenia, takich jak perkusja i rytm basu!",
+          "musiclab_tutorial_play_together_ebbe089b-ecdc-4cd8-9555-c38271706f31": "Nie zostały jeszcze odtwarzane żadne dźwięki. Połącz blok [zagraj razem](#clickable=play-sounds-together-block) pod [podczas uruchomiania](#clickable=when-run-block). Następnie dodaj dwa bloki [zagraj](#clickable=play-sound-block-workspace) _do_ bloku [zagraj razem](#clickable=play-sounds-together-block-workspace)."
+        },
+        "musiclab_tutorial_repeat": {
+          "musiclab_intro_repeat_elementary_1eaff1ec-353f-48fb-8a07-383e4dd1f918": "Świetna praca. Pomyślnie odtworzyłeś dźwięk trzy razy!",
+          "musiclab_intro_repeat_elementary_7870662b-99f3-4920-9a0e-f03a9386bb34": "Odtwórz dźwięk trzy razy. Dołącz blok [powtórz] [0] do [podczas uruchamiania] [1]. Następnie umieść w nim blok [zagraj] [2].",
+          "musiclab_intro_repeat_elementary_81debb7d-9c0a-466c-b618-a6f5639e0b1b": "Powtórzyłeś dźwięk dwa razy. Teraz zagraj go [trzy] [0] razy.",
+          "musiclab_intro_repeat_elementary_ef93b774-6a6b-4364-8e37-85ce20e15450": "Odtworzyłeś dźwięk raz. Teraz odtwórz go trzy razy, umieszczając [3](#clickable=repeat-block-field-workspace) w bloku [powtórz](#clickable=repeat-block)."
+        },
+        "musiclab_tutorial_trigger": {
+          "musiclab_intro_trigger_elementary_55abe67c-58ad-4ce2-aab9-172acb91a090": "Nic nie zostało jeszcze uruchomione. ",
+          "musiclab_intro_trigger_elementary_7d8f341d-9582-4fc8-8622-464260ce978c": "Świetna praca. Udało ci się pomyślnie odtworzyć dźwięk, używając wyzwalacza."
+        }
+      }
+    }
+  }
+}

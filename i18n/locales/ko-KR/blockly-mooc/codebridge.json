@@ -1,0 +1,22 @@
+{
+  "areYouSure": "확실한가요?",
+  "consoleHeader": "콘솔",
+  "delete": "삭제",
+  "deleteFile": "삭제",
+  "deleteFolder": "삭제",
+  "downloadFile": "다운로드",
+  "fontSizeMedium": "보통",
+  "forTeachersOnlyHeader": "선생님 전용",
+  "instructionsHeader": "안내",
+  "newFile": "새 파일",
+  "preview": "미리보기",
+  "renameFile": "이름 바꾸기",
+  "renameFolder": "이름 바꾸기",
+  "replace": "교체",
+  "result": "결과",
+  "run": "실행",
+  "saveToBackpackTitle": "백팩에 저장",
+  "skip": "건너뛰기",
+  "stop": "정지",
+  "uploadFile": "업로드"
+}

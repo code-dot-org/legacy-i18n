@@ -1,0 +1,23 @@
+{
+  "areYouSure": "Aminmisiz?",
+  "consoleHeader": "Konsol",
+  "delete": "O'chirish",
+  "deleteFile": "O'chirish",
+  "deleteFolder": "O'chirish",
+  "downloadFile": "Yuklab olish",
+  "error": "Xato",
+  "fontSizeMedium": "O‘rta",
+  "forTeachersOnlyHeader": "Faqat o'qituvchilar uchun",
+  "instructionsHeader": "Qo‘llanmalar",
+  "makeStarter": "Boshlang'ich faylni yarating",
+  "makeSupport": "Qo'llab-quvvatlash faylini yarating",
+  "makeValidation": "Tasdiqlash faylini yarating",
+  "newFile": "Yangi fayl",
+  "preview": "Ko‘rib chiqish",
+  "renameFile": "Qayta nomlash",
+  "renameFolder": "Qayta nomlash",
+  "replace": "Almashtiring",
+  "run": "Ishga tushirish",
+  "saveToBackpackTitle": "Xaltachaga saqlash",
+  "stop": "To‘xta"
+}

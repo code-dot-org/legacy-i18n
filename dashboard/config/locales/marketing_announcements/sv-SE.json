@@ -1,0 +1,13 @@
+{
+  "sv-SE": {
+    "data": {
+      "marketing_announcements": {
+        "banners": {
+          "superhero": {
+            "buttonText": "Lär dig mer"
+          }
+        }
+      }
+    }
+  }
+}

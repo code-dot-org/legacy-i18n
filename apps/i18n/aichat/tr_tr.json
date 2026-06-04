@@ -1,0 +1,23 @@
+{
+  "addCustomizationButtonText": "Ekle",
+  "addCustomizationCompletionText": "Eklendi",
+  "aichatWorkspaceHeader": "AI Sohbet",
+  "aria_flag": "bayrak",
+  "aria_startOver": "Yeniden başla",
+  "continue": "Devam",
+  "editModeButtonText": "Düzenle",
+  "modelCard_descriptionHeader": "Tanım",
+  "modelComparisonCompletionButton": "Bitiş",
+  "modelCustomizationSaveButtonText": "Kaydet",
+  "modelCustomizationTab_modelPublishText": "Yayınla",
+  "modelCustomizationTab_setupText": "Kurulum",
+  "modelCustomization_updateButtonText": "Güncelle",
+  "remove": "Kaldır",
+  "saveChangesSucessAlert": "Kaydedildi",
+  "startOverAichatModelCustomizations": "Bu, bu seviyeyi başlangıç durumuna sıfırlar ve eklediğiniz veya değiştirdiğiniz tüm model özelleştirmelerini veya model kartı bilgilerini kaldırır.",
+  "technicalInfoHeader_overview": "Genel Bakış",
+  "technicalInfoHeader_trainingData": "Eğitim Verileri",
+  "upload": "Yükle",
+  "waitingForChatResponse": "Bir cevap bekliyorum...",
+  "whatIsPersonalInformation": "Kişisel bilgi olarak kabul edilen nedir?"
+}

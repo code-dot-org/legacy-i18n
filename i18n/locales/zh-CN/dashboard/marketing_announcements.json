@@ -1,0 +1,19 @@
+{
+  "banners": {
+    "superhero": {
+      "title": "帮助你的学生成为超级英雄！",
+      "body": "加入我们为初中和高中教育工作者提供的高度支持的专业学习计划。",
+      "buttonText": "学习更多内容"
+    },
+    "curriculum-launch-2024": {
+      "title": "",
+      "body": "",
+      "buttonText": ""
+    },
+    "user-research-aug-2024": {
+      "title": "",
+      "body": "",
+      "buttonText": ""
+    }
+  }
+}

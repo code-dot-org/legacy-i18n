@@ -1,0 +1,77 @@
+{
+  "ur-PK": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "ڈیٹا دیکھیں",
+            "dataViewButton_25": "ڈیٹا دیکھیں",
+            "noun1": "جنگل",
+            "noun11": "پنسل",
+            "noun17": "نائٹ",
+            "noun21": "قلعہ",
+            "noun25": "صحرا",
+            "noun26": "کتابیں",
+            "noun27": "دوربین",
+            "noun28": "موم بتی",
+            "noun29": "روباٹ",
+            "noun30": "کتاب",
+            "noun32": "سٹکر",
+            "noun33": "باغ",
+            "noun37": "سمندر",
+            "noun4": "دانتوں کا برش",
+            "noun43": "کیکٹس",
+            "noun45": "پتھر",
+            "noun46": "پائن ایپل",
+            "noun47": "بسکٹ",
+            "noun48": "وادی",
+            "noun5": "لومڑی",
+            "noun50": "چھتری",
+            "noun52": "اژدہا",
+            "noun60": "جزیرہ",
+            "noun63": "کیبورڈ",
+            "noun64": "بحری قزاق",
+            "noun66": "چائے کی پتیلی",
+            "noun67": "دھوپ کے چشمے",
+            "noun68": "دریا",
+            "noun69": "شربت",
+            "noun7": "چپٹا چمچہ",
+            "noun71": "بلبلہ",
+            "noun8": "سینڈوچ",
+            "noun9": "غار",
+            "probabilityContinueButton_24": "جاری رکھیے"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "واپس"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "غذا",
+            "PEOPLE": "لوگ"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "غذا",
+            "PEOPLE": "لوگ"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "ری-سیٹ کریں"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "ڈیٹا دیکھیں",
+            "dataViewButton_25": "ڈیٹا دیکھیں",
+            "probabilityContinueButton_24": "جاری رکھیے"
+          }
+        }
+      }
+    }
+  }
+}

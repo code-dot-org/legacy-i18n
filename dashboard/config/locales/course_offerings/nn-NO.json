@@ -1,0 +1,87 @@
+{
+  "nn-NO": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Aksellerert intro til CS-kurs"
+        },
+        "algebra": {
+          "display_name": "Datavitskap i Algebra"
+        },
+        "allthethingscourse": {
+          "display_name": "alt kursinnhald"
+        },
+        "artist": {
+          "display_name": "Kunstnar"
+        },
+        "course1": {
+          "display_name": "Kurs 1"
+        },
+        "course2": {
+          "display_name": "Kurs 2"
+        },
+        "course3": {
+          "display_name": "Kurs 3"
+        },
+        "course4": {
+          "display_name": "Kurs 4"
+        },
+        "csd": {
+          "display_name": "Oppdagingar i datavitskap"
+        },
+        "csp": {
+          "display_name": "AP® Prinsipp i Datavitskap"
+        },
+        "dance-unplugged": {
+          "display_name": "Dansefest utan datamaskin"
+        },
+        "edit-code": {
+          "display_name": "Rediger kode"
+        },
+        "flappy": {
+          "display_name": "Flakse-kode"
+        },
+        "frozen": {
+          "display_name": "Koding med Anna og Elsa"
+        },
+        "gumball": {
+          "display_name": "Gumball Spel-lab"
+        },
+        "hero": {
+          "display_name": "Minecraft: Helten si reise"
+        },
+        "hourofcode": {
+          "description": "Prøv grunnleggjande programmering med figurane frå Angry Birds, planter mot zombiar og Scrat frå Istid!",
+          "display_name": "Klassisk labyrint"
+        },
+        "iceage": {
+          "display_name": "Istid Spel-lab"
+        },
+        "infinity": {
+          "display_name": "Disney Infinity Spel-Lab"
+        },
+        "jigsaw": {
+          "display_name": "Puslespill"
+        },
+        "mc": {
+          "display_name": "Minecraft-eventyrar"
+        },
+        "minecraft": {
+          "display_name": "Minecraft-designer"
+        },
+        "playlab": {
+          "display_name": "Spel-lab"
+        },
+        "soccer": {
+          "display_name": "fotball"
+        },
+        "starwars": {
+          "display_name": "Star Wars: Bygg ein galakse med kode(JavaScript)"
+        },
+        "step": {
+          "display_name": "steg"
+        }
+      }
+    }
+  }
+}

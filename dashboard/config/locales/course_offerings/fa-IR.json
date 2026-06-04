@@ -1,0 +1,237 @@
+{
+  "fa-IR": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "معرفی سریع دوره علوم کامپیوتر"
+        },
+        "ai-ethics": {
+          "display_name": "منشور اخلاقی هوش مصنوعی ما"
+        },
+        "aiml": {
+          "display_name": "هوش مصنوعی و یادگیری ماشینی"
+        },
+        "algebra": {
+          "display_name": "علوم کامپیوتر در جبر"
+        },
+        "allthethingscourse": {
+          "display_name": "دوره‌ی جامع"
+        },
+        "applab-intro": {
+          "display_name": "معرفی لابراتوار اپ"
+        },
+        "aquatic": {
+          "display_name": "ماین‌کرفت: سفر آبی"
+        },
+        "artist": {
+          "display_name": "هنرمند"
+        },
+        "code-break": {
+          "display_name": "شکستن کد"
+        },
+        "code-break-younger": {
+          "display_name": "شکستن کد برای دانش آموزان خردسال"
+        },
+        "computer-vision": {
+          "display_name": "بینایی کامپیوتری"
+        },
+        "course1": {
+          "display_name": "دوره 1"
+        },
+        "course2": {
+          "display_name": "دوره 2"
+        },
+        "course3": {
+          "display_name": "دوره 3"
+        },
+        "course4": {
+          "display_name": "دوره 4"
+        },
+        "coursea": {
+          "display_name": "مبانی علوم کامپیوتر: دوره‌ A"
+        },
+        "courseb": {
+          "display_name": "مبانی علوم کامپیوتر: دوره‌ B"
+        },
+        "coursec": {
+          "display_name": "مبانی علوم کامپیوتر: دوره‌ C"
+        },
+        "coursed": {
+          "display_name": "مبانی علوم کامپیوتر: دوره‌ D"
+        },
+        "coursee": {
+          "display_name": "مبانی علوم کامپیوتر: دوره‌ E"
+        },
+        "coursef": {
+          "display_name": "مبانی علوم کامپیوتر: دوره‌ F"
+        },
+        "csd": {
+          "display_name": "کشفیات علوم کامپیوتر"
+        },
+        "csd3-virtual": {
+          "description": "در این قسمت از معرفی محیط لابراتوار بازی با برنامه‌نویسی انیمیشن‌ها، هنرهای تعاملی و بازی‌ها، همگام با سرعت خود حرکت کنید.",
+          "display_name": "مقدمه‌ خودآموز لابراتوار بازی"
+        },
+        "csp": {
+          "display_name": "مفاهیم اولیه علوم کامپیوتر"
+        },
+        "csp3-virtual": {
+          "description": "در لابراتوار اپ، توانایی ساختن برنامه‌های غنی و تعاملی با جاوا اسکریپت را به دست آورید!",
+          "display_name": "مقدمه‌ خودآموز برنامه‌نویسی لاک‌پشت در لابراتوار اپ"
+        },
+        "csp5-virtual": {
+          "display_name": "برنامه‌نویسی رویدادمحور در لابراتوار اپ"
+        },
+        "dance": {
+          "display_name": "مهمانی رقص (2018)"
+        },
+        "dance-ai": {
+          "display_name": "مهمانی رقص: نسخه هوش مصنوعی"
+        },
+        "dance-extras": {
+          "display_name": "به رقصیدن ادامه دهید (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "مهمانی رقص بدون کامپیوتر"
+        },
+        "design-process": {
+          "display_name": "فرایند طراحی"
+        },
+        "devices": {
+          "display_name": "ساختن برنامه با دستگاه‌ (زمین بازی مدار)"
+        },
+        "edit-code": {
+          "display_name": "ویرایش کد"
+        },
+        "facilitator-onboarding": {
+          "display_name": "ورود تسهیل کننده"
+        },
+        "flappy": {
+          "display_name": "کدنویسی فلاپی"
+        },
+        "frozen": {
+          "display_name": "کدنویسی با آنا و السا"
+        },
+        "gumball": {
+          "display_name": "لابراتوار بازی گامبال"
+        },
+        "halloween": {
+          "display_name": "هالوین"
+        },
+        "hello-world-animals": {
+          "display_name": "سلام دنیا: حیوانات"
+        },
+        "hello-world-emoji": {
+          "display_name": "سلام دنیا: ایموجی"
+        },
+        "hello-world-food": {
+          "display_name": "سلام دنیا: غذا"
+        },
+        "hello-world-retro": {
+          "display_name": "سلام دنیا: رترو"
+        },
+        "hello-world-soccer": {
+          "display_name": "سلام دنیا: فوتبال"
+        },
+        "hello-world-space": {
+          "display_name": "سلام دنیا: فضا"
+        },
+        "hero": {
+          "display_name": "ماین‌کرفت: سفر قهرمانان"
+        },
+        "hoc-encryption": {
+          "display_name": "ساعت کدنویسی: رمزگذاری ساده"
+        },
+        "hourofcode": {
+          "description": "اصول اولیه علوم کامپیوتر را با شخصیت های پرندگان عصبانی, گیاهان در مقابل زامبی ها و اسکرات از عصر یخبندان آزمایش کن!",
+          "display_name": "ماز معروف و قدیمی"
+        },
+        "how-ai-works": {
+          "display_name": "هوش مصنوعی چگونه کار می‌کند"
+        },
+        "iceage": {
+          "display_name": "لابراتوار بازی عصر یخبندان"
+        },
+        "infinity": {
+          "display_name": "لابراتوار بازی بی‌نهایت دیزنی"
+        },
+        "jigsaw": {
+          "display_name": "جورچین"
+        },
+        "mc": {
+          "display_name": "ماجراجوی ماین‌کرفت"
+        },
+        "minecraft": {
+          "display_name": "طراح ماین‌کرفت"
+        },
+        "music-jam": {
+          "display_name": "آزمایشگاه موسیقی: جلسۀ بداهه‌نوازی"
+        },
+        "music-tutorial-2024": {
+          "description": "در این درس جذاب و سرگرم‌کننده، دانش‌آموزان از Music Lab برای توسعه مهارت‌های کدنویسی و  آهنگسازی استفاده کرده و خلاقیت را به فناوری پیوند می‌دهند.",
+          "display_name": "دوره آموزشی Music Lab"
+        },
+        "oceans": {
+          "display_name": "هوش مصنوعی برای اقیانوس‌ها"
+        },
+        "outbreak": {
+          "display_name": "شبیه‌ساز همه‌گیری"
+        },
+        "outbreak-csc": {
+          "display_name": "همه‌گیری"
+        },
+        "pixelation": {
+          "display_name": "پیکسل‌سازی"
+        },
+        "playlab": {
+          "display_name": "لابراتوار بازی"
+        },
+        "poem-art": {
+          "display_name": "هنر سرودن شعر"
+        },
+        "poetry": {
+          "display_name": "کدنویسی با سرودن شعر"
+        },
+        "self-paced-pl-aiml": {
+          "display_name": "آموزش هوش مصنوعی و یادگیری ماشینی"
+        },
+        "self-paced-pl-csd": {
+          "display_name": "self-paced-pl-csd-2021"
+        },
+        "self-paced-pl-csp": {
+          "display_name": "self-paced-pl-csp-2021"
+        },
+        "self-paced-pl-k5": {
+          "display_name": "مبانی علوم رایانه برای معلمان پایه‌های مهدکودک تا پنجم"
+        },
+        "soccer": {
+          "display_name": "فوتبال"
+        },
+        "sports": {
+          "display_name": "بازی ورزشی خود را کدنویسی کنید"
+        },
+        "starwars": {
+          "display_name": "جنگ ستارگان: ساخت کهکشان با کد (جاوا اسکریپت) "
+        },
+        "starwarsblocks": {
+          "display_name": "جنگ ستارگان: ساختن کهکشان با کد (بلاکلی) "
+        },
+        "step": {
+          "display_name": "گام"
+        },
+        "teaching-csd-aiml": {
+          "display_name": "آموزش هوش مصنوعی و یادگیری ماشینی"
+        },
+        "text-compression": {
+          "display_name": "فشرده‌سازی متن"
+        },
+        "valentine": {
+          "display_name": "ولنتاین"
+        },
+        "web-development": {
+          "display_name": "توسعه‌ وب"
+        }
+      }
+    }
+  }
+}

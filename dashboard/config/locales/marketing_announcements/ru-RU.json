@@ -1,0 +1,13 @@
+{
+  "ru-RU": {
+    "data": {
+      "marketing_announcements": {
+        "banners": {
+          "superhero": {
+            "buttonText": "Подробнее"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "addCustomizationButtonText": "Πρόσθεσε",
+  "addCustomizationCompletionText": "Προστέθηκε",
+  "aria_flag": "σημαία",
+  "aria_startOver": "Έναρξη από την αρχή",
+  "continue": "Συνέχεια",
+  "editModeButtonText": "Τροποποίηση",
+  "modelCard_descriptionHeader": "Περιγραφή",
+  "modelComparisonCompletionButton": "Τερματισμός",
+  "modelCustomizationSaveButtonText": "Αποθήκευση",
+  "modelCustomizationTab_modelPublishText": "Δημοσίευση",
+  "modelCustomization_updateButtonText": "Ενημέρωση",
+  "remove": "Κατάργηση",
+  "saveChangesSucessAlert": "Αποθηκευμένο",
+  "startOverAichatModelCustomizations": "Αυτό θα επαναφέρει αυτό το επίπεδο στην κατάσταση έναρξης και θα καταργήσει τυχόν προσαρμογές μοντέλου ή πληροφορίες κάρτας μοντέλου που έχετε προσθέσει ή αλλάξει.",
+  "technicalInfoHeader_overview": "Επισκόπηση",
+  "technicalInfoHeader_trainingData": "Δεδομένα εκπαίδευσης",
+  "waitingForChatResponse": "Αναμονή για μια απάντηση...",
+  "whatIsPersonalInformation": "Τι θεωρούνται προσωπικές πληροφορίες;"
+}

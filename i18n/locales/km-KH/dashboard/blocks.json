@@ -1,0 +1,3456 @@
+{
+  "BadGuys_makeNewBadGuysSprite": {
+    "text": "បង្កើត ថ្មី {ANIMATION_NAME} sprite នៅ {LOCATION}"
+  },
+  "BadGuys_setSizeAll_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "មធ្យម",
+        "2.00": "",
+        "3.00": ""
+      }
+    }
+  },
+  "BadGuys_setSize_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "",
+        "1.00": "មធ្យម",
+        "2.00": "",
+        "3.00": ""
+      }
+    }
+  },
+  "Dancelab_ai": {
+    "text": ""
+  },
+  "Dancelab_alternateMoves": {
+    "text": "{GROUP} ឆ្លាស់គ្នារាល់ {N} រង្វាស់\nរវាង {MOVE1} នឹង {MOVE2}",
+    "options": {
+      "GROUP": {
+        "sprites": "ទាំងអស់",
+        "\"ALIEN\"": "មនុស្សភពក្រៅ",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "មនុស្សយន្ត",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះមានស្ដែង"
+      },
+      "MOVE1": {
+        "MOVES.Roll": "ក្រឡេងខ្លួន",
+        "MOVES.ClapHigh": "ទេះដៃខ្ពស់",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "ទម្លាក់ (Drop)",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "ស្រស់ស្រាយ",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "ផ្កាយ",
+        "MOVES.ThisOrThat": "នេះ ឬនោះ",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "គ្មាន"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "ក្រឡេងខ្លួន",
+        "MOVES.ClapHigh": "ទេះដៃខ្ពស់",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "ទម្លាក់ (Drop)",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "ស្រស់ស្រាយ",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "ផ្កាយ",
+        "MOVES.ThisOrThat": "នេះ ឬនោះ",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "គ្មាន"
+      }
+    }
+  },
+  "Dancelab_atTimestamp": {
+    "text": "បន្ទាប់ពី {TIMESTAMP} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "រង្វាស់",
+        "\"seconds\"": "វិ​នាទី"
+      }
+    }
+  },
+  "Dancelab_atTimestampNotAfter": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "រង្វាស់",
+        "\"seconds\"": "វិ​នាទី"
+      }
+    }
+  },
+  "Dancelab_changeColorBy": {
+    "text": "ប្ដូរ {COLOR} {METHOD} ដោយ {AMOUNT}",
+    "options": {
+      "METHOD": {
+        "\"hue\"": "",
+        "\"saturation\"": "",
+        "\"brightness\"": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR": {
+    "text": "{GROUP} ធ្វើ {MOVE} {DIR} ជារៀងរហូត",
+    "options": {
+      "GROUP": {
+        "sprites": "ទាំងអស់",
+        "\"ALIEN\"": "មនុស្សភពក្រៅ",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "មនុស្សយន្ត",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះមានស្ដែង"
+      },
+      "MOVE": {
+        "\"next\"": "",
+        "\"prev\"": "",
+        "\"rand\"": "ចៃដន្យ",
+        "MOVES.Roll": "ក្រឡេងខ្លួន",
+        "MOVES.ClapHigh": "ទេះដៃខ្ពស់",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "ទម្លាក់ (Drop)",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "ស្រស់ស្រាយ",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "ផ្កាយ",
+        "MOVES.ThisOrThat": "នេះ ឬនោះ",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "គ្មាន"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveEachLR_slothcat": {
+    "text": "{GROUP} ធ្វើ {MOVE} {DIR} ជារៀងរហូត",
+    "options": {
+      "GROUP": {
+        "\"CAT\"": "ឆ្មា",
+        "\"SLOTH\"": "ស្លូត (sloth)"
+      },
+      "MOVE": {
+        "MOVES.Roll": "ក្រឡេងខ្លួន",
+        "MOVES.ClapHigh": "ទេះដៃខ្ពស់",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "ទម្លាក់ (Drop)",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "ស្រស់ស្រាយ",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "ផ្កាយ",
+        "MOVES.ThisOrThat": "នេះ ឬនោះ",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "គ្មាន",
+        "\"next\"": "",
+        "\"prev\"": "",
+        "\"rand\"": "ចៃដន្យ"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changeMoveLR": {
+    "text": "{SPRITE} ធ្វើ {MOVE} {DIR} ជារៀងរហូត",
+    "options": {
+      "MOVE": {
+        "\"next\"": "",
+        "\"prev\"": "",
+        "\"rand\"": "ចៃដន្យ",
+        "MOVES.Roll": "ក្រឡេងខ្លួន",
+        "MOVES.ClapHigh": "ទេះដៃខ្ពស់",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "ទម្លាក់ (Drop)",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "ស្រស់ស្រាយ",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "ផ្កាយ",
+        "MOVES.ThisOrThat": "នេះ ឬនោះ",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "គ្មាន"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_changePropBy": {
+    "text": "ផ្លាស់ប្តូរ {SPRITE} {PROPERTY} ទៅជា {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"width\"": "ទទឹង",
+        "\"height\"": "កម្ពស់",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "ទីតាំងផ្ដេក",
+        "\"y\"": "ទីតាំងបញ្ឈរ"
+      }
+    }
+  },
+  "Dancelab_changePropEachBy": {
+    "text": "ប្ដូរ  {GROUP} {PROPERTY} ដោយ {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "ទាំងអស់",
+        "\"ALIEN\"": "មនុស្សភពក្រៅ",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "មនុស្សយន្ត",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះមានស្ដែង"
+      },
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"width\"": "ទទឹង",
+        "\"height\"": "កម្ពស់",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "ទីតាំងផ្ដេក",
+        "\"y\"": "ទីតាំងបញ្ឈរ"
+      }
+    }
+  },
+  "Dancelab_doMoveEachLR": {
+    "text": "{GROUP} ធ្វើ {MOVE} {DIR} ម្ដង",
+    "options": {
+      "GROUP": {
+        "sprites": "ទាំងអស់",
+        "\"ALIEN\"": "មនុស្សភពក្រៅ",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "មនុស្សយន្ត",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះមានស្ដែង"
+      },
+      "MOVE": {
+        "\"rand\"": "ចៃដន្យ",
+        "MOVES.XBend": "ពត់ខ្លួន",
+        "MOVES.Roll": "ក្រឡេងខ្លួន",
+        "MOVES.XClapSide": "ទេះដៃ",
+        "MOVES.ClapHigh": "ទេះដៃខ្ពស់",
+        "MOVES.Dab": "",
+        "MOVES.XFever": "ឌីស្កូ",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "ទម្លាក់ (Drop)",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "ស្រស់ស្រាយ",
+        "MOVES.Clown": "",
+        "MOVES.XHeadHips": "",
+        "MOVES.XHop": "លោត",
+        "MOVES.XHighKick": "ទាត់",
+        "MOVES.XKnee": "ឡើកជង្គុង",
+        "MOVES.XKneel": "",
+        "MOVES.XOle": "",
+        "MOVES.XArmsSide": "",
+        "MOVES.XSlide": "",
+        "MOVES.Kick": "ផ្កាយ",
+        "MOVES.XArmsUp": "ឡើងដៃទៅលើ",
+        "MOVES.ThisOrThat": "នេះ ឬនោះ",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "គ្មាន"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_doMoveLR": {
+    "text": "{SPRITE} ធ្វើ {MOVE} {DIR} ម្ដង",
+    "options": {
+      "MOVE": {
+        "\"rand\"": "ចៃដន្យ",
+        "MOVES.XBend": "ពត់ខ្លួន",
+        "MOVES.Roll": "ក្រឡេងខ្លួន",
+        "MOVES.XClapSide": "ទេះដៃ",
+        "MOVES.ClapHigh": "ទេះដៃខ្ពស់",
+        "MOVES.Dab": "",
+        "MOVES.XFever": "ឌីស្កូ",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "ទម្លាក់ (Drop)",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "ស្រស់ស្រាយ",
+        "MOVES.Clown": "",
+        "MOVES.XHeadHips": "",
+        "MOVES.XHop": "លោត",
+        "MOVES.XHighKick": "ទាត់",
+        "MOVES.XKnee": "ឡើកជង្គុង",
+        "MOVES.XKneel": "",
+        "MOVES.XOle": "",
+        "MOVES.XArmsSide": "",
+        "MOVES.XSlide": "",
+        "MOVES.Kick": "ផ្កាយ",
+        "MOVES.XArmsUp": "ឡើងដៃទៅលើ",
+        "MOVES.ThisOrThat": "នេះ ឬនោះ",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "គ្មាន"
+      },
+      "DIR": {
+        "-1": "",
+        "1": ""
+      }
+    }
+  },
+  "Dancelab_everySeconds": {
+    "text": "ធ្វើឡើងវិញ រៀងរាល់ {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "រង្វាស់",
+        "\"seconds\"": "វិ​នាទី"
+      }
+    }
+  },
+  "Dancelab_getEnergy": {
+    "text": "",
+    "options": {
+      "RANGE": {
+        "\"low\"": "សម្លេងទាប (bass)",
+        "\"mid\"": "សម្លេងកណ្ដាល (mid)",
+        "\"high\"": "សម្លេងខ្ពស់ (treble)"
+      }
+    }
+  },
+  "Dancelab_getTime": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"measures\"": "រង្វាស់",
+        "\"seconds\"": "វិ​នាទី"
+      }
+    }
+  },
+  "Dancelab_ifDanceIs": {
+    "text": "",
+    "options": {
+      "DANCE": {
+        "MOVES.ClapHigh": "ទេះដៃខ្ពស់",
+        "MOVES.Clown": "",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "ទម្លាក់ (Drop)",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "ស្រស់ស្រាយ",
+        "MOVES.Roll": "ក្រឡេងខ្លួន",
+        "MOVES.Kick": "ផ្កាយ",
+        "MOVES.ThisOrThat": "នេះ ឬនោះ",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "គ្មាន"
+      }
+    }
+  },
+  "Dancelab_jumpTo": {
+    "text": "{SPRITE} លោត​ទៅ {LOCATION}",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "ខាងលើ",
+        "{x: 200, y: 300}": "បាតក្រោម",
+        "{x: 100, y: 200}": "ឆ្វេង",
+        "{x: 300, y: 200}": "ស្តាំ",
+        "{x: 200, y: 200}": "កណ្ដាល",
+        "{x: 100, y: 100}": "ឆ្វេងខាងលើ",
+        "{x: 300, y: 100}": "ខាងលើស្ដាំ",
+        "{x: 100, y: 300}": "បាតក្រោមខាងឆ្វេង",
+        "{x: 300, y: 300}": "បាតក្រោមខាងស្ដាំ",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "ចៃដន្យ (ឆ្លាស់)"
+      }
+    }
+  },
+  "Dancelab_jumpToEach": {
+    "text": "លោត {GROUP} ទៅ {LOCATION}",
+    "options": {
+      "GROUP": {
+        "sprites": "ទាំងអស់",
+        "\"ALIEN\"": "មនុស្សភពក្រៅ",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "មនុស្សយន្ត",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះមានស្ដែង"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "ខាងលើ",
+        "{x: 200, y: 300}": "បាតក្រោម",
+        "{x: 100, y: 200}": "ឆ្វេង",
+        "{x: 300, y: 200}": "ស្តាំ",
+        "{x: 200, y: 200}": "កណ្ដាល",
+        "{x: 100, y: 100}": "ឆ្វេងខាងលើ",
+        "{x: 300, y: 100}": "ខាងលើស្ដាំ",
+        "{x: 100, y: 300}": "បាតក្រោមខាងឆ្វេង",
+        "{x: 300, y: 300}": "បាតក្រោមខាងស្ដាំ",
+        "{x: randomNumber(60, 340), y: randomNumber(60, 340)}": "ចៃដន្យ (ឆ្លាស់)"
+      }
+    }
+  },
+  "Dancelab_layoutSprites": {
+    "text": "ប្លង់រាំ {GROUP} ជា {FORMAT}",
+    "options": {
+      "GROUP": {
+        "sprites": "ទាំងអស់",
+        "\"ALIEN\"": "មនុស្សភពក្រៅ",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "មនុស្សយន្ត",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះមានស្ដែង"
+      },
+      "FORMAT": {
+        "\"border\"": "នៅគេម",
+        "\"inner\"": "ខាងក្នុង ការ៉េ",
+        "\"diamond\"": "គ្រាប់ពេជ្រ",
+        "\"circle\"": "រង្វង់",
+        "\"grid\"": "ក្រឡាចត្រង្គ",
+        "\"top\"": "ជួរខាងលើ",
+        "\"row\"": "ជួរ",
+        "\"bottom\"": "ជួរខាងក្រោម",
+        "\"left\"": "ជួរឈរខាងឆ្វេង",
+        "\"column\"": "ជួរឈរ",
+        "\"right\"": "ជួរឈរខាងស្ដាំ",
+        "\"x\"": "ខ្វែង",
+        "\"plus\"": "សញ្ញាបូក",
+        "\"spiral\"": "រាងគូទខ្យង",
+        "\"infinity\"": "បន្ទាត់គ្មានកំណត់",
+        "\"random\"": "ចៃដន្យ (ឆ្លាស់)"
+      }
+    }
+  },
+  "Dancelab_makeAnonymousDanceSprite": {
+    "text": "បង្កើតថ្មី  {COSTUME} នៅ {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "មនុស្សក្រៅភព",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "ឆ្កែ",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះដុះស្នែង"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "ខាងលើ",
+        "{x: 200, y: 300}": "បាតក្រោម",
+        "{x: 100, y: 200}": "ឆ្វេង",
+        "{x: 300, y: 200}": "ស្តាំ",
+        "{x: 200, y: 200}": "កណ្ដាល",
+        "{x: 100, y: 100}": "ឆ្វេងខាងលើ",
+        "{x: 300, y: 100}": "ខាងលើស្ដាំ",
+        "{x: 100, y: 300}": "បាតក្រោមខាងឆ្វេង",
+        "{x: 300, y: 300}": "បាតក្រោមខាងស្ដាំ",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "ចៃដន្យ (ឆ្លាស់)"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSprite": {
+    "text": "បង្កើតថ្មី  {COSTUME}\nហៅ {NAME} នៅ {LOCATION}",
+    "options": {
+      "COSTUME": {
+        "\"ALIEN\"": "មនុស្សក្រៅភព",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "ឆ្កែ",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "robot",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះដុះស្នែង"
+      },
+      "LOCATION": {
+        "{x: 200, y: 100}": "ខាងលើ",
+        "{x: 200, y: 300}": "បាតក្រោម",
+        "{x: 100, y: 200}": "ឆ្វេង",
+        "{x: 300, y: 200}": "ស្តាំ",
+        "{x: 200, y: 200}": "កណ្ដាល",
+        "{x: 100, y: 100}": "ឆ្វេងខាងលើ",
+        "{x: 300, y: 100}": "ខាងលើស្ដាំ",
+        "{x: 100, y: 300}": "បាតក្រោមខាងឆ្វេង",
+        "{x: 300, y: 300}": "បាតក្រោមខាងស្ដាំ",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "ចៃដន្យ (ឆ្លាស់)"
+      }
+    }
+  },
+  "Dancelab_makeNewDanceSpriteGroup": {
+    "text": "បង្កើត {N} ថ្មី {COSTUME} នៅក្នុងរាង {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "",
+        "3": "",
+        "4": "",
+        "5": "",
+        "6": "",
+        "7": "",
+        "8": "",
+        "9": "",
+        "10": "",
+        "11": "",
+        "12": "",
+        "13": "",
+        "14": "",
+        "15": "",
+        "16": "",
+        "17": "",
+        "18": "",
+        "19": "",
+        "20": "",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"ALIEN\"": "មនុស្សភពក្រៅ",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "មនុស្សយន្ត",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះមានស្ដែង"
+      },
+      "LAYOUT": {
+        "\"border\"": "នៅគេម",
+        "\"inner\"": "ខាងក្នុង ការ៉េ",
+        "\"diamond\"": "គ្រាប់ពេជ្រ",
+        "\"circle\"": "រង្វង់",
+        "\"grid\"": "ក្រឡាចត្រង្គ",
+        "\"top\"": "ជួរខាងលើ",
+        "\"row\"": "ជួរ",
+        "\"bottom\"": "ជួរខាងក្រោម",
+        "\"left\"": "ជួរឈរខាងឆ្វេង",
+        "\"column\"": "ជួរឈរ",
+        "\"right\"": "ជួរឈរខាងស្ដាំ",
+        "\"x\"": "ខ្វែង",
+        "\"plus\"": "សញ្ញាបូក",
+        "\"spiral\"": "រាងគូទខ្យង",
+        "\"infinity\"": "បន្ទាត់គ្មានកំណត់",
+        "\"random\"": "ចៃដន្យ (ឆ្លាស់)"
+      }
+    }
+  },
+  "Dancelab_mixColors": {
+    "text": "លាយ {COLOR1} និង {COLOR2}"
+  },
+  "Dancelab_randomColor": {
+    "text": "ពណ៌​ព្រាវ"
+  },
+  "Dancelab_setBackground": {
+    "text": "កំណត់ពណ៌ផ្ទៃខាងក្រោយ {COLOR}"
+  },
+  "Dancelab_setBackgroundEffect": {
+    "text": "កំណត់ផ្ទៃខាងក្រោយ\n{EFFECT} {PALETTE}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "គ្មាន",
+        "['circles','color_cycle', 'diamonds', 'disco_ball', 'fireworks', 'swirl', 'kaleidoscope', 'lasers', 'splatter', 'rainbow', 'snowflakes', 'text', 'galaxy', 'sparkles', 'spiral', 'disco', 'stars'][randomInt(0,16)]": "ចៃដន្យ",
+        "\"circles\"": "រង្វង់",
+        "\"color_cycle\"": "ពណ៌",
+        "\"diamonds\"": "ពេជ្រ",
+        "\"disco_ball\"": "បាល់ឌីស្កូ",
+        "\"fireworks\"": "កាំជ្រួច",
+        "\"swirl\"": "",
+        "\"kaleidoscope\"": "",
+        "\"lasers\"": "",
+        "\"splatter\"": "",
+        "\"rainbow\"": "",
+        "\"snowflakes\"": "ព្រិល",
+        "\"text\"": "ឈ្មោះបទចម្រៀង",
+        "\"galaxy\"": "space key",
+        "\"sparkles\"": "ផ្កាភ្លើង",
+        "\"spiral\"": "រាងគូទខ្យង",
+        "\"disco\"": "ការ៉េ",
+        "\"stars\"": "ផ្កាយ"
+      },
+      "PALETTE": {
+        "\"rave\"": "ខ្មៅ និងស",
+        "\"cool\"": "ត្រជាក់",
+        "\"electronic\"": "អេឡិចត្រូនិក",
+        "\"iceCream\"": "ការ៉េម",
+        "\"default\"": "ពន្លឺ",
+        "\"neon\"": "អ៊ីយូន (Neon)",
+        "\"tropical\"": "ត្រូពិច",
+        "\"vintage\"": "",
+        "\"warm\"": "កក់ក្តៅ"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPalette": {
+    "text": "កំណត់ផ្ទៃខាងក្រោយ\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "គ្មាន",
+        "\"rand\"": "ចៃដន្យ",
+        "\"circles\"": "រង្វង់",
+        "\"quads\"": "មុំ",
+        "\"color_cycle\"": "ពណ៌",
+        "\"diamonds\"": "ពេជ្រ",
+        "\"disco_ball\"": "បាល់ឌីស្កូ",
+        "\"fireworks\"": "កាំជ្រួច",
+        "\"flowers\"": "ផ្កា",
+        "\"growing_stars\"": "ផ្កាយកុំពុងរីកមាឌ",
+        "\"higher_power\"": "ថាមពល",
+        "\"swirl\"": "",
+        "\"kaleidoscope\"": "",
+        "\"lasers\"": "",
+        "\"splatter\"": "",
+        "\"rainbow\"": "",
+        "\"ripples_random\"": "ដំណក់រលកឥន្ទធនូ",
+        "\"ripples\"": "រលកកណ្ដាល",
+        "\"snowflakes\"": "ព្រិល",
+        "\"text\"": "ឈ្មោះបទចម្រៀង",
+        "\"squiggles\"": "",
+        "\"galaxy\"": "space key",
+        "\"sparkles\"": "ផ្កាភ្លើង",
+        "\"spiral\"": "រាងគូទខ្យង",
+        "\"disco\"": "ការ៉េ",
+        "\"stars\"": "ផ្កាយ",
+        "\"music_wave\"": "សញ្ញារលកតន្ត្រី"
+      },
+      "PALETTE": {
+        "\"rave\"": "ខ្មៅ និងស",
+        "\"cool\"": "ត្រជាក់",
+        "\"electronic\"": "អេឡិចត្រូនិក",
+        "\"iceCream\"": "ការ៉េម",
+        "\"default\"": "ពន្លឺ",
+        "\"neon\"": "អ៊ីយូន (Neon)",
+        "\"tropical\"": "ត្រូពិច",
+        "\"vintage\"": "",
+        "\"warm\"": "កក់ក្តៅ"
+      }
+    }
+  },
+  "Dancelab_setBackgroundEffectWithPaletteAI": {
+    "text": "កំណត់ផ្ទៃខាងក្រោយ\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "គ្មាន",
+        "\"rand\"": "ចៃដន្យ",
+        "\"quads\"": "មុំ",
+        "\"blooming_petals\"": "",
+        "\"circles\"": "រង្វង់",
+        "\"clouds\"": "",
+        "\"color_cycle\"": "ពណ៌",
+        "\"diamonds\"": "ពេជ្រ",
+        "\"disco_ball\"": "បាល់ឌីស្កូ",
+        "\"fireworks\"": "កាំជ្រួច",
+        "\"flowers\"": "ផ្កា",
+        "\"frosted_grid\"": "",
+        "\"growing_stars\"": "ផ្កាយកុំពុងរីកមាឌ",
+        "\"higher_power\"": "ថាមពល",
+        "\"swirl\"": "",
+        "\"kaleidoscope\"": "",
+        "\"lasers\"": "",
+        "\"splatter\"": "",
+        "\"rainbow\"": "",
+        "\"ripples_random\"": "ដំណក់រលកឥន្ទធនូ",
+        "\"ripples\"": "រលកកណ្ដាល",
+        "\"snowflakes\"": "ព្រិល",
+        "\"text\"": "ឈ្មោះបទចម្រៀង",
+        "\"galaxy\"": "space key",
+        "\"sparkles\"": "ផ្កាភ្លើង",
+        "\"spiral\"": "រាងគូទខ្យង",
+        "\"disco\"": "ការ៉េ",
+        "\"squiggles\"": "",
+        "\"starburst\"": "ផ្កាយផ្ទុះចេញ",
+        "\"stars\"": "ផ្កាយ",
+        "\"music_wave\"": "សញ្ញារលកតន្ត្រី"
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"rave\"": "ខ្មៅ និងស",
+        "\"cool\"": "ត្រជាក់",
+        "\"electronic\"": "អេឡិចត្រូនិក",
+        "\"grayscale\"": "",
+        "\"iceCream\"": "ការ៉េម",
+        "\"default\"": "ពន្លឺ",
+        "\"neon\"": "អ៊ីយូន (Neon)",
+        "\"ocean\"": "",
+        "\"rainbow\"": "",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"tropical\"": "ត្រូពិច",
+        "\"twinkling\"": "",
+        "\"vintage\"": "",
+        "\"warm\"": "កក់ក្តៅ",
+        "\"winter\"": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeed": {
+    "text": "កំណត់ {SPRITE} ល្បឿនរាំទៅ {SPEED}",
+    "options": {
+      "SPEED": {
+        "4": "",
+        "2": "លឿន",
+        "1": "ធម្មតា",
+        "0.5": "",
+        "0.25": ""
+      }
+    }
+  },
+  "Dancelab_setDanceSpeedEach": {
+    "text": "កំណត់ {GROUP} ល្បឿនរាំទៅ {SPEED}",
+    "options": {
+      "GROUP": {
+        "sprites": "ទាំងអស់",
+        "\"ALIEN\"": "មនុស្សភពក្រៅ",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "មនុស្សយន្ត",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះមានស្ដែង"
+      },
+      "SPEED": {
+        "4": "",
+        "2": "លឿន",
+        "1": "ធម្មតា",
+        "0.5": "",
+        "0.25": ""
+      }
+    }
+  },
+  "Dancelab_setForegroundEffect": {
+    "text": "កំណត់ផ្ទៃខាងមុខ {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "គ្មាន",
+        "['bubbles', 'confetti', 'hearts_red', 'music_notes', 'pineapples', 'pizzas', 'smiling_poop', 'rain', 'floating_rainbows', 'smile_face', 'spotlight', 'color_lights', 'raining_tacos'][randomInt(0,12)]": "ចៃដន្យ",
+        "\"bubbles\"": "ពពុះ",
+        "\"confetti\"": "ក្រដាស់ធ្លាក់ជម្រុះពណ៍",
+        "\"hearts_red\"": "បេះដូង",
+        "\"music_notes\"": "សញ្ញាភ្លេង",
+        "\"pineapples\"": "ផ្លែម្នាស់",
+        "\"pizzas\"": "ភីហ្សា",
+        "\"smiling_poop\"": "លាមក",
+        "\"rain\"": "ភ្លៀង",
+        "\"floating_rainbows\"": "ឥន្ទធនូ",
+        "\"smile_face\"": "ស្នាមញញឹម",
+        "\"spotlight\"": "ពន្លឺបញ្ជាំង",
+        "\"color_lights\"": "ភ្លើងហ្វាឆាក",
+        "\"raining_tacos\"": ""
+      }
+    }
+  },
+  "Dancelab_setForegroundEffectExtended": {
+    "text": "កំណត់ផ្ទៃខាងមុខ {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "គ្មាន",
+        "\"rand\"": "ចៃដន្យ",
+        "\"bubbles\"": "ពពុះ",
+        "\"hearts_colorful\"": "បេះដូងចម្រុះពណ៌",
+        "\"confetti\"": "ក្រដាស់ធ្លាក់ជម្រុះពណ៍",
+        "\"emojis\"": "សញ្ញាអារម្មណ៍",
+        "\"hearts_red\"": "បេះដូង",
+        "\"music_notes\"": "សញ្ញាភ្លេង",
+        "\"paint_drip\"": "ដំណក់ថ្នាំលាប",
+        "\"pineapples\"": "ផ្លែម្នាស់",
+        "\"pizzas\"": "ភីហ្សា",
+        "\"smiling_poop\"": "លាមក",
+        "\"rain\"": "ភ្លៀង",
+        "\"floating_rainbows\"": "ឥន្ទធនូ",
+        "\"smile_face\"": "ស្នាមញញឹម",
+        "\"spotlight\"": "ពន្លឺបញ្ជាំង",
+        "\"color_lights\"": "ភ្លើងហ្វាឆាក",
+        "\"exploding_stars\"": "ផ្កាយផ្ទុះចេញ",
+        "\"raining_tacos\"": ""
+      }
+    }
+  },
+  "Dancelab_setGeneratedDancer": {
+    "text": "",
+    "options": {
+      "NAME": {
+        "\"roll\"": "ក្រឡេងខ្លួន",
+        "\"clap_high\"": "ទេះដៃខ្ពស់",
+        "\"dab\"": "",
+        "\"double_jam\"": "",
+        "\"drop\"": "ទម្លាក់ (Drop)",
+        "\"floss\"": "",
+        "\"fresh\"": "ស្រស់ស្រាយ",
+        "\"clown\"": "",
+        "\"kick\"": "ផ្កាយ",
+        "\"this_or_that\"": "នេះ ឬនោះ",
+        "\"thriller\"": "",
+        "\"rest\"": "គ្មាន"
+      }
+    }
+  },
+  "Dancelab_setProp": {
+    "text": "កំណត់ {SPRITE} {PROPERTY} ទៅជា {VAL} ",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"width\"": "ទទឹង",
+        "\"height\"": "កម្ពស់",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "ទីតាំងផ្ដេក",
+        "\"y\"": "ទីតាំងបញ្ឈរ"
+      }
+    }
+  },
+  "Dancelab_setPropEach": {
+    "text": "កំណត់ {GROUP} {PROPERTY} ទៅ {VAL}",
+    "options": {
+      "GROUP": {
+        "sprites": "ទាំងអស់",
+        "\"ALIEN\"": "មនុស្សភពក្រៅ",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "មនុស្សយន្ត",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះមានស្ដែង"
+      },
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"width\"": "ទទឹង",
+        "\"height\"": "កម្ពស់",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "ទីតាំងផ្ដេក",
+        "\"y\"": "ទីតាំងបញ្ឈរ",
+        "\"tint\"": "ពណ៍"
+      }
+    }
+  },
+  "Dancelab_setPropRandom": {
+    "text": "ដូរដោយចៃដន្យ  {SPRITE} {PROPERTY}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"width\"": "ទទឹង",
+        "\"height\"": "កម្ពស់",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "ទីតាំងផ្ដេក",
+        "\"y\"": "ទីតាំងបញ្ឈរ",
+        "\"tint\"": "ពណ៍"
+      }
+    }
+  },
+  "Dancelab_setPropRandomEach": {
+    "text": "ដូរដោយចៃដន្យ {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "sprites": "ទាំងអស់",
+        "\"ALIEN\"": "មនុស្សភពក្រៅ",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "មនុស្សយន្ត",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះមានស្ដែង"
+      },
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"width\"": "ទទឹង",
+        "\"height\"": "កម្ពស់",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "ទីតាំងផ្ដេក",
+        "\"y\"": "ទីតាំងបញ្ឈរ",
+        "\"tint\"": "ពណ៍"
+      }
+    }
+  },
+  "Dancelab_setTint": {
+    "text": "កំណត់ពណ៌ {SPRITE} ទៅ {VAL}"
+  },
+  "Dancelab_setTintEach": {
+    "text": "កំណត់ពណ៌ {THIS} ទៅ {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "ទាំងអស់",
+        "\"ALIEN\"": "មនុស្សភពក្រៅ",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "មនុស្សយន្ត",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះមានស្ដែង"
+      }
+    }
+  },
+  "Dancelab_setTintEachInline": {
+    "text": "កំណត់ពណ៌ {THIS} ទៅ {VAL}",
+    "options": {
+      "THIS": {
+        "sprites": "ទាំងអស់",
+        "\"ALIEN\"": "មនុស្សភពក្រៅ",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "មនុស្សយន្ត",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះមានស្ដែង"
+      }
+    }
+  },
+  "Dancelab_setTintInline": {
+    "text": "កំណត់ពណ៌ {SPRITE} ទៅ {VAL}"
+  },
+  "Dancelab_setVisible": {
+    "text": "កំណត់ភាពមើលឃើញ {SPRITE} ទៅ {VISIBILITY}",
+    "options": {
+      "VISIBILITY": {
+        "true": "​មើលឃើញ",
+        "false": "មើលមិនឃើញ"
+      }
+    }
+  },
+  "Dancelab_setVisibleEach": {
+    "text": "កំណត់ភាពមើលឃើញ {THIS} ទៅ {VISIBILITY}",
+    "options": {
+      "THIS": {
+        "sprites": "ទាំងអស់",
+        "\"ALIEN\"": "មនុស្សភពក្រៅ",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "មនុស្សយន្ត",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះមានស្ដែង"
+      },
+      "VISIBILITY": {
+        "true": "​មើលឃើញ",
+        "false": "មើលមិនឃើញ"
+      }
+    }
+  },
+  "Dancelab_startMapping": {
+    "text": "{SPRITE} ចាប់ផ្ដើម {PROPERTY} តាម {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"width\"": "ទទឹង",
+        "\"height\"": "កម្ពស់",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "ទីតាំងផ្ដេក",
+        "\"y\"": "ទីតាំងបញ្ឈរ",
+        "\"tint\"": "ពណ៍"
+      },
+      "RANGE": {
+        "\"bass\"": "សម្លេងទាប (bass)",
+        "\"mid\"": "សម្លេងកណ្ដាល (mid)",
+        "\"treble\"": "សម្លេងខ្ពស់ (treble)"
+      }
+    }
+  },
+  "Dancelab_startMappingEach": {
+    "text": "{GROUP} ចាប់ផ្ដើម {PROPERTY} តាម {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "ទាំងអស់",
+        "\"ALIEN\"": "មនុស្សភពក្រៅ",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "មនុស្សយន្ត",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះមានស្ដែង"
+      },
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"width\"": "ទទឹង",
+        "\"height\"": "កម្ពស់",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "ទីតាំងផ្ដេក",
+        "\"y\"": "ទីតាំងបញ្ឈរ",
+        "\"tint\"": "ពណ៍"
+      },
+      "RANGE": {
+        "\"bass\"": "សម្លេងទាប (bass)",
+        "\"mid\"": "សម្លេងកណ្ដាល (mid)",
+        "\"treble\"": "សម្លេងខ្ពស់ (treble)"
+      }
+    }
+  },
+  "Dancelab_stopMapping": {
+    "text": "{SPRITE} ឈប់ {PROPERTY} តាម {RANGE}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"width\"": "ទទឹង",
+        "\"height\"": "កម្ពស់",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "ទីតាំងផ្ដេក",
+        "\"y\"": "ទីតាំងបញ្ឈរ",
+        "\"direction\"": "",
+        "\"tint\"": "ពណ៍"
+      },
+      "RANGE": {
+        "\"bass\"": "សម្លេងទាប (bass)",
+        "\"mid\"": "សម្លេងកណ្ដាល (mid)",
+        "\"treble\"": "សម្លេងខ្ពស់ (treble)"
+      }
+    }
+  },
+  "Dancelab_stopMappingEach": {
+    "text": "{GROUP} ឈប់ {PROPERTY} តាម​ {RANGE}",
+    "options": {
+      "GROUP": {
+        "sprites": "ទាំងអស់",
+        "\"ALIEN\"": "មនុស្សភពក្រៅ",
+        "\"BEAR\"": "ខ្លាឃ្មុំ",
+        "\"CAT\"": "ឆ្មា",
+        "\"DOG\"": "",
+        "\"DUCK\"": "ទា",
+        "\"FROG\"": "កង្កែប",
+        "\"MOOSE\"": "",
+        "\"PINEAPPLE\"": "ផ្លែម្នាស់",
+        "\"ROBOT\"": "មនុស្សយន្ត",
+        "\"SHARK\"": "ត្រីឆ្លាម",
+        "\"SLOTH\"": "ស្លូត (sloth)",
+        "\"UNICORN\"": "សេះមានស្ដែង"
+      },
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"width\"": "ទទឹង",
+        "\"height\"": "កម្ពស់",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "ទីតាំងផ្ដេក",
+        "\"y\"": "ទីតាំងបញ្ឈរ",
+        "\"direction\"": "",
+        "\"tint\"": "ពណ៍"
+      },
+      "RANGE": {
+        "\"bass\"": "សម្លេងទាប (bass)",
+        "\"mid\"": "សម្លេងកណ្ដាល (mid)",
+        "\"treble\"": "សម្លេងខ្ពស់ (treble)"
+      }
+    }
+  },
+  "Dancelab_translateStrings": {
+    "text": "",
+    "options": {
+      "STRING": {
+        "\"music_wave\"": "សញ្ញារលកតន្ត្រី",
+        "\"ripples\"": "រលកកណ្ដាល",
+        "\"ripples_random\"": "ដំណក់រលកឥន្ទធនូ",
+        "\"quads\"": "មុំ",
+        "\"flowers\"": "ផ្កា",
+        "\"popsicles\"": "",
+        "\"squiggles\"": "",
+        "\"growing_stars\"": "ផ្កាយកុំពុងរីកមាឌ",
+        "\"emojis\"": "សញ្ញាអារម្មណ៍",
+        "\"hearts_colorful\"": "បេះដូង",
+        "\"paint_drio\"": "ដំណក់ថ្នាំលាប",
+        "\"exploding_stars\"": "ផ្កាយផ្ទុះចេញ",
+        "\"row_top\"": "ជួរខាងលើ",
+        "\"row_bottom\"": "ជួរខាងក្រោម",
+        "\"column_left\"": "ជួរឈរខាងឆ្វេង",
+        "\"column_right\"": "ជួរឈរខាងស្ដាំ",
+        "\"diamond\"": "គ្រាប់ពេជ្រ",
+        "\"mural\"": "",
+        "\"safari\"": "",
+        "\"network\"": "",
+        "\"highway\"": "",
+        "\"stream\"": "",
+        "\"tile\"": "",
+        "\"shadow\"": "",
+        "\"s\"": "",
+        "\"t\"": "",
+        "\"u\"": "",
+        "\"v\"": "",
+        "\"w\"": "",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "",
+        "\"0\"": "",
+        "\"1\"": "",
+        "\"2\"": "",
+        "\"3\"": "",
+        "\"4\"": "",
+        "\"5\"": "",
+        "\"6\"": "",
+        "\"7\"": "",
+        "\"8\"": "",
+        "\"9\"": ""
+      }
+    }
+  },
+  "Dancelab_whenKey": {
+    "text": "នៅពេល {KEY} បានចុច",
+    "options": {
+      "KEY": {
+        "\"up\"": "ឡើង",
+        "\"left\"": "ឆ្វេង",
+        "\"down\"": "ចុះ",
+        "\"right\"": "ស្តាំ",
+        "\"space\"": "space key",
+        "\"enter\"": "",
+        "\"a\"": "",
+        "\"b\"": "",
+        "\"c\"": "",
+        "\"d\"": "",
+        "\"e\"": "",
+        "\"f\"": "",
+        "\"g\"": "",
+        "\"h\"": "",
+        "\"i\"": "",
+        "\"j\"": "",
+        "\"k\"": "",
+        "\"l\"": "",
+        "\"m\"": "",
+        "\"n\"": "",
+        "\"o\"": "",
+        "\"p\"": "",
+        "\"q\"": "",
+        "\"r\"": "",
+        "\"s\"": "",
+        "\"t\"": "",
+        "\"u\"": "",
+        "\"v\"": "",
+        "\"w\"": "",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": "",
+        "\"0\"": "",
+        "\"1\"": "",
+        "\"2\"": "",
+        "\"3\"": "",
+        "\"4\"": "",
+        "\"5\"": "",
+        "\"6\"": "",
+        "\"7\"": "",
+        "\"8\"": "",
+        "\"9\"": ""
+      }
+    }
+  },
+  "Dancelab_whenPeak": {
+    "text": "នៅពេល {RANGE} ខ្ពស់បំផុត",
+    "options": {
+      "RANGE": {
+        "0": "សម្លេងទាប (bass)",
+        "1": "សម្លេងកណ្ដាល (mid)",
+        "2": "សម្លេងខ្ពស់ (treble)"
+      }
+    }
+  },
+  "Dancelab_whenSetup": {
+    "text": "នៅពេលដំណើរការ"
+  },
+  "Dancelab_whenSetup2": {
+    "text": "នៅពេលដំណើរការ"
+  },
+  "Dancelab_whenSetupSong": {
+    "text": "",
+    "options": {
+      "SONG": {
+        "\"macklemore90\"": "",
+        "\"hammer\"": "",
+        "\"peas\"": ""
+      }
+    }
+  },
+  "DansBlocks_borderGPT": {
+    "text": ""
+  },
+  "DansBlocks_getMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_gravity_test": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(fall_gravity_behavior, [])": ""
+      }
+    }
+  },
+  "DansBlocks_jump_gravity": {
+    "text": ""
+  },
+  "DansBlocks_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "",
+        "\"confetti\"": "",
+        "\"hearts\"": "បេះដូង",
+        "\"emojis\"": "",
+        "\"rain\"": "ភ្លៀង",
+        "\"starburst\"": "ផ្កាយផ្ទុះចេញ",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "DansBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "DansBlocks_testRectangle": {
+    "text": ""
+  },
+  "DansBlocks_testShowVariable": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"large\"": "",
+        "\"small\"": ""
+      },
+      "COLOR": {
+        "\"blue\"": "ពណ៌​ខៀវ",
+        "\"red\"": "ពណ៌ក្រហម"
+      }
+    }
+  },
+  "FunctionBlocks_addEightBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFiveBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addFourBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addNineBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addOneBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSevenBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addSixBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addThreeBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_addTwoBlock": {
+    "text": ""
+  },
+  "FunctionBlocks_communicate": {
+    "text": ""
+  },
+  "FunctionBlocks_makeManipulative2": {
+    "text": "បង្កើត​ {NUM} ថ្មី {ANIMATION_NAME} sprites {BEHAVIOR}"
+  },
+  "FunctionBlocks_representManipulative": {
+    "text": ""
+  },
+  "FunctionBlocks_representManipulative_test": {
+    "text": ""
+  },
+  "FunctionBlocks_spriteSayVar": {
+    "text": "{SPRITE}និយាយ{TEXT1}"
+  },
+  "GameDev_collide": {
+    "text": "",
+    "options": {
+      "INTERACTION": {
+        "\"bounceOff\"": "",
+        "\"bounce\"": "",
+        "\"collide\"": "",
+        "\"displace\"": ""
+      }
+    }
+  },
+  "GameDev_getVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_gravity": {
+    "text": "",
+    "options": {
+      "VELOCITY": {
+        "-0.25": "",
+        "-0.5": "មធ្យម",
+        "-1": ""
+      }
+    }
+  },
+  "GameDev_playSoundOptions": {
+    "text": "លេងសំឡេង {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "",
+        "'sound://category_collect/clicky_crunch.mp3'": "ខាំ",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "",
+        "'sound://category_digital/jump_7.mp3'": "លោត",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": ""
+      }
+    }
+  },
+  "GameDev_playerJump": {
+    "text": "",
+    "options": {
+      "STRENGTH": {
+        "10": "",
+        "13": "មធ្យម",
+        "17": ""
+      }
+    }
+  },
+  "GameDev_removeGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "អ្នកលេង",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setGroup": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "អ្នកលេង",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "GameDev_setVelocity": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"velocityX\"": "",
+        "\"velocityY\"": ""
+      }
+    }
+  },
+  "GameDev_spriteType": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "\"players\"": "អ្នកលេង",
+        "\"walls\"": ""
+      }
+    }
+  },
+  "gamelab_addBehaviorSimple": {
+    "text": "sprite {SPRITE} ចាប់ផ្តើម {BEHAVIOR}"
+  },
+  "gamelab_addTarget": {
+    "text": "",
+    "options": {
+      "OPT": {
+        "\"follow\"": "",
+        "\"avoid\"": ""
+      }
+    }
+  },
+  "gamelab_allSpritesWithAnimation": {
+    "text": ""
+  },
+  "gamelab_atTime": {
+    "text": "នៅ {N} {UNIT}",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "វិ​នាទី",
+        "\"frames\"": ""
+      }
+    }
+  },
+  "gamelab_avoidingTargets": {
+    "text": ""
+  },
+  "gamelab_beginCollectingData": {
+    "text": ""
+  },
+  "gamelab_behaviorPicker": {
+    "text": ""
+  },
+  "gamelab_bitmap": {
+    "text": ""
+  },
+  "gamelab_bounceOff": {
+    "text": ""
+  },
+  "gamelab_changePropBy": {
+    "text": "ផ្លាស់ប្តូរ {SPRITE} {PROPERTY} ទៅជា {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "គូល​x",
+        "\"y\"": "គូល​y",
+        "\"direction\"": "",
+        "\"speed\"": "ល្បឿន"
+      }
+    }
+  },
+  "gamelab_checkTouching": {
+    "text": "{CONDITION} {SPRITE1} ប៉ះ {SPRITE2}",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "នៅ​ពេល",
+        "\"while\"": "ខណៈពេល"
+      }
+    }
+  },
+  "gamelab_clickedOn": {
+    "text": "នៅពេល {SPRITE} ចុច"
+  },
+  "gamelab_clickedSpritePointer": {
+    "text": ""
+  },
+  "gamelab_collectibleBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "បង្វិលស្តាំ",
+        "new Behavior(spinning_left, [])": "បង្វិលឆ្វេង",
+        "new Behavior(fluttering, [])": "ញ័រ",
+        "new Behavior(jittering, [])": "ភ័យ",
+        "new Behavior(wobbling, [])": "អង្រួន",
+        "new Behavior(wandering, [])": "វង្វេង",
+        "new Behavior(patrolling, [])": "ដើរល្បាត",
+        "new Behavior(moving_west_and_looping, [])": "ផ្លាស់ទីទៅខាងលិច ហើយ looping",
+        "new Behavior(moving_east_and_looping, [])": "ផ្លាស់ទីទៅទិសខាងកើតនិងបង្វិលជុំ",
+        "new Behavior(moving_north_and_looping, [])": "ផ្លាស់ទីទៅខាងជើង ហើយ looping",
+        "new Behavior(moving_south_and_looping, [])": "ផ្លាស់ទីទៅខាងត្បូង ហើយ looping"
+      }
+    }
+  },
+  "gamelab_comment": {
+    "text": "កំណត់សម្គាល់: {COMMENT}"
+  },
+  "gamelab_costumeImage": {
+    "text": ""
+  },
+  "gamelab_countByAnimation": {
+    "text": ""
+  },
+  "gamelab_createNewSprite": {
+    "text": "បង្កើត sprite ថ្មី\n ហៅ {NAME} \n ជាមួយ costume {COSTUME} \n នៅ {LOCATION}"
+  },
+  "gamelab_destroy": {
+    "text": "ដកចេញ {THIS}"
+  },
+  "gamelab_draggable": {
+    "text": "អាចអូសបាន"
+  },
+  "gamelab_drawLine": {
+    "text": ""
+  },
+  "gamelab_edgesDisplace": {
+    "text": ""
+  },
+  "gamelab_everyInterval": {
+    "text": "ធ្វើឡើងវិញ រៀងរាល់ {N} {UNIT} ",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "វិ​នាទី",
+        "\"frames\"": ""
+      }
+    }
+  },
+  "gamelab_followingTargets": {
+    "text": ""
+  },
+  "gamelab_getAllSprites": {
+    "text": ""
+  },
+  "gamelab_getCostume": {
+    "text": ""
+  },
+  "gamelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "គូល​x",
+        "\"y\"": "គូល​y",
+        "\"direction\"": "",
+        "\"tint\"": "ពណ៍",
+        "\"speed\"": "ល្បឿន"
+      }
+    }
+  },
+  "gamelab_getThisSprite": {
+    "text": "",
+    "options": {
+      "CHOICE": {
+        "\"this\"": "",
+        "\"other\"": "ផ្សេងៗ"
+      }
+    }
+  },
+  "gamelab_getTime": {
+    "text": "",
+    "options": {
+      "UNIT": {
+        "\"seconds\"": "វិ​នាទី",
+        "\"frames\"": ""
+      }
+    }
+  },
+  "gamelab_glideTo": {
+    "text": ""
+  },
+  "gamelab_hideTitleScreen": {
+    "text": "លាក់ចំណងជើងនៅលើអេក្រង់"
+  },
+  "gamelab_hideVariable": {
+    "text": ""
+  },
+  "gamelab_ifVarEquals": {
+    "text": ""
+  },
+  "gamelab_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "1": "",
+        "2": "",
+        "3": "",
+        "4": "",
+        "5": "",
+        "6": "",
+        "7": "",
+        "8": "",
+        "9": "",
+        "10": ""
+      }
+    }
+  },
+  "gamelab_isCostumeEqual": {
+    "text": ""
+  },
+  "gamelab_isKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "ឡើង",
+        "\"down\"": "ចុះ",
+        "\"left\"": "ឆ្វេង",
+        "\"right\"": "ស្តាំ",
+        "\"space\"": "space key",
+        "\"a\"": "",
+        "\"b\"": "",
+        "\"c\"": "",
+        "\"d\"": "",
+        "\"e\"": "",
+        "\"f\"": "",
+        "\"g\"": "",
+        "\"h\"": "",
+        "\"i\"": "",
+        "\"j\"": "",
+        "\"k\"": "",
+        "\"l\"": "",
+        "\"m\"": "",
+        "\"n\"": "",
+        "\"o\"": "",
+        "\"p\"": "",
+        "\"q\"": "",
+        "\"r\"": "",
+        "\"s\"": "",
+        "\"t\"": "",
+        "\"u\"": "",
+        "\"v\"": "",
+        "\"w\"": "",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": ""
+      }
+    }
+  },
+  "gamelab_isTouchingEdges": {
+    "text": ""
+  },
+  "gamelab_isTouchingSprite": {
+    "text": ""
+  },
+  "gamelab_jumpTo": {
+    "text": "{SPRITE} លោត​ទៅ {LOCATION}"
+  },
+  "gamelab_keyPressed": {
+    "text": "{CONDITION} {KEY} បានចុច",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "នៅ​ពេល",
+        "\"while\"": "ខណៈពេល"
+      },
+      "KEY": {
+        "\"up\"": "ឡើង",
+        "\"down\"": "ចុះ",
+        "\"left\"": "ឆ្វេង",
+        "\"right\"": "ស្តាំ",
+        "\"space\"": "space key",
+        "\"a\"": "",
+        "\"b\"": "",
+        "\"c\"": "",
+        "\"d\"": "",
+        "\"e\"": "",
+        "\"f\"": "",
+        "\"g\"": "",
+        "\"h\"": "",
+        "\"i\"": "",
+        "\"j\"": "",
+        "\"k\"": "",
+        "\"l\"": "",
+        "\"m\"": "",
+        "\"n\"": "",
+        "\"o\"": "",
+        "\"p\"": "",
+        "\"q\"": "",
+        "\"r\"": "",
+        "\"s\"": "",
+        "\"t\"": "",
+        "\"u\"": "",
+        "\"v\"": "",
+        "\"w\"": "",
+        "\"x\"": "x",
+        "\"y\"": "y",
+        "\"z\"": ""
+      }
+    }
+  },
+  "gamelab_layoutGrid": {
+    "text": ""
+  },
+  "gamelab_layoutSprites": {
+    "text": "ប្លង់រាំ {GROUP} ជា {FORMAT}",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "នៅគេម",
+        "\"circle\"": "រង្វង់",
+        "\"grid\"": "ក្រឡាចត្រង្គ",
+        "\"top\"": "ជួរខាងលើ",
+        "\"row\"": "ជួរ",
+        "\"bottom\"": "ជួរខាងក្រោម",
+        "\"left\"": "ជួរឈរខាងឆ្វេង",
+        "\"column\"": "ជួរឈរ",
+        "\"right\"": "ជួរឈរខាងស្ដាំ"
+      }
+    }
+  },
+  "gamelab_locationAt": {
+    "text": ""
+  },
+  "gamelab_locationModifier": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "",
+        "\"East\"": "",
+        "\"South\"": "",
+        "\"West\"": ""
+      }
+    }
+  },
+  "gamelab_locationMouse": {
+    "text": "ទីតាំង ទស្សន៍ទ្រនិច"
+  },
+  "gamelab_locationOf": {
+    "text": ""
+  },
+  "gamelab_location_picker": {
+    "text": ""
+  },
+  "gamelab_makeBurst": {
+    "text": "បង្កើត {EFFECT} លម្អជាមួយ {NUM} {ANIMATION_NAME} sprites",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "",
+        "\"pop\"": "",
+        "\"rain\"": "ភ្លៀង",
+        "\"spiral\"": "រាងគូទខ្យង"
+      }
+    }
+  },
+  "gamelab_makeNewSpriteAnon": {
+    "text": "បង្កើត ថ្មី {ANIMATION_NAME} sprite នៅ {LOCATION}"
+  },
+  "gamelab_makeNewSpriteGroup": {
+    "text": "បង្កើត {N} ថ្មី {GROUP} នៅក្នុងរាង {FORMAT}",
+    "options": {
+      "FORMAT": {
+        "\"border\"": "នៅគេម",
+        "\"circle\"": "រង្វង់",
+        "\"grid\"": "ក្រឡាចត្រង្គ",
+        "\"top\"": "ជួរខាងលើ",
+        "\"row\"": "ជួរ",
+        "\"bottom\"": "ជួរខាងក្រោម",
+        "\"left\"": "ជួរឈរខាងឆ្វេង",
+        "\"column\"": "ជួរឈរ",
+        "\"right\"": "ជួរឈរខាងស្ដាំ"
+      }
+    }
+  },
+  "gamelab_makeNumSprites": {
+    "text": "បង្កើត​ {NUM} ថ្មី {ANIMATION_NAME} sprites"
+  },
+  "gamelab_makeNumSpritesNear": {
+    "text": "បង្កើត​ {NUM} ថ្មី {ANIMATION_NAME} sprites ក្បែ {LOCATION}"
+  },
+  "gamelab_makeProjectile": {
+    "text": "",
+    "options": {
+      "DIRECTION": {
+        "270": "ឡើង",
+        "90": "ចុះ",
+        "180": "ឆ្វេង",
+        "0": "ស្តាំ"
+      }
+    }
+  },
+  "gamelab_makeSpritesGrid": {
+    "text": ""
+  },
+  "gamelab_makeSpritesGridInput": {
+    "text": ""
+  },
+  "gamelab_makeSpritesWithSize": {
+    "text": "បង្កើត {NUM} ថ្មី {SIZE} {COSTUME} sprites",
+    "options": {
+      "SIZE": {
+        "100": "",
+        "50": "មធ្យម",
+        "30": ""
+      }
+    }
+  },
+  "gamelab_mirrorSprite": {
+    "text": "{SPRITE} ប្រឈមមុខ {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "ស្តាំ",
+        "\"left\"": "ឆ្វេង"
+      }
+    }
+  },
+  "gamelab_mouseLocation": {
+    "text": "ទីតាំង ទស្សន៍ទ្រនិច"
+  },
+  "gamelab_moveBackward": {
+    "text": "ផ្លាស់ទី {SPRITE} {DISTANCE} ភីកសែល ថយក្រោយ"
+  },
+  "gamelab_moveForward": {
+    "text": "ផ្លាស់ទី {SPRITE} {DISTANCE} ភីកសែល ទៅមុខ"
+  },
+  "gamelab_moveInDirection": {
+    "text": "ផ្លាស់ទី {SPRITE} {DISTANCE} ភីកសែល {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "",
+        "\"East\"": "",
+        "\"South\"": "",
+        "\"West\"": ""
+      }
+    }
+  },
+  "gamelab_moveToward": {
+    "text": "ផ្លាស់ទី {SPRITE} ភីកសែល {DISTANCE} ទៅកាន់ {TARGET}"
+  },
+  "gamelab_newSpritePointer": {
+    "text": ""
+  },
+  "gamelab_objectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_patrollingUpDown": {
+    "text": ""
+  },
+  "gamelab_playSound": {
+    "text": "លេងសំឡេង {SOUND}"
+  },
+  "gamelab_playSoundOptions": {
+    "text": "លេងសំឡេង {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_accent/puzzle_game_accent_a_01.mp3'": "",
+        "'sound://category_digital/boing_2.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_airy_1.mp3'": "",
+        "'sound://category_bell/vibrant_game_bell_twinkle_positive_touch_1.mp3'": "",
+        "'sound://category_app/app_button_1.mp3'": "",
+        "'sound://category_collect/clicky_crunch.mp3'": "ខាំ",
+        "'sound://category_swish/quick_swing.mp3'": "",
+        "'sound://category_nature/summer_night_loop.mp3'": "",
+        "'sound://category_background/ocean_waves.mp3'": "",
+        "'sound://category_nature/south_carolina_beach_ripple.mp3'": "",
+        "'sound://category_pop/bubble_pop_cluster_1.mp3'": "",
+        "'sound://category_animals/bear.mp3'": "ខ្លាឃ្មុំ",
+        "'sound://category_animals/cat.mp3'": "ឆ្មា",
+        "'sound://category_animals/cow.mp3'": "មេគោ",
+        "'sound://category_animals/pig.mp3'": "",
+        "'sound://category_animals/sheep.mp3'": "ចៀម",
+        "'sound://category_animals/goat.mp3'": "",
+        "'sound://category_animals/chicken.mp3'": "មេមាន់",
+        "'sound://category_animals/rooster.mp3'": "",
+        "'sound://category_animals/elephant.mp3'": "",
+        "'sound://category_animals/dolphin.mp3'": "ផ្សោត",
+        "'sound://category_nature/thunderstorm_1.mp3'": "",
+        "'sound://category_animals/chick.mp3'": "",
+        "'sound://category_animals/dog.mp3'": "ឆ្កែ",
+        "'sound://category_animals/tiger.mp3'": "",
+        "'sound://category_collect/trill_stings.mp3'": "",
+        "'sound://category_instrumental/harpe_pluck_1.mp3'": "",
+        "'sound://category_tap/vibrant_positive_tap_1.mp3'": "",
+        "'sound://category_notifications/vibrant_game_tonal_hit_6_correct.mp3'": "",
+        "'sound://category_transition/trippy_robotic_transition.mp3'": "",
+        "'sound://category_transition/star_dust_particle_10.mp3'": "",
+        "'sound://category_whoosh/alien_ship_flyby_whoosh_3_slow.mp3'": "",
+        "'sound://category_projectile/retro_game_magic_spell_6.mp3'": "",
+        "'sound://category_retro/retro_game_ui_select_6.mp3'": "",
+        "'sound://category_jump/quirky_bass_sc-fi_open_or_start.mp3'": "",
+        "'sound://category_digital/jump_7.mp3'": "លោត"
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSoccer": {
+    "text": "លេងសំឡេង {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_sports/Airhorn_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Applause_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Chant_SFX.mp3'": "",
+        "'sound://category_sports/Crowd_Cheer_SFX.mp3'": "",
+        "'sound://category_sports/Hitting_Soccer_Ball_SFX.mp3'": "",
+        "'sound://category_sports/Double_Whistle_SFX.mp3'": "",
+        "'sound://category_sports/One_Whistle_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playSoundOptionsSpace": {
+    "text": "លេងសំឡេង {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_space/Blackhole_SFX.mp3'": "",
+        "'sound://category_space/Bullet_cluster_SFX.mp3'": "",
+        "'sound://category_space/Carina_SFX.mp3'": "",
+        "'sound://category_space/Cassiopeia_SFX.mp3'": "",
+        "'sound://category_space/Crab_nebula_SFX.mp3'": "",
+        "'sound://category_space/Galactic_center_SFX.mp3'": "",
+        "'sound://category_space/Launch_SFX.mp3'": "",
+        "'sound://category_space/Lift_Off.mp3'": "",
+        "'sound://category_space/Pillars_SFX.mp3'": "",
+        "'sound://category_space/Southern_ring_SFX.mp3'": "",
+        "'sound://category_space/Supernova_SFX.mp3'": "",
+        "'sound://category_space/Tycho_SFX.mp3'": "",
+        "'sound://category_space/Whirlpool_galaxy_SFX.mp3'": ""
+      }
+    }
+  },
+  "gamelab_playerBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(moving_with_arrow_keys, [])": "ផ្លាស់ទីដោយប្រើគ្រាប់ ចុចព្រួញ",
+        "new Behavior(driving_with_arrow_keys, [])": "បើកបរដោយប្រើគ្រាប់ចុចព្រួញ",
+        "draggable()": "អាចអូសបាន"
+      }
+    }
+  },
+  "gamelab_pointInDirection": {
+    "text": "ចង្អុល {SPRITE} {DIRECTION}",
+    "options": {
+      "DIRECTION": {
+        "\"North\"": "",
+        "\"East\"": "",
+        "\"South\"": "",
+        "\"West\"": ""
+      }
+    }
+  },
+  "gamelab_printText": {
+    "text": "បង្ហាញ{TEXT}"
+  },
+  "gamelab_randColor": {
+    "text": "ពណ៌​ព្រាវ"
+  },
+  "gamelab_randomColor": {
+    "text": "ពណ៌​ព្រាវ"
+  },
+  "gamelab_randomLocation": {
+    "text": "ទីតាំងចៃដន្យ"
+  },
+  "gamelab_removeAllBehaviors": {
+    "text": "{SPRITE} បញ្ឈប់ទាំងអស់"
+  },
+  "gamelab_removeBehaviorSimple": {
+    "text": "sprite {SPRITE} បញ្ឃប់ {BEHAVIOR}"
+  },
+  "gamelab_removeTint": {
+    "text": "យកពណ៌ចេញពី {THIS}"
+  },
+  "gamelab_repeatForever": {
+    "text": "ធ្វើ​ឡើង​វិញ​ជា​រៀង​រហូត"
+  },
+  "gamelab_resetTimer": {
+    "text": ""
+  },
+  "gamelab_setAnimation": {
+    "text": "ផ្លាស់ប្ដូរ {THIS} costume ទៅជា {ANIMATION}"
+  },
+  "gamelab_setBackground": {
+    "text": "កំណត់ពណ៌ផ្ទៃខាងក្រោយ {COLOR}"
+  },
+  "gamelab_setBackgroundImage": {
+    "text": "កំណត់ ផ្ទៃខាងក្រោយ ជា {IMG}",
+    "options": {
+      "IMG": {
+        "\"https://studio.code.org/blockly/media/skins/studio/background_cave.png\"": "រូង​ភ្នំ",
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "ទីក្រុង",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_desert.png\"": "វាលខ្សាច់",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_space.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_grid.png\"": "ក្រឡាចត្រង្គ",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_rainbow.png\"": "ឥន្ទធនូ",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_scifi.png\"": "",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_santa.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": "",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_underwater.png\"": "ក្រោម​ទឹក",
+        "\"https://studio.code.org/blockly/media/skins/studio/background_winter.png\"": "រដូវរងារ",
+        "undefined": "គ្មាន"
+      }
+    }
+  },
+  "gamelab_setBackgroundImageAs": {
+    "text": "កំណត់ ផ្ទៃខាងក្រោយ ជា {IMG}"
+  },
+  "gamelab_setDefaultSpriteSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "100": "",
+        "75": "មធ្យម",
+        "50": "",
+        "25": ""
+      }
+    }
+  },
+  "gamelab_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "",
+        "\"confetti\"": "",
+        "\"hearts\"": "បេះដូង",
+        "\"emojis\"": "",
+        "\"rain\"": "ភ្លៀង",
+        "\"starburst\"": "ផ្កាយផ្ទុះចេញ",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "gamelab_setPrompt": {
+    "text": "prompt អ្នកប្រើប្រាស់ {QUESTION} សម្រាប់អថេរ {VAR}"
+  },
+  "gamelab_setPromptWith2Choices": {
+    "text": ""
+  },
+  "gamelab_setPromptWithChoices": {
+    "text": ""
+  },
+  "gamelab_setProp": {
+    "text": "កំណត់ {SPRITE} {PROPERTY} ទៅជា {VAL}",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "គូល​x",
+        "\"y\"": "គូល​y",
+        "\"direction\"": "",
+        "\"speed\"": "ល្បឿន"
+      }
+    }
+  },
+  "gamelab_setProp_dropdown": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ"
+      },
+      "SIZE": {
+        "100": "",
+        "75": "មធ្យម",
+        "50": "",
+        "25": ""
+      }
+    }
+  },
+  "gamelab_setSizes": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"width\"": "ទទឹង",
+        "\"height\"": "កម្ពស់"
+      }
+    }
+  },
+  "gamelab_setSpeed_dropdown": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "1": "",
+        "3": "",
+        "5": "ធម្មតា",
+        "7": "លឿន",
+        "9": ""
+      }
+    }
+  },
+  "gamelab_setTint": {
+    "text": "ផ្លាស់ប្តូរពណ៌ {THIS} ទៅជា {COLOR}"
+  },
+  "gamelab_setupScoreboard": {
+    "text": ""
+  },
+  "gamelab_setupSim": {
+    "text": ""
+  },
+  "gamelab_showTitleScreen": {
+    "text": "បង្ហាញចំណងជើងលើអេក្រង់ {BREAK} ចំណងជើង {TITLE} ចំណងជើងរង {SUBTITLE}"
+  },
+  "gamelab_showVariable": {
+    "text": ""
+  },
+  "gamelab_spriteClicked": {
+    "text": "{CONDITION} {SPRITE} ចុច",
+    "options": {
+      "CONDITION": {
+        "\"when\"": "នៅ​ពេល",
+        "\"while\"": "ខណៈពេល"
+      }
+    }
+  },
+  "gamelab_spriteSay": {
+    "text": "{SPRITE}និយាយ{SPEECH}"
+  },
+  "gamelab_spriteSayTime": {
+    "text": "{SPRITE}និយាយ{TEXT1}សម្រាប់{NUM}វិនាទី"
+  },
+  "gamelab_spriteThink": {
+    "text": ""
+  },
+  "gamelab_spriteThinkTime": {
+    "text": ""
+  },
+  "gamelab_spriteThink_fables2": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"Time to make friends with the sheep.\"": "",
+        "\"She'll never recognize me now.\"": "",
+        "\"This costume keeps me warm.\"": "",
+        "\"I am actually a wolf.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables3": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm feeling sleepy.\"": "",
+        "\"No one could ever beat me.\"": "",
+        "\"I've done this race before.\"": "",
+        "\"My feet are bigger than Turtle's feet.\"": ""
+      }
+    }
+  },
+  "gamelab_spriteThink_fables4": {
+    "text": "",
+    "options": {
+      "THOUGHT": {
+        "\"Hmm...\"": "",
+        "\"I'm so hungry.\"": "",
+        "\"I'm a visitor in this town.\"": "",
+        "\"If we share, we'll all have something to eat. \"": "",
+        "\"I'll trick everyone into giving me their food.\"": ""
+      }
+    }
+  },
+  "gamelab_startAvoiding": {
+    "text": ""
+  },
+  "gamelab_startFollowing": {
+    "text": ""
+  },
+  "gamelab_startGliding": {
+    "text": ""
+  },
+  "gamelab_stopAvoiding": {
+    "text": ""
+  },
+  "gamelab_stopCollectingData": {
+    "text": ""
+  },
+  "gamelab_stopFollowing": {
+    "text": ""
+  },
+  "gamelab_stopGliding": {
+    "text": ""
+  },
+  "gamelab_subjectSpritePointer": {
+    "text": ""
+  },
+  "gamelab_textJoin": {
+    "text": ""
+  },
+  "gamelab_textVariableJoin": {
+    "text": ""
+  },
+  "gamelab_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "gamelab_tumbling": {
+    "text": ""
+  },
+  "gamelab_turn": {
+    "text": "បង្វែទិស {SPRITE} {DIRECTION} {N} ដឺក្រេ",
+    "options": {
+      "DIRECTION": {
+        "\"right\"": "ស្តាំ",
+        "\"left\"": "ឆ្វេង"
+      }
+    }
+  },
+  "gamelab_updateTitleWithColor": {
+    "text": "បង្ហាញចំណងជើងលើអេក្រង់ {BREAK} ចំណងជើង {TITLE} ពណ៌ {COLOR}"
+  },
+  "gamelab_whenAllPromptsAnswered": {
+    "text": ""
+  },
+  "gamelab_whenDownArrow": {
+    "text": "នៅពេលចុចព្រួញចុះក្រោម"
+  },
+  "gamelab_whenKey": {
+    "text": "នៅពេល {KEY} បានចុច",
+    "options": {
+      "KEY": {
+        "\"up\"": "ឡើង",
+        "\"down\"": "ចុះ",
+        "\"left\"": "ឆ្វេង",
+        "\"right\"": "ស្តាំ",
+        "\"space\"": "space key",
+        "\"a\"": "",
+        "\"w\"": "",
+        "\"s\"": "",
+        "\"d\"": ""
+      }
+    }
+  },
+  "gamelab_whenLeftArrow": {
+    "text": "នៅពេលចុចព្រួញខាងឆ្វេង"
+  },
+  "gamelab_whenPromptAnswered": {
+    "text": "នៅពេលដែល {VAR} បានឆ្លើយ"
+  },
+  "gamelab_whenRightArrow": {
+    "text": "នៅពេលចុចព្រួញស្តាំ"
+  },
+  "gamelab_whenSpriteCreated": {
+    "text": ""
+  },
+  "gamelab_whenTouching": {
+    "text": ""
+  },
+  "gamelab_whenUpArrow": {
+    "text": "នៅពេលចុចព្រួញឡើងលើ"
+  },
+  "gamelab_whileDownArrow": {
+    "text": ""
+  },
+  "gamelab_whileKey": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "ឡើង",
+        "\"down\"": "ចុះ",
+        "\"left\"": "ឆ្វេង",
+        "\"right\"": "ស្តាំ",
+        "\"space\"": "space key",
+        "\"a\"": "",
+        "\"w\"": "",
+        "\"s\"": "",
+        "\"d\"": ""
+      }
+    }
+  },
+  "gamelab_whileLeftArrow": {
+    "text": ""
+  },
+  "gamelab_whileRightArrow": {
+    "text": ""
+  },
+  "gamelab_whileTouching": {
+    "text": ""
+  },
+  "gamelab_whileUpArrow": {
+    "text": ""
+  },
+  "gamelab_withPercentChance": {
+    "text": ""
+  },
+  "gamelab_withPercentChanceDropdown": {
+    "text": "",
+    "options": {
+      "NUM": {
+        "90": "",
+        "75": "",
+        "50": "",
+        "25": "",
+        "10": ""
+      }
+    }
+  },
+  "gamelab_xLocationOf": {
+    "text": ""
+  },
+  "gamelab_yLocationOf": {
+    "text": ""
+  },
+  "GeneratedDancers_alternateMoves": {
+    "text": "{GROUP} ឆ្លាស់គ្នារាល់ {N} រង្វាស់\nរវាង {MOVE1} នឹង {MOVE2}",
+    "options": {
+      "GROUP": {
+        "s": "",
+        "\"": ""
+      },
+      "MOVE1": {
+        "MOVES.Roll": "ក្រឡេងខ្លួន",
+        "MOVES.ClapHigh": "ទេះដៃខ្ពស់",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "ទម្លាក់ (Drop)",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "ស្រស់ស្រាយ",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "ផ្កាយ",
+        "MOVES.ThisOrThat": "នេះ ឬនោះ",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "គ្មាន"
+      },
+      "MOVE2": {
+        "MOVES.Roll": "ក្រឡេងខ្លួន",
+        "MOVES.ClapHigh": "ទេះដៃខ្ពស់",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "ទម្លាក់ (Drop)",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "ស្រស់ស្រាយ",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "ផ្កាយ",
+        "MOVES.ThisOrThat": "នេះ ឬនោះ",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "គ្មាន"
+      }
+    }
+  },
+  "GeneratedDancers_changeMoveEachLR": {
+    "text": "",
+    "options": {
+      "GROUP": {
+        "s": "",
+        "\"": ""
+      },
+      "MOVE": {
+        "\"next\"": "",
+        "\"prev\"": "",
+        "\"rand\"": "ចៃដន្យ",
+        "MOVES.Roll": "ក្រឡេងខ្លួន",
+        "MOVES.ClapHigh": "ទេះដៃខ្ពស់",
+        "MOVES.Dab": "",
+        "MOVES.DoubleJam": "",
+        "MOVES.Drop": "ទម្លាក់ (Drop)",
+        "MOVES.Floss": "",
+        "MOVES.Fresh": "ស្រស់ស្រាយ",
+        "MOVES.Clown": "",
+        "MOVES.Kick": "ផ្កាយ",
+        "MOVES.ThisOrThat": "នេះ ឬនោះ",
+        "MOVES.Thriller": "",
+        "MOVES.Rest": "គ្មាន"
+      }
+    }
+  },
+  "GeneratedDancers_changePropEachBy": {
+    "text": "ប្ដូរ  {GROUP} {PROPERTY} ដោយ {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": ""
+      },
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"width\"": "ទទឹង",
+        "\"height\"": "កម្ពស់",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "ទីតាំងផ្ដេក",
+        "\"y\"": "ទីតាំងបញ្ឈរ"
+      }
+    }
+  },
+  "GeneratedDancers_makeAnonymousDanceSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 200}": "កណ្ដាល",
+        "{x: 200, y: 100}": "ខាងលើ",
+        "{x: 200, y: 300}": "បាតក្រោម",
+        "{x: 100, y: 200}": "ឆ្វេង",
+        "{x: 300, y: 200}": "ស្តាំ",
+        "{x: 100, y: 100}": "ឆ្វេងខាងលើ",
+        "{x: 300, y: 100}": "ខាងលើស្ដាំ",
+        "{x: 100, y: 300}": "បាតក្រោមខាងឆ្វេង",
+        "{x: 300, y: 300}": "បាតក្រោមខាងស្ដាំ",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "ចៃដន្យ (ឆ្លាស់)"
+      }
+    }
+  },
+  "GeneratedDancers_makeNewDanceSpriteGroup": {
+    "text": "បង្កើត {N} ថ្មី {COSTUME} នៅក្នុងរាង {LAYOUT}",
+    "options": {
+      "N": {
+        "2": "",
+        "3": "",
+        "4": "",
+        "5": "",
+        "6": "",
+        "7": "",
+        "8": "",
+        "9": "",
+        "10": "",
+        "11": "",
+        "12": "",
+        "13": "",
+        "14": "",
+        "15": "",
+        "16": "",
+        "17": "",
+        "18": "",
+        "19": "",
+        "20": "",
+        "21": "",
+        "22": "",
+        "23": "",
+        "24": "",
+        "25": "",
+        "26": "",
+        "27": "",
+        "28": "",
+        "29": "",
+        "30": "",
+        "31": "",
+        "32": "",
+        "33": "",
+        "34": "",
+        "35": "",
+        "36": "",
+        "37": "",
+        "38": "",
+        "39": "",
+        "40": ""
+      },
+      "COSTUME": {
+        "\"": ""
+      },
+      "LAYOUT": {
+        "\"border\"": "នៅគេម",
+        "\"inner\"": "ខាងក្នុង ការ៉េ",
+        "\"diamond\"": "គ្រាប់ពេជ្រ",
+        "\"circle\"": "រង្វង់",
+        "\"grid\"": "ក្រឡាចត្រង្គ",
+        "\"top\"": "ជួរខាងលើ",
+        "\"row\"": "ជួរ",
+        "\"bottom\"": "ជួរខាងក្រោម",
+        "\"left\"": "ជួរឈរខាងឆ្វេង",
+        "\"column\"": "ជួរឈរ",
+        "\"right\"": "ជួរឈរខាងស្ដាំ",
+        "\"x\"": "ខ្វែង",
+        "\"plus\"": "សញ្ញាបូក",
+        "\"spiral\"": "រាងគូទខ្យង",
+        "\"infinity\"": "បន្ទាត់គ្មានកំណត់",
+        "\"random\"": "ចៃដន្យ (ឆ្លាស់)"
+      }
+    }
+  },
+  "GeneratedDancers_setBackgroundEffectWithPalette": {
+    "text": "កំណត់ផ្ទៃខាងក្រោយ\n{PALETTE} {EFFECT}",
+    "options": {
+      "EFFECT": {
+        "\"none\"": "គ្មាន",
+        "\"rand\"": "ចៃដន្យ",
+        "\"quads\"": "មុំ",
+        "\"disco_ball\"": "បាល់ឌីស្កូ",
+        "\"fireworks\"": "កាំជ្រួច",
+        "\"growing_stars\"": "ផ្កាយកុំពុងរីកមាឌ",
+        "\"higher_power\"": "ថាមពល",
+        "\"swirl\"": "",
+        "\"kaleidoscope\"": "",
+        "\"lasers\"": "",
+        "\"splatter\"": "",
+        "\"snowflakes\"": "ព្រិល",
+        "\"squiggles\"": "",
+        "\"galaxy\"": "space key",
+        "\"sparkles\"": "ផ្កាភ្លើង",
+        "\"spiral\"": "រាងគូទខ្យង",
+        "\"stars\"": "ផ្កាយ"
+      },
+      "PALETTE": {
+        "\"rave\"": "ខ្មៅ និងស",
+        "\"cool\"": "ត្រជាក់",
+        "\"electronic\"": "អេឡិចត្រូនិក",
+        "\"iceCream\"": "ការ៉េម",
+        "\"default\"": "ពន្លឺ",
+        "\"neon\"": "អ៊ីយូន (Neon)",
+        "\"tropical\"": "ត្រូពិច",
+        "\"vintage\"": "",
+        "\"warm\"": "កក់ក្តៅ"
+      }
+    }
+  },
+  "GeneratedDancers_setPropEach": {
+    "text": "កំណត់ {GROUP} {PROPERTY} ទៅ {VAL}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": ""
+      },
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"width\"": "ទទឹង",
+        "\"height\"": "កម្ពស់",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "ទីតាំងផ្ដេក",
+        "\"y\"": "ទីតាំងបញ្ឈរ",
+        "\"tint\"": "ពណ៍"
+      }
+    }
+  },
+  "GeneratedDancers_setPropRandomEach": {
+    "text": "ដូរដោយចៃដន្យ {GROUP} {PROPERTY}",
+    "options": {
+      "GROUP": {
+        "\"": "",
+        "s": ""
+      },
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"width\"": "ទទឹង",
+        "\"height\"": "កម្ពស់",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "ទីតាំងផ្ដេក",
+        "\"y\"": "ទីតាំងបញ្ឈរ",
+        "\"tint\"": "ពណ៍"
+      }
+    }
+  },
+  "Mikelab_addBehaviorSimple": {
+    "text": "sprite {SPRITE} ចាប់ផ្តើម {BEHAVIOR}"
+  },
+  "Mikelab_changeAnim": {
+    "text": ""
+  },
+  "Mikelab_changePropBy": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "គូល​x",
+        "\"y\"": "គូល​y",
+        "\"direction\"": ""
+      }
+    }
+  },
+  "Mikelab_checkAnim": {
+    "text": ""
+  },
+  "Mikelab_createNewSprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "ខាងលើ",
+        "{x: 200, y: 300}": "បាតក្រោម",
+        "{x: 100, y: 200}": "ឆ្វេង",
+        "{x: 300, y: 200}": "ស្តាំ",
+        "{x: 200, y: 200}": "កណ្ដាល",
+        "{x: 100, y: 100}": "ឆ្វេងខាងលើ",
+        "{x: 300, y: 100}": "ខាងលើស្ដាំ",
+        "{x: 100, y: 300}": "បាតក្រោមខាងឆ្វេង",
+        "{x: 300, y: 300}": "បាតក្រោមខាងស្ដាំ",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "ចៃដន្យ"
+      }
+    }
+  },
+  "Mikelab_destroy": {
+    "text": ""
+  },
+  "Mikelab_getAnim": {
+    "text": ""
+  },
+  "Mikelab_getProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "គូល​x",
+        "\"y\"": "គូល​y",
+        "\"direction\"": ""
+      }
+    }
+  },
+  "Mikelab_hasBehavior": {
+    "text": ""
+  },
+  "Mikelab_isAnim": {
+    "text": ""
+  },
+  "Mikelab_location_picker": {
+    "text": ""
+  },
+  "Mikelab_randomColor": {
+    "text": "ពណ៌​ព្រាវ"
+  },
+  "Mikelab_removeAllBehaviors": {
+    "text": ""
+  },
+  "Mikelab_removeBehaviorSimple": {
+    "text": "sprite {SPRITE} បញ្ឃប់ {BEHAVIOR}"
+  },
+  "Mikelab_removeTint": {
+    "text": ""
+  },
+  "Mikelab_setBG": {
+    "text": "",
+    "options": {
+      "BG": {
+        "\"https://studio.code.org/api/v1/animation-library/04L4sdTODkNZF1OHf4qO_I.Al3QP43wA/category_backgrounds/city.png\"": "ទីក្រុង",
+        "\"https://studio.code.org/api/v1/animation-library/UieRK0NBKD3xVHtSJxcUTAuhzLM1D_Hq/category_backgrounds/continuous_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/nfgysU3t3P8XnUBAf9LjIy2JTHtdXpTj/category_backgrounds/desert_road.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4FnSIFL33P0PH_C_DnKOse2QbZCdtaJJ/category_backgrounds/farm_land.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/vrlUwPslp0VK_KJcPQ9OPZNb.Ms5eBL5/category_backgrounds/floating_grass.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZjjFGjO0xNEZGEweTgANloehQrxwIXVM/category_backgrounds/front_of_house.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/1K7z7Kc3EeXsLV693byb0xxoJSJ4Du7e/category_backgrounds/kitchen.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4bsf67OUrcX.t1wbIcE_xygGKxOkiQ6f/category_backgrounds/living_room.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/cJKusc1WPgWvCvgdwRX1gk8Zk0FggcVj/category_backgrounds/meadow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/4gC7uWaaRI4aDyrncCFO_wY_67vYhr4C/category_backgrounds/park_view.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/5K0h1rGe5ql4J9TdlqggIzGZYzbD38pF/category_backgrounds/pine_trees.png\"": "",
+        "\"https://studio.code.org//api/v1/animation-library/WJjQlG1rFhbVmPfcuI_wy6tpwI6mHYnM/category_backgrounds/soccer_field.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/Thvd6E7yU59nfop.zZKGWKoR8VLZDTq./category_backgrounds/stage.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/RblQqWAuW0EkLfYuRVK4LRc0uY_76fvi/category_backgrounds/subway.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/ZY0THG5IedwCgmWVIhiPdJH59OORnmgT/category_backgrounds/sun_and_rainbow.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/_aXeLwM1Ge.ZDVJoON.cAlR3iwhKJJvl/category_backgrounds/sunshine_showers.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/.51KpEhDOyXg4dbDaAnm0dEWLAj1GZwy/category_backgrounds/tennis_court.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/yatDsUkvGtT_.fSv68qi1d4YJDMHdGnS/category_backgrounds/tree_island.png\"": "",
+        "\"https://studio.code.org/api/v1/animation-library/INSgmsgsLuIk1Aqp7g72h9nLFez.NX0p/category_backgrounds/underground.png\"": ""
+      }
+    }
+  },
+  "Mikelab_setProp": {
+    "text": "",
+    "options": {
+      "PROPERTY": {
+        "\"scale\"": "ទំហំ",
+        "\"rotation\"": "រង្វិល",
+        "\"x\"": "គូល​x",
+        "\"y\"": "គូល​y",
+        "\"direction\"": ""
+      }
+    }
+  },
+  "Mikelab_setTint": {
+    "text": ""
+  },
+  "Mikelab_showScoreboard": {
+    "text": "",
+    "options": {
+      "CORNER": {
+        "\"right\"": "ស្តាំ",
+        "\"left\"": "ឆ្វេង"
+      }
+    }
+  },
+  "Mikelab_showText": {
+    "text": "",
+    "options": {
+      "PREPOSITION": {
+        "\"above\"": "",
+        "\"below\"": ""
+      }
+    }
+  },
+  "Mikelab_sprite": {
+    "text": "",
+    "options": {
+      "LOCATION": {
+        "{x: 200, y: 100}": "ខាងលើ",
+        "{x: 200, y: 300}": "បាតក្រោម",
+        "{x: 100, y: 200}": "ឆ្វេង",
+        "{x: 300, y: 200}": "ស្តាំ",
+        "{x: 200, y: 200}": "កណ្ដាល",
+        "{x: 100, y: 100}": "ឆ្វេងខាងលើ",
+        "{x: 300, y: 100}": "ខាងលើស្ដាំ",
+        "{x: 100, y: 300}": "បាតក្រោមខាងឆ្វេង",
+        "{x: 300, y: 300}": "បាតក្រោមខាងស្ដាំ",
+        "{x: randomNumber(50, 350), y: randomNumber(50, 350)}": "ចៃដន្យ"
+      }
+    }
+  },
+  "Mikelab_whenClickedOn": {
+    "text": "នៅពេល {SPRITE} ចុច"
+  },
+  "Mikelab_whenKeyPressed": {
+    "text": "នៅពេល {KEY} បានចុច",
+    "options": {
+      "KEY": {
+        "\"up\"": "ព្រួញឡើងលើ",
+        "\"down\"": "ព្រួញចុះក្រោម",
+        "\"left\"": "ព្រួញខាងឆ្វេង",
+        "\"right\"": "ព្រួញខាងស្តាំ",
+        "\"space\"": "",
+        "\"w\"": "ខាងលិច",
+        "\"a\"": "A",
+        "\"s\"": "ខាងត្បូង",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenKeyReleased": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "ព្រួញឡើងលើ",
+        "\"down\"": "ព្រួញចុះក្រោម",
+        "\"left\"": "ព្រួញខាងឆ្វេង",
+        "\"right\"": "ព្រួញខាងស្តាំ",
+        "\"space\"": "",
+        "\"w\"": "ខាងលិច",
+        "\"a\"": "A",
+        "\"s\"": "ខាងត្បូង",
+        "\"d\"": "D"
+      }
+    }
+  },
+  "Mikelab_whenMouseClicked": {
+    "text": "នៅពេល mouse បានចុច"
+  },
+  "Mikelab_whenMouseReleased": {
+    "text": ""
+  },
+  "Mikelab_whenTouchesAny": {
+    "text": ""
+  },
+  "Mikelab_whileClicked": {
+    "text": ""
+  },
+  "Mikelab_whileKeyPressed": {
+    "text": "",
+    "options": {
+      "KEY": {
+        "\"up\"": "ព្រួញឡើងលើ",
+        "\"down\"": "ព្រួញចុះក្រោម",
+        "\"left\"": "ព្រួញខាងឆ្វេង",
+        "\"right\"": "ព្រួញខាងស្តាំ",
+        "\"space\"": ""
+      }
+    }
+  },
+  "Mikelab_whileTouchingAny": {
+    "text": ""
+  },
+  "Mikelab_worldSeconds": {
+    "text": ""
+  },
+  "ParticlesBlocks_getMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_setMicroscope": {
+    "text": "",
+    "options": {
+      "INPUT1": {
+        "1": "",
+        "3": "",
+        "5": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(solid, [])": "",
+        "new Behavior(liquid, [])": "",
+        "new Behavior(wandering, [])": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter2": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "",
+        "\"liquid\"": "",
+        "\"gas\"": ""
+      }
+    }
+  },
+  "ParticlesBlocks_statesOfMatter_testing": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"solid\"": "",
+        "\"liquid\"": "",
+        "\"gas\"": ""
+      }
+    }
+  },
+  "Poetry_addFrame": {
+    "text": "",
+    "options": {
+      "BRUSH": {
+        "\"bamboo\"": "",
+        "\"beaded\"": "",
+        "\"brick\"": "",
+        "\"decorative\"": "",
+        "\"donuts\"": "",
+        "\"fire\"": "",
+        "\"flowers\"": "",
+        "\"gilded\"": "",
+        "\"hearts\"": "បេះដូង",
+        "\"iceCream\"": "ការ៉េម",
+        "\"leaves\"": "",
+        "\"metal\"": "",
+        "\"pawPrints\"": "",
+        "\"rainbow\"": "ឥន្ទធនូ",
+        "\"stars\"": "",
+        "\"swirls\"": "",
+        "\"waves\"": "",
+        "\"wood\"": "",
+        "\"zigzag\"": ""
+      }
+    }
+  },
+  "Poetry_addLine": {
+    "text": ""
+  },
+  "Poetry_addTextHighlight": {
+    "text": ""
+  },
+  "Poetry_animateText": {
+    "text": ""
+  },
+  "Poetry_destroy": {
+    "text": ""
+  },
+  "Poetry_glideTo": {
+    "text": ""
+  },
+  "Poetry_hideText": {
+    "text": ""
+  },
+  "Poetry_makeBurst": {
+    "text": "បង្កើត {EFFECT} លម្អជាមួយ {NUM} {ANIMATION_NAME} sprites",
+    "options": {
+      "EFFECT": {
+        "\"burst\"": "",
+        "\"pop\"": "",
+        "\"rain\"": "ភ្លៀង",
+        "\"spiral\"": "រាងគូទខ្យង"
+      }
+    }
+  },
+  "Poetry_makeNewSpriteAnon": {
+    "text": "បង្កើត ថ្មី {ANIMATION_NAME} sprite នៅ {LOCATION}"
+  },
+  "Poetry_makeNumSprites": {
+    "text": "បង្កើត​ {NUM} ថ្មី {ANIMATION_NAME} sprites"
+  },
+  "Poetry_playMusic": {
+    "text": "",
+    "options": {
+      "SOUND": {
+        "\"sound://category_loops/vibrant_game_welcome_to_heaven_loop_1.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_musical_harping_movement_loop_1.mp3\"": "",
+        "\"sound://category_nature/steady_campfire_loop.mp3\"": "",
+        "\"sound://category_nature/rain_loop.mp3\"": "",
+        "\"sound://category_background/fire_burning.mp3\"": "",
+        "\"sound://category_nature/forest_woodland_ambience_2.mp3\"": "",
+        "\"sound://category_loops/vibrant_game_harping_down_forever_loop_2_accent.mp3\"": "",
+        "\"sound://category_loops/faultering_desicion_loop1.mp3\"": "",
+        "\"sound://category_background/inside_plane.mp3\"": "",
+        "\"sound://category_loops/red_flag_loop1.mp3\"": "",
+        "\"sound://category_nature/summer_night_loop.mp3\"": "យប់",
+        "\"sound://category_background/ocean_waves.mp3\"": "",
+        "\"sound://category_background/rain_thunderstorm_calm.mp3\"": "",
+        "\"sound://category_background/rainforest_ambient_sound.mp3\"": "",
+        "\"sound://category_background/repitition.mp3\"": "",
+        "\"sound://category_background/wavering_wind.mp3\"": "",
+        "\"sound://category_loops/stabilizing_breath_loop1.mp3\"": "",
+        "\"sound://category_background/waterfall.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_playSound": {
+    "text": "លេងសំឡេង {SOUND}",
+    "options": {
+      "SOUND": {
+        "\"sound://category_bell/long_bell_notification.mp3\"": "",
+        "\"sound://category_explosion/puzzle_game_break_magic_05.mp3\"": "",
+        "\"sound://category_digital/boing_2.mp3\"": "",
+        "\"sound://category_pop/bubble_pop_cluster_2.mp3\"": "",
+        "\"sound://category_accent/puzzle_game_accent_chatter_02.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_cartoon_game_laser_hit_13_boom_doppler.mp3\"": "",
+        "\"sound://category_jump/retro_game_enemy_jump_3.mp3\"": "",
+        "\"sound://category_alerts/vibrant_game_flutter_ambient_alert.mp3\"": "",
+        "\"sound://category_jump/vibrant_game_jumping_up_1.mp3\"": "លោត",
+        "\"sound://category_achievements/lighthearted_bonus_objective_5.mp3\"": "",
+        "\"sound://category_poof/puzzle_game_poof_04.mp3\"": "",
+        "\"sound://category_achievements/puzzle_game_achievement_big_03.mp3\"": "",
+        "\"sound://category_background/typewriter.mp3\"": "",
+        "\"sound://category_achievements/vibrant_virtcal_achievment.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_1.mp3\"": "",
+        "\"sound://category_explosion/vibrant_game_arcade_game_negative_hit.mp3\"": "",
+        "\"sound://category_achievements/peaceful_win_6.mp3\"": ""
+      }
+    }
+  },
+  "Poetry_setAuthor": {
+    "text": ""
+  },
+  "Poetry_setBackground": {
+    "text": "កំណត់ពណ៌ផ្ទៃខាងក្រោយ  {COLOR}"
+  },
+  "Poetry_setBackgroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"blooming\"": "",
+        "\"bubbles\"": "",
+        "\"clouds\"": "ពពក",
+        "\"confetti\"": "",
+        "\"darkCircles\"": "",
+        "\"fadeColors\"": "",
+        "\"hearts\"": "បេះដូង",
+        "\"space\"": "",
+        "\"rain\"": "ភ្លៀង",
+        "\"ripples\"": "",
+        "\"colors\"": "",
+        "\"stars\"": "",
+        "\"squiggles\"": ""
+      },
+      "PALETTE": {
+        "\"autumn\"": "",
+        "\"sunrise\"": "",
+        "\"sunset\"": "",
+        "\"grayscale\"": "",
+        "\"ocean\"": "",
+        "\"rainbow\"": "ឥន្ទធនូ",
+        "\"roses\"": "",
+        "\"sky\"": "",
+        "\"spring\"": "",
+        "\"summer\"": "",
+        "\"winter\"": "រដូវរងារ"
+      }
+    }
+  },
+  "Poetry_setBackgroundImageAs": {
+    "text": "កំណត់ ផ្ទៃខាងក្រោយ ជា {IMG}"
+  },
+  "Poetry_setFont": {
+    "text": "",
+    "options": {
+      "FONT": {
+        "\"Arial\"": "",
+        "\"Arial Black\"": "",
+        "\"Courier\"": "",
+        "\"Cursive\"": "",
+        "\"Impact\"": "",
+        "\"Georgia\"": "",
+        "\"Times\"": ""
+      }
+    }
+  },
+  "Poetry_setFontColor": {
+    "text": ""
+  },
+  "Poetry_setForegroundEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "",
+        "\"confetti\"": "",
+        "\"hearts\"": "បេះដូង",
+        "\"emojis\"": "",
+        "\"rain\"": "ភ្លៀង",
+        "\"starburst\"": "ផ្កាយផ្ទុះចេញ",
+        "\"glass\"": "",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "Poetry_setSize": {
+    "text": ""
+  },
+  "Poetry_setTextEffect": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"fade\"": "",
+        "\"flyLeft\"": "",
+        "\"flyRight\"": "",
+        "\"flyTop\"": "",
+        "\"flyBottom\"": "",
+        "\"typewriter\"": ""
+      }
+    }
+  },
+  "Poetry_setTitle": {
+    "text": ""
+  },
+  "Poetry_startBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "ញ័រ",
+        "\"growing\"": "រីកមាឌ",
+        "\"jittering\"": "ភ័យ",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "រួមមាឌ",
+        "\"spinning_left\"": "បង្វិលឆ្វេង",
+        "\"spinning_right\"": "បង្វិលស្តាំ",
+        "\"swimming_left_and_right\"": "",
+        "\"wandering\"": "វង្វេង",
+        "\"wobbling\"": "អង្រួន"
+      }
+    }
+  },
+  "Poetry_stopBehavior": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "\"fluttering\"": "ញ័រ",
+        "\"growing\"": "រីកមាឌ",
+        "\"jittering\"": "ភ័យ",
+        "\"moving_north_and_looping\"": "",
+        "\"moving_south_and_looping\"": "",
+        "\"moving_east_and_looping\"": "",
+        "\"moving_west_and_looping\"": "",
+        "\"shrinking\"": "រួមមាឌ",
+        "\"spinning_left\"": "បង្វិលឆ្វេង",
+        "\"spinning_right\"": "បង្វិលស្តាំ",
+        "\"swimming_left_and_right\"": "",
+        "\"wandering\"": "វង្វេង",
+        "\"wobbling\"": "អង្រួន",
+        "\"all\"": ""
+      }
+    }
+  },
+  "Poetry_stringValue": {
+    "text": ""
+  },
+  "Poetry_textConcat": {
+    "text": ""
+  },
+  "Poetry_textVariableJoin": {
+    "text": ""
+  },
+  "Poetry_whenLineShows": {
+    "text": "",
+    "options": {
+      "N": {
+        "0": "",
+        "1": "",
+        "2": "",
+        "3": "",
+        "4": "",
+        "5": "",
+        "6": "",
+        "7": "",
+        "8": "",
+        "9": "",
+        "10": "",
+        "11": "",
+        "12": "",
+        "13": "",
+        "14": "",
+        "15": ""
+      }
+    }
+  },
+  "adaptations_adaptationBehaviors": {
+    "text": "",
+    "options": {
+      "BEHAVIOR": {
+        "new Behavior(spinning_right, [])": "បង្វិលស្តាំ",
+        "new Behavior(spinning_left, [])": "បង្វិលឆ្វេង",
+        "new Behavior(fluttering, [])": "ញ័រ",
+        "new Behavior(jittering, [])": "ភ័យ",
+        "new Behavior(wobbling, [])": "អង្រួន",
+        "new Behavior(wandering, [])": "វង្វេង",
+        "new Behavior(patrolling, [])": "ដើរល្បាត"
+      }
+    }
+  },
+  "adaptations_location_picker": {
+    "text": ""
+  },
+  "adaptations_spriteBirdSay": {
+    "text": "{SPRITE}និយាយ{SPEECH}",
+    "options": {
+      "SPEECH": {
+        "\"My beak is pointy and strong to find insects in tree bark.\"": "",
+        "\"I have a beak like a scoop to catch fish.\"": ""
+      }
+    }
+  },
+  "adaptations_toggleBehaviorSimple": {
+    "text": "",
+    "options": {
+      "TOGGLE": {
+        "\"begins\"": "",
+        "\"stops\"": ""
+      }
+    }
+  },
+  "binary_drawBin": {
+    "text": ""
+  },
+  "binary_drawBinScreen": {
+    "text": ""
+  },
+  "binary_drawDec": {
+    "text": ""
+  },
+  "binary_drawPixelHere": {
+    "text": "",
+    "options": {
+      "VAL": {
+        "1": "",
+        "0": "",
+        "\"toggle\"": ""
+      }
+    }
+  },
+  "binary_drawString": {
+    "text": ""
+  },
+  "binary_goTo": {
+    "text": "លោតទៅ {LOC}"
+  },
+  "binary_goToHome": {
+    "text": ""
+  },
+  "binary_gridSize": {
+    "text": ""
+  },
+  "binary_move": {
+    "text": "ផ្លាស់ទី {DIR}",
+    "options": {
+      "DIR": {
+        "\"up\"": "ឡើង",
+        "\"down\"": "ចុះ",
+        "\"left\"": "ឆ្វេង",
+        "\"right\"": "ស្តាំ"
+      }
+    }
+  },
+  "binary_whenKey": {
+    "text": "នៅពេល {KEY} បានចុច",
+    "options": {
+      "KEY": {
+        "\"up\"": "ឡើង",
+        "\"down\"": "ចុះ",
+        "\"left\"": "ឆ្វេង",
+        "\"right\"": "ស្តាំ",
+        "\"space\"": "space key",
+        "\"a\"": "",
+        "\"w\"": "",
+        "\"s\"": "",
+        "\"d\"": ""
+      }
+    }
+  },
+  "craft_ifPath": {
+    "text": "ប្រសិនបើមានផ្លូវ  {DIR}\n{STATEMENT}",
+    "options": {
+      "DIR": {
+        "'ahead'": "នៅខាងមុខ",
+        "'right'": "បត់ស្ដាំ",
+        "'left'": "បត់ឆ្វេង"
+      }
+    }
+  },
+  "craft_ifStandingOn": {
+    "text": "ប្រសិនបើឈរលើ {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'blueCoralBlock'": "ផ្កាថ្មខៀវ",
+        "'redCoralBlock'": "ផ្កាថ្មក្រហម",
+        "'sand'": "ខ្សាច់",
+        "'wool_blue'": "ទឹកជ្រៅ",
+        "'planksOak'": "បន្ទះក្ដា",
+        "'seaLantern'": "ចង្កៀងសមុទ្រ"
+      }
+    }
+  },
+  "craft_ifStandingOnLimit": {
+    "text": "ប្រសិនបើឈរលើ {TYPE}\n{STATEMENT}",
+    "options": {
+      "TYPE": {
+        "'sand'": "ខ្សាច់",
+        "'darkPrismarine'": "ថ្មកែវខ្មៅ",
+        "'seaLantern'": "ចង្កៀងសមុទ្រ"
+      }
+    }
+  },
+  "craft_moveForward": {
+    "text": "ផ្លាស់ទីទៅមុខ"
+  },
+  "craft_placeBlock": {
+    "text": "ដាក់ {blockType}",
+    "options": {
+      "blockType": {
+        "\"strippedOak\"": "ដុំឈើ",
+        "\"strippedDarkOak\"": "ដុំឈើខ្មៅ",
+        "\"stoneBricks\"": "ដុំឥដ្ឋថ្ម",
+        "\"mossyStoneBricks\"": "ដុំឥដ្ឋថ្ម mossy",
+        "\"crackedStoneBricks\"": "ដុំឥដ្ឋថ្មប្រេះ",
+        "\"chiseledStoneBricks\"": "ដុំថ្មក្បាច់",
+        "\"blueCoralBlock\"": "ដុំផ្កាថ្មពណ៌ខៀវ",
+        "\"pinkCoralBlock\"": "ដុំផ្កាថ្មពណ៌ផ្កាឈូក",
+        "\"magentaCoralBlock\"": "ដុំផ្កាថ្មពណ៌ស្វាយ",
+        "\"redCoralBlock\"": "ដុំផ្កាថ្មពណ៌ក្រហម",
+        "\"yellowCoralBlock\"": "ដុំផ្កាថ្មពណ៌លឿង",
+        "\"blueDeadCoralBlock\"": "ដុំផ្កាថ្មពណ៌ខៀវក្រម៉ៅ",
+        "\"pinkDeadCoralBlock\"": "ដុំផ្កាថ្មពណ៌ផ្កាឈូកក្រម៉ៅ",
+        "\"magentaDeadCoralBlock\"": "ដុំផ្កាថ្មពណ៌ស្វាយក្រម៉ៅ",
+        "\"readDeadCoralBlock\"": "ដុំផ្កាថ្មពណ៌ក្រហមក្រម៉ៅ",
+        "\"yellowDeadCoralBlock\"": "ដុំផ្កាថ្មពណ៌លឿងក្រម៉ៅ",
+        "\"prismarine\"": "ថ្មកែវ",
+        "\"darkPrismarine\"": "ថ្មកែវខ្មៅ",
+        "\"seaLantern\"": "ចង្កៀងសមុទ្រ",
+        "\"packedIce\"": "ដុំទឹកកកខៀវក្រម៉ៅ",
+        "\"blueIce\"": "ដុំទឹកកកខៀវ",
+        "\"blackConcrete\"": "ដុំបេតុងខ្មៅ",
+        "\"seaGrass\"": "ស្មៅសមុទ្រ",
+        "\"kelp\"": "សារ៉ាយសមុទ្រ",
+        "\"polishedGranite\"": "ដុំថ្មក្រានីតប៉ូលា"
+      }
+    }
+  },
+  "craft_placePrismarine": {
+    "text": "ដាក់ថ្មកែវ"
+  },
+  "craft_placeTorch": {
+    "text": "ដាក់ភ្លើងគប់"
+  },
+  "craft_repeatUntilConduit": {
+    "text": "ធ្វើរហូត conduit រួចរាល់\n{STATEMENT}"
+  },
+  "craft_repeatUntilGoal": {
+    "text": "ធ្វើរហូតដល់គោលដៅ\n{STATEMENT}"
+  },
+  "craft_spawnEntity": {
+    "text": "បង្កើត {ENTITY}",
+    "options": {
+      "ENTITY": {
+        "\"cod\"": "ត្រី",
+        "\"dolphin\"": "ផ្សោត",
+        "\"salmon\"": "ត្រីសាម៉ុង",
+        "\"seaTurtle\"": "អណ្តើកសមុទ្រ",
+        "\"squid\"": "មឹក",
+        "\"tropicalFish\"": "ត្រីត្រូពិច"
+      }
+    }
+  },
+  "craft_turn": {
+    "text": "បត់ {DIR}",
+    "options": {
+      "DIR": {
+        "right": "ស្ដាំ ↻",
+        "left": "ឆ្វេង ↺"
+      }
+    }
+  },
+  "ecosystems_catchMe": {
+    "text": ""
+  },
+  "ecosystems_eat": {
+    "text": ""
+  },
+  "ecosystems_goldilocks": {
+    "text": "",
+    "options": {
+      "CONDITION": {
+        "\"too much\"": "",
+        "\"just right\"": "",
+        "\"too little\"": ""
+      }
+    }
+  },
+  "ecosystems_int10": {
+    "text": "",
+    "options": {
+      "VALUE": {
+        "0": "",
+        "1": "",
+        "2": "",
+        "3": "",
+        "4": "",
+        "5": "",
+        "6": "",
+        "7": "",
+        "8": "",
+        "9": "",
+        "10": ""
+      }
+    }
+  },
+  "ecosystems_makeNumSpritesWithinRange": {
+    "text": "បង្កើត {NUM} ថ្មី {ANIMATION_NAME} sprites នៅ{RANGE}",
+    "options": {
+      "RANGE": {
+        "{x1:0, x2:400, y1:200, y2:400}": "",
+        "{x1:0, x2:400, y1:150, y2:250}": "",
+        "{x1:0, x2:400, y1:0, y2:200}": ""
+      }
+    }
+  },
+  "storylab_clearHeadings": {
+    "text": ""
+  },
+  "storylab_printText": {
+    "text": "បង្ហាញ{TEXT}"
+  },
+  "storylab_setForegroundEffect2": {
+    "text": "",
+    "options": {
+      "EFFECT": {
+        "\"bubbles\"": "",
+        "\"confetti\"": "",
+        "\"hearts\"": "បេះដូង",
+        "\"rain\"": "ភ្លៀង",
+        "\"starburst\"": "ផ្កាយផ្ទុះចេញ",
+        "\"twinkling\"": ""
+      }
+    }
+  },
+  "storylab_setHeading": {
+    "text": ""
+  },
+  "storylab_setPromptWithChoice": {
+    "text": ""
+  },
+  "storylab_setSubheading": {
+    "text": ""
+  },
+  "transformers_playSoundOptions": {
+    "text": "លេងសំឡេង {SOUND}",
+    "options": {
+      "SOUND": {
+        "'sound://category_transformers/transforming1.mp3'": "",
+        "'sound://category_transformers/transforming2.mp3'": "",
+        "'sound://category_transformers/transforming3.mp3'": "",
+        "'sound://category_transformers/transforming4.mp3'": "",
+        "'sound://category_transformers/transforming5.mp3'": "",
+        "'sound://category_transformers/transforming6.mp3'": "",
+        "'sound://category_transformers/transforming7.mp3'": "",
+        "'sound://category_transformers/transforming8.mp3'": "",
+        "'sound://category_transformers/transforming9.mp3'": "",
+        "'sound://category_transformers/transforming10.mp3'": "",
+        "'sound://category_transformers/transforming11.mp3'": "",
+        "'sound://category_transformers/transforming12.mp3'": "",
+        "'sound://category_transformers/transforming13.mp3'": "",
+        "'sound://category_transformers/transforming14.mp3'": "",
+        "'sound://category_transformers/transforming15.mp3'": ""
+      }
+    }
+  },
+  "transformers_setAllTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "មធ្យម",
+        "1.00": "",
+        "2.00": "",
+        "0": "ចៃដន្យ (ឆ្លាស់)"
+      }
+    }
+  },
+  "transformers_setTransformersSize": {
+    "text": "",
+    "options": {
+      "SIZE": {
+        "0.50": "",
+        "0.75": "មធ្យម",
+        "1.00": "",
+        "2.00": "",
+        "0": "ចៃដន្យ (ឆ្លាស់)"
+      }
+    }
+  }
+}

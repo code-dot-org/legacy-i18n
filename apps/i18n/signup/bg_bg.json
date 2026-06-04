@@ -1,0 +1,15 @@
+{
+  "admin": "Администратор",
+  "display_name": "Екранно име",
+  "educator": "Преподавател",
+  "email_address": "Имейл адрес",
+  "female": "Жена",
+  "finish_creating_teacher_account": "Завършете създаването на своя учителски акаунт",
+  "first_name": "Първо име",
+  "go_to_my_account": "Отидете до моят акоунт",
+  "last_name": "Фамилия",
+  "note": "Бележка:",
+  "other": "Друго",
+  "parent": "Родител",
+  "password": "Парола"
+}

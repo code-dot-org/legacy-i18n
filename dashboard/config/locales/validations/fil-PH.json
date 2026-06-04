@@ -1,0 +1,151 @@
+{
+  "fil-PH": {
+    "data": {
+      "validations": {
+        "mix-move-ai-play-together": {
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "Maganda ang magkasamang tunog ng mga iyan!"
+        },
+        "mix-move-ai-sequence": {
+          "music-ai-skill-sequence2_3_0f4e2e3e-fbf3-4fb6-98f7-890d38a2e280": "Maganda iyan! ",
+          "music-ai-skill-sequence2_3_1aca0f88-2ab4-41e0-a026-8a3bbbd5cbd4": "Maganda iyan! ",
+          "music-ai-skill-sequence2_3_4116f123-a6d2-499e-bd1e-aa81bdb77b6d": "Maganda iyan! ",
+          "music-ai-skill-sequence2_3_42073586-a6b1-4601-8537-f251f003dbd4": "Maganda iyan! ",
+          "music-ai-skill-sequence2_3_a73de379-9a46-4c14-8cbf-e4af5ec56370": "Maganda iyan! ",
+          "music-ai-skill-sequence2_3_ab984b1f-77bb-4212-b9b2-7f01679e3bca": "Maganda iyan! ",
+          "music-ai-skill-sequence2_3_bdf7ebe3-6e7c-41e2-950c-e7fbeaffeff2": "Maganda iyan! ",
+          "music-ai-skill-sequence2_3_cc846575-fc94-438c-a446-41ca46e828a2": "Maganda iyan! ",
+          "music-ai-skill-sequence_d6a47c71-67df-4b83-950a-71b503c6cdb6": "Maganda iyan! "
+        },
+        "music-jam-ai": {
+          "music-ai-skill-aibeats_2ec51257-daa4-40af-b5d4-4b42a2cfaf11": "Wala pang na-play na tunog. ",
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "Napakagandang tunog naman!",
+          "music-ai-skill-sequence_a0f44420-3323-439a-be62-f0aa67dbcbe1": "I-click sa blank box sa [i-play ang AI drums](#clickable=id-left:play_pattern_ai_at_current_location_simple2) block para makabuo ng bagong beat. ",
+          "music-jam-ai_aa2b5bf0-1d71-4dbe-b835-888f9fde291c": "I-click ang blank box sa [i-play ang AI drums](#clickable=id-left:play_pattern_ai_at_current_location_simple2) block, pumili ng ilang beat, pagkatapos ay i-click ang \"I-generate\"."
+        },
+        "music-jam-ai-temperature": {
+          "music-ai-skill-aibeats-temperature_1_1a17f661-6104-4b40-a4b9-aa577b660683": "Pumili ng ilang beat sa [i-play ang AI drums](#clickable=id-left:play_pattern_ai_at_current_location_simple2) para makapagsimula. Pagkatapos, i-click ang \"Bumuo\".",
+          "music-ai-skill-aibeats_2ec51257-daa4-40af-b5d4-4b42a2cfaf11": "Wala pang na-play na tunog. ",
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "Napakagandang tunog naman!",
+          "music-ai-skill-sequence_a0f44420-3323-439a-be62-f0aa67dbcbe1": "Mag-click sa blank box sa block ng [i-play ang AI drums](#clickable=id-left:play_pattern_ai_at_current_location_simple2), baguhin ang slider ng temperatura, at bumuo ng bagong beat."
+        },
+        "music-jam-functions-chorus": {
+          "music-ai-functions-chorus_e1d6c731-90ed-4e26-a2cd-040bfc5c373f": "Ikonekta ang [intro](#clickable=flyout-first-block)' at [chorus](#clickable=flyout-second-block) block sa ilalim ng [kapag pinagana](#clickable=when-run-block) para i-play ang mga tunog sa bawat function.",
+          "music-ai-functions-doubleChorus_2_211ec330-8549-468a-9359-6f58deb212a2": "Malapit na! Tiyaking idagdag ang [intro](#clickable=flyout-first-block) block sa ilalim ng [kapag pinagana](#clickable=when-run-block).",
+          "music-ai-functions-doubleChorus_2_8596d526-19f0-43f3-bc07-02366a151f2a": "Ginamit mo ang parehong function! Tinutulungan ka ng mga function para mabilis na gamitin ulit ang code. Mahusay! ",
+          "music-ai-functions-doubleChorus_2_d72de94c-fc7b-4fa8-a9bf-4c67ec49841c": "Idinagdag ba ang parehong block ng function? Siguraduhing idagdag ang [chorus](#clickable=flyout-second-block) block sa ilalim ng [kapag pinagana](#clickable=when-run-block). "
+        },
+        "music-jam-functions-intro": {
+          "music-ai-functions-chorus_40e32b8b-3591-4266-82c8-cc24049aa1a0": "Magaling. Matagumpay mong ginamit ang function upang i-play ang tunog.",
+          "music-ai-functions-chorus_e1d6c731-90ed-4e26-a2cd-040bfc5c373f": "Ikonekta ang [intro](#clickable=flyout-first-block) block sa ilalim ng [kapag pinagana](#clickable=when-run-block) para i-play ang mga tunog sa function."
+        },
+        "music-jam-functions-verse": {
+          "music-ai-skill-function-verse_03ed3be5-172e-4df5-97cb-075d4032388f": "Ang ganda ng chorus na iyan! Ngayon, magdagdag ng mga tunog sa [verse](#clickable=id:verse_workspace) function. ",
+          "music-ai-skill-function-verse_fc9881f2-7571-49f1-8971-dcab68a657a9": "Mahusay! Inaayos mo ang code mo gamit ang mga function!",
+          "music-ai-skill-sequence_a0f44420-3323-439a-be62-f0aa67dbcbe1": "Wala pang na-play. "
+        },
+        "music-jam-playtogether": {
+          "music-ai-skill-playtogether_36540a11-c67f-47da-bb3a-e2bb6181e9d1": "Wala pang na-play na tunog. Magdagdag ng dalawang [i-play](#clickable=play-sound-block) block _sa_ [magkasamang i-play](#clickable=play-sounds-together-block-workspace) block.",
+          "music-ai-skill-playtogether_795b9999-0f45-441c-bd81-23af6c157f81": "Mag-play ng dalawang magkaibang [tunog](#clickable=play-sound-block) sa [magkasamang i-play](#clickable=id-up-left:play_sounds_together) block.",
+          "music-ai-skill-playtogether_7d85508c-951f-4734-8c97-9c67745a4207": "Magdagdag ng isa pang [tunog](#clickable=#clickable=id-left:play_sound_at_current_location_simple2) block sa [magkasamang i-play](#clickable=play-sounds-together-block-workspace) block. ",
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "Maganda ang magkasamang tunog ng mga iyan!"
+        },
+        "music-jam-playtogether-preview": {
+          "music-ai-preview-playtogether_c0220337-0f75-4cdb-b35b-6132fe792482": "Pumili ng dalawang magkaibang tunog. Pinakamahusay na gagana ang [magkasamang i-play](#clickable=id:play_sounds_together) block kapag may iba't ibang [tunog](#clickable=play-sound-block-workspace) na tumutugtog. ",
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "Puwede kang magpatugtog ng higit sa isang tunog nang sabay-sabay kapag ginamit mo ang [magkasamang i-play](#clickable=id:play_sounds_together) block."
+        },
+        "music-jam-playtogether-sequence": {
+          "music-ai-skill-playtogether_36540a11-c67f-47da-bb3a-e2bb6181e9d1": "Wala pang na-play. Magdagdag ng ilang [tunog](#clickable=play-sound-block) block sa bawat [magkasamang i-play](#clickable=id-left:play_sounds_together) block. ",
+          "music-ai-skill-playtogether_sequence_3_8db01d98-40e3-4fb3-bcee-0f59b17262bb": "Mag-play ng iba't ibang tunog sa bawat [magkasamang i-play](#clickable=id-up-left:play_sounds_together) block.",
+          "music-ai-skill-playtogether_sequence_524d0be3-14c2-4736-bdbf-d709eda13ff1": "Mag-play ng iba't ibang tunog sa bawat [magkasamang i-play](#clickable=id-up-left:play_sounds_together_block_2) block.",
+          "music-ai-skill-playtogether_sequence_7e5b311d-9f61-4fdf-8431-5b05e71bcc8e": "Maganda ang magkasamang tunog ng mga iyan!"
+        },
+        "music-jam-sequence": {
+          "music-ai-skill-sequence2_3_0f4e2e3e-fbf3-4fb6-98f7-890d38a2e280": "Maganda iyan! ",
+          "music-ai-skill-sequence2_3_1aca0f88-2ab4-41e0-a026-8a3bbbd5cbd4": "Maganda iyan! ",
+          "music-ai-skill-sequence2_3_1e873460-2b14-4dd3-b75a-a97489b29c58": "Alam mo bang puwede mong baguhin ang tunog? I-click ang pangalan ng [tunog](#clickable=play-sound-block-workspace). ",
+          "music-ai-skill-sequence2_3_4116f123-a6d2-499e-bd1e-aa81bdb77b6d": "Maganda iyan! ",
+          "music-ai-skill-sequence2_3_42073586-a6b1-4601-8537-f251f003dbd4": "Maganda iyan! ",
+          "music-ai-skill-sequence2_3_a73de379-9a46-4c14-8cbf-e4af5ec56370": "Maganda iyan! ",
+          "music-ai-skill-sequence2_3_ab984b1f-77bb-4212-b9b2-7f01679e3bca": "Maganda iyan! ",
+          "music-ai-skill-sequence2_3_bdf7ebe3-6e7c-41e2-950c-e7fbeaffeff2": "Maganda iyan! ",
+          "music-ai-skill-sequence2_3_cc846575-fc94-438c-a446-41ca46e828a2": "Maganda iyan! ",
+          "music-ai-skill-sequence2_e3a14922-603d-4ea2-8eaf-4e9ce817f651": "Nag-play ka ng isang tunog, ngayon magdagdag ng isa pang [tunog](#clickable=play-sound-block). ",
+          "music-ai-skill-sequence_100f6390-0a0c-4ff7-bc67-2979e4beed57": "I-drag ang hindi bababa sa dalawang [i-play](#clickable=play-sound-block) block sa ilalim ng [kapag pinagana](#clickable=when-run-block). ",
+          "music-ai-skill-sequence_d6a47c71-67df-4b83-950a-71b503c6cdb6": "Maganda iyan! "
+        },
+        "music-jam-sound": {
+          "music-ai-skill-sequence_100f6390-0a0c-4ff7-bc67-2979e4beed57": "Nahanap mo ang Paganahin button! Ngayon, kumonekta ng [i-play](#clickable=play-sound-block) block sa ilalim [kapag pinagana](#clickable=when-run-block). ",
+          "music-ai-skill-sequence_d6a47c71-67df-4b83-950a-71b503c6cdb6": "Magaling. Nai-play mo ang isang tunog!"
+        },
+        "musiclab_intro_change_sound": {
+          "musiclab_intro_change_sound_38551dcf-dfaf-4e47-8774-bd9f02621036": "Magaling. Matagumpay mong binago ang tunog.",
+          "musiclab_intro_change_sound_7a7f2fdb-0458-4b63-9a0a-7a19180b67f2": "Magaling. Matagumpay mong binago ang tunog.",
+          "musiclab_intro_change_sound_7eda7f13-3a56-42b1-a717-825eb8b01acf": "Mangyaring [baguhin](#clickable=play-sound-block-workspace) ang tunog.",
+          "musiclab_intro_change_sound_e63fb4ba-f0d0-495e-bea2-82f0d20f0477": "Magaling. Matagumpay mong binago ang tunog.",
+          "musiclab_intro_change_sound_f2594aee-b7e0-461e-95c5-8edab4d0c41a": "Magaling. Matagumpay mong binago ang tunog."
+        },
+        "musiclab_intro_function": {
+          "musiclab_intro_function_46d4cb8f-7dcf-4b78-b963-ca78d8cb439f": "Paki-play ang tunog sa pamamagitan ng paggamit ng function.",
+          "musiclab_intro_function_b6e6f37e-268f-42d2-bef5-62968613af46": "Magaling. Matagumpay mong ginamit ang function upang i-play ang tunog."
+        },
+        "musiclab_intro_play_sound": {
+          "musiclab_intro_play_sound_10152a9d-29b4-46e9-9080-9ad7a8937433": "I-drag ang [i-play](#clickable=play-sound-block) na block at ilakip ito sa [kapag nai-run](#clickable=when-run-block).",
+          "musiclab_intro_play_sound_34517aac-bcf5-4183-a71d-fafd0498e499": "Magaling. Matagumpay mong nai-play ang tunog."
+        },
+        "musiclab_intro_play_together": {
+          "musiclab_intro_play_together_5c2b8269-32d0-4798-b3e8-d679cb2a4be6": "Magaling. Matagumpay mong nai-play ang dalawang tunog ng sabay-sabay.",
+          "musiclab_intro_play_together_92348942-2028-4cc9-bd77-bc96b4ce57a9": "Mabuti na nakapag-play ka ng isang tunog, ngunit kailangan mong i-play ang dalawang tunog nang sabay-sabay.",
+          "musiclab_intro_play_together_ca6210c5-fb7e-473e-9428-d50c81e6faca": "Paki-play ang dalawang tunog nang sabay-sabay."
+        },
+        "musiclab_intro_repeat": {
+          "musiclab_intro_repeat_28936cc0-3bfc-4c00-8319-5886b587b29c": "Mabuting nakapag-play ka ng tunog nang dalawang beses. Paki-play ito ng tatlong beses.",
+          "musiclab_intro_repeat_41276380-4fc4-48cb-be28-b6be5dfb8dd5": "Minsan ka ng nnag-play ng tunog. Paki-play ito ng tatlong beses sa pamamagitan ng paggamit ng [ulitin](#clickable=repeat-block) na block.",
+          "musiclab_intro_repeat_b2a9ed31-f16f-45ac-9aaa-ab45620d6cd6": "Paki-play ang tunog ng tatlong beses. Ilakip ang [ulitin](#clickable=repeat-block) na block sa [kapag nai-run](#clickable=when-run-block). Pagkatapos ilagay ang [i-play](#clickable=play-sound-block) na block sa loob nito.",
+          "musiclab_intro_repeat_eaf348ed-21a0-499e-89a8-2f5beff52dd7": "Magaling. Matagumpay mong nai-play ang tatlong tunog."
+        },
+        "musiclab_intro_trigger": {
+          "musiclab_intro_trigger_063936aa-e4fc-4654-b695-1cb2f1ad989d": "Paki-play ng tunog gamit ang trigger.",
+          "musiclab_intro_trigger_5a0ba9ef-12ef-42eb-8377-c80ef540bbb0": "Magaling. Matagumpay mong nai-play ang tunog gamit ang trigger."
+        },
+        "musiclab_tutorial_change_sound": {
+          "musiclab_intro_change_sound_v2_6054328e-dc95-47fe-8c65-980ce00299f1": "Magaling! Nagdagdag ka ng mga bagong tunog sa iyong kanta. ",
+          "musiclab_intro_change_sound_v2_9ddfc062-5d48-4090-aa06-ff26c4a75916": "Magdagdag ng kahit isa pang tunog."
+        },
+        "musiclab_tutorial_drums": {
+          "musiclab_intro_drums_v2_8a21d216-d589-4129-b695-bf32dd4440e8": "Idagdag ang [tugtugin ang drums](#clickable=play-drums-block) na block at gumawa ng sarili mong mga beat!",
+          "musiclab_intro_drums_v2_d5c7c777-c009-470d-99b6-1a2e60be22df": "Napakagandang tunog naman!",
+          "musiclab_tutorial_drums_25bc1092-ffea-4236-b867-a7e47c85914c": "I-click ang [tugtugin ang drums](#clickable=play-drums-block) na block at gamitin ang beat maker para lumikha ng custom beat."
+        },
+        "musiclab_tutorial_function": {
+          "musiclab_intro_function_elementary_328ae4f1-4120-4555-bfba-4654bd618fd8": "Magaling. Matagumpay mong ginamit ang function upang i-play ang tunog.",
+          "musiclab_intro_function_elementary_33cfaef2-2b2e-4e45-93b8-88632b06f78a": "Ikonekta ang \"koro\" na block sa [kapag nai-run](#clickable=when-run-block) upang patugtugin ang mga tunog sa function."
+        },
+        "musiclab_tutorial_notes": {
+          "musiclab_intro_notes_v2_a40492dc-818f-4e02-ba2e-e7de19e291df": "Subukan ang [tugtugin ang nota](#clickable=play-notes-block) na block at bumuo ng sarili mong himig.",
+          "musiclab_intro_notes_v2_ca10f1fe-8755-49d5-864f-83772a128e36": "Magaling! Nakabuo ka ng sarili mong himig. ",
+          "musiclab_tutorial_notes_cdc6aa6b-b5a7-45d2-92e2-410eb5c4d3bc": "Mag-click sa [tugtugin ang nota](#clickable=play-notes-block) na block at gamitin ang keyboard upang lumikha ng custom na himig. "
+        },
+        "musiclab_tutorial_play_sound": {
+          "musiclab_intro_play_sound_10152a9d-29b4-46e9-9080-9ad7a8937433": "Natagpuan mo ang I-run na button! Ngayon, i-drag ang [tugtugin](#clickable=play-sound-block) na block at ikonekta ito sa [kapag nai-run](#clickable=when-run-block).",
+          "musiclab_intro_play_sound_34517aac-bcf5-4183-a71d-fafd0498e499": "Magaling. Nai-play mo ang isang tunog!"
+        },
+        "musiclab_tutorial_play_together": {
+          "musiclab_intro_play_together_elementary_a73d098d-932c-416e-9d5a-4585178fe866": "Magaling na trabaho sa pagpapatugtog ng isang tunog; subukan mo naman na magpatugtog ng dalawang tunog nang sabay-sabay. Idagdag ang dalawang [i-play](#clickable=play-sound-block-workspace) na block _sa_ [tugtugin nang sabay](#clickable=play-sounds-together-block-workspace) na block.",
+          "musiclab_intro_play_together_elementary_b1ec52da-2b60-4e02-8512-60495bbb79e6": "Magaling. Maganda ang dalawang tunog na iyon kapag pinatugtog nang sabay!",
+          "musiclab_intro_play_together_elementary_c5abfcf3-0d24-4405-9249-aeb85e0a01ce": "Patugtugin ang dalawang tunog nang sabay-sabay. Hint: Subukan na patugtugin nang sabay-sabay ang dalawang magkaibang uri ng tunog, tulad ng tambol at bass beat!",
+          "musiclab_tutorial_play_together_ebbe089b-ecdc-4cd8-9555-c38271706f31": "Wala pang tunog na napatugtog. Ikonekta ang [tugtugin nang sabay](#clickable=play-sounds-together-block) na block sa ilalim ng [kapag nai-run](#clickable=when-run-block). Pagkatapos, idagdag ang dalawang [tugtugin](#clickable=play-sound-block-workspace) na block _sa_ [tugtugin nang sabay](#clickable=play-sounds-together-block-workspace) na block."
+        },
+        "musiclab_tutorial_repeat": {
+          "musiclab_intro_repeat_elementary_1eaff1ec-353f-48fb-8a07-383e4dd1f918": "Magaling. Matagumpay mong napatugtog ang isang tunog ng tatlong beses!",
+          "musiclab_intro_repeat_elementary_7870662b-99f3-4920-9a0e-f03a9386bb34": "Patugtugin ang isang tunog ng tatlong beses. Ilakip ang [ulitin](#clickable=repeat-block) na block sa [kapag nai-run](#clickable=when-run-block). Pagkatapos, ilagay ang [tugtugin](#clickable=play-sound-block) na block sa loob nito.",
+          "musiclab_intro_repeat_elementary_81debb7d-9c0a-466c-b618-a6f5639e0b1b": "Inulit mo ang isang tunog nang dalawang beses. Ngayon, patugtugin ito ng [tatlong](#clickable=repeat-block-field-workspace) beses.",
+          "musiclab_intro_repeat_elementary_ef93b774-6a6b-4364-8e37-85ce20e15450": "Pinatugtog mo ang isang tunog nang isang beses. Ngayon, patugtugin ito ng tatlong beses sa pamamagitan ng paglalagay ng [3](#clickable=repeat-block-field-workspace) sa [ulitin](#clickable=repeat-block) na block."
+        },
+        "musiclab_tutorial_trigger": {
+          "musiclab_intro_trigger_elementary_55abe67c-58ad-4ce2-aab9-172acb91a090": "Wala pang na-trigger. ",
+          "musiclab_intro_trigger_elementary_7d8f341d-9582-4fc8-8622-464260ce978c": "Magaling. Matagumpay mong nai-play ang tunog gamit ang trigger."
+        }
+      }
+    }
+  }
+}

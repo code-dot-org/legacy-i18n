@@ -1,0 +1,38 @@
+{
+  "lt-LT": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "noun17": "riteris",
+            "noun25": "dykuma",
+            "noun26": "knygos",
+            "noun29": "robotas",
+            "noun45": "akmenį",
+            "noun52": "drakonas",
+            "noun64": "piratas",
+            "noun71": "Burbulas",
+            "noun8": "sumuštinis",
+            "noun9": "uola",
+            "probabilityContinueButton_24": "Tęsti"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Atgal"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Iš naujo"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "probabilityContinueButton_24": "Tęsti"
+          }
+        }
+      }
+    }
+  }
+}

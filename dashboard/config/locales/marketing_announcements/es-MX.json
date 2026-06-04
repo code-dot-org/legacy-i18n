@@ -1,0 +1,20 @@
+{
+  "es-MX": {
+    "data": {
+      "marketing_announcements": {
+        "banners": {
+          "curriculum-launch-2024": {
+            "body": "Explora nuestras últimas unidades y recursos de aprendizaje profesional para inspirar a futuros innovadores tecnológicos.",
+            "buttonText": "Mira las novedades",
+            "title": "¡Descubre el nuevo y actualizado plan de estudios!"
+          },
+          "superhero": {
+            "body": "Únete a nuestro altamente solidario Programa de Aprendizaje Profesional para educadores de secundaria y preparatoria.",
+            "buttonText": "Aprenda más",
+            "title": "¡Ayuda a tus estudiantes a convertirse en superhéroes!"
+          }
+        }
+      }
+    }
+  }
+}

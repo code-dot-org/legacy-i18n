@@ -1,0 +1,79 @@
+{
+  "el-GR": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Προβολή δεδομένων",
+            "dataViewButton_25": "Προβολή δεδομένων",
+            "noun1": "δάσους",
+            "noun11": "μολύβι",
+            "noun17": "ιππότης",
+            "noun21": "κάστρο",
+            "noun25": "έρημος",
+            "noun26": "Βιβλία",
+            "noun27": "τηλεσκόπιο",
+            "noun28": "κερί",
+            "noun29": "ρομπότ",
+            "noun30": "βιβλίο",
+            "noun32": "αυτοκόλλητο",
+            "noun33": "κήπος",
+            "noun37": "ωκεανός",
+            "noun4": "οδοντόβουρτσα",
+            "noun43": "κάκτος",
+            "noun45": "πέτρα",
+            "noun46": "Ανανάς",
+            "noun47": "Μπισκότο",
+            "noun48": "κοιλάδα",
+            "noun5": "αλεπού",
+            "noun50": "ομπρέλα",
+            "noun52": "δράκος",
+            "noun60": "νησί",
+            "noun63": "πληκτρολόγιο",
+            "noun64": "πειρατής",
+            "noun66": "τσαγιέρα",
+            "noun67": "γυαλιά ηλίου",
+            "noun68": "ποταμός",
+            "noun69": "φίλτρο",
+            "noun7": "σπάτουλα",
+            "noun71": "φυσαλλίδα",
+            "noun8": "σάντουιτς",
+            "noun9": "σπηλιά",
+            "probabilityContinueButton_24": "Συνέχεια"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Πίσω"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Φαγητό",
+            "PEOPLE": "Άτομα",
+            "allButtonText": "Ολα"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "Φαγητό",
+            "PEOPLE": "Άτομα",
+            "allButtonText": "Ολα"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Επαναφορά"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "Προβολή δεδομένων",
+            "dataViewButton_25": "Προβολή δεδομένων",
+            "probabilityContinueButton_24": "Συνέχεια"
+          }
+        }
+      }
+    }
+  }
+}

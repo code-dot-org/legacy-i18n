@@ -1,0 +1,93 @@
+{
+  "de-DE": {
+    "data": {
+      "panels": {
+        "music-jam-panels-ai": {
+          "music_ai_panels_aibeatblock-2590f59d-fc81-460c-8499-036f2a1f5b60": "Beginne, indem du vier deiner eigenen Beats hinzufügst. ",
+          "music_ai_panels_aibeatblock-6678c7d9-3f09-4960-9113-548c9cfb156e": "Versuche, deinen eigenen Beat mit KI zu erstellen. ",
+          "music_ai_panels_aibeatblock-dbb9516c-1147-4f1e-951a-4ef7e00c129f": "Die KI generiert dann basierend auf deinem Beginn weitere Beats. ",
+          "music_ai_panels_aibeatblock_1-c7b18f33-4cd4-40e8-8904-42ec59b8c427": "Wie funktioniert das?\n\nDie KI wurde mit vielen verschiedenen Schlagzeugrhythmen trainiert und hat dadurch gelernt, zu prognostizieren, was als nächstes kommt. ",
+          "music_ai_panels_function-973d8506-2906-4bdf-96c6-e08d64b1e677": "Nutze KI (künstlicher Intelligenz) und erstelle neue Beats!"
+        },
+        "music-jam-panels-ai-temperature": {
+          "music_ai_panels_aibeatblock-d2ba442b-68e2-47f1-abd5-15c49f5d243c": "Bei einer höheren Temperatur erzeugt die KI überraschendere Töne.",
+          "music_ai_panels_aibeatblock_temperature_1-10253ec1-46f6-4286-a421-f54b336a2489": "Probiere verschiedene Temperaturen aus und sieh, was passiert!",
+          "music_ai_panels_aibeatblock_temperature_1-217131e9-522c-4f14-8fd4-0873ac2c1c75": "Du kannst jetzt die Temperatur der KI ändern, um ihre Vorhersagen abenteuerlicher zu machen. ",
+          "music_ai_panels_aibeatblock_temperature_3-4a5ea7cb-f73e-4ee8-9cf0-7c6681166f71": "Bei einer niedrigeren Temperatur bleibt die KI näher an dem, was du vorgegeben hast. "
+        },
+        "music-jam-panels-functions": {
+          "music_ai_panels_function_2-4c0067c6-4389-4f22-9bb1-9e80df2d3cf6": "Um diese Funktion zu verwenden, rufe sie im Block „bei Ausführung“ auf.",
+          "music_ai_panels_function_2-c8877cb4-6e4a-4df6-8f35-d07d428a37ed": "Als Nächstes siehst du eine **Funktion**. Dabei handelt es sich um ein Stück Code mit einem bestimmten Zweck.\n\nBeachte, wie sie sich von „bei Ausführung“ unterscheidet. "
+        },
+        "music-jam-panels-outro": {
+          "music_ai_panels_function-973d8506-2906-4bdf-96c6-e08d64b1e677": "Wow! Du hast gerade Funktionen in deinem Code verwendet.\nDu bist ja schon fast ein/e Profi-Programmierer/in!",
+          "music_ai_panels_function-f164a0ad-f4a0-4fb7-a4a4-a0269980b587": "An der Universität habe ich Informatik studiert und an Programmierwettbewerben teilgenommen.",
+          "music_ai_panels_function_orlando_1-3f60bf55-4eee-4e42-ac18-3250154cb9ad": "Sie vervielfachen meinen kreativen Prozess!",
+          "music_ai_panels_function_orlando_1-6aa299b0-1069-49c8-817f-b450316e3ce7": "Wenn du weiter programmierst, kannst auch du irgendwann etwas erschaffen, dass Millionen von Menschen erreicht!",
+          "music_ai_panels_function_orlando_1-f035b103-9b30-4dfa-a757-f2a2c37c61bc": "Heute versorgt mein Code Millionen von Zuhörer/innen auf der ganzen Welt mit Musik.",
+          "music_ai_panels_function_orlando_3-2ab47291-490a-409a-87e7-22b140c0a9f3": "Als Teenager habe ich es geliebt, Musik zu hören.",
+          "music_ai_panels_function_orlando_3-37c593a7-2cf3-44e3-9b22-f8a2de64646f": "Mit Funktionen kann ich große Projekte aus kleinen Code-Blöcken erstellen.",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "Als Softwareentwickler nutze ich die ganze Zeit Funktionen."
+        },
+        "music-jam-panels-playtogether": {
+          "music_ai_panels_playtogether_1-91e352ba-fc4d-4157-96c8-ed0141f3387d": "Jetzt bringe ich Musikliebhabern bei, herauszufinden, was sie mögen und was nicht.",
+          "music_ai_panels_playtogether_1-c6032955-4743-4312-b604-df28a462dd77": "Ich nutze dieses Wissen und meine Vorstellungskraft, um kreative Lösungen zu entwickeln.",
+          "music_ai_panels_playtogether_3-3f141e1d-8f98-458f-ab5e-d64387c3b87e": "An der Universität habe ich Geschichte studiert, um die Menschen zu verstehen.",
+          "music_ai_panels_playtogether_3-b01a9362-2f56-4898-b3d6-983fe3eb598b": "Ich arbeite mit Programmierern zusammen, um coole Produkte zu entwickeln. Ich bin Produktmanager.",
+          "music_ai_panels_playtogether_3-fa7e7e9c-4ae6-45a7-8248-bef386648cff": "Toll gemacht! Du hast gerade deine ersten Zeilen codiert.",
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "Werde als Nächstes kannst du selbst kreativ und experimentiere mit Klangkombinationen. "
+        },
+        "music_lab_intro_panels_start2": {
+          "musiclab_intro_panels_start_v2-415ec56a-f841-421b-adff-b680e8d4ca35": "#### ✨ Willkommen im Music Lab ✨\n\nMachen dich bereit,  um mit Code zu musizieren!",
+          "musiclab_intro_panels_start_v2-623c36d1-b475-414b-8e2f-da7d27012391": "### Ändere den Sound\n\nKlicke auf den Soundblock, um auf die Soundbibliothek zuzugreifen. \n\nWähle einen Sound, der dir gefällt!",
+          "musiclab_intro_panels_start_v2-d2e2064a-8f39-452f-81f5-aab175d5a165": "#### Verwendung der Anleitung\n\n<p style=\"color: black;\"><span style=\"color: #009EB0;\">→</span> 1. Lies die Anweisungen.</p>\n\n<p style=\"color: black;\"><span style=\"color: #ED6060;\">→</span> 2. Ziehe Blöcke in den Arbeitsbereich.</p>\n\n<p style=\"color: black;\"><span style=\"color: #FFA400;\">→</span> 3. Drücke ▶ Abspielen, um dein Lied zu starten.</p>\n\n<p style=\"color: black;\"><span style=\"color: #9660BF;\">→</span>  4. Drücke Weiter für das nächste Level.</p>"
+        },
+        "musiclab_intro_panels_end_2": {
+          "musiclab_intro_panels_end-70b08fdd-abbf-42bb-bdc9-d406bb513faf": "#### Du bist dran!\n\nIn der Toolbox findest du jetzt einige Neuheiten, darunter:\n\n-   Einen Block für Beats\n-   Soundeffekte wie Reverb und Filter\n-   Einen Synthesizer-Block\n-   Einen Block, um das, was gespielt wird, zufällig zu vermischen\n\nLos geht’s!"
+        },
+        "musiclab_intro_panels_function_2": {
+          "musiclab_intro_panels_function-b2da9c67-9c99-42b2-9c72-c2e576663899": "Ein cooles Feature in Music Lab ermöglicht dir, eine Reihe von Blöcken zu nehmen und sie in deinen eigenen Block zu legen. In der Codierung wird dies als Erstellen einer _Funktion_bezeichnet.",
+          "musiclab_intro_panels_function-e62e1783-6e0c-4dfb-9300-5dd081a80614": "Du kannst deine neue Funktion „aufrufen“, indem du den Block mit dem passenden Namen wie folgt verwendest."
+        },
+        "musiclab_intro_panels_start_2": {
+          "musiclab_intro_panels_start-421d64b2-c4db-42cb-ac1f-de66a4d22fa7": "#### Willkommen im Music Lab!\n\nMit Music Lab kannst du Musik mithilfe von Code mixen, remixen und sogar performen. Mach dir keine Sorgen, wenn du nicht viel über Code oder sogar Musik weißt! Alles, was du brauchst, ist ein wenig Zeit und etwas Neugier, um deine eigenen Kreationen zu schaffen."
+        },
+        "musiclab_tutorial_panels_function": {
+          "musiclab_intro_panels_function_pdx-952b5575-5487-40c6-8a7e-4e37339d81d3": "### Nutze deine neue Funktion!\n\nJetzt kannst du deine neue Funktion jederzeit nutzen, indem du den Block mit dem Namen deiner Funktion auswählst. \n\nDieser neue Block **ruft** deine Funktion **auf**, wenn du Ausführen drückst. ",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "### Funktionen\n\nErstelle eine **Funktion**, um einen bestimmten Teil des Codes abzuspielen, wann immer er aufgerufen wird. \n\nErstelle **zuerst** deine Funktion mit den Sounds, die dir gefallen."
+        },
+        "musiclab_tutorial_panels_notes": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### Komponiere deine eigene Melodie!\n\nVerwende den Block **Noten abspielen**, um deine eigene Melodie zu komponieren.",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "### Komponiere deine eigenen Beats!\n\nVerwende den Block **Schlagzeug spielen**, um deine eigenen Beats zu komponieren.\n\nViel Spaß!"
+        },
+        "musiclab_tutorial_panels_playtogether": {
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "### Zusammen abspielen\n\nSpiel Sounds gleichzeitig ab! Zieh zwei oder mehr Sounds in den Block **Zusammen abspielen**."
+        },
+        "musiclab_tutorial_panels_repeat": {
+          "musiclab_intro_panels_playtogether_pdx-a0d88b4a-e9a8-4641-8ec9-3ce98e7a1cc4": "### Wiederhole einen Sound\n\nWähle einen Sound aus und lege mithilfe eines Wiederholungsblocks fest, wie oft er abgespielt werden soll."
+        },
+        "musiclab_tutorial_panels_trigger": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### Live-Musik abspielen!\n\nDu kannst Auslöser verwenden, um Live-Musik abzuspielen. \n\nErstelle zuerst deinen **Auslöser**-Block mit dem Sound, den er abspielen soll.",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "Dann **löse** deine neuen Sounds **aus**, während dein Song abgespielt wird."
+        },
+        "self-paced-pl-ex-gen-ai-customizing_24_2024": {
+          "game_design_spr_types-4936be88-574e-4dd8-a31f-e671e54e482b": "[empty string]",
+          "game_design_spr_types-53c92e2f-0462-48a7-8070-e1224840f013": "[empty string]",
+          "game_design_spr_types-6451ed33-47e5-458c-9da1-d89e123d039c": "[empty string]",
+          "gen-ai-panels-test-L1-a74895ac-5363-4d66-9831-a3d899ea8ed7": "[empty string]",
+          "self-paced-pl-gen-ai-customizing-project_02_2024-d188940e-a67a-4deb-8fe0-80956166fdc5": "[empty string]"
+        },
+        "self-paced-pl-ex-gen-ai-foundations_14_2024": {
+          "game_design_spr_types-4936be88-574e-4dd8-a31f-e671e54e482b": "[empty string]",
+          "game_design_spr_types-53c92e2f-0462-48a7-8070-e1224840f013": "[empty string]",
+          "game_design_spr_types-6451ed33-47e5-458c-9da1-d89e123d039c": "[empty string]",
+          "gen-ai-panels-test-L1-a74895ac-5363-4d66-9831-a3d899ea8ed7": "[empty string]",
+          "self-paced-pl-gen-ai-customizing-project_02_2024-d188940e-a67a-4deb-8fe0-80956166fdc5": "[empty string]"
+        },
+        "usiclab_tutorial_panels_end": {
+          "musiclab_intro_panels_end_pdx-88ca8817-6cb7-4c5b-a08a-69fc2267eb0b": "#### 🎶 Bereit zu jammen? 🎶\n\nDu hast die Grundlagen gelernt und bist jetzt bereit, deinen eigenen Song zu kreieren! \n\nSieh dir alle neuen Sounds und Anpassungen in der Toolbox an. \n\nKlicke auf Weiter, um zu beginnen. "
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "hr-HR": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "noun17": "vitez",
+            "noun25": "pustinja",
+            "noun27": "teleskop",
+            "noun29": "robot",
+            "noun45": "kamen",
+            "noun52": "zmaj",
+            "noun64": "gusar",
+            "noun8": "sendvič",
+            "noun9": "špilja",
+            "probabilityContinueButton_24": "Nastavi"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "Nazad"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "Ispočetka"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "probabilityContinueButton_24": "Nastavi"
+          }
+        }
+      }
+    }
+  }
+}

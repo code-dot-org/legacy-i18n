@@ -1,0 +1,20 @@
+{
+  "blockly_blockWhenRun": "երբ կսկսի",
+  "blockly_blockWhenRunTooltip": "երբ կսկսի",
+  "blockly_controlsRepeatInputDo": "անել",
+  "blockly_controlsRepeatTitle": "կրկնել %1 անգամ",
+  "blockly_controlsRepeatTooltip": "Կատարել որոշ պնդումներ մի քանի անգամ.",
+  "blockly_toolboxCategoryEvents": "Իրադարձություններ",
+  "blockly_toolboxCategoryFunctions": "գործառույթները",
+  "blockly_toolboxCategoryLogic": "տրամաբանություն",
+  "blockly_toolboxCategoryMath": "Մաթեմատիկա",
+  "blockly_toolboxCategoryVariables": "փոփոխականների",
+  "continue": "Շարունակել",
+  "effectsLabelsMedium": "միջին",
+  "panelHeaderInstructions": "Հրահանգներ",
+  "panelHeaderWorkspace": "խաղային տարածք",
+  "select": "ընտրել",
+  "share": "Տարածել",
+  "soundsFilterAll": "All",
+  "startOver": "Վերսկսել"
+}

@@ -1,0 +1,78 @@
+{
+  "sq-AL": {
+    "data": {
+      "validations": {
+        "mix-move-ai-play-together": {
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "Këto tingujt janë të mrekullueshëm së bashku!"
+        },
+        "mix-move-ai-sequence": {
+          "music-ai-skill-sequence2_3_0f4e2e3e-fbf3-4fb6-98f7-890d38a2e280": "Kjo tingëllon shkëlqyeshëm! ",
+          "music-ai-skill-sequence2_3_1aca0f88-2ab4-41e0-a026-8a3bbbd5cbd4": "Kjo tingëllon shkëlqyeshëm! ",
+          "music-ai-skill-sequence2_3_4116f123-a6d2-499e-bd1e-aa81bdb77b6d": "Kjo tingëllon shkëlqyeshëm! ",
+          "music-ai-skill-sequence2_3_42073586-a6b1-4601-8537-f251f003dbd4": "Kjo tingëllon shkëlqyeshëm! ",
+          "music-ai-skill-sequence2_3_a73de379-9a46-4c14-8cbf-e4af5ec56370": "Kjo tingëllon shkëlqyeshëm! ",
+          "music-ai-skill-sequence2_3_ab984b1f-77bb-4212-b9b2-7f01679e3bca": "Kjo tingëllon shkëlqyeshëm! ",
+          "music-ai-skill-sequence2_3_bdf7ebe3-6e7c-41e2-950c-e7fbeaffeff2": "Kjo tingëllon shkëlqyeshëm! ",
+          "music-ai-skill-sequence2_3_cc846575-fc94-438c-a446-41ca46e828a2": "Kjo tingëllon shkëlqyeshëm! ",
+          "music-ai-skill-sequence_d6a47c71-67df-4b83-950a-71b503c6cdb6": "Kjo tingëllon shkëlqyeshëm! "
+        },
+        "music-jam-ai": {
+          "music-ai-skill-aibeats_2ec51257-daa4-40af-b5d4-4b42a2cfaf11": "Asnjë tingull nuk është luajtur ende. ",
+          "music-ai-skill-sequence_a0f44420-3323-439a-be62-f0aa67dbcbe1": "Klikoni në kutinë bosh në bllokun [luaj daulle AI](#clickable=id-left:play_pattern_ai_at_current_location_simple2) për të gjeneruar një ritëm të ri. ",
+          "music-jam-ai_aa2b5bf0-1d71-4dbe-b835-888f9fde291c": "Klikoni në kutinë bosh në bllokun [luaj daulle AI](#clickable=id-left:play_pattern_ai_at_current_location_simple2), zgjidhni disa ritme, pastaj klikoni “Ekzekuto”."
+        },
+        "music-jam-ai-temperature": {
+          "music-ai-skill-aibeats-temperature_1_1a17f661-6104-4b40-a4b9-aa577b660683": "Zgjidhni disa rrahje në [luaj daulle AI](#clickable=id-left:play_pattern_ai_at_current_location_simple2) për të filluar. Pastaj klikoni “Ekzekuto”.",
+          "music-ai-skill-aibeats_2ec51257-daa4-40af-b5d4-4b42a2cfaf11": "Asnjë tingull nuk është luajtur ende. ",
+          "music-ai-skill-sequence_a0f44420-3323-439a-be62-f0aa67dbcbe1": "Klikoni në kutinë bosh në bllokun [luaj daulle AI](#clickable=id-left:play_pattern_ai_at_current_location_simple2), ndryshoni rrëshqitësin e temperaturës dhe gjeneroni një ritëm të ri."
+        },
+        "music-jam-functions-chorus": {
+          "music-ai-functions-chorus_e1d6c731-90ed-4e26-a2cd-040bfc5c373f": "Lidhni bllokun [intro](#clickable=flyout-first-block) dhe [chorus](#clickable=flyout-second-block) nën [kur ekzekutohet](#clickable=when-run-block) për të luajtur tingujt në funksion.",
+          "music-ai-functions-doubleChorus_2_211ec330-8549-468a-9359-6f58deb212a2": "Pothuajse atje! Sigurohuni që të shtoni bllokun [intro](#clickable=flyout-first-block) nën [kur ekzekutohet](#clickable=when-run-block).",
+          "music-ai-functions-doubleChorus_2_8596d526-19f0-43f3-bc07-02366a151f2a": "Ju keni përdorur të dy funksionet! Funksionet ju ndihmojnë të ripërdorni kodin shpejt. Punë e shkëlqyeshme! ",
+          "music-ai-functions-doubleChorus_2_d72de94c-fc7b-4fa8-a9bf-4c67ec49841c": "A janë shtuar të dy blloqet e funksioneve? Sigurohuni që të shtoni bllokun [kor](#clickable=flyout-second-block) nën [kur ekzekutohet](#clickable=when-run-block). "
+        },
+        "music-jam-functions-intro": {
+          "music-ai-functions-chorus_e1d6c731-90ed-4e26-a2cd-040bfc5c373f": "Lidhni bllokun [intro](#clickable=flyout-first-block) nën [kur ekzekutohet](#clickable=when-run-block) për të luajtur tingujt në funksion."
+        },
+        "music-jam-functions-verse": {
+          "music-ai-skill-function-verse_03ed3be5-172e-4df5-97cb-075d4032388f": "Ky kor tingëllon shkëlqyeshëm! Tani, shtoni tingujt në funksionin [vargu](#clickable=id:verse_workspace). ",
+          "music-ai-skill-function-verse_fc9881f2-7571-49f1-8971-dcab68a657a9": "Punë e shkëlqyeshme! Ju jeni duke organizuar kodin tuaj me funksione!",
+          "music-ai-skill-sequence_a0f44420-3323-439a-be62-f0aa67dbcbe1": "Nuk ka luajtur ende asgjë. "
+        },
+        "music-jam-playtogether": {
+          "music-ai-skill-playtogether_36540a11-c67f-47da-bb3a-e2bb6181e9d1": "Asnjë tingull nuk është luajtur ende. Shtoni dy blloqe [luaj](#clickable=play-sound-block)  në bllokun [luaj së bashku](#clickable=play-sounds-together-block-workspace).",
+          "music-ai-skill-playtogether_795b9999-0f45-441c-bd81-23af6c157f81": "Luaj dy tinguj të ndryshëm [sounds](#clickable=play-sound-block) në bllokun [luajnë së bashku](#clickable=id-up-left:play_sounds_together).",
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "Këto tingujt janë të mrekullueshëm së bashku!"
+        },
+        "music-jam-playtogether-preview": {
+          "music-ai-preview-playtogether_c0220337-0f75-4cdb-b35b-6132fe792482": "Zgjidhni dy tinguj të ndryshëm. Blloku [luaj së bashku](#clickable=id:play_sounds_together) funksionon më mirë kur ka [tinguj](#clickable=play-sound-block-workspace) të ndryshëm  duke luajtur. ",
+          "music-ai-skill-sequence_72970c41-8593-4cb2-a028-efec3f9d143b": "Ju mund të luani më shumë se një tingull në të njëjtën kohë kur përdorni bllokun [play together](#clickable=id:play_sounds_together)."
+        },
+        "music-jam-playtogether-sequence": {
+          "music-ai-skill-playtogether_36540a11-c67f-47da-bb3a-e2bb6181e9d1": "Asnjë tingull nuk është luajtur ende. Shtoni dy blloqe [luaj](#clickable=play-sound-block)  në bllokun [luaj së bashku](#clickable=id-left:play_sounds_together).",
+          "music-ai-skill-playtogether_sequence_3_8db01d98-40e3-4fb3-bcee-0f59b17262bb": "Luaj tinguj të ndryshëm në secilin bllok [luajnë së bashku](#clickable=id-up-left:play_sounds_together).",
+          "music-ai-skill-playtogether_sequence_524d0be3-14c2-4736-bdbf-d709eda13ff1": "Luaj tinguj të ndryshëm në secilin bllok [luajnë së bashku](#clickable=id-up-left:play_sounds_together_block_2).",
+          "music-ai-skill-playtogether_sequence_7e5b311d-9f61-4fdf-8431-5b05e71bcc8e": "Këto tingujt janë të mrekullueshëm së bashku!"
+        },
+        "music-jam-sequence": {
+          "music-ai-skill-sequence2_3_0f4e2e3e-fbf3-4fb6-98f7-890d38a2e280": "Kjo tingëllon shkëlqyeshëm! ",
+          "music-ai-skill-sequence2_3_1aca0f88-2ab4-41e0-a026-8a3bbbd5cbd4": "Kjo tingëllon shkëlqyeshëm! ",
+          "music-ai-skill-sequence2_3_1e873460-2b14-4dd3-b75a-a97489b29c58": "A e dini se mund të ndryshoni tingullin? Klikoni mbi emrin [zërit](#clickable=play-sound-block-workspace). ",
+          "music-ai-skill-sequence2_3_4116f123-a6d2-499e-bd1e-aa81bdb77b6d": "Kjo tingëllon shkëlqyeshëm! ",
+          "music-ai-skill-sequence2_3_42073586-a6b1-4601-8537-f251f003dbd4": "Kjo tingëllon shkëlqyeshëm! ",
+          "music-ai-skill-sequence2_3_a73de379-9a46-4c14-8cbf-e4af5ec56370": "Kjo tingëllon shkëlqyeshëm! ",
+          "music-ai-skill-sequence2_3_ab984b1f-77bb-4212-b9b2-7f01679e3bca": "Kjo tingëllon shkëlqyeshëm! ",
+          "music-ai-skill-sequence2_3_bdf7ebe3-6e7c-41e2-950c-e7fbeaffeff2": "Kjo tingëllon shkëlqyeshëm! ",
+          "music-ai-skill-sequence2_3_cc846575-fc94-438c-a446-41ca46e828a2": "Kjo tingëllon shkëlqyeshëm! ",
+          "music-ai-skill-sequence2_e3a14922-603d-4ea2-8eaf-4e9ce817f651": "Ju luani një tingull, tani shtoni një tjetër [zë](#clickable=play-sound-block). ",
+          "music-ai-skill-sequence_100f6390-0a0c-4ff7-bc67-2979e4beed57": "Tërhiqni të paktën dy blloqe [play](#clickable=play-sound-block) nën [kur ekzekutohet](#clickable=when-run-block). ",
+          "music-ai-skill-sequence_d6a47c71-67df-4b83-950a-71b503c6cdb6": "Kjo tingëllon shkëlqyeshëm! "
+        },
+        "music-jam-sound": {
+          "music-ai-skill-sequence_100f6390-0a0c-4ff7-bc67-2979e4beed57": "Ju gjetët butonin Ekzekuto! Tani, lidhni një bllok [play](#clickable=play-sound-block) nën [kur ekzekutohet](#clickable=when-run-block). "
+        }
+      }
+    }
+  }
+}

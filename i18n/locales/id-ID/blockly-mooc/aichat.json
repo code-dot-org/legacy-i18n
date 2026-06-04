@@ -1,0 +1,20 @@
+{
+  "addCustomizationButtonText": "Tambahkan",
+  "addCustomizationCompletionText": "Ditambahkan",
+  "aria_flag": "bendera",
+  "aria_startOver": "Mulai dari awal",
+  "continue": "Lanjutkan",
+  "editModeButtonText": "Edit",
+  "modelCard_descriptionHeader": "Deskripsi",
+  "modelComparisonCompletionButton": "Selesai",
+  "modelCustomization_updateButtonText": "Update",
+  "modelCustomizationTab_modelPublishText": "Publikasikan",
+  "modelCustomizationSaveButtonText": "Simpan",
+  "remove": "Hapus",
+  "saveChangesSucessAlert": "Disimpan",
+  "startOverAichatModelCustomizations": "Ini akan mengatur ulang level ini ke kondisi awalnya dan menghapus segala penyesuaian model atau informasi kartu model yang telah Anda tambahkan atau ubah.",
+  "technicalInfoHeader_overview": "Tinjauan",
+  "technicalInfoHeader_trainingData": "Data Latihan",
+  "upload": "Unggah",
+  "waitingForChatResponse": "Menunggu tanggapan..."
+}

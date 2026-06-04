@@ -1,0 +1,14 @@
+{
+  "mk-MK": {
+    "data": {
+      "course_offerings": {
+        "halloween": {
+          "display_name": "ноќ на вештерките"
+        },
+        "valentine": {
+          "display_name": "валентин"
+        }
+      }
+    }
+  }
+}

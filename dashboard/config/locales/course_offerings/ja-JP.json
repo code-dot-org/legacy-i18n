@@ -1,0 +1,252 @@
+{
+  "ja-JP": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "集中CSコース入門"
+        },
+        "ai-ethics": {
+          "display_name": "当社のAI倫理規定"
+        },
+        "aiml": {
+          "display_name": "AIと機械学習"
+        },
+        "algebra": {
+          "display_name": "算数とコンピュータサイエンス"
+        },
+        "algebrab": {
+          "display_name": "代数学のコンピューター サイエンス: コースB"
+        },
+        "allthethingscourse": {
+          "display_name": "全部"
+        },
+        "applab-intro": {
+          "display_name": "アプリラボの紹介"
+        },
+        "aquatic": {
+          "display_name": "マインクラフト: ボヤージュ アクアティック"
+        },
+        "artist": {
+          "display_name": "アーティスト"
+        },
+        "code-break": {
+          "display_name": "コードブレイク"
+        },
+        "code-break-younger": {
+          "display_name": "低学年向けコードブレイク"
+        },
+        "course1": {
+          "display_name": "コース1"
+        },
+        "course2": {
+          "display_name": "コース2"
+        },
+        "course3": {
+          "display_name": "コース3"
+        },
+        "course4": {
+          "display_name": "コース4"
+        },
+        "coursea": {
+          "display_name": "CS基礎：コースA"
+        },
+        "courseb": {
+          "display_name": "CS基礎：コースB"
+        },
+        "coursec": {
+          "display_name": "CS基礎：コースC"
+        },
+        "coursed": {
+          "display_name": "CS基礎：コースD"
+        },
+        "coursee": {
+          "display_name": "CS基礎：コースE"
+        },
+        "coursee-ramp": {
+          "display_name": "コースランプ"
+        },
+        "coursef": {
+          "display_name": "CS基礎：コースF"
+        },
+        "csa-self-paced-pl": {
+          "display_name": "CSAパイロットティーチャー向けCode.orgのナビゲート"
+        },
+        "csa-u8-dev": {
+          "display_name": "csa-u8-dev"
+        },
+        "csa5-exemplars": {
+          "display_name": "csa5-exemplars"
+        },
+        "csd": {
+          "display_name": "コンピューター サイエンス発見"
+        },
+        "csd-post-survey": {
+          "display_name": "CSD生徒 コース後アンケート ('18～'19) "
+        },
+        "csd3-virtual": {
+          "description": "このゲームラボ入門環境では、アニメーション、インタラクティブアート、ゲームをプログラミングしながら、自分のペースで進んでください。",
+          "display_name": "自習型のゲームラボ入門"
+        },
+        "csp": {
+          "display_name": "コンピューター サイエンス原則"
+        },
+        "csp-mid-survey": {
+          "display_name": "CSP生徒向け中間アンケート"
+        },
+        "csp3-virtual": {
+          "description": "App Lab で JavaScript を使ってリッチでインタラクティブなアプリを作成する機能をアンロックしましょう！",
+          "display_name": "アプリラボでの自習型のタートルプログラミング入門"
+        },
+        "csp5-virtual": {
+          "display_name": "アプリラボのイベント駆動型プログラミング"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "サイバーセキュリティとグローバルインパクト"
+        },
+        "dance": {
+          "display_name": "ダンスパーティー (2018)"
+        },
+        "dance-ai": {
+          "display_name": "ダンスパーティー：AI版"
+        },
+        "dance-extras": {
+          "display_name": "ダンスを続ける (2018)"
+        },
+        "dance-unplugged": {
+          "display_name": "オフラインのダンスパーティー"
+        },
+        "deepdive-debugging": {
+          "display_name": "教育者向けのデバッグレッスン"
+        },
+        "design-process": {
+          "display_name": "設計プロセス"
+        },
+        "devices": {
+          "display_name": "デバイスを使ってアプリを作る（Circuit Playground）"
+        },
+        "edit-code": {
+          "display_name": "コードを編集します。"
+        },
+        "facilitator-onboarding": {
+          "display_name": "ファシリテーター・オンボーディング"
+        },
+        "fit2019-apprentice": {
+          "display_name": "夏のワークショップ2019の見習い用復習資料"
+        },
+        "flappy": {
+          "display_name": "フラッピー コード"
+        },
+        "frozen": {
+          "display_name": "アナとエルザとコーディング"
+        },
+        "gumball": {
+          "display_name": "ガムボール プレイラボ"
+        },
+        "halloween": {
+          "display_name": "ハロウィーン"
+        },
+        "hello-world-animals": {
+          "display_name": "ハロー・ワールド：動物"
+        },
+        "hello-world-retro": {
+          "display_name": "ハローワールド：レトロ\n"
+        },
+        "hello-world-soccer": {
+          "display_name": "ハローワールド:サッカー"
+        },
+        "hello-world-space": {
+          "display_name": "ハローワールド:スペース"
+        },
+        "hero": {
+          "display_name": "マインクラフト: ヒーローの旅"
+        },
+        "hourofcode": {
+          "description": "アングリーバード、植物対ゾンビ、アイス・エイジのスクラットなどのキャラクターを使って、コンピューター サイエンスの基礎を試してみよう！",
+          "display_name": "古典的な迷路"
+        },
+        "how-ai-works": {
+          "display_name": "人工知能のしくみ"
+        },
+        "iceage": {
+          "display_name": "アイスエイジ プレイラボ"
+        },
+        "infinity": {
+          "display_name": "ディズニー インフィニティ プレイラボ"
+        },
+        "jigsaw": {
+          "display_name": "ジグソーパズル"
+        },
+        "mc": {
+          "display_name": "Minecraftアドベンチャー"
+        },
+        "minecraft": {
+          "display_name": "Minecraftデザイナー"
+        },
+        "music-jam": {
+          "display_name": "ミュージック・ラボ：ジャムセッション"
+        },
+        "music-tutorial-2024": {
+          "description": "この興味深いレッスンでは、生徒たちはMusic Labを使ってコーディングスキルを身につけ、曲を作曲し、テクノロジーと創造性を結びつけます。",
+          "display_name": "Music Lab チュートリアル"
+        },
+        "oceans": {
+          "display_name": "海洋のためのAI"
+        },
+        "outbreak": {
+          "display_name": "アウトブレイク・シミュレーター"
+        },
+        "outbreak-csc": {
+          "display_name": "大流行"
+        },
+        "pixelation": {
+          "display_name": "ピクセル化"
+        },
+        "playlab": {
+          "display_name": "プレイラボ"
+        },
+        "poem-art": {
+          "display_name": "詩のアート"
+        },
+        "poetry": {
+          "display_name": "詩を用いたコーディング"
+        },
+        "poetry-hoc3": {
+          "display_name": "poetry-hoc3"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "ウェブ開発を教える"
+        },
+        "soccer": {
+          "display_name": "サッカー"
+        },
+        "sports": {
+          "display_name": "独自のスポーツゲームをプログラミングしましょう"
+        },
+        "starwars": {
+          "display_name": "スター・ウォーズ: コードを書いて銀河をつくろう(JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "スター・ウォーズ：コードで銀河を築く（Blockly）"
+        },
+        "step": {
+          "display_name": "ステップ"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "ウェブ開発を教える"
+        },
+        "tesstest921": {
+          "display_name": "tesstest921"
+        },
+        "text-compression": {
+          "display_name": "テキスト圧縮"
+        },
+        "valentine": {
+          "display_name": "バレンタイン"
+        },
+        "web-development": {
+          "display_name": "ウェブ開発"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "ko-KR": {
+    "data": {
+      "marketing_announcements": {
+        "banners": {
+          "curriculum-launch-2024": {
+            "body": "미래 기술 혁신가를 영감을 주기 위한 최신 단원 및 전문 학습 자료를 탐색하세요.",
+            "buttonText": "새로운 내용 보기",
+            "title": "새롭고 업데이트된 커리큘럼을 발견하세요!"
+          },
+          "superhero": {
+            "body": "중고등학교 교육자를 위한 매우 지원적인 전문 학습 프로그램에 가입하세요.",
+            "buttonText": "더 알아보기",
+            "title": "학생들이 슈퍼히어로가 되도록 도와주세요!"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "zh-TW": {
+    "data": {
+      "start_libraries": {
+        "Foundations AI - Outputs - Mad Lib Widget_2024": {
+          "I18n_GENAIU124L9": {
+            "dataLabelMouseover": "查看數據 + 隨機 Mad Lib-這將使您可以查看來自 1000 人也完成此瘋狂 lib 的人的原始數據。您還可以從此數據集中隨機查看其中一個瘋狂的 lib",
+            "dataTitle_16": "檢視資料",
+            "dataViewButton_25": "檢視資料",
+            "detailsLabelMouseover": "生成 Mad Lib-這將允許您輸入 6 個單詞以生成與類中使用的例子匹配的瘋狂 lib。",
+            "madlibnumber": "瘋狂的遊戲 #",
+            "madlibsentence1": "以前，在廣闊而神秘的 ",
+            "madlibsentence2": "，生活了一個小但充滿冒險的 ",
+            "madlibsentence3": "。每天早上，它都會出發探索 ",
+            "madlibsentence4": "，尋找隱藏的寶藏和秘密 ",
+            "madlibsentence5": "。有一天，在旅行中，它偶然遇到了一個古老的 ",
+            "madlibsentence6": "被葡萄藤和神秘的覆蓋。裡面有一個神奇的 ",
+            "madlibsentence7": " 這承諾將實現了尋找者他們心中最深的願望。",
+            "noun1": "森林",
+            "noun10": "劍",
+            "noun11": "鉛筆",
+            "noun17": "騎士",
+            "noun2": "通道",
+            "noun21": "城堡",
+            "noun25": "沙漠",
+            "noun26": "書",
+            "noun27": "望遠鏡",
+            "noun28": "蠟燭",
+            "noun29": "機器人",
+            "noun3": "煎餅",
+            "noun30": "書",
+            "noun32": "貼紙",
+            "noun33": "花園",
+            "noun37": "洋",
+            "noun4": "牙刷",
+            "noun43": "仙人掌",
+            "noun45": "石頭",
+            "noun46": "鳳梨",
+            "noun47": "餅乾",
+            "noun48": "山谷",
+            "noun5": "狐狸",
+            "noun50": "雨傘",
+            "noun52": "龍",
+            "noun6": "地圖",
+            "noun60": "島",
+            "noun63": "鍵盤",
+            "noun64": "海盜",
+            "noun66": "茶壺",
+            "noun67": "太陽鏡",
+            "noun68": "河川",
+            "noun69": "一劑",
+            "noun7": "抹刀",
+            "noun71": "泡泡",
+            "noun8": "三明治",
+            "noun9": "洞穴",
+            "nounLabel": "名詞",
+            "probabilityContinueButton_24": "繼續",
+            "probabilityLabelMouseover": "Probability Mad Lib-這將允許您為單個空白輸入多個可能性，然後該程序將從完成同一瘋狂 lib 的 1000 人中選擇最受歡迎的單詞中。"
+          }
+        },
+        "LLM - Written Voice Simulator_ai23": {
+          "I18n_HAIW23L4": {
+            "newBackButton_19": "返回"
+          }
+        },
+        "Neural Networks - Perceptron - Beta_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "食物",
+            "PEOPLE": "人物",
+            "allButtonText": "全部"
+          }
+        },
+        "Neural Networks - Perceptron - Full_ai23": {
+          "I18n_HAIW23L3": {
+            "FOOD": "食物",
+            "PEOPLE": "人物",
+            "allButtonText": "全部"
+          }
+        },
+        "U9L5 Cropping Widget_ai2023": {
+          "I18n_HAIW23L6": {
+            "resetBtn_8": "重設"
+          }
+        },
+        "self-paced-pl-ex-gen-ai-foundations_12_2024": {
+          "I18n_GENAIU124L9": {
+            "dataTitle_16": "檢視資料",
+            "dataViewButton_25": "檢視資料",
+            "probabilityContinueButton_24": "繼續"
+          }
+        }
+      }
+    }
+  }
+}

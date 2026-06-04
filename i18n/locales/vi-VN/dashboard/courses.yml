@@ -1,0 +1,839 @@
+---
+vi:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: Nguyên tắc Khoa học Máy tính
+          title: Nguyên tắc Khoa học Máy tính ('17 ' 18)
+          version_title: "'17 - 18'"
+          description_student: Trong mùa thu năm 2016, hội đồng quản trị trường cao đẳng ra mắt khóa học AP® mới nhất của mình, AP Nguyên tắc Khoa học Máy tính. Các khóa học giới thiệu cho học sinh những khái niệm căn bản về khoa học máy tính và thách thức họ để khám phá cách các máy tính và công nghệ có thể tác động trên thế giới. Chương trình AP thiết kế AP Nguyên tắc Khoa học Máy tính với mục đích của việc tạo ra các nhà lãnh đạo trong các lĩnh vực khoa học máy tính và thu hút và hấp dẫn những người theo truyền thống không thích trình bày với công cụ tính toán cần thiết và cơ hội đa ngành.
+          description_teacher: Trong mùa thu năm 2016, hội đồng quản trị trường cao đẳng ra mắt khóa học AP® mới nhất của mình, AP Nguyên tắc Khoa học Máy tính. Các khóa học giới thiệu cho học sinh những khái niệm căn bản về khoa học máy tính và thách thức họ để khám phá cách các máy tính và công nghệ có thể tác động trên thế giới. Chương trình AP thiết kế AP Nguyên tắc Khoa học Máy tính với mục đích của việc tạo ra các nhà lãnh đạo trong các lĩnh vực khoa học máy tính và thu hút và hấp dẫn những người theo truyền thống không thích trình bày với công cụ tính toán cần thiết và cơ hội đa ngành.
+          description_short: Tìm hiểu khái niệm nền tảng khoa học máy tính.
+        csd-2017:
+          assignment_family_title: Những khám phá Khoa học Máy tính
+          title: Khám phá Khoa học Máy tính ('17 ' 18)
+          version_title: "'17 - 18'"
+          description_student: Khám phá Khoa học Máy tính (Khám phá CS) là một khóa học giới thiệu khoa học máy tính cho phép học sinh để tạo ra thực hiện vật và tham gia với khoa học máy tính như một phương tiện cho sự sáng tạo, giao tiếp, giải quyết vấn đề và vui vẻ.
+          description_teacher: Khám phá Khoa học Máy tính (Khám phá CS) là một khóa học giới thiệu khoa học máy tính cho phép học sinh để tạo ra thực hiện vật và tham gia với khoa học máy tính như một phương tiện cho sự sáng tạo, giao tiếp, giải quyết vấn đề và vui vẻ.
+          description_short: Một giới thiệu khóa học khoa học máy tính rằng trao quyền cho các sinh viên để tạo ra các đồ tạo tác xác thực.
+        allthethingscourse:
+          title: allthethingscourse
+          description_short: Đây là một khóa học cho allthethings
+          description_student: Đây là một khóa học cho allthethings và có mô tả dài hơn cho học sinh
+          description_teacher: Đây là một khóa học cho allthethings và có mô tả dài hơn cho giáo viên
+        csd-2018:
+          assignment_family_title: Những khám phá Khoa học Máy tính
+          title: Khám phá Khoa học Máy tính ('18 ' 19)
+          version_title: "'18 - 19'"
+          description_short: Một giới thiệu khóa học khoa học máy tính rằng trao quyền cho các sinh viên để tạo ra các đồ tạo tác xác thực.
+          description_student: Khám phá Khoa học Máy tính (Khám phá CS) là một khóa học giới thiệu khoa học máy tính cho phép học sinh để tạo ra thực hiện vật và tham gia với khoa học máy tính như một phương tiện cho sự sáng tạo, giao tiếp, giải quyết vấn đề và vui vẻ.
+          description_teacher: Khám phá Khoa học Máy tính (Khám phá CS) là một khóa học giới thiệu khoa học máy tính cho phép học sinh để tạo ra thực hiện vật và tham gia với khoa học máy tính như một phương tiện cho sự sáng tạo, giao tiếp, giải quyết vấn đề và vui vẻ.
+        csp-2018:
+          assignment_family_title: Nguyên tắc Khoa học Máy tính
+          title: Nguyên tắc Khoa học Máy tính ('18-'19)
+          version_title: "'18 - 19'"
+          description_short: Tìm hiểu khái niệm nền tảng khoa học máy tính.
+          description_student: Trong mùa thu năm 2016, hội đồng quản trị trường cao đẳng ra mắt khóa học AP® mới nhất của mình, AP Nguyên tắc Khoa học Máy tính. Các khóa học giới thiệu cho học sinh những khái niệm căn bản về khoa học máy tính và thách thức họ để khám phá cách các máy tính và công nghệ có thể tác động trên thế giới. Chương trình AP thiết kế AP Nguyên tắc Khoa học Máy tính với mục đích của việc tạo ra các nhà lãnh đạo trong các lĩnh vực khoa học máy tính và thu hút và hấp dẫn những người theo truyền thống không thích trình bày với công cụ tính toán cần thiết và cơ hội đa ngành.
+          description_teacher: Trong mùa thu năm 2016, hội đồng quản trị trường cao đẳng ra mắt khóa học AP® mới nhất của mình, AP Nguyên tắc Khoa học Máy tính. Các khóa học giới thiệu cho học sinh những khái niệm căn bản về khoa học máy tính và thách thức họ để khám phá cách các máy tính và công nghệ có thể tác động trên thế giới. Chương trình AP thiết kế AP Nguyên tắc Khoa học Máy tính với mục đích của việc tạo ra các nhà lãnh đạo trong các lĩnh vực khoa học máy tính và thu hút và hấp dẫn những người theo truyền thống không thích trình bày với công cụ tính toán cần thiết và cơ hội đa ngành.
+        csp-2019:
+          title: Nguyên tắc Khoa học Máy tính ('19-'20)
+          version_title: "'19 - 20'"
+          description_short: Tìm hiểu khái niệm nền tảng khoa học máy tính.
+          description_student: Trong mùa thu năm 2016, hội đồng quản trị trường cao đẳng ra mắt khóa học AP® mới nhất của mình, AP Nguyên tắc Khoa học Máy tính. Các khóa học giới thiệu cho học sinh những khái niệm căn bản về khoa học máy tính và thách thức họ để khám phá cách các máy tính và công nghệ có thể tác động trên thế giới. Chương trình AP thiết kế AP Nguyên tắc Khoa học Máy tính với mục đích của việc tạo ra các nhà lãnh đạo trong các lĩnh vực khoa học máy tính và thu hút và hấp dẫn những người theo truyền thống không thích trình bày với công cụ tính toán cần thiết và cơ hội đa ngành.
+          description_teacher: Trong mùa thu năm 2016, hội đồng quản trị trường cao đẳng ra mắt khóa học AP® mới nhất của mình, AP Nguyên tắc Khoa học Máy tính. Các khóa học giới thiệu cho học sinh những khái niệm căn bản về khoa học máy tính và thách thức họ để khám phá cách các máy tính và công nghệ có thể tác động trên thế giới. Chương trình AP thiết kế AP Nguyên tắc Khoa học Máy tính với mục đích của việc tạo ra các nhà lãnh đạo trong các lĩnh vực khoa học máy tính và thu hút và hấp dẫn những người theo truyền thống không thích trình bày với công cụ tính toán cần thiết và cơ hội đa ngành.
+        csd-2019:
+          title: Khám phá Khoa học Máy tính ('19 ' 20)
+          version_title: "'19 - 20'"
+          description_short: Một giới thiệu khóa học khoa học máy tính rằng trao quyền cho các sinh viên để tạo ra các đồ tạo tác xác thực.
+          description_student: Khám phá Khoa học Máy tính (Khám phá CS) là một khóa học giới thiệu khoa học máy tính cho phép học sinh để tạo ra thực hiện vật và tham gia với khoa học máy tính như một phương tiện cho sự sáng tạo, giao tiếp, giải quyết vấn đề và vui vẻ.
+          description_teacher: Khám phá Khoa học Máy tính (Khám phá CS) là một khóa học giới thiệu khoa học máy tính cho phép học sinh để tạo ra thực hiện vật và tham gia với khoa học máy tính như một phương tiện cho sự sáng tạo, giao tiếp, giải quyết vấn đề và vui vẻ.
+        csd-pilot:
+          description_student: Khám phá Khoa học Máy tính (Khám phá CS) là một khóa học giới thiệu khoa học máy tính cho phép học sinh để tạo ra thực hiện vật và tham gia với khoa học máy tính như một phương tiện cho sự sáng tạo, giao tiếp, giải quyết vấn đề và vui vẻ.
+        csp-2020:
+          description_short: Tìm hiểu khái niệm nền tảng khoa học máy tính.
+        csd-2020:
+          description_short: Một giới thiệu khóa học khoa học máy tính rằng trao quyền cho các sinh viên để tạo ra các đồ tạo tác xác thực.
+          description_student: Khám phá Khoa học Máy tính (Khám phá CS) là một khóa học giới thiệu khoa học máy tính cho phép học sinh để tạo ra thực hiện vật và tham gia với khoa học máy tính như một phương tiện cho sự sáng tạo, giao tiếp, giải quyết vấn đề và vui vẻ.
+          description_teacher: Khám phá Khoa học Máy tính (Khám phá CS) là một khóa học giới thiệu khoa học máy tính cho phép học sinh để tạo ra thực hiện vật và tham gia với khoa học máy tính như một phương tiện cho sự sáng tạo, giao tiếp, giải quyết vấn đề và vui vẻ.
+        csp-2021:
+          description_short: Tìm hiểu khái niệm nền tảng khoa học máy tính.
+        mike-test:
+          title: Máy tính khoa học cơ bản
+        csp-2022:
+          description_short: Tìm hiểu khái niệm nền tảng khoa học máy tính.
+        csp-2023:
+          description_short: Tìm hiểu khái niệm nền tảng khoa học máy tính.
+        csd-2023:
+          title: Những khám phá Khoa học Máy tính
+        self-paced-pl-csd-unit2-2023:
+          title: Giảng dạy về Phát triển web
+        csp-2024:
+          description_short: Tìm hiểu khái niệm nền tảng khoa học máy tính.
+        self-paced-pl-csd-unit2-2024:
+          title: Giảng dạy về Phát triển web
+        csp-2025:
+          title: Nguyên tắc Khoa học Máy tính
+          description_short: Tìm hiểu khái niệm nền tảng khoa học máy tính.
+        step:
+          title: Thực hiện từng bước
+          description_short: Hướng dẫn các bước
+          description_student: Hướng dẫn các bước
+          description_teacher: Hướng dẫn các bước
+        course4pre:
+          title: Khóa học 4 điều kiện tiên quyết
+          description_short: Một dựng lên các khái niệm ngắn cho những sinh viên đã không thực hiện khóa học 2 và 3.
+          description_student: Một dựng lên các khái niệm ngắn cho những sinh viên đã không thực hiện khóa học 2 và 3.
+          description_teacher: Một dựng lên các khái niệm ngắn cho những sinh viên đã không thực hiện khóa học 2 và 3.
+        algebra:
+          title: Khoa học máy tính trong đại số
+          description_short: Tìm hiểu lập trình chức năng thông qua đại số.
+          description_student: Tìm hiểu lập trình chức năng thông qua đại số.
+          description_teacher: Tìm hiểu lập trình chức năng thông qua đại số.
+        tutorial-video---code-studio-puzzle-challenge:
+          description_short: Thử thách bản thân!
+        cspunit4draft:
+          description_short: Dữ liệu
+        algebraa:
+          description_short: Tìm hiểu lập trình chức năng thông qua đại số
+          description_student: Tìm hiểu lập trình chức năng thông qua đại số
+          description_teacher: Tìm hiểu lập trình chức năng thông qua đại số
+        algebrab:
+          title: 'Khoa học máy tính trong Đại số: Khoá học B'
+          description_short: Tìm hiểu lập trình chức năng thông qua đại số
+          description_student: Tìm hiểu lập trình chức năng thông qua đại số
+          description_teacher: Tìm hiểu lập trình chức năng thông qua đại số
+        cspexam1-mwu7ildym9:
+          description_short: Đánh giá nhiều lựa chọn bao gồm cả những câu hỏi về 7 ý tưởng lớn về khoa học máy tính. Nó là phần 1 của bài kiểm tra 50 phần câu hỏi.
+        cspexam2-akwgah1ac5:
+          description_short: Đánh giá nhiều lựa chọn bao gồm cả những câu hỏi về 7 ý tưởng lớn về khoa học máy tính. Nó là phần 1 của bài kiểm tra 50 phần câu hỏi.
+        flappy-impact-study:
+          title: Mã lệnh Flappy có bài khảo sát
+        hoc-impact-study:
+          title: Mê cung cổ điển có bài khảo sát
+          description_short: Thử các nền tảng của khoa học máy tính với các đặc tính dãy kí tự vui nhộn!
+        csd2-old:
+          description_short: Phát triển web
+        novice-view:
+          title: xem câu trả lời của người mới
+          description_short: NA
+          description_student: NA
+          description_teacher: NA
+        e-f-ramp:
+          title: Khóa học E & F Ramp
+        new-d:
+          title: Kịch bản khóa D mới
+        new-express:
+          title: Kịch bản biểu hiện mới
+        new-stages-sept-2017:
+          title: Các giai đoạn mới nhất 9/17
+        new-e:
+          title: Các kịch bản mới cho E
+        new-f:
+          title: Các kịch bản mới cho F
+        colehoc2017:
+          title: 'Giờ Lập trình - Cole '
+        allthesurveys:
+          title: Tất cả các khảo sát
+        frozen-2018-test:
+          title: Kịch bản Frozen mới
+        frozen-2018:
+          title: Kịch bản Frozen mới
+        frozen-2018-test-b:
+          title: Kịch bản Frozen mới
+        dance-draft:
+          title: KHÔNG SỬ DỤNG
+        dance-low:
+          description_short: Hãy tự viết mã lệnh cho bữa tiệc khiêu vũ của mình để chia sẻ với bạn bè nhé! (Phiên bản này dành cho kết nối chậm)
+        dance-extras-gallery:
+          title: Hãy Tiếp tục Nhảy
+          description_student: Hãy làm nhiều hơn nữa so với giờ đầu tiên với các ý tưởng dự án mở rộng.
+          description_teacher: Hãy làm nhiều hơn nữa so với giờ đầu tiên với các ý tưởng dự án mở rộng.
+        grade5:
+          title: Lớp 5
+        csl-vn:
+          description_short: Khoa học máy tính cơ bản cho học sinh Việt Nam
+        csd2-virtual:
+          description_short: Tìm hiểu để xây dựng trang web riêng của bạn trong Kho Dữ liệu Web.
+        virustest:
+          title: Mô phỏng dịch bệnh bùng phát
+          description_short: Hãy sử dụng Sprite Lab để tạo ra bản mô phỏng dịch bệnh bùng phát vi rút.
+        contagion-pilot:
+          description_short: Hãy sử dụng Sprite Lab để lập trình mô phỏng dịch bệnh bùng phát do vi rút.
+          description_student: Hãy sử dụng Sprite Lab để lập trình mô phỏng dịch bệnh bùng phát do vi rút.
+          description_teacher: Hãy sử dụng Sprite Lab để lập trình mô phỏng dịch bệnh bùng phát do vi rút.
+        outbreakmodule:
+          title: Mô-đun Dịch bệnh bùng phát\_V2
+        self-paced-pl-csd6-2021:
+          description_teacher: |-
+            Học phần học tập chuyên môn này được thiết kế để giúp bạn chuẩn bị dạy bài học về AI và Máy học của Code.org.
+
+            **Trong học phần học tập chuyên môn này, bạn sẽ:**
+
+            -   Được giới thiệu về trí tuệ nhân tạo và máy học.
+            -   Huấn luyện mô hình máy học bằng AI Lab.
+            -   Tương tác với các ứng dụng máy học.
+            -   Xem xét ý nghĩa thực tiễn của AI và máy học.
+            -   Khám phá các dự án cuối chương.
+
+            **Thời gian đề xuất:** 120 phút
+        outbreak-module:
+          title: Dịch bệnh bùng phát
+        hello-world-draft:
+          title: '"Xin chào thế giới!"'
+        csa-self-paced-pl:
+          title: Sử dụng Code.org cho KHMT A Bài mở đầu Giáo viên
+          description_teacher: |-
+            Học phần này được thiết kế để hướng dẫn bạn sử dụng các công cụ hỗ trợ cho quá trình học tập của học sinh trong khi giảng dạy KHMT A.
+
+            \*\*Bạn sẽ học cách: \*\*
+
+            -   Sử dụng trang web Code.org và các công cụ dành cho giáo viên.
+            -   Xác định vị trí và sử dụng giáo án môn học và tài liệu hỗ trợ cho giáo viên.
+
+            **Thời gian đề xuất:** 1 giờ
+        poetry-hoc:
+          title: Giờ lập trình Thơ ca
+          description_short: Hoạt động Giờ lập trình – V2
+        csdu6-playground:
+          title: Khám phá KHMT Bài 6 Sân chơi
+          description_short: Khám phá KHMT Bài 6 Sân chơi. Xem Dan Schneider để biết câu hỏi
+          description_student: Khám phá KHMT Bài 6 Sân chơi. Xem Dan Schneider để biết câu hỏi
+        hello-world-batman:
+          title: Xin chào cả thế giới
+        dance-unplugged:
+          title: Bữa tiệc Khiêu vũ đã Ngắt kết nối
+        csa-u8-dev:
+          title: KHMT A Bài 8 Sự phát triển
+        outbreak-csc:
+          title: Dịch bệnh bùng phát
+        csa5-exemplars:
+          title: Bài 5 – Sắp xếp đồ vật [Bài mẫu]
+        ai-ethics-2021:
+          title: Quy tắc đạo đức trí tuệ nhân tạo
+        hello-world-csc:
+          title: Xin chào cả thế giới
+        csd-playground:
+          title: Sân chơi CSD
+          description_short: Để cập nhật theo giai đoạn cho các bài học hoặc cấp độ giữa các phiên bản giáo trình
+          description_teacher: Để cập nhật theo giai đoạn cho các bài học hoặc cấp độ giữa các phiên bản giáo trình
+        soccer:
+          title: Tự lập trình game bóng đá
+          description_short: Làm game bóng đá
+          description_teacher: Làm game bóng đá
+        csp-playground:
+          description_short: Để cập nhật theo giai đoạn cho các bài học hoặc cấp độ giữa các phiên bản giáo trình
+        tess-testing-problem-solving-2023:
+          title: Giải quyết vấn đề
+        ai-temp:
+          title: Cách thức hoạt động của AI
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: Tìm hiểu tất cả các khái niệm trong bài học Nguyên tắc cơ bản của khoa học máy tính và sáng tạo tác phẩm cũng như câu chuyện và game của riêng bạn.
+        edit-code:
+          title: Hiệu chỉnh mã
+          description_short: Hiệu chỉnh mã
+          description_student: Hiệu chỉnh mã
+          description_teacher: Hiệu chỉnh mã
+        cspoptional:
+          description_short: Tùy chọn
+        coursee-ramp:
+          title: coursee-ramp
+        gamelab:
+          title: Phòng thí nghiệm trò chơi
+        coursef-draft:
+          title: 'Nguyên tắc cơ bản của KHMT: Khóa học F'
+          description_short: Tìm hiểu những kiến thức cơ bản về khoa học máy tính và sáng tạo tác phẩm, câu chuyện và game của riêng bạn.
+        coursed-ramp:
+          title: 'Nguyên tắc cơ bản của KHMT: Khóa học D'
+        frequency-analysis:
+          description_short: Sử dụng tiện ích phân tích tần số để phân tích tần suất các chữ viết trong một văn bản so với tần suất dự kiến. Nhấn phím Shift và thuật toán mật mã thay thế.
+        coursee-draft:
+          title: 'Nguyên tắc cơ bản của KHMT: Khóa học E'
+          description_short: Tìm hiểu những kiến thức cơ bản về khoa học máy tính và sáng tạo tác phẩm, câu chuyện và game của riêng bạn.
+        courseb-draft:
+          title: 'Nguyên tắc cơ bản của KHMT: Khóa học B'
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ mới biết đọc.
+        vigenere:
+          description_short: Sử dụng tiện ích mật mã Vigenere để khám phá việc mã hóa và giải mã các thông điệp bằng cách sử dụng thuật toán mật mã Vigenere.
+          description_student: Sử dụng tiện ích mật mã Vigenere để khám phá việc mã hóa và giải mã các thông điệp bằng cách sử dụng thuật toán mật mã Vigenere.
+          description_teacher: Sử dụng tiện ích mật mã Vigenere để khám phá việc mã hóa và giải mã các thông điệp bằng cách sử dụng thuật toán mật mã Vigenere.
+        self-paced-pl-csd5-2021:
+          title: Giảng dạy về trí tuệ nhân tạo và máy học
+          description_student: |-
+            Học phần học tập chuyên môn này được thiết kế để giúp bạn chuẩn bị dạy bài học về AI và Máy học của Code.org.
+
+            **Trong học phần học tập chuyên môn này, bạn sẽ:**
+
+            -   Được giới thiệu về trí tuệ nhân tạo và máy học.
+            -   Huấn luyện mô hình máy học bằng AI Lab.
+            -   Tương tác với các ứng dụng máy học.
+            -   Xem xét ý nghĩa thực tiễn của AI và máy học.
+            -   Khám phá các dự án cuối chương.
+
+            **Thời gian đề xuất:** 120 phút
+          description_teacher: |-
+            Học phần học tập chuyên môn này được thiết kế để giúp bạn chuẩn bị dạy bài học về AI và Máy học của Code.org.
+
+            **Trong học phần học tập chuyên môn này, bạn sẽ:**
+
+            -   Được giới thiệu về trí tuệ nhân tạo và máy học.
+            -   Thực hành các khái niệm chính trong bài học.
+            -   Tương tác với AI Lab và App Lab.
+            -   Khám phá các dự án cuối chương.
+            -   Cùng học sinh lập kế hoạch triển khai bài học.
+
+            **Thời gian đề xuất:** 120 phút
+        coursed-draft:
+          title: 'Nguyên tắc cơ bản của KHMT: Khóa học D'
+          description_short: Tìm hiểu những kiến thức cơ bản về khoa học máy tính và sáng tạo tác phẩm, câu chuyện và game của riêng bạn.
+        poetry-hoc3:
+          title: Thơ ca Giờ lập trình v3
+        self-paced-pl-csd5-2022:
+          description_student: |-
+            Học phần học tập chuyên môn này được thiết kế để giúp bạn chuẩn bị dạy bài học về AI và Máy học của Code.org.
+
+            **Trong học phần học tập chuyên môn này, bạn sẽ:**
+
+            -   Được giới thiệu về trí tuệ nhân tạo và máy học.
+            -   Thực hành các khái niệm chính trong bài học.
+            -   Tương tác với AI Lab và App Lab.
+            -   Khám phá các dự án cuối chương.
+            -   Cùng học sinh lập kế hoạch triển khai bài học.
+
+            **Thời gian đề xuất:** 120 phút
+          description_teacher: |-
+            Học phần học tập chuyên môn này được thiết kế để giúp bạn chuẩn bị dạy bài học về AI và Máy học của Code.org.
+
+            **Trong học phần học tập chuyên môn này, bạn sẽ:**
+
+            -   Được giới thiệu về trí tuệ nhân tạo và máy học.
+            -   Thực hành các khái niệm chính trong bài học.
+            -   Tương tác với AI Lab và App Lab.
+            -   Khám phá các dự án cuối chương.
+            -   Cùng học sinh lập kế hoạch triển khai bài học.
+
+            **Thời gian đề xuất:** 120 phút
+        coursea-draft:
+          title: 'Nguyên tắc cơ bản của KHMT: Khóa học A'
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ mới biết đọc.
+        cspunit6:
+          description_short: Tìm hiểu để thu thập và sử dụng dữ liệu trong các ứng dụng ở Kho ứng dụng.
+        coursec-draft:
+          title: 'Nguyên tắc cơ bản của KHMT: Khóa học C'
+          description_short: Tìm hiểu những kiến thức cơ bản về khoa học máy tính và sáng tạo tác phẩm, câu chuyện và game của riêng bạn.
+        poetry-2021:
+          title: Lập trình bằng bài thơ
+        codestudiopuzzlechallenge:
+          description_short: Thử thách bản thân!
+        devices-2022:
+          title: Tạo ứng dụng bằng thiết bị (Circuit Playground)
+        text-compression:
+          title: Nén văn bản
+        netsim:
+          title: bộ mô phỏng internet
+        explore-data-1-2021:
+          title: Trực quan hóa dữ liệu
+        aiml-2022:
+          title: Học phần về Trí tuệ nhân tạo và Máy học
+          description_short: Tìm hiểu về trí tuệ nhân tạo và máy học
+        aiml-2021:
+          title: Học phần về Trí tuệ nhân tạo và Máy học
+        events:
+          title: Các sự kiện
+          description_short: Các sự kiện
+          description_student: Các sự kiện
+          description_teacher: Các sự kiện
+        dance-extras:
+          title: Nhảy tiếp đi (2018)
+          description_student: Hãy làm nhiều hơn nữa so với giờ đầu tiên với các ý tưởng dự án mở rộng.
+          description_teacher: Hãy làm nhiều hơn nữa so với giờ đầu tiên với các ý tưởng dự án mở rộng.
+        hoc-encryption:
+          description_short: Trong bài học này, học sinh được giới thiệu về nhu cầu mã hóa và các kỹ thuật đơn giản để phá vỡ (hoặc bẻ khóa) các tin nhắn bí mật.
+          description_student: Trong bài học này, học sinh được giới thiệu về nhu cầu mã hóa và các kỹ thuật đơn giản để phá vỡ (hoặc bẻ khóa) các tin nhắn bí mật.
+          description_teacher: Trong bài học này, học sinh được giới thiệu về nhu cầu mã hóa và các kỹ thuật đơn giản để phá vỡ (hoặc bẻ khóa) các tin nhắn bí mật.
+        poem-art-2021:
+          title: Tranh thơ ca
+        dance-extras-2019:
+          title: Hãy Tiếp tục Nhảy
+          description_student: Hãy làm nhiều hơn nữa so với giờ đầu tiên với các ý tưởng dự án mở rộng.
+          description_teacher: Hãy làm nhiều hơn nữa so với giờ đầu tiên với các ý tưởng dự án mở rộng.
+        how-ai-works-2023:
+          title: Cách thức hoạt động của AI
+        counting-csc-2021:
+          title: Đếm với Laurel
+        jigsaw:
+          title: Ghép hình
+          description_short: Thử các trò chơi xếp hình của chúng tôi.
+          description_student: Thử các trò chơi xếp hình của chúng tôi.
+          description_teacher: Thử các trò chơi xếp hình của chúng tôi.
+        poetry-2023:
+          title: Lập trình bằng bài thơ
+        pixelation:
+          title: Điểm ảnh
+        playlab:
+          title: Phòng trò chơi
+          description_short: Viết một câu chuyện hoặc làm game với Play Lab!
+          description_student: Viết một câu chuyện hoặc làm game với Play Lab!
+          description_teacher: Viết một câu chuyện hoặc làm game với Play Lab!
+        hello-world-soccer-2022:
+          title: 'Hello World: Bóng đá'
+        hello-world-food-2021:
+          title: 'Xin chào Thế giới: Đồ ăn'
+        hello-world-animals-2021:
+          title: 'Xin chào Thế giới: Động vật'
+        outbreak:
+          title: Trình mô phỏng dịch bệnh bùng phát
+          description_short: Hãy sử dụng Sprite Lab để lập trình mô phỏng dịch bệnh bùng phát do vi rút.
+          description_student: Hãy sử dụng Sprite Lab để lập trình mô phỏng dịch bệnh bùng phát do vi rút.
+          description_teacher: Hãy sử dụng Sprite Lab để lập trình mô phỏng dịch bệnh bùng phát do vi rút.
+        hello-world-space-2022:
+          title: 'Xin chào Thế giới: vũ trụ'
+        hour-of-code:
+          title: Giờ Lập trình 2013
+          description_short: Thử các nền tảng của khoa học máy tính với các đặc tính dãy kí tự vui nhộn!
+          description_student: thử những căn bản của khoa học máy tính với các đặc tính từ Angry bird và Plants vs zombies!
+          description_teacher: thử những căn bản của khoa học máy tính với các đặc tính từ Angry bird và Plants vs zombies!
+        iceage:
+          title: Kho dữ liệu trò chơi Kỷ băng hà
+          description_short: Tạo ra một câu chuyện hoặc làm cho một trò chơi với Ice Age Play Lab!
+          description_student: Tạo ra một câu chuyện hoặc làm cho một trò chơi với Ice Age Play Lab!
+          description_teacher: Tạo ra một câu chuyện hoặc làm cho một trò chơi với Ice Age Play Lab!
+        coursed-2022:
+          title: Khóa học D (2021)
+          description_short: Tìm hiểu về câu lệnh điều kiện. Sáng tạo tác phẩm nghệ thuật, game của riêng bạn và thậm chí là một bữa tiệc khiêu vũ.
+        coursef-2023:
+          description_short: Tìm hiểu tất cả các khái niệm trong bài học Nguyên tắc cơ bản của khoa học máy tính và sáng tạo tác phẩm cũng như câu chuyện và game của riêng bạn.
+        gumball:
+          title: Gumball Play Lab
+          description_short: Tạo ra một câu chuyện hoặc làm cho một trò chơi với Ice Age Play Lab!
+          description_student: Tạo ra một câu chuyện hoặc làm cho một trò chơi với Ice Age Play Lab!
+          description_teacher: Tạo ra một câu chuyện hoặc làm cho một trò chơi với Ice Age Play Lab!
+        infinity:
+          title: Chơi thử nghiệm Disney Infinity
+          description_short: Sử dụng Play Lab để tạo một câu chuyện hoặc tựa game có sự tham gia của các nhân vật Disney Infinity.
+          description_student: Sử dụng Play Lab để tạo một câu chuyện hoặc tựa game có sự tham gia của các nhân vật Disney Infinity.
+          description_teacher: Sử dụng Play Lab để tạo một câu chuyện hoặc tựa game có sự tham gia của các nhân vật Disney Infinity.
+        coursef-2017:
+          title: Khóa học F
+          description_short: Tìm hiểu tất cả các khái niệm trong bài học Nguyên tắc cơ bản của khoa học máy tính và sáng tạo tác phẩm cũng như câu chuyện và game của riêng bạn.
+          description_student: Học cách sử dụng các loại vòng lặp, sự kiện, hàm và lệnh điều kiện khác nhau. Phân tích các kỹ thuật giải quyết vấn đề khác nhau và thảo luận về các tác động xã hội của máy tính và internet. Trong phần thứ hai của khóa học này, hãy thiết kế và tạo dự án thực tiễn để có thể chia sẻ với bạn bè và gia đình.
+          description_teacher: Học cách sử dụng các loại vòng lặp, sự kiện, hàm và lệnh điều kiện khác nhau. Phân tích các kỹ thuật giải quyết vấn đề khác nhau và thảo luận về các tác động xã hội của máy tính và internet. Trong phần thứ hai của khóa học này, hãy thiết kế và tạo dự án thực tiễn để có thể chia sẻ với bạn bè và gia đình.
+        starwars:
+          title: 'Star Wars: Tạo ra một ngân hà bằng mã lệnh (JavaScript)'
+          description_short: Học cách lập trình droid và làm game Chiến tranh giữa các vì sao của riêng bạn ở một thiên hà xa rất xa.
+          description_student: Học cách lập trình droid và làm game Chiến tranh giữa các vì sao của riêng bạn ở một thiên hà xa rất xa.
+          description_teacher: Học cách lập trình droid và làm game Chiến tranh giữa các vì sao của riêng bạn ở một thiên hà xa rất xa.
+        hello-world-retro-2021:
+          title: 'Xin chào cả thế giới: Cổ điển'
+        pre-express-2023:
+          description_short: 'Giới thiệu về khoa học máy tính cho người đọc trước: kết hợp những gì tốt nhất của các khóa học mẫu giáo và lớp một của chúng tôi.'
+          description_student: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+          description_teacher: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+        dance:
+          title: Bữa tiệc khiêu vũ (2018)
+          description_short: Hợp tác với Katy Perry, Madonna, J. Balvin, Sia, Keith Urban, Ciara và 25 nghệ sĩ khác!
+          description_student: Viết mã bữa tiệc khiêu vũ của riêng bạn để chia sẻ với bạn bè của mình!
+          description_teacher: Viết mã bữa tiệc khiêu vũ của riêng bạn để chia sẻ với bạn bè của mình!
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: Tìm hiểu tất cả các khái niệm trong bài học Nguyên tắc cơ bản của khoa học máy tính và sáng tạo tác phẩm cũng như câu chuyện và game của riêng bạn.
+        nevada-standards-aligned-first-grade-2023:
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc. Tương tự như Khóa học A, nhưng bổ sung chiều sâu của khái niệm.
+        nevada-standards-aligned-third-grade-2023:
+          description_short: Tìm hiểu về câu lệnh điều kiện. Sáng tạo tác phẩm nghệ thuật, game của riêng bạn và thậm chí là một bữa tiệc khiêu vũ.
+        sports:
+          title: Tự lập trình game thể thao của riêng bạn
+          description_short: Kết hợp và pha trộn giữa các môn thể thao
+          description_student: Kết hợp và pha trộn giữa các môn thể thao
+          description_teacher: Kết hợp và pha trộn giữa các môn thể thao
+        basketball:
+          title: Chọn đội của bạn và làm game bóng rổ
+          description_short: Chọn đội của bạn và làm game bóng rổ
+          description_student: Chọn đội của bạn và làm game bóng rổ
+          description_teacher: Chọn đội của bạn và làm game bóng rổ
+        courseb-2023:
+          title: Khóa học B (2021)
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc. Tương tự như Khóa học A, nhưng bổ sung chiều sâu của khái niệm.
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        coursec-2023:
+          title: Khóa học C (2021)
+          description_short: Tìm hiểu những kiến thức cơ bản về khoa học máy tính và sáng tạo tác phẩm, câu chuyện và game của riêng bạn.
+          description_student: Tạo chương trình với trình tự, vòng lặp và sự kiện. Dịch tên viết tắt của bạn sang dạng nhị phân, khám phá các kỹ thuật giải quyết vấn đề khác nhau và tìm hiểu cách đối phó với nạn bắt nạt trực tuyến. Vào cuối khóa học, hãy làm game hoặc sáng tác câu chuyện của riêng bạn để có thể chia sẻ!
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc.
+        dance-2019:
+          title: Bữa Tiệc Khiêu Vũ
+          description_short: Hãy lập trình một Bữa tiệc khiêu vũ để chia sẻ với bạn bè của bạn. Với sự góp mặt của Beyoncé, Harry Styles, Lizzo, Lil Nas X, Selena Gomez, âm nhạc từ “Encanto” của Disney và nhiều nghệ sĩ khác!
+          description_student: Viết mã bữa tiệc khiêu vũ của riêng bạn để chia sẻ với bạn bè của mình!
+          description_teacher: Viết mã bữa tiệc khiêu vũ của riêng bạn để chia sẻ với bạn bè của mình!
+        coursed-2023:
+          title: Khóa học D (2021)
+          description_short: Tìm hiểu về câu lệnh điều kiện. Sáng tạo tác phẩm nghệ thuật, game của riêng bạn và thậm chí là một bữa tiệc khiêu vũ.
+        artist:
+          title: Họa sĩ
+          description_short: Vẽ những bức tranh và thiết kế thú vị với Artist!
+          description_student: Vẽ những bức tranh và thiết kế thú vị với Artist!
+          description_teacher: Vẽ những bức tranh và thiết kế thú vị với Artist!
+        starwarsblocks:
+          title: 'Chiến tranh giữa các vì sao: Xây dựng thiên hà bằng mã lệnh (Blockly)'
+          description_short: Học cách lập trình droid và làm game Chiến tranh giữa các vì sao của riêng bạn ở một thiên hà xa rất xa.
+          description_student: Học cách lập trình droid và làm game Chiến tranh giữa các vì sao của riêng bạn ở một thiên hà xa rất xa.
+          description_teacher: Học cách lập trình droid và làm game Chiến tranh giữa các vì sao của riêng bạn ở một thiên hà xa rất xa.
+        coursea-2023:
+          title: Khóa học A (2021)
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc.
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        coursea-2022:
+          title: Khóa học A (2021)
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc.
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        express-2019:
+          title: Khóa học cấp tốc (2019)
+          description_short: 'Giới thiệu về khoa học máy tính: kết hợp những gì tốt nhất của chương trình giảng dạy tiểu học của chúng tôi dành cho học sinh lớn hơn.'
+          description_student: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+          description_teacher: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+        music-intro-2024:
+          description_short: Giới thiệu về Music Lab.
+        minecraft:
+          title: Nhà thiết kế Minecraft
+          description_short: Chương trình động vật và sinh vật Minecraft khác trong phiên bản Minecraft của riêng bạn.
+          description_student: Chương trình động vật và sinh vật Minecraft khác trong phiên bản Minecraft của riêng bạn.
+          description_teacher: Chương trình động vật và sinh vật Minecraft khác trong phiên bản Minecraft của riêng bạn.
+        music-tutorial-2024:
+          title: Hướng dẫn Music Lab
+          description_short: Trong bài học hấp dẫn này, học sinh sẽ sử dụng Music Lab để phát triển kỹ năng lập trình, sáng tác bài hát và kết nối công nghệ với lĩnh vực sáng tạo.
+          description_student: Trong bài học hấp dẫn này, học sinh sẽ sử dụng Music Lab để phát triển kỹ năng lập trình, sáng tác bài hát và kết nối công nghệ với lĩnh vực sáng tạo.
+          description_teacher: Trong bài học hấp dẫn và mang tính tương tác này, học sinh sẽ tìm hiểu sâu về thế giới sáng tạo âm nhạc thông qua lập trình. Khi sử dụng Music Lab, môi trường phát triển tích hợp (IDE) dựa trên khối, người học sẽ khám phá sức mạnh của lập trình để tạo ra những âm thanh độc đáo của riêng mình, sáng tác bài hát và trình diễn âm nhạc trực tiếp. Kết thúc bài học này, học sinh không chỉ phát triển các kỹ năng lập trình cơ bản mà còn nhận thức được mối liên hệ liên ngành giữa âm nhạc và công nghệ. Tất cả các kỹ năng học được trong phần hướng dẫn này sẽ giúp họ thành công khi đến với [dự án Music Lab](https://studio.code.org/projects/music/new), một không gian rộng mở để học sinh sáng tác bất kỳ bài hát nào họ muốn!
+        coursef-2021:
+          title: Khóa học F (2021)
+          description_short: Tìm hiểu tất cả các khái niệm trong bài học Nguyên tắc cơ bản của khoa học máy tính và sáng tạo tác phẩm cũng như câu chuyện và game của riêng bạn.
+        hero:
+          title: 'Minecraft: Hero''s Journey'
+          description_short: Minecraft đã trở lại với hoạt động mới cho Giờ Lập Trình!
+          description_student: Minecraft đã trở lại với một hoạt động hoàn toàn mới cho Hour of Code! Cuộc hành trình đi qua Minecraft với mật mã.
+          description_teacher: Minecraft đã trở lại với một hoạt động hoàn toàn mới cho Hour of Code! Cuộc hành trình đi qua Minecraft với mật mã.
+        applab-intro:
+          title: Giới thiệu về AppLab
+        oceans:
+          title: Trí Tuệ Nhân Tạo cho Đại Dương
+          description_short: Tìm hiểu cách AI và học máy có thể được sử dụng để giải quyết các vấn đề của thế giới.
+          description_student: Tìm hiểu cách AI và học máy có thể được sử dụng để giải quyết các vấn đề của thế giới.
+          description_teacher: Tìm hiểu cách AI và học máy có thể được sử dụng để giải quyết các vấn đề của thế giới.
+        express-2022:
+          description_short: 'Giới thiệu về khoa học máy tính: kết hợp những gì tốt nhất của chương trình giảng dạy tiểu học của chúng tôi dành cho học sinh lớn hơn.'
+          description_student: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+          description_teacher: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+        frozen:
+          title: Lập trình với Anna và Elsa
+          description_short: Hãy sử dụng mã lệnh để cùng Anna và Elsa khám phá sự kỳ diệu và vẻ đẹp của băng tuyết.
+          description_student: Hãy sử dụng mã để tham gia Anna và Elsa khi họ khám phá sự kỳ diệu và vẻ đẹp của băng. Bạn sẽ tạo ra bông tuyết và các mẫu như bạn trượt băng  và làm cho một thế giới thần tiên mùa đông mà sau đó bạn có thể chia sẻ với bạn bè của bạn!
+          description_teacher: Hãy sử dụng mã để tham gia Anna và Elsa khi họ khám phá sự kỳ diệu và vẻ đẹp của băng. Bạn sẽ tạo ra bông tuyết và các mẫu như bạn trượt băng  và làm cho một thế giới thần tiên mùa đông mà sau đó bạn có thể chia sẻ với bạn bè của bạn!
+        express-2023:
+          description_short: 'Giới thiệu về khoa học máy tính: kết hợp những gì tốt nhất của chương trình giảng dạy tiểu học của chúng tôi dành cho học sinh lớn hơn.'
+          description_student: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+          description_teacher: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+        aquatic:
+          title: Minecraft Chuyến thám hiểm đại dương
+          description_short: Minecraft đã trở lại với một hoạt động hoàn toàn mới cho Giờ Lập trình!
+        course4:
+          title: Khóa học 4
+          description_short: Xây dựng các chương trình phức tạp hơn với các khái niệm như vòng lặp và các hàm với các tham số. Đây là phần tiếp theo của Khóa học 3.
+          description_student: Khóa học 4 được thiết kế cho những học sinh đã hoàn thành khóa học 2 và 3. Học sinh sẽ học cách giải các câu đố với sự phức tạp tăng lên cũng như tìm hiểu làm thế nào để kết hợp một số khái niệm khi giải quyết các thách thức. Khi hoàn tất khóa học này, học sinh sẽ tạo ra chương trình sử dụng nhiều kỹ năng, bao gồm vòng lặp, hàm có tham số. Khuyến nghị cho lớp 4-8.
+          description_teacher: Khóa học 4 được thiết kế cho những học sinh đã hoàn thành khóa học 2 và 3. Học sinh sẽ học cách giải các câu đố với sự phức tạp tăng lên cũng như tìm hiểu làm thế nào để kết hợp một số khái niệm khi giải quyết các thách thức. Khi hoàn tất khóa học này, học sinh sẽ tạo ra chương trình sử dụng nhiều kỹ năng, bao gồm vòng lặp, hàm có tham số. Khuyến nghị cho lớp 4-8.
+        coursee-2021:
+          title: Khóa học E (2021)
+        csp5-virtual:
+          title: Lập trình hướng sự kiện trong App Lab
+        flappy:
+          title: Lập trình Flappy
+          description_short: Viết chương trình trò chơi Flappy chưa đến 10 phút!
+          description_student: Muốn viết trò chơi của riêng bạn trong vòng chưa đầy 10 phút? Hãy thử lớp học lập trình Flappy của chúng tôi!
+          description_teacher: Muốn viết trò chơi của riêng bạn trong vòng chưa đầy 10 phút? Hãy thử lớp học lập trình Flappy của chúng tôi!
+        mc:
+          title: Minecraft Chuyến phiêu lưu
+          description_short: Hãy khám phá thế giới Minecraft qua những đoạn mã
+          description_student: Sử dụng các khối mã lệnh để dẫn Steve hoặc Alex trên cuộc phiêu lưu qua thế giới Minecraft này.
+          description_teacher: Sử dụng các khối mã lệnh để dẫn Steve hoặc Alex trên cuộc phiêu lưu qua thế giới Minecraft này.
+        pre-express-2021:
+          description_short: 'Giới thiệu về khoa học máy tính cho người đọc trước: kết hợp những gì tốt nhất của các khóa học mẫu giáo và lớp một của chúng tôi.'
+          description_student: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+          description_teacher: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+        course3:
+          title: Khóa học 3
+          description_short: Đi sâu hơn nữa vào lập trình trong khi xây dựng trò chơi và câu chuyện tương tác. Đây là phần tiếp theo của Khóa học 2.
+          description_student: Khóa học 3 được thiết kế cho những người đã học qua khóa 2. Học viên sẽ nghiên cứu sâu hơn cách lập trình về chủ đề đã được giới thiệu trong các khóa học trước đó với các giải pháp linh hoạt cho các vấn đề phức tạp hơn. Cuối khóa học này, học viên tạo cốt truyện và trò chơi có tương tác mà họ muốn chia sẻ với bất cứ ai. Khuyến khích cho học sinh các lớp 4-5.
+          description_teacher: Khóa học 3 được thiết kế cho những người đã học qua khóa 2. Học viên sẽ nghiên cứu sâu hơn cách lập trình về chủ đề đã được giới thiệu trong các khóa học trước đó với các giải pháp linh hoạt cho các vấn đề phức tạp hơn. Cuối khóa học này, học viên tạo cốt truyện và trò chơi có tương tác mà họ muốn chia sẻ với bất cứ ai. Khuyến khích cho học sinh các lớp 4-5.
+        coursed-2021:
+          title: Khóa học D (2021)
+          description_short: Tìm hiểu về câu lệnh điều kiện. Sáng tạo tác phẩm nghệ thuật, game của riêng bạn và thậm chí là một bữa tiệc khiêu vũ.
+        courseb-2021:
+          title: Khóa học B (2021)
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc. Tương tự như Khóa học A, nhưng bổ sung chiều sâu của khái niệm.
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        coursea-2021:
+          title: Khóa học A (2021)
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc.
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        coursec-2021:
+          title: Khóa học C (2021)
+          description_short: Tìm hiểu những kiến thức cơ bản về khoa học máy tính và sáng tạo tác phẩm, câu chuyện và game của riêng bạn.
+          description_student: Tạo chương trình với trình tự, vòng lặp và sự kiện. Dịch tên viết tắt của bạn sang dạng nhị phân, khám phá các kỹ thuật giải quyết vấn đề khác nhau và tìm hiểu cách đối phó với nạn bắt nạt trực tuyến. Vào cuối khóa học, hãy làm game hoặc sáng tác câu chuyện của riêng bạn để có thể chia sẻ!
+        course2:
+          title: Khóa học 2
+          description_short: Giới thiệu về khoa học máy tính cho học sinh có thể đọc.
+          description_student: Khóa học 2 được thiết kế cho người biết đọc và không có kinh nghiệm lập trình. Trong khóa học này, học viên sẽ tạo ra các chương trình để giải quyết vấn đề và phát triển các trò chơi tương tác hoặc chia sẻ những mẩu chuyện. Khuyến khích cho học sinh từ lớp 2 đến lớp 5.
+          description_teacher: Khóa học 2 được thiết kế cho người biết đọc và không có kinh nghiệm lập trình. Trong khóa học này, học viên sẽ tạo ra các chương trình để giải quyết vấn đề và phát triển các trò chơi tương tác hoặc chia sẻ những mẩu chuyện. Khuyến khích cho học sinh từ lớp 2 đến lớp 5.
+        csd3-virtual:
+          title: Bài giới thiệu tự học về Game Lab
+        course1:
+          title: Khóa học 1
+          description_short: Giới thiệu về khoa học máy tính cho người đọc sớm.
+          description_student: Bắt đầu với Khoá học 1 cho trẻ mới biết đọc. Học viên sẽ được thiết kế các chương trình máy tính có thể giúp họ học cách hợp tác với người khác, phát triển các kỹ năng giải quyết vấn đề, và nỗ lực vượt qua các việc khó. Học viên sẽ có thể tạo ra một trò chơi hoặc câu chuyện riêng mà họ có thể chia sẻ. Phù hợp cho lớp K-1 (6 tuổi).
+          description_teacher: Bắt đầu với Khoá học 1 cho trẻ mới biết đọc. Học viên sẽ được thiết kế các chương trình máy tính có thể giúp họ học cách hợp tác với người khác, phát triển các kỹ năng giải quyết vấn đề, và nỗ lực vượt qua các việc khó. Học viên sẽ có thể tạo ra một trò chơi hoặc câu chuyện riêng mà họ có thể chia sẻ. Phù hợp cho lớp K-1 (6 tuổi).
+        coursef-2024:
+          description_short: Tìm hiểu tất cả các khái niệm trong bài học Nguyên tắc cơ bản của khoa học máy tính và sáng tạo tác phẩm cũng như câu chuyện và game của riêng bạn.
+        pre-express-2024:
+          description_short: 'Giới thiệu về khoa học máy tính cho người đọc trước: kết hợp những gì tốt nhất của các khóa học mẫu giáo và lớp một của chúng tôi.'
+          description_student: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+          description_teacher: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+        20-hour:
+          title: 20 giờ giới thiệu khóa học
+          description_short: Khóa học 20 giờ này bao gồm khoa học máy tính và các khái niệm lập trình cốt lõi trong các khóa học từ 2-4.
+          description_student: Khóa học 20-giờ sẽ giới thiệu mục đích ngành khoa học máy tính và các khái niệm lập trình. Khóa học được soạn cho các lớp K-8, tuy nhiên nó khá thú vị để tìm hiểu ở tất cả các lứa tuổi.
+          description_teacher: Khóa học 20-giờ sẽ giới thiệu mục đích ngành khoa học máy tính và các khái niệm lập trình. Khóa học được soạn cho các lớp K-8, tuy nhiên nó khá thú vị để tìm hiểu ở tất cả các lứa tuổi.
+        express-2021:
+          description_short: 'Giới thiệu về khoa học máy tính: kết hợp những gì tốt nhất của chương trình giảng dạy tiểu học của chúng tôi dành cho học sinh lớn hơn.'
+          description_student: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+          description_teacher: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+        coursec-2024:
+          description_short: Tìm hiểu những kiến thức cơ bản về khoa học máy tính và sáng tạo tác phẩm, câu chuyện và game của riêng bạn.
+          description_student: Tạo chương trình với trình tự, vòng lặp và sự kiện. Dịch tên viết tắt của bạn sang dạng nhị phân, khám phá các kỹ thuật giải quyết vấn đề khác nhau và tìm hiểu cách đối phó với nạn bắt nạt trực tuyến. Vào cuối khóa học, hãy làm game hoặc sáng tác câu chuyện của riêng bạn để có thể chia sẻ!
+        courseb-2024:
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc. Tương tự như Khóa học A, nhưng bổ sung chiều sâu của khái niệm.
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        coursed-2024:
+          description_short: Tìm hiểu về câu lệnh điều kiện. Sáng tạo tác phẩm nghệ thuật, game của riêng bạn và thậm chí là một bữa tiệc khiêu vũ.
+        coursea-2024:
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc.
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        express-2024:
+          description_short: 'Giới thiệu về khoa học máy tính: kết hợp những gì tốt nhất của chương trình giảng dạy tiểu học của chúng tôi dành cho học sinh lớn hơn.'
+          description_student: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+          description_teacher: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+        hourofcode:
+          title: Mê cung cổ điển
+          description_short: Thử các nền tảng của khoa học máy tính với các đặc tính dãy kí tự vui nhộn!
+          description_student: Hãy thử những nền tảng của khoa học máy tính với các nhân vật từ Angry Birds, Plants vs Zombies và Scrat từ Ice Age!
+          description_teacher: Hãy thử những nền tảng của khoa học máy tính với các nhân vật từ Angry Birds, Plants vs Zombies và Scrat từ Ice Age!
+        coursea-2018:
+          title: Khóa học A (2018)
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc.
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+          description_teacher: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        coursee-2018:
+          title: Khóa học E (2018)
+          description_short: Ôn lại các khái niệm trong Khóa học C & D, sau đó tiếp tục học về các hàm.
+          description_student: Bắt đầu viết mã với các thuật toán, vòng lặp, điều kiện và sự kiện, sau đó bạn sẽ chuyển sang các hàm. Trong phần thứ hai của khóa học này, hãy thiết kế và tạo một dự án thực tiễn để có thể chia sẻ với bạn bè và gia đình của mình.
+          description_teacher: Bắt đầu viết mã với các thuật toán, vòng lặp, điều kiện và sự kiện, sau đó bạn sẽ chuyển sang các hàm. Trong phần thứ hai của khóa học này, hãy thiết kế và tạo một dự án thực tiễn để có thể chia sẻ với bạn bè và gia đình của mình.
+        coursed-2018:
+          title: Khóa học D (2018)
+          description_short: Tìm hiểu về câu lệnh điều kiện và sáng tạo tác phẩm, câu chuyện hoặc game của riêng bạn.
+          description_student: Học sinh phát triển sự hiểu biết của mình về vòng lặp lồng nhau, vòng lặp while, lệnh điều kiện và sự kiện. Ngoài lập trinhg, học sinh sẽ tìm hiểu về quyền công dân kỹ thuật số.
+          description_teacher: Học sinh phát triển sự hiểu biết của mình về vòng lặp lồng nhau, vòng lặp while, lệnh điều kiện và sự kiện. Ngoài lập trinhg, học sinh sẽ tìm hiểu về quyền công dân kỹ thuật số.
+        coursef-2019:
+          title: Khóa học F (2019)
+          description_short: Tìm hiểu tất cả các khái niệm trong bài học Nguyên tắc cơ bản của khoa học máy tính và sáng tạo tác phẩm cũng như câu chuyện và game của riêng bạn.
+          description_student: Học cách sử dụng các loại vòng lặp, sự kiện, hàm và lệnh điều kiện khác nhau. Phân tích các kỹ thuật giải quyết vấn đề khác nhau và thảo luận về các tác động xã hội của máy tính và internet. Trong phần thứ hai của khóa học này, hãy thiết kế và tạo dự án thực tiễn để có thể chia sẻ với bạn bè và gia đình.
+          description_teacher: Học cách sử dụng các loại vòng lặp, sự kiện, hàm và lệnh điều kiện khác nhau. Phân tích các kỹ thuật giải quyết vấn đề khác nhau và thảo luận về các tác động xã hội của máy tính và internet. Trong phần thứ hai của khóa học này, hãy thiết kế và tạo dự án thực tiễn để có thể chia sẻ với bạn bè và gia đình.
+        courseb-2019:
+          title: Khóa học B (2019)
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc. Tương tự như Khóa học A, nhưng bổ sung chiều sâu của khái niệm.
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+          description_teacher: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        coursec-2019:
+          title: Khóa học C (2019)
+          description_short: Tìm hiểu những kiến thức cơ bản về khoa học máy tính và sáng tạo tác phẩm, câu chuyện và game của riêng bạn.
+          description_student: Tạo chương trình với trình tự, vòng lặp và sự kiện. Dịch tên viết tắt của bạn sang dạng nhị phân, khám phá các kỹ thuật giải quyết vấn đề khác nhau và tìm hiểu cách đối phó với nạn bắt nạt trực tuyến. Vào cuối khóa học, hãy làm game hoặc sáng tác câu chuyện của riêng bạn để có thể chia sẻ!
+          description_teacher: Tạo chương trình với trình tự, vòng lặp và sự kiện. Dịch tên viết tắt của bạn sang dạng nhị phân, khám phá các kỹ thuật giải quyết vấn đề khác nhau và tìm hiểu cách đối phó với nạn bắt nạt trực tuyến. Vào cuối khóa học, hãy làm game hoặc sáng tác câu chuyện của riêng bạn để có thể chia sẻ!
+        coursee-2019:
+          title: Khóa học E (2019)
+          description_short: Ôn lại các khái niệm trong Khóa học C & D, sau đó tiếp tục học về các hàm.
+          description_student: Bắt đầu viết mã với các thuật toán, vòng lặp, điều kiện và sự kiện, sau đó bạn sẽ chuyển sang các hàm. Trong phần thứ hai của khóa học này, hãy thiết kế và tạo một dự án thực tiễn để có thể chia sẻ với bạn bè và gia đình của mình.
+          description_teacher: Bắt đầu viết mã với các thuật toán, vòng lặp, điều kiện và sự kiện, sau đó bạn sẽ chuyển sang các hàm. Trong phần thứ hai của khóa học này, hãy thiết kế và tạo một dự án thực tiễn để có thể chia sẻ với bạn bè và gia đình của mình.
+        coursef-2018:
+          title: Khóa học F (2018)
+          description_short: Tìm hiểu tất cả các khái niệm trong bài học Nguyên tắc cơ bản của khoa học máy tính và sáng tạo tác phẩm cũng như câu chuyện và game của riêng bạn.
+          description_student: Học cách sử dụng các loại vòng lặp, sự kiện, hàm và lệnh điều kiện khác nhau. Phân tích các kỹ thuật giải quyết vấn đề khác nhau và thảo luận về các tác động xã hội của máy tính và internet. Trong phần thứ hai của khóa học này, hãy thiết kế và tạo dự án thực tiễn để có thể chia sẻ với bạn bè và gia đình.
+          description_teacher: Học cách sử dụng các loại vòng lặp, sự kiện, hàm và lệnh điều kiện khác nhau. Phân tích các kỹ thuật giải quyết vấn đề khác nhau và thảo luận về các tác động xã hội của máy tính và internet. Trong phần thứ hai của khóa học này, hãy thiết kế và tạo dự án thực tiễn để có thể chia sẻ với bạn bè và gia đình.
+        coursec-2018:
+          title: Khóa học C (2018)
+          description_short: Tìm hiểu những kiến thức cơ bản về khoa học máy tính và sáng tạo tác phẩm, câu chuyện và game của riêng bạn.
+          description_student: Tạo chương trình với trình tự, vòng lặp và sự kiện. Dịch tên viết tắt của bạn sang dạng nhị phân, khám phá các kỹ thuật giải quyết vấn đề khác nhau và tìm hiểu cách đối phó với nạn bắt nạt trực tuyến. Vào cuối khóa học, hãy làm game hoặc sáng tác câu chuyện của riêng bạn để có thể chia sẻ!
+          description_teacher: Tạo chương trình với trình tự, vòng lặp và sự kiện. Dịch tên viết tắt của bạn sang dạng nhị phân, khám phá các kỹ thuật giải quyết vấn đề khác nhau và tìm hiểu cách đối phó với nạn bắt nạt trực tuyến. Vào cuối khóa học, hãy làm game hoặc sáng tác câu chuyện của riêng bạn để có thể chia sẻ!
+        coursed-2019:
+          title: Khóa học D (2019)
+          description_short: Tìm hiểu về câu lệnh điều kiện. Sáng tạo tác phẩm nghệ thuật, game của riêng bạn và thậm chí là một bữa tiệc khiêu vũ.
+          description_student: Học sinh phát triển kiến thức về vòng lặp, lệnh điều kiện và sự kiện. Ngoài lập trình, học sinh còn tìm hiểu về quyền công dân kỹ thuật số.
+          description_teacher: Học sinh phát triển kiến thức về vòng lặp, lệnh điều kiện và sự kiện. Ngoài lập trình, học sinh còn tìm hiểu về quyền công dân kỹ thuật số.
+        coursef-2020:
+          title: Khóa học F (2020)
+          description_short: Tìm hiểu tất cả các khái niệm trong bài học Nguyên tắc cơ bản của khoa học máy tính và sáng tạo tác phẩm cũng như câu chuyện và game của riêng bạn.
+          description_student: Học cách sử dụng các loại vòng lặp, sự kiện, hàm và lệnh điều kiện khác nhau. Phân tích các kỹ thuật giải quyết vấn đề khác nhau và thảo luận về các tác động xã hội của máy tính và internet. Trong phần thứ hai của khóa học này, hãy thiết kế và tạo dự án thực tiễn để có thể chia sẻ với bạn bè và gia đình.
+          description_teacher: Học cách sử dụng các loại vòng lặp, sự kiện, hàm và lệnh điều kiện khác nhau. Phân tích các kỹ thuật giải quyết vấn đề khác nhau và thảo luận về các tác động xã hội của máy tính và internet. Trong phần thứ hai của khóa học này, hãy thiết kế và tạo dự án thực tiễn để có thể chia sẻ với bạn bè và gia đình.
+        courseb-2018:
+          title: Khóa học B (2018)
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc. Tương tự như Khóa học A, nhưng bổ sung chiều sâu của khái niệm.
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+          description_teacher: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        coursea-2019:
+          title: Khóa học A (2019)
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc.
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+          description_teacher: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        coursee-2020:
+          title: Khóa học E (2020)
+          description_short: Ôn lại các khái niệm trong Khóa học C & D, sau đó tiếp tục học về các hàm.
+          description_student: Bắt đầu viết mã với các thuật toán, vòng lặp, điều kiện và sự kiện, sau đó bạn sẽ chuyển sang các hàm. Trong phần thứ hai của khóa học này, hãy thiết kế và tạo một dự án thực tiễn để có thể chia sẻ với bạn bè và gia đình của mình.
+          description_teacher: Bắt đầu viết mã với các thuật toán, vòng lặp, điều kiện và sự kiện, sau đó bạn sẽ chuyển sang các hàm. Trong phần thứ hai của khóa học này, hãy thiết kế và tạo một dự án thực tiễn để có thể chia sẻ với bạn bè và gia đình của mình.
+        coursed-2020:
+          title: Khóa học D (2020)
+          description_short: Tìm hiểu về câu lệnh điều kiện. Sáng tạo tác phẩm nghệ thuật, game của riêng bạn và thậm chí là một bữa tiệc khiêu vũ.
+          description_student: Học sinh phát triển kiến thức về vòng lặp, lệnh điều kiện và sự kiện. Ngoài lập trình, học sinh còn tìm hiểu về quyền công dân kỹ thuật số.
+          description_teacher: Học sinh phát triển kiến thức về vòng lặp, lệnh điều kiện và sự kiện. Ngoài lập trình, học sinh còn tìm hiểu về quyền công dân kỹ thuật số.
+        coursea-2017:
+          title: Khóa học A
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc.
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+          description_teacher: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        coursee-2017:
+          title: Khóa học E
+          description_short: Nhanh chóng bao quát các khái niệm trong Khóa học C & D, sau đó tiếp tục với các hàm.
+          description_student: Bắt đầu viết mã với các thuật toán, vòng lặp, điều kiện và sự kiện, sau đó bạn sẽ chuyển sang các hàm. Trong phần thứ hai của khóa học này, hãy thiết kế và tạo một dự án thực tiễn để có thể chia sẻ với bạn bè và gia đình của mình.
+          description_teacher: Bắt đầu viết mã với các thuật toán, vòng lặp, điều kiện và sự kiện, sau đó bạn sẽ chuyển sang các hàm. Trong phần thứ hai của khóa học này, hãy thiết kế và tạo một dự án thực tiễn để có thể chia sẻ với bạn bè và gia đình của mình.
+        coursef-2022:
+          description_short: Tìm hiểu tất cả các khái niệm trong bài học Nguyên tắc cơ bản của khoa học máy tính và sáng tạo tác phẩm cũng như câu chuyện và game của riêng bạn.
+        courseb-2017:
+          title: Khóa học B
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc. (Tương tự như Khóa học A, nhưng đa dạng hơn, cho học sinh lớn hơn.)
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+          description_teacher: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        coursec-2017:
+          title: Khóa học C
+          description_short: Tìm hiểu những kiến thức cơ bản về khoa học máy tính và sáng tạo tác phẩm, câu chuyện và game của riêng bạn.
+          description_student: Tạo chương trình với trình tự, vòng lặp và sự kiện. Dịch tên viết tắt của bạn sang dạng nhị phân, khám phá các kỹ thuật giải quyết vấn đề khác nhau và tìm hiểu cách đối phó với nạn bắt nạt trực tuyến. Vào cuối khóa học, hãy làm game hoặc sáng tác câu chuyện của riêng bạn để có thể chia sẻ!
+          description_teacher: Tạo chương trình với trình tự, vòng lặp và sự kiện. Dịch tên viết tắt của bạn sang dạng nhị phân, khám phá các kỹ thuật giải quyết vấn đề khác nhau và tìm hiểu cách đối phó với nạn bắt nạt trực tuyến. Vào cuối khóa học, hãy làm game hoặc sáng tác câu chuyện của riêng bạn để có thể chia sẻ!
+        coursed-2017:
+          title: Khóa học D
+          description_short: Nhanh chóng bao quát các khái niệm từ Khóa học C, sau đó tiếp tục với các thuật toán, vòng lặp lồng nhau, điều kiện, v.v.
+          description_student: Tìm hiểu các khái niệm lập trình mới bao gồm thuật toán, vòng lặp lồng nhau, vòng lặp while, lệnh điều kiện và sự kiện. Xem bài giới thiệu về quyền công dân kỹ thuật số trước khi làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+          description_teacher: Tìm hiểu các khái niệm lập trình mới bao gồm thuật toán, vòng lặp lồng nhau, vòng lặp while, lệnh điều kiện và sự kiện. Xem bài giới thiệu về quyền công dân kỹ thuật số trước khi làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        courseb-2022:
+          title: Khóa học B (2021)
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc. Tương tự như Khóa học A, nhưng bổ sung chiều sâu của khái niệm.
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        courseb-2020:
+          title: Khóa học B (2020)
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc. Tương tự như Khóa học A, nhưng bổ sung chiều sâu của khái niệm.
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+          description_teacher: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        coursec-2020:
+          title: Khóa học C (2020)
+          description_short: Tìm hiểu những kiến thức cơ bản về khoa học máy tính và sáng tạo tác phẩm, câu chuyện và game của riêng bạn.
+          description_student: Tạo chương trình với trình tự, vòng lặp và sự kiện. Dịch tên viết tắt của bạn sang dạng nhị phân, khám phá các kỹ thuật giải quyết vấn đề khác nhau và tìm hiểu cách đối phó với nạn bắt nạt trực tuyến. Vào cuối khóa học, hãy làm game hoặc sáng tác câu chuyện của riêng bạn để có thể chia sẻ!
+          description_teacher: Tạo chương trình với trình tự, vòng lặp và sự kiện. Dịch tên viết tắt của bạn sang dạng nhị phân, khám phá các kỹ thuật giải quyết vấn đề khác nhau và tìm hiểu cách đối phó với nạn bắt nạt trực tuyến. Vào cuối khóa học, hãy làm game hoặc sáng tác câu chuyện của riêng bạn để có thể chia sẻ!
+        coursec-2022:
+          title: Khóa học C (2021)
+          description_short: Tìm hiểu những kiến thức cơ bản về khoa học máy tính và sáng tạo tác phẩm, câu chuyện và game của riêng bạn.
+          description_student: Tạo chương trình với trình tự, vòng lặp và sự kiện. Dịch tên viết tắt của bạn sang dạng nhị phân, khám phá các kỹ thuật giải quyết vấn đề khác nhau và tìm hiểu cách đối phó với nạn bắt nạt trực tuyến. Vào cuối khóa học, hãy làm game hoặc sáng tác câu chuyện của riêng bạn để có thể chia sẻ!
+        coursea-2020:
+          title: Khóa học A (2020)
+          description_short: Giới thiệu môn khoa học máy tính cho trẻ chưa biết đọc.
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+          description_teacher: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        coursef-2022-pilot:
+          description_short: Tìm hiểu tất cả các khái niệm trong bài học Nguyên tắc cơ bản của khoa học máy tính và sáng tạo tác phẩm cũng như câu chuyện và game của riêng bạn.
+        music-intro-elementary-2024:
+          title: Music Lab - Tiểu học
+          description_short: 'Giới thiệu về Music Lab dành cho học sinh tiểu học. '
+          description_teacher: Đang tiến hành.
+        music-onboard:
+          title: Giới thiệu Music Lab
+        pre-express-2017:
+          title: Đọc trước
+          description_short: 'Giới thiệu về khoa học máy tính cho người đọc trước: kết hợp những gì tốt nhất của các khóa học mẫu giáo và lớp một của chúng tôi.'
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+          description_teacher: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        pre-express-2018:
+          title: Cấp tốc cho trẻ chưa biết đọc (2018)
+          description_short: 'Giới thiệu về khoa học máy tính cho người đọc trước: kết hợp những gì tốt nhất của các khóa học mẫu giáo và lớp một của chúng tôi.'
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+          description_teacher: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        pre-express-2020:
+          title: Cấp tốc cho trẻ chưa biết đọc (2020)
+          description_short: 'Giới thiệu về khoa học máy tính cho người đọc trước: kết hợp những gì tốt nhất của các khóa học mẫu giáo và lớp một của chúng tôi.'
+          description_student: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+          description_teacher: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+        express-2017:
+          title: Khóa học cấp tốc
+          description_short: 'Giới thiệu về khoa học máy tính: kết hợp những gì tốt nhất của chương trình giảng dạy tiểu học của chúng tôi dành cho học sinh lớn hơn.'
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+          description_teacher: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        express-2018:
+          title: Khóa học cấp tốc
+          description_short: 'Giới thiệu về khoa học máy tính: kết hợp những gì tốt nhất của chương trình giảng dạy tiểu học của chúng tôi dành cho học sinh lớn hơn.'
+          description_student: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+          description_teacher: Hãy tìm hiểu kiến thức cơ bản về khoa học máy tính và truy cập Internet an toàn. Vào cuối khóa học, hãy làm game hoặc sáng tạo câu chuyện của riêng bạn để có thể chia sẻ.
+        pre-express-2022:
+          description_short: 'Giới thiệu về khoa học máy tính cho người đọc trước: kết hợp những gì tốt nhất của các khóa học mẫu giáo và lớp một của chúng tôi.'
+          description_student: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+          description_teacher: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+        pre-express-2019:
+          title: Cấp tốc cho trẻ chưa biết đọc (2019)
+          description_short: 'Giới thiệu về khoa học máy tính cho người đọc trước: kết hợp những gì tốt nhất của các khóa học mẫu giáo và lớp một của chúng tôi.'
+          description_student: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+          description_teacher: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+        express-2020:
+          title: Khóa học cấp tốc (2020)
+          description_short: 'Giới thiệu về khoa học máy tính: kết hợp những gì tốt nhất của chương trình giảng dạy tiểu học của chúng tôi dành cho học sinh lớn hơn.'
+          description_student: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+          description_teacher: Hãy tìm hiểu khoa học máy tính bằng cách thử các bài học dưới đây theo tốc độ của riêng bạn! Hãy học cách tạo các chương trình máy tính, phát triển kỹ năng giải quyết vấn đề và vượt qua các thử thách thú vị! Hãy làm game và các dự án sáng tạo để chia sẻ với bạn bè, gia đình và giáo viên.
+        self-paced-pl-csd-unit2-2025:
+          title: Giảng dạy về Phát triển web
+        coursea-2025:
+          title: Khóa học A
+        courseb-2025:
+          title: Khóa học B
+        coursec-2025:
+          title: Khóa học C
+        coursed-2025:
+          title: Khóa học D
+        coursee-2025:
+          title: Khóa học E
+        coursef-2025:
+          title: Khóa học F
+        express-2025:
+          title: Express
+        teaching-csd-unit2-2025:
+          title: Giảng dạy về Phát triển web
+        teaching-csd-unit3-2025:
+          title: Chuẩn bị giảng dạy về Hoạt ảnh và game tương tác
+          description_student: "Học phần đào tạo chuyên môn này được thiết kế để giúp bạn chuẩn bị giảng dạy học phẩn Hoạt ảnh và game tương tác của Code.org. \n\n**Trong Học phần đào tạo chuyên môn này, bạn sẽ:**\n\n-   Làm quen với học phần Hoạt ảnh và game tương tác.\n-   Thực hành các khái niệm chính có trong học phần.\n-   Tương tác với Game Lab.\n-   Khám phá các dự án cuối bài học.\n\n**Thời gian đề xuất:** 120 phút"
+          description_teacher: "Học phần đào tạo chuyên môn này được thiết kế để giúp bạn chuẩn bị giảng dạy học phẩn Hoạt ảnh và game tương tác của Code.org. \n\n**Trong Học phần đào tạo chuyên môn này, bạn sẽ:**\n\n-   Làm quen với học phần Hoạt ảnh và game tương tác.\n-   Thực hành các khái niệm chính có trong học phần.\n-   Tương tác với Game Lab.\n-   Khám phá các dự án cuối bài học.\n\n**Thời gian đề xuất:** 120 phút"
+    resources:
+      curriculum/csd/2017:
+        name: Chương trình
+      teacher_forum_6/csd/2017:
+        name: Diễn đàn giáo viên
+      curriculum/csd/2018:
+        name: Chương trình
+      teacher_forum_6/csd/2018:
+        name: Diễn đàn giáo viên
+      curriculum/csd/2019:
+        name: Chương trình
+      teacher_forum/csd/2019:
+        name: Diễn đàn giáo viên
+      curriculum/csd/2020:
+        name: Chương trình
+      teacher_forum/csd/2020:
+        name: Diễn đàn giáo viên
+      getting_started_with_csd/csd/2021:
+        name: Bắt đầu Khám phá KHMT

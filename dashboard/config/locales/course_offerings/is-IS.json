@@ -1,0 +1,96 @@
+{
+  "is-IS": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "Kynning á tölvunarfræði, hraðnámskeið"
+        },
+        "algebra": {
+          "display_name": "Tölvunarfræði í algebru"
+        },
+        "allthethingscourse": {
+          "display_name": "allthethings námskeið"
+        },
+        "artist": {
+          "display_name": "Listamaður"
+        },
+        "course1": {
+          "display_name": "Námskeið 1"
+        },
+        "course2": {
+          "display_name": "Námskeið 2"
+        },
+        "course3": {
+          "display_name": "Námskeið 3"
+        },
+        "course4": {
+          "display_name": "Námskeið 4"
+        },
+        "csd": {
+          "display_name": "Uppgötvanir í Tölvunarfræði"
+        },
+        "csp": {
+          "display_name": "Undirstöðuatriði tölvunarfræði"
+        },
+        "dance-unplugged": {
+          "display_name": "Danspartý án tölvu"
+        },
+        "edit-code": {
+          "display_name": "Breyta kóða"
+        },
+        "flappy": {
+          "display_name": "Flappy kóði"
+        },
+        "frozen": {
+          "display_name": "Kóðaðu með Önnu og Elsu"
+        },
+        "gumball": {
+          "display_name": "Gumball Leikjasmiðja"
+        },
+        "halloween": {
+          "display_name": "hrekkjavaka"
+        },
+        "hourofcode": {
+          "description": "Prófaðu undirstöðuatriði í tölvunarfræði með persónum úr Angry Birds, Plants vs. Zombies og Scrat úr Ísaldarmyndunum!",
+          "display_name": "Völundarhús"
+        },
+        "iceage": {
+          "display_name": "Ice Age Leikjasmiðja"
+        },
+        "infinity": {
+          "display_name": "Disney Infinity leikjasmiðja"
+        },
+        "jigsaw": {
+          "display_name": "Púsl"
+        },
+        "mc": {
+          "display_name": "Minecraft Könnuður"
+        },
+        "minecraft": {
+          "display_name": "Minecraft Hönnuður"
+        },
+        "pixelation": {
+          "display_name": "Dílamynstur"
+        },
+        "playlab": {
+          "display_name": "Leikjasmiðjan"
+        },
+        "soccer": {
+          "display_name": "fótbolti"
+        },
+        "starwars": {
+          "display_name": "Star Wars: Gerð Vetrarbrautar með Kóða - JavaScript"
+        },
+        "step": {
+          "display_name": "þrep"
+        },
+        "text-compression": {
+          "display_name": "Þjöppun texta"
+        },
+        "valentine": {
+          "display_name": "ástarkveðja"
+        }
+      }
+    }
+  }
+}

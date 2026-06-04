@@ -1,0 +1,31 @@
+{
+  "dv-MV": {
+    "data": {
+      "function_definitions": {
+        "music-jam-functions-chorus": {
+          "chorus": {
+            "name": "ކޯރަސް"
+          }
+        },
+        "music-jam-functions-verse": {
+          "chorus": {
+            "name": "ކޯރަސް"
+          },
+          "verse": {
+            "name": "ވަރސް"
+          }
+        },
+        "musiclab_intro_function": {
+          "bass": {
+            "name": "ބޭސް"
+          }
+        },
+        "musiclab_tutorial_function": {
+          "chorus": {
+            "name": "ކޯރަސް"
+          }
+        }
+      }
+    }
+  }
+}

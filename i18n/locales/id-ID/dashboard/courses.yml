@@ -1,0 +1,1142 @@
+---
+id:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: Computer Science Principles
+          title: Computer Science Principles ('17-'18)
+          version_title: "'17-'18"
+          description_student: Pada musim gugur 2016, College Board meluncurkan kursus AP® terbaru, AP Computer Science Principles. Kursus tersebut mengenalkan konsep-konsep dasar ilmu komputer kepada murid dan menantang mereka untuk menjelajahi pengaruh teknologi dan komputasi terhadap dunia. Program AP merancang AP Computer Science Principles untuk menghasilkan para pemimpin di bidang ilmu komputer dan menarik serta melibatkan masyarakat yang lazimnya kerap dipandang sebelah mata untuk bisa mumpuni dengan peralatan komputasi pokok dan peluang multidisipliner.
+          description_teacher: Pada musim gugur 2016, College Board meluncurkan kursus AP® terbaru, AP Computer Science Principles. Kursus tersebut mengenalkan konsep-konsep dasar ilmu komputer kepada murid dan menantang mereka untuk menjelajahi pengaruh teknologi dan komputasi terhadap dunia. Program AP merancang AP Computer Science Principles untuk menghasilkan para pemimpin di bidang ilmu komputer dan menarik serta melibatkan masyarakat yang lazimnya kerap dipandang sebelah mata untuk bisa mumpuni dengan peralatan komputasi pokok dan peluang multidisipliner.
+          description_short: Pelajari konsep-konsep ilmu komputer dasar.
+        csd-2017:
+          assignment_family_title: Computer Science Discoveries
+          title: Computer Science Discoveries ('17-'18)
+          version_title: "'17-'18"
+          description_student: Computer Science Discoveries (CS Discoveries) adalah kursus pengantar ilmu komputer yang memacu murid untuk menciptakan hasil karya autentik dan menggeluti ilmu komputer sebagai media kreativitas, komunikasi, pemecahan masalah, dan aktivitas yang menyenangkan.
+          description_teacher: Computer Science Discoveries (CS Discoveries) adalah kursus pengantar ilmu komputer yang memacu murid untuk menciptakan hasil karya autentik dan menggeluti ilmu komputer sebagai media kreativitas, komunikasi, pemecahan masalah, dan aktivitas yang menyenangkan.
+          description_short: Kursus pengantar ilmu komputer yang memacu murid untuk menciptakan hasil karya yang autentik.
+        allthethingscourse:
+          title: kursussemuabidang
+          description_short: Ini adalah kursus untuk semua bidang
+          description_student: Ini adalah kursus untuk semua bidang dan memiliki penjelasan yang lebih panjang bagi murid
+          description_teacher: Ini adalah kursus untuk semua bidang dan memiliki penjelasan yang lebih panjang bagi guru
+        csd-2018:
+          assignment_family_title: Computer Science Discoveries
+          title: Computer Science Discoveries ('18-'19)
+          version_title: "'18-'19"
+          description_short: Kursus pengantar ilmu komputer yang memacu murid untuk menciptakan hasil karya yang autentik.
+          description_student: Computer Science Discoveries (CS Discoveries) adalah kursus pengantar ilmu komputer yang memacu murid untuk menciptakan hasil karya autentik dan menggeluti ilmu komputer sebagai media kreativitas, komunikasi, pemecahan masalah, dan aktivitas yang menyenangkan.
+          description_teacher: Computer Science Discoveries (CS Discoveries) adalah kursus pengantar ilmu komputer yang memacu murid untuk menciptakan hasil karya autentik dan menggeluti ilmu komputer sebagai media kreativitas, komunikasi, pemecahan masalah, dan aktivitas yang menyenangkan.
+        csp-2018:
+          assignment_family_title: Computer Science Principles
+          title: Computer Science Principles ('18-'19)
+          version_title: "'18-'19"
+          description_short: Pelajari konsep-konsep ilmu komputer dasar.
+          description_student: Pada musim gugur 2016, College Board meluncurkan kursus AP® terbaru, AP Computer Science Principles. Kursus tersebut mengenalkan konsep-konsep dasar ilmu komputer kepada murid dan menantang mereka untuk menjelajahi pengaruh teknologi dan komputasi terhadap dunia. Program AP merancang AP Computer Science Principles untuk menghasilkan para pemimpin di bidang ilmu komputer dan menarik serta melibatkan masyarakat yang lazimnya kerap dipandang sebelah mata untuk bisa mumpuni dengan peralatan komputasi pokok dan peluang multidisipliner.
+          description_teacher: Pada musim gugur 2016, College Board meluncurkan kursus AP® terbaru, AP Computer Science Principles. Kursus tersebut mengenalkan konsep-konsep dasar ilmu komputer kepada murid dan menantang mereka untuk menjelajahi pengaruh teknologi dan komputasi terhadap dunia. Program AP merancang AP Computer Science Principles untuk menghasilkan para pemimpin di bidang ilmu komputer dan menarik serta melibatkan masyarakat yang lazimnya kerap dipandang sebelah mata untuk bisa mumpuni dengan peralatan komputasi pokok dan peluang multidisipliner.
+        csp-2019:
+          title: Computer Science Principles ('19-'20)
+          version_title: "'19-'20"
+          description_short: Pelajari konsep-konsep ilmu komputer dasar.
+          description_student: Pada musim gugur 2016, College Board meluncurkan kursus AP® terbaru, AP Computer Science Principles. Kursus tersebut mengenalkan konsep-konsep dasar ilmu komputer kepada murid dan menantang mereka untuk menjelajahi pengaruh teknologi dan komputasi terhadap dunia. Program AP merancang AP Computer Science Principles untuk menghasilkan para pemimpin di bidang ilmu komputer dan menarik serta melibatkan masyarakat yang lazimnya kerap dipandang sebelah mata untuk bisa mumpuni dengan peralatan komputasi pokok dan peluang multidisipliner.
+          description_teacher: Pada musim gugur 2016, College Board meluncurkan kursus AP® terbaru, AP Computer Science Principles. Kursus tersebut mengenalkan konsep-konsep dasar ilmu komputer kepada murid dan menantang mereka untuk menjelajahi pengaruh teknologi dan komputasi terhadap dunia. Program AP merancang AP Computer Science Principles untuk menghasilkan para pemimpin di bidang ilmu komputer dan menarik serta melibatkan masyarakat yang lazimnya kerap dipandang sebelah mata untuk bisa mumpuni dengan peralatan komputasi pokok dan peluang multidisipliner.
+        csd-2019:
+          title: Computer Science Discoveries ('19-'20)
+          version_title: "'19-'20"
+          description_short: Kursus pengantar ilmu komputer yang memacu murid untuk menciptakan hasil karya yang autentik.
+          description_student: Computer Science Discoveries (CS Discoveries) adalah kursus pengantar ilmu komputer yang memacu murid untuk menciptakan hasil karya autentik dan menggeluti ilmu komputer sebagai media kreativitas, komunikasi, pemecahan masalah, dan aktivitas yang menyenangkan.
+          description_teacher: Computer Science Discoveries (CS Discoveries) adalah kursus pengantar ilmu komputer yang memacu murid untuk menciptakan hasil karya autentik dan menggeluti ilmu komputer sebagai media kreativitas, komunikasi, pemecahan masalah, dan aktivitas yang menyenangkan.
+        csd-pilot:
+          title: Kursus Percontohan CSD
+          description_student: Computer Science Discoveries (CS Discoveries) adalah kursus pengantar ilmu komputer yang memacu murid untuk menciptakan hasil karya autentik dan menggeluti ilmu komputer sebagai media kreativitas, komunikasi, pemecahan masalah, dan aktivitas yang menyenangkan.
+        csp-2020:
+          description_short: Pelajari konsep-konsep ilmu komputer dasar.
+        csd-2020:
+          description_short: Kursus pengantar ilmu komputer yang memacu murid untuk menciptakan hasil karya yang autentik.
+          description_student: Computer Science Discoveries (CS Discoveries) adalah kursus pengantar ilmu komputer yang memacu murid untuk menciptakan hasil karya autentik dan menggeluti ilmu komputer sebagai media kreativitas, komunikasi, pemecahan masalah, dan aktivitas yang menyenangkan.
+          description_teacher: Computer Science Discoveries (CS Discoveries) adalah kursus pengantar ilmu komputer yang memacu murid untuk menciptakan hasil karya autentik dan menggeluti ilmu komputer sebagai media kreativitas, komunikasi, pemecahan masalah, dan aktivitas yang menyenangkan.
+        csp-2021:
+          description_short: Pelajari konsep-konsep ilmu komputer dasar.
+        csd-2021:
+          description_short: Kursus pengantar ilmu komputer yang memberdayakan siswa untuk membuat artefak otentik
+        mike-test:
+          title: Computer Science Fundamentals
+        csp-2022:
+          description_short: Pelajari konsep-konsep ilmu komputer dasar.
+        csd-2022:
+          description_short: Kursus pengantar ilmu komputer yang memberdayakan siswa untuk membuat artefak otentik
+        csp-2023:
+          description_short: Pelajari konsep-konsep ilmu komputer dasar.
+        csd-2023:
+          title: Computer Science Discoveries
+          description_short: Kursus pengantar ilmu komputer yang memberdayakan siswa untuk membuat artefak otentik
+        self-paced-pl-csd-unit2-2023:
+          title: Mengajarkan Pengembangan Web
+        csd-2024:
+          description_short: Kursus pengantar ilmu komputer yang memberdayakan siswa untuk membuat artefak otentik
+        csp-2024:
+          description_short: Pelajari konsep-konsep ilmu komputer dasar.
+        self-paced-pl-csd-unit2-2024:
+          title: Mengajarkan Pengembangan Web
+        self-paced-pl-aiml-2024:
+          title: self-paced-pl-csd5
+        csp-2025:
+          title: Computer Science Principles
+          description_short: Pelajari konsep-konsep ilmu komputer dasar.
+        csd-2025:
+          description_short: Kursus pengantar ilmu komputer yang memberdayakan siswa untuk membuat artefak otentik
+        step:
+          title: Langkah
+          description_short: Langkah tutorial
+          description_student: Langkah tutorial
+          description_teacher: Langkah tutorial
+        course4pre:
+          title: Kursus 4 Prasyarat
+          description_short: Sbuah ringkasan rampup dari konsep bagi siswa yang belum mengambil Kursus 2 dan 3.
+          description_student: Sbuah ringkasan rampup dari konsep bagi siswa yang belum mengambil Kursus 2 dan 3.
+          description_teacher: Sbuah ringkasan rampup dari konsep bagi siswa yang belum mengambil Kursus 2 dan 3.
+        usability:
+          title: Kegunaan Testing
+          description_student: Sebuah seleksi dari level Kursus 4 untuk kegunaan testing.
+          description_teacher: Sebuah seleksi dari level Kursus 4 untuk kegunaan testing.
+        algebra:
+          title: Ilmu Komputer dalam Aljabar
+          description_short: Belajar pemrograman fungsional melalui aljabar.
+          description_student: Belajar pemrograman fungsional melalui aljabar.
+          description_teacher: Belajar pemrograman fungsional melalui aljabar.
+        algebrademo:
+          title: Demo Aljabar
+          description_short: Sejumlah puzzle untuk menunjukkan lingkungan dan bahasa pemrograman yang digunakan dalam Code.org CS di Aljabar
+          description_student: Sejumlah puzzle untuk menunjukkan lingkungan dan bahasa pemrograman yang digunakan dalam Code.org CS di Aljabar
+          description_teacher: Sejumlah puzzle untuk menunjukkan lingkungan dan bahasa pemrograman yang digunakan dalam Code.org CS di Aljabar
+        tutorial-video---code-studio-puzzle-challenge:
+          title: Tutorial - Tantangan Puzzle Kode Studio
+          description_short: Tantang diri Anda!
+          description_student: Cobalah ini coding puzzle yang menyenangkan ini. Lakukan yang terbaik!
+          description_teacher: Cobalah ini coding puzzle yang menyenangkan ini. Lakukan yang terbaik!
+        csplessonsamples:
+          title: sampel pelajaran CSP
+        cspunit4draft:
+          description_short: Data
+        algebraa:
+          description_short: Belajar pemrograman fungsional melalui aljabar
+          description_student: Belajar pemrograman fungsional melalui aljabar
+          description_teacher: Belajar pemrograman fungsional melalui aljabar
+        algebrab:
+          description_short: Belajar pemrograman fungsional melalui aljabar
+          description_student: Belajar pemrograman fungsional melalui aljabar
+          description_teacher: Belajar pemrograman fungsional melalui aljabar
+        cspexam1-mwu7ildym9:
+          description_short: Penilaian pilihan ganda ini mencakup seputaran 7 ide besar tentang ilmu komputer. ini adalah bagian 1 dari dua bagian 50 soal ujian.
+        cspexam2-akwgah1ac5:
+          description_short: Penilaian pilihan ganda ini mencakup seputaran 7 ide besar tentang ilmu komputer. ini adalah bagian 2 dari dua bagian 50 soal ujian.
+        flappy-impact-study:
+          title: Flappy Code dengan survey
+        hoc-impact-study:
+          title: Labirin Klasik dengan Survei
+          description_short: Coba dasar-dasar ilmu komputer dengan banyak karakter yang menyenangkan!
+        csd5-draft:
+          title: Draf CSD5
+        applab-2hour:
+          title: Lokakarya 2 Jam App Lab
+          description_student: Lokakarya ini dirancang untuk memberikan pengenalan dasar app lab kepada murid dalam 2 jam. Murid mestinya bisa hadir dengan latar belakang ilmu komputer yang berbeda dan merasa senang bisa membuat sesuatu.
+          description_teacher: Lokakarya ini dirancang untuk memberikan pengenalan dasar app lab kepada murid dalam 2 jam. Murid mestinya bisa hadir dengan latar belakang ilmu komputer yang berbeda dan merasa senang bisa membuat sesuatu.
+        workshop-maker:
+          title: Lokakarya Maker Toolkit
+          description_short: Kemajuan level untuk menemani Lokakarya pribadi Maker Toolkit
+          description_student: Kemajuan level ini dimaksudkan untuk menemani Lokakarya pribadi Maker Toolkit. Lokakarya ini tidak dimaksudkan untuk mengajarkan tool atau konsep CS, tetapi untuk mendukung fasilitator lokakarya dalam memperkenalkan keluasan App Lab dan Maker Toolkit kepada peserta.
+          description_teacher: Kemajuan level ini dimaksudkan untuk menemani Lokakarya pribadi Maker Toolkit. Lokakarya ini tidak dimaksudkan untuk mengajarkan tool atau konsep CS, tetapi untuk mendukung fasilitator lokakarya dalam memperkenalkan keluasan App Lab dan Maker Toolkit kepada peserta.
+        csd1-old:
+          title: CSD Unit 1 (USANG)
+          description_short: 2016/2017 Draf CSD Unit 1
+          description_student: Ini adalah draf asli CSD Unit 1, yang awalnya diterbitkan pada musim gugur 2016. Versi ini sudah diganti dengan unit diperbarui di studio.code.org/s/csd1-2019 dan hanya akan tersedia hingga 1 Juli 2017.
+          description_teacher: Ini adalah draf asli CSD Unit 1, yang awalnya diterbitkan pada musim gugur 2016. Versi ini sudah diganti dengan unit diperbarui di studio.code.org/s/csd1-2019 dan hanya akan tersedia hingga 1 Juli 2017.
+        csd3-old:
+          title: CSD Unit 3 (USANG)
+          description_short: 2016/2017 Draf CSD Unit 3
+          description_student: Ini adalah draf asli CSD Unit 3, dirilis pada musim gugur 2016. Kecuali murid Anda saat ini sedang menggunakan kursus ini, Anda sebaiknya menggunakan versi diperbarui unit ini di studio.code.org/s/csd3-2019 - draf asli akan tetap tersedia hingga 1 Juli 2017.
+          description_teacher: Ini adalah draf asli CSD Unit 3, dirilis pada musim gugur 2016. Kecuali murid Anda saat ini sedang menggunakan kursus ini, Anda sebaiknya menggunakan versi diperbarui unit ini di studio.code.org/s/csd3-2019 - draf asli akan tetap tersedia hingga 1 Juli 2017.
+        fmscsd3preview:
+          title: CSD - Menggambar dalam Game Lab
+        csd2-old:
+          title: CSD Unit 2 (USANG)
+          description_short: Pengembangan Web
+        novice-view:
+          title: melihat tanggapan pemula
+          description_short: NA
+          description_student: NA
+          description_teacher: NA
+        subgoal-labels-opt-in:
+          title: Memilih Subtujuan Studi Label
+        craft17:
+          title: Script Pengembangan Craft17
+        e-f-ramp:
+          title: Kursus E & F Ramp
+        new-d:
+          title: Kursus Baru D Script
+        new-express:
+          title: Script Kilat Baru
+        new-stages-sept-2017:
+          title: Tahapan baru untuk 9/17
+        new-e:
+          title: Script Baru untuk E
+        new-f:
+          title: Script Baru untuk F
+        csd5-old:
+          title: CSP Unit 5 - Data dan Masyarakat
+          description_short: Pelajari cara orang menggunakan komputer untuk memecahkan masalah data.
+          description_student: Unit 5 membahas pentingnya data dalam memecahkan masalah dan menyoroti cara komputer dapat membantu dalam proses ini. Bab pertama mengulas berbagai sistem yang digunakan untuk merepresentasikan informasi dalam komputer beserta tantangan dan imbalan yang diterima jika menggunakan sistem tersebut. Di bab kedua, Anda akan mempelajari cara menggunakan kumpulan data untuk memecahkan masalah, dan cara komputer membantu mengotomatiskan langkah-langkah dari proses ini. Bab ini diakhiri dengan mempertimbangkan cara menerapkan proses pemecahan masalah data dalam bidang yang Anda pilih.
+          description_teacher: Unit 5 membahas pentingnya data dalam memecahkan masalah dan menyoroti cara komputer dapat membantu dalam proses ini. Bab pertama mengulas berbagai sistem yang digunakan untuk merepresentasikan informasi dalam komputer beserta tantangan dan imbalan yang diterima jika menggunakan sistem tersebut. Di bab kedua, Anda akan mempelajari cara menggunakan kumpulan data untuk memecahkan masalah, dan cara komputer membantu mengotomatiskan langkah-langkah dari proses ini. Bab ini diakhiri dengan mempertimbangkan cara menerapkan proses pemecahan masalah data dalam bidang yang Anda pilih.
+        colehoc2017:
+          title: 'HoC 17 - Cole '
+        csd4-old:
+          title: "(USANG) CSD Unit 4 - Proses Desain"
+          description_short: 2016/17 versi Beta dari CSD Unit 4
+        csp3-staging:
+          title: CSP 3 Mengusulkan Perubahan Sementara Sarana Persiapan
+          description_short: Sarana persiapan sementara untuk perubahan Okt bagi csp3
+        allthesurveys:
+          title: Semua survei
+          description_short: Tempat untuk mempersiapkan dan menguji survei Code.org
+        k1hoc2017:
+          title: K-1 Hour of Code 2017
+        applab-intro-staging:
+          title: Pengenalan Penyiapan App Lab
+        csp3-recovery:
+          title: 'CSP3 pemulihan karya murid di bawah laut '
+        aws-demo:
+          title: AWS Demo
+        valentine:
+          title: Valentin Spesial
+          description_short: Nikmati membuat valentin
+        csd6-old:
+          title: "(USANG) CSD Unit 6 - Komputasi Fisik"
+        csd3-1819draft:
+          title: CSD Unit 3 - Animasi dan Permainan
+          description_student: " Di Unit 3, Pengalaman coding Anda akan terbentuk sewaktu Anda memprogram animasi, seni interaktif, dan permainan di Game Lab. Unit ini dimulai dengan bentuk-bentuk sederhana dan berjenjang hingga ke permainan berbasis-sprite yang lebih canggih, menggunakan konsep pemrograman dan proses desain yang sama yang digunakan sehari-hari oleh ilmuwan komputer. Dalam proyek terakhir, Anda akan mengembangkan program interaktif yang sudah mendapat sentuhan pribadi."
+          description_teacher: " Di Unit 3, Pengalaman coding Anda akan terbentuk sewaktu Anda memprogram animasi, seni interaktif, dan permainan di Game Lab. Unit ini dimulai dengan bentuk-bentuk sederhana dan berjenjang hingga ke permainan berbasis-sprite yang lebih canggih, menggunakan konsep pemrograman dan proses desain yang sama yang digunakan sehari-hari oleh ilmuwan komputer. Dalam proyek terakhir, Anda akan mengembangkan program interaktif yang sudah mendapat sentuhan pribadi."
+        textbook:
+          title: Halaman Buku Teks CSF
+        glj-behavior-test:
+          title: Game Lab Jr. Pengujian - Perilaku
+        csp-exam:
+          title: Persiapan Ujian AP CS Principles
+          description_short: Persiapan Ujian AP CS Principles
+          description_student: 'Halaman ini berisi salinan semua pertanyaan penilaian pilihan ganda yang muncul di Unit 1-5 dalam kursus ini.  Murid berlatih untuk menghadapi ujian pilihan ganda dengan mengikuti kembali ujian kecil ini. '
+          description_teacher: 'Halaman ini berisi salinan semua pertanyaan penilaian pilihan ganda yang muncul di Unit 1-5 dalam kursus ini.  Murid berlatih untuk menghadapi ujian pilihan ganda dengan mengikuti kembali ujian kecil ini. '
+        csd-post-survey:
+          title: Survei Pascakursus Murid CSD  ('18-'19)
+          description_short: Survei Pascakursus Murid CSD
+          description_student: Selamat Datang di Survei Pascakursus CS Discoveries Code.org.  Survei ini membutuhkan kira-kira 15 menit sampai selesai. Tanggapan Anda bersifat privat dan anonim -- guru Anda dapat melihat hasil agregat anonim untuk seluruh kelas. Hasil survei sangat penting bagi guru Anda dan Code.org demi kelangsungan dan kesempurnaan kursus. Terima kasih atas waktu dan pertimbangan Anda.
+          description_teacher: Selamat Datang di Survei Pascakursus CS Discoveries Code.org.  Survei ini membutuhkan kira-kira 15 menit sampai selesai. Tanggapan Anda bersifat privat dan anonim -- guru Anda dapat melihat hasil agregat anonim untuk seluruh kelas. Hasil survei sangat penting bagi guru Anda dan Code.org demi kelangsungan dan kesempurnaan kursus. Terima kasih atas waktu dan pertimbangan Anda.
+        spritelab-simple:
+          title: Pengenalan Sprite Lab (EE)
+          description_short: Ini adalah kursus percontohan untuk peralatan Sprite Lab baru dari Code.org untuk Kursus E dan F
+          description_student: Ini adalah kursus percontohan untuk peralatan Sprite Lab baru dari Code.org untuk Kursus E dan F
+          description_teacher: Ini adalah kursus percontohan untuk peralatan Sprite Lab baru dari Code.org untuk Kursus E dan F
+        spritelab-ee:
+          title: Pengenalan Sprite Lab (EE)
+        craft18:
+          title: script pengujian craft18
+        frozen-2018-test:
+          title: Script Frozen Baru
+        frozen-2018:
+          title: Script Frozen Baru
+        frozen-2018-test-b:
+          title: Script Frozen Baru
+        dance-draft:
+          title: JANGAN MENGGUNAKAN
+        sconyers:
+          title: Tempat Bermain Tracey
+        dance-low:
+          title: Pesta Dansa (Bandwidth Rendah)
+          description_short: Buat code pesta dansa Anda sendiri untuk dibagikan kepada teman-teman! (Versi ini untuk koneksi lambat)
+        dance-extras-gallery:
+          title: Tetaplah berdansa
+          description_short: Lampaui Hour of Code dengan aktivitas lanjutan ini di tutorial Pesta Dansa Code.org.
+          description_student: Lewatilah jam pertama dengan ide ide proyek yang luas.
+          description_teacher: Lewatilah jam pertama dengan ide ide proyek yang luas.
+        removed19:
+          title: Terhapus dari CSF untuk 2019
+        csd-tests:
+          title: Pengujian Pasca-Proyek untuk CSD
+        csd-videos:
+          title: Video CSD
+          description_short: Semua Video dalam CS Discoveries
+          description_student: Semua Video dalam CS Discoveries
+          description_teacher: Semua Video dalam CS Discoveries
+        time4csdemo:
+          title: Keragaman Time4CS Florida
+          description_short: Modul ini fokus pada standar ilmu dan kajian sosial kelas 4. Di dunia sains, mereka mengamati standar kehidupan yang mencakup habitat, ekosistem, spesies alami, dan spesies penyerang. Dalam kajian ilmu sosial, murid merenungkan cabang pemerintahan Florida cara warga masyarakat biasa dapat memengaruhi kebijakan lokal dan negara bagian.
+          description_student: Modul ini fokus pada standar ilmu dan kajian sosial kelas 4. Di dunia sains, mereka mengamati standar kehidupan yang mencakup habitat, ekosistem, spesies alami, dan spesies penyerang. Dalam kajian ilmu sosial, murid merenungkan cabang pemerintahan Florida cara warga masyarakat biasa dapat memengaruhi kebijakan lokal dan negara bagian.
+          description_teacher: Modul ini fokus pada standar ilmu dan kajian sosial kelas 4. Di dunia sains, mereka mengamati standar kehidupan yang mencakup habitat, ekosistem, spesies alami, dan spesies penyerang. Dalam kajian ilmu sosial, murid merenungkan cabang pemerintahan Florida cara warga masyarakat biasa dapat memengaruhi kebijakan lokal dan negara bagian.
+        pluralsight:
+          title: Dapatkan akses ke Pluralsight One
+        csd-test-saving-state:
+          title: Contoh aktivitas online
+        fit2019-apprentice-course:
+          title: Renungan Magang untuk Lokakarya Musim Panas 2019
+          description_short: 'Bahan renungan magang bagi fasilitator pelatihan 2019 '
+          description_student: Ini adalah sekumpulan renungan magang bagi fasilitator Code.org dalam pelatihan selama lokakarya musim panas 5-hari. Di sini, Anda akan mendapati prompt renungan setiap hari untuk Anda sendiri selama lokakarya musim panas 5-hari. Pertanyaan ini akan menjadi dasar tugas yang kami garap pada Facilitator Training Workshop
+          description_teacher: Ini adalah sekumpulan renungan magang bagi fasilitator Code.org dalam pelatihan selama lokakarya musim panas 5-hari. Di sini, Anda akan mendapati prompt renungan setiap hari untuk Anda sendiri selama lokakarya musim panas 5-hari. Pertanyaan ini akan menjadi dasar tugas yang kami garap pada Facilitator Training Workshop
+        csd-sample-online:
+          title: Contoh aktivitas online untuk CS Discoveries
+        grade5:
+          title: Kelas 5
+        csd-bugs:
+          title: Contoh Bug untuk CSD Teachers
+        csl-vn:
+          title: Literasi Ilmu Komputer untuk Vietnam
+        pl-csd-bugs:
+          title: Lokakarya CSD 1 Bug
+          description_short: Debugging dalam Game Lab - Lokakarya Tahun Akademik 1
+        denny-science:
+          title: Detektor Gempa Bumi
+        peru-2019:
+          title: Hora del Código Perú 2019
+        denny-science-8:
+          title: Detektor Benturan
+        csd2-projects-temp:
+          title: Proyek Web CSD - TEMP
+          description_student: Tempat sementara untuk menyimpan proyek-proyek mini baru bagi Pengembangan Web CSD
+          description_teacher: Tempat sementara untuk menyimpan proyek-proyek mini baru bagi Pengembangan Web CSD
+        csd2-virtual:
+          title: Pengenalan Web Lab sesuai Kecepatan Belajar Sendiri
+          description_short: Belajar membuat situs web sendiri di Web Lab.
+          description_student: Anda akan mempelajari cara membuat dan membagikan konten di halaman web Anda sendiri. Setelah memutuskan konten yang ingin Anda bagikan ke dunia, Anda akan mempelajari cara membuat struktur dan gaya halaman menggunakan HTML dan CSS. Anda juga akan melatih keterampilan pemrograman yang tak ternilai harganya, seperti debugging dan memberi komentar. Pada akhir unit pelajaran ini, Anda akan memiliki situs web pribadi yang dapat dipublikasikan ke Internet.
+          description_teacher: Anda akan mempelajari cara membuat dan membagikan konten di halaman web Anda sendiri. Setelah memutuskan konten yang ingin Anda bagikan ke dunia, Anda akan mempelajari cara membuat struktur dan gaya halaman menggunakan HTML dan CSS. Anda juga akan melatih keterampilan pemrograman yang tak ternilai harganya, seperti debugging dan memberi komentar. Pada akhir unit pelajaran ini, Anda akan memiliki situs web pribadi yang dapat dipublikasikan ke Internet.
+        jess-test-script:
+          title: Jess's Script
+        code-break-staging:
+          title: Penahapan Code Break
+        code-break-younger-staging:
+          title: Penahapan Code Break untuk Murid yang Muda
+        csp5-virtual-part2:
+          title: Pengenalan App Lab sesuai Kecepatan Belajar Sendiri
+          description_short: Pelajari konsep-konsep dasar pemrograman komputer di JavaScript dengan membuat aplikasi yang kaya dan interaktif.
+          description_student: Unit ini memperkenalkan konsep dasar pemrograman komputer untuk menguak kemampuan membuat aplikasi yang kaya dan interaktif. Unit ini menggunakan JavaScript sebagai bahasa pemrograman, dan App Lab sebagai lingkungan pemrograman untuk membuat aplikasi, tetapi konsep yang dipelajari dalam pelajaran ini mencakup semua bahasa dan alat pemrograman.
+          description_teacher: Unit ini memperkenalkan konsep dasar pemrograman komputer untuk menguak kemampuan membuat aplikasi yang kaya dan interaktif. Unit ini menggunakan JavaScript sebagai bahasa pemrograman, dan App Lab sebagai lingkungan pemrograman untuk membuat aplikasi, tetapi konsep yang dipelajari dalam pelajaran ini mencakup semua bahasa dan alat pemrograman.
+        virustest:
+          title: Mensimulasikan Wabah
+          description_short: Gunakan Sprite Lab untuk membuat simulasi wabah virus.
+        csd4-preview-2021:
+          description_short: "  Pelajari cara merancang sebuah program yang memenuhi kebutuhan pengguna Anda."
+          description_student: Unit 4 memperkenalkan dampak sosial yang lebih luas dari komputasi.  Melalui serangkaian tantangan desain, Anda akan mempelajari cara memahami kebutuhan orang lain dengan lebih baik sambil mengembangkan solusi sebuah masalah. Bagian kedua unit ini berisi sebuah proyek tim berulang, yang di dalamnya tim berkesempatan mengidentifikasi suatu kebutuhan yang mereka pedulikan, solusi prototipe baik di kertas maupun di App Lab, dan mengujikan solusi kepada pengguna yang sebenarnya untuk mendapatkan masukan dan mendorong pengulangan lebih lanjut.
+          description_teacher: Unit 4 memperkenalkan dampak sosial yang lebih luas dari komputasi.  Melalui serangkaian tantangan desain, Anda akan mempelajari cara memahami kebutuhan orang lain dengan lebih baik sambil mengembangkan solusi sebuah masalah. Bagian kedua unit ini berisi sebuah proyek tim berulang, yang di dalamnya tim berkesempatan mengidentifikasi suatu kebutuhan yang mereka pedulikan, solusi prototipe baik di kertas maupun di App Lab, dan mengujikan solusi kepada pengguna yang sebenarnya untuk mendapatkan masukan dan mendorong pengulangan lebih lanjut.
+        csd5-preview-2021:
+          description_short: Pelajari cara orang menggunakan komputer untuk memecahkan masalah data.
+          description_student: Unit 5 membahas pentingnya data dalam memecahkan masalah dan menyoroti cara komputer dapat membantu dalam proses ini. Bab pertama mengulas berbagai sistem yang digunakan untuk merepresentasikan informasi dalam komputer beserta tantangan dan imbalan yang diterima jika menggunakan sistem tersebut. Di bab kedua, Anda akan mempelajari cara menggunakan kumpulan data untuk memecahkan masalah, dan cara komputer membantu mengotomatiskan langkah-langkah dari proses ini. Bab ini diakhiri dengan mempertimbangkan cara menerapkan proses pemecahan masalah data dalam bidang yang Anda pilih.
+          description_teacher: Unit 5 membahas pentingnya data dalam memecahkan masalah dan menyoroti cara komputer dapat membantu dalam proses ini. Bab pertama mengulas berbagai sistem yang digunakan untuk merepresentasikan informasi dalam komputer beserta tantangan dan imbalan yang diterima jika menggunakan sistem tersebut. Di bab kedua, Anda akan mempelajari cara menggunakan kumpulan data untuk memecahkan masalah, dan cara komputer membantu mengotomatiskan langkah-langkah dari proses ini. Bab ini diakhiri dengan mempertimbangkan cara menerapkan proses pemecahan masalah data dalam bidang yang Anda pilih.
+        contagion-pilot:
+          description_short: Gunakan Sprite Lab untuk memprogram simulasi wabah virus.
+          description_student: Gunakan Sprite Lab untuk memprogram simulasi wabah virus.
+          description_teacher: Gunakan Sprite Lab untuk memprogram simulasi wabah virus.
+        self-paced-pl-csd6-2021:
+          description_teacher: |-
+            Modul pembelajaran profesional ini dirancang untuk membantu Anda menyiapkan diri untuk mengajarkan unit AI dan Machine Learning Code.org.
+
+            **Dalam modul ini, Anda akan:**
+
+            -   Mendapatkan pengenalan tentang artificial intelligence  da machine learning.
+            -   Melatih model machine learning menggunakan AI Lab.
+            -   Mencoba aplikasi machine learning.
+            -   Mempertimbangkan aplikasi dunia nyata dari AI dan machine learning.
+            -   Mengkesplorasi proyek-proyek akhir chapter.
+
+            **Waktu yang disarankan:** 120 menit
+        hello-world-draft:
+          title: '"Halo, dunia!"'
+        csa-self-paced-pl:
+          title: Menjelajahi Code.org untuk Guru Percontohan CSA
+          description_teacher: |-
+            Modul ini dirancang untuk mengarahkan Anda pada alat yang akan Anda gunakan untuk mendukung pembelajaran siswa saat mengajarkan CSA.
+
+            **Anda akan belajar cara:**
+
+            -   Menjelajahi situs web Code.org dan alat untuk guru.
+            -   Mencari dan menggunakan rencana pembelajaran kursus dan sumber daya untuk guru.
+
+            **Waktu yang disarankan:** 1 jam
+        poetry-hoc:
+          title: Poetry HoC
+          description_short: 'Kegiatan Hour of Code - V2 '
+        csdu6-playground:
+          title: CSD Unit 6 Playground
+          description_short: CSD U6 Playground. Lihat Dan Schneider untuk pertanyaan
+          description_student: CSD U6 Playground. Lihat Dan Schneider untuk pertanyaan
+        hello-world-batman:
+          title: Halo Dunia
+        dance-unplugged:
+          title: Pesta tari dicabut
+        csa-u8-dev:
+          title: CSA Unit 8 Pengembangan
+        csa5-exemplars:
+          title: Unit 5 - Memberi Pengaturan Objek [Exemplars]
+        ai-ethics-2021:
+          title: Kode Etik AI Kami
+        hello-world-csc:
+          title: Halo Dunia
+        csd-playground:
+          title: CSD Playground
+          description_short: Untuk pembaruan tahapan atau level pembelajaran di antara versi kurikulum
+          description_teacher: Untuk pembaruan tahapan atau level pembelajaran di antara versi kurikulum
+        soccer:
+          title: Buat kode game sepakbolamu sendiri
+          description_short: Buat game sepak bola
+          description_teacher: Buat game sepak bola
+        csd6-2023:
+          description_short: Belajar program dengan perangkat fisik.
+        csp-playground:
+          title: CSP Playground
+          description_short: Untuk pembaruan tahapan atau level pembelajaran di antara versi kurikulum
+        tess-testing-problem-solving-2023:
+          title: Pemecahan Masalah
+        ai-temp:
+          title: Bagaimana AI bekerja
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: Pelajari seluruh konsep dalam dasar dasar ilmu komputer dan buat seni, cerita atau permainan anda sendiri.
+        computer-vision-pilot:
+          title: Computer Vision
+        music-extras-2024:
+          title: Teruslah Bermusik
+        edit-code:
+          title: Mengedit kode
+          description_short: Mengedit kode
+          description_student: Mengedit kode
+          description_teacher: Mengedit kode
+        cspoptional:
+          description_short: Opsional
+        coursee-ramp:
+          title: coursee-ramp
+        csp-ap:
+          title: Ujian dan Tugas Kinerja AP CSP
+          description_short: Pelajaran membimbing siswa untuk mempersiapkan dan menyelesaikan ujian AP dan Kinerja Tugas.
+          description_student: Pelajaran membimbing siswa untuk mempersiapkan dan menyelesaikan ujian AP dan Kinerja Tugas.
+          description_teacher: Pelajaran membimbing siswa untuk mempersiapkan dan menyelesaikan ujian AP dan Kinerja Tugas.
+        gamelab:
+          title: Game Lab
+          description_student: Tutorial menghadap-guru bagi pengembangan di Game Lab.  Tutorial ini melampaui konsep yang dibahas dalam CSD.
+          description_teacher: Tutorial menghadap-guru bagi pengembangan di Game Lab.  Tutorial ini melampaui konsep yang dibahas dalam CSD.
+        coursef-draft:
+          title: 'Dasar-dasar Ilmu Komputer: Kursus F'
+          description_short: Pelajari dasar-dasar ilmu komputer dan buat seni, cerita, dan permainan Anda sendiri.
+        coursed-ramp:
+          title: 'Dasar-dasar Ilmu Komputer: Kursus D'
+        k5-onlinepd-2019:
+          description_short: Pelajari cara mengajarkan ilmu komputer menggunakan Dasar-Dasar Ilmu Komputer Code.org dengan kursus online yang gratis dan sesuai kemampuan diri ini.
+          description_student: Pelajari cara mengajarkan ilmu komputer menggunakan Dasar-Dasar Ilmu Komputer Code.org dengan kursus online yang gratis dan sesuai kemampuan diri ini!
+          description_teacher: Pelajari cara mengajarkan ilmu komputer menggunakan Dasar-Dasar Ilmu Komputer Code.org dengan kursus online yang gratis dan sesuai kemampuan diri ini!
+        deepdive-debugging:
+          title: Pelajaran Debugging untuk Pendidik
+        cspunit1:
+          title: CSP Unit 1 - informasi Digital
+        frequency-analysis:
+          description_short: Menggunakan widget analisis frekuaensi untuk menganalisis surat frekuensi dalam teks dibandingkan dengan frekuensi yang diharapkan. Crack shift dan pergantian ciphers.
+        coursee-draft:
+          title: 'Dasar-dasar Ilmu Komputer: Kursus E'
+          description_short: Pelajari dasar-dasar ilmu komputer dan buat seni, cerita, dan permainan Anda sendiri.
+        csd6-draft:
+          title: CSD Unit 6 Draf Revisi
+        kodea-pd-2021:
+          description_short: Pelajari cara mengajarkan ilmu komputer menggunakan Dasar-Dasar Ilmu Komputer Code.org dengan kursus online yang gratis dan sesuai kemampuan diri ini.
+          description_student: Pelajari cara mengajarkan ilmu komputer menggunakan Dasar-Dasar Ilmu Komputer Code.org dengan kursus online yang gratis dan sesuai kemampuan diri ini.
+          description_teacher: Pelajari cara mengajarkan ilmu komputer menggunakan Dasar-Dasar Ilmu Komputer Code.org dengan kursus online yang gratis dan sesuai kemampuan diri ini.
+        courseb-draft:
+          title: 'Dasar-dasar Ilmu Komputer: Kursus B'
+          description_short: Pengenalan ilmu komputer bagi pembaca pemula.
+        csd4-draft:
+          title: CSD Unit 4 Draf Revisi
+        spritelab:
+          title: Pengenalan Sprite Lab (PILOT)
+          description_short: Ini adalah kursus percontohan untuk peralatan Sprite Lab baru dari Code.org untuk Kursus E dan F
+          description_student: Ini adalah kursus percontohan untuk peralatan Sprite Lab baru dari Code.org untuk Kursus E dan F
+          description_teacher: Ini adalah kursus percontohan untuk peralatan Sprite Lab baru dari Code.org untuk Kursus E dan F
+        vigenere:
+          description_short: Menggunakan Vigenere Cipher Widget untuk memulai enkripsi dan dekripsi pesan menggunakan Vigenere Cipher.
+          description_student: Menggunakan Vigenere Cipher Widget untuk memulai enkripsi dan dekripsi pesan menggunakan Vigenere Cipher.
+          description_teacher: Menggunakan Vigenere Cipher Widget untuk memulai enkripsi dan dekripsi pesan menggunakan Vigenere Cipher.
+        self-paced-pl-csd5-2021:
+          title: Mengajarkan AI dan machine learning
+          description_student: |-
+            Modul pembelajaran profesional ini dirancang untuk membantu Anda menyiapkan diri untuk mengajarkan unit AI dan Machine Learning Code.org.
+
+            **Dalam modul ini, Anda akan:**
+
+            -   Mendapatkan pengenalan tentang artificial intelligence  da machine learning.
+            -   Melatih model machine learning menggunakan AI Lab.
+            -   Mencoba aplikasi machine learning.
+            -   Mempertimbangkan aplikasi dunia nyata dari AI dan machine learning.
+            -   Mengkesplorasi proyek-proyek akhir chapter.
+
+            **Waktu yang disarankan:** 120 menit
+          description_teacher: |-
+            Modul pembelajaran profesional ini dirancang untuk membantu Anda menyiapkan diri untuk mengajarkan unit AI dan Machine Learning Code.org.
+
+            **Dalam modul ini, Anda akan:**
+
+            -   Mendapatkan pengenalan tentang artificial intelligence  da machine learning.
+            -   Mempraktikkan konsep-konsep utama yang tercantum di dalam unit.
+            -   Mencoba AI Lab dan App Lab.
+            -   Mengkesplorasi proyek-proyek akhir chapter.
+            -   Membuat rencana untuk mengimplementasikan unit tersebut bersama siswa Anda.
+
+            **Waktu yang disarankan:** 120 menit
+        csp-mid-survey:
+          title: Survei Pertengahan tahun Murid CSP
+          description_short: Survei Pertengahan tahun Murid CSP
+          description_student: Selamat Datang di Survei Pertengahan tahun CS Principles Code.org.  Survei ini membutuhkan kira-kira 15 menit sampai selesai. Tanggapan Anda bersifat privat dan anonim -- guru Anda dapat melihat hasil agregat anonim untuk seluruh kelas. Hasil survei sangat penting bagi guru Anda dan Code.org demi kelangsungan dan kesempurnaan kursus. Terima kasih atas waktu dan pertimbangan Anda.
+          description_teacher: Selamat Datang di Survei Pertengahan tahun CS Principles Code.org.  Survei ini membutuhkan kira-kira 15 menit sampai selesai. Tanggapan Anda bersifat privat dan anonim -- guru Anda dapat melihat hasil agregat anonim untuk seluruh kelas. Hasil survei sangat penting bagi guru Anda dan Code.org demi kelangsungan dan kesempurnaan kursus. Terima kasih atas waktu dan pertimbangan Anda.
+        public-key-cryptography:
+          title: Public Key Cryptography Widget
+        coursed-draft:
+          title: 'Dasar-dasar Ilmu Komputer: Kursus D'
+          description_short: Pelajari dasar-dasar ilmu komputer dan buat seni, cerita, dan permainan Anda sendiri.
+        poetry-hoc3:
+          title: Poetry HoC v3
+        k5-onlinepd-2020:
+          description_short: Pelajari cara mengajarkan ilmu komputer menggunakan Dasar-Dasar Ilmu Komputer Code.org dengan kursus online yang gratis dan sesuai kemampuan diri ini.
+          description_student: Pelajari cara mengajarkan ilmu komputer menggunakan Dasar-Dasar Ilmu Komputer Code.org dengan kursus online yang gratis dan sesuai kemampuan diri ini!
+          description_teacher: Pelajari cara mengajarkan ilmu komputer menggunakan Dasar-Dasar Ilmu Komputer Code.org dengan kursus online yang gratis dan sesuai kemampuan diri ini!
+        design-process-2023:
+          description_student: Unit 4 memperkenalkan dampak sosial yang lebih luas dari komputasi.  Melalui serangkaian tantangan desain, Anda akan mempelajari cara memahami kebutuhan orang lain dengan lebih baik sambil mengembangkan solusi sebuah masalah. Bagian kedua unit ini berisi sebuah proyek tim berulang, yang di dalamnya tim berkesempatan mengidentifikasi suatu kebutuhan yang mereka pedulikan, solusi prototipe baik di kertas maupun di App Lab, dan mengujikan solusi kepada pengguna yang sebenarnya untuk mendapatkan masukan dan mendorong pengulangan lebih lanjut.
+        self-paced-pl-csd5-2022:
+          title: self-paced-pl-csd5
+          description_student: |-
+            Modul pembelajaran profesional ini dirancang untuk membantu Anda menyiapkan diri untuk mengajarkan unit AI dan Machine Learning Code.org.
+
+            **Dalam modul ini, Anda akan:**
+
+            -   Mendapatkan pengenalan tentang artificial intelligence  da machine learning.
+            -   Mempraktikkan konsep-konsep utama yang tercantum di dalam unit.
+            -   Mencoba AI Lab dan App Lab.
+            -   Mengkesplorasi proyek-proyek akhir chapter.
+            -   Membuat rencana untuk mengimplementasikan unit tersebut bersama siswa Anda.
+
+            **Waktu yang disarankan:** 120 menit
+          description_teacher: |-
+            Modul pembelajaran profesional ini dirancang untuk membantu Anda menyiapkan diri untuk mengajarkan unit AI dan Machine Learning Code.org.
+
+            **Dalam modul ini, Anda akan:**
+
+            -   Mendapatkan pengenalan tentang artificial intelligence  da machine learning.
+            -   Mempraktikkan konsep-konsep utama yang tercantum di dalam unit.
+            -   Mencoba AI Lab dan App Lab.
+            -   Mengkesplorasi proyek-proyek akhir chapter.
+            -   Membuat rencana untuk mengimplementasikan unit tersebut bersama siswa Anda.
+
+            **Waktu yang disarankan:** 120 menit
+        coursea-draft:
+          title: 'Dasar-dasar Ilmu Komputer: Kursus A'
+          description_short: Pengenalan ilmu komputer bagi pembaca pemula.
+        cspunit6:
+          description_short: Pelajari cara mengumpulkan dan menggunakan data di aplikasi App Lab.
+        applab-1hour:
+          title: Lokakarya 1 Jam App Lab
+          description_student: Lokakarya ini dirancang untuk memberikan pengenalan dasar app lab kepada murid dalam 1 jam. Murid mestinya bisa hadir dengan latar belakang ilmu komputer yang berbeda dan merasa senang bisa membuat sesuatu.
+          description_teacher: Lokakarya ini dirancang untuk memberikan pengenalan dasar app lab kepada murid dalam 1 jam. Murid mestinya bisa hadir dengan latar belakang ilmu komputer yang berbeda dan merasa senang bisa membuat sesuatu.
+        data-society-2023:
+          description_short: Pelajari cara orang menggunakan komputer untuk memecahkan masalah data.
+          description_student: Unit 5 membahas pentingnya data dalam memecahkan masalah dan menyoroti cara komputer dapat membantu dalam proses ini. Bab pertama mengulas berbagai sistem yang digunakan untuk merepresentasikan informasi dalam komputer beserta tantangan dan imbalan yang diterima jika menggunakan sistem tersebut. Di bab kedua, Anda akan mempelajari cara menggunakan kumpulan data untuk memecahkan masalah, dan cara komputer membantu mengotomatiskan langkah-langkah dari proses ini. Bab ini diakhiri dengan mempertimbangkan cara menerapkan proses pemecahan masalah data dalam bidang yang Anda pilih.
+        coursec-draft:
+          title: 'Dasar-dasar Ilmu Komputer: Kursus C'
+          description_short: Pelajari dasar-dasar ilmu komputer dan buat seni, cerita, dan permainan Anda sendiri.
+        k5-onlinepd:
+          description_short: Pelajari cara mengajarkan ilmu komputer menggunakan Dasar-Dasar Ilmu Komputer Code.org dengan kursus online yang gratis dan sesuai kemampuan diri ini.
+          description_student: Pelajari cara mengajarkan ilmu komputer menggunakan Dasar-Dasar Ilmu Komputer Code.org dengan kursus online yang gratis dan sesuai kemampuan diri ini.
+          description_teacher: Pelajari cara mengajarkan ilmu komputer menggunakan Dasar-Dasar Ilmu Komputer Code.org dengan kursus online yang gratis dan sesuai kemampuan diri ini.
+        poetry-2021:
+          title: Coding dengan Puisi
+        codestudiopuzzlechallenge:
+          title: Tantangan Puzzle Kode Studio
+          description_short: Tantang diri Anda!
+          description_student: Cobalah ini coding puzzle yang menyenangkan ini. Lakukan yang terbaik!
+          description_teacher: Cobalah ini coding puzzle yang menyenangkan ini. Lakukan yang terbaik!
+        pwc:
+          title: Akses kurikum Potensial Anda dari PwC
+          description_student: Di PwC, kami percaya bahwa semua murid berpotensi menjadi pemimpin masa depan dan angkatan kerja yang berorientasi teknologi. Access Your Potential adalah komitmen kami untuk membantu menutup jurang kesempatan tersebut dengan membekali anak-anak muda, terutama dari masyarakat yang kurang beruntung, dengan keterampilan finansial, teknologi, dan pilihan-karier yang mereka butuhkan untuk mengubah takdir hidup mereka. Sebagai bagian dari komitmen tersebut, dengan senang hati kami meluncurkan teknologi setara SMP dan kurikulum karier Access Your Potential.
+          description_teacher: Di PwC, kami percaya bahwa semua murid berpotensi menjadi pemimpin masa depan dan angkatan kerja yang berorientasi teknologi. Access Your Potential adalah komitmen kami untuk membantu menutup jurang kesempatan tersebut dengan membekali anak-anak muda, terutama dari masyarakat yang kurang beruntung, dengan keterampilan finansial, teknologi, dan pilihan-karier yang mereka butuhkan untuk mengubah takdir hidup mereka. Sebagai bagian dari komitmen tersebut, dengan senang hati kami meluncurkan teknologi setara SMP dan kurikulum karier Access Your Potential.
+        devices-2022:
+          title: Membuat Aplikasi dengan Perangkat (Circuit Playground)
+        text-compression:
+          title: kompresi Teks
+          description_short: Kompres teks dengan mengidentifikasi pola yang berulang-ulang.
+          description_student: Kompres teks dengan mengidentifikasi pola yang berulang-ulang.
+          description_teacher: Kompres teks dengan mengidentifikasi pola yang berulang-ulang.
+        netsim:
+          title: Simulator Internet
+        explore-data-1-2021:
+          title: Visualisasi Data
+        aiml-2022:
+          title: Modul AI dan Machine Learning
+          description_short: Pelajari tentang Artificial Intelligence dan Machine Learning
+        aiml-2021:
+          title: Modul AI dan Machine Learning
+        events:
+          title: Kegiatan
+          description_short: Kegiatan
+          description_student: Kegiatan
+          description_teacher: Kegiatan
+        dance-extras:
+          title: Tetaplah Berdansa (2018)
+          description_short: Lampaui Hour of Code dengan aktivitas lanjutan ini di tutorial Pesta Dansa Code.org.
+          description_student: Lewatilah jam pertama dengan ide ide proyek yang luas.
+          description_teacher: Lewatilah jam pertama dengan ide ide proyek yang luas.
+        csd-web-dev-beta-2024:
+          description_student: " Di Unit 2, Anda akan mempelajari cara membuat dan membagikan konten di halaman web Anda sendiri. Setelah memutuskan konten yang ingin Anda bagikan ke dunia, Anda akan mempelajari cara membuat struktur dan gaya halaman menggunakan HTML dan CSS. Anda juga akan melatih keterampilan pemrograman yang tak ternilai harganya, seperti debugging, menggunakan materi pembelajaran, dan kerja tim. "
+        computer-vision:
+          title: Computer Vision
+        data-society-2024:
+          description_short: Pelajari cara orang menggunakan komputer untuk memecahkan masalah data.
+          description_student: Unit 5 membahas pentingnya data dalam memecahkan masalah dan menyoroti cara komputer dapat membantu dalam proses ini. Bab pertama mengulas berbagai sistem yang digunakan untuk merepresentasikan informasi dalam komputer beserta tantangan dan imbalan yang diterima jika menggunakan sistem tersebut. Di bab kedua, Anda akan mempelajari cara menggunakan kumpulan data untuk memecahkan masalah, dan cara komputer membantu mengotomatiskan langkah-langkah dari proses ini. Bab ini diakhiri dengan mempertimbangkan cara menerapkan proses pemecahan masalah data dalam bidang yang Anda pilih.
+        poem-art-2021:
+          title: Seni Puisi
+        interactive-games-animations-2023:
+          description_student: " Di Unit 3, Pengalaman coding Anda akan terbentuk sewaktu Anda memprogram animasi, seni interaktif, dan permainan di Game Lab. Unit ini dimulai dengan bentuk-bentuk sederhana dan berjenjang hingga ke permainan berbasis-sprite yang lebih canggih, menggunakan konsep pemrograman dan proses desain yang sama yang digunakan sehari-hari oleh ilmuwan komputer. Dalam proyek terakhir, Anda akan mengembangkan program interaktif yang sudah mendapat sentuhan pribadi."
+        dance-extras-2019:
+          title: Tetaplah berdansa
+          description_short: Lampaui Hour of Code dengan aktivitas lanjutan ini di tutorial Pesta Dansa Code.org.
+          description_student: Lewatilah jam pertama dengan ide ide proyek yang luas.
+          description_teacher: Lewatilah jam pertama dengan ide ide proyek yang luas.
+        how-ai-works-2023:
+          title: Bagaimana AI bekerja
+        counting-csc-2021:
+          title: Menghitung bersama Laurel
+        jigsaw:
+          title: Teka-teki
+          description_short: Coba tutorial Jigsaw kami.
+          description_student: Coba tutorial Jigsaw kami.
+          description_teacher: Coba tutorial Jigsaw kami.
+        design-process-2024:
+          description_student: Unit 4 memperkenalkan dampak sosial yang lebih luas dari komputasi.  Melalui serangkaian tantangan desain, Anda akan mempelajari cara memahami kebutuhan orang lain dengan lebih baik sambil mengembangkan solusi sebuah masalah. Bagian kedua unit ini berisi sebuah proyek tim berulang, yang di dalamnya tim berkesempatan mengidentifikasi suatu kebutuhan yang mereka pedulikan, solusi prototipe baik di kertas maupun di App Lab, dan mengujikan solusi kepada pengguna yang sebenarnya untuk mendapatkan masukan dan mendorong pengulangan lebih lanjut.
+        poetry-2023:
+          title: Coding dengan Puisi
+        pixelation:
+          title: Pixelation / pikselasi
+        playlab:
+          title: Lab Permainan
+          description_short: Buat cerita atau buat permainan dengan Play Lab!
+          description_student: Buat cerita atau buat permainan dengan Play Lab!
+          description_teacher: Buat cerita atau buat permainan dengan Play Lab!
+        hello-world-soccer-2022:
+          title: 'Halo Dunia: Sepak bola'
+        code-break-younger:
+          title: Code Break untuk Murid-Murid yang Muda
+          description_student: 'Dengan kondisi sekolah ditutup dan puluhan juta murid tinggal di rumah, Code.org meluncurkan Code Break — sebuah ruang belajar interaktif mingguan live sebagai wadah tim kami untuk mengajari putra-putri Anda di rumah pada saat sekolah ditutup, dan tantangan mingguan untuk melibatkan murid dari semua jenis kemampuan, bahkan murid tanpa komputer sekalipun. Info selengkapnya di Code.org/break. Ages 6-12. '
+          description_teacher: 'Dengan kondisi sekolah ditutup dan puluhan juta murid tinggal di rumah, Code.org meluncurkan Code Break — sebuah ruang belajar interaktif mingguan live sebagai wadah tim kami untuk mengajari putra-putri Anda di rumah pada saat sekolah ditutup, dan tantangan mingguan untuk melibatkan murid dari semua jenis kemampuan, bahkan murid tanpa komputer sekalipun. Info selengkapnya di Code.org/break. Ages 6-12. '
+        hello-world-animals-2021:
+          title: 'Halo Dunia: Hewan'
+        outbreak:
+          title: Simulator Wabah
+          description_short: Gunakan Sprite Lab untuk memprogram simulasi wabah virus.
+          description_student: Gunakan Sprite Lab untuk memprogram simulasi wabah virus.
+          description_teacher: Gunakan Sprite Lab untuk memprogram simulasi wabah virus.
+        web-development-2023:
+          description_student: " Di Unit 2, Anda akan mempelajari cara membuat dan membagikan konten di halaman web Anda sendiri. Setelah memutuskan konten yang ingin Anda bagikan ke dunia, Anda akan mempelajari cara membuat struktur dan gaya halaman menggunakan HTML dan CSS. Anda juga akan melatih keterampilan pemrograman yang tak ternilai harganya, seperti debugging, menggunakan materi pembelajaran, dan kerja tim. "
+        hello-world-space-2022:
+          title: 'Halo Dunia: Ruang'
+        csp3-virtual:
+          title: Pengenalan Pemrograman Turtle di App Lab Sesuai Kemampuan Diri
+        hour-of-code:
+          title: Koding satu jam 2013
+          description_short: Coba dasar-dasar ilmu komputer dengan banyak karakter yang menyenangkan!
+          description_student: Cobalah dasar-dasar ilmu komputer dengan karakter dari Angry Bird dan Plants vs. Zombies!
+          description_teacher: Cobalah dasar-dasar ilmu komputer dengan karakter dari Angry Bird dan Plants vs. Zombies!
+        iceage:
+          title: Laboratorium Bermain Ice Age
+          description_short: Membuat cerita atau membuat permainan dengan laboratorium bermain Ice Age!
+          description_student: Membuat cerita atau membuat permainan dengan laboratorium bermain Ice Age!
+          description_teacher: Membuat cerita atau membuat permainan dengan laboratorium bermain Ice Age!
+        coursed-2022:
+          title: Kursus D (2021)
+          description_short: Pelajari tentang pernyataan conditional. Buat karya seni, permainan, dan bahkan pesta dansa.
+        coursef-2023:
+          description_short: Pelajari seluruh konsep dalam dasar dasar ilmu komputer dan buat seni, cerita atau permainan anda sendiri.
+        gumball:
+          title: Laboratorium Bermain Gumball
+          description_short: Membuat cerita atau membuat permainan dengan laboratorium bermain Gumball!
+          description_student: Membuat cerita atau membuat permainan dengan laboratorium bermain Gumball!
+          description_teacher: Membuat cerita atau membuat permainan dengan laboratorium bermain Gumball!
+        infinity:
+          title: Disney Infinity Play Lab
+          description_short: Gunakan Play Lab untuk membuat sebuah cerita atau permainan yang dibintangi karakter Disney tak terbatas.
+          description_student: Gunakan Play Lab untuk membuat sebuah cerita atau permainan yang dibintangi karakter Disney tak terbatas.
+          description_teacher: Gunakan Play Lab untuk membuat sebuah cerita atau permainan yang dibintangi karakter Disney tak terbatas.
+        coursef-2017:
+          title: Kursus F
+          description_short: Pelajari seluruh konsep dalam dasar dasar ilmu komputer dan buat seni, cerita atau permainan anda sendiri.
+          description_student: Pelajari cara menggunakan berbagai jenis loop, event, function, dan conditional. Selidiki berbagai teknik pemecahan masalah dan diskusikan dampak kemasyarakatan dari komputasi dan  internet. Di bagian kedua kursus ini, rancang dan buat proyek capstone yang Anda bagikan ke teman-teman dan keluarga.
+          description_teacher: Pelajari cara menggunakan berbagai jenis loop, event, function, dan conditional. Selidiki berbagai teknik pemecahan masalah dan diskusikan dampak kemasyarakatan dari komputasi dan  internet. Di bagian kedua kursus ini, rancang dan buat proyek capstone yang Anda bagikan ke teman-teman dan keluarga.
+        starwars:
+          title: 'Star Wars: Membangun Galaxy Dengan Kode (JavaScript)'
+          description_short: Pelajari memprogram Droid, dan Buat permainan Star Wars Anda sendiri di sebuah di galaksi yang sangat jauh.
+          description_student: Pelajari memprogram Droid, dan Buat permainan Star Wars Anda sendiri di sebuah di galaksi yang sangat jauh.
+          description_teacher: Pelajari memprogram Droid, dan Buat permainan Star Wars Anda sendiri di sebuah di galaksi yang sangat jauh.
+        hello-world-retro-2021:
+          title: 'Hello World: Retro'
+        pre-express-2023:
+          description_short: 'Pengenalan ilmu komputer bagi prabaca: menggabungkan kursus terbaik kami untuk taman kanak-kanak dan kelas satu SD.'
+          description_student: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+          description_teacher: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+        dance:
+          title: Pesta Dansa (2018)
+          description_short: Menampilkan Katy Perry, Madonna, J. Balvin, Sia, Keith Urban, Ciara, dan 25 orang lainnya!
+          description_student: Buat code pesta dansa Anda sendiri untuk dibagikan ke teman-teman Anda!
+          description_teacher: Buat code pesta dansa Anda sendiri untuk dibagikan ke teman-teman Anda!
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: Pelajari seluruh konsep dalam dasar dasar ilmu komputer dan buat seni, cerita atau permainan anda sendiri.
+        nevada-standards-aligned-first-grade-2023:
+          description_short: Pengenalan ilmu komputer untuk prabaca. Sama dengan Kursus A, tetapi dengan tambahan konsep 'pendalaman'.
+        code-break:
+          title: Code Break
+          description_student: 'Dengan kondisi sekolah ditutup dan puluhan juta murid tinggal di rumah, Code.org meluncurkan Code Break — sebuah ruang belajar interaktif mingguan live sebagai wadah tim kami untuk mengajari putra-putri Anda di rumah pada saat sekolah ditutup, dan tantangan mingguan untuk melibatkan murid dari semua jenis kemampuan, bahkan murid tanpa komputer sekalipun. Info selengkapnya di Code.org/break. Ages 13+. '
+          description_teacher: 'Dengan kondisi sekolah ditutup dan puluhan juta murid tinggal di rumah, Code.org meluncurkan Code Break — sebuah ruang belajar interaktif mingguan live sebagai wadah tim kami untuk mengajari putra-putri Anda di rumah pada saat sekolah ditutup, dan tantangan mingguan untuk melibatkan murid dari semua jenis kemampuan, bahkan murid tanpa komputer sekalipun. Info selengkapnya di Code.org/break. Ages 13+. '
+        nevada-standards-aligned-third-grade-2023:
+          description_short: Pelajari tentang pernyataan conditional. Buat karya seni, permainan, dan bahkan pesta dansa.
+        sports:
+          title: Kode permainan olahraga Anda
+          description_short: Padu dan padankan lintas olahraga
+          description_student: Padu dan padankan lintas olahraga
+          description_teacher: Padu dan padankan lintas olahraga
+        basketball:
+          title: Pilih tim Anda dan buat permainan basket
+          description_short: Pilih tim Anda dan buat permainan basket
+          description_student: Pilih tim Anda dan buat permainan basket
+          description_teacher: Pilih tim Anda dan buat permainan basket
+        courseb-2023:
+          description_short: Pengenalan ilmu komputer untuk prabaca. Sama dengan Kursus A, tetapi dengan tambahan konsep 'pendalaman'.
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        coursec-2023:
+          description_short: Pelajari dasar-dasar ilmu komputer dan buat seni, cerita, dan permainan Anda sendiri.
+          description_student: Buat program dengan pengurutan, loop, dan event. Terjemahkan inisial Anda menjadi binary, selidiki berbagai teknik pemecahan masalah, dan pelajari cara menanggapi perundungan maya (cyberbullying). Pada akhir kursus, buat permainan atau cerita Anda sendiri yang dapat dibagikan!
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: Pengenalan ilmu komputer untuk pra-pembaca.
+        dance-2019:
+          title: Pesta Tari
+          description_short: Buat Kode Pesta Dansa untuk dibagikan kepada teman-temanmu. Menampilkan Beyonce, Harry Styles, Lizzo, Lil Nas X, Selena Gomez, musik dari “Encanto” Disney, dan masih banyak lagi!
+          description_student: Buat code pesta dansa Anda sendiri untuk dibagikan ke teman-teman Anda!
+          description_teacher: Buat code pesta dansa Anda sendiri untuk dibagikan ke teman-teman Anda!
+        coursed-2023:
+          title: Kursus D (2021)
+          description_short: Pelajari tentang pernyataan conditional. Buat karya seni, permainan, dan bahkan pesta dansa.
+        artist:
+          title: Artis
+          description_short: Gambarlah gambar dan desain-desain yang keren dengan the Artist!
+          description_student: Gambarlah gambar dan desain-desain yang keren dengan the Artist!
+          description_teacher: Gambarlah gambar dan desain-desain yang keren dengan the Artist!
+        starwarsblocks:
+          title: 'Star Wars: Membangun Galaxy Dengan Kode (Blockly)'
+          description_short: Pelajari memprogram Droid, dan Buat permainan Star Wars Anda sendiri di sebuah di galaksi yang sangat jauh.
+          description_student: Pelajari memprogram Droid, dan Buat permainan Star Wars Anda sendiri di sebuah di galaksi yang sangat jauh.
+          description_teacher: Pelajari memprogram Droid, dan Buat permainan Star Wars Anda sendiri di sebuah di galaksi yang sangat jauh.
+        coursea-2023:
+          description_short: Pengenalan ilmu komputer untuk pra-pembaca.
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        coursea-2022:
+          description_short: Pengenalan ilmu komputer untuk pra-pembaca.
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        express-2019:
+          title: Kursus Kilat (2019)
+          description_short: 'Pengenalan ilmu komputer: menggabungkan kurikulum terbaik sekolah dasar bagi murid yang lebih tua usianya.'
+          description_student: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+          description_teacher: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+        music-intro-2024:
+          description_short: Pengantar Music Lab.
+        minecraft:
+          title: Perancang Minecraft
+          description_short: Program binatang dan makhluk Minecraft lainnya dalam Minecraft versi Anda sendiri.
+          description_student: Program binatang dan makhluk Minecraft lainnya dalam Minecraft versi Anda sendiri.
+          description_teacher: Program binatang dan makhluk Minecraft lainnya dalam Minecraft versi Anda sendiri.
+        dance-ai-2023:
+          title: 'Pesta Dansa: Edisi AI'
+        music-tutorial-2024:
+          title: Tutorial Music Lab
+          description_short: Dalam pelajaran yang menarik ini, siswa menggunakan Music Lab untuk mengasah keterampilan coding, menggubah lagu, serta memadukan teknologi dengan kreativitas.
+          description_student: Dalam pelajaran yang menarik ini, siswa menggunakan Music Lab untuk mengasah keterampilan coding, menggubah lagu, serta memadukan teknologi dengan kreativitas.
+          description_teacher: Dalam pelajaran yang menarik dan interaktif ini, siswa akan menjelajahi dunia kreasi musik melalui coding. Dengan menggunakan Music Lab, sebuah lingkungan pengembangan terintegrasi (Integrated Development Environment, IDE) berbasis blok, para siswa akan menelusuri kekuatan pemrograman untuk membuat musik yang unik, menggubah lagu, dan melakukan pertunjukan musik langsung. Pada akhir pelajaran, siswa tidak hanya menguasai keterampilan dasar coding namun juga mengapresiasi hubungan antara musik dan teknologi. Semua keterampilan yang mereka pelajari dalam tutorial ini akan menyiapkan mereka untuk sukses saat mereka sampai ke [Proyek Music Lab](https://studio.code.org/projects/music/new), yang merupakan ruang terbuka bagi siswa untuk membuat lagu apa pun yang mereka inginkan!
+        coursef-2021:
+          description_short: Pelajari seluruh konsep dalam dasar dasar ilmu komputer dan buat seni, cerita atau permainan anda sendiri.
+        hero:
+          title: 'Minecraft: Perjalanan Pahlawan'
+          description_short: Minecraft hadir kembali dengan aktivitas Hour of Code yang serba baru!
+          description_student: Minecraft hadir kembali dengan aktivitas baru untuk Hour of Code! Ikuti petualangan melintasi dunia Minecraft dengan code.
+          description_teacher: Minecraft hadir kembali dengan aktivitas baru untuk Hour of Code! Ikuti petualangan melintasi dunia Minecraft dengan code.
+        applab-intro:
+          title: Pengenalan App Lab
+          description_short: Buat aplikasi Anda sendiri di JavaScript menggunakan pemrograman berbasis blok atau teks. Jika Anda sudah melakukan pemrograman dengan blok, tingkatkan keterampilan Anda ke level selanjutnya.
+          description_student: Buat aplikasi Anda sendiri di JavaScript menggunakan pemrograman berbasis blok atau teks. Jika Anda sudah melakukan pemrograman dengan blok, tingkatkan keterampilan Anda ke level selanjutnya.
+          description_teacher: Buat aplikasi Anda sendiri di JavaScript menggunakan pemrograman berbasis blok atau teks. Jika Anda sudah melakukan pemrograman dengan blok, tingkatkan keterampilan Anda ke level selanjutnya.
+        oceans:
+          title: AI for Oceans
+          description_short: Pelajari cara menggunakan AI dan pembelajaran mesin untuk menyelesaikan masalah dunia nyata.
+          description_student: Pelajari cara menggunakan AI dan pembelajaran mesin untuk menyelesaikan masalah dunia nyata.
+          description_teacher: Pelajari cara menggunakan AI dan pembelajaran mesin untuk menyelesaikan masalah dunia nyata.
+        express-2022:
+          description_short: 'Pengenalan ilmu komputer: menggabungkan kurikulum terbaik sekolah dasar bagi murid yang lebih tua usianya.'
+          description_student: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+          description_teacher: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+        frozen:
+          title: Koding dengan Anna dan Elsa
+          description_short: Mari kita gunakan kode untuk bergabung bersama Anna dan Elsa saat mereka menjelajahi keajaiban dan keindahan es.
+          description_student: Mari gunakan kode untuk bergabung dengan Anna dan Elsa seperti mereka menjelajahi keajaiban dan keindahan es. Anda akan membuat kepingan salju dan pola seperti kamu berselancar ski dan membuat musim dingin dunia impian yang yang kemudian dapat kamu bagi dengan teman-teman mu!
+          description_teacher: Mari gunakan kode untuk bergabung dengan Anna dan Elsa seperti mereka menjelajahi keajaiban dan keindahan es. Anda akan membuat kepingan salju dan pola seperti kamu berselancar ski dan membuat musim dingin dunia impian yang yang kemudian dapat kamu bagi dengan teman-teman mu!
+        express-2023:
+          description_short: 'Pengenalan ilmu komputer: menggabungkan kurikulum terbaik sekolah dasar bagi murid yang lebih tua usianya.'
+          description_student: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+          description_teacher: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+        aquatic:
+          title: 'Minecraft: Perjalanan Air'
+          description_short: Gunakan kreativitas dan keterampilan memecahkan masalah untuk mengeksplorasi dan membangun dunia bawah air dengan code!
+          description_student: Minecraft hadir kembali dengan aktivitas yang serba baru! Gunakan kreativitas dan keterampilan pemecahan masalah untuk mengeksplorasi dan membangun dunia bawah air dengan code.
+          description_teacher: Minecraft hadir kembali dengan aktivitas yang serba baru! Gunakan kreativitas dan keterampilan pemecahan masalah untuk mengeksplorasi dan membangun dunia bawah air dengan code.
+        course4:
+          title: Kursus 4
+          description_short: Siswa mengabil Kursus 4 yang harus sudahmengambil Kursus 2 dan 3.
+          description_student: Kursus 4 dirancang bagi siswa yang telah mengambil kursus 2 dan 3. Siswa akan belajar bagaimana menangani teka-teki dengan tingkat kerumitan yang bertambah pada saat mereka belajar bagaimana menggabungkan beberapa konsep ketika menyelesaikan setiap tantangan. Pada saat selesai Kursus ini, siswa akan membuat program yang menampilkan beberapa keterampilan, termasuk untuk loop dan fungsi dengan parameter. Direkomendasikan untuk kelas 4-8.
+          description_teacher: Kursus 4 dirancang bagi siswa yang telah mengambil kursus 2 dan 3. Siswa akan belajar bagaimana menangani teka-teki dengan tingkat kerumitan yang bertambah pada saat mereka belajar bagaimana menggabungkan beberapa konsep ketika menyelesaikan setiap tantangan. Pada saat selesai Kursus ini, siswa akan membuat program yang menampilkan beberapa keterampilan, termasuk untuk loop dan fungsi dengan parameter. Direkomendasikan untuk kelas 4-8.
+        csp5-virtual:
+          title: Pemrograman Berdasarkan Event di App Lab
+          description_short: Pelajari konsep-konsep dasar pemrograman komputer di JavaScript dengan membuat aplikasi yang kaya dan interaktif.
+          description_student: Modul yang bisa dipelajari sesuai kemampuan belajar mandiri ini memperkenalkan konsep dasar pemrograman komputer untuk menguak kemampuan membuat aplikasi yang kaya dan interaktif. Unit ini menggunakan JavaScript sebagai bahasa pemrograman, dan App Lab sebagai lingkungan pemrograman untuk membuat aplikasi, tetapi konsep yang dipelajari dalam pelajaran ini mencakup semua bahasa dan alat pemrograman.
+          description_teacher: Modul yang bisa dipelajari sesuai kemampuan belajar mandiri ini memperkenalkan konsep dasar pemrograman komputer untuk menguak kemampuan membuat aplikasi yang kaya dan interaktif. Unit ini menggunakan JavaScript sebagai bahasa pemrograman, dan App Lab sebagai lingkungan pemrograman untuk membuat aplikasi, tetapi konsep yang dipelajari dalam pelajaran ini mencakup semua bahasa dan alat pemrograman.
+        flappy:
+          title: Flappy Code
+          description_short: Tulis permainan Flappy Anda sendiri dalam waktu kurang dari 10 menit!
+          description_student: Ingin membuat game anda sendiri dalam waktu kurang dari 10 menit? Coba Tutorial Flappy code kami!
+          description_teacher: Ingin membuat game anda sendiri dalam waktu kurang dari 10 menit? Coba Tutorial Flappy code kami!
+        mc:
+          title: Petualang Minecraft
+          description_short: Jelajahi dunia Minecraft melalui kode
+          description_student: Gunakan blok dari Code untuk mendapatkan Steve atau Alex pada petualangan dengan dunia Minecraft ini.
+          description_teacher: Gunakan blok dari Code untuk mendapatkan Steve atau Alex pada petualangan dengan dunia Minecraft ini.
+        pre-express-2021:
+          description_short: 'Pengenalan ilmu komputer bagi prabaca: menggabungkan kursus terbaik kami untuk taman kanak-kanak dan kelas satu SD.'
+          description_student: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+          description_teacher: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+        course3:
+          title: Kursus 3
+          description_short: Kursus 3 merupakan tindak lanjut ke kursus 2.
+          description_student: Kursus 3 dirancang untuk siswa yang telah mengambil kursus 2. Siswa akan menggali lebih dalam topik pemrograman yang diperkenalkan dalam kursus sebelumnya untuk membuat solusi yang fleksibel untuk beberapa masalah yang lebih kompleks. Pada akhir kursus ini, siswa mwmbuat cerita interaktif dan permainan mereka yang dapat di bagikan dengan siapa pun. Direkomendasikan untuk kelas 4-5.
+          description_teacher: Kursus 3 dirancang untuk siswa yang telah mengambil kursus 2. Siswa akan menggali lebih dalam topik pemrograman yang diperkenalkan dalam kursus sebelumnya untuk membuat solusi yang fleksibel untuk beberapa masalah yang lebih kompleks. Pada akhir kursus ini, siswa mwmbuat cerita interaktif dan permainan mereka yang dapat di bagikan dengan siapa pun. Direkomendasikan untuk kelas 4-5.
+        music-jam-2024:
+          title: 'Music Lab: Jam Session'
+        coursed-2021:
+          title: Kursus D (2021)
+          description_short: Pelajari tentang pernyataan conditional. Buat karya seni, permainan, dan bahkan pesta dansa.
+        courseb-2021:
+          description_short: Pengenalan ilmu komputer untuk prabaca. Sama dengan Kursus A, tetapi dengan tambahan konsep 'pendalaman'.
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        coursea-2021:
+          description_short: Pengenalan ilmu komputer untuk pra-pembaca.
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        coursec-2021:
+          description_short: Pelajari dasar-dasar ilmu komputer dan buat seni, cerita, dan permainan Anda sendiri.
+          description_student: Buat program dengan pengurutan, loop, dan event. Terjemahkan inisial Anda menjadi binary, selidiki berbagai teknik pemecahan masalah, dan pelajari cara menanggapi perundungan maya (cyberbullying). Pada akhir kursus, buat permainan atau cerita Anda sendiri yang dapat dibagikan!
+        course2:
+          title: Jalur 2
+          description_short: Kursus 2 dirancang untuk siswa-siswa yang dapat membaca.
+          description_student: Kursus 2 dirancang untuk siswa yang dapat membaca dan sebelumnya tidak memiliki pengalaman pemrograman. Dalam kursus ini siswa akan membuat program untuk memecahkan masalah dan mengembangkan permainan interaktif atau mereka dapat berbagi cerita. Direkomendasikan untuk kelas 2-5.
+          description_teacher: Kursus 2 dirancang untuk siswa yang dapat membaca dan sebelumnya tidak memiliki pengalaman pemrograman. Dalam kursus ini siswa akan membuat program untuk memecahkan masalah dan mengembangkan permainan interaktif atau mereka dapat berbagi cerita. Direkomendasikan untuk kelas 2-5.
+        csd3-virtual:
+          title: Pengenalan Game Lab sesuai Kecepatan Belajar Sendiri
+        interactive-games-animations-2024:
+          description_student: " Di Unit 3, Pengalaman coding Anda akan terbentuk sewaktu Anda memprogram animasi, seni interaktif, dan permainan di Game Lab. Unit ini dimulai dengan bentuk-bentuk sederhana dan berjenjang hingga ke permainan berbasis-sprite yang lebih canggih, menggunakan konsep pemrograman dan proses desain yang sama yang digunakan sehari-hari oleh ilmuwan komputer. Dalam proyek terakhir, Anda akan mengembangkan program interaktif yang sudah mendapat sentuhan pribadi."
+        course1:
+          title: Kursus 1
+          description_short: Kursus 1 dirancang untuk pembaca awal.
+          description_student: Kursus 1 dirancang untuk memungkinkan pembaca awal untuk membuat program-program komputer yang akan membantu mereka belajar untuk berkolaborasi dengan orang lain, mengembangkan keterampilan dalam pemecahan dan bertahan melalui tugas-tugas yang sulit. Pada akhir kursus ini, siswa membuat sendiri kustom permainan atau cerita yang mereka dapat berbagi mereka. Direkomendasikan untuk kelas K-1.
+          description_teacher: Kursus 1 dirancang untuk memungkinkan pembaca awal untuk membuat program-program komputer yang akan membantu mereka belajar untuk berkolaborasi dengan orang lain, mengembangkan keterampilan dalam pemecahan dan bertahan melalui tugas-tugas yang sulit. Pada akhir kursus ini, siswa membuat sendiri kustom permainan atau cerita yang mereka dapat berbagi mereka. Direkomendasikan untuk kelas K-1.
+        coursef-2024:
+          description_short: Pelajari seluruh konsep dalam dasar dasar ilmu komputer dan buat seni, cerita atau permainan anda sendiri.
+        pre-express-2024:
+          description_short: 'Pengenalan ilmu komputer bagi prabaca: menggabungkan kursus terbaik kami untuk taman kanak-kanak dan kelas satu SD.'
+          description_student: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+          description_teacher: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+        20-hour:
+          title: Pengenalan Kursus 20 jam
+          description_short: Kursus 20 jam ini mencakup komputer ilmu dan pemrograman konsep inti dalam kursus 2-4.
+          description_student: Kursus selama 20 jam ini memperkenalkan ilmu komputer tingkat dasar dan konsep-konsep pemrograman. Kursus ini dirancang untuk digunakan di ruang kelas untuk sekolah dasar dan menengah, tapi tetap menyenangkan dipelajari untuk semua usia.
+          description_teacher: Kursus selama 20 jam ini memperkenalkan ilmu komputer tingkat dasar dan konsep-konsep pemrograman. Kursus ini dirancang untuk digunakan di ruang kelas untuk sekolah dasar dan menengah, tapi tetap menyenangkan dipelajari untuk semua usia.
+        express-2021:
+          description_short: 'Pengenalan ilmu komputer: menggabungkan kurikulum terbaik sekolah dasar bagi murid yang lebih tua usianya.'
+          description_student: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+          description_teacher: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+        coursec-2024:
+          description_short: Pelajari dasar-dasar ilmu komputer dan buat seni, cerita, dan permainan Anda sendiri.
+          description_student: Buat program dengan pengurutan, loop, dan event. Terjemahkan inisial Anda menjadi binary, selidiki berbagai teknik pemecahan masalah, dan pelajari cara menanggapi perundungan maya (cyberbullying). Pada akhir kursus, buat permainan atau cerita Anda sendiri yang dapat dibagikan!
+        courseb-2024:
+          description_short: Pengenalan ilmu komputer untuk prabaca. Sama dengan Kursus A, tetapi dengan tambahan konsep 'pendalaman'.
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        coursed-2024:
+          description_short: Pelajari tentang pernyataan conditional. Buat karya seni, permainan, dan bahkan pesta dansa.
+        coursea-2024:
+          description_short: Pengenalan ilmu komputer untuk pra-pembaca.
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        express-2024:
+          description_short: 'Pengenalan ilmu komputer: menggabungkan kurikulum terbaik sekolah dasar bagi murid yang lebih tua usianya.'
+          description_student: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+          description_teacher: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+        hourofcode:
+          title: Labirin Klasik
+          description_short: Coba dasar-dasar ilmu komputer dengan banyak karakter yang menyenangkan!
+          description_student: Coba dasar-dasar ilmu komputer dengan karakter dari Angry Birds, Plants vs. Zombies, dan Scrat from Ice Age!
+          description_teacher: Coba dasar-dasar ilmu komputer dengan karakter dari Angry Birds, Plants vs. Zombies, dan Scrat from Ice Age!
+        coursea-2018:
+          title: Kursus A(2018)
+          description_short: Pengenalan ilmu komputer untuk pra-pembaca.
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+          description_teacher: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        coursee-2018:
+          title: Kursus E (2018)
+          description_short: Tinjau kembali berbagai konsep dalam Kursus C & D, lalu lanjutkan dengan mempelajari function.
+          description_student: Mulai coding dengan algorithm, loop, conditional, event, dan barulah Anda beralih ke function. Di bagian kedua kursus ini, rancang dan buat proyek capstone yang dapat dibagikan kepada teman dan keluarga.
+          description_teacher: Mulai coding dengan algorithm, loop, conditional, event, dan barulah Anda beralih ke function. Di bagian kedua kursus ini, rancang dan buat proyek capstone yang dapat dibagikan kepada teman dan keluarga.
+        coursed-2018:
+          title: Kursus D (2018)
+          description_short: Pelajari tentang pernyataan conditional dan buat karya seni, cerita, atau permainan Anda sendiri.
+          description_student: Murid mengembangkan pemahaman tentang nested loop, while loop, conditional, dan event. Selain coding, murid belajar tentang kewarganegaraan digital.
+          description_teacher: Murid mengembangkan pemahaman tentang nested loop, while loop, conditional, dan event. Selain coding, murid belajar tentang kewarganegaraan digital.
+        coursef-2019:
+          title: Kursus F (2019)
+          description_short: Pelajari seluruh konsep dalam dasar dasar ilmu komputer dan buat seni, cerita atau permainan anda sendiri.
+          description_student: Pelajari cara menggunakan berbagai jenis loop, event, function, dan conditional. Selidiki berbagai teknik pemecahan masalah dan diskusikan dampak kemasyarakatan dari komputasi dan  internet. Di bagian kedua kursus ini, rancang dan buat proyek capstone yang Anda bagikan ke teman-teman dan keluarga.
+          description_teacher: Pelajari cara menggunakan berbagai jenis loop, event, function, dan conditional. Selidiki berbagai teknik pemecahan masalah dan diskusikan dampak kemasyarakatan dari komputasi dan  internet. Di bagian kedua kursus ini, rancang dan buat proyek capstone yang Anda bagikan ke teman-teman dan keluarga.
+        courseb-2019:
+          title: Kursus B (2019)
+          description_short: Pengenalan ilmu komputer untuk prabaca. Sama dengan Kursus A, tetapi dengan tambahan konsep 'pendalaman'.
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+          description_teacher: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        coursec-2019:
+          title: Kursus C (2019)
+          description_short: Pelajari dasar-dasar ilmu komputer dan buat seni, cerita, dan permainan Anda sendiri.
+          description_student: Buat program dengan pengurutan, loop, dan event. Terjemahkan inisial Anda menjadi binary, selidiki berbagai teknik pemecahan masalah, dan pelajari cara menanggapi perundungan maya (cyberbullying). Pada akhir kursus, buat permainan atau cerita Anda sendiri yang dapat dibagikan!
+          description_teacher: Buat program dengan pengurutan, loop, dan event. Terjemahkan inisial Anda menjadi binary, selidiki berbagai teknik pemecahan masalah, dan pelajari cara menanggapi perundungan maya (cyberbullying). Pada akhir kursus, buat permainan atau cerita Anda sendiri yang dapat dibagikan!
+        coursee-2019:
+          title: Kursus E (2019)
+          description_short: Tinjau kembali berbagai konsep dalam Kursus C & D, lalu lanjutkan dengan mempelajari function.
+          description_student: Mulai coding dengan algorithm, loop, conditional, event, dan barulah Anda beralih ke function. Di bagian kedua kursus ini, rancang dan buat proyek capstone yang dapat dibagikan kepada teman dan keluarga.
+          description_teacher: Mulai coding dengan algorithm, loop, conditional, event, dan barulah Anda beralih ke function. Di bagian kedua kursus ini, rancang dan buat proyek capstone yang dapat dibagikan kepada teman dan keluarga.
+        coursef-2018:
+          title: Kursus F (2018)
+          description_short: Pelajari seluruh konsep dalam dasar dasar ilmu komputer dan buat seni, cerita atau permainan anda sendiri.
+          description_student: Pelajari cara menggunakan berbagai jenis loop, event, function, dan conditional. Selidiki berbagai teknik pemecahan masalah dan diskusikan dampak kemasyarakatan dari komputasi dan  internet. Di bagian kedua kursus ini, rancang dan buat proyek capstone yang Anda bagikan ke teman-teman dan keluarga.
+          description_teacher: Pelajari cara menggunakan berbagai jenis loop, event, function, dan conditional. Selidiki berbagai teknik pemecahan masalah dan diskusikan dampak kemasyarakatan dari komputasi dan  internet. Di bagian kedua kursus ini, rancang dan buat proyek capstone yang Anda bagikan ke teman-teman dan keluarga.
+        coursec-2018:
+          title: Kursus C (2018)
+          description_short: Pelajari dasar-dasar ilmu komputer dan buat seni, cerita, dan permainan Anda sendiri.
+          description_student: Buat program dengan pengurutan, loop, dan event. Terjemahkan inisial Anda menjadi binary, selidiki berbagai teknik pemecahan masalah, dan pelajari cara menanggapi perundungan maya (cyberbullying). Pada akhir kursus, buat permainan atau cerita Anda sendiri yang dapat dibagikan!
+          description_teacher: Buat program dengan pengurutan, loop, dan event. Terjemahkan inisial Anda menjadi binary, selidiki berbagai teknik pemecahan masalah, dan pelajari cara menanggapi perundungan maya (cyberbullying). Pada akhir kursus, buat permainan atau cerita Anda sendiri yang dapat dibagikan!
+        coursed-2019:
+          title: Kursus D (2019)
+          description_short: Pelajari tentang pernyataan conditional. Buat karya seni, permainan, dan bahkan pesta dansa.
+          description_student: Murid mengembangkan pemahaman tentang loop, conditional, dan event. Selain coding, murid belajar tentang kewarganegaraan digital.
+          description_teacher: Murid mengembangkan pemahaman tentang loop, conditional, dan event. Selain coding, murid belajar tentang kewarganegaraan digital.
+        coursef-2020:
+          title: Kursus F (2020)
+          description_short: Pelajari seluruh konsep dalam dasar dasar ilmu komputer dan buat seni, cerita atau permainan anda sendiri.
+          description_student: Pelajari cara menggunakan berbagai jenis loop, event, function, dan conditional. Selidiki berbagai teknik pemecahan masalah dan diskusikan dampak kemasyarakatan dari komputasi dan  internet. Di bagian kedua kursus ini, rancang dan buat proyek capstone yang Anda bagikan ke teman-teman dan keluarga.
+          description_teacher: Pelajari cara menggunakan berbagai jenis loop, event, function, dan conditional. Selidiki berbagai teknik pemecahan masalah dan diskusikan dampak kemasyarakatan dari komputasi dan  internet. Di bagian kedua kursus ini, rancang dan buat proyek capstone yang Anda bagikan ke teman-teman dan keluarga.
+        courseb-2018:
+          title: Kursus B (2018)
+          description_short: Pengenalan ilmu komputer untuk prabaca. Sama dengan Kursus A, tetapi dengan tambahan konsep 'pendalaman'.
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+          description_teacher: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        coursea-2019:
+          title: Kursus A(2019)
+          description_short: Pengenalan ilmu komputer untuk pra-pembaca.
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+          description_teacher: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        coursee-2020:
+          title: Kursus E (2020)
+          description_short: Tinjau kembali berbagai konsep dalam Kursus C & D, lalu lanjutkan dengan mempelajari function.
+          description_student: Mulai coding dengan algorithm, loop, conditional, event, dan barulah Anda beralih ke function. Di bagian kedua kursus ini, rancang dan buat proyek capstone yang dapat dibagikan kepada teman dan keluarga.
+          description_teacher: Mulai coding dengan algorithm, loop, conditional, event, dan barulah Anda beralih ke function. Di bagian kedua kursus ini, rancang dan buat proyek capstone yang dapat dibagikan kepada teman dan keluarga.
+        coursed-2020:
+          title: Kursus D (2020)
+          description_short: Pelajari tentang pernyataan conditional. Buat karya seni, permainan, dan bahkan pesta dansa.
+          description_student: Murid mengembangkan pemahaman tentang loop, conditional, dan event. Selain coding, murid belajar tentang kewarganegaraan digital.
+          description_teacher: Murid mengembangkan pemahaman tentang loop, conditional, dan event. Selain coding, murid belajar tentang kewarganegaraan digital.
+        coursea-2017:
+          title: Kursus A
+          description_short: Pengenalan ilmu komputer untuk pra-pembaca.
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+          description_teacher: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        coursee-2017:
+          title: Kursus E
+          description_short: Segera berpindah konsep di kursus C&D kemudian lanjutkan dengan fungsi.
+          description_student: Mulai coding dengan algorithm, loop, conditional, event, dan barulah Anda beralih ke function. Di bagian kedua kursus ini, rancang dan buat proyek capstone yang dapat dibagikan kepada teman dan keluarga.
+          description_teacher: Mulai coding dengan algorithm, loop, conditional, event, dan barulah Anda beralih ke function. Di bagian kedua kursus ini, rancang dan buat proyek capstone yang dapat dibagikan kepada teman dan keluarga.
+        coursef-2022:
+          description_short: Pelajari seluruh konsep dalam dasar dasar ilmu komputer dan buat seni, cerita atau permainan anda sendiri.
+        courseb-2017:
+          title: Kursus B
+          description_short: Pengenalan ilmu komputer untuk pra-pembaca.(Sama dengan kursus A, tetapi dengan banyak variasi untuk siswa yang lebih tua)
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+          description_teacher: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        coursec-2017:
+          title: Kursus C
+          description_short: Pelajari dasar-dasar ilmu komputer dan buat seni, cerita, dan permainan Anda sendiri.
+          description_student: Buat program dengan pengurutan, loop, dan event. Terjemahkan inisial Anda menjadi binary, selidiki berbagai teknik pemecahan masalah, dan pelajari cara menanggapi perundungan maya (cyberbullying). Pada akhir kursus, buat permainan atau cerita Anda sendiri yang dapat dibagikan!
+          description_teacher: Buat program dengan pengurutan, loop, dan event. Terjemahkan inisial Anda menjadi binary, selidiki berbagai teknik pemecahan masalah, dan pelajari cara menanggapi perundungan maya (cyberbullying). Pada akhir kursus, buat permainan atau cerita Anda sendiri yang dapat dibagikan!
+        coursed-2017:
+          title: Kursus D
+          description_short: Segera beralih konsep dari kursus C, kemudian algoritma, nested loops, kondisional, dan banyak lagi.
+          description_student: Pelajari konsep-konsep coding baru, meliputi algorithm, nested loop, while loop, conditional, dan event. Baca pengenalan kewarganegaraan digital sebelum membuat permainan atau cerita Anda sendiri yang layak dibagikan.
+          description_teacher: Pelajari konsep-konsep coding baru, meliputi algorithm, nested loop, while loop, conditional, dan event. Baca pengenalan kewarganegaraan digital sebelum membuat permainan atau cerita Anda sendiri yang layak dibagikan.
+        courseb-2022:
+          description_short: Pengenalan ilmu komputer untuk prabaca. Sama dengan Kursus A, tetapi dengan tambahan konsep 'pendalaman'.
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        courseb-2020:
+          title: Kursus B (2020)
+          description_short: Pengenalan ilmu komputer untuk prabaca. Sama dengan Kursus A, tetapi dengan tambahan konsep 'pendalaman'.
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+          description_teacher: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        coursec-2020:
+          title: Kursus C (2020)
+          description_short: Pelajari dasar-dasar ilmu komputer dan buat seni, cerita, dan permainan Anda sendiri.
+          description_student: Buat program dengan pengurutan, loop, dan event. Terjemahkan inisial Anda menjadi binary, selidiki berbagai teknik pemecahan masalah, dan pelajari cara menanggapi perundungan maya (cyberbullying). Pada akhir kursus, buat permainan atau cerita Anda sendiri yang dapat dibagikan!
+          description_teacher: Buat program dengan pengurutan, loop, dan event. Terjemahkan inisial Anda menjadi binary, selidiki berbagai teknik pemecahan masalah, dan pelajari cara menanggapi perundungan maya (cyberbullying). Pada akhir kursus, buat permainan atau cerita Anda sendiri yang dapat dibagikan!
+        coursec-2022:
+          description_short: Pelajari dasar-dasar ilmu komputer dan buat seni, cerita, dan permainan Anda sendiri.
+          description_student: Buat program dengan pengurutan, loop, dan event. Terjemahkan inisial Anda menjadi binary, selidiki berbagai teknik pemecahan masalah, dan pelajari cara menanggapi perundungan maya (cyberbullying). Pada akhir kursus, buat permainan atau cerita Anda sendiri yang dapat dibagikan!
+        coursea-2020:
+          title: Kursus A(2020)
+          description_short: Pengenalan ilmu komputer untuk pra-pembaca.
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+          description_teacher: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        course-e-2018:
+          title: Kursus E 2018 (Usang!)
+        course-f-2018:
+          title: Kursus F 2018 (Usang)
+        coursef-2022-pilot:
+          description_short: Pelajari seluruh konsep dalam dasar dasar ilmu komputer dan buat seni, cerita atau permainan anda sendiri.
+        music-intro-elementary-2024:
+          title: Music Lab - Dasar
+          description_short: Pengantar Music Lab untuk siswa sekolah dasar.
+          description_teacher: Sedang dikerjakan.
+        music-onboard:
+          title: Pengantar Music Lab
+        pre-express-2017:
+          title: Pre-reader Express
+          description_short: 'Pengenalan ilmu komputer bagi prabaca: menggabungkan kursus terbaik kami untuk taman kanak-kanak dan kelas satu SD.'
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+          description_teacher: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        pre-express-2018:
+          title: Kilat Pre-reader (2018)
+          description_short: 'Pengenalan ilmu komputer bagi prabaca: menggabungkan kursus terbaik kami untuk taman kanak-kanak dan kelas satu SD.'
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+          description_teacher: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        pre-express-2020:
+          title: Kilat Pre-reader (2020)
+          description_short: 'Pengenalan ilmu komputer bagi prabaca: menggabungkan kursus terbaik kami untuk taman kanak-kanak dan kelas satu SD.'
+          description_student: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+          description_teacher: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+        express-2017:
+          title: Kursus Kilat
+          description_short: 'Pengenalan ilmu komputer: menggabungkan kurikulum terbaik sekolah dasar bagi murid yang lebih tua usianya.'
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+          description_teacher: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        express-2018:
+          title: Kursus Kilat
+          description_short: 'Pengenalan ilmu komputer: menggabungkan kurikulum terbaik sekolah dasar bagi murid yang lebih tua usianya.'
+          description_student: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+          description_teacher: Pelajari dasar-dasar ilmu komputer dan keamanan internet. Pada akhir kursus, buat permainan atau cerita sendiri yang bisa Anda bagikan.
+        pre-express-2022:
+          description_short: 'Pengenalan ilmu komputer bagi prabaca: menggabungkan kursus terbaik kami untuk taman kanak-kanak dan kelas satu SD.'
+          description_student: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+          description_teacher: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+        pre-express-2019:
+          title: Kilat Pre-reader (2019)
+          description_short: 'Pengenalan ilmu komputer bagi prabaca: menggabungkan kursus terbaik kami untuk taman kanak-kanak dan kelas satu SD.'
+          description_student: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+          description_teacher: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+        express-2020:
+          title: Kursus Kilat (2020)
+          description_short: 'Pengenalan ilmu komputer: menggabungkan kurikulum terbaik sekolah dasar bagi murid yang lebih tua usianya.'
+          description_student: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+          description_teacher: Pelajari ilmu komputer dengan mencoba beberapa pelajaran di bawah ini semampu Anda! Pelajari cara membuat program komputer, mengembangkan keterampilan pemecahan masalah, dan menjawab tantangan seru! Buat permainan dan proyek-proyek kreatif untuk dibagikan kepada teman, keluarga, dan guru.
+        self-paced-pl-csd-unit2-2025:
+          title: Mengajarkan Pengembangan Web
+        self-paced-pl-aiml-2025:
+          title: self-paced-pl-csd5
+        coursea-2025:
+          title: Kursus A
+        courseb-2025:
+          title: Kursus B
+        coursec-2025:
+          title: Kursus C
+        coursed-2025:
+          title: Kursus D
+        coursee-2025:
+          title: Kursus E
+        coursef-2025:
+          title: Kursus F
+        express-2025:
+          title: Ekspres
+        teaching-csd-unit2-2025:
+          title: Mengajarkan Pengembangan Web
+        teaching-csd-unit3-2025:
+          title: Bersiap Mengajarkan Animasi Interaktif dan Game
+          description_student: |-
+            Modul pembelajaran profesional ini dirancang untuk membantu Anda menyiapkan diri untuk mengajarkan unit Animasi Interaktif dan Game Code.org.
+
+            **Dalam modul ini, Anda akan:**
+
+            -   Mendapatkan pengenalan tentang Animasi Interaktif dan Game.
+            -   Mempraktikkan konsep-konsep utama yang tercantum di dalam unit.
+            -   Mencoba Game Lab.
+            -   Mengkesplorasi proyek-proyek akhir chapter.
+
+            **Waktu yang disarankan:** 120 menit
+          description_teacher: |-
+            Modul pembelajaran profesional ini dirancang untuk membantu Anda menyiapkan diri untuk mengajarkan unit Animasi Interaktif dan Game Code.org.
+
+            **Dalam modul ini, Anda akan:**
+
+            -   Mendapatkan pengenalan tentang Animasi Interaktif dan Game.
+            -   Mempraktikkan konsep-konsep utama yang tercantum di dalam unit.
+            -   Mencoba Game Lab.
+            -   Mengkesplorasi proyek-proyek akhir chapter.
+
+            **Waktu yang disarankan:** 120 menit
+        teaching-csd-aiml-2025:
+          title: self-paced-pl-csd5
+        cybersecurity-and-global-impacts-2025:
+          title: Cybersecurity dan Dampak Global
+        interactive-games-animations-2025:
+          description_student: " Di Unit 3, Pengalaman coding Anda akan terbentuk sewaktu Anda memprogram animasi, seni interaktif, dan permainan di Game Lab. Unit ini dimulai dengan bentuk-bentuk sederhana dan berjenjang hingga ke permainan berbasis-sprite yang lebih canggih, menggunakan konsep pemrograman dan proses desain yang sama yang digunakan sehari-hari oleh ilmuwan komputer. Dalam proyek terakhir, Anda akan mengembangkan program interaktif yang sudah mendapat sentuhan pribadi."
+        design-process-2025:
+          description_teacher: Unit 4 memperkenalkan dampak sosial yang lebih luas dari komputasi.  Melalui serangkaian tantangan desain, Anda akan mempelajari cara memahami kebutuhan orang lain dengan lebih baik sambil mengembangkan solusi sebuah masalah. Bagian kedua unit ini berisi sebuah proyek tim berulang, yang di dalamnya tim berkesempatan mengidentifikasi suatu kebutuhan yang mereka pedulikan, solusi prototipe baik di kertas maupun di App Lab, dan mengujikan solusi kepada pengguna yang sebenarnya untuk mendapatkan masukan dan mendorong pengulangan lebih lanjut.
+        data-society-2025:
+          description_short: Pelajari cara orang menggunakan komputer untuk memecahkan masalah data.
+          description_student: Unit 5 membahas pentingnya data dalam memecahkan masalah dan menyoroti cara komputer dapat membantu dalam proses ini. Bab pertama mengulas berbagai sistem yang digunakan untuk merepresentasikan informasi dalam komputer beserta tantangan dan imbalan yang diterima jika menggunakan sistem tersebut. Di bab kedua, Anda akan mempelajari cara menggunakan kumpulan data untuk memecahkan masalah, dan cara komputer membantu mengotomatiskan langkah-langkah dari proses ini. Bab ini diakhiri dengan mempertimbangkan cara menerapkan proses pemecahan masalah data dalam bidang yang Anda pilih.
+        facilitator-onboarding-2025:
+          title: Fasilitator Onboarding
+        csp3-research-mxghyt:
+          title: CSP Unit 3 - Pengenalan Pemrograman (subtujuan)
+    resources:
+      curriculum/csd/2017:
+        name: Kurikulum
+      teacher_forum_6/csd/2017:
+        name: Forum guru
+      curriculum/csd/2018:
+        name: Kurikulum
+      teacher_forum_6/csd/2018:
+        name: Forum guru
+      curriculum/csd/2019:
+        name: Kurikulum
+      teacher_forum/csd/2019:
+        name: Forum guru
+      curriculum/csd/2020:
+        name: Kurikulum
+      teacher_forum/csd/2020:
+        name: Forum guru
+      getting_started_with_csd/csd/2021:
+        name: Memulai CSD
+      csd_guide_to_curriculum_videos/csd/2023:
+        url: https://docs.google.com/document/d/1BHnI8-X3arZcqgNmggNxTMHqpQcVk3MX-t3e_8TVEzw
+      csd_guide_to_curriculum_videos_1/csd/2024:
+        url: https://docs.google.com/document/d/1BHnI8-X3arZcqgNmggNxTMHqpQcVk3MX-t3e_8TVEzw
+      csd_guide_to_curriculum_videos_1/csd/2025:
+        url: https://docs.google.com/document/d/1BHnI8-X3arZcqgNmggNxTMHqpQcVk3MX-t3e_8TVEzw

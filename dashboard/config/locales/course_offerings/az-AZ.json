@@ -1,0 +1,357 @@
+{
+  "az-AZ": {
+    "data": {
+      "course_offerings": {
+        "20-hour": {
+          "display_name": "İnformatikaya sürətləndirilmiş giriş kursu"
+        },
+        "2021drafting": {
+          "display_name": "CI və CSF 2021 üçün planlaşdırma skripti"
+        },
+        "ai-classroom-test": {
+          "display_name": "ai-sinif otağı testi"
+        },
+        "ai-ethics": {
+          "display_name": "AI Etika Məcəlləmiz"
+        },
+        "ai-unit-pilot": {
+          "display_name": "ai-vahidin-pilot"
+        },
+        "aiml": {
+          "display_name": "AI və Maşın Öyrənməsi"
+        },
+        "algebra": {
+          "display_name": "Cəbrdə Kompüter Elmləri "
+        },
+        "algebraa": {
+          "display_name": "Cəbrdə Kompüter Elmləri: Kurs A"
+        },
+        "algebrab": {
+          "display_name": "Cəbrdə Kompüter Elmləri: Kurs B"
+        },
+        "alltheblocklythings": {
+          "display_name": "bütün bloklu şeylər"
+        },
+        "alltheselfpacedplthings": {
+          "display_name": "Bütün Özünü Öyrənən PL Şeyləri"
+        },
+        "allthesurveys": {
+          "display_name": "bütün sorğular"
+        },
+        "allthethingscourse": {
+          "display_name": "bütübhərşeyinkursu"
+        },
+        "allthevalidation": {
+          "display_name": "bütün təsdiqləmə"
+        },
+        "andrea-test": {
+          "display_name": "Andrea-test"
+        },
+        "angelina-playground": {
+          "display_name": "angelina-oyun meydançası"
+        },
+        "applab-intro": {
+          "display_name": "Proqram laboratoriyasına giriş"
+        },
+        "aquatic": {
+          "display_name": "Minecraft: Voyage Aquatic"
+        },
+        "artist": {
+          "display_name": "Rəssam"
+        },
+        "code-break": {
+          "display_name": "Kod fasiləsi"
+        },
+        "code-break-younger": {
+          "display_name": "Daha gənc tələbələr üçün kod fasiləsi"
+        },
+        "contagion-guided-practice": {
+          "display_name": "Yoluxucu Təlim Təcrübəsi [Yalnız Müəllimlər]"
+        },
+        "course1": {
+          "display_name": "Kurs 1"
+        },
+        "course2": {
+          "display_name": "Kurs 2"
+        },
+        "course3": {
+          "display_name": "Kurs 3"
+        },
+        "course4": {
+          "display_name": "Kurs 4"
+        },
+        "coursea": {
+          "display_name": "CS Əsasları: Kurs A"
+        },
+        "courseb": {
+          "display_name": "kurs"
+        },
+        "coursec": {
+          "display_name": "Fundamentallar"
+        },
+        "coursed": {
+          "display_name": "CS Əsasları: Kurs D"
+        },
+        "coursee": {
+          "display_name": "CS Əsasları: Kurs E"
+        },
+        "coursee-ramp": {
+          "display_name": "kurs-ramp"
+        },
+        "coursef": {
+          "display_name": "CS Əsasları: Kurs F"
+        },
+        "csa-u6-dev": {
+          "display_name": "csa-u6-dev"
+        },
+        "csa1-exemplars": {
+          "display_name": "csa1 nümunələri"
+        },
+        "csa2-exemplars": {
+          "display_name": "csa2 nümunələri"
+        },
+        "csa6-exemplars": {
+          "display_name": "csa6-nümunələr"
+        },
+        "csa7-exemplars": {
+          "display_name": "nümunələr"
+        },
+        "csa8-exemplars": {
+          "display_name": "csa8 nümunələri"
+        },
+        "csd": {
+          "display_name": "İnformatika Kəşfləri"
+        },
+        "csd-post-survey": {
+          "display_name": "CSD Tələbə Kursdan Sonra Sorğusu ('18-'19)"
+        },
+        "csd3-virtual": {
+          "display_name": "Oyun Laboratoriyasına Öz-Təqdimat"
+        },
+        "csd4-preview-2021": {
+          "display_name": "CSD Vahid 4 - Dizayn Prosesi ('21-'22 Beta Preview)"
+        },
+        "csd5-preview-2021": {
+          "display_name": "CSD Unit 5 - Məlumat və Cəmiyyət ('21-'22 Beta Preview)"
+        },
+        "csd6-pilot": {
+          "display_name": "Fiziki Hesablama Pilotu (2022)"
+        },
+        "csf-2021-pilot": {
+          "display_name": "CS Fundamentals 2021 Pilot"
+        },
+        "csp": {
+          "display_name": "İnformatikanın Əsasları"
+        },
+        "csp-mid-survey": {
+          "display_name": "Tədris ilinin ortalarında CSP tələbələri arasında sorğu"
+        },
+        "csp-pre-survey": {
+          "display_name": "csp öncəsi sorğu"
+        },
+        "csp3-virtual": {
+          "display_name": "Tətbiq Laboratoriyasında Tısbağa Proqramlaşdırmasına Öz-özünə Təqdimat"
+        },
+        "csp5-virtual": {
+          "display_name": "proqram, tətbiqi proqram, əlavə, proqram əlavəsi"
+        },
+        "curriculum-sandbox-levels": {
+          "display_name": "kurikulum-sandboks səviyyələri"
+        },
+        "cybersecurity-and-global-impacts": {
+          "display_name": "Kibertəhlükəsizlik və Qlobal Təsirlər"
+        },
+        "dance": {
+          "display_name": "Rəqs şənliyi "
+        },
+        "dance-extras": {
+          "display_name": "Rəqs etməyə davam et"
+        },
+        "dance-unplugged": {
+          "display_name": "Sərbəst Rəqs Şənliyi fəaliyyəti"
+        },
+        "data-science": {
+          "display_name": "Məlumat Elmi"
+        },
+        "deepdive-debugging": {
+          "display_name": "Tərbiyəçilər üçün Sazlama Dərsləri"
+        },
+        "design-process": {
+          "display_name": "Dizayn Prosesi"
+        },
+        "edit-code": {
+          "display_name": "Koda düzəliş et"
+        },
+        "emmas-playground": {
+          "display_name": "emmas-oyun meydançası"
+        },
+        "fancygeometry-pilot": {
+          "display_name": "Müəllimin bölməyə baxışı."
+        },
+        "fit2019-apprentice": {
+          "display_name": "Yay Seminarı 2019 üçün Şagird Refleksiyası"
+        },
+        "flappy": {
+          "display_name": "Qanadlı Kod"
+        },
+        "frozen": {
+          "display_name": "Anna və Elza ilə proqramlaşdır"
+        },
+        "gumball": {
+          "display_name": "Gumball Play Laboratoriyası"
+        },
+        "halloween": {
+          "display_name": "hallovin"
+        },
+        "hello-world-animals": {
+          "display_name": "Salam Dünya"
+        },
+        "hello-world-emoji": {
+          "display_name": "Salam Dünya"
+        },
+        "hello-world-food": {
+          "display_name": "Salam Dünya"
+        },
+        "hello-world-retro": {
+          "display_name": "Salam Dünya"
+        },
+        "hello-world-space": {
+          "display_name": "Salam Dünya: Kosmos"
+        },
+        "hero": {
+          "display_name": "Minecraft: Qəhrəmanın səyahəti"
+        },
+        "hoc-encryption": {
+          "display_name": "Kodlama Saatı : Sadə Şifrələmə"
+        },
+        "hourofcode": {
+          "description": "Əsəbi quşlar, Bitkilər və Zombilər və Buz dövründən Scrat personajı ilə kompüter elmlərinin əsas anlayışlarında özünüzü sınayın!",
+          "display_name": "Ənənəvi labirint"
+        },
+        "how-ai-works": {
+          "display_name": "Süni İntelekt (Sİ) necə işləyir? "
+        },
+        "iceage": {
+          "display_name": "Buz dövrü oyun laboratoriyası"
+        },
+        "infinity": {
+          "display_name": "Disney Sonsuz Oyun Labaratoriyası"
+        },
+        "jess-test-script": {
+          "display_name": "jess-test skripti"
+        },
+        "jigsaw": {
+          "display_name": "Mozaika"
+        },
+        "kaitie-test-script": {
+          "display_name": "kaitie-test-skripti"
+        },
+        "mc": {
+          "display_name": "Minecraft Macəraçısı"
+        },
+        "minecraft": {
+          "display_name": "Minecraft Dizayner"
+        },
+        "ml-playground": {
+          "display_name": "ml-oyun meydançası"
+        },
+        "oceans": {
+          "display_name": "\nOkeanlar üçün AI"
+        },
+        "outbreak": {
+          "display_name": "\nEpidemiya simulyatoru"
+        },
+        "outbreak-csc": {
+          "display_name": "Yayılma"
+        },
+        "outbreak-module": {
+          "display_name": "outbreak-module"
+        },
+        "outbreakmodule": {
+          "display_name": "partlayış modulu"
+        },
+        "pixelation": {
+          "display_name": "Pikselləmə"
+        },
+        "pl-playground": {
+          "display_name": "pl-oyun meydançası"
+        },
+        "playlab": {
+          "display_name": "Oyun labı"
+        },
+        "poem-art": {
+          "display_name": "Şeir sənəti"
+        },
+        "poembot-springforum21": {
+          "display_name": "seirbotu-baharforum21"
+        },
+        "poetry": {
+          "display_name": "Kompüter Elmləri və Şeir"
+        },
+        "poster": {
+          "display_name": "Afişa"
+        },
+        "poster-draft": {
+          "display_name": "plakat-layihə"
+        },
+        "rbo-reference": {
+          "display_name": "rbo-istinad"
+        },
+        "self-paced-pl-aiml": {
+          "display_name": "AI və Maşın Öyrənməsinin tədrisi"
+        },
+        "self-paced-pl-csc": {
+          "display_name": "1 -ci hissənin tədrisinə hazırlıq"
+        },
+        "self-paced-pl-csd": {
+          "display_name": "öz templi-pl-csd-2021"
+        },
+        "self-paced-pl-csd-unit2": {
+          "display_name": "Veb İnkişafının Tədris"
+        },
+        "self-paced-pl-csd-unit5": {
+          "display_name": "Tədris Məlumatları və Cəmiyyət"
+        },
+        "self-paced-pl-csp": {
+          "display_name": "öz templi-pl-csp-2021"
+        },
+        "soccer": {
+          "display_name": "futbol"
+        },
+        "sports": {
+          "display_name": "Özünün idman oyununu kodlaşdır"
+        },
+        "starwars": {
+          "display_name": "Ulduz Döyüşlər: Kodla Qalaktika qurmaq (JavaScript)"
+        },
+        "starwarsblocks": {
+          "display_name": "Ulduz Müharibələri: Qalaktikanı proqramlaşdırın (Blockly)"
+        },
+        "step": {
+          "display_name": "addım"
+        },
+        "teaching-csd-aiml": {
+          "display_name": "AI və Maşın Öyrənməsinin tədrisi"
+        },
+        "teaching-csd-unit2": {
+          "display_name": "Veb İnkişafının Tədris"
+        },
+        "teaching-csd-unit5": {
+          "display_name": "Tədris Məlumatları və Cəmiyyət"
+        },
+        "testtess": {
+          "display_name": "test"
+        },
+        "text-compression": {
+          "display_name": "Mətnin sıxılması"
+        },
+        "valentine": {
+          "display_name": "sevgili"
+        },
+        "web-development": {
+          "display_name": "Veb İnkişafı"
+        }
+      }
+    }
+  }
+}

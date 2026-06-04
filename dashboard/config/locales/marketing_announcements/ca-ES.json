@@ -1,0 +1,13 @@
+{
+  "ca-ES": {
+    "data": {
+      "marketing_announcements": {
+        "banners": {
+          "superhero": {
+            "buttonText": "Més informació"
+          }
+        }
+      }
+    }
+  }
+}

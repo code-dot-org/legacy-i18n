@@ -1,0 +1,1567 @@
+---
+az:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: İnformatikanın Əsasları
+          title: İnformatikanın Əsasları ('17-'18)
+          version_title: "'17-'18"
+          description_student: 2016-cı ilin payızında Kollec Şurası yeni AP® kursunu, AP İnformatikanın Əsasları kursunu başlatdı. Kurs tələbələrə informatikanın əsas anlayışlarını təqdim edir və hesablama və texnologiyanın dünyaya necə təsir edə biləcəyini kəşf etmələrinə yarayır. AP Proqramı, informatika sahələrində liderlər yaratmaq və ənənəvi olaraq əsas məlumatlandırma vasitələri və disiplinlər arası əlaqə qurmaq məqsədi ilə AP İnformatika Prinsiplərini hazırlamışdır.
+          description_teacher: 2016-cı ilin payızında Kollec Şurası yeni AP® kursunu, AP İnformatikanın Əsasları kursunu başlatdı. Kurs tələbələrə informatikanın əsas anlayışlarını təqdim edir və hesablama və texnologiyanın dünyaya necə təsir edə biləcəyini kəşf etmələrinə yarayır. AP Proqramı, informatika sahələrində liderlər yaratmaq və ənənəvi olaraq əsas məlumatlandırma vasitələri və disiplinlər arası əlaqə qurmaq məqsədi ilə AP İnformatika Prinsiplərini hazırlamışdır.
+          description_short: Əsas informatika anlayışlarını öyrənin.
+        csd-2017:
+          assignment_family_title: İnformatika Kəşfləri
+          title: İnformatika Kəşfləri ('17-'18)
+          version_title: "'17-'18"
+          description_student: İnformatika Kəşfləri tələbələrə yaradıcılıq, ünsiyyət, problemlərin həlli və əyləncəli bir vasitə kimi vahid əsərlər yaratmaq və informatika ilə məşğul olmaq üçün imkan verən bir giriş informatika kursudur.
+          description_teacher: İnformatika Kəşfləri tələbələrə yaradıcılıq, ünsiyyət, problemlərin həlli və əyləncəli bir vasitə kimi vahid əsərlər yaratmaq və informatika ilə məşğul olmaq üçün imkan verən bir giriş informatika kursudur.
+          description_short: Tələbələrə əsl əsərlər yaratmaq üçün imkan verən bir giriş informatika kursu.
+        allthethingscourse:
+          title: bütübhərşeyinkursu
+          description_short: Bu bütünhərşey üçün kursdur
+          description_student: Bu bütünhərşey üçün bir kursdur və tələbələr üçün daha uzun təsvirə malikdir
+          description_teacher: Bu bütünhərşey üçün bir kursdur və müəllimlər üçün daha uzun təsvirə malikdir
+        csd-2018:
+          assignment_family_title: İnformatika Kəşfləri
+          title: İnformatika Kəşfləri ('18-'19)
+          version_title: "'18-'19"
+          description_short: Tələbələrə əsl əsərlər yaratmaq üçün imkan verən bir giriş informatika kursu.
+          description_student: İnformatika Kəşfləri tələbələrə yaradıcılıq, ünsiyyət, problemlərin həlli və əyləncəli bir vasitə kimi vahid əsərlər yaratmaq və informatika ilə məşğul olmaq üçün imkan verən bir giriş informatika kursudur.
+          description_teacher: İnformatika Kəşfləri tələbələrə yaradıcılıq, ünsiyyət, problemlərin həlli və əyləncəli bir vasitə kimi vahid əsərlər yaratmaq və informatika ilə məşğul olmaq üçün imkan verən bir giriş informatika kursudur.
+        csp-2018:
+          assignment_family_title: İnformatikanın Əsasları
+          title: İnformatikanın Əsasları ('18-'19)
+          version_title: "'18-'19"
+          description_short: Əsas informatika anlayışlarını öyrənin.
+          description_student: 2016-cı ilin payızında Kollec Şurası yeni AP® kursunu, AP İnformatikanın Əsasları kursunu başlatdı. Kurs tələbələrə informatikanın əsas anlayışlarını təqdim edir və hesablama və texnologiyanın dünyaya necə təsir edə biləcəyini kəşf etmələrinə yarayır. AP Proqramı, informatika sahələrində liderlər yaratmaq və ənənəvi olaraq əsas məlumatlandırma vasitələri və disiplinlər arası əlaqə qurmaq məqsədi ilə AP İnformatika Prinsiplərini hazırlamışdır.
+          description_teacher: 2016-cı ilin payızında Kollec Şurası yeni AP® kursunu, AP İnformatikanın Əsasları kursunu başlatdı. Kurs tələbələrə informatikanın əsas anlayışlarını təqdim edir və hesablama və texnologiyanın dünyaya necə təsir edə biləcəyini kəşf etmələrinə yarayır. AP Proqramı, informatika sahələrində liderlər yaratmaq və ənənəvi olaraq əsas məlumatlandırma vasitələri və disiplinlər arası əlaqə qurmaq məqsədi ilə AP İnformatika Prinsiplərini hazırlamışdır.
+        csp-2019:
+          title: Kompüter Elmləri Prinsipləri ('19 -'20)
+          version_title: "'19-'20"
+          description_short: Əsas informatika anlayışlarını öyrənin.
+          description_student: 2016-cı ilin payızında Kollec Şurası yeni AP® kursunu, AP İnformatikanın Əsasları kursunu başlatdı. Kurs tələbələrə informatikanın əsas anlayışlarını təqdim edir və hesablama və texnologiyanın dünyaya necə təsir edə biləcəyini kəşf etmələrinə yarayır. AP Proqramı, informatika sahələrində liderlər yaratmaq və ənənəvi olaraq əsas məlumatlandırma vasitələri və disiplinlər arası əlaqə qurmaq məqsədi ilə AP İnformatika Prinsiplərini hazırlamışdır.
+          description_teacher: 2016-cı ilin payızında Kollec Şurası yeni AP® kursunu, AP İnformatikanın Əsasları kursunu başlatdı. Kurs tələbələrə informatikanın əsas anlayışlarını təqdim edir və hesablama və texnologiyanın dünyaya necə təsir edə biləcəyini kəşf etmələrinə yarayır. AP Proqramı, informatika sahələrində liderlər yaratmaq və ənənəvi olaraq əsas məlumatlandırma vasitələri və disiplinlər arası əlaqə qurmaq məqsədi ilə AP İnformatika Prinsiplərini hazırlamışdır.
+        csd-2019:
+          title: Kompüter Elmləri Kəşfləri ('19 -'20)
+          version_title: "'19-'20"
+          description_short: Tələbələrə əsl əsərlər yaratmaq üçün imkan verən bir giriş informatika kursu.
+          description_student: İnformatika Kəşfləri tələbələrə yaradıcılıq, ünsiyyət, problemlərin həlli və əyləncəli bir vasitə kimi vahid əsərlər yaratmaq və informatika ilə məşğul olmaq üçün imkan verən bir giriş informatika kursudur.
+          description_teacher: İnformatika Kəşfləri tələbələrə yaradıcılıq, ünsiyyət, problemlərin həlli və əyləncəli bir vasitə kimi vahid əsərlər yaratmaq və informatika ilə məşğul olmaq üçün imkan verən bir giriş informatika kursudur.
+        csd-pilot:
+          title: CSD Pilot Kursu
+          description_student: İnformatika Kəşfləri tələbələrə yaradıcılıq, ünsiyyət, problemlərin həlli və əyləncəli bir vasitə kimi vahid əsərlər yaratmaq və informatika ilə məşğul olmaq üçün imkan verən bir giriş informatika kursudur.
+        csp-2020:
+          title: Kompüter Elmləri Prinsipləri ('20 -'21)
+          description_short: Əsas informatika anlayışlarını öyrənin.
+        csd-2020:
+          description_short: Tələbələrə əsl əsərlər yaratmaq üçün imkan verən bir giriş informatika kursu.
+          description_student: İnformatika Kəşfləri tələbələrə yaradıcılıq, ünsiyyət, problemlərin həlli və əyləncəli bir vasitə kimi vahid əsərlər yaratmaq və informatika ilə məşğul olmaq üçün imkan verən bir giriş informatika kursudur.
+          description_teacher: İnformatika Kəşfləri tələbələrə yaradıcılıq, ünsiyyət, problemlərin həlli və əyləncəli bir vasitə kimi vahid əsərlər yaratmaq və informatika ilə məşğul olmaq üçün imkan verən bir giriş informatika kursudur.
+        csp-2021:
+          description_short: Əsas informatika anlayışlarını öyrənin.
+        csd-2021:
+          title: Kompüter Elmləri Kəşfləri ('21-'22)
+          description_teacher: |-
+            Kompüter Elmləri Kəşfləri (CS Discoveries) şagirdlərə orijinal cisimlər yaratmağa və yaradıcılıq, ünsiyyət, problem həlli və əyləncə vasitəsi kimi kompüter elmi ilə məşğul olmağa imkan verən informatikaya giriş kursudur.
+
+            **Bilirdinizmi?**
+
+            -   Kompüter Elmləri Kəşflərini tədris etməyinizə kömək edəcək təlimatlar mövcuddur. Bölgənizdə peşəkar öyrənmə imkanları haqqında ətraflı məlumat üçün [buraya klikləyin](https://code.org/educate/professional-learning/middle-high) və ya müstəqil öyrənmə haqqında ətraflı öyrənmək üçün [buraya klikləyin](https://code.org/educate/professional-development-online).
+
+            -   Bu kurs hər bir sinif otağının ehtiyaclarından asılı olaraq müxtəlif konfiqurasiyalarda tədris oluna bilər. Müxtəlif seçimlər haqqında öyrənmək üçün aşağıdakı Müəllim Resursları menyusunda _CSD Tətbiq Təlimatına_ baxın
+
+            -   Aşağıdakı Müəllim Resursları menyusunda bu kurrikulumun həyata keçirilməsinə kömək etmək üçün _Kurrikulum Bələdçisi_, _Başlanğıc Bələdçisi_, _Qiymətləndirmə Bələdçisi_ və bir çox digər resursları tapa bilərsiniz.
+        mike-test:
+          title: Kompüter Elmləri Əsasları.
+        self-paced-pl-csd-2021:
+          title: öz templi-pl-csd-2021
+        self-paced-pl-csp-2021:
+          title: öz templi-pl-csp-2021
+        csp-2022:
+          description_short: Əsas informatika anlayışlarını öyrənin.
+        csa-2022:
+          title: Kompüter Elmləri A ('22-'23)
+        csa-pilot-extra:
+          title: CSA Bölmələri 7 və 8 Pilot
+        csd-2022:
+          title: Kompüter Elmləri Kəşfləri ('22-'23)
+          description_teacher: |-
+            Kompüter Elmləri Kəşfləri (CS Discoveries) şagirdlərə orijinal cisimlər yaratmağa və yaradıcılıq, ünsiyyət, problem həlli və əyləncə vasitəsi kimi kompüter elmi ilə məşğul olmağa imkan verən informatikaya giriş kursudur.
+
+            **Bilirdinizmi?**
+
+            -   Kompüter Elmləri Kəşflərini tədris etməyinizə kömək edəcək təlimatlar mövcuddur. Bölgənizdə peşəkar öyrənmə imkanları haqqında ətraflı məlumat üçün [buraya klikləyin](https://code.org/educate/professional-learning/middle-high) və ya müstəqil öyrənmə haqqında ətraflı öyrənmək üçün [buraya klikləyin](https://code.org/educate/professional-development-online).
+
+            -   Bu kurs hər bir sinif otağının ehtiyaclarından asılı olaraq müxtəlif konfiqurasiyalarda tədris oluna bilər. Müxtəlif seçimlər haqqında öyrənmək üçün aşağıdakı Müəllim Resursları menyusunda [CSD Tətbiq Təlimatına](https://docs.google.com/document/d/112OA3_KbicOotqopqUyvXoWPWszz3_LHeMlg0ikCabk/preview) baxın.
+
+            -   Kurs haqqında ətraflı öyrənmək və tədrisə başlamaq üçün [Kurrikulum Bələdçisi](https://docs.google.com/document/d/1VUbXHxXqHj5QCb4eSb756KKc7NDzbOLZUE5bPPQmJR8/preview) və [Başlanğıc Bələdçisi](https://docs.google.com/document/d/1dMdllds_bhoi-SgtLH7eDdpSHjV_mHOD0-gf9VIgwZk/preview) ilə tanış ola bilərsiniz.
+        self-paced-pl-csp-2022:
+          title: öz templi-pl-csp-2021
+        csp-2023:
+          description_short: Əsas informatika anlayışlarını öyrənin.
+        csd-2023:
+          title: İnformatika Kəşfləri
+        focus-on-creativity-2023:
+          title: Yaradıcılığa diqqət yetirin '23-'24 (CS kəşfləri)
+        self-paced-pl-csd-2023:
+          title: öz templi-pl-csd-2021
+        self-paced-pl-csp-2023:
+          title: öz templi-pl-csp-2021
+        vpl-csd-2023:
+          title: CSD Virtual Peşəkar Öyrənmə
+        self-paced-pl-csd-unit2-2023:
+          title: Veb İnkişafının Tədris
+        self-paced-pl-csd-unit5-2023:
+          title: Tədris Məlumatları və Cəmiyyət
+        csp-2024:
+          description_short: Əsas informatika anlayışlarını öyrənin.
+        self-paced-pl-csd-2024:
+          title: öz templi-pl-csd-2021
+        self-paced-pl-csd-unit2-2024:
+          title: Veb İnkişafının Tədris
+        self-paced-pl-csd-unit5-2024:
+          title: Tədris Məlumatları və Cəmiyyət
+        self-paced-pl-csp-2024:
+          title: öz templi-pl-csp-2021
+        self-paced-pl-aiml-2024:
+          title: AI və Maşın Öyrənməsinin tədrisi
+        csp-2025:
+          title: İnformatikanın Əsasları
+          description_short: Əsas informatika anlayışlarını öyrənin.
+        step:
+          title: addım
+          description_short: Addım təlimi
+          description_student: Addım təlimi
+          description_teacher: Addım təlimi
+        course4pre:
+          title: Kurs 4 üçün lazımi şərtlər
+          description_short: 2 -ci və 3 -cü kurslar tedris olunmamis tələbələr üçün qısa anlayışlar.
+          description_student: 2 -ci və 3 -cü kurslar tedris olunmamis tələbələr üçün qısa anlayışlar.
+          description_teacher: 2 -ci və 3 -cü kurslar tedris olunmamis tələbələr üçün qısa anlayışlar.
+        usability:
+          title: İstifadəyə Yararlılıq Testi
+          description_student: faydalılıq testi üçün 4 kurs kursu seçimi.
+          description_teacher: faydalılıq testi üçün 4 kurs kursu seçimi.
+        algebra:
+          title: Cəbrdə Kompüter Elmləri
+          description_short: Cəbr vasitəsilə Funksional Proqramlaşdırmanı öyrən.
+          description_student: Cəbr vasitəsilə Funksional Proqramlaşdırmanı öyrən.
+          description_teacher: Cəbr vasitəsilə Funksional Proqramlaşdırmanı öyrən.
+        algebrademo:
+          title: Cəbr Demo
+          description_short: Code.org CS -də Cəbrdə istifadə olunan mühiti və proqramlaşdırma dilini nümayiş etdirmək üçün bir neçə tapmaca
+          description_student: Code.org CS -də Cəbrdə istifadə olunan mühiti və proqramlaşdırma dilini nümayiş etdirmək üçün bir neçə tapmaca
+          description_teacher: Code.org CS -də Cəbrdə istifadə olunan mühiti və proqramlaşdırma dilini nümayiş etdirmək üçün bir neçə tapmaca
+        tutorial-video---code-studio-puzzle-challenge:
+          title: Dərs - Code Studio Pazl Müsabiqəsi
+          description_short: Özünə meydan oxu!
+          description_student: Bu əyləncəli kodlaşdırma tapmacalarını sınayın. Əlindən gələni elə!
+          description_teacher: Bu əyləncəli kodlaşdırma tapmacalarını sınayın. Əlindən gələni elə!
+        csplessonsamples:
+          title: CSP dərs nümunələri
+          description_short: CSP üçün dərs nümunələri
+          description_student: CSP üçün dərs nümunələri
+          description_teacher: CSP üçün dərs nümunələri
+        rbo-reference:
+          title: rbo-istinad
+          description_short: rbo-istinad
+          description_student: rbo-istinad
+          description_teacher: rbo-istinad
+        test-wednesday:
+          title: İmtahan Çərşənbə
+          description_short: İmtahan Çərşənbə
+          description_student: İmtahan Çərşənbə
+          description_teacher: İmtahan Çərşənbə
+        testing:
+          title: Yoxlama
+          description_short: Yoxlama
+          description_student: Yoxlama
+          description_teacher: Yoxlama
+        asunplugged:
+          title: Məktəbdən sonra
+          description_short: Qeyri-rəsmi öyrənmə üçün nəzərdə tutulmuş qısa unplugged kurs
+          description_student: Afterschool Unplugged oflayn oyunlar və sənətkarlıq vasitəsilə hesablama düşüncəsi və kompüter elmləri ideyalarını öyrətmək üçün nəzərdə tutulmuşdur. Qeyri-rəsmi sinif otaqları nəzərə alınmaqla yaradılmış bu dərslər tək başına və ya Məktəbdən Sonra 1 ilə birlikdə fantastikdir. Bu kurs əyləncə vasitəsilə öyrənməyə yönəlib. K-8 sinifləri üçün tövsiyə olunur.
+          description_teacher: Afterschool Unplugged oflayn oyunlar və sənətkarlıq vasitəsilə hesablama düşüncəsi və kompüter elmləri ideyalarını öyrətmək üçün nəzərdə tutulmuşdur. Qeyri-rəsmi sinif otaqları nəzərə alınmaqla yaradılmış bu dərslər tək başına və ya Məktəbdən Sonra 1 ilə birlikdə fantastikdir. Bu kurs əyləncə vasitəsilə öyrənməyə yönəlib. K-8 sinifləri üçün tövsiyə olunur.
+        cspunit4draft:
+          title: CS Prinsipləri Bölmə 4 - Data
+          description_short: Məlumat
+          description_student: |-
+            Proqramlaşdırma və məlumatlardan bilik toplamaq, təhlil etmək və çıxarmaq
+            proqramların qurulması. Digər mənbələrdən idxal edilən məlumatları emal edin və həmçinin çəkin
+            canlı verilənlər API-lərindən verilənlər.
+          description_teacher: |-
+            Proqramlaşdırma və məlumatlardan bilik toplamaq, təhlil etmək və çıxarmaq
+            proqramların qurulması. Digər mənbələrdən idxal edilən məlumatları emal edin və həmçinin çəkin
+            canlı verilənlər API-lərindən verilənlər.
+        duino:
+          title: Arduino əşyaları ilə təcrübə
+          description_student: Arduinos ilə tədris üçün bəzi vasitələrin sınaqdan keçirilməsi
+          description_teacher: Arduinos ilə tədris üçün bəzi vasitələrin sınaqdan keçirilməsi
+        special-fun:
+          title: Xüsusi əyləncə
+          description_short: Mövcud olduğunu bilənlər üçün xüsusi bir şey. Bu bulmacalar çox uzun olmaya bilər, buna görə də bacardıqca onlardan həzz alın!
+        cspunit3temp:
+          title: "(köhnə) CS Əsasları Dərs 3 - Proqramlaşdırma"
+          description_short: Bu bölmə pilot versiyadır və artıq dəstəklənmir və ya yenilənmir. Siz yeni vahidləri code.org/educate/csp ünvanında tapa bilərsiniz.
+          description_student: Bu bölmə zəngin, interaktiv proqramlar yaratmaq qabiliyyətini açan kompüter proqramlaşdırmasının əsas konsepsiyalarını təqdim edir. Bu kurs proqramlaşdırma dili kimi JavaScript-dən və proqramlar yaratmaq üçün proqramlaşdırma mühiti kimi App Lab-dan istifadə edir, lakin bu dərslərdə öyrənilən anlayışlar bütün proqramlaşdırma dilləri və alətlərini əhatə edir.
+          description_teacher: Bu bölmə zəngin, interaktiv proqramlar yaratmaq qabiliyyətini açan kompüter proqramlaşdırmasının əsas konsepsiyalarını təqdim edir. Bu kurs proqramlaşdırma dili kimi JavaScript-dən və proqramlar yaratmaq üçün proqramlaşdırma mühiti kimi App Lab-dan istifadə edir, lakin bu dərslərdə öyrənilən anlayışlar bütün proqramlaşdırma dilləri və alətlərini əhatə edir.
+        cspunit5:
+          title: "(köhnə) CS Prinsipləri Vahid 5 - Performans Tapşırıqları"
+          description_short: Bu bölmə pilot versiyadır və artıq dəstəklənmir və ya yenilənmir. Siz yeni vahidləri code.org/educate/csp ünvanında tapa bilərsiniz.
+          description_student: Bu bölmə Performans Tapşırıqlarının Kəşf edilməsi və Yaradılmasının hazırlanması və tamamlanmasını əhatə edir.
+          description_teacher: Bu bölmə Performans Tapşırıqlarının Kəşf edilməsi və Yaradılmasının hazırlanması və tamamlanmasını əhatə edir.
+        cspunit6draft:
+          title: CSP Post-AP Materialı - Verilənlər Bazaları və Proqramlarınızda Məlumatlardan İstifadə
+          description_short: Data Proqramları
+          description_student: Tətbiq Laboratoriyasında proqramlarınızda məlumat toplamağa və istifadə etməyə imkan verən bir sıra alətlər var. Aşağıdakı material bu vasitələrin necə işlədiyinə dair ümumi məlumat verir və bu alətlərdən istifadə etməklə tikilə bilən layihələrin nümunəsi ilə yekunlaşır.
+          description_teacher: Tətbiq Laboratoriyasında proqramlarınızda məlumat toplamağa və istifadə etməyə imkan verən bir sıra alətlər var. Aşağıdakı material bu vasitələrin necə işlədiyinə dair ümumi məlumat verir və bu alətlərdən istifadə etməklə tikilə bilən layihələrin nümunəsi ilə yekunlaşır.
+        algebraa:
+          title: 'Cəbrdə Kompüter Elmləri: Kurs A'
+          description_short: Cəbr vasitəsilə Funksional Proqramlaşdırmanı öyrənin
+          description_student: Cəbr vasitəsilə Funksional Proqramlaşdırmanı öyrənin
+          description_teacher: Cəbr vasitəsilə Funksional Proqramlaşdırmanı öyrənin
+        algebrab:
+          title: 'Cəbrdə Kompüter Elmləri: Kurs B'
+          description_short: Cəbr vasitəsilə Funksional Proqramlaşdırmanı öyrənin
+          description_student: Cəbr vasitəsilə Funksional Proqramlaşdırmanı öyrənin
+          description_teacher: Cəbr vasitəsilə Funksional Proqramlaşdırmanı öyrənin
+        gamelab-hackathon:
+          title: Gamelab Hakatonu
+          description_short: Gamelab Hakatonu
+          description_student: Game Laboratoriyasında hər şeyi sınamaq üçün bir yer
+          description_teacher: Game Laboratoriyasında hər şeyi sınamaq üçün bir yer
+        csf-secret-sample:
+          title: Gizli Nümunə
+          description_short: Bu sirdir...shhhhh
+          description_student: Yeni təhsil fəlsəfəsi testi
+          description_teacher: Yeni təhsil fəlsəfəsi testi
+        cspunit1-support:
+          title: CSP Unit 1 üçün Onlayn Dəstək
+          description_student: Bu test Peşəkar Öyrənmə kursudur
+          description_teacher: Bu test Peşəkar Öyrənmə kursudur
+        cspunit1-support-test:
+          title: CSP Unit 1 müəllim dəstəyi
+          description_student: CSP Unit 1 üçün Onlayn Dəstəklər
+          description_teacher: CSP Unit 1 üçün Onlayn Dəstəklər
+        test-teaching-ap-cs-unit-1:
+          title: CPS PD testi
+        cspexam1-mwu7ildym9:
+          title: CS Prinsipləri Kulminasiya Qiymətləndirmə
+          description_short: Bu çoxsaylı seçim qiymətləndirməsi kompüter elminin 7 böyük ideyası üzrə sualları əhatə edir. Bu, iki hissəli 50 sual imtahanının 1-ci hissəsidir.
+          description_student: 'Bu 25 sual bir çox seçim qiymətləndirmə kompüter elmlərinin 7 böyük ideyası üzrə sualları əhatə edir: Yaradıcılıq, Abstraksiya, Data, Alqoritmlər, Proqramlaşdırma, Internet və Global Təsir.'
+          description_teacher: 'Bu 25 sual bir çox seçim qiymətləndirmə kompüter elmlərinin 7 böyük ideyası üzrə sualları əhatə edir: Yaradıcılıq, Abstraksiya, Data, Alqoritmlər, Proqramlaşdırma, Internet və Global Təsir.'
+        cspexam2-akwgah1ac5:
+          title: CS Prinsipləri Kulminasiya Qiymətləndirmə - Hissə 2
+          description_short: Bu çoxsaylı seçim qiymətləndirməsi kompüter elminin 7 böyük ideyası üzrə sualları əhatə edir. Bu, iki hissəli 50 sual imtahanının 2-ci hissəsidir.
+          description_student: 'Bu 25 sual bir çox seçim qiymətləndirmə kompüter elmlərinin 7 böyük ideyası üzrə sualları əhatə edir: Yaradıcılıq, Abstraksiya, Data, Alqoritmlər, Proqramlaşdırma, Internet və Global Təsir.'
+          description_teacher: 'Bu 25 sual bir çox seçim qiymətləndirmə kompüter elmlərinin 7 böyük ideyası üzrə sualları əhatə edir: Yaradıcılıq, Abstraksiya, Data, Alqoritmlər, Proqramlaşdırma, Internet və Global Təsir.'
+        csf-secret-sample-story:
+          title: Hekayə ilə Gizli Nümunə
+          description_short: Bu bir sirdirrr. şşşş
+          description_student: Rəhbər hekayə xətti ilə yeni təhsil fəlsəfəsinin sınağı
+          description_teacher: Rəhbər hekayə xətti ilə yeni təhsil fəlsəfəsinin sınağı
+        teachercon:
+          title: TeacherCon dəstəkləyir
+          description_short: Bunu TeacherCon zamanı sessiyalar üçün dəstək və materiallar çatdırmaq üçün istifadə edəcəyik
+          description_student: Bunu TeacherCon zamanı sessiyalar üçün dəstək və materiallar çatdırmaq üçün istifadə edəcəyik
+          description_teacher: Bunu TeacherCon zamanı sessiyalar üçün dəstək və materiallar çatdırmaq üçün istifadə edəcəyik
+        artistexemplar:
+          title: Rəssam nümunəsi
+          description_short: Rəssamın səviyyələrini necə işlədə bilərik?
+          description_student: Bu sənət səviyyələri üçüncü sinif tələbələrini şok edəcək.
+          description_teacher: Bu sənət səviyyələri üçüncü sinif tələbələrini şok edəcək.
+        k5concepts:
+          title: Əsas anlayışlar
+        csp-online-test:
+          title: CSP onlayn dəstək üçün test yeri
+          description_short: Bu csp onlayn pd-ni sınamaq üçün nümunə kursdur
+          description_student: Bu onlayn pd üçün sınaq sahəsidir. Bu kursa qeydiyyatdan keçmək heç bir şey etmir.
+          description_teacher: Bu onlayn pd üçün sınaq sahəsidir. Bu kursa qeydiyyatdan keçmək heç bir şey etmir.
+        flappy-impact-study:
+          title: Sorğu ilə Flappy Kodu
+          description_short: 'Öz Flappy oyununuzu 10 dəqiqədən az müddətdə yazın! '
+          description_student: Öz oyununuzu 10 dəqiqədən az müddətdə yazmaq istəyirsiniz? Flappy Code təlimatımızı sınayın! Bu versiyaya Kod Saatını təkmilləşdirməyə davam etməyimizə kömək etmək üçün əvvəlcədən və sonrakı sorğular daxildir. Sinifinizdən dərsin bitməsindən 10 dəqiqə əvvəl sonrakı sorğuya keçməsini xahiş edin.
+          description_teacher: Öz oyununuzu 10 dəqiqədən az müddətdə yazmaq istəyirsiniz? Flappy Code təlimatımızı sınayın! Bu versiyaya Kod Saatını təkmilləşdirməyə davam etməyimizə kömək etmək üçün əvvəlcədən və sonrakı sorğular daxildir. Sinifinizdən dərsin bitməsindən 10 dəqiqə əvvəl sonrakı sorğuya keçməsini xahiş edin.
+        hoc-impact-study:
+          title: Sorğu ilə Klassik Maze
+          description_short: İnformatikanın əsaslarını əyləncəli personajlarla birlikdə öyrənməyə cəhd edin!
+          description_student: Əsəbi Quşlar və Bitkilər Ölülərə qarşı personajları ilə kompüter elminin əsaslarını sınayın! Bu versiyaya Kod Saatını təkmilləşdirməyə davam etməyimizə kömək etmək üçün öncəki və sonrakı sorğular daxildir. Sinifinizdən dərsin bitməsinə 10 dəqiqə qalmış post sorğusuna keçməyi xahiş edin.
+          description_teacher: Əsəbi Quşlar və Bitkilər Ölülərə qarşı personajları ilə kompüter elminin əsaslarını sınayın! Bu versiyaya Kod Saatını təkmilləşdirməyə davam etməyimizə kömək etmək üçün öncəki və sonrakı sorğular daxildir. Sinifinizdən dərsin bitməsinə 10 dəqiqə qalmış post sorğusuna keçməyi xahiş edin.
+        csf2harvey:
+          title: Cənab Harveyin Dərsi
+          description_student: Yalnız bizim sinifimiz üçün xüsusi baloncuklar!
+          description_teacher: Yalnız bizim sinifimiz üçün xüsusi baloncuklar!
+        workshop-gamelab:
+          title: Oyun Laboratoriyası Emalatxanası
+          description_short: mərhələ
+          description_student: Bu səviyyəli irəliləyiş şəxsən Game Lab Seminarını müşayiət etmək üçün nəzərdə tutulub. Bu, aləti və ya CS anlayışlarını öyrətmək üçün deyil, daha çox iştirakçılara Game Lab-ın genişliyi ilə tanış olmaqda seminar köməkçisinə dəstək olmaq məqsədi daşıyır.
+          description_teacher: Bu səviyyəli irəliləyiş şəxsən Game Lab Seminarını müşayiət etmək üçün nəzərdə tutulub. Bu, aləti və ya CS anlayışlarını öyrətmək üçün deyil, daha çox iştirakçılara Game Lab-ın genişliyi ilə tanış olmaqda seminar köməkçisinə dəstək olmaq məqsədi daşıyır.
+        csd5-draft:
+          title: CSD5 layihəsi
+        applab-2hour:
+          title: Tətbiq Laboratoriyası 2 Saatlıq Seminar
+          description_student: Bu seminar tələbələrə 2 saat ərzində tətbiq laboratoriyasına əsas giriş vermək üçün nəzərdə tutulub. Tələbələr kompüter elmində müxtəlif biliklərə malik olmalı və nəsə yaratmaqdan əylənməlidirlər.
+          description_teacher: Bu seminar tələbələrə 2 saat ərzində tətbiq laboratoriyasına əsas giriş vermək üçün nəzərdə tutulub. Tələbələr kompüter elmində müxtəlif biliklərə malik olmalı və nəsə yaratmaqdan əylənməlidirlər.
+        workshop-maker:
+          title: Yaratma Toolbar Seminarı
+          description_short: Şəxsən Maker Toolbar Seminarını müşayiət etmək üçün səviyyəli irəliləyiş
+          description_student: anlayışlar
+          description_teacher: anlayışlar
+        csd1-old:
+          title: CSD Bölməsi 1 (Köhnəlmiş)
+          description_short: 2016/2017 CSD 1-ci bölməsinin layihəsi
+          description_student: Bu, əvvəlcə 2016-cı ilin payızında nəşr olunan CSD 1-ci bölməsinin orijinal layihəsidir. Bu versiya studio.code.org/s/csd1-2019 saytında yenilənmiş bir vahid ilə əvəz edildi və yalnız 1 iyul 2017-ci il tarixinədək mövcud qalacaq.
+          description_teacher: Bu, əvvəlcə 2016-cı ilin payızında nəşr olunan CSD 1-ci bölməsinin orijinal layihəsidir. Bu versiya studio.code.org/s/csd1-2019 saytında yenilənmiş bir vahid ilə əvəz edildi və yalnız 1 iyul 2017-ci il tarixinədək mövcud qalacaq.
+        csd3-old:
+          title: CSD Bölməsi 3 (Köhnəlmiş)
+          description_short: 2016/2017 CSD 3-cü bölməsinin layihəsi
+          description_student: Bu, 2016-cı ilin payızında yayımlanan CSD Unit 3-ün orijinal layihəsidir. Hazırda bu kursdan istifadə edən tələbələriniz olmadıqda, bunun əvəzinə studio.code.org/s/csd3-2019 saytında bu bölmənin yenilənmiş versiyasından istifadə etməlisiniz - bu orijinal layihə 1 iyul 2017-ci il tarixinə qədər mövcud qalacaq.
+          description_teacher: Bu, 2016-cı ilin payızında yayımlanan CSD Unit 3-ün orijinal layihəsidir. Hazırda bu kursdan istifadə edən tələbələriniz olmadıqda, bunun əvəzinə studio.code.org/s/csd3-2019 saytında bu bölmənin yenilənmiş versiyasından istifadə etməlisiniz - bu orijinal layihə 1 iyul 2017-ci il tarixinə qədər mövcud qalacaq.
+        fmscsd3preview:
+          title: Oyun laboratoriyasında rəsm
+        csd2-old:
+          title: CSD Bölməsi 2 (Köhnəlmiş)
+          description_short: Veb İnkişafı
+        novice-view:
+          title: təcrübəsiz cavablara baxın
+          description_short: na
+          description_student: na
+          description_teacher: na
+        subgoal-labels-opt-in:
+          title: Alt Məqsəd Etiketləri Tədqiqatına qoşulma
+        craft17:
+          title: yazı
+        e-f-ramp:
+          title: E və F kursu
+        new-d:
+          title: Yeni Kurs D Skripti
+        new-express:
+          title: İfadə etmək
+        new-stages-sept-2017:
+          title: mərhələ
+        new-e:
+          title: E üçün yeni skript
+        new-f:
+          title: F üçün yeni skript
+        csd5-old:
+          title: Cəmiyyət
+          description_short: İnsanların məlumat problemlərini həll etmək üçün kompüterlərdən necə istifadə etdiyini öyrənin.
+          description_student: Proses
+          description_teacher: Proses
+        colehoc2017:
+          title: HoC 17 - Cole
+        csd4-old:
+          title: "(İSTƏNİLMİŞDİR) CSD Vahid 4 - Dizayn Prosesi"
+          description_short: versiya
+        csp3-staging:
+          title: CSP 3 Təklif olunan Dəyişikliklərin Müvəqqəti Təhlil Əsası
+          description_short: Oktyabr ayı üçün müvəqqəti əsaslandırma csp3-ə dəyişir
+          description_student: Bu, əlavə edilmiş yeni və dəyişdirilmiş mərhələlərlə /s/csp3-2017-də canlı səviyyələrin replikasıdır. CANLI SƏVİYYƏLƏRİ REKLAM ETMƏYİN.
+          description_teacher: Bu, əlavə edilmiş yeni və dəyişdirilmiş mərhələlərlə /s/csp3-2017-də canlı səviyyələrin replikasıdır. CANLI SƏVİYYƏLƏRİ REKLAM ETMƏYİN.
+        allthesurveys:
+          title: Bütün sorğular
+          description_short: sorğu
+        k1hoc2017:
+          title: K-1 Kod Saatı 2017
+        applab-intro-staging:
+          title: App Laboratoriyasının quruluşuna giriş
+        csp3-recovery:
+          title: 'CSP3 dəniz altında tələbə işinin bərpası '
+        aws-demo:
+          title: AWS Demo
+        valentine:
+          title: Valentine Xüsusi
+          description_short: Cütlüklər yaratmaqla əylənin
+        csd6-old:
+          title: "(Köhnəlmiş) CSD Bölməsi 6 - Fiziki Hesablama"
+        csd3-1819draft:
+          title: CSD Bölmə 3 - Animasiyalar və Oyunlar
+          description_short: " Game Laboratoriyasında animasiyalar, interaktiv sənət və oyunları proqramlaşdırmağı öyrənin."
+          description_student: 3-cü bölmədə siz Game Lab-da animasiyalar, interaktiv incəsənət və oyunları proqramlaşdırarkən kodlaşdırma təcrübənizi inkişaf etdirəcəksiniz. Bölmə sadə formalarla başlayır və eyni proqramlaşdırma konsepsiyalarından və kompüter alimlərinin gündəlik istifadə etdiyi dizayn prosesindən istifadə edərək daha mürəkkəb sprite əsaslı oyunlar yaradır. Yekun layihədə siz fərdiləşdirilmiş, interaktiv proqram hazırlayacaqsınız.
+          description_teacher: 3-cü bölmədə siz Game Lab-da animasiyalar, interaktiv incəsənət və oyunları proqramlaşdırarkən kodlaşdırma təcrübənizi inkişaf etdirəcəksiniz. Bölmə sadə formalarla başlayır və eyni proqramlaşdırma konsepsiyalarından və kompüter alimlərinin gündəlik istifadə etdiyi dizayn prosesindən istifadə edərək daha mürəkkəb sprite əsaslı oyunlar yaradır. Yekun layihədə siz fərdiləşdirilmiş, interaktiv proqram hazırlayacaqsınız.
+        textbook:
+          title: CSF Dərslik Səhifələri
+        glj-behavior-test:
+          title: Oyun Laboratoriyası Jr. Test - Davranış
+        csp-exam:
+          title: Prinsiplər
+          description_short: Prinsiplər
+          description_student: çoxsaylı
+          description_teacher: çoxsaylı
+        csd-post-survey:
+          title: CSD Tələbə Kursdan Sonra Sorğusu ('18-'19)
+          description_short: CSD Tələbə Kursdan Sonra Sorğusu
+          description_student: Code.org CS Discoveries Kursdan Sonra Sorğuya xoş gəlmisiniz. Bu sorğunun doldurulması təxminən 15 dəqiqə çəkir. Cavablarınız şəxsi və anonimdir -- müəlliminiz bütün sinif üçün anonim ümumi nəticələri görə bilər. Nəticələr müəlliminiz və Code.org üçün kursu davam etdirmək və təkmilləşdirmək üçün çox vacibdir. Vaxtınız və diqqətinizə görə təşəkkür edirik.
+          description_teacher: Code.org CS Discoveries Kursdan Sonra Sorğuya xoş gəlmisiniz. Bu sorğunun doldurulması təxminən 15 dəqiqə çəkir. Cavablarınız şəxsi və anonimdir -- müəlliminiz bütün sinif üçün anonim ümumi nəticələri görə bilər. Nəticələr müəlliminiz və Code.org üçün kursu davam etdirmək və təkmilləşdirmək üçün çox vacibdir. Vaxtınız və diqqətinizə görə təşəkkür edirik.
+        spritelab-simple:
+          title: Sprite Laboratoriyasına Giriş (EE)
+          description_short: Bu, Code.org-un E və F kursları üçün yeni Sprite Lab aləti üçün pilot kursdur
+          description_student: Bu, Code.org-un E və F kursları üçün yeni Sprite Lab aləti üçün pilot kursdur
+          description_teacher: Bu, Code.org-un E və F kursları üçün yeni Sprite Lab aləti üçün pilot kursdur
+        spritelab-ee:
+          title: Sprite Laboratoriyasına Giriş (EE)
+        craft18:
+          title: craft18 test skripti
+        frozen-2018-test:
+          title: Yeni Dondurulmuş Skript
+        frozen-2018:
+          title: Yeni Dondurulmuş Skript
+        frozen-2018-test-b:
+          title: Yeni Dondurulmuş Skript
+        dance-draft:
+          title: İSTİFADƏ ETMƏYİN
+        sconyers:
+          title: Traceyin Oyun Meydançası
+        dance-low:
+          title: Dance Party (Aşağı Bölmə Genişliyi)
+          description_short: Dostlarınızla bölüşmək üçün öz rəqs partiyanızı kodlayın! (Bu versiya yavaş bağlantılar üçündür)
+        dance-extras-gallery:
+          title: Rəqs etməyə davam edin
+          description_short: Code.org-un Dance Party dərsliyinə bu əlavə fəaliyyətlə Kod Saatı çərçivəsindən kənara çıxın.
+          description_student: Genişləndirilmiş layihə ideyaları ilə ilk saatdan kənara çıxın.
+          description_teacher: Genişləndirilmiş layihə ideyaları ilə ilk saatdan kənara çıxın.
+        removed19:
+          title: 2019-cu il üçün CSF-dən çıxarıldı
+        csd-tests:
+          title: CSD üçün Layihə Sonrası Testlər
+        csd-videos:
+          title: CSD Videoları
+          description_short: CS Discoveries-dəki bütün videolar
+          description_student: CS Discoveries-dəki bütün videolar
+          description_teacher: CS Discoveries-dəki bütün videolar
+        time4csdemo:
+          title: Time4CS Floridanın müxtəlifliyi
+          description_short: Bu modul 4-cü sinfin elm və sosial öyrənmə standartlarına diqqət yetirir. Elmdə onlar yaşayış yerlərini, ekosistemləri, yerli növləri və invaziv növləri əhatə edən həyat standartlarına baxırlar. Sosial tədqiqatlarda tələbələr Florida hökumətinin qollarını və gündəlik vətəndaşların yerli və əyalət siyasətlərinə necə təsir edə biləcəyini düşünürlər.
+          description_student: Bu modul 4-cü sinfin elm və sosial öyrənmə standartlarına diqqət yetirir. Elmdə onlar yaşayış yerlərini, ekosistemləri, yerli növləri və invaziv növləri əhatə edən həyat standartlarına baxırlar. Sosial tədqiqatlarda tələbələr Florida hökumətinin qollarını və gündəlik vətəndaşların yerli və əyalət siyasətlərinə necə təsir edə biləcəyini düşünürlər.
+          description_teacher: Bu modul 4-cü sinfin elm və sosial öyrənmə standartlarına diqqət yetirir. Elmdə onlar yaşayış yerlərini, ekosistemləri, yerli növləri və invaziv növləri əhatə edən həyat standartlarına baxırlar. Sosial tədqiqatlarda tələbələr Florida hökumətinin qollarını və gündəlik vətəndaşların yerli və əyalət siyasətlərinə necə təsir edə biləcəyini düşünürlər.
+        pluralsight:
+          title: Pluralsight One-a giriş əldə edin
+        csd-test-saving-state:
+          title: Onlayn fəaliyyətlərin nümunəsi
+        fit2019-apprentice-course:
+          title: Yay Seminarı 2019 üçün Şagird Refleksiyası
+          description_short: Təlimdə 2019-cu il fasilitatorları üçün çırak əks etdirmə materialları
+          description_student: Bu, Code.org fasilitatorları üçün 5 günlük yay seminarı zamanı təlimdə iştirak edən şagirdlərin mülahizələri toplusudur. Burada şəxsi 5 günlük yay seminarınızın hər günü üçün əks göstərişlər tapa bilərsiniz. Bu suallar Fasilitator Təlim Seminarında gördüyümüz işin əsasını təşkil edəcək
+          description_teacher: Bu, Code.org fasilitatorları üçün 5 günlük yay seminarı zamanı təlimdə iştirak edən şagirdlərin mülahizələri toplusudur. Burada şəxsi 5 günlük yay seminarınızın hər günü üçün əks göstərişlər tapa bilərsiniz. Bu suallar Fasilitator Təlim Seminarında gördüyümüz işin əsasını təşkil edəcək
+        csd-sample-online:
+          title: CS Discoveries üçün onlayn fəaliyyət nümunəsi
+        grade5:
+          title: 5-cü sinif
+          description_short: CSF 2.0 üçün Planlaşdırma Skripti
+          description_student: CSF 2.0 üçün Planlaşdırma Skripti
+          description_teacher: CSF 2.0 üçün Planlaşdırma Skripti
+        csd-bugs:
+          title: CSD Müəllimləri üçün Baqların Nümunəsi
+        csl-vn:
+          title: Vyetnam üçün Kompüter Elmləri Savadlılığı
+          description_short: Vyetnamlı tələbələr üçün əsas kompüter elmləri
+          description_student: Kompüter Elmləri rəqəmsal iqtisadi əsrin əsas fənnidir və ABŞ, Kanada, Böyük Britaniya, Yaponiya və digər inkişaf etmiş ölkələrdə ibtidai məktəbdən bəri geniş şəkildə tədris olunur. Bu kurs Vyetnamlı tələbələrə əsas Kompüter Elmlərini təqdim etmək məqsədi daşıyır. Proqram birbaşa ABŞ-da ibtidai məktəb şagirdləri üçün mövcud proqramdan qurulub və Vyetnamlı tələbələrə uyğunlaşdırılıb.
+          description_teacher: Kompüter Elmləri rəqəmsal iqtisadi əsrin əsas fənnidir və ABŞ, Kanada, Böyük Britaniya, Yaponiya və digər inkişaf etmiş ölkələrdə ibtidai məktəbdən bəri geniş şəkildə tədris olunur. Bu kurs Vyetnamlı tələbələrə əsas Kompüter Elmlərini təqdim etmək məqsədi daşıyır. Proqram birbaşa ABŞ-da ibtidai məktəb şagirdləri üçün mövcud proqramdan qurulub və Vyetnamlı tələbələrə uyğunlaşdırılıb.
+        pl-csd-bugs:
+          title: CSD Workshop 1 Bugs
+          description_short: Oyun Laboratoriyasında sazlama - Akademik İli Seminar 1
+        denny-science:
+          title: Zəlzələ detektoru
+        peru-2019:
+          title: Kod Saatı Peru 2019
+        denny-science-8:
+          title: Toqquşma Detektoru
+        csd2-projects-temp:
+          title: CSD Veb Layihələri - TEMP
+          description_student: CSD Veb İnkişafı üçün yeni mini-layihələrin keçirilməsi üçün müvəqqəti yer
+          description_teacher: CSD Veb İnkişafı üçün yeni mini-layihələrin keçirilməsi üçün müvəqqəti yer
+        csd2-virtual:
+          title: Giriş
+          description_short: Veb laboratoriyası
+          description_student: Dünya
+          description_teacher: Dünya
+        jess-test-script:
+          title: yazı
+        code-break-staging:
+          title: Kod fasiləsi
+        code-break-younger-staging:
+          title: Kod fasiləsi Gənclik Mərhələsi
+        csp5-virtual-part2:
+          title: Tətbiq Laboratoriyasına Öz-Təqdimat
+          description_short: əsaslı
+          description_student: Bu bölmə zəngin, interaktiv proqramlar yaratmaq qabiliyyətini açan kompüter proqramlaşdırmasının əsas konsepsiyalarını təqdim edir. Bu universitet proqramlaşdırma dili kimi JavaScript-dən, proqramlar yaratmaq üçün proqramlaşdırma mühiti kimi App Lab-dan istifadə edir, lakin bu dərslərdə öyrənilən anlayışlar bütün proqramlaşdırma dilləri və alətlərini əhatə edir.
+          description_teacher: Bu bölmə zəngin, interaktiv proqramlar yaratmaq qabiliyyətini açan kompüter proqramlaşdırmasının əsas konsepsiyalarını təqdim edir. Bu universitet proqramlaşdırma dili kimi JavaScript-dən, proqramlar yaratmaq üçün proqramlaşdırma mühiti kimi App Lab-dan istifadə edir, lakin bu dərslərdə öyrənilən anlayışlar bütün proqramlaşdırma dilləri və alətlərini əhatə edir.
+        vpl-csd-2020:
+          title: CS Kəşflər Virtual Professional Öyrənmə 2020 - 21.
+        curriculum-sandbox-levels:
+          title: Kurikulum Sandbox Səviyyələri
+          description_short: Dərs planlarında birbaşa əlaqəli olan, lakin digər skriptlərdə görünməyən səviyyələr.
+        virustest:
+          title: Bir epidemiyanın simulyasiyası
+          description_short: Virus yayılmasının simulyasiyasını yaratmaq üçün Sprite Laboratoriyasından istifadə edin.
+        ml-playground:
+          title: ML/AI Unit - CSD
+          description_short: ML/AI vahidi
+          description_student: CSD üçün ML/AI vahidinin inkişafı üçün beyin fırtınası / oyun meydançası. Bununla bağlı gələcək suallarınız üçün Dan Şnayderdən soruşun.
+          description_teacher: CSD üçün ML/AI vahidinin inkişafı üçün beyin fırtınası / oyun meydançası. Bununla bağlı gələcək suallarınız üçün Dan Şnayderdən soruşun.
+        apps-for-good:
+          title: Yaxşılıq üçün proqramlar
+        2021drafting:
+          title: CI və CSF 2021 üçün planlaşdırma skripti
+          description_short: Daxili
+        csd4-preview-2021:
+          title: CSD Vahid 4 - Dizayn Prosesi ('21-'22 Beta Preview)
+          description_short: "  İstifadəçilərinizin ehtiyaclarına cavab verən bir proqram necə dizayn edəcəyinizi öyrənin."
+          description_student: Bölmə 4 hesablamanın daha geniş sosial təsirlərini təqdim edir. Bir sıra dizayn problemləri vasitəsilə problemin həlli hazırlayarkən başqalarının ehtiyaclarını necə daha yaxşı başa düşməyi öyrənəcəksiniz. Bölmənin ikinci yarısı təkrarlanan komanda layihəsindən ibarətdir, bu müddət ərzində komandalar maraqlandıqları ehtiyacı müəyyən etmək, həm kağız üzərində, həm də App Lab-da prototip həllər və geribildirim əldə etmək və daha da iterasiya etmək üçün real istifadəçilərlə test həllərini müəyyən etmək imkanı əldə edirlər.
+          description_teacher: Bölmə 4 hesablamanın daha geniş sosial təsirlərini təqdim edir. Bir sıra dizayn problemləri vasitəsilə problemin həlli hazırlayarkən başqalarının ehtiyaclarını necə daha yaxşı başa düşməyi öyrənəcəksiniz. Bölmənin ikinci yarısı təkrarlanan komanda layihəsindən ibarətdir, bu müddət ərzində komandalar maraqlandıqları ehtiyacı müəyyən etmək, həm kağız üzərində, həm də App Lab-da prototip həllər və geribildirim əldə etmək və daha da iterasiya etmək üçün real istifadəçilərlə test həllərini müəyyən etmək imkanı əldə edirlər.
+        csd5-preview-2021:
+          title: CSD Unit 5 - Məlumat və Cəmiyyət ('21-'22 Beta Preview)
+          description_short: İnsanların məlumat problemlərini həll etmək üçün kompüterlərdən necə istifadə etdiyini öyrənin.
+          description_student: Bölmə 5 problemlərin həllində məlumatların əhəmiyyətindən bəhs edir və kompüterlərin bu prosesdə necə kömək edə biləcəyini vurğulayır. Birinci fəsildə kompüterdə məlumatları təmsil etmək üçün istifadə olunan müxtəlif sistemlər və onlardan istifadə etməklə ortaya çıxan çətinliklər və kompromislər araşdırılır. İkinci fəsildə məlumat kolleksiyalarının problemləri həll etmək üçün necə istifadə edildiyini və kompüterlərin bu prosesin addımlarını avtomatlaşdırmağa necə kömək etdiyini öyrənəcəksiniz. Fəsil məlumat probleminin həlli prosesinin seçdiyiniz sahəyə necə tətbiq oluna biləcəyini nəzərdən keçirərək başa çatır.
+          description_teacher: Bölmə 5 problemlərin həllində məlumatların əhəmiyyətindən bəhs edir və kompüterlərin bu prosesdə necə kömək edə biləcəyini vurğulayır. Birinci fəsildə kompüterdə məlumatları təmsil etmək üçün istifadə olunan müxtəlif sistemlər və onlardan istifadə etməklə ortaya çıxan çətinliklər və kompromislər araşdırılır. İkinci fəsildə məlumat kolleksiyalarının problemləri həll etmək üçün necə istifadə edildiyini və kompüterlərin bu prosesin addımlarını avtomatlaşdırmağa necə kömək etdiyini öyrənəcəksiniz. Fəsil məlumat probleminin həlli prosesinin seçdiyiniz sahəyə necə tətbiq oluna biləcəyini nəzərdən keçirərək başa çatır.
+        testtess:
+          description_teacher: "Mən yalnız bu işarələmə yığınını əlavə etməyə çalışarkən xəta alıram.\n\n### Vahid Fəlsəfə və Pedaqogika\n\n-   **EIPM-ə giriş:** Bu bölmə tələbələrin Kəşf et, Araşdır, Təcrübə et, Dərs ardıcıllığını yarat və ya EIPM ilə ilk təcrübəsidir. Proqramlaşdırmanın tədrisinə bu strukturlaşdırılmış yanaşma kurikulum təlimatında ətraflı şəkildə əhatə olunub və EIPM-in sinifdə necə görünməli olduğunu daha yaxşı başa düşmək üçün sizə [müşayiət edən video seriyaya](https://www.youtube.com/playlist?list=PLzdnOPI1iJNeqEl6MN7c2KyM3gdBSo8t3) baxmağı tövsiyə edirik. Səmərəli şəkildə istifadə edildikdə, məzmunun dərindən öyrənilməsini dəstəkləyir və hətta daha mürəkkəb proqramlaşdırma konsepsiyalarına keçdiyiniz zaman belə, birgə sinif mədəniyyətini qorumağa kömək edir.\n-   **Müstəqil Layihələrə Doğru İskele:** Bu kursun əsas məqsədi tələbələrə müstəqil layihələr hazırlamaq və qurmaq imkanı verməkdir. Bölmə 8-də PT Yarat tələbələrə layihələri əhatə etmək və qurmaq üçün böyük azadlıqlar təklif edir və hətta bu bölmə bu məqsədə doğru irəliləməyə başlayır. Fərdi EIPM dərsləri ardıcıllığı tədricən tələbələri əhatəli, müstəqil Make layihələri üçün hazırlayır. Bölmə layihəsinin bir neçə tələbi var, lakin tələbələr öz ideyalarının dizaynını, mövzusunu və həyata keçirilməsini seçməkdə əsasən sərbəstdirlər. Bölməni öyrədərkən, tələbələrin bölmə layihəsini yaradıcı və müstəqil şəkildə həll etmələri üçün lazım olan bacarıq və bilikləri əldə etmək imkanlarını axtarın.\n    ### Əsas Qiymətləndirmə və Layihələr\n     Bölmə layihəsi tələbələrdən istifadəçinin daxil etdiyi məlumatlara əsaslanaraq tövsiyə verən bir proqram hazırlamağı xahiş edir. Tələbələrə mövzularını seçmək, istifadəçi interfeysini dizayn etmək və proqramlarının davranışını necə proqramlaşdıracaqlarına qərar vermək üçün böyük sərbəstlik verilir. Tələbələr tətbiqi, layihə bələdçisi və tətbiqin necə tərtib edildiyi və onu hazırlamaq üçün istifadə etdikləri inkişaf prosesi ilə bağlı suallara yazılı cavablar təqdim edirlər. Tələbələr həmçinin bu bölmədə əhatə olunan CS Prinsipləri çərçivə məqsədlərinə uyğunlaşdırılmış bölmənin sonundakı qiymətləndirməni tamamlayacaqlar.\n    ### AP Əlaqələri\n     Bu bölmə və bölmə layihəsi aşağıda sadalanan davamlı anlayışlara doğru formalaşmağa kömək edir. Vahidlərin Təlim Məqsədlərinə və EK-lərə ətraflı təsviri üçün bu bölmənin \"Standartlar\" səhifəsinə baxın.\n-   CRD-2: Tərtibatçılar istifadəçi yönümlü, həyata keçirmə/geri əlaqə dövrlərini özündə birləşdirən və təcrübə və risk götürmək üçün geniş yer buraxan iterativ dizayn prosesindən istifadə edərək yaradır və yeniliklər edir.\n-   AAP-1: Ümumiləşdirilə bilən problemlərə xüsusi həllər tapmaq üçün proqramçılar məlumatları müxtəlif üsullarla təmsil edir və təşkil edirlər.\n-   AAP-2: İfadələrin proqramda ardıcıllığı və birləşdirilməsi yolu hesablanmış nəticəni müəyyən edir. Proqramlar təkrarı təmsil etmək və müxtəlif giriş dəyərlərini idarə etmək üçün qərarlar qəbul etmək üçün iterasiya və seçim konstruksiyalarını özündə birləşdirir.\n-   AAP-3: Proqramçılar problemləri daha kiçik və daha idarə edilə bilən parçalara ayırırlar. Prosedurlar yaratmaq və parametrlərdən istifadə etməklə proqramçılar təkrar istifadə oluna bilən prosesləri ümumiləşdirirlər. Prosedurlar proqramçılara artıq sınaqdan keçirilmiş mövcud koddan istifadə etməyə imkan verir ki, bu da onlara proqramları daha tez və daha əminliklə yazmağa imkan verir.\n     Bu bölməyə AP CS Prinsipləri Çərçivəsindən aşağıdakı mövzulardan məzmun daxildir. Mövzu əhatəsi haqqında daha ətraflı məlumat üçün kurs icmalında [Code.org CSP Mövzu Əhatəsi](https://docs.google.com/document/d/1dqYF5u0AULjw049gaCwAP34ZSe0VuEWbAjWoH1-YMW0/edit?usp=sharing).\n-   1.4 Səhvlərin müəyyən edilməsi və düzəldilməsi\n-   3.1 Dəyişənlər və Təyinat\n-   3.3 Riyazi ifadələr\n-   3.5 Boolean ifadələri\n-   3.6 Şərtlər\n-   3.7 İç-içə Şərtlər\n-   3.15 Təsadüfi dəyərlər\n     Kollec Şurası tələbələri Yaratma Tapşırığını yerinə yetirməyə hazırlamağa kömək etmək üçün formativ Yaradın PT suallarını təqdim etmişdir. Tələbələrə bölmə layihəsi ilə aşağıdakı göstərişləri tamamlamağı tövsiyə edirik. Ətraflı məlumatı Code.org CS Principles Mövzunun Əhatə dairəsində tapa bilərsiniz.\n-   3.a.i.\n-   3.a.ii.\n-   3.a.iii"
+        contagion-pilot:
+          title: 'Yoluxma Simulyatoru '
+          description_short: Virus yayılmasının simulyasiyasını proqramlaşdırmaq üçün Sprite Laboratoriyasından istifadə edin.
+          description_student: Virus yayılmasının simulyasiyasını proqramlaşdırmaq üçün Sprite Laboratoriyasından istifadə edin.
+          description_teacher: Virus yayılmasının simulyasiyasını proqramlaşdırmaq üçün Sprite Laboratoriyasından istifadə edin.
+        contagion-guided-practice:
+          title: Yoluxucu Təlim Təcrübəsi [Yalnız Müəllimlər]
+          description_short: Bu səviyyələr müəllimlərin Contagion Simulator səviyyələrində CS və elm anlayışlarını nümayiş etdirərkən istifadə etmələri üçündür.
+          description_teacher: Bu səviyyələr müəllimlərin Contagion Simulator səviyyələrində CS və elm anlayışlarını nümayiş etdirərkən istifadə etmələri üçündür.
+        ai-unit-pilot:
+          title: AI Bölməsinin Pilotu
+          description_short: CSD-də AI bölməsi üçün pilot
+        haikubot-pilot:
+          title: Şeir Bot (Pilot)
+          description_short: Bu modulda tələbələr şeir, diksiya və dəyişənlərlə kodlaşdırma elementləri haqqında bildiklərini istifadə edərək Mad Libs üslubunda haiku şeir generatoru yaradacaqlar.
+          description_student: Haiku Botu yaratmaq üçün Sprite Laboratoriyasından istifadə edin!
+          description_teacher: |-
+            **İcmal:**
+            Bu modulda tələbələr yazdıqları haiku şeirinin müxtəlif versiyalarını söyləyən Poem Bot yaradacaqlar. Əvvəlcə tələbələr şeirləri birlikdə oxuyaraq, haiku şeirini hissələrə ayıraraq və haiku yazmaqla haiku şeirinin strukturunu və elementlərini öyrənəcəklər. Daha sonra tələbələr kompüterlərin istifadəçi daxiletmələrini necə qəbul edib onun yaddaşında saxlaya biləcəyini öyrənəcək və Poem Bot yaradacaqlar. Onlar Şeir Botunu qurduqdan sonra proqramlarını sinif yoldaşları ilə sınaqdan keçirəcək və istifadəçi tərəfindən yaradılan şeirlərini şeir dərnəyində paylaşaraq layihəni tamamlayacaqlar.
+        allthemigratedthings:
+          title: Bütün Köçürülmüş Şeylər
+          description_student: Müəllimin bölməyə baxışı.
+          description_teacher: Müəllimin bölməyə baxışı.
+        fancygeometry-pilot:
+          title: Müəllimin bölməyə baxışı.
+          description_short: Müəllimin bölməyə baxışı.
+          description_teacher: Müəllimin bölməyə baxışı.
+        ai-classroom-test:
+          title: AI Laboratoriyası Sinif Testi
+          description_short: Gəlin süni intellekt alətlərini sınaqdan keçirək!
+          description_student: Gəlin süni intellekt alətlərini sınaqdan keçirək!
+          description_teacher: Gəlin süni intellekt alətlərini sınaqdan keçirək!
+        poembot-springforum21:
+          title: 2021-ci il Bahar Forumu üçün Şeir Botu
+        pl-playground:
+          title: PL Oyun Meydançası
+        outbreakmodule:
+          title: Epidemiya Modulu\_V2
+        self-paced-pl-csd6-2021:
+          title: 'AI və Maşın Öyrənməsinin tədrisi '
+        outbreak-module:
+          title: Yayılma
+        csa-videos:
+          title: CSA Videoları
+        csa-u6-dev:
+          title: CSA Bölmə 6 İnkişafı
+        hello-world-draft:
+          title: '"Salam, dünya!"'
+        poetry-hoc:
+          description_short: 'Kod Fəaliyyət Saatı - V2 '
+        csdu6-playground:
+          title: CSD Unit 6 Oyun Meydançası
+        csa-u7-dev:
+          title: CSA Bölməsi 7 İnkişafı
+        hello-world-batman:
+          title: Salam Dünya
+        csa4-exemplars:
+          title: Bölmə 4 - Proqram məntiqinin genişləndir [Exemplars]
+        dance-unplugged:
+          title: Sərbəst Rəqs Şənliyi fəaliyyəti
+        outbreak-csc:
+          title: Yayılma
+        ai-ethics-2021:
+          title: AI Etika Məcəlləmiz
+        2022drafting:
+          title: Planlaşdırma qrafikası
+          description_short: Daxili
+        csa6-exemplars:
+          title: Bölmə 6 - Proqram imkanlarının genişləndirilməsi
+        csa7-exemplars:
+          title: Bölmə 7 - Proqram təminatının dizaynının genişləndirilməsi
+        csa8-exemplars:
+          title: Bölmə 8 - Obyektlərə Həyat Vermək
+        csd6-pilot-2022:
+          title: Fiziki Hesablama Pilotu (2022)
+        csf-2022-pilot:
+          title: Kursu F 2022 Pilot
+          description_short: Sprite Lab-da proqramlaşdırma yolu ilə spritlər və dəyişənlər haqqında məlumat əldə edin.
+          description_student: "Sprite Lab-da proqramlaşdıraraq sprites və dəyişənlər haqqında məlumat əldə edin. \n\n\\*\\* Pilot layihə 2022\\*\\*: bu yeni dərsləri sınadığınız üçün təşəkkür edirəm. Hər hansı bir rəyi qiymətləndiririk. Bu Pilot kurs yalnız 2022-ci ilin iyun ayına qədər mövcud olacaq."
+          description_teacher: "Sprite Lab-da proqramlaşdıraraq sprites və dəyişənlər haqqında məlumat əldə edin.  \n\n\\*\\* Pilot layihə 2022\\*\\*: bu yeni dərsləri sınadığınız üçün təşəkkür edirəm. Hər hansı bir rəyi qiymətləndiririk. Bu Pilot kurs yalnız 2022-ci ilin iyun ayına qədər mövcud olacaq. Qeyd edək ki, f (2022) kursunun son versiyasında əlavə dərslər olacaq və digər fərqlər ola bilər. CS əsasları (2022) bu yay başlayır.\n\nXüsusilə \\*\\* [Yeni] \\*\\*tərəfindən qeyd olunan dərslər haqqında rəylərinizə ehtiyacımız var. Yeni dərslərə başlamaq üçün səbirsizlənirsinizsə, [Salam Dünya](https://code.org/helloworld) saatlıq kod dərsimizdən istifadə edərək tələbələrə Sprite Lab haqqında əsas fikir verə bilərsiniz."
+        alltheselfpacedplthings:
+          title: Bütün Özünü Öyrənən PL Şeyləri
+        csa2-2022-exemplars:
+          title: Bölmə 2 - Sinif quruluşu və dizaynı [Exemplars]
+        hello-world-csc:
+          title: Salam Dünya
+        csd-playground:
+          title: CSD Oyun Meydançası
+        csc-pilot-2022-starquilts:
+          title: Ulduz Yorğan Modulu
+        csa-pl-standalone-code-2022:
+          title: CSA Professional Öyrənmə Kodlaşdırma Layihələri
+          description_teacher: Seminar iştirakçıları məhəllədən, konsoldan və teatrdan PL zamanı nümunə layihələri və kodları görə biləcəklər.
+        dlp-csd-mod4-2022:
+          title: məşğələ
+        csc-starquilts-2022:
+          title: Ulduz Yorğan Modulu
+        soccer:
+          title: Öz futbol oyununuzu kodlayın
+          description_short: Futbol oyunu düzəlt
+          description_teacher: Futbol oyunu düzəlt
+        csd6-2023:
+          description_short: Fiziki cihazlarla proqramlaşdırmağı öyrənin.
+        physcomp-temp:
+          description_student: aparat
+        csc-playground:
+          title: CSC Oyun Meydançası
+        csp-playground:
+          title: CSP Oyun Meydançası
+        tess-testing-problem-solving-2023:
+          title: Problemin həlli
+        ai-temp:
+          title: Süni İntelekt (Sİ) necə işləyir?
+        seesaw-adaptations:
+          title: Tahterevalli - Heyvanlara Uyğunlaşmalar
+        hoc-amazon-poc:
+          title: Kod saatı (PoC)
+        musiclab-2023:
+          title: Musiqi laboratoriyası
+          description_short: Paylaşmaq və ya ifa etmək üçün mahnının öz versiyasını kodlayın!
+          description_student: Paylaşmaq və ya ifa etmək üçün mahnının öz versiyasını kodlayın!
+          description_teacher: Paylaşmaq və ya ifa etmək üçün mahnının öz versiyasını kodlayın!
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: Kompüter Elmlərinin Əsasları üzrə bütün anlayışları öyrənin və öz sənətinizi, hekayənizi və ya oyununuzu yaradın.
+          description_student: Sprite və dəyişənlərlə kodlaşdırmağı öyrənin, hesablama və internetin sosial təsirlərini müzakirə edin. Bu kursun sonunda dostlarınız və ailənizlə paylaşa biləcəyiniz bir layihə hazırlayın və yaradın.
+          description_teacher: Beşinci sinif şagirdləri üçün F Kursu yaratdıq. Kurs istifadəçilərin istifadə etdikləri proqramlarda necə seçim etdiklərinə baxmaqla başlayır. Tələbələr daha sonra istifadəçi üçün seçimlər təklif edən müxtəlif Sprite Lab proqramları hazırlamağı öyrənirlər. Kursun sonrakı dərslərində tələbələr müxtəlif kontekstlərdə dəyişənlər haqqında məlumat əldə edəcəklər. Bu kurs boyu tələbələrə daha çox muxtariyyət və daha çox seçim verilir. Kursun sonunda tələbələr dostları və ailələri ilə bölüşmək üçün interaktiv layihələr yaradacaqlar.
+        ai-ethics-2023:
+          title: AI etikası
+        k5-onlinepd-2024:
+          description_short: Code.org-un Kompüter Elmlərinin Əsaslarına başlamaq üçün pulsuz onlayn pedaqoq kursuna xoş gəlmisiniz!
+          description_student: Code.org-un CS Fundamentals üçün pulsuz onlayn pedaqoq kursuna xoş gəlmisiniz!
+          description_teacher: Code.org-un Kompüter Elmlərinin Əsaslarına başlamaq üçün pulsuz onlayn pedaqoq kursuna xoş gəlmisiniz!
+        data-science-2024-pilot:
+          title: Məlumat Elmi
+        edit-code:
+          title: Koda düzəliş et
+          description_short: Koda düzəliş et
+          description_student: Koda düzəliş et
+          description_teacher: Koda düzəliş et
+        cspoptional:
+          title: CS Prinsipləri Könüllü Dərslər
+          description_short: İxtiyari
+          description_student: Bütün CS Prinsipləri bölmələri üzrə əlavə dərslər və məzmun burada verilmişdir
+          description_teacher: Bütün CS Prinsipləri bölmələri üzrə əlavə dərslər və məzmun burada verilmişdir
+        coursee-ramp:
+          title: kurs-ramp
+        csp-ap:
+          title: CSP AP İmtahan və Performans Tapşırıqları
+          description_short: Dərslər tələbələrə AP imtahanına və Performans Tapşırıqlarına hazırlaşmağa və tamamlamağa kömək edir.
+          description_student: Dərslər tələbələrə AP imtahanına və Performans Tapşırıqlarına hazırlaşmağa və tamamlamağa kömək edir.
+          description_teacher: Dərslər tələbələrə AP imtahanına və Performans Tapşırıqlarına hazırlaşmağa və tamamlamağa kömək edir.
+        vpl-csp-2022:
+          title: CS Principles Virtual Professional Learning 22 - 23
+        csc-pilot-fa2022-particles:
+          title: hissəciklər
+        gamelab:
+          title: Oyun labaratoriyası
+          description_student: Müəllim mərkəzli oyun Laboratoriyasında inkişaf üçün dərslər.  Bu dərsliklər CSD-də təsvir olunan anlayışlardan kənara çıxır.
+          description_teacher: Müəllim mərkəzli oyun Laboratoriyasında inkişaf üçün dərslər.  Bu dərsliklər CSD-də təsvir olunan anlayışlardan kənara çıxır.
+        coursef-draft:
+          title: 'CS Əsasları: Kurs F'
+          description_short: Kompüter elmlərinin əsaslarını öyrən və öz şəxsi rəsmlərini, hekayələrini və oyunlarını yarat.
+          description_student: Bu kursda tələbələr problemləri həll etmək və paylaşa biləcəkləri interaktiv oyunlar və ya hekayələr hazırlamaq üçün proqramlar yaradacaqlar. Kurs çox günlük bir layihə ilə nəticələnir. 5-ci sinif üçün tövsiyə olunur.
+          description_teacher: Bu kursda tələbələr problemləri həll etmək və paylaşa biləcəkləri interaktiv oyunlar və ya hekayələr hazırlamaq üçün proqramlar yaradacaqlar. Kurs çox günlük bir layihə ilə nəticələnir. 5-ci sinif üçün tövsiyə olunur.
+        coursed-ramp:
+          title: 'CS Əsasları: Kurs D'
+        csf-2021-pilot:
+          title: CS Fundamentals 2021 Pilot
+          description_short: Hadisələr, dəyişənlər və şərtlər haqqında məlumat əldə edin və öz animasiyalarınızı, oyunlarınızı və simulyasiyalarınızı yaradın.
+          description_student: |-
+            Sprite Lab-da proqramlaşdırma ilə hadisələrdən istifadə etməyi öyrənin. Müxtəlif dizayn üsullarını araşdırın və hesablamanın sosial təsirlərini müzakirə edin.
+
+            **Pilot 2021**: Bu yeni dərsləri sınadığınız üçün təşəkkür edirik. Biz hər hansı rəyi yüksək qiymətləndiririk. Bu pilot kurs yalnız 2021-ci ilin iyun ayına qədər mövcud olacaq.
+          description_teacher: |-
+            Sprite Lab-da proqramlaşdırma ilə hadisələrdən istifadə etməyi öyrənin. Müxtəlif dizayn üsullarını araşdırın və hesablamanın sosial təsirlərini müzakirə edin.
+
+            **Pilot 2021**: Bu yeni dərsləri sınadığınız üçün təşəkkür edirik. Biz hər hansı rəyi yüksək qiymətləndiririk. Bu pilot kurs yalnız 2021-ci ilin iyun ayına qədər mövcud olacaq.
+        k5-onlinepd-2019:
+          title: Kompüter Elmlərinin Əsaslarının Tədrisi (2019)
+          description_short: Bu pulsuz, müstəqil onlayn kursla Code.org-un Kompüter Elmlərinin Əsaslarından istifadə edərək kompüter elmini necə öyrətməyi öyrənin.
+          description_student: Bu pulsuz, müstəqil onlayn kursla Code.org-un Kompüter Elmlərinin Əsaslarından istifadə edərək kompüter elmini necə öyrətməyi öyrənin!
+          description_teacher: Bu pulsuz, müstəqil onlayn kursla Code.org-un Kompüter Elmlərinin Əsaslarından istifadə edərək kompüter elmini necə öyrətməyi öyrənin!
+        ai-lab:
+          title: Suni İntellekt Labaratoriyası
+        k5-onlinepd-2021:
+          title: Kompüter Elmlərinin Əsaslarının Tədrisi ('21-'22)
+          description_short: Code.org-un Kompüter Elmlərinin Əsaslarına başlamaq üçün pulsuz onlayn pedaqoq kursuna xoş gəlmisiniz!
+          description_student: Code.org-un CS Fundamentals üçün pulsuz onlayn pedaqoq kursuna xoş gəlmisiniz!
+          description_teacher: Code.org-un Kompüter Elmlərinin Əsaslarına başlamaq üçün pulsuz onlayn pedaqoq kursuna xoş gəlmisiniz!
+        cs4all-invasive-species:
+          title: İnvaziv növlər
+          description_short: Bu CS4All üçün NSF tərəfindən maliyyələşdirilən tədqiqat qrantıdır
+        deepdive-debugging:
+          title: Tərbiyəçilər üçün Sazlama Dərsləri
+        csp6:
+          title: CSP Unit 6 - AP Performance Tasks
+          description_short: Dərslər tələbələrə AP Performans Tapşırıqlarına hazırlaşmaq və onları tamamlamaq üçün rəhbərlik edir.
+          description_student: Bu bölmə Performans Tapşırıqlarının Yaradılması və Araşdırılmasının hazırlanması və tamamlanmasını əhatə edir.
+          description_teacher: Bu bölmə Performans Tapşırıqlarının Yaradılması və Araşdırılmasının hazırlanması və tamamlanmasını əhatə edir.
+        cspunit1:
+          title: "(köhnə) CS Prinsipləri Dərs 1 - Rəqəmsal Məlumat"
+          description_short: Bu bölmə pilot versiyadır və artıq dəstəklənmir və ya yenilənmir. Siz yeni vahidləri code.org/educate/csp ünvanında tapa bilərsiniz.
+          description_student: Bu bölmə rəqəmsal məlumatın kompüterlərdə təqdim edilməsi və insanlar və hesablama cihazları arasında ötürülməsi zərurətindən yaranan texniki çətinlikləri və sualları araşdırır. Bu cihaz pilot versiyadır və artıq dəstəklənmir və yenilənmir. Siz yeni vahidləri code.org/educate/csp ünvanında tapa bilərsiniz.
+          description_teacher: Bu bölmə rəqəmsal məlumatın kompüterlərdə təqdim edilməsi və insanlar və hesablama cihazları arasında ötürülməsi zərurətindən yaranan texniki çətinlikləri və sualları araşdırır. Bu cihaz pilot versiyadır və artıq dəstəklənmir və yenilənmir. Siz yeni vahidləri code.org/educate/csp ünvanında tapa bilərsiniz.
+        frequency-analysis:
+          title: Tezlik Analizi Vidceti
+          description_short: Gözlənilən tezliklərlə müqayisədə mətndəki hərf tezliklərini təhlil etmək üçün Tezlik Analizi Vidcetindən istifadə edin. Crack Shift və Əvəzetmə Şifrələri.
+          description_student: Daxil edilmiş mətndəki hərf tezliklərini standart ingilis dili üçün gözlənilən tezliklərlə müqayisə etmək üçün Tezlik Analizi Vidcetindən istifadə edin. Shift və Əvəzetmə Şifrələrini sındırmaq üçün bu müqayisədən istifadə edin.
+          description_teacher: Daxil edilmiş mətndəki hərf tezliklərini standart ingilis dili üçün gözlənilən tezliklərlə müqayisə etmək üçün Tezlik Analizi Vidcetindən istifadə edin. Shift və Əvəzetmə Şifrələrini sındırmaq üçün bu müqayisədən istifadə edin.
+        coursee-draft:
+          title: 'CS Əsasları: Kurs E'
+          description_short: Kompüter elmlərinin əsaslarını öyrən və öz şəxsi rəsmlərini, hekayələrini və oyunlarını yarat.
+          description_student: Bu kursda tələbələr problemləri həll etmək və paylaşa biləcəkləri interaktiv oyunlar və ya hekayələr hazırlamaq üçün proqramlar yaradacaqlar. Kurs çox günlük bir layihə ilə nəticələnir. 4-cü sinif üçün tövsiyə olunur.
+          description_teacher: Bu kursda tələbələr problemləri həll etmək və paylaşa biləcəkləri interaktiv oyunlar və ya hekayələr hazırlamaq üçün proqramlar yaradacaqlar. Kurs çox günlük bir layihə ilə nəticələnir. 4-cü sinif üçün tövsiyə olunur.
+        odometer:
+          title: Odometr Widget
+          description_short: Müxtəlif rəqəm əsaslı odometrləri idarə etmək üçün Odometer vidcetindən istifadə edin.
+          description_student: Müxtəlif rəqəm əsaslı odometrləri idarə etmək üçün Odometer vidcetindən istifadə edin. Binar, Ondalık və Hexadecimal kompüter elmində ən çox görülən say sistemləridir.
+          description_teacher: Müxtəlif rəqəm əsaslı odometrləri idarə etmək üçün Odometer vidcetindən istifadə edin. Binar, Ondalık və Hexadecimal kompüter elmində ən çox görülən say sistemləridir.
+        csd6-draft:
+          title: CSD Bölməsi 6 Düzəlişlər Layihəsi
+        specialseries:
+          title: Xüsusi tədbirlər
+          description_short: Mövcud olduğunu bilənlər üçün xüsusi bir şey. Bu bulmacalar çox uzun olmaya bilər, buna görə də bacardıqca onlardan həzz alın!
+          description_student: Mövcud olduğunu bilənlər üçün xüsusi bir şey. Bu bulmacalar çox uzun olmaya bilər, buna görə də bacardıqca onlardan həzz alın!
+          description_teacher: Mövcud olduğunu bilənlər üçün xüsusi bir şey. Bu bulmacalar çox uzun olmaya bilər, buna görə də bacardıqca onlardan həzz alın!
+        cspunit4:
+          title: "(köhnə) CS Prinsipləri Vahid 4 - Məlumat"
+          description_short: Bu bölmə pilot versiyadır və artıq dəstəklənmir və ya yenilənmir. Siz yeni vahidləri code.org/educate/csp ünvanında tapa bilərsiniz.
+          description_student: Məlumatları rəqəmsal manipulyasiya etmək, onları vizuallaşdırmaq və nümunələri, meylləri və mümkün mənaları müəyyən etmək bacarığı kompüter alimlərinin hər gün etdikləri vacib praktik bacarıqlardır. Yaşadığımız məlumatlarla zəngin dünya dövlət siyasəti, hüquq, etika və cəmiyyətə təsirlə bağlı bir çox mürəkkəb sualları da təqdim edir. Verilənlərin haradan gəldiyini başa düşmək, ondan nə öyrənilə və ya çıxarıla biləcəyi barədə intuisiyaya malik olmaq və verilənləri manipulyasiya etmək və bu barədə ünsiyyət qurmaq üçün hesablama alətlərindən istifadə etmək bölmədə müzakirə olunan əsas bacarıqlardır.
+          description_teacher: Məlumatları rəqəmsal manipulyasiya etmək, onları vizuallaşdırmaq və nümunələri, meylləri və mümkün mənaları müəyyən etmək bacarığı kompüter alimlərinin hər gün etdikləri vacib praktik bacarıqlardır. Yaşadığımız məlumatlarla zəngin dünya dövlət siyasəti, hüquq, etika və cəmiyyətə təsirlə bağlı bir çox mürəkkəb sualları da təqdim edir. Verilənlərin haradan gəldiyini başa düşmək, ondan nə öyrənilə və ya çıxarıla biləcəyi barədə intuisiyaya malik olmaq və verilənləri manipulyasiya etmək və bu barədə ünsiyyət qurmaq üçün hesablama alətlərindən istifadə etmək bölmədə müzakirə olunan əsas bacarıqlardır.
+        kodea-pd-2021:
+          description_short: Bu pulsuz, müstəqil onlayn kursla Code.org-un Kompüter Elmlərinin Əsaslarından istifadə edərək kompüter elmini necə öyrətməyi öyrənin.
+          description_student: Bu pulsuz, müstəqil onlayn kursla Code.org-un Kompüter Elmlərinin Əsaslarından istifadə edərək kompüter elmini necə öyrətməyi öyrənin.
+          description_teacher: Bu pulsuz, müstəqil onlayn kursla Code.org-un Kompüter Elmlərinin Əsaslarından istifadə edərək kompüter elmini necə öyrətməyi öyrənin.
+        csc-function-machines-pilot:
+          title: Funksiya Maşınları Pilot Modulu
+        vpl-csp-2020:
+          title: CS Virtual Peşəkar Öyrənmə Prinsipləri
+        courseb-draft:
+          title: kurs
+          description_short: Erkən oxucular üçün kompüter elminə giriş.
+          description_student: adət
+          description_teacher: adət
+        cspunit2:
+          title: "(köhnə) CS Prinsipləri Bölmə 2 - İnternet"
+          description_short: Bu bölmə pilot versiyadır və artıq dəstəklənmir və ya yenilənmir. Siz yeni vahidləri code.org/educate/csp ünvanında tapa bilərsiniz.
+          description_student: Bu bölmədə tələbələr Bölmə 1-də bitləri göndərərkən öyrənilən anlayışları inkişaf etdirməklə internet və onun necə fəaliyyət göstərməsi haqqında anlayışlarını genişləndirirlər. Bu bölmə pilot versiyadır və artıq dəstəklənmir və yenilənmir. Siz yeni vahidləri code.org/educate/csp ünvanında tapa bilərsiniz.
+          description_teacher: Bu bölmədə tələbələr Bölmə 1-də bitləri göndərərkən öyrənilən anlayışları inkişaf etdirməklə internet və onun necə fəaliyyət göstərməsi haqqında anlayışlarını genişləndirirlər. Bu bölmə pilot versiyadır və artıq dəstəklənmir və yenilənmir. Siz yeni vahidləri code.org/educate/csp ünvanında tapa bilərsiniz.
+        csd4-draft:
+          title: CSD Vahid 4 Reviziyalar Layihəsi
+        vpl-csd-2022:
+          title: CS Discoveries Virtual Professional Learning 2022 - 23
+        k5-onlinepd-2022:
+          description_short: Code.org-un Kompüter Elmlərinin Əsaslarına başlamaq üçün pulsuz onlayn pedaqoq kursuna xoş gəlmisiniz!
+          description_student: Code.org-un CS Fundamentals üçün pulsuz onlayn pedaqoq kursuna xoş gəlmisiniz!
+          description_teacher: Code.org-un Kompüter Elmlərinin Əsaslarına başlamaq üçün pulsuz onlayn pedaqoq kursuna xoş gəlmisiniz!
+        spritelab:
+          title: Sprite Laboratoriyasına Giriş (PILOT)
+          description_short: Bu, Code.org-un E və F kursları üçün yeni Sprite Lab aləti üçün pilot kursdur
+          description_student: Bu, Code.org-un E və F kursları üçün yeni Sprite Lab aləti üçün pilot kursdur
+          description_teacher: Bu, Code.org-un E və F kursları üçün yeni Sprite Lab aləti üçün pilot kursdur
+        vigenere:
+          title: Vigenere Şifrə Vidceti
+          description_short: Vigenere Şifrə ilə mesajların şifrələnməsini və deşifrəsini araşdırmaq üçün Vigenere Şifrə Vidcetindən istifadə edin.
+          description_student: Vigenere Şifrə ilə mesajların şifrələnməsini və deşifrəsini araşdırmaq üçün Vigenere Şifrə Vidcetindən istifadə edin.
+          description_teacher: Vigenere Şifrə ilə mesajların şifrələnməsini və deşifrəsini araşdırmaq üçün Vigenere Şifrə Vidcetindən istifadə edin.
+        cspassessment:
+          title: "[Deprecated] CS Prinsipləri Kulminasiya Qiymətləndirmə"
+          description_short: Bu qiymətləndirmənin ləğv edilməsi və 2017-ci ilin yayında aradan qaldırılması planlaşdırılır.
+          description_student: 'Bu qiymətləndirmənin ləğv edilməsi və 2017-ci ilin yayında aradan qaldırılması planlaşdırılır.  Şagirdlər imtahanı tamamlayıb öz nəticələrini görə bilərlər. Lakin müəllim şagirdlər üçün nəticələri bölmə şəklində görə bilməyəcək.  Xahiş edirik, Kollec Şurasının rəsmi CSP praktik imtahanından istifadə edəsiniz.  [Bu 55-sual çox seçim qiymətləndirmə kompüter elminin 7 böyük ideyası üzrə sualları əhatə edir: Yaradıcılıq, Abstraction, Data, Alqoritmlər, Proqramlaşdırma, İnternet və Qlobal təsir]'
+          description_teacher: 'Bu qiymətləndirmənin ləğv edilməsi və 2017-ci ilin yayında aradan qaldırılması planlaşdırılır.  Şagirdlər imtahanı tamamlayıb öz nəticələrini görə bilərlər. Lakin müəllim şagirdlər üçün nəticələri bölmə şəklində görə bilməyəcək.  Xahiş edirik, Kollec Şurasının rəsmi CSP praktik imtahanından istifadə edəsiniz.  [Bu 55-sual çox seçim qiymətləndirmə kompüter elminin 7 böyük ideyası üzrə sualları əhatə edir: Yaradıcılıq, Abstraction, Data, Alqoritmlər, Proqramlaşdırma, İnternet və Qlobal təsir]'
+        self-paced-pl-csd5-2021:
+          title: AI və Maşın Öyrənməsinin tədrisi
+        csp-mid-survey:
+          title: Tədris ilinin ortalarında CSP tələbələri arasında sorğu
+          description_short: Tədris ilinin ortalarında CSP tələbələri arasında sorğu
+          description_student: Xoş gəlmisiniz Code.org CS prinsiplərinə yarım illik baxış.  Bu sorğunun tamamlanması təxminən 15 dəqiqə çəkir.  Cavablarınız şəxsi və anonimdir - müəlliminiz sinif boyu anonim məcmu nəticələr görə bilər.  Nəticələr müəlliminiz üçün və üçün vacibdir Code.org kursu qorumaq və yaxşılaşdırmaq.  Vaxtınız və diqqətiniz üçün təşəkkür edirik.
+          description_teacher: Xoş gəlmisiniz Code.org CS prinsiplərinə yarım illik baxış.  Bu sorğunun tamamlanması təxminən 15 dəqiqə çəkir.  Cavablarınız şəxsi və anonimdir - müəlliminiz sinif boyu anonim məcmu nəticələr görə bilər.  Nəticələr müəlliminiz üçün və üçün vacibdir Code.org kursu qorumaq və yaxşılaşdırmaq.  Vaxtınız və diqqətiniz üçün təşəkkür edirik.
+        public-key-cryptography:
+          title: İctimai Açar Kriptoqrafiya Widgetləri
+        coursed-draft:
+          title: 'CS Əsasları: Kurs D'
+          description_short: Kompüter elmlərinin əsaslarını öyrən və öz şəxsi rəsmlərini, hekayələrini və oyunlarını yarat.
+          description_student: Bu kursda tələbələr problemləri həll etmək və paylaşa biləcəkləri interaktiv oyunlar və ya hekayələr hazırlamaq üçün proqramlar yaradacaqlar. 3-cü sinif üçün tövsiyə olunur.
+          description_teacher: Bu kursda tələbələr problemləri həll etmək və paylaşa biləcəkləri interaktiv oyunlar və ya hekayələr hazırlamaq üçün proqramlar yaradacaqlar. 3-cü sinif üçün tövsiyə olunur.
+        k5-onlinepd-2020:
+          title: Kompüter Elmlərinin Əsaslarının Tədrisi (2020)
+          description_short: Bu pulsuz, müstəqil onlayn kursla Code.org-un Kompüter Elmlərinin Əsaslarından istifadə edərək kompüter elmini necə öyrətməyi öyrənin.
+          description_student: Bu pulsuz, müstəqil onlayn kursla Code.org-un Kompüter Elmlərinin Əsaslarından istifadə edərək kompüter elmini necə öyrətməyi öyrənin!
+          description_teacher: Bu pulsuz, müstəqil onlayn kursla Code.org-un Kompüter Elmlərinin Əsaslarından istifadə edərək kompüter elmini necə öyrətməyi öyrənin!
+        design-process-2023:
+          description_student: rəy
+        self-paced-pl-csd5-2022:
+          title: AI və Maşın Öyrənməsinin tədrisi
+        coursea-draft:
+          title: 'CS Əsasları: Kurs A'
+          description_short: Erkən oxucular üçün kompüter elminə giriş.
+          description_student: Qiymət
+          description_teacher: Qiymət
+        cspunit3:
+          title: "(köhnə) CS Əsasları Dərs 3 - Proqramlaşdırma"
+          description_short: Bu bölmə pilot versiyadır və artıq dəstəklənmir və ya yenilənmir. Siz yeni vahidləri code.org/educate/csp ünvanında tapa bilərsiniz.
+          description_student: Bu bölmə zəngin, interaktiv proqramlar yaratmaq qabiliyyətini açan kompüter proqramlaşdırmasının əsas konsepsiyalarını təqdim edir. Bu kurs proqramlaşdırma dili kimi JavaScript-dən və proqramlar yaratmaq üçün proqramlaşdırma mühiti kimi App Lab-dan istifadə edir, lakin bu dərslərdə öyrənilən anlayışlar bütün proqramlaşdırma dilləri və alətlərini əhatə edir.
+          description_teacher: Bu bölmə zəngin, interaktiv proqramlar yaratmaq qabiliyyətini açan kompüter proqramlaşdırmasının əsas konsepsiyalarını təqdim edir. Bu kurs proqramlaşdırma dili kimi JavaScript-dən və proqramlar yaratmaq üçün proqramlaşdırma mühiti kimi App Lab-dan istifadə edir, lakin bu dərslərdə öyrənilən anlayışlar bütün proqramlaşdırma dilləri və alətlərini əhatə edir.
+        cspunit6:
+          title: CSP Post-AP Materialı - Verilənlər Bazaları və Proqramlarınızda Məlumatlardan İstifadə
+          description_short: App Lab proqramlarında məlumat toplamaq və istifadə etməyi öyrənin.
+          description_student: Tətbiq Laboratoriyasında proqramlarınızda məlumat toplamağa və istifadə etməyə imkan verən bir sıra alətlər var. Aşağıdakı material bu vasitələrin necə işlədiyinə dair ümumi məlumatı, bu alətlərdən istifadə etməklə tikilə bilən layihələrin nümunəsini və yekun layihəni qurmaq və təqdim etmək üçün məkanı təqdim edir.
+          description_teacher: Tətbiq Laboratoriyasında proqramlarınızda məlumat toplamağa və istifadə etməyə imkan verən bir sıra alətlər var. Aşağıdakı material bu vasitələrin necə işlədiyinə dair ümumi məlumatı, bu alətlərdən istifadə etməklə tikilə bilən layihələrin nümunəsini və yekun layihəni qurmaq və təqdim etmək üçün məkanı təqdim edir.
+        applab-1hour:
+          title: laboratoriya
+          description_student: arxa fon
+          description_teacher: arxa fon
+        data-society-2023:
+          description_short: İnsanların məlumat problemlərini həll etmək üçün kompüterlərdən necə istifadə etdiyini öyrənin.
+          description_student: Bu bölmə problemlərin həllində məlumatların əhəmiyyətindən bəhs edir və kompüterlərin bu prosesdə necə kömək edə biləcəyini vurğulayır. Birinci fəsil kompüterdə məlumatı təmsil etmək üçün istifadə edilən müxtəlif sistemləri və onlardan istifadə zamanı yaranan çətinlikləri və mübadilələri araşdırır. İkinci fəsildə siz məlumat kolleksiyalarının problemlərin həlli üçün necə istifadə edildiyini və kompüterlərin bu prosesin addımlarını avtomatlaşdırmağa necə kömək etdiyini öyrənəcəksiniz. Fəsil məlumat probleminin həlli prosesinin seçdiyiniz sahəyə necə tətbiq oluna biləcəyini nəzərdən keçirməklə yekunlaşır.
+        coursec-draft:
+          title: Fundamentallar
+          description_short: Kompüter elmlərinin əsaslarını öyrən və öz şəxsi rəsmlərini, hekayələrini və oyunlarını yarat.
+          description_student: interaktiv
+          description_teacher: interaktiv
+        problem-solving-computing-2023:
+          description_student: Problemlərin həlli və hesablama, problemlərin həlli üçün daha geniş axtarış çərçivəsində qurulduğu kimi, kompüter elmləri sahəsinə yüksək interaktiv və birgə girişdir. Bir sıra tapmacalar, problemlər və real dünya ssenarilərini həll etmək üçün problem həlli prosesindən istifadə edərək məşq edəcəksiniz. Sonra, kompüterlərin insanlara problemləri həll etməyə kömək etmək üçün məlumatları necə daxil etdiyini, çıxardığını, saxladığını və emal etdiyini öyrənəcəksiniz. Bölmə, seçdiyiniz problemi həll etməyə kömək edən bir proqram hazırladığınız bir layihə ilə yekunlaşır.
+        k5-onlinepd:
+          title: Kompüter Elmlərinin Əsaslarının Tədrisi (2017)
+          description_short: Bu pulsuz, müstəqil onlayn kursla Code.org-un Kompüter Elmlərinin Əsaslarından istifadə edərək kompüter elmini necə öyrətməyi öyrənin.
+          description_student: Bu pulsuz, müstəqil onlayn kursla Code.org-un Kompüter Elmlərinin Əsaslarından istifadə edərək kompüter elmini necə öyrətməyi öyrənin.
+          description_teacher: Bu pulsuz, müstəqil onlayn kursla Code.org-un Kompüter Elmlərinin Əsaslarından istifadə edərək kompüter elmini necə öyrətməyi öyrənin.
+        csp-bingo-2023:
+          title: CSP Lüğət BINGO
+        poetry-2021:
+          title: Kompüter Elmləri və Şeir
+        codestudiopuzzlechallenge:
+          title: Code Studio Pazl Müsabiqəsi
+          description_short: Özünə meydan oxu!
+          description_student: Bu əyləncəli kodlaşdırma tapmacalarını sınayın. Əlindən gələni elə!
+          description_teacher: Bu əyləncəli kodlaşdırma tapmacalarını sınayın. Əlindən gələni elə!
+        pwc:
+          title: PwC Sizin Potensial kurrikuluma daxil olun
+          description_student: PwC-də biz inanırıq ki, bütün tələbələr sabahın liderləri və texnologiyaya əsaslanan işçi qüvvəsi olmaq potensialına malikdirlər. Potensialınıza daxil olun, gəncləri, xüsusən də imkansız icmalardan olanları həyatlarının trayektoriyasını dəyişdirmək üçün ehtiyac duyduqları maliyyə, texnologiya və karyera seçimi bacarıqları ilə təchiz etməklə imkanlardakı boşluqların aradan qaldırılmasına kömək etmək öhdəliyimizdir. Öhdəliyimizin bir hissəsi olaraq, potensial orta məktəb texnologiyasına və karyera kurrikuluma daxil olmaqdan məmnunuq.
+          description_teacher: PwC-də biz inanırıq ki, bütün tələbələr sabahın liderləri və texnologiyaya əsaslanan işçi qüvvəsi olmaq potensialına malikdirlər. Potensialınıza daxil olun, gəncləri, xüsusən də imkansız icmalardan olanları həyatlarının trayektoriyasını dəyişdirmək üçün ehtiyac duyduqları maliyyə, texnologiya və karyera seçimi bacarıqları ilə təchiz etməklə imkanlardakı boşluqların aradan qaldırılmasına kömək etmək öhdəliyimizdir. Öhdəliyimizin bir hissəsi olaraq, potensial orta məktəb texnologiyasına və karyera kurrikuluma daxil olmaqdan məmnunuq.
+        devices-2023:
+          description_student: aparat
+        csp-pre-survey:
+          title: KE Prinsipləri Öncəsi Sorğu
+        devices-2022:
+          description_student: aparat
+        self-paced-pl-csc-2023:
+          title: 1 -ci hissənin tədrisinə hazırlıq
+        text-compression:
+          title: Mətnin sıxılması
+          description_short: Təkrarlanan nümunələri müəyyən edərək mətni qısaldın
+          description_student: Təkrarlanan nümunələri müəyyən edərək mətni qısaldın
+          description_teacher: Təkrarlanan nümunələri müəyyən edərək mətni qısaldın
+        netsim:
+          title: İnternet Simulyatoru
+          description_short: İnternetin necə işlədiyini öyrənin.
+          description_student: İnternetin necə işlədiyini öyrənin.
+          description_teacher: İnternetin necə işlədiyini öyrənin.
+        explore-data-1-2021:
+          title: Məlumatların vizuallaşdırılması
+        aiml-2022:
+          title: AI və Maşın Öyrənmə Modulu
+          description_short: Süni intellekt və Maşın Öyrənməsi haqqında məlumat əldə edin
+          description_student: |-
+            Bu bölmə cədvəl məlumatları ilə maşın öyrənmə modelinin hazırlanmasına praktiki girişdir. Siz qərar qəbul etmək üçün kompüterlərin məlumatlardan necə öyrəndiyini araşdıracaq, sonra real dünya məlumatları ətrafında maşın öyrənmə layihələri hazırlayacaqsınız. Vahid şəxsən müvafiq problemi həll etmək üçün maşın öyrənmə proqramının dizaynı ilə yekunlaşır.
+
+            **Müəllimlər üçün:** Bu bölmə üzrə dərs planlarına və müəllim resurslarına baxmaq üçün [buraya klikləyin](https://studio.code.org/s/aiml-2022?viewAs=Instructor).
+          description_teacher: |-
+            Bu bölmə cədvəl məlumatları ilə maşın öyrənmə modelinin hazırlanmasına praktiki girişdir. Tələbələr qərar qəbul etmək üçün kompüterlərin verilənlərdən necə öyrəndiklərini araşdırır, sonra real dünya məlumatları ətrafında maşın öyrənməsi layihələri hazırlayır. Vahid şəxsən müvafiq problemi həll etmək üçün maşın öyrənmə proqramının dizaynı ilə yekunlaşır.
+
+            Bu bölmə tələbələrin Tətbiq Laboratoriyası ilə tanış olduğunu, xüsusən istifadəçi interfeysi yaratmaq üçün Dizayn Rejimindən və düyməni kliklədikdə ekranı dəyişdirmək üçün Hadisələrdən istifadə etdiyini nəzərdə tutur. Bu bölmədən əvvəl tələbələri Tətbiq Laboratoriyası ilə tanış etmək üçün tövsiyələr haqqında ətraflı öyrənmək üçün [Buraya klikləyin](https://docs.google.com/document/d/1Wkg4DqfTDQVAxau217P0W_LmiGpNbfTSiHpkJbN2we4/preview).
+
+            **Peşəkar İnkişaf:** Bu kursu öyrətməkdə maraqlısınızsa, biz pulsuz [AI/ML Öz-özünə Peşəkar İnkişaf Modulu](http://studio.code.org/s/self-paced-pl-csd5-2022)-ni tamamlamağı tövsiyə edirik. Modulun tamamlanması 2 saat çəkəcək. Kodlaşdırma və ya süni intellektlə bağlı heç bir əvvəlki təcrübə güman edilmir.
+        aiml-2021:
+          title: AI və Maşın Öyrənmə Modulu
+          description_student: |-
+            Bu bölmə cədvəl məlumatları ilə maşın öyrənmə modelinin hazırlanmasına praktiki girişdir. Siz qərar qəbul etmək üçün kompüterlərin məlumatlardan necə öyrəndiyini araşdıracaq, sonra real dünya məlumatları ətrafında maşın öyrənmə layihələri hazırlayacaqsınız. Vahid şəxsən müvafiq problemi həll etmək üçün maşın öyrənmə proqramının dizaynı ilə yekunlaşır.
+
+            **Müəllimlər üçün:** Bu bölmə üzrə dərs planlarına və müəllim resurslarına baxmaq üçün [buraya klikləyin](https://studio.code.org/s/aiml-2021?viewAs=Teacher).
+          description_teacher: |-
+            Bu bölmə cədvəl məlumatları ilə maşın öyrənmə modelinin hazırlanmasına praktiki girişdir. Tələbələr qərar qəbul etmək üçün kompüterlərin verilənlərdən necə öyrəndiklərini araşdırır, sonra real dünya məlumatları ətrafında maşın öyrənməsi layihələri hazırlayır. Vahid şəxsən müvafiq problemi həll etmək üçün maşın öyrənmə proqramının dizaynı ilə yekunlaşır.
+
+            Bu bölmə tələbələrin Tətbiq Laboratoriyası ilə tanış olduğunu, xüsusən istifadəçi interfeysi yaratmaq üçün Dizayn Rejimindən və düyməni kliklədikdə ekranı dəyişdirmək üçün Hadisələrdən istifadə etdiyini nəzərdə tutur. Bu bölmədən əvvəl tələbələri Tətbiq Laboratoriyası ilə tanış etmək üçün tövsiyələr haqqında ətraflı öyrənmək üçün [Buraya klikləyin](https://docs.google.com/document/d/1SkMCN4Eid3-mGoRUQkurQGJqoOJ9PydfB7uGE0xZyFA/preview).
+
+            **Peşəkar İnkişaf:** Bu kursu öyrətməkdə maraqlısınızsa, biz pulsuz [AI/ML Öz-özünə Peşəkar İnkişaf Modulu](http://studio.code.org/s/self-paced-pl-csd5-2022)-ni tamamlamağı tövsiyə edirik. Modulun tamamlanması 2 saat çəkəcək. Kodlaşdırma və ya süni intellektlə bağlı heç bir əvvəlki təcrübə güman edilmir.
+        events:
+          title: Hadisələr
+          description_short: Hadisələr
+          description_student: Hadisələr
+          description_teacher: Hadisələr
+        dance-extras:
+          title: Rəqs etməyə davam et
+          description_short: Code.org-un Dance Party dərsliyinə bu əlavə fəaliyyətlə Kod Saatı çərçivəsindən kənara çıxın.
+          description_student: Genişləndirilmiş layihə ideyaları ilə ilk saatdan kənara çıxın.
+          description_teacher: Genişləndirilmiş layihə ideyaları ilə ilk saatdan kənara çıxın.
+        csa-software-engineering:
+          title: Proqram təminatı mühəndisliyi və kompüter görməsi
+        csd-web-dev-beta-2024:
+          description_student: Bu bölmədə siz öz veb səhifələrinizdə məzmun yaratmağı və paylaşmağı öyrənəcəksiniz. Hansı məzmunu dünya ilə bölüşmək istədiyinizə qərar verdikdən sonra HTML və CSS-dən istifadə edərək səhifələrinizin quruluşunu və üslubunu öyrənəcəksiniz. Siz həmçinin sazlama, resurslardan istifadə və komanda işi kimi dəyərli proqramlaşdırma bacarıqlarını tətbiq edəcəksiniz.
+        spelling-bee-2021:
+          title: Arı ilə Yazı
+        k5-onlinepd-2023:
+          description_short: Code.org-un Kompüter Elmlərinin Əsaslarına başlamaq üçün pulsuz onlayn pedaqoq kursuna xoş gəlmisiniz!
+          description_student: Code.org-un CS Fundamentals üçün pulsuz onlayn pedaqoq kursuna xoş gəlmisiniz!
+          description_teacher: Code.org-un Kompüter Elmlərinin Əsaslarına başlamaq üçün pulsuz onlayn pedaqoq kursuna xoş gəlmisiniz!
+        hoc-encryption:
+          title: 'Kodlama Saatı : Sadə Şifrələmə'
+          description_short: Bu dərsdə tələbələr şifrələmə ehtiyacı və gizli mesajları çözmək (və ya qırmaq) üçün sadə üsullarla tanış olurlar.
+          description_student: Bu dərsdə tələbələr şifrələmə ehtiyacı və gizli mesajları çözmək (və ya qırmaq) üçün sadə üsullarla tanış olurlar.
+          description_teacher: Bu dərsdə tələbələr şifrələmə ehtiyacı və gizli mesajları çözmək (və ya qırmaq) üçün sadə üsullarla tanış olurlar.
+        data-society-2024:
+          description_short: İnsanların məlumat problemlərini həll etmək üçün kompüterlərdən necə istifadə etdiyini öyrənin.
+          description_student: Bu bölmə problemlərin həllində məlumatların əhəmiyyətindən bəhs edir və kompüterlərin bu prosesdə necə kömək edə biləcəyini vurğulayır. Birinci fəsil kompüterdə məlumatı təmsil etmək üçün istifadə edilən müxtəlif sistemləri və onlardan istifadə zamanı yaranan çətinlikləri və mübadilələri araşdırır. İkinci fəsildə siz məlumat kolleksiyalarının problemlərin həlli üçün necə istifadə edildiyini və kompüterlərin bu prosesin addımlarını avtomatlaşdırmağa necə kömək etdiyini öyrənəcəksiniz. Fəsil məlumat probleminin həlli prosesinin seçdiyiniz sahəyə necə tətbiq oluna biləcəyini nəzərdən keçirməklə yekunlaşır.
+        poem-art-2021:
+          title: Şeir sənəti
+        interactive-games-animations-2023:
+          description_student: 3-cü bölmədə siz Game Lab-da animasiyalar, interaktiv incəsənət və oyunları proqramlaşdırarkən kodlaşdırma təcrübənizi inkişaf etdirəcəksiniz. Bölmə sadə formalarla başlayır və eyni proqramlaşdırma konsepsiyalarından və kompüter alimlərinin gündəlik istifadə etdiyi dizayn prosesindən istifadə edərək daha mürəkkəb sprite əsaslı oyunlar yaradır. Yekun layihədə siz fərdiləşdirilmiş, interaktiv proqram hazırlayacaqsınız.
+        dance-extras-2019:
+          title: Rəqs etməyə davam edin
+          description_short: Code.org-un Dance Party dərsliyinə bu əlavə fəaliyyətlə Kod Saatı çərçivəsindən kənara çıxın.
+          description_student: Genişləndirilmiş layihə ideyaları ilə ilk saatdan kənara çıxın.
+          description_teacher: Genişləndirilmiş layihə ideyaları ilə ilk saatdan kənara çıxın.
+        how-ai-works-2023:
+          title: Süni İntelekt (Sİ) necə işləyir?
+        counting-csc-2021:
+          title: Dəfnə ilə saymaq
+        jigsaw:
+          title: Mozaika
+          description_short: Pazl dərsimizi sınayın
+          description_student: Pazl dərsimizi sınayın
+          description_teacher: Pazl dərsimizi sınayın
+        design-process-2024:
+          description_student: rəy
+        poetry-2023:
+          title: Kompüter Elmləri və Şeir
+        pixelation:
+          title: Pikselləmə
+          description_short: Bit və baytlarla şəkillər yaradın.
+          description_student: Bit və baytlarla şəkillər yaradın.
+          description_teacher: Bit və baytlarla şəkillər yaradın.
+        playlab:
+          title: Oyun labı
+          description_short: Oyun laboratoriyası ilə bir əhvalat və ya oyun düzəldin!
+          description_student: Oyun laboratoriyası ilə bir əhvalat və ya oyun düzəldin!
+          description_teacher: Oyun laboratoriyası ilə bir əhvalat və ya oyun düzəldin!
+        code-break-younger:
+          title: Daha gənc tələbələr üçün kod fasiləsi
+          description_student: Məktəblərin bağlandığı və on milyonlarla şagirdin evdə olduğu bir vaxtda Code.org Code Break-i işə salır – məktəb bağlanarkən komandamızın uşaqlarınıza evdə dərs keçirəcəyi canlı həftəlik interaktiv sinif və hər cür qabiliyyətə malik olan tələbələri cəlb etmək üçün həftəlik çağırış, hətta kompüteri olmayanlar da. Ətraflı məlumatı Code.org/break saytından əldə edin. 6-12 yaş.
+          description_teacher: Məktəblərin bağlandığı və on milyonlarla şagirdin evdə olduğu bir vaxtda Code.org Code Break-i işə salır – məktəb bağlanarkən komandamızın uşaqlarınıza evdə dərs keçirəcəyi canlı həftəlik interaktiv sinif və hər cür qabiliyyətə malik olan tələbələri cəlb etmək üçün həftəlik çağırış, hətta kompüteri olmayanlar da. Ətraflı məlumatı Code.org/break saytından əldə edin. 6-12 yaş.
+        hello-world-food-2021:
+          title: Salam Dünya
+        problem-solving-computing-2024:
+          description_student: Problemlərin həlli və hesablama, problemlərin həlli üçün daha geniş axtarış çərçivəsində qurulduğu kimi, kompüter elmləri sahəsinə yüksək interaktiv və birgə girişdir. Bir sıra tapmacalar, problemlər və real dünya ssenarilərini həll etmək üçün problem həlli prosesindən istifadə edərək məşq edəcəksiniz. Sonra, kompüterlərin insanlara problemləri həll etməyə kömək etmək üçün məlumatları necə daxil etdiyini, çıxardığını, saxladığını və emal etdiyini öyrənəcəksiniz. Bölmə, seçdiyiniz problemi həll etməyə kömək edən bir proqram hazırladığınız bir layihə ilə yekunlaşır.
+        hello-world-animals-2021:
+          title: Salam Dünya
+        outbreak:
+          title: Epidemiya simulyatoru
+          description_short: Virus yayılmasının simulyasiyasını proqramlaşdırmaq üçün Sprite Laboratoriyasından istifadə edin.
+          description_student: Virus yayılmasının simulyasiyasını proqramlaşdırmaq üçün Sprite Laboratoriyasından istifadə edin.
+          description_teacher: Virus yayılmasının simulyasiyasını proqramlaşdırmaq üçün Sprite Laboratoriyasından istifadə edin.
+        web-development-2023:
+          description_student: Bu bölmədə siz öz veb səhifələrinizdə məzmun yaratmağı və paylaşmağı öyrənəcəksiniz. Hansı məzmunu dünya ilə bölüşmək istədiyinizə qərar verdikdən sonra HTML və CSS-dən istifadə edərək səhifələrinizin quruluşunu və üslubunu öyrənəcəksiniz. Siz həmçinin sazlama, resurslardan istifadə və komanda işi kimi dəyərli proqramlaşdırma bacarıqlarını tətbiq edəcəksiniz.
+        hello-world-space-2022:
+          title: 'Salam Dünya: Kosmos'
+        hello-world-emoji-2021:
+          title: Salam Dünya
+        csp3-virtual:
+          title: Tətbiq Laboratoriyasında Tısbağa Proqramlaşdırmasına Öz-özünə Təqdimat
+          description_short: JavaScript-də proqramlaşdırmanın əsaslarını klassik tısbağa çəkilişindən istifadə edərək üst-üstə dizayn üsulu ilə öyrənin.
+          description_student: Bu bölmə zəngin, interaktiv proqramlar yaratmaq qabiliyyətini açan kompüter proqramlaşdırmasının əsas konsepsiyalarını təqdim edir. Bu kurs proqramlaşdırma dili kimi JavaScript-dən və proqramlar yaratmaq üçün proqramlaşdırma mühiti kimi App Lab-dan istifadə edir, lakin bu dərslərdə öyrənilən anlayışlar bütün proqramlaşdırma dilləri və alətlərini əhatə edir.
+          description_teacher: Bu bölmə zəngin, interaktiv proqramlar yaratmaq qabiliyyətini açan kompüter proqramlaşdırmasının əsas konsepsiyalarını təqdim edir. Bu kurs proqramlaşdırma dili kimi JavaScript-dən və proqramlar yaratmaq üçün proqramlaşdırma mühiti kimi App Lab-dan istifadə edir, lakin bu dərslərdə öyrənilən anlayışlar bütün proqramlaşdırma dilləri və alətlərini əhatə edir.
+        hour-of-code:
+          title: Kod Saatı 2013
+          description_short: İnformatikanın əsaslarını əyləncəli personajlarla birlikdə öyrənməyə cəhd edin!
+          description_student: Kompüter elminin əsasını "Angry Birds" və "Plants vs Zombies" ilə öyrənin!
+          description_teacher: Kompüter elminin əsasını "Angry Birds" və "Plants vs Zombies" ilə öyrənin!
+        self-paced-pl-csp-2025:
+          title: öz templi-pl-csp-2021
+        iceage:
+          title: Buz dövrü oyun laboratoriyası
+          description_short: Oyun laboratoriyası ilə bir əhvalat və ya oyun düzəldin!
+          description_student: Oyun laboratoriyası ilə bir əhvalat və ya oyun düzəldin!
+          description_teacher: Oyun laboratoriyası ilə bir əhvalat və ya oyun düzəldin!
+        coursed-2022:
+          title: D Kursu (2021)
+          description_short: Şərti ifadələr haqqında məlumat əldə edin. Öz sənətinizi, oyunlarınızı və hətta rəqs partiyanızı yaradın.
+          description_student: Döngələr, şərtlər və hadisələr haqqında məlumat əldə edin. Kodlaşdırmadan başqa rəqəmsal vətəndaşlıq haqqında məlumat əldə edin.
+          description_teacher: Üçüncü sinif şagirdləri üçün D kursunu yaratdıq. Kurs əvvəlki kurslarda tapılan anlayışların, o cümlədən döngələr və hadisələrin nəzərdən keçirilməsi ilə başlayır. Daha sonra tələbələr alqoritmlər, iç-içə döngələr, while döngələri, şərtlər və s. haqqında anlayışlarını inkişaf etdirəcəklər.
+        coursef-2023:
+          description_short: Kompüter Elmlərinin Əsasları üzrə bütün anlayışları öyrənin və öz sənətinizi, hekayənizi və ya oyununuzu yaradın.
+          description_student: Sprite və dəyişənlərlə kodlaşdırmağı öyrənin, hesablama və internetin sosial təsirlərini müzakirə edin. Bu kursun sonunda dostlarınız və ailənizlə paylaşa biləcəyiniz bir layihə hazırlayın və yaradın.
+          description_teacher: Beşinci sinif şagirdləri üçün F Kursu yaratdıq. Kurs istifadəçilərin istifadə etdikləri proqramlarda necə seçim etdiklərinə baxmaqla başlayır. Tələbələr daha sonra istifadəçi üçün seçimlər təklif edən müxtəlif Sprite Lab proqramları hazırlamağı öyrənirlər. Kursun sonrakı dərslərində tələbələr müxtəlif kontekstlərdə dəyişənlər haqqında məlumat əldə edəcəklər. Bu kurs boyu tələbələrə daha çox muxtariyyət və daha çox seçim verilir. Kursun sonunda tələbələr dostları və ailələri ilə bölüşmək üçün interaktiv layihələr yaradacaqlar.
+        gumball:
+          title: Gumball Play Laboratoriyası
+          description_short: Gumball Play Lab ilə hekayə yaradın və ya oyun qurun!
+          description_student: Gumball Play Lab ilə hekayə yaradın və ya oyun qurun!
+          description_teacher: Gumball Play Lab ilə hekayə yaradın və ya oyun qurun!
+        infinity:
+          title: Disney Sonsuz Oyun Labaratoriyası
+          description_short: Disney Infinity personajlarının oynadığı hekayə və ya oyun yaratmaq üçün Play Lab-dan istifadə edin.
+          description_student: Disney Infinity personajlarının oynadığı hekayə və ya oyun yaratmaq üçün Play Lab-dan istifadə edin.
+          description_teacher: Disney Infinity personajlarının oynadığı hekayə və ya oyun yaratmaq üçün Play Lab-dan istifadə edin.
+        coursef-2017:
+          title: F Kursu
+          description_short: Kompüter Elmlərinin Əsasları üzrə bütün anlayışları öyrənin və öz sənətinizi, hekayənizi və ya oyununuzu yaradın.
+          description_student: Müxtəlif növ döngələrdən, hadisələrdən, funksiyalardan və şərtlərdən istifadə etməyi öyrənin. Müxtəlif problemlərin həlli üsullarını araşdırın və hesablama və internetin cəmiyyətə təsirlərini müzakirə edin. Bu kursun ikinci hissəsində dostlarınız və ailənizlə paylaşa biləcəyiniz bir baş daşı layihəsi hazırlayın və yaradın.
+          description_teacher: Müxtəlif növ döngələrdən, hadisələrdən, funksiyalardan və şərtlərdən istifadə etməyi öyrənin. Müxtəlif problemlərin həlli üsullarını araşdırın və hesablama və internetin cəmiyyətə təsirlərini müzakirə edin. Bu kursun ikinci hissəsində dostlarınız və ailənizlə paylaşa biləcəyiniz bir baş daşı layihəsi hazırlayın və yaradın.
+        starwars:
+          title: 'Ulduz Döyüşlər: Kodla Qalaktika qurmaq (JavaScript)'
+          description_short: Droidləri proqramlaşdırmağı öyrənin və üzaq bir qalaktikada Ulduz Müharibələri oyunu düzəldin.
+          description_student: Droidləri proqramlaşdırmağı öyrənin və üzaq bir qalaktikada Ulduz Müharibələri oyunu düzəldin.
+          description_teacher: Droidləri proqramlaşdırmağı öyrənin və üzaq bir qalaktikada Ulduz Müharibələri oyunu düzəldin.
+        hello-world-retro-2021:
+          title: Salam Dünya
+        pre-express-2023:
+          description_short: qabaqcadan oxuyanlar
+          description_student: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+          description_teacher: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+        dance:
+          title: Rəqs şənliyi
+          description_short: Katy Perry, Madonna, J. Balvin, Sia, Keith Urban, Ciara və daha 25 nəfər iştirak edir!
+          description_student: Dostlarınızla bölüşmək üçün öz rəqs partiyanızı kodlayın!
+          description_teacher: Dostlarınızla bölüşmək üçün öz rəqs partiyanızı kodlayın!
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: Kompüter Elmlərinin Əsasları üzrə bütün anlayışları öyrənin və öz sənətinizi, hekayənizi və ya oyununuzu yaradın.
+        nevada-standards-aligned-first-grade-2023:
+          description_short: qabaqcadan oxuyanlar
+        code-break:
+          title: Kod fasiləsi
+          description_student: ilə(la-lə)
+          description_teacher: ilə(la-lə)
+        nevada-standards-aligned-fourth-grade-2023:
+          description_short: Sprite, iç-içə döngələr və funksiyaların əsaslarını öyrənin.
+        nevada-standards-aligned-third-grade-2023:
+          description_short: Şərti ifadələr haqqında məlumat əldə edin. Öz sənətinizi, oyunlarınızı və hətta rəqs partiyanızı yaradın.
+        sports:
+          title: Özünün idman oyununu kodlaşdır
+          description_short: İdman növlərini qarışdırın və uyğunlaşdırın
+          description_student: İdman növlərini qarışdırın və uyğunlaşdırın
+          description_teacher: İdman növlərini qarışdırın və uyğunlaşdırın
+        coursee-2023:
+          description_short: Sprite, iç-içə döngələr və funksiyaların əsaslarını öyrənin.
+          description_student: Alqoritmlər, hadisələr, dövrələr, şərtlər və funksiyalarla kodlamağa başlayın! Bu kursun sonunda dostlarınız və ailənizlə paylaşa biləcəyiniz oyun və ya rəsm dizayn edin və yaradın.
+          description_teacher: Dördüncü sinif şagirdləri üçün E Kursu yaratdıq. Kurs Sprite Lab proqramlaşdırma alətinə girişlə başlayır. Tələbələr onlayn təhlükəsizlik haqqında öyrəndiklərini gücləndirən əyləncəli, interaktiv layihələr etməyi öyrənəcəklər. Bu dərslərdən sonra tələbələr daha mürəkkəb kodlaşdırma ilə məşğul olacaqlar. Şagirdlər iç-içə döngələr, funksiyalar və şərtlər haqqında öyrənəcəklər. Kursun sonunda tələbələr çətin tapmacaları həll etmək üçün bu anlayışları birləşdirəcəklər. Kurs tələbələrin oyun və ya rəsm yaratdıqları açıq layihə ilə başa çatır.
+        basketball:
+          title: Komandanızı seçin və basketbol oynamağa başlayın
+          description_short: Komandanızı seçin və basketbol oynamağa başlayın
+          description_student: Komandanızı seçin və basketbol oynamağa başlayın
+          description_teacher: Komandanızı seçin və basketbol oynamağa başlayın
+        courseb-2023:
+          description_short: qabaqcadan oxuyanlar
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: Birinci sinif şagirdlərini nəzərə alaraq B kursunu hazırladıq. B Kursundakı anlayışlar A Kursındakı anlayışlarla paralel olsa da, tələbələr daha mürəkkəb, bağlanmamış fəaliyyətləri öyrənirlər və daha çox müxtəlif bulmacalar üzərində işləyirlər. Tələbələr proqramlaşdırmanın əsaslarını, əməkdaşlıq üsullarını, araşdırma və tənqidi düşünmə bacarıqlarını, çətinliklər qarşısında əzmkarlıq və internet təhlükəsizliyini öyrənəcəklər. Bu kursun sonunda tələbələr Play Lab proqramlaşdırma mühitində oyunlar yaradırlar.
+        coursec-2023:
+          description_short: Kompüter elmlərinin əsaslarını öyrən və öz şəxsi rəsmlərini, hekayələrini və oyunlarını yarat.
+          description_student: Ardıcıllıq, döngələr və hadisələrlə proqramlar yaradın. Baş hərflərinizi binar hərflərə tərcümə edin, müxtəlif problemlərin həlli üsullarını araşdırın və kiber zorakılığa necə cavab verməyi öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın!
+          description_teacher: İkinci sinif şagirdləri üçün C Kursu hazırladıq. Tələbələr ardıcıllıq, döngələr və hadisələrlə proqramlar yaradacaqlar. Onlar problemin həlli üsullarını araşdıracaq və həm onlayn, həm də oflayn müsbət icmalar yaratmaq üçün strategiyalar hazırlayacaqlar. Kursun sonunda tələbələr paylaşa biləcəkləri interaktiv oyunlar yaradacaqlar.
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: Ön-oxucular üçün kompüter elmlərinə giriş.
+        dance-2019:
+          title: Rəqs şənliyi
+          description_short: Dostlarınız və ailənizlə bölüşmək üçün Rəqs Partiyasını kodlayın. Beyonce, Harry Styles, Lizzo, Lil Nas X, Selena Gomez, Disneyin "Encanto" musiqisindən və daha çoxunu təqdim edir!
+          description_student: Dostlarınızla bölüşmək üçün öz rəqs partiyanızı kodlayın!
+          description_teacher: Dostlarınızla bölüşmək üçün öz rəqs partiyanızı kodlayın!
+        coursed-2023:
+          title: D Kursu (2021)
+          description_short: Şərti ifadələr haqqında məlumat əldə edin. Öz sənətinizi, oyunlarınızı və hətta rəqs partiyanızı yaradın.
+          description_student: Döngələr, şərtlər və hadisələr haqqında məlumat əldə edin. Kodlaşdırmadan başqa rəqəmsal vətəndaşlıq haqqında məlumat əldə edin.
+          description_teacher: Üçüncü sinif şagirdləri üçün D kursunu yaratdıq. Kurs əvvəlki kurslarda tapılan anlayışların, o cümlədən döngələr və hadisələrin nəzərdən keçirilməsi ilə başlayır. Daha sonra tələbələr alqoritmlər, iç-içə döngələr, while döngələri, şərtlər və s. haqqında anlayışlarını inkişaf etdirəcəklər.
+        artist:
+          title: Rəssam
+          description_short: Rəssamla fısqırıq şəkil və dizaynlar çəkin!
+          description_student: Rəssamla fısqırıq şəkil və dizaynlar çəkin!
+          description_teacher: Rəssamla fısqırıq şəkil və dizaynlar çəkin!
+        starwarsblocks:
+          title: 'Ulduz Müharibələri: Qalaktikanı proqramlaşdırın (Blockly)'
+          description_short: Droidləri proqramlaşdırmağı öyrənin və üzaq bir qalaktikada Ulduz Müharibələri oyunu düzəldin.
+          description_student: Droidləri proqramlaşdırmağı öyrənin və üzaq bir qalaktikada Ulduz Müharibələri oyunu düzəldin.
+          description_teacher: Droidləri proqramlaşdırmağı öyrənin və üzaq bir qalaktikada Ulduz Müharibələri oyunu düzəldin.
+        coursea-2023:
+          description_short: Ön-oxucular üçün kompüter elmlərinə giriş.
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: A kursu uşaq bağçası tələbələri də daxil olmaqla yeni başlayan oxucular üçün kompüter elmləri kurikulumu təklif edir. Tələbələr döngələr və hadisələr kimi əmrlərdən istifadə edərək proqramlaşdırmağı öyrənəcəklər. Bu kursda təqdim olunan dərslər həmçinin tələbələrə başqaları ilə mənalı əməkdaşlıq etməyi, müxtəlif problem həll etmə üsullarını araşdırmağı, çətin tapşırıqlar qarşısında israrlı olmağı və internet təhlükəsizliyi haqqında öyrənməyi öyrədir.
+        coursea-2022:
+          title: A kursu (2022)
+          description_short: Ön-oxucular üçün kompüter elmlərinə giriş.
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: A kursu uşaq bağçası tələbələri də daxil olmaqla yeni başlayan oxucular üçün kompüter elmləri kurikulumu təklif edir. Tələbələr döngələr və hadisələr kimi əmrlərdən istifadə edərək proqramlaşdırmağı öyrənəcəklər. Bu kursda təqdim olunan dərslər həmçinin tələbələrə başqaları ilə mənalı əməkdaşlıq etməyi, müxtəlif problem həll etmə üsullarını araşdırmağı, çətin tapşırıqlar qarşısında israrlı olmağı və internet təhlükəsizliyi haqqında öyrənməyi öyrədir.
+        express-2019:
+          title: Ekspress Kurs (2019)
+          description_short: 'Kompüter elmlərinə giriş: yaşlı tələbələr üçün ibtidai məktəb kurikulumumuzun ən yaxşılarını birləşdirir.'
+          description_student: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+          description_teacher: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+        devices-2024:
+          description_student: aparat
+        minecraft:
+          title: Minecraft Dizayner
+          description_short: Minecraft-ın öz versiyanızda heyvanları və digər Minecraft canlılarını proqramlaşdırın.
+          description_student: Minecraft-ın öz versiyanızda heyvanları və digər Minecraft canlılarını proqramlaşdırın.
+          description_teacher: Minecraft-ın öz versiyanızda heyvanları və digər Minecraft canlılarını proqramlaşdırın.
+        coursef-2021:
+          title: Kurs F (2021)
+          description_short: Kompüter Elmlərinin Əsasları üzrə bütün anlayışları öyrənin və öz sənətinizi, hekayənizi və ya oyununuzu yaradın.
+          description_student: Spritlər, dəyişənlər və döngələr ilə kodlaşdırmağı öyrənin və hesablama və internetin sosial təsirlərini müzakirə edin. Bu kursun sonunda dostlarınız və ailənizlə paylaşa biləcəyiniz bir layihə hazırlayın və yaradın.
+          description_teacher: Beşinci sinif şagirdləri üçün F Kursu yaratdıq. Kurs istifadəçilərin istifadə etdikləri proqramlarda necə seçim etdiklərinə baxmaqla başlayır. Tələbələr daha sonra istifadəçi üçün seçimlər təklif edən müxtəlif Sprite Lab proqramları hazırlamağı öyrənirlər. Kursun sonrakı dərslərində tələbələr dəyişənlər və “for” döngələri daxil olmaqla daha təkmil anlayışları öyrənəcəklər. Bu kurs boyu tələbələrə daha çox muxtariyyət və daha çox seçim verilir. Kursun sonunda tələbələr dostları və ailələri ilə bölüşmək üçün interaktiv layihələr və rəsm əsərləri yaradacaqlar.
+        hero:
+          title: 'Minecraft: Qəhrəmanın səyahəti'
+          description_short: Minecraft, Hour of Code üçün tamamilə yeni bir fəaliyyətlə geri döndü!
+          description_student: Minecraft yeni fəaliyyətlə Kod Saatı üçün geri döndü! Kod ilə Minecraft-a səyahət.
+          description_teacher: Minecraft yeni fəaliyyətlə Kod Saatı üçün geri döndü! Kod ilə Minecraft-a səyahət.
+        applab-intro:
+          title: Proqram laboratoriyasına giriş
+          description_short: Blok əsaslı proqramlaşdırma və ya mətndən istifadə edərək JavaScript-də öz proqramınızı yaradın. Əgər siz artıq bloklarla proqramlaşdırma ilə məşğul olmusunuzsa, bacarıqlarınızı növbəti səviyyəyə aparın.
+          description_student: Blok əsaslı proqramlaşdırma və ya mətndən istifadə edərək JavaScript-də öz proqramınızı yaradın. Əgər siz artıq bloklarla proqramlaşdırma ilə məşğul olmusunuzsa, bacarıqlarınızı növbəti səviyyəyə aparın.
+          description_teacher: Blok əsaslı proqramlaşdırma və ya mətndən istifadə edərək JavaScript-də öz proqramınızı yaradın. Əgər siz artıq bloklarla proqramlaşdırma ilə məşğul olmusunuzsa, bacarıqlarınızı növbəti səviyyəyə aparın.
+        oceans:
+          title: Okeanlar üçün AI
+          description_short: Süni intellekt və maşın öyrənməsinin dünya problemlərini həll etmək üçün necə istifadə oluna biləcəyini öyrənin.
+          description_student: Süni intellekt və maşın öyrənməsinin dünya problemlərini həll etmək üçün necə istifadə oluna biləcəyini öyrənin.
+          description_teacher: Süni intellekt və maşın öyrənməsinin dünya problemlərini həll etmək üçün necə istifadə oluna biləcəyini öyrənin.
+        express-2022:
+          title: Ekspres Kurs (2022)
+          description_short: 'Kompüter elmlərinə giriş: yaşlı tələbələr üçün ibtidai məktəb kurikulumumuzun ən yaxşılarını birləşdirir.'
+          description_student: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+          description_teacher: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+        frozen:
+          title: Anna və Elza ilə proqramlaşdır
+          description_short: Gəlin, buzun sehrini və gözəlliyini kəşf edən Anna və Elzaya qoşulmaq üçün proqramlaşdırmadan istifadə edək.
+          description_student: Gəlin, buzun sehrini və gözəlliyini kəşf edən Anna və Elzaya qoşulmaq üçün proqramlaşdırmadan istifadə edək. Buz üzərində sürüşərək siz qar dənəcikləri və naxışlar düzəldəcək, sonradan dostlarınızla bölüşə biləcəyiniz bir qış möcüzəsi quracaqsınız!
+          description_teacher: Gəlin, buzun sehrini və gözəlliyini kəşf edən Anna və Elzaya qoşulmaq üçün proqramlaşdırmadan istifadə edək. Buz üzərində sürüşərək siz qar dənəcikləri və naxışlar düzəldəcək, sonradan dostlarınızla bölüşə biləcəyiniz bir qış möcüzəsi quracaqsınız!
+        express-2023:
+          description_short: 'Kompüter elmlərinə giriş: yaşlı tələbələr üçün ibtidai məktəb kurikulumumuzun ən yaxşılarını birləşdirir.'
+          description_student: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+          description_teacher: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+        aquatic:
+          title: 'Minecraft: Voyage Aquatic'
+          description_short: Kodla sualtı dünyaları kəşf etmək və qurmaq üçün yaradıcılığınızdan və problem həll etmə bacarıqlarınızdan istifadə edin!
+          description_student: Minecraft is back with a brand new activity! Use your creativity and problem solving skills to explore and build underwater worlds with code.
+          description_teacher: Minecraft is back with a brand new activity! Use your creativity and problem solving skills to explore and build underwater worlds with code.
+        course4:
+          title: Kurs 4
+          description_short: Kurs 4 üçün şagirdlər artıq Kurs 2 və 3-ü keçmiş olmalıdırlar.
+          description_student: Kurs 4 , 2-ci və 3-cü kursları götürən şagirdlər üçün hazırlanmışdır.Hər problemdə mövzuları necə kombinasiya etmək lazım olduğunu öyrəndikcə,şagirdlər çətinliyi artırılmış məsələləri necə həll etməli olduqlarını öyrənəcəklər.Kursun sonunda,şagirdlər, for dövrləri və parametrli funksiyalar daxil olmaqla birdən çox bacarıqlarını nümayiş etdirmələrinə imkan verən proqramlar yaradacaqlar.4-8 -ci siniflər üçün tövsiyə olunandır.
+          description_teacher: Kurs 4 , 2-ci və 3-cü kursları götürən şagirdlər üçün hazırlanmışdır.Hər problemdə mövzuları necə kombinasiya etmək lazım olduğunu öyrəndikcə,şagirdlər çətinliyi artırılmış məsələləri necə həll etməli olduqlarını öyrənəcəklər.Kursun sonunda,şagirdlər, for dövrləri və parametrli funksiyalar daxil olmaqla birdən çox bacarıqlarını nümayiş etdirmələrinə imkan verən proqramlar yaradacaqlar.4-8 -ci siniflər üçün tövsiyə olunandır.
+        coursee-2021:
+          title: Kurs E (2021)
+          description_short: Sprite, iç-içə döngələr və funksiyaların əsaslarını öyrənin.
+          description_student: Alqoritmlər, hadisələr, dövrələr, şərtlər və funksiyalarla kodlamağa başlayın! Bu kursun sonunda dostlarınız və ailənizlə paylaşa biləcəyiniz oyun və ya rəsm dizayn edin və yaradın.
+          description_teacher: Dördüncü sinif şagirdləri üçün E Kursu yaratdıq. Kurs Sprite Lab proqramlaşdırma alətinə girişlə başlayır. Tələbələr onlayn təhlükəsizlik haqqında öyrəndiklərini gücləndirən əyləncəli, interaktiv layihələr etməyi öyrənəcəklər. Bu dərslərdən sonra tələbələr daha mürəkkəb kodlaşdırma ilə məşğul olacaqlar. Şagirdlər iç-içə döngələr, funksiyalar və şərtlər haqqında öyrənəcəklər. Kursun sonunda tələbələr çətin tapmacaları həll etmək üçün bu anlayışları birləşdirəcəklər. Kurs tələbələrin oyun və ya rəsm yaratdıqları açıq layihə ilə başa çatır.
+        csp5-virtual:
+          title: proqram, tətbiqi proqram, əlavə, proqram əlavəsi
+          description_short: əsaslı
+          description_student: proqramlaşdırma
+          description_teacher: proqramlaşdırma
+        flappy:
+          title: Qanadlı Kod
+          description_short: Öz Flappy oyununuzu yazın!
+          description_student: 10 dəqiqədən də az müddətə öz oyununuzu yazmaq istəyrisiniz? Qanadlı Kod dərsliyimizi sınayın!
+          description_teacher: 10 dəqiqədən də az müddətə öz oyununuzu yazmaq istəyrisiniz? Qanadlı Kod dərsliyimizi sınayın!
+        mc:
+          title: Minecraft Macəraçısı
+          description_short: Proqramlaşdırma ilə Maynkraft dünyasını kəşf edin
+          description_student: Kod bloklarından istifadə edərək Stiv və ya Aleksə bu Maynkraft dünyasında bir macəra yaşadın.
+          description_teacher: Kod bloklarından istifadə edərək Stiv və ya Aleksə bu Maynkraft dünyasında bir macəra yaşadın.
+        pre-express-2021:
+          title: Əvvəlcədən oxumaq üçün Express (2021)
+          description_short: qabaqcadan oxuyanlar
+          description_student: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+          description_teacher: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+        course3:
+          title: Kurs 3
+          description_short: Kurs 3 Kurs 2-nin davamıdır.
+          description_student: Kurs 3 artıq Kurs 2-ni keçmiş şagirdlər üçün hazırlanıb. Şagirdlər əvvəlki kurslarda təqdim olunmuş proqramlaşdırma mövzularını daha mürəkkəb məsələlərin çevik həlli üçün daha dərindən araşdıracaqlar. Bu kursun sonunda şagirdlər hamı ilə bölüşə biləcəkləri interaktiv əhvalat və oyunlar düzəldəcək. 4-5-ci siniflər üçün tövsiyyə olunur.
+          description_teacher: Kurs 3 artıq Kurs 2-ni keçmiş şagirdlər üçün hazırlanıb. Şagirdlər əvvəlki kurslarda təqdim olunmuş proqramlaşdırma mövzularını daha mürəkkəb məsələlərin çevik həlli üçün daha dərindən araşdıracaqlar. Bu kursun sonunda şagirdlər hamı ilə bölüşə biləcəkləri interaktiv əhvalat və oyunlar düzəldəcək. 4-5-ci siniflər üçün tövsiyyə olunur.
+        coursed-2021:
+          title: D Kursu (2021)
+          description_short: Şərti ifadələr haqqında məlumat əldə edin. Öz sənətinizi, oyunlarınızı və hətta rəqs partiyanızı yaradın.
+          description_student: Döngələr, şərtlər və hadisələr haqqında məlumat əldə edin. Kodlaşdırmadan başqa rəqəmsal vətəndaşlıq haqqında məlumat əldə edin.
+          description_teacher: Üçüncü sinif şagirdləri üçün D kursunu yaratdıq. Kurs əvvəlki kurslarda tapılan anlayışların, o cümlədən döngələr və hadisələrin nəzərdən keçirilməsi ilə başlayır. Daha sonra tələbələr alqoritmlər, iç-içə döngələr, while döngələri, şərtlər və s. haqqında anlayışlarını inkişaf etdirəcəklər.
+        courseb-2021:
+          title: Kurs B (2021)
+          description_short: qabaqcadan oxuyanlar
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: Birinci sinif şagirdlərini nəzərə alaraq B kursunu hazırladıq. B Kursundakı anlayışlar A Kursındakı anlayışlarla paralel olsa da, tələbələr daha mürəkkəb, bağlanmamış fəaliyyətləri öyrənirlər və daha çox müxtəlif bulmacalar üzərində işləyirlər. Tələbələr proqramlaşdırmanın əsaslarını, əməkdaşlıq üsullarını, araşdırma və tənqidi düşünmə bacarıqlarını, çətinliklər qarşısında əzmkarlıq və internet təhlükəsizliyini öyrənəcəklər. Bu kursun sonunda tələbələr Play Lab proqramlaşdırma mühitində oyunlar yaradırlar.
+        coursea-2021:
+          title: Kurs A (2021)
+          description_short: Ön-oxucular üçün kompüter elmlərinə giriş.
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: A kursu uşaq bağçası tələbələri də daxil olmaqla yeni başlayan oxucular üçün kompüter elmləri kurikulumu təklif edir. Tələbələr döngələr və hadisələr kimi əmrlərdən istifadə edərək proqramlaşdırmağı öyrənəcəklər. Bu kursda təqdim olunan dərslər həmçinin tələbələrə başqaları ilə mənalı əməkdaşlıq etməyi, müxtəlif problem həll etmə üsullarını araşdırmağı, çətin tapşırıqlar qarşısında israrlı olmağı və internet təhlükəsizliyi haqqında öyrənməyi öyrədir.
+        coursec-2021:
+          title: Kurs C (2021)
+          description_short: Kompüter elmlərinin əsaslarını öyrən və öz şəxsi rəsmlərini, hekayələrini və oyunlarını yarat.
+          description_student: Ardıcıllıq, döngələr və hadisələrlə proqramlar yaradın. Baş hərflərinizi binar hərflərə tərcümə edin, müxtəlif problemlərin həlli üsullarını araşdırın və kiber zorakılığa necə cavab verməyi öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın!
+          description_teacher: İkinci sinif şagirdləri üçün C Kursu hazırladıq. Tələbələr ardıcıllıq, döngələr və hadisələrlə proqramlar yaradacaqlar. Onlar problemin həlli üsullarını araşdıracaq və həm onlayn, həm də oflayn müsbət icmalar yaratmaq üçün strategiyalar hazırlayacaqlar. Kursun sonunda tələbələr paylaşa biləcəkləri interaktiv oyunlar yaradacaqlar.
+        course2:
+          title: Kurs 2
+          description_short: Kurs 2 oxumağı bacaran şagirdlər üçün hazırlanıb.
+          description_student: Kurs 2 oxumağı bacaran və heç bir ilkin proqramlaşdırma təcrübəsi olmayan şagirdlər üçün hazırlanıb. Bu kursda şagirdlər məsələləri həll etmək üçün proqramlar düzəldəcək və bölüşə biləcəkləri interaktiv oyun və ya əhvalatlar tərtib edəcəklər. 2-5-ci siniflər üçün tövsiyyə olunur.
+          description_teacher: Kurs 2 oxumağı bacaran və heç bir ilkin proqramlaşdırma təcrübəsi olmayan şagirdlər üçün hazırlanıb. Bu kursda şagirdlər məsələləri həll etmək üçün proqramlar düzəldəcək və bölüşə biləcəkləri interaktiv oyun və ya əhvalatlar tərtib edəcəklər. 2-5-ci siniflər üçün tövsiyyə olunur.
+        csd3-virtual:
+          title: Oyun Laboratoriyasına Öz-Təqdimat
+          description_short: " Game Laboratoriyasında animasiyalar, interaktiv sənət və oyunları proqramlaşdırmağı öyrənin."
+          description_student: Siz Game Lab-da animasiyalar, interaktiv incəsənət və oyunları proqramlaşdıracaqsınız. Sadə formalarla başlayın və kompüter alimlərinin gündəlik istifadə etdiyi eyni proqramlaşdırma konsepsiyalarından və dizayn prosesindən istifadə edərək daha mürəkkəb sprite əsaslı animasiyalar və oyunlar hazırlayın. Son layihədə fərdiləşdirilmiş, interaktiv proqram hazırlayacaqsınız.
+          description_teacher: Siz Game Lab-da animasiyalar, interaktiv incəsənət və oyunları proqramlaşdıracaqsınız. Sadə formalarla başlayın və kompüter alimlərinin gündəlik istifadə etdiyi eyni proqramlaşdırma konsepsiyalarından və dizayn prosesindən istifadə edərək daha mürəkkəb sprite əsaslı animasiyalar və oyunlar hazırlayın. Son layihədə fərdiləşdirilmiş, interaktiv proqram hazırlayacaqsınız.
+        interactive-games-animations-2024:
+          description_student: 3-cü bölmədə siz Game Lab-da animasiyalar, interaktiv incəsənət və oyunları proqramlaşdırarkən kodlaşdırma təcrübənizi inkişaf etdirəcəksiniz. Bölmə sadə formalarla başlayır və eyni proqramlaşdırma konsepsiyalarından və kompüter alimlərinin gündəlik istifadə etdiyi dizayn prosesindən istifadə edərək daha mürəkkəb sprite əsaslı oyunlar yaradır. Yekun layihədə siz fərdiləşdirilmiş, interaktiv proqram hazırlayacaqsınız.
+        course1:
+          title: Kurs 1
+          description_short: Kurs 1 oxumağı təzə öyrənənlər üçü hazırlarnıb.
+          description_student: Oxumağa yeni başlayanlar üçün Kurs 1 ilə başla. Tələbələr kompyuter proqramlarını düzəldərkən başqaları ilə əməkdaşlıq etmək, məsələləri həll etmək bacarıqlarını inkişaf etdirmək və çətin tapşırıqlardan keçməyi öyrənəcəklər. Bu kursu tamamladıqda, tələbələr qeyri standtart oyun yaxud hekayə düzəldib, onu paylaşa bilirlər. Birinci sinif / 6 yaşlı üşaqlar üçün tövsiyyə olunur.
+          description_teacher: Oxumağa yeni başlayanlar üçün Kurs 1 ilə başla. Tələbələr kompyuter proqramlarını düzəldərkən başqaları ilə əməkdaşlıq etmək, məsələləri həll etmək bacarıqlarını inkişaf etdirmək və çətin tapşırıqlardan keçməyi öyrənəcəklər. Bu kursu tamamladıqda, tələbələr qeyri standtart oyun yaxud hekayə düzəldib, onu paylaşa bilirlər. Birinci sinif / 6 yaşlı üşaqlar üçün tövsiyyə olunur.
+        coursef-2024:
+          description_short: Kompüter Elmlərinin Əsasları üzrə bütün anlayışları öyrənin və öz sənətinizi, hekayənizi və ya oyununuzu yaradın.
+          description_student: Sprite və dəyişənlərlə kodlaşdırmağı öyrənin, hesablama və internetin sosial təsirlərini müzakirə edin. Bu kursun sonunda dostlarınız və ailənizlə paylaşa biləcəyiniz bir layihə hazırlayın və yaradın.
+        pre-express-2024:
+          description_short: qabaqcadan oxuyanlar
+          description_student: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+          description_teacher: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+        20-hour:
+          title: İnformatikaya sürətləndirilmiş giriş kursu
+          description_short: Bu 20 saatlıq kurs informatika və proqramlaşdırmanın 2-4-cü kurslardakı əsas anlayışlarını təqdim edir.
+          description_student: Bu 20 saatlıq kurs informatikanın əsasları və proqramlaşdırmanın əsas anlayışlarını təqdim edir. Kurs K-8 yaş qrupunda (12-13 yaşlılar) olan siniflərdə istifadə olunmaq üçün hazırlanıb, lakin öyrənmək hər yaşda əyləncəlidir.
+          description_teacher: Bu 20 saatlıq kurs informatikanın əsasları və proqramlaşdırmanın əsas anlayışlarını təqdim edir. Kurs K-8 yaş qrupunda (12-13 yaşlılar) olan siniflərdə istifadə olunmaq üçün hazırlanıb, lakin öyrənmək hər yaşda əyləncəlidir.
+        coursee-2024:
+          description_short: Sprite, iç-içə döngələr və funksiyaların əsaslarını öyrənin.
+          description_student: Alqoritmlər, hadisələr, dövrələr, şərtlər və funksiyalarla kodlamağa başlayın! Bu kursun sonunda dostlarınız və ailənizlə paylaşa biləcəyiniz oyun və ya rəsm dizayn edin və yaradın.
+        express-2021:
+          title: Ekspres Kurs (2021)
+          description_short: 'Kompüter elmlərinə giriş: yaşlı tələbələr üçün ibtidai məktəb kurikulumumuzun ən yaxşılarını birləşdirir.'
+          description_student: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+          description_teacher: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+        coursec-2024:
+          description_short: Kompüter elmlərinin əsaslarını öyrən və öz şəxsi rəsmlərini, hekayələrini və oyunlarını yarat.
+          description_student: Ardıcıllıq, döngələr və hadisələrlə proqramlar yaradın. Baş hərflərinizi binar hərflərə tərcümə edin, müxtəlif problemlərin həlli üsullarını araşdırın və kiber zorakılığa necə cavab verməyi öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın!
+        courseb-2024:
+          description_short: qabaqcadan oxuyanlar
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+        coursed-2024:
+          description_short: Şərti ifadələr haqqında məlumat əldə edin. Öz sənətinizi, oyunlarınızı və hətta rəqs partiyanızı yaradın.
+          description_student: Döngələr, şərtlər və hadisələr haqqında məlumat əldə edin. Kodlaşdırmadan başqa rəqəmsal vətəndaşlıq haqqında məlumat əldə edin.
+        coursea-2024:
+          description_short: Ön-oxucular üçün kompüter elmlərinə giriş.
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+        express-2024:
+          description_short: 'Kompüter elmlərinə giriş: yaşlı tələbələr üçün ibtidai məktəb kurikulumumuzun ən yaxşılarını birləşdirir.'
+          description_student: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+          description_teacher: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+        hourofcode:
+          title: Ənənəvi labirint
+          description_short: İnformatikanın əsaslarını əyləncəli personajlarla birlikdə öyrənməyə cəhd edin!
+          description_student: Əsəbi quşlar, Bitkilər və Zombilər və Buz dövründən Scrat personajı ilə kompüter elmlərinin əsas anlayışlarında özünüzü sınayın!
+          description_teacher: Əsəbi quşlar, Bitkilər və Zombilər və Buz dövründən Scrat personajı ilə kompüter elmlərinin əsas anlayışlarında özünüzü sınayın!
+        coursea-2018:
+          title: A Kursu (2018)
+          description_short: Ön-oxucular üçün kompüter elmlərinə giriş.
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+        coursee-2018:
+          title: E Kursu (2018)
+          description_short: C & D Kurslarında konsepsiyaları nəzərdən keçirin, sonra öyrənmə funksiyaları ilə irəli gedin.
+          description_student: Alqoritmlər, döngələr, şərtlər və hadisələrlə kodlamağa başlayın və sonra funksiyalara keçin. Bu kursun ikinci hissəsində dostlarınız və ailənizlə paylaşa biləcəyiniz bir baş daşı layihəsi hazırlayın və yaradın.
+          description_teacher: Alqoritmlər, döngələr, şərtlər və hadisələrlə kodlamağa başlayın və sonra funksiyalara keçin. Bu kursun ikinci hissəsində dostlarınız və ailənizlə paylaşa biləcəyiniz bir baş daşı layihəsi hazırlayın və yaradın.
+        coursed-2018:
+          title: D Kursu (2018)
+          description_short: rəsm
+          description_student: Şagirdlər iç-içə döngələr, halbuki döngələr, şərtlər və hadisələr haqqında anlayışlarını inkişaf etdirirlər. Kodlaşdırmadan başqa, tələbələr rəqəmsal vətəndaşlıq haqqında məlumat əldə edirlər.
+          description_teacher: Şagirdlər iç-içə döngələr, halbuki döngələr, şərtlər və hadisələr haqqında anlayışlarını inkişaf etdirirlər. Kodlaşdırmadan başqa, tələbələr rəqəmsal vətəndaşlıq haqqında məlumat əldə edirlər.
+        coursef-2019:
+          title: F Kursu (2019)
+          description_short: Kompüter Elmlərinin Əsasları üzrə bütün anlayışları öyrənin və öz sənətinizi, hekayənizi və ya oyununuzu yaradın.
+          description_student: Müxtəlif növ döngələrdən, hadisələrdən, funksiyalardan və şərtlərdən istifadə etməyi öyrənin. Müxtəlif problemlərin həlli üsullarını araşdırın və hesablama və internetin cəmiyyətə təsirlərini müzakirə edin. Bu kursun ikinci hissəsində dostlarınız və ailənizlə paylaşa biləcəyiniz bir baş daşı layihəsi hazırlayın və yaradın.
+          description_teacher: Müxtəlif növ döngələrdən, hadisələrdən, funksiyalardan və şərtlərdən istifadə etməyi öyrənin. Müxtəlif problemlərin həlli üsullarını araşdırın və hesablama və internetin cəmiyyətə təsirlərini müzakirə edin. Bu kursun ikinci hissəsində dostlarınız və ailənizlə paylaşa biləcəyiniz bir baş daşı layihəsi hazırlayın və yaradın.
+        courseb-2019:
+          title: B Kursu (2019)
+          description_short: qabaqcadan oxuyanlar
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+        coursec-2019:
+          title: C Kursu (2019)
+          description_short: Kompüter elmlərinin əsaslarını öyrən və öz şəxsi rəsmlərini, hekayələrini və oyunlarını yarat.
+          description_student: Ardıcıllıq, döngələr və hadisələrlə proqramlar yaradın. Baş hərflərinizi binar hərflərə tərcümə edin, müxtəlif problemlərin həlli üsullarını araşdırın və kiber zorakılığa necə cavab verməyi öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın!
+          description_teacher: Ardıcıllıq, döngələr və hadisələrlə proqramlar yaradın. Baş hərflərinizi binar hərflərə tərcümə edin, müxtəlif problemlərin həlli üsullarını araşdırın və kiber zorakılığa necə cavab verməyi öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın!
+        coursee-2019:
+          title: E Kursu (2019)
+          description_short: C & D Kurslarında konsepsiyaları nəzərdən keçirin, sonra öyrənmə funksiyaları ilə irəli gedin.
+          description_student: Alqoritmlər, döngələr, şərtlər və hadisələrlə kodlamağa başlayın və sonra funksiyalara keçin. Bu kursun ikinci hissəsində dostlarınız və ailənizlə paylaşa biləcəyiniz bir baş daşı layihəsi hazırlayın və yaradın.
+          description_teacher: Alqoritmlər, döngələr, şərtlər və hadisələrlə kodlamağa başlayın və sonra funksiyalara keçin. Bu kursun ikinci hissəsində dostlarınız və ailənizlə paylaşa biləcəyiniz bir baş daşı layihəsi hazırlayın və yaradın.
+        coursef-2018:
+          title: F Kursu (2018)
+          description_short: Kompüter Elmlərinin Əsasları üzrə bütün anlayışları öyrənin və öz sənətinizi, hekayənizi və ya oyununuzu yaradın.
+          description_student: Müxtəlif növ döngələrdən, hadisələrdən, funksiyalardan və şərtlərdən istifadə etməyi öyrənin. Müxtəlif problemlərin həlli üsullarını araşdırın və hesablama və internetin cəmiyyətə təsirlərini müzakirə edin. Bu kursun ikinci hissəsində dostlarınız və ailənizlə paylaşa biləcəyiniz bir baş daşı layihəsi hazırlayın və yaradın.
+          description_teacher: Müxtəlif növ döngələrdən, hadisələrdən, funksiyalardan və şərtlərdən istifadə etməyi öyrənin. Müxtəlif problemlərin həlli üsullarını araşdırın və hesablama və internetin cəmiyyətə təsirlərini müzakirə edin. Bu kursun ikinci hissəsində dostlarınız və ailənizlə paylaşa biləcəyiniz bir baş daşı layihəsi hazırlayın və yaradın.
+        coursec-2018:
+          title: C Kursu (2018)
+          description_short: Kompüter elmlərinin əsaslarını öyrən və öz şəxsi rəsmlərini, hekayələrini və oyunlarını yarat.
+          description_student: Ardıcıllıq, döngələr və hadisələrlə proqramlar yaradın. Baş hərflərinizi binar hərflərə tərcümə edin, müxtəlif problemlərin həlli üsullarını araşdırın və kiber zorakılığa necə cavab verməyi öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın!
+          description_teacher: Ardıcıllıq, döngələr və hadisələrlə proqramlar yaradın. Baş hərflərinizi binar hərflərə tərcümə edin, müxtəlif problemlərin həlli üsullarını araşdırın və kiber zorakılığa necə cavab verməyi öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın!
+        coursed-2019:
+          title: D Kursu (2019)
+          description_short: Şərti ifadələr haqqında məlumat əldə edin. Öz sənətinizi, oyunlarınızı və hətta rəqs partiyanızı yaradın.
+          description_student: Şagirdlər döngələr, şərtlər və hadisələr haqqında anlayışlarını inkişaf etdirirlər. Kodlaşdırmadan əlavə, tələbələr rəqəmsal vətəndaşlıq haqqında məlumat əldə edirlər.
+          description_teacher: Şagirdlər döngələr, şərtlər və hadisələr haqqında anlayışlarını inkişaf etdirirlər. Kodlaşdırmadan əlavə, tələbələr rəqəmsal vətəndaşlıq haqqında məlumat əldə edirlər.
+        coursef-2020:
+          title: F Kursu (2020)
+          description_short: Kompüter Elmlərinin Əsasları üzrə bütün anlayışları öyrənin və öz sənətinizi, hekayənizi və ya oyununuzu yaradın.
+          description_student: Müxtəlif növ döngələrdən, hadisələrdən, funksiyalardan və şərtlərdən istifadə etməyi öyrənin. Müxtəlif problemlərin həlli üsullarını araşdırın və hesablama və internetin cəmiyyətə təsirlərini müzakirə edin. Bu kursun ikinci hissəsində dostlarınız və ailənizlə paylaşa biləcəyiniz bir baş daşı layihəsi hazırlayın və yaradın.
+          description_teacher: Müxtəlif növ döngələrdən, hadisələrdən, funksiyalardan və şərtlərdən istifadə etməyi öyrənin. Müxtəlif problemlərin həlli üsullarını araşdırın və hesablama və internetin cəmiyyətə təsirlərini müzakirə edin. Bu kursun ikinci hissəsində dostlarınız və ailənizlə paylaşa biləcəyiniz bir baş daşı layihəsi hazırlayın və yaradın.
+        courseb-2018:
+          title: B Kursu (2018)
+          description_short: qabaqcadan oxuyanlar
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+        coursea-2019:
+          title: A Kursu (2019)
+          description_short: Ön-oxucular üçün kompüter elmlərinə giriş.
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+        coursee-2020:
+          title: E Kursu (2020)
+          description_short: C & D Kurslarında konsepsiyaları nəzərdən keçirin, sonra öyrənmə funksiyaları ilə irəli gedin.
+          description_student: Alqoritmlər, döngələr, şərtlər və hadisələrlə kodlamağa başlayın və sonra funksiyalara keçin. Bu kursun ikinci hissəsində dostlarınız və ailənizlə paylaşa biləcəyiniz bir baş daşı layihəsi hazırlayın və yaradın.
+          description_teacher: Alqoritmlər, döngələr, şərtlər və hadisələrlə kodlamağa başlayın və sonra funksiyalara keçin. Bu kursun ikinci hissəsində dostlarınız və ailənizlə paylaşa biləcəyiniz bir baş daşı layihəsi hazırlayın və yaradın.
+        coursed-2020:
+          title: D Kursu (2020)
+          description_short: Şərti ifadələr haqqında məlumat əldə edin. Öz sənətinizi, oyunlarınızı və hətta rəqs partiyanızı yaradın.
+          description_student: Şagirdlər döngələr, şərtlər və hadisələr haqqında anlayışlarını inkişaf etdirirlər. Kodlaşdırmadan əlavə, tələbələr rəqəmsal vətəndaşlıq haqqında məlumat əldə edirlər.
+          description_teacher: Şagirdlər döngələr, şərtlər və hadisələr haqqında anlayışlarını inkişaf etdirirlər. Kodlaşdırmadan əlavə, tələbələr rəqəmsal vətəndaşlıq haqqında məlumat əldə edirlər.
+        coursea-2017:
+          title: A Kursu
+          description_short: Ön-oxucular üçün kompüter elmlərinə giriş.
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+        coursee-2017:
+          title: E Kursu
+          description_short: C & D Kursunda tez anlayışları əhatə edin və sonra funksiyalarla irəli gedin.
+          description_student: Alqoritmlər, döngələr, şərtlər və hadisələrlə kodlamağa başlayın və sonra funksiyalara keçin. Bu kursun ikinci hissəsində dostlarınız və ailənizlə paylaşa biləcəyiniz bir baş daşı layihəsi hazırlayın və yaradın.
+          description_teacher: Alqoritmlər, döngələr, şərtlər və hadisələrlə kodlamağa başlayın və sonra funksiyalara keçin. Bu kursun ikinci hissəsində dostlarınız və ailənizlə paylaşa biləcəyiniz bir baş daşı layihəsi hazırlayın və yaradın.
+        coursef-2022:
+          title: F kursu (2022)
+          description_short: Kompüter Elmlərinin Əsasları üzrə bütün anlayışları öyrənin və öz sənətinizi, hekayənizi və ya oyununuzu yaradın.
+          description_student: Sprite və dəyişənlərlə kodlaşdırmağı öyrənin, hesablama və internetin sosial təsirlərini müzakirə edin. Bu kursun sonunda dostlarınız və ailənizlə paylaşa biləcəyiniz bir layihə hazırlayın və yaradın.
+          description_teacher: Beşinci sinif şagirdləri üçün F Kursu yaratdıq. Kurs istifadəçilərin istifadə etdikləri proqramlarda necə seçim etdiklərinə baxmaqla başlayır. Tələbələr daha sonra istifadəçi üçün seçimlər təklif edən müxtəlif Sprite Lab proqramları hazırlamağı öyrənirlər. Kursun sonrakı dərslərində tələbələr müxtəlif kontekstlərdə dəyişənlər haqqında məlumat əldə edəcəklər. Bu kurs boyu tələbələrə daha çox muxtariyyət və daha çox seçim verilir. Kursun sonunda tələbələr dostları və ailələri ilə bölüşmək üçün interaktiv layihələr yaradacaqlar.
+        courseb-2017:
+          title: B Kursu
+          description_short: Əvvəlcədən oxuyanlar üçün kompüter elmlərinə giriş. (A kursuna bənzəyir, lakin yaşlı tələbələr üçün daha çox müxtəlifdir.)
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+        coursec-2017:
+          title: C Kursu
+          description_short: Kompüter elmlərinin əsaslarını öyrən və öz şəxsi rəsmlərini, hekayələrini və oyunlarını yarat.
+          description_student: Ardıcıllıq, döngələr və hadisələrlə proqramlar yaradın. Baş hərflərinizi binar hərflərə tərcümə edin, müxtəlif problemlərin həlli üsullarını araşdırın və kiber zorakılığa necə cavab verməyi öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın!
+          description_teacher: Ardıcıllıq, döngələr və hadisələrlə proqramlar yaradın. Baş hərflərinizi binar hərflərə tərcümə edin, müxtəlif problemlərin həlli üsullarını araşdırın və kiber zorakılığa necə cavab verməyi öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın!
+        coursed-2017:
+          title: D Kursu
+          description_short: C Kursundan anlayışları sürətlə əhatə edin, sonra alqoritmlər, iç-içə döngələr, şərtlər və s. ilə daha da irəli gedin.
+          description_student: Alqoritmlər, yuvalı döngələr, döngələr, şərtlər və hadisələr daxil olmaqla yeni kodlaşdırma anlayışlarını öyrənin. Paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaratmadan əvvəl rəqəmsal vətəndaşlığa giriş əldə edin.
+          description_teacher: Alqoritmlər, yuvalı döngələr, döngələr, şərtlər və hadisələr daxil olmaqla yeni kodlaşdırma anlayışlarını öyrənin. Paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaratmadan əvvəl rəqəmsal vətəndaşlığa giriş əldə edin.
+        courseb-2022:
+          title: B kursu (2022)
+          description_short: qabaqcadan oxuyanlar
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: Birinci sinif şagirdlərini nəzərə alaraq B kursunu hazırladıq. B Kursundakı anlayışlar A Kursındakı anlayışlarla paralel olsa da, tələbələr daha mürəkkəb, bağlanmamış fəaliyyətləri öyrənirlər və daha çox müxtəlif bulmacalar üzərində işləyirlər. Tələbələr proqramlaşdırmanın əsaslarını, əməkdaşlıq üsullarını, araşdırma və tənqidi düşünmə bacarıqlarını, çətinliklər qarşısında əzmkarlıq və internet təhlükəsizliyini öyrənəcəklər. Bu kursun sonunda tələbələr Play Lab proqramlaşdırma mühitində oyunlar yaradırlar.
+        courseb-2020:
+          title: B Kursu (2020)
+          description_short: qabaqcadan oxuyanlar
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+        coursec-2020:
+          title: C Kursu (2020)
+          description_short: Kompüter elmlərinin əsaslarını öyrən və öz şəxsi rəsmlərini, hekayələrini və oyunlarını yarat.
+          description_student: Ardıcıllıq, döngələr və hadisələrlə proqramlar yaradın. Baş hərflərinizi binar hərflərə tərcümə edin, müxtəlif problemlərin həlli üsullarını araşdırın və kiber zorakılığa necə cavab verməyi öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın!
+          description_teacher: Ardıcıllıq, döngələr və hadisələrlə proqramlar yaradın. Baş hərflərinizi binar hərflərə tərcümə edin, müxtəlif problemlərin həlli üsullarını araşdırın və kiber zorakılığa necə cavab verməyi öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın!
+        coursee-2022:
+          title: E kursu (2022)
+          description_short: Sprite, iç-içə döngələr və funksiyaların əsaslarını öyrənin.
+          description_student: Alqoritmlər, hadisələr, dövrələr, şərtlər və funksiyalarla kodlamağa başlayın! Bu kursun sonunda dostlarınız və ailənizlə paylaşa biləcəyiniz oyun və ya rəsm dizayn edin və yaradın.
+          description_teacher: Dördüncü sinif şagirdləri üçün E Kursu yaratdıq. Kurs Sprite Lab proqramlaşdırma alətinə girişlə başlayır. Tələbələr onlayn təhlükəsizlik haqqında öyrəndiklərini gücləndirən əyləncəli, interaktiv layihələr etməyi öyrənəcəklər. Bu dərslərdən sonra tələbələr daha mürəkkəb kodlaşdırma ilə məşğul olacaqlar. Şagirdlər iç-içə döngələr, funksiyalar və şərtlər haqqında öyrənəcəklər. Kursun sonunda tələbələr çətin tapmacaları həll etmək üçün bu anlayışları birləşdirəcəklər. Kurs tələbələrin oyun və ya rəsm yaratdıqları açıq layihə ilə başa çatır.
+        coursec-2022:
+          title: C kursu (2022)
+          description_short: Kompüter elmlərinin əsaslarını öyrən və öz şəxsi rəsmlərini, hekayələrini və oyunlarını yarat.
+          description_student: Ardıcıllıq, döngələr və hadisələrlə proqramlar yaradın. Baş hərflərinizi binar hərflərə tərcümə edin, müxtəlif problemlərin həlli üsullarını araşdırın və kiber zorakılığa necə cavab verməyi öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın!
+          description_teacher: İkinci sinif şagirdləri üçün C Kursu hazırladıq. Tələbələr ardıcıllıq, döngələr və hadisələrlə proqramlar yaradacaqlar. Onlar problemin həlli üsullarını araşdıracaq və həm onlayn, həm də oflayn müsbət icmalar yaratmaq üçün strategiyalar hazırlayacaqlar. Kursun sonunda tələbələr paylaşa biləcəkləri interaktiv oyunlar yaradacaqlar.
+        coursea-2020:
+          title: A Kursu (2020)
+          description_short: Ön-oxucular üçün kompüter elmlərinə giriş.
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+        course-e-2018:
+          title: Kurs E 2018 (Köhnəlmiş!)
+        course-f-2018:
+          title: Kurs F 2018 (Köhnəlmiş)
+        coursef-2022-pilot:
+          title: F kursu (2022)
+          description_short: Kompüter Elmlərinin Əsasları üzrə bütün anlayışları öyrənin və öz sənətinizi, hekayənizi və ya oyununuzu yaradın.
+          description_student: Sprite və dəyişənlərlə kodlaşdırmağı öyrənin, hesablama və internetin sosial təsirlərini müzakirə edin. Bu kursun sonunda dostlarınız və ailənizlə paylaşa biləcəyiniz bir layihə hazırlayın və yaradın.
+        musiclab-pilot:
+          title: Musiqi laboratoriyası
+          description_short: Paylaşmaq və ya ifa etmək üçün mahnının öz versiyasını kodlayın!
+          description_student: Paylaşmaq və ya ifa etmək üçün mahnının öz versiyasını kodlayın!
+          description_teacher: Paylaşmaq və ya ifa etmək üçün mahnının öz versiyasını kodlayın!
+        pre-express-2017:
+          title: Öncədən Oxucu Ekspres Kursu
+          description_short: qabaqcadan oxuyanlar
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+        pre-express-2018:
+          title: Reader Express (2018)
+          description_short: qabaqcadan oxuyanlar
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+        pre-express-2020:
+          title: Reader Express (2020)
+          description_short: qabaqcadan oxuyanlar
+          description_student: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+          description_teacher: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+        express-2017:
+          title: Ekspress Kursu
+          description_short: 'Kompüter elmlərinə giriş: yaşlı tələbələr üçün ibtidai məktəb kurikulumumuzun ən yaxşılarını birləşdirir.'
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+        express-2018:
+          title: Ekspress Kursu
+          description_short: 'Kompüter elmlərinə giriş: yaşlı tələbələr üçün ibtidai məktəb kurikulumumuzun ən yaxşılarını birləşdirir.'
+          description_student: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+          description_teacher: Kompüter elminin və internet təhlükəsizliyinin əsaslarını öyrənin. Kursun sonunda paylaşa biləcəyiniz öz oyununuzu və ya hekayənizi yaradın.
+        pre-express-2022:
+          description_short: qabaqcadan oxuyanlar
+          description_student: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+          description_teacher: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+        pre-express-2019:
+          title: Əvvəlcədən oxumaq üçün Express (2019)
+          description_short: qabaqcadan oxuyanlar
+          description_student: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+          description_teacher: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+        express-2020:
+          title: Ekspress Kurs (2020)
+          description_short: 'Kompüter elmlərinə giriş: yaşlı tələbələr üçün ibtidai məktəb kurikulumumuzun ən yaxşılarını birləşdirir.'
+          description_student: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+          description_teacher: Aşağıdakı dərsləri öz sürətinizlə sınayaraq kompüter elmini öyrənin! Kompüter proqramları yaratmağı, problem həll etmə bacarıqlarını inkişaf etdirməyi və əyləncəli tapşırıqlarla işləməyi öyrənin! Dostlar, ailə və müəllimlərlə bölüşmək üçün oyunlar və yaradıcı layihələr hazırlayın.
+        self-paced-pl-csd-2025:
+          title: öz templi-pl-csd-2021
+        self-paced-pl-csd-unit2-2025:
+          title: Veb İnkişafının Tədris
+        self-paced-pl-csd-unit5-2025:
+          title: Tədris Məlumatları və Cəmiyyət
+        self-paced-pl-aiml-2025:
+          title: AI və Maşın Öyrənməsinin tədrisi
+        self-paced-pl-k5-2025:
+          description_short: Code.org-un Kompüter Elmlərinin Əsaslarına başlamaq üçün pulsuz onlayn pedaqoq kursuna xoş gəlmisiniz!
+          description_student: Code.org-un CS Fundamentals üçün pulsuz onlayn pedaqoq kursuna xoş gəlmisiniz!
+        coursea-2025:
+          title: A Kursu
+        courseb-2025:
+          title: B Kursu
+        coursec-2025:
+          title: C Kursu
+        coursed-2025:
+          title: D Kursu
+        coursee-2025:
+          title: E Kursu
+        coursef-2025:
+          title: F Kursu
+        express-2025:
+          title: ifadə
+        teaching-csd-unit2-2025:
+          title: Veb İnkişafının Tədris
+        teaching-csd-unit5-2025:
+          title: Tədris Məlumatları və Cəmiyyət
+        teaching-csd-aiml-2025:
+          title: AI və Maşın Öyrənməsinin tədrisi
+        cybersecurity-and-global-impacts-2025:
+          title: Kibertəhlükəsizlik və Qlobal Təsirlər
+        teaching-csf-2025:
+          description_student: Code.org-un CS Fundamentals üçün pulsuz onlayn pedaqoq kursuna xoş gəlmisiniz!
+          description_teacher: Code.org-un CS Fundamentals üçün pulsuz onlayn pedaqoq kursuna xoş gəlmisiniz!
+        problem-solving-computing-2025:
+          description_student: Problemlərin həlli və hesablama, problemlərin həlli üçün daha geniş axtarış çərçivəsində qurulduğu kimi, kompüter elmləri sahəsinə yüksək interaktiv və birgə girişdir. Bir sıra tapmacalar, problemlər və real dünya ssenarilərini həll etmək üçün problem həlli prosesindən istifadə edərək məşq edəcəksiniz. Sonra, kompüterlərin insanlara problemləri həll etməyə kömək etmək üçün məlumatları necə daxil etdiyini, çıxardığını, saxladığını və emal etdiyini öyrənəcəksiniz. Bölmə, seçdiyiniz problemi həll etməyə kömək edən bir proqram hazırladığınız bir layihə ilə yekunlaşır.
+        interactive-games-animations-2025:
+          description_student: 3-cü bölmədə siz Game Lab-da animasiyalar, interaktiv incəsənət və oyunları proqramlaşdırarkən kodlaşdırma təcrübənizi inkişaf etdirəcəksiniz. Bölmə sadə formalarla başlayır və eyni proqramlaşdırma konsepsiyalarından və kompüter alimlərinin gündəlik istifadə etdiyi dizayn prosesindən istifadə edərək daha mürəkkəb sprite əsaslı oyunlar yaradır. Yekun layihədə siz fərdiləşdirilmiş, interaktiv proqram hazırlayacaqsınız.
+        design-process-2025:
+          description_teacher: rəy
+        data-society-2025:
+          description_short: İnsanların məlumat problemlərini həll etmək üçün kompüterlərdən necə istifadə etdiyini öyrənin.
+          description_student: Bu bölmə problemlərin həllində məlumatların əhəmiyyətindən bəhs edir və kompüterlərin bu prosesdə necə kömək edə biləcəyini vurğulayır. Birinci fəsil kompüterdə məlumatı təmsil etmək üçün istifadə edilən müxtəlif sistemləri və onlardan istifadə zamanı yaranan çətinlikləri və mübadilələri araşdırır. İkinci fəsildə siz məlumat kolleksiyalarının problemlərin həlli üçün necə istifadə edildiyini və kompüterlərin bu prosesin addımlarını avtomatlaşdırmağa necə kömək etdiyini öyrənəcəksiniz. Fəsil məlumat probleminin həlli prosesinin seçdiyiniz sahəyə necə tətbiq oluna biləcəyini nəzərdən keçirməklə yekunlaşır.
+        devices-2025:
+          description_student: aparat
+        csp3-research-mxghyt:
+          title: CSP Bölməsi 3 - Proqramlaşdırmaya Giriş (alt məqsədlər)
+          description_short: JavaScript-də proqramlaşdırmanın əsaslarını klassik tısbağa çəkilişindən istifadə edərək üst-üstə dizayn üsulu ilə öyrənin.
+          description_student: Bu bölmə zəngin, interaktiv proqramlar yaratmaq qabiliyyətini açan kompüter proqramlaşdırmasının əsas konsepsiyalarını təqdim edir. Bu kurs proqramlaşdırma dili kimi JavaScript-dən və proqramlar yaratmaq üçün proqramlaşdırma mühiti kimi App Lab-dan istifadə edir, lakin bu dərslərdə öyrənilən anlayışlar bütün proqramlaşdırma dilləri və alətlərini əhatə edir.
+          description_teacher: Bu bölmə zəngin, interaktiv proqramlar yaratmaq qabiliyyətini açan kompüter proqramlaşdırmasının əsas konsepsiyalarını təqdim edir. Bu kurs proqramlaşdırma dili kimi JavaScript-dən və proqramlar yaratmaq üçün proqramlaşdırma mühiti kimi App Lab-dan istifadə edir, lakin bu dərslərdə öyrənilən anlayışlar bütün proqramlaşdırma dilləri və alətlərini əhatə edir.
+        sb-chardev-v1:
+          title: Story Board Character Development
+    resources:
+      curriculum/csd/2017:
+        name: Kurikulum
+      teacher_forum_6/csd/2017:
+        name: Müəllim Forumu
+      curriculum/csd/2018:
+        name: Kurikulum
+      teacher_forum_6/csd/2018:
+        name: Müəllim Forumu
+      curriculum/csd/2019:
+        name: Kurikulum
+      teacher_forum/csd/2019:
+        name: Müəllim Forumu
+      curriculum/csd/2020:
+        name: Kurikulum
+      teacher_forum/csd/2020:
+        name: Müəllim Forumu
+      all_resources_1/csd/2021:
+        name: Bütün Resurslar
+      all_standards_1/csd/2021:
+        name: Bütün Standartlar
+      all_vocabulary_1/csd/2021:
+        name: Bütün Lüğət
+      all_resources_7/csd/2022:
+        name: Bütün Resurslar
+      all_standards_7/csd/2022:
+        name: Bütün Standartlar
+      all_vocabulary_7/csd/2022:
+        name: Bütün Lüğət
+      all_resources_2/csd/2023:
+        name: Bütün Resurslar
+      all_standards_2/csd/2023:
+        name: Bütün Standartlar
+      all_vocabulary_2/csd/2023:
+        name: Bütün Lüğət
+      csd_syllabus/csd/2023:
+        name: CSD Tədris proqramı
+      all_resources_8/csd/2024:
+        name: Bütün Resurslar
+      all_standards_8/csd/2024:
+        name: Bütün Standartlar
+      all_vocabulary_8/csd/2024:
+        name: Bütün Lüğət
+      csd_syllabus/csd/2024:
+        name: CSD Tədris proqramı
+      all_resources_8/csd/2025:
+        name: Bütün Resurslar
+      all_standards_8/csd/2025:
+        name: Bütün Standartlar
+      all_vocabulary_8/csd/2025:
+        name: Bütün Lüğət
+      csd_syllabus/csd/2025:
+        name: CSD Tədris proqramı

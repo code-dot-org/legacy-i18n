@@ -1,0 +1,993 @@
+---
+pt:
+  data:
+    course:
+      name:
+        csp-2017:
+          assignment_family_title: Princípios da Ciência de Computação
+          title: Princípios da Ciência de Computação ('17-'18)
+          version_title: "'17-'18"
+          description_student: No outono de 2016, o College Board lançou o seu curso AP® mais recente, Princípios da Ciência de Computação AP. Este curso introduz aos estudantes os conceitos fundamentais da ciência de computação e desafia-los a explorarem como a computação e a tecnologia podem impactar o mundo. O Programa AP projetou o Princípios da Ciência de Computação AP com o objetivo de criar líderes em campos da ciência de computação e atrair e envolver aqueles que são tradicionalmente sub-representados com ferramentas essenciais de computação e oportunidades multidisciplinares.
+          description_teacher: No outono de 2016, o College Board lançou o seu curso AP® mais recente, Princípios da Ciência de Computação AP. Este curso introduz aos estudantes os conceitos fundamentais da ciência de computação e desafia-los a explorarem como a computação e a tecnologia podem impactar o mundo. O Programa AP projetou o Princípios da Ciência de Computação AP com o objetivo de criar líderes em campos da ciência de computação e atrair e envolver aqueles que são tradicionalmente sub-representados com ferramentas essenciais de computação e oportunidades multidisciplinares.
+          description_short: Aprende os conceitos fundamentais da ciência de computação.
+        csd-2017:
+          assignment_family_title: Descobertas da Ciência de Computação
+          title: Descobertas da Ciência de Computação ('17-'18)
+          version_title: "'17-'18"
+          description_student: O Descobertas da Ciência de Computação (Descobertas CS) é um curso introdutório da ciência de computação que fortalece os estudantes a criarem artefactos autênticos e a envolverem-se com a ciência de computação como um meio para a criatividade, comunicação, solucionamento de problema e diversão.
+          description_teacher: O Descobertas da Ciência de Computação (Descobertas CS) é um curso introdutório da ciência de computação que fortalece os estudantes a criarem artefactos autênticos e a envolverem-se com a ciência de computação como um meio para a criatividade, comunicação, solucionamento de problema e diversão.
+          description_short: Um curso introdutório da ciência de computação que fortalece os estudantes a criarem artefactos autênticos.
+        allthethingscourse:
+          title: cursodetodasascoisas
+          description_short: Isto é um curso para todasascoisas
+          description_student: Isto é um curso para todasascoisas e que possui uma descrição mais longa para os estudantes
+          description_teacher: Isto é um curso para todasascoisas e que possui uma descrição mais longa para os professores
+        csd-2018:
+          assignment_family_title: Descobertas da Ciência de Computação
+          title: Descobertas da Ciência de Computação ('18-'19)
+          version_title: "'18-'19"
+          description_short: Um curso introdutório da ciência de computação que fortalece os estudantes a criarem artefactos autênticos.
+          description_student: O Descobertas da Ciência de Computação (Descobertas CS) é um curso introdutório da ciência de computação que fortalece os estudantes a criarem artefactos autênticos e a envolverem-se com a ciência de computação como um meio para a criatividade, comunicação, solucionamento de problema e diversão.
+          description_teacher: O Descobertas da Ciência de Computação (Descobertas CS) é um curso introdutório da ciência de computação que fortalece os estudantes a criarem artefactos autênticos e a envolverem-se com a ciência de computação como um meio para a criatividade, comunicação, solucionamento de problema e diversão.
+        csp-2018:
+          assignment_family_title: Princípios da Ciência de Computação
+          title: Princípios da Ciência de Computação ('18-'19)
+          version_title: "'18-'19"
+          description_short: Aprende os conceitos fundamentais da ciência de computação.
+          description_student: No outono de 2016, o College Board lançou o seu curso AP® mais recente, Princípios da Ciência de Computação AP. Este curso introduz aos estudantes os conceitos fundamentais da ciência de computação e desafia-los a explorarem como a computação e a tecnologia podem impactar o mundo. O Programa AP projetou o Princípios da Ciência de Computação AP com o objetivo de criar líderes em campos da ciência de computação e atrair e envolver aqueles que são tradicionalmente sub-representados com ferramentas essenciais de computação e oportunidades multidisciplinares.
+          description_teacher: No outono de 2016, o College Board lançou o seu curso AP® mais recente, Princípios da Ciência de Computação AP. Este curso introduz aos estudantes os conceitos fundamentais da ciência de computação e desafia-los a explorarem como a computação e a tecnologia podem impactar o mundo. O Programa AP projetou o Princípios da Ciência de Computação AP com o objetivo de criar líderes em campos da ciência de computação e atrair e envolver aqueles que são tradicionalmente sub-representados com ferramentas essenciais de computação e oportunidades multidisciplinares.
+        csp-2019:
+          title: Princípios da Ciência de Computação ('19-'20)
+          version_title: "'19-'20"
+          description_short: Aprende os conceitos fundamentais da ciência de computação.
+          description_student: No outono de 2016, o College Board lançou o seu curso AP® mais recente, Princípios da Ciência de Computação AP. Este curso introduz aos estudantes os conceitos fundamentais da ciência de computação e desafia-los a explorarem como a computação e a tecnologia podem impactar o mundo. O Programa AP projetou o Princípios da Ciência de Computação AP com o objetivo de criar líderes em campos da ciência de computação e atrair e envolver aqueles que são tradicionalmente sub-representados com ferramentas essenciais de computação e oportunidades multidisciplinares.
+          description_teacher: No outono de 2016, o College Board lançou o seu curso AP® mais recente, Princípios da Ciência de Computação AP. Este curso introduz aos estudantes os conceitos fundamentais da ciência de computação e desafia-los a explorarem como a computação e a tecnologia podem impactar o mundo. O Programa AP projetou o Princípios da Ciência de Computação AP com o objetivo de criar líderes em campos da ciência de computação e atrair e envolver aqueles que são tradicionalmente sub-representados com ferramentas essenciais de computação e oportunidades multidisciplinares.
+        csd-2019:
+          title: Descobertas da Ciência de Computação ('19'-20)
+          version_title: "'19-'20"
+          description_short: Um curso introdutório da ciência de computação que fortalece os estudantes a criarem artefactos autênticos.
+          description_student: O Descobertas da Ciência de Computação (Descobertas CS) é um curso introdutório da ciência de computação que fortalece os estudantes a criarem artefactos autênticos e a envolverem-se com a ciência de computação como um meio para a criatividade, comunicação, solucionamento de problema e diversão.
+          description_teacher: O Descobertas da Ciência de Computação (Descobertas CS) é um curso introdutório da ciência de computação que fortalece os estudantes a criarem artefactos autênticos e a envolverem-se com a ciência de computação como um meio para a criatividade, comunicação, solucionamento de problema e diversão.
+        csd-pilot:
+          title: CSD Curso Piloto
+          description_student: O Descobertas da Ciência de Computação (Descobertas CS) é um curso introdutório da ciência de computação que fortalece os estudantes a criarem artefactos autênticos e a envolverem-se com a ciência de computação como um meio para a criatividade, comunicação, solucionamento de problema e diversão.
+        csp-2020:
+          description_short: Aprende os conceitos fundamentais da ciência de computação.
+        csd-2020:
+          description_short: Um curso introdutório da ciência de computação que fortalece os estudantes a criarem artefactos autênticos.
+          description_student: O Descobertas da Ciência de Computação (Descobertas CS) é um curso introdutório da ciência de computação que fortalece os estudantes a criarem artefactos autênticos e a envolverem-se com a ciência de computação como um meio para a criatividade, comunicação, solucionamento de problema e diversão.
+          description_teacher: O Descobertas da Ciência de Computação (Descobertas CS) é um curso introdutório da ciência de computação que fortalece os estudantes a criarem artefactos autênticos e a envolverem-se com a ciência de computação como um meio para a criatividade, comunicação, solucionamento de problema e diversão.
+        csp-2021:
+          description_short: Aprende os conceitos fundamentais da ciência de computação.
+        mike-test:
+          title: Fundamentos de Ciência da Computação
+        csp-2022:
+          description_short: Aprende os conceitos fundamentais da ciência de computação.
+        csp-2023:
+          description_short: Aprende os conceitos fundamentais da ciência de computação.
+        csd-2023:
+          title: Descobertas da Ciência de Computação
+        self-paced-pl-csd-unit2-2023:
+          title: Ensinar Programação Web
+        csp-2024:
+          description_short: Aprende os conceitos fundamentais da ciência de computação.
+        self-paced-pl-csd-unit2-2024:
+          title: Ensinar Programação Web
+        csp-2025:
+          title: Princípios da Ciência de Computação
+          description_short: Aprende os conceitos fundamentais da ciência de computação.
+        step:
+          title: Avançar
+          description_short: Etapa do tutorial
+          description_student: Etapa do tutorial
+          description_teacher: Etapa do tutorial
+        course4pre:
+          title: Pré-requisitos para o Curso 4
+          description_short: Uma breve revisão dos conceitos para os alunos que não fizeram os Cursos 2 e 3.
+          description_student: Uma breve revisão dos conceitos para os alunos que não fizeram os Cursos 2 e 3.
+          description_teacher: Uma breve revisão dos conceitos para os alunos que não fizeram os Cursos 2 e 3.
+        usability:
+          title: Teste de usabilidade
+          description_student: Uma seleção de níveis do Curso 4 para o teste de usabilidade.
+          description_teacher: Uma seleção de níveis do Curso 4 para o teste de usabilidade.
+        algebra:
+          title: Ciência da computação em álgebra
+          description_short: Aprenda programação funcional com álgebra
+          description_student: Aprenda programação funcional com álgebra
+          description_teacher: Aprenda programação funcional com álgebra
+        algebrademo:
+          title: Demonstração de algébra
+          description_short: Vários desafios para demonstrar o ambiente e a linguagem de programação usados no Code.org CS em álgebra
+          description_student: Vários desafios para demonstrar o ambiente e a linguagem de programação usados no Code.org CS em álgebra
+          description_teacher: Vários desafios para demonstrar o ambiente e a linguagem de programação usados no Code.org CS em álgebra
+        tutorial-video---code-studio-puzzle-challenge:
+          title: Tutorial - Desafio Code Studio
+          description_short: Desafie-se!
+          description_student: Experimente esses divertidos desafios de programação. Dê o melhor de si!
+          description_teacher: Experimente esses divertidos desafios de programação. Dê o melhor de si!
+        csplessonsamples:
+          title: Exemplos de lição para CSP
+          description_short: Amostras de lição para CSP
+          description_student: Amostras de lição para CSP
+          description_teacher: Amostras de lição para CSP
+        test-wednesday:
+          title: Teste quarta-feira
+          description_short: Teste quarta-feira
+          description_student: Teste quarta-feira
+          description_teacher: Teste quarta-feira
+        testing:
+          title: Testando
+          description_short: Testando
+          description_student: Testando
+          description_teacher: Testando
+        cspunit4draft:
+          description_short: Dados
+        cspunit3temp:
+          title: CSP Unidade 3 - Programação
+          description_short: Programação
+          description_student: Esta unidade introduz os conceitos fundamentais de programação de computadores, que ajudam na habilidade de criar ricos aplicativos interativos. Esse curso usa JavaScript como linguagem de programação, e o Laboratório de Aplicativo App Lab é o ambiente de programação para construir aplicativos, mas os conceitos aprendidos nessas lições envolvem todas as ferramentas e linguagens de programação.
+          description_teacher: Esta unidade introduz os conceitos fundamentais de programação de computadores, que ajudam na habilidade de criar ricos aplicativos interativos. Esse curso usa JavaScript como linguagem de programação, e o Laboratório de Aplicativo App Lab é o ambiente de programação para construir aplicativos, mas os conceitos aprendidos nessas lições envolvem todas as ferramentas e linguagens de programação.
+        cspunit5:
+          description_short: Programação
+        algebraa:
+          description_short: Aprenda programação funcional com álgebra
+          description_student: Aprenda programação funcional com álgebra
+          description_teacher: Aprenda programação funcional com álgebra
+        algebrab:
+          title: Ciência da computação em álgebra
+          description_short: Aprenda programação funcional com álgebra
+          description_student: Aprenda programação funcional com álgebra
+          description_teacher: Aprenda programação funcional com álgebra
+        cspexam1-mwu7ildym9:
+          description_short: Esta avaliação de múltipla escolha cobre questões de 7 grandes ideias da ciência da computação. É a parte 1 de duas partes de um exame de 50 questões.
+        cspexam2-akwgah1ac5:
+          description_short: Esta avaliação de múltipla escolha cobre questões de 7 grandes ideias da ciência da computação. É a parte 2 de duas partes de um exame de 50 questões.
+        hoc-impact-study:
+          title: Labirinto clássico com pesquisa
+          description_short: Conheça os conceitos básicos da ciência da computação com a ajuda de vários personagens divertidos!
+        csd5-draft:
+          title: Projeto de CSD5
+        applab-2hour:
+          title: Oficina de 2 horas do Laboratório de Aplicativos
+          description_student: Essa oficina foi desenvolvida para oferecer aos alunos uma introdução básica ao laboratório de aplicativos em 2 horas. Os alunos devem ser capazes de entrar com diferentes formações em ciência da computação e se divertir criando algo.
+          description_teacher: Essa oficina foi desenvolvida para oferecer aos alunos uma introdução básica ao laboratório de aplicativos em 2 horas. Os alunos devem ser capazes de entrar com diferentes formações em ciência da computação e se divertir criando algo.
+        workshop-maker:
+          title: Criador da oficina do conjunto de ferramentas
+          description_short: Progressão de nível para acompanhar um workshop do Maker Toolkit pessoalmente
+          description_student: Essa progressão de nível destina-se a acompanhar um workshop presencial do Maker Toolkit. O objetivo não é ensinar a ferramenta ou os conceitos de CS, mas sim apoiar o facilitador do workshop na introdução dos participantes na amplitude do App Lab e do Maker Toolkit.
+          description_teacher: Essa progressão de nível destina-se a acompanhar um workshop presencial do Maker Toolkit. O objetivo não é ensinar a ferramenta ou os conceitos de CS, mas sim apoiar o facilitador do workshop na introdução dos participantes na amplitude do App Lab e do Maker Toolkit.
+        csd1-old:
+          title: CSD Unidade 1 (descontinuada)
+          description_short: Projeto 2016/2017 da Unidade 1
+          description_student: Este é o rascunho original da Unidade 1 do CSD, publicado originalmente no segundo semestre de 2016. Esta versão foi substituída por uma versão mais recente em studio.code.org/s/csd1-2019 e estará disponível somente até 1 de julho de 2017.
+          description_teacher: Este é o rascunho original da Unidade 1 do CSD, publicado originalmente no segundo semestre de 2016. Esta versão foi substituída por uma versão mais recente em studio.code.org/s/csd1-2019 e estará disponível somente até 1 de julho de 2017.
+        csd3-old:
+          title: CSD Unidade 3 (descontinuada)
+          description_short: Projeto 2016/2017 da Unidade 3
+          description_student: Este é o rascunho original da Unidade 3 de CSD, lançado no outono de 2016. A menos que você tenha estudantes atualmente usando este curso, você deve usar a versão atualizada desta unidade em studio.code.org/s/csd3-2019 - este rascunho original permanecerá disponível até 1º de julho de 2017.
+          description_teacher: Este é o rascunho original da Unidade 3 de CSD, lançado no outono de 2016. A menos que você tenha estudantes atualmente usando este curso, você deve usar a versão atualizada desta unidade em studio.code.org/s/csd3-2019 - este rascunho original permanecerá disponível até 1º de julho de 2017.
+        fmscsd3preview:
+          title: DCC - Desenhando no Laboratório de Jogos
+        csd2-old:
+          title: CSD Unidade 2 (descontinuada)
+        novice-view:
+          title: ver respostas iniciantes
+          description_short: N / D
+          description_student: N / D
+          description_teacher: N / D
+        subgoal-labels-opt-in:
+          title: Opt-In do estudo de etiquetas de sub-objetivo
+        craft17:
+          title: Script de desenvolvimento Craft17
+        e-f-ramp:
+          title: Curso E & F Ramp
+        new-d:
+          title: Novo Curso Script D
+        new-express:
+          title: Novo script expresso
+        new-stages-sept-2017:
+          title: Novas fases para 17/9
+        new-e:
+          title: Novo script para E
+        new-f:
+          title: Novo script para F
+        csd5-old:
+          title: DCC Unidade 5 - Dados e Sociedade
+          description_short: Aprenda como as pessoas usam computadores para resolver problemas de dados.
+          description_student: A unidade 5 trata da importância dos dados na solução de problemas e destaca como os computadores podem ajudar nesse processo. O primeiro capítulo explora os diferentes sistemas usados para representar informações em um computador e os desafios e as vantagens e desvantagens do uso deles. No segundo capítulo, você aprenderá como as coleções de dados são usadas para resolver problemas e como os computadores ajudam a automatizar as etapas desse processo. O capítulo conclui considerando como o processo de solução de problemas de dados pode ser aplicado a uma área de sua escolha.
+          description_teacher: A unidade 5 trata da importância dos dados na solução de problemas e destaca como os computadores podem ajudar nesse processo. O primeiro capítulo explora os diferentes sistemas usados para representar informações em um computador e os desafios e as vantagens e desvantagens do uso deles. No segundo capítulo, você aprenderá como as coleções de dados são usadas para resolver problemas e como os computadores ajudam a automatizar as etapas desse processo. O capítulo conclui considerando como o processo de solução de problemas de dados pode ser aplicado a uma área de sua escolha.
+        colehoc2017:
+          title: 'HoC 17 - Cole '
+        csd4-old:
+          title: "(DESCONTINUADO) Unidade CSD 4 - O Processo de Design"
+          description_short: 2016/17 Versão beta da CSD Unidade 4
+        csp3-staging:
+          title: CSP 3 Alterações propostas no campo de armazenamento temporário
+          description_short: Campo temporário de preparação para alterações de outubro no csp3
+        allthesurveys:
+          title: Todas as pesquisas
+          description_short: Local para organizar e testar as pesquisas do Code.org
+        k1hoc2017:
+          title: Hora do código 2017
+        applab-intro-staging:
+          title: Introdução ao armazenamento temporário do App Lab
+        csp3-recovery:
+          title: 'CSP3 sob o mar - recuperação do trabalho do estudante '
+        aws-demo:
+          title: Demonstração da AWS
+        valentine:
+          title: Especial dos namorados
+          description_short: Divirta-se criando dia dos namorados
+        csd6-old:
+          title: "(Descontinuada) Unidade 6 de CSD - Computação Física"
+        csd3-1819draft:
+          title: CSD Unidade 3 - Animações e Jogos
+          description_short: Programação
+          description_student: " Na Unidade 3, você aproveitará sua experiência de codificação ao programar animações, arte interativa e jogos no Laboratório de Jogos. A unidade começa com formas simples e cria jogos sofisticados baseados em sprites, usando os mesmos conceitos de programação e o processo de design que os cientistas da computação usam diariamente. No projeto final, você desenvolverá um programa interativo personalizado."
+          description_teacher: " Na Unidade 3, você aproveitará sua experiência de codificação ao programar animações, arte interativa e jogos no Laboratório de Jogos. A unidade começa com formas simples e cria jogos sofisticados baseados em sprites, usando os mesmos conceitos de programação e o processo de design que os cientistas da computação usam diariamente. No projeto final, você desenvolverá um programa interativo personalizado."
+        textbook:
+          title: Páginas dos manuais do CSF
+        glj-behavior-test:
+          title: Teste do Laboratório de Jogos Jr. - Comportamento
+        csp-exam:
+          title: CS AP principios de preparação de exames
+          description_short: CS AP principios de preparação de exames
+          description_student: 'Esta página contém cópias de todas as perguntas de avaliação de múltipla escolha que apareceram nas Unidades 1 a 5 do curso. Os alunos podem querer praticar para o exame de múltipla escolha refazendo esses pequenos testes.  '
+          description_teacher: 'Esta página contém cópias de todas as perguntas de avaliação de múltipla escolha que apareceram nas Unidades 1 a 5 do curso. Os alunos podem querer praticar para o exame de múltipla escolha refazendo esses pequenos testes.  '
+        csd-post-survey:
+          title: CSD pesquisa pós-curso de estudantes ('18'19)
+          description_short: CSD pesquisa pós-curso de estudantes
+          description_student: Bem-vindo à Pesquisa de Pós-Curso em Descobertas da CS do Code.org. Esta pesquisa leva cerca de 15 minutos para ser concluída. Suas respostas são privadas e anônimas - seu professor pode ver resultados agregados anônimos para toda a turma. Os resultados são vitais para o seu professor e para o Code.org sustentar e melhorar o curso. Obrigado pelo seu tempo e consideração.
+          description_teacher: Bem-vindo à Pesquisa de Pós-Curso em Descobertas da CS do Code.org. Esta pesquisa leva cerca de 15 minutos para ser concluída. Suas respostas são privadas e anônimas - seu professor pode ver resultados agregados anônimos para toda a turma. Os resultados são vitais para o seu professor e para o Code.org sustentar e melhorar o curso. Obrigado pelo seu tempo e consideração.
+        spritelab-simple:
+          title: Introdução ao Sprite Lab (EE)
+          description_short: Este é um curso piloto da nova ferramenta Sprite Lab do Code.org para os Cursos E e F
+          description_student: Este é um curso piloto da nova ferramenta Sprite Lab do Code.org para os Cursos E e F
+          description_teacher: Este é um curso piloto da nova ferramenta Sprite Lab do Code.org para os Cursos E e F
+        spritelab-ee:
+          title: Introdução ao Sprite Lab (EE)
+        craft18:
+          title: craft 18 teste de script
+        frozen-2018-test:
+          title: Novo Scrip Frozen
+        frozen-2018:
+          title: Novo Scrip Frozen
+        frozen-2018-test-b:
+          title: Novo Scrip Frozen
+        dance-draft:
+          title: NÃO USE
+        sconyers:
+          title: Parque da Tracey
+        dance-low:
+          title: Festa de Dança (Baixa Largura de Banda)
+          description_short: Codifique sua própria festa de dança para compartilhar com seus amigos! (Esta versão é para conexões lentas)
+        dance-extras-gallery:
+          title: Continue dançando
+          description_short: Vá além da Hora do código com esta atividade de acompanhamento no tutorial Festa Dançante do Code.org.
+          description_student: Vá além da primeira hora com ideias de projeto estendido.
+          description_teacher: Vá além da primeira hora com ideias de projeto estendido.
+        removed19:
+          title: Removido do CSF ​​para 2019
+        csd-tests:
+          title: Testes pós-projeto para refrigerantes
+        csd-videos:
+          title: CSD Videos
+          description_short: Todos os vídeos nas descobertas do CS
+          description_student: Todos os vídeos nas descobertas do CS
+          description_teacher: Todos os vídeos nas descobertas do CS
+        time4csdemo:
+          title: Time4CS Diversidade na Flórida
+          description_short: Este módulo se concentra nos padrões de estudos sociais e científicos da 4ª série. Na ciência, eles veem os padrões de vida que abrangem habitats, ecossistemas, espécies nativas e espécies invasoras. Em estudos sociais, os alunos contemplam os ramos do governo da Flórida e como os cidadãos comuns podem impactar as políticas locais e estaduais.
+          description_student: Este módulo se concentra nos padrões de estudos sociais e científicos da 4ª série. Na ciência, eles veem os padrões de vida que abrangem habitats, ecossistemas, espécies nativas e espécies invasoras. Em estudos sociais, os alunos contemplam os ramos do governo da Flórida e como os cidadãos comuns podem impactar as políticas locais e estaduais.
+          description_teacher: Este módulo se concentra nos padrões de estudos sociais e científicos da 4ª série. Na ciência, eles veem os padrões de vida que abrangem habitats, ecossistemas, espécies nativas e espécies invasoras. Em estudos sociais, os alunos contemplam os ramos do governo da Flórida e como os cidadãos comuns podem impactar as políticas locais e estaduais.
+        pluralsight:
+          title: Tenha acesso ao Pluralsight One
+        csd-test-saving-state:
+          title: Amostra de atividades online
+        fit2019-apprentice-course:
+          title: Workshop de Reflexões para Aprendizes de Verão 2019
+          description_short: 'Materiais de reflexão para aprendizes facilitadores em treinamento de 2019 '
+          description_student: Este é o conjunto de reflexões de aprendizes para os facilitadores do Code.org em treinamento durante seu workshop de verão de cinco dias. Aqui, você encontrará dicas de reflexão para cada dia do seu workshop de verão de cinco dias em pessoa. Essas perguntas serão a base do trabalho que realizamos no Workshop de Treinamento do Facilitador
+          description_teacher: Este é o conjunto de reflexões de aprendizes para os facilitadores do Code.org em treinamento durante seu workshop de verão de cinco dias. Aqui, você encontrará dicas de reflexão para cada dia do seu workshop de verão de cinco dias em pessoa. Essas perguntas serão a base do trabalho que realizamos no Workshop de Treinamento do Facilitador
+        csd-sample-online:
+          title: Amostra de atividades on-line para o CS Discoveries
+        grade5:
+          title: Notas 5
+        csd-bugs:
+          title: Exemplo de erros para professores de CSD
+        csl-vn:
+          title: Alfabetização em Ciência da Computação no Vietnã
+        pl-csd-bugs:
+          title: CSD Workshop 1 Bugs
+          description_short: Depuração no Game Lab - Workshop do Ano Acadêmico 1
+        denny-science:
+          title: Detector de terremoto
+        peru-2019:
+          title: Hora do Código Peru 2019
+        denny-science-8:
+          title: Detector de colisão
+        csd2-projects-temp:
+          title: CSD Projetos Web - Temporário
+          description_student: Local temporário para a realização dos novos miniprojetos de desenvolvimento de CSD Web
+          description_teacher: Local temporário para a realização dos novos miniprojetos de desenvolvimento de CSD Web
+        virustest:
+          title: Simulação de uma epidemia
+          description_short: 'Use o Sprite Lab para criar uma simulação de epidemia de vírus. '
+        csd4-preview-2021:
+          description_short: "  Aprenda a criar um programa que atenda às necessidades de seus usuários."
+          description_student: A unidade 4 apresenta os impactos sociais mais amplos da computação. Através de uma série de desafios de design, você aprenderá a entender melhor as necessidades de outras pessoas enquanto desenvolve uma solução para um problema. A segunda metade da unidade consiste em um projeto de equipe iterativo, durante o qual as equipes têm a oportunidade de identificar uma necessidade com a qual se preocupam, protótipos de soluções tanto no papel quanto no App Lab e testam soluções com usuários reais para obter feedback e avançar iteração.
+          description_teacher: A unidade 4 apresenta os impactos sociais mais amplos da computação. Através de uma série de desafios de design, você aprenderá a entender melhor as necessidades de outras pessoas enquanto desenvolve uma solução para um problema. A segunda metade da unidade consiste em um projeto de equipe iterativo, durante o qual as equipes têm a oportunidade de identificar uma necessidade com a qual se preocupam, protótipos de soluções tanto no papel quanto no App Lab e testam soluções com usuários reais para obter feedback e avançar iteração.
+        csd5-preview-2021:
+          description_short: Aprenda como as pessoas usam computadores para resolver problemas de dados.
+          description_student: A unidade 5 trata da importância dos dados na solução de problemas e destaca como os computadores podem ajudar nesse processo. O primeiro capítulo explora os diferentes sistemas usados ​​para representar informações em um computador e os desafios e as vantagens e desvantagens do uso deles. No segundo capítulo, você aprenderá como as coleções de dados são usadas para resolver problemas e como os computadores ajudam a automatizar as etapas desse processo. O capítulo conclui considerando como o processo de solução de problemas de dados pode ser aplicado a uma área de sua escolha.
+          description_teacher: A unidade 5 trata da importância dos dados na solução de problemas e destaca como os computadores podem ajudar nesse processo. O primeiro capítulo explora os diferentes sistemas usados ​​para representar informações em um computador e os desafios e as vantagens e desvantagens do uso deles. No segundo capítulo, você aprenderá como as coleções de dados são usadas para resolver problemas e como os computadores ajudam a automatizar as etapas desse processo. O capítulo conclui considerando como o processo de solução de problemas de dados pode ser aplicado a uma área de sua escolha.
+        contagion-pilot:
+          description_short: 'Use o Sprite Lab para programar uma simulação de epidemia de vírus. '
+          description_student: 'Use o Sprite Lab para programar uma simulação de epidemia de vírus. '
+          description_teacher: 'Use o Sprite Lab para programar uma simulação de epidemia de vírus. '
+        outbreak-module:
+          title: Epidemia
+        hello-world-draft:
+          title: '"Olá, mundo!"'
+        csa-self-paced-pl:
+          title: Navegação pelo Code.org para professores-piloto do CSA
+          description_teacher: "Este módulo foi projetado para orientar o usuário no uso das ferramentas que serão utilizadas em apoio à aprendizagem dos alunos ao lecionar sobre o CSA. \n\n**Você vai aprender a:**\n\n-   Navegar pelo site Code.org e usar ferramentas para professores. \n-   Localizar e utilizar planos de lições do curso e recursos para professores. \n\n**Tempo sugerido:** 1 hora"
+        poetry-hoc:
+          title: Poetry HoC
+          description_short: 'Atividade no Hour of Code – V2 '
+        csdu6-playground:
+          title: Playground, Unidade 6 do CSD
+          description_short: Playground CSD U6. Consulte Dan Schneider se tiver perguntas
+          description_student: Playground CSD U6. Consulte Dan Schneider se tiver perguntas
+        hello-world-batman:
+          title: Olá Mundo
+        dance-unplugged:
+          title: Festa de dança desconectada
+        csa-u8-dev:
+          title: Desenvolvimento da Unidade 8 do CSA
+        outbreak-csc:
+          title: Epidemia
+        csa5-exemplars:
+          title: Unidade 5 – Organização de objetos [Exemplars]
+        hello-world-csc:
+          title: Olá Mundo
+        csd-playground:
+          title: Parque de diversões CSD
+          description_short: Para organizar atualizações de aulas ou níveis entre versões de currículo
+          description_teacher: Para organizar atualizações de aulas ou níveis entre versões de currículo
+        csd6-2023:
+          description_short: Aprenda a programar com dispositivos físicos.
+        csp-playground:
+          title: CSP Parque Infantil
+          description_short: Para organizar atualizações de aulas ou níveis entre versões de currículo
+        nevada-standards-aligned-fifth-grade-2023-2023:
+          description_short: Aprenda todos os conceitos Fundamentais da Ciência da Computação e crie sua própria arte, história ou jogo.
+        music-extras-2024:
+          title: Continue curtindo a música
+        edit-code:
+          title: Edite o código
+          description_short: Edite o código
+          description_student: Edite o código
+          description_teacher: Edite o código
+        cspoptional:
+          description_short: Opcional
+        coursee-ramp:
+          title: percurso
+        csp-ap:
+          title: Tarefas de exame e desempenho do CSP AP
+          description_short: As lições orientam os alunos a se prepararem e concluírem o exame de AP e as Tarefas de desempenho.
+          description_student: As lições orientam os alunos a se prepararem e concluírem o exame de AP e as Tarefas de desempenho.
+          description_teacher: As lições orientam os alunos a se prepararem e concluírem o exame de AP e as Tarefas de desempenho.
+        gamelab:
+          title: Laboratório de Jogos
+          description_student: Tutoriais voltados para o professor para desenvolvimento no Game Lab. Esses tutoriais vão além dos conceitos abordados no CSD.
+          description_teacher: Tutoriais voltados para o professor para desenvolvimento no Game Lab. Esses tutoriais vão além dos conceitos abordados no CSD.
+        coursef-draft:
+          description_short: Aprenda o básico da ciência da computação e crie sua própria arte, histórias e jogos.
+        k5-onlinepd-2019:
+          description_short: Aprenda a ensinar ciência da computação usando os Fundamentos de Ciência da Computação da Code.org com este curso on-line gratuito e individualizado.
+          description_student: Aprenda a ensinar ciência da computação usando os Fundamentos de Ciência da Computação da Code.org com este curso on-line gratuito e individualizado!
+          description_teacher: Aprenda a ensinar ciência da computação usando os Fundamentos de Ciência da Computação da Code.org com este curso on-line gratuito e individualizado!
+        deepdive-debugging:
+          title: Lições de depuração para educadores
+        cspunit1:
+          title: CSP - Unidade 1 - Informação digital
+          description_short: Programação
+          description_student: Esta unidade explora os desafios e questões técnicas que surgem da necessidade de representar a informação digital em computadores e transferi-la entre pessoas e dispositivos computacionais.
+          description_teacher: Esta unidade explora os desafios e questões técnicas que surgem da necessidade de representar a informação digital em computadores e transferi-la entre pessoas e dispositivos computacionais.
+        frequency-analysis:
+          description_short: Use o Componente Análise de Frequência para analisar frequências de letras em um texto comparado com frequências esperadas. Quebre Cifras de Troca e Substituição.
+        coursee-draft:
+          description_short: Aprenda o básico da ciência da computação e crie sua própria arte, histórias e jogos.
+        odometer:
+          title: Widget de hodômetro
+        csd6-draft:
+          title: CSD Unit 6 Revisions Draft
+        cspunit4:
+          description_short: Programação
+        kodea-pd-2021:
+          description_short: Aprenda a ensinar ciência da computação usando os Fundamentos de Ciência da Computação da Code.org com este curso on-line gratuito e individualizado.
+          description_student: Aprenda a ensinar ciência da computação usando os Fundamentos de Ciência da Computação da Code.org com este curso on-line gratuito e individualizado.
+          description_teacher: Aprenda a ensinar ciência da computação usando os Fundamentos de Ciência da Computação da Code.org com este curso on-line gratuito e individualizado.
+        courseb-draft:
+          description_short: Uma introdução à ciência da computação para novos leitores.
+        cspunit2:
+          title: "(antigo) Princípios da CS Unidade 2 - A Internet"
+          description_short: Programação
+          description_student: Nesta unidade, os alunos ampliam sua compreensão da Internet e como ela funciona, construindo os conceitos aprendidos ao enviar bits na Unidade 1. Esta unidade é uma versão piloto e não é mais suportada ou atualizada. Você pode encontrar as novas unidades em code.org/educate/csp.
+          description_teacher: Nesta unidade, os alunos ampliam sua compreensão da Internet e como ela funciona, construindo os conceitos aprendidos ao enviar bits na Unidade 1. Esta unidade é uma versão piloto e não é mais suportada ou atualizada. Você pode encontrar as novas unidades em code.org/educate/csp.
+        csd4-draft:
+          title: CSD Unit 4 Revisions Draft
+        spritelab:
+          title: Introdução ao Sprite Lab (PILOTO)
+          description_short: Este é um curso piloto da nova ferramenta Sprite Lab do Code.org para os Cursos E e F
+          description_student: Este é um curso piloto da nova ferramenta Sprite Lab do Code.org para os Cursos E e F
+          description_teacher: Este é um curso piloto da nova ferramenta Sprite Lab do Code.org para os Cursos E e F
+        vigenere:
+          description_short: Use o Componente Cifra de Vigenère para explorar encriptação e decriptação de mensagens usando uma Cifra de Vigenère.
+          description_student: Use o Componente Cifra de Vigenère para explorar encriptação e decriptação de mensagens usando uma Cifra de Vigenère.
+          description_teacher: Use o Componente Cifra de Vigenère para explorar encriptação e decriptação de mensagens usando uma Cifra de Vigenère.
+        csp-mid-survey:
+          title: CSP Pesquisa semestral de estudantes
+          description_short: CSP Pesquisa semestral de estudantes
+          description_student: Bem-vindo à Pesquisa de Meio de Ano dos Princípios CS do Code.org. Esta pesquisa leva cerca de 15 minutos para ser concluída. Suas respostas são privadas e anônimas - seu professor pode ver resultados agregados anônimos para toda a turma. Os resultados são vitais para o seu professor e para o Code.org sustentar e melhorar o curso. Obrigado pelo seu tempo e consideração.
+          description_teacher: Bem-vindo à Pesquisa de Meio de Ano dos Princípios CS do Code.org. Esta pesquisa leva cerca de 15 minutos para ser concluída. Suas respostas são privadas e anônimas - seu professor pode ver resultados agregados anônimos para toda a turma. Os resultados são vitais para o seu professor e para o Code.org sustentar e melhorar o curso. Obrigado pelo seu tempo e consideração.
+        public-key-cryptography:
+          title: Para o Widget de Criptografia de Chave Pública
+        coursed-draft:
+          description_short: Aprenda o básico da ciência da computação e crie sua própria arte, histórias e jogos.
+        poetry-hoc3:
+          title: Poetry HoC v3
+        k5-onlinepd-2020:
+          description_short: Aprenda a ensinar ciência da computação usando os Fundamentos de Ciência da Computação da Code.org com este curso on-line gratuito e individualizado.
+          description_student: Aprenda a ensinar ciência da computação usando os Fundamentos de Ciência da Computação da Code.org com este curso on-line gratuito e individualizado!
+          description_teacher: Aprenda a ensinar ciência da computação usando os Fundamentos de Ciência da Computação da Code.org com este curso on-line gratuito e individualizado!
+        design-process-2023:
+          description_student: A unidade 4 apresenta os impactos sociais mais amplos da computação. Através de uma série de desafios de design, você aprenderá a entender melhor as necessidades de outras pessoas enquanto desenvolve uma solução para um problema. A segunda metade da unidade consiste em um projeto de equipe iterativo, durante o qual as equipes têm a oportunidade de identificar uma necessidade com a qual se preocupam, protótipos de soluções tanto no papel quanto no App Lab e testam soluções com usuários reais para obter feedback e avançar iteração.
+        coursea-draft:
+          title: 'Fundamentos de Ciência da Computação: Curso A'
+          description_short: Uma introdução à ciência da computação para novos leitores.
+        cspunit3:
+          title: CSP Unidade 3 - Programação
+          description_short: Programação
+          description_student: Esta unidade introduz os conceitos fundamentais de programação de computadores, que ajudam na habilidade de criar ricos aplicativos interativos. Esse curso usa JavaScript como linguagem de programação, e o Laboratório de Aplicativo App Lab é o ambiente de programação para construir aplicativos, mas os conceitos aprendidos nessas lições envolvem todas as ferramentas e linguagens de programação.
+          description_teacher: Esta unidade introduz os conceitos fundamentais de programação de computadores, que ajudam na habilidade de criar ricos aplicativos interativos. Esse curso usa JavaScript como linguagem de programação, e o Laboratório de Aplicativo App Lab é o ambiente de programação para construir aplicativos, mas os conceitos aprendidos nessas lições envolvem todas as ferramentas e linguagens de programação.
+        cspunit6:
+          description_short: Aprenda a coletar e usar dados em aplicativos do App Lab.
+        applab-1hour:
+          title: Oficina de 1 hora do Laboratório de Aplicativos
+          description_student: Essa oficina foi desenvolvida para oferecer aos alunos uma introdução básica ao laboratório de aplicativos em 1 hora. Os alunos devem ser capazes de entrar com diferentes formações em ciência da computação e se divertir criando algo.
+          description_teacher: Essa oficina foi desenvolvida para oferecer aos alunos uma introdução básica ao laboratório de aplicativos em 1 hora. Os alunos devem ser capazes de entrar com diferentes formações em ciência da computação e se divertir criando algo.
+        data-society-2023:
+          description_short: Aprenda como as pessoas usam computadores para resolver problemas de dados.
+          description_student: A unidade 5 trata da importância dos dados na solução de problemas e destaca como os computadores podem ajudar nesse processo. O primeiro capítulo explora os diferentes sistemas usados ​​para representar informações em um computador e os desafios e as vantagens e desvantagens do uso deles. No segundo capítulo, você aprenderá como as coleções de dados são usadas para resolver problemas e como os computadores ajudam a automatizar as etapas desse processo. O capítulo conclui considerando como o processo de solução de problemas de dados pode ser aplicado a uma área de sua escolha.
+        coursec-draft:
+          description_short: Aprenda o básico da ciência da computação e crie sua própria arte, histórias e jogos.
+        k5-onlinepd:
+          description_short: Aprenda a ensinar ciência da computação usando os Fundamentos de Ciência da Computação da Code.org com este curso on-line gratuito e individualizado.
+          description_student: Aprenda a ensinar ciência da computação usando os Fundamentos de Ciência da Computação da Code.org com este curso on-line gratuito e individualizado.
+          description_teacher: Aprenda a ensinar ciência da computação usando os Fundamentos de Ciência da Computação da Code.org com este curso on-line gratuito e individualizado.
+        codestudiopuzzlechallenge:
+          title: Desafio Code Studio
+          description_short: Desafie-se!
+          description_student: Experimente esses divertidos desafios de programação. Dê o melhor de si!
+          description_teacher: Experimente esses divertidos desafios de programação. Dê o melhor de si!
+        pwc:
+          title: Currículo da PwC Acesse seu potencial
+          description_student: Na PwC, acreditamos que todos os alunos têm o potencial de serem os líderes de amanhã e a força de trabalho orientada pela tecnologia. Acessar seu potencial é nosso compromisso para ajudar a diminuir a lacuna de oportunidades, equipando os jovens, especialmente os de comunidades desfavorecidas, com as habilidades financeiras, tecnológicas e de seleção de carreira necessárias para mudar a trajetória de suas vidas. Como parte de nosso compromisso, estamos entusiasmados em lançar nosso currículo sobre carreiras e tecnologia do ensino médio. Acesse seu potencial.
+          description_teacher: Na PwC, acreditamos que todos os alunos têm o potencial de serem os líderes de amanhã e a força de trabalho orientada pela tecnologia. Acessar seu potencial é nosso compromisso para ajudar a diminuir a lacuna de oportunidades, equipando os jovens, especialmente os de comunidades desfavorecidas, com as habilidades financeiras, tecnológicas e de seleção de carreira necessárias para mudar a trajetória de suas vidas. Como parte de nosso compromisso, estamos entusiasmados em lançar nosso currículo sobre carreiras e tecnologia do ensino médio. Acesse seu potencial.
+        text-compression:
+          title: Compressão de texto
+          description_short: Comprima o texto identificando padrões repetidos.
+          description_student: Comprima o texto identificando padrões repetidos.
+          description_teacher: Comprima o texto identificando padrões repetidos.
+        netsim:
+          title: Simulador de internet
+          description_short: Aprenda como a Internet funciona
+          description_student: Aprenda como a Internet funciona
+          description_teacher: Aprenda como a Internet funciona
+        explore-data-1-2021:
+          title: Visualização de Dados
+        events:
+          title: Eventos
+          description_short: Eventos
+          description_student: Eventos
+          description_teacher: Eventos
+        dance-extras:
+          title: Continue Dançando (2018)
+          description_short: Vá além da Hora do código com esta atividade de acompanhamento no tutorial Festa Dançante do Code.org.
+          description_student: Vá além da primeira hora com ideias de projeto estendido.
+          description_teacher: Vá além da primeira hora com ideias de projeto estendido.
+        data-society-2024:
+          description_short: Aprenda como as pessoas usam computadores para resolver problemas de dados.
+          description_student: A unidade 5 trata da importância dos dados na solução de problemas e destaca como os computadores podem ajudar nesse processo. O primeiro capítulo explora os diferentes sistemas usados ​​para representar informações em um computador e os desafios e as vantagens e desvantagens do uso deles. No segundo capítulo, você aprenderá como as coleções de dados são usadas para resolver problemas e como os computadores ajudam a automatizar as etapas desse processo. O capítulo conclui considerando como o processo de solução de problemas de dados pode ser aplicado a uma área de sua escolha.
+        poem-art-2021:
+          title: Arte poética
+        interactive-games-animations-2023:
+          description_student: " Na Unidade 3, você aproveitará sua experiência de codificação ao programar animações, arte interativa e jogos no Laboratório de Jogos. A unidade começa com formas simples e cria jogos sofisticados baseados em sprites, usando os mesmos conceitos de programação e o processo de design que os cientistas da computação usam diariamente. No projeto final, você desenvolverá um programa interativo personalizado."
+        dance-extras-2019:
+          title: Continue dançando
+          description_short: Vá além da Hora do código com esta atividade de acompanhamento no tutorial Festa Dançante do Code.org.
+          description_student: Vá além da primeira hora com ideias de projeto estendido.
+          description_teacher: Vá além da primeira hora com ideias de projeto estendido.
+        counting-csc-2021:
+          title: Contando com Laurel
+        jigsaw:
+          title: Quebra-cabeças
+          description_short: Experimente nosso tutorial sobre quebra-cabeça
+          description_student: Experimente nosso tutorial sobre quebra-cabeça
+          description_teacher: Experimente nosso tutorial sobre quebra-cabeça
+        design-process-2024:
+          description_student: A unidade 4 apresenta os impactos sociais mais amplos da computação. Através de uma série de desafios de design, você aprenderá a entender melhor as necessidades de outras pessoas enquanto desenvolve uma solução para um problema. A segunda metade da unidade consiste em um projeto de equipe iterativo, durante o qual as equipes têm a oportunidade de identificar uma necessidade com a qual se preocupam, protótipos de soluções tanto no papel quanto no App Lab e testam soluções com usuários reais para obter feedback e avançar iteração.
+        pixelation:
+          title: Pixelização
+          description_short: Crie imagens com bits e bytes.
+          description_student: Crie imagens com bits e bytes.
+          description_teacher: Crie imagens com bits e bytes.
+        playlab:
+          title: Laboratório
+          description_short: Crie uma história ou um jogo no Laboratório!
+          description_student: Crie uma história ou um jogo no Laboratório!
+          description_teacher: Crie uma história ou um jogo no Laboratório!
+        outbreak:
+          title: Simulador de Epidemia
+          description_short: 'Use o Sprite Lab para programar uma simulação de epidemia de vírus. '
+          description_student: 'Use o Sprite Lab para programar uma simulação de epidemia de vírus. '
+          description_teacher: 'Use o Sprite Lab para programar uma simulação de epidemia de vírus. '
+        csp3-virtual:
+          description_short: Programação
+          description_student: Esta unidade introduz os conceitos fundamentais de programação de computadores, que ajudam na habilidade de criar ricos aplicativos interativos. Esse curso usa JavaScript como linguagem de programação, e o Laboratório de Aplicativo App Lab é o ambiente de programação para construir aplicativos, mas os conceitos aprendidos nessas lições envolvem todas as ferramentas e linguagens de programação.
+          description_teacher: Esta unidade introduz os conceitos fundamentais de programação de computadores, que ajudam na habilidade de criar ricos aplicativos interativos. Esse curso usa JavaScript como linguagem de programação, e o Laboratório de Aplicativo App Lab é o ambiente de programação para construir aplicativos, mas os conceitos aprendidos nessas lições envolvem todas as ferramentas e linguagens de programação.
+        hour-of-code:
+          title: Hora do Código 2013
+          description_short: Conheça os conceitos básicos da ciência da computação com a ajuda de vários personagens divertidos!
+          description_student: Conheça as noções básicas de ciência da computação com personagens de Angry Birds e Plants vs. Zombies!
+          description_teacher: Conheça as noções básicas de ciência da computação com personagens de Angry Birds e Plants vs. Zombies!
+        iceage:
+          title: Laboratório da Era do Gelo
+          description_short: Crie uma história ou faça um jogo com o Laboratório da Era do Gelo!
+          description_student: Crie uma história ou faça um jogo com o Laboratório da Era do Gelo!
+          description_teacher: Crie uma história ou faça um jogo com o Laboratório da Era do Gelo!
+        coursed-2022:
+          title: Curso D (2021)
+          description_short: Aprenda sobre declarações condicionais. Crie sua própria arte, jogos e até uma festa de dança.
+        coursef-2023:
+          description_short: Aprenda todos os conceitos Fundamentais da Ciência da Computação e crie sua própria arte, história ou jogo.
+        gumball:
+          title: Laboratório do Gumball
+          description_short: Crie uma história ou faça um jogo com o Laboratório do Gumball!
+          description_student: Crie uma história ou faça um jogo com o Laboratório do Gumball!
+          description_teacher: Crie uma história ou faça um jogo com o Laboratório do Gumball!
+        infinity:
+          title: Laboratório Infinito Disney
+          description_short: Use o Laboratório para criar uma história ou um jogo usando personagens da Disney Infinity.
+          description_student: Use o Laboratório para criar uma história ou um jogo usando personagens da Disney Infinity.
+          description_teacher: Use o Laboratório para criar uma história ou um jogo usando personagens da Disney Infinity.
+        coursef-2017:
+          title: Curso F
+          description_short: Aprenda todos os conceitos Fundamentais da Ciência da Computação e crie sua própria arte, história ou jogo.
+          description_student: Aprenda a usar diferentes tipos de loops, eventos, funções e condicionais. Investigue diferentes técnicas de solução de problemas e discuta os impactos sociais da computação e da Internet. Na segunda parte deste curso, projete e crie um projeto principal que você possa compartilhar com amigos e familiares.
+          description_teacher: Aprenda a usar diferentes tipos de loops, eventos, funções e condicionais. Investigue diferentes técnicas de solução de problemas e discuta os impactos sociais da computação e da Internet. Na segunda parte deste curso, projete e crie um projeto principal que você possa compartilhar com amigos e familiares.
+        starwars:
+          title: 'Star Wars: Construa uma galáxia com a programação (JavaScript)'
+          description_short: Aprenda a programar droids, e crie seu próprio jogo do Star Wars em uma galáxia muito, muito distante.
+          description_student: Aprenda a programar droids, e crie seu próprio jogo do Star Wars em uma galáxia muito, muito distante.
+          description_teacher: Aprenda a programar droids, e crie seu próprio jogo do Star Wars em uma galáxia muito, muito distante.
+        pre-express-2023:
+          description_short: 'Uma introdução à ciência da computação para pré-leitores: combina o melhor do nosso jardim de infância e cursos de primeira série.'
+        dance:
+          title: Festa dançante
+          description_short: Apresentando Katy Perry, Madonna, J. Balvin, Sia, Keith Urban, Ciara e mais 25!
+          description_student: Crie sua própria dança para compartilhar com seus amigos.
+          description_teacher: Crie sua própria dança para compartilhar com seus amigos.
+        nevada-standards-aligned-fifth-grade-2023:
+          description_short: Aprenda todos os conceitos Fundamentais da Ciência da Computação e crie sua própria arte, história ou jogo.
+        nevada-standards-aligned-first-grade-2023:
+          description_short: Uma introdução à ciência da computação na alfabetização Semelhante ao curso A, mas com conceitos mais aprofundados.
+        nevada-standards-aligned-third-grade-2023:
+          description_short: Aprenda sobre declarações condicionais. Crie sua própria arte, jogos e até uma festa de dança.
+        sports:
+          title: Programe seus próprios jogos esportivos
+          description_short: Esportes
+          description_student: Esportes
+          description_teacher: Esportes
+        basketball:
+          title: Escolha seu time e faça um jogo de basquete
+          description_short: Escolha seu time e faça um jogo de basquete
+          description_student: Escolha seu time e faça um jogo de basquete
+          description_teacher: Escolha seu time e faça um jogo de basquete
+        courseb-2023:
+          description_short: Uma introdução à ciência da computação na alfabetização Semelhante ao curso A, mas com conceitos mais aprofundados.
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        coursec-2023:
+          description_short: Aprenda o básico da ciência da computação e crie sua própria arte, histórias e jogos.
+          description_student: Crie programas com sequenciamento, loops e eventos. Traduza suas iniciais em binário, investigue diferentes técnicas de solução de problemas e aprenda a responder ao cyberbullying. No final do curso, crie seu próprio jogo ou história que você pode compartilhar!
+        nevada-standards-aligned-kindergarten-2023:
+          description_short: Uma introdução à ciência da computação para pré-leitores.
+        dance-2019:
+          title: Festa dançante
+          description_student: Crie sua própria dança para compartilhar com seus amigos.
+          description_teacher: Crie sua própria dança para compartilhar com seus amigos.
+        coursed-2023:
+          title: Curso D (2021)
+          description_short: Aprenda sobre declarações condicionais. Crie sua própria arte, jogos e até uma festa de dança.
+        artist:
+          title: Artista
+          description_short: Faça desenhos e figuras legais com o Artista!
+          description_student: Faça desenhos e figuras legais com o Artista!
+          description_teacher: Faça desenhos e figuras legais com o Artista!
+        starwarsblocks:
+          description_short: Aprenda a programar droids, e crie seu próprio jogo do Star Wars em uma galáxia muito, muito distante.
+          description_student: Aprenda a programar droids, e crie seu próprio jogo do Star Wars em uma galáxia muito, muito distante.
+          description_teacher: Aprenda a programar droids, e crie seu próprio jogo do Star Wars em uma galáxia muito, muito distante.
+        coursea-2023:
+          description_short: Uma introdução à ciência da computação para pré-leitores.
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        coursea-2022:
+          description_short: Uma introdução à ciência da computação para pré-leitores.
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        express-2019:
+          title: Curso Expresso (2019)
+          description_short: 'Uma introdução à ciência da computação: combina o melhor do nosso currículo do ensino fundamental para alunos mais velhos.'
+        music-intro-2024:
+          description_short: Uma introdução ao Laboratório de Música.
+        minecraft:
+          title: Designer de Minecraft
+          description_short: Constrói um jogo Minecraft. Cria as tuas próprias versões de galinhas, ovelhas, Creepers, mortos-vivos e muito mais.
+          description_student: Constrói um jogo Minecraft. Cria as tuas próprias versões de galinhas, ovelhas, Creepers, mortos-vivos e muito mais.
+          description_teacher: Constrói um jogo Minecraft. Cria as tuas próprias versões de galinhas, ovelhas, Creepers, mortos-vivos e muito mais.
+        music-tutorial-2024:
+          title: Tutorial do Laboratório de Música
+          description_short: Nesta envolvente lição, os alunos usam o Laboratório de Música para desenvolver habilidades de codificação, compor músicas e conectar tecnologia com criatividade.
+          description_student: Nesta envolvente lição, os alunos usam o Laboratório de Música para desenvolver habilidades de codificação, compor músicas e conectar tecnologia com criatividade.
+          description_teacher: Nesta lição envolvente e interativa, os alunos mergulharão no mundo da criação musical através da codificação. Usando o Laboratório de Música, um ambiente de desenvolvimento integrado (IDE) baseado em blocos, os aprendizes descobrirão o poder da programação para fazer seus próprios sons únicos, compor músicas e realizar música ao vivo. Ao final desta lição, os alunos não apenas terão desenvolvido habilidades básicas de codificação, mas também uma apreciação pela conexão interdisciplinar entre música e tecnologia. Todas as habilidades que aprendem neste tutorial os prepararão para o sucesso quando chegarem ao [projeto do Laboratório de Música](https://studio.code.org/projects/music/new), que é um espaço aberto para os alunos criarem qualquer música que desejarem!
+        coursef-2021:
+          description_short: Aprenda todos os conceitos Fundamentais da Ciência da Computação e crie sua própria arte, história ou jogo.
+        hero:
+          title: 'Minecraft: Jornada do Herói'
+          description_short: O Minecraft está de volta com uma nova atividade para a Hora do Código!
+          description_student: O Minecraft está de volta para a Hora do Código com uma nova atividade! Viaje através de Minecraft com código.
+          description_teacher: O Minecraft está de volta para a Hora do Código com uma nova atividade! Viaje através de Minecraft com código.
+        applab-intro:
+          title: Introdução Laboratório de Aplicativos
+          description_short: Crie seu próprio aplicativo em JavaScript usando programação ou texto com base em bloco. Se você já fez alguma programação com blocos, leve suas habilidades para o próximo nível.
+          description_student: Crie seu próprio aplicativo em JavaScript usando programação ou texto com base em bloco. Se você já fez alguma programação com blocos, leve suas habilidades para o próximo nível.
+          description_teacher: Crie seu próprio aplicativo em JavaScript usando programação ou texto com base em bloco. Se você já fez alguma programação com blocos, leve suas habilidades para o próximo nível.
+        oceans:
+          title: IA para oceanos
+          description_short: Aprenda como a Inteligência Artificial e aprendizado de máquina pode ser usado para resolver problemas mundiais.
+          description_student: Aprenda como a Inteligência Artificial e aprendizado de máquina pode ser usado para resolver problemas mundiais.
+          description_teacher: Aprenda como a Inteligência Artificial e aprendizado de máquina pode ser usado para resolver problemas mundiais.
+        express-2022:
+          description_short: 'Uma introdução à ciência da computação: combina o melhor do nosso currículo do ensino fundamental para alunos mais velhos.'
+        frozen:
+          title: Programação com Anna e Elsa
+          description_short: Use a programação para explorar a mágica e a beleza do gelo com Anna e Elsa.
+          description_student: Vamos usar programação para explorar a magia e a beleza do gelo junto com Anna e Elsa. Você vai criar flocos de neve e padrões enquanto patina no gelo e cria um país das maravilhas congelante que pode compartilhar com seus amigos!
+          description_teacher: Vamos usar programação para explorar a magia e a beleza do gelo junto com Anna e Elsa. Você vai criar flocos de neve e padrões enquanto patina no gelo e cria um país das maravilhas congelante que pode compartilhar com seus amigos!
+        express-2023:
+          description_short: 'Uma introdução à ciência da computação: combina o melhor do nosso currículo do ensino fundamental para alunos mais velhos.'
+        aquatic:
+          title: 'Minecraft: Viagem Aquática'
+          description_short: Use sua criatividade e habilidades para resolver problemas para explorar e construir mundos aquáticos com código!
+          description_student: Minecraft está de volta com uma nova atividade! Use sua criatividade e habilidade de resolver problemas para explorar e construir mundos submarinos usando código.
+          description_teacher: Minecraft está de volta com uma nova atividade! Use sua criatividade e habilidade de resolver problemas para explorar e construir mundos submarinos usando código.
+        course4:
+          title: Curso 4
+          description_short: Construa programas mais complexos com conceitos como laços de repetição e funções com parâmetros. O Curso 4 é uma continuação do Curso 3.
+          description_student: O Curso 4 foi desenvolvido para os alunos que já concluíram os Cursos 2 e 3. Eles aprenderão a resolver desafios de maior complexidade, à medida que aprenderem a combinar vários conceitos ao resolver cada desafio. No fim deste curso, os alunos criarão programas que permitirão a demonstração de diversas habilidades, incluindo laços e funções com parâmetros. Recomendado para alunos de 4º a 8º ano.
+          description_teacher: O Curso 4 foi desenvolvido para os alunos que já concluíram os Cursos 2 e 3. Eles aprenderão a resolver desafios de maior complexidade, à medida que aprenderem a combinar vários conceitos ao resolver cada desafio. No fim deste curso, os alunos criarão programas que permitirão a demonstração de diversas habilidades, incluindo laços e funções com parâmetros. Recomendado para alunos de 4º a 8º ano.
+        flappy:
+          title: Flappy Bird
+          description_short: Escreva seu próprio jogo no estilo Flappy Bird em menos de 10 minutos!
+          description_student: Quer criar seu próprio jogo em menos de 10 minutos? Experimente nosso tutorial sobre o Código do Flappy bird!
+          description_teacher: Quer criar seu próprio jogo em menos de 10 minutos? Experimente nosso tutorial sobre o Código do Flappy bird!
+        mc:
+          title: Aventureiro de Minecraft
+          description_short: Explore o mundo de Minecraft usando códigos.
+          description_student: Use blocos de código para levar Steve ou Alex a uma aventura pelo mundo do Minecraft.
+          description_teacher: Use blocos de código para levar Steve ou Alex a uma aventura pelo mundo do Minecraft.
+        pre-express-2021:
+          description_short: 'Uma introdução à ciência da computação para pré-leitores: combina o melhor do nosso jardim de infância e cursos de primeira série.'
+        course3:
+          title: Curso 3
+          description_short: Explore ainda mais a programação enquanto constrói jogos e histórias interativas. O Curso 3 é uma continuação do Curso 2.
+          description_student: O Curso 3 foi desenvolvido para os alunos que já fizeram o Curso 2. Os alunos se aprofundarão nos tópicos de programação introduzidos nos cursos anteriores, buscando soluções flexíveis para problemas mais complexos. No final deste curso, eles vão criar histórias e jogos interativos que podem compartilhar com qualquer pessoa. Este curso é recomendado para alunos de 4º-5º ano.
+          description_teacher: O Curso 3 foi desenvolvido para os alunos que já fizeram o Curso 2. Os alunos se aprofundarão nos tópicos de programação introduzidos nos cursos anteriores, buscando soluções flexíveis para problemas mais complexos. No final deste curso, eles vão criar histórias e jogos interativos que podem compartilhar com qualquer pessoa. Este curso é recomendado para alunos de 4º-5º ano.
+        music-jam-2024:
+          title: 'Music Lab: sessão de composição musical'
+          description_teacher: 'Junte música e programação com o nosso Music Lab: Jam Session tutorial! Nesta divertida atividade autoguiada, os alunos remixam faixas de artistas populares como Sabrina Carpenter, Lady Gaga e Shakira, aprendendo noções básicas de codificação como sequenciamento e funções enquanto exploram a criação de batidas com IA. Perfeito para despertar criatividade e confiança!'
+        coursed-2021:
+          title: Curso D (2021)
+          description_short: Aprenda sobre declarações condicionais. Crie sua própria arte, jogos e até uma festa de dança.
+        courseb-2021:
+          description_short: Uma introdução à ciência da computação na alfabetização Semelhante ao curso A, mas com conceitos mais aprofundados.
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        coursea-2021:
+          description_short: Uma introdução à ciência da computação para pré-leitores.
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        coursec-2021:
+          description_short: Aprenda o básico da ciência da computação e crie sua própria arte, histórias e jogos.
+          description_student: Crie programas com sequenciamento, loops e eventos. Traduza suas iniciais em binário, investigue diferentes técnicas de solução de problemas e aprenda a responder ao cyberbullying. No final do curso, crie seu próprio jogo ou história que você pode compartilhar!
+        course2:
+          title: Curso 2
+          description_short: Comece com o Curso 2 para alunos que sabem ler.
+          description_student: Comece com o Curso 2 para alunos que sabem ler e não têm experiência prévia em programação. Neste curso, os alunos vão criar programas para resolver problemas e desenvolver jogos ou histórias interativas que eles podem compartilhar. Este curso é recomendado para alunos do 2° ao 5° ano.
+          description_teacher: Comece com o Curso 2 para alunos que sabem ler e não têm experiência prévia em programação. Neste curso, os alunos vão criar programas para resolver problemas e desenvolver jogos ou histórias interativas que eles podem compartilhar. Este curso é recomendado para alunos do 2° ao 5° ano.
+        csd3-virtual:
+          description_short: Programação
+        interactive-games-animations-2024:
+          description_student: " Na Unidade 3, você aproveitará sua experiência de codificação ao programar animações, arte interativa e jogos no Laboratório de Jogos. A unidade começa com formas simples e cria jogos sofisticados baseados em sprites, usando os mesmos conceitos de programação e o processo de design que os cientistas da computação usam diariamente. No projeto final, você desenvolverá um programa interativo personalizado."
+        course1:
+          title: Curso 1
+          description_short: Comece com o Curso 1 para alunos que estão começando a ler.
+          description_student: Comece com o Curso 1 para alunos que estão começando a ler. Os alunos vão criar programas de computador, o que os ajudará a aprender a colaborar com outras pessoas, desenvolver habilidades de resolução de problemas e persistir na execução de tarefas difíceis. No final do curso, os estudantes criam seu próprio jogo ou história personalizados que eles podem compartilhar com outras pessoas. Este curso é recomendado para crianças da pré-escola até o 1º ano.
+          description_teacher: Comece com o Curso 1 para alunos que estão começando a ler. Os alunos vão criar programas de computador, o que os ajudará a aprender a colaborar com outras pessoas, desenvolver habilidades de resolução de problemas e persistir na execução de tarefas difíceis. No final do curso, os estudantes criam seu próprio jogo ou história personalizados que eles podem compartilhar com outras pessoas. Este curso é recomendado para crianças da pré-escola até o 1º ano.
+        coursef-2024:
+          description_short: Aprenda todos os conceitos Fundamentais da Ciência da Computação e crie sua própria arte, história ou jogo.
+        pre-express-2024:
+          description_short: 'Uma introdução à ciência da computação para pré-leitores: combina o melhor do nosso jardim de infância e cursos de primeira série.'
+        20-hour:
+          title: Introdução acelerada para o curso de CC
+          description_short: Este curso de 20 horas aborda os conceitos fundamentais de ciência da computação e programação nos cursos de 2 a 4.
+          description_student: Este curso de 20 horas apresenta o informática de núcleo e conceitos de programação. O curso é projetado para uso em salas de aula para os graus K-8, mas é divertido de aprender em todos os tempos.
+          description_teacher: Este curso de 20 horas apresenta o informática de núcleo e conceitos de programação. O curso é projetado para uso em salas de aula para os graus K-8, mas é divertido de aprender em todos os tempos.
+        express-2021:
+          description_short: 'Uma introdução à ciência da computação: combina o melhor do nosso currículo do ensino fundamental para alunos mais velhos.'
+        coursec-2024:
+          description_short: Aprenda o básico da ciência da computação e crie sua própria arte, histórias e jogos.
+          description_student: Crie programas com sequenciamento, loops e eventos. Traduza suas iniciais em binário, investigue diferentes técnicas de solução de problemas e aprenda a responder ao cyberbullying. No final do curso, crie seu próprio jogo ou história que você pode compartilhar!
+        courseb-2024:
+          description_short: Uma introdução à ciência da computação na alfabetização Semelhante ao curso A, mas com conceitos mais aprofundados.
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        coursed-2024:
+          description_short: Aprenda sobre declarações condicionais. Crie sua própria arte, jogos e até uma festa de dança.
+        coursea-2024:
+          description_short: Uma introdução à ciência da computação para pré-leitores.
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        express-2024:
+          description_short: 'Uma introdução à ciência da computação: combina o melhor do nosso currículo do ensino fundamental para alunos mais velhos.'
+        hourofcode:
+          title: Labirinto clássico
+          description_short: Conheça os conceitos básicos da ciência da computação com a ajuda de vários personagens divertidos!
+          description_student: Conheça os conceitos básicos da ciência da computação com os personagens do Angry Birds, Plants vs. Zombies e com o Scrat, da Era do Gelo!
+          description_teacher: Conheça os conceitos básicos da ciência da computação com os personagens do Angry Birds, Plants vs. Zombies e com o Scrat, da Era do Gelo!
+        coursea-2018:
+          title: Curso A (2018)
+          description_short: Uma introdução à ciência da computação para pré-leitores.
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+          description_teacher: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        coursee-2018:
+          title: Curso E (2018)
+          description_short: Revise os conceitos nos Cursos C & D e vá além, aprendendo funções.
+          description_student: Comece a codificar com algoritmos, loops, condicionais e eventos e, em seguida, você passará às funções. Na segunda parte deste curso, projete e crie um projeto principal que você possa compartilhar com seus amigos e familiares.
+          description_teacher: Comece a codificar com algoritmos, loops, condicionais e eventos e, em seguida, você passará às funções. Na segunda parte deste curso, projete e crie um projeto principal que você possa compartilhar com seus amigos e familiares.
+        coursed-2018:
+          title: Curso D (2018)
+          description_short: Aprenda sobre declarações condicionais e crie sua própria arte, história ou jogo.
+          description_student: Os alunos desenvolvem sua compreensão de loops aninhados, enquanto loops, condicionais e eventos. Além da codificação, os alunos aprendem sobre cidadania digital.
+          description_teacher: Os alunos desenvolvem sua compreensão de loops aninhados, enquanto loops, condicionais e eventos. Além da codificação, os alunos aprendem sobre cidadania digital.
+        coursef-2019:
+          title: Curso F (2019)
+          description_short: Aprenda todos os conceitos Fundamentais da Ciência da Computação e crie sua própria arte, história ou jogo.
+          description_student: Aprenda a usar diferentes tipos de loops, eventos, funções e condicionais. Investigue diferentes técnicas de solução de problemas e discuta os impactos sociais da computação e da Internet. Na segunda parte deste curso, projete e crie um projeto principal que você possa compartilhar com amigos e familiares.
+          description_teacher: Aprenda a usar diferentes tipos de loops, eventos, funções e condicionais. Investigue diferentes técnicas de solução de problemas e discuta os impactos sociais da computação e da Internet. Na segunda parte deste curso, projete e crie um projeto principal que você possa compartilhar com amigos e familiares.
+        courseb-2019:
+          title: Curso B (2019)
+          description_short: Uma introdução à ciência da computação na alfabetização Semelhante ao curso A, mas com conceitos mais aprofundados.
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+          description_teacher: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        coursec-2019:
+          title: Curso C (2019)
+          description_short: Aprenda o básico da ciência da computação e crie sua própria arte, histórias e jogos.
+          description_student: Crie programas com sequenciamento, loops e eventos. Traduza suas iniciais em binário, investigue diferentes técnicas de solução de problemas e aprenda a responder ao cyberbullying. No final do curso, crie seu próprio jogo ou história que você pode compartilhar!
+          description_teacher: Crie programas com sequenciamento, loops e eventos. Traduza suas iniciais em binário, investigue diferentes técnicas de solução de problemas e aprenda a responder ao cyberbullying. No final do curso, crie seu próprio jogo ou história que você pode compartilhar!
+        coursee-2019:
+          title: Curso E (2019)
+          description_short: Revise os conceitos nos Cursos C & D e vá além, aprendendo funções.
+          description_student: Comece a codificar com algoritmos, loops, condicionais e eventos e, em seguida, você passará às funções. Na segunda parte deste curso, projete e crie um projeto principal que você possa compartilhar com seus amigos e familiares.
+          description_teacher: Comece a codificar com algoritmos, loops, condicionais e eventos e, em seguida, você passará às funções. Na segunda parte deste curso, projete e crie um projeto principal que você possa compartilhar com seus amigos e familiares.
+        coursef-2018:
+          title: Curso F (2018)
+          description_short: Aprenda todos os conceitos Fundamentais da Ciência da Computação e crie sua própria arte, história ou jogo.
+          description_student: Aprenda a usar diferentes tipos de loops, eventos, funções e condicionais. Investigue diferentes técnicas de solução de problemas e discuta os impactos sociais da computação e da Internet. Na segunda parte deste curso, projete e crie um projeto principal que você possa compartilhar com amigos e familiares.
+          description_teacher: Aprenda a usar diferentes tipos de loops, eventos, funções e condicionais. Investigue diferentes técnicas de solução de problemas e discuta os impactos sociais da computação e da Internet. Na segunda parte deste curso, projete e crie um projeto principal que você possa compartilhar com amigos e familiares.
+        coursec-2018:
+          title: Curso C (2018)
+          description_short: Aprenda o básico da ciência da computação e crie sua própria arte, histórias e jogos.
+          description_student: Crie programas com sequenciamento, loops e eventos. Traduza suas iniciais em binário, investigue diferentes técnicas de solução de problemas e aprenda a responder ao cyberbullying. No final do curso, crie seu próprio jogo ou história que você pode compartilhar!
+          description_teacher: Crie programas com sequenciamento, loops e eventos. Traduza suas iniciais em binário, investigue diferentes técnicas de solução de problemas e aprenda a responder ao cyberbullying. No final do curso, crie seu próprio jogo ou história que você pode compartilhar!
+        coursed-2019:
+          title: Curso D (2019)
+          description_short: Aprenda sobre declarações condicionais. Crie sua própria arte, jogos e até uma festa de dança.
+          description_student: Os alunos desenvolvem sua compreensão de loops, condicionais e eventos. Além da codificação, os alunos aprendem sobre cidadania digital.
+          description_teacher: Os alunos desenvolvem sua compreensão de loops, condicionais e eventos. Além da codificação, os alunos aprendem sobre cidadania digital.
+        coursef-2020:
+          title: Curso F (2019)
+          description_short: Aprenda todos os conceitos Fundamentais da Ciência da Computação e crie sua própria arte, história ou jogo.
+          description_student: Aprenda a usar diferentes tipos de loops, eventos, funções e condicionais. Investigue diferentes técnicas de solução de problemas e discuta os impactos sociais da computação e da Internet. Na segunda parte deste curso, projete e crie um projeto principal que você possa compartilhar com amigos e familiares.
+          description_teacher: Aprenda a usar diferentes tipos de loops, eventos, funções e condicionais. Investigue diferentes técnicas de solução de problemas e discuta os impactos sociais da computação e da Internet. Na segunda parte deste curso, projete e crie um projeto principal que você possa compartilhar com amigos e familiares.
+        courseb-2018:
+          title: Curso B (2018)
+          description_short: Uma introdução à ciência da computação na alfabetização Semelhante ao curso A, mas com conceitos mais aprofundados.
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+          description_teacher: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        coursea-2019:
+          title: Curso A (2019)
+          description_short: Uma introdução à ciência da computação para pré-leitores.
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+          description_teacher: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        coursee-2020:
+          title: Curso E (2019)
+          description_short: Revise os conceitos nos Cursos C & D e vá além, aprendendo funções.
+          description_student: Comece a codificar com algoritmos, loops, condicionais e eventos e, em seguida, você passará às funções. Na segunda parte deste curso, projete e crie um projeto principal que você possa compartilhar com seus amigos e familiares.
+          description_teacher: Comece a codificar com algoritmos, loops, condicionais e eventos e, em seguida, você passará às funções. Na segunda parte deste curso, projete e crie um projeto principal que você possa compartilhar com seus amigos e familiares.
+        coursed-2020:
+          title: Curso D (2019)
+          description_short: Aprenda sobre declarações condicionais. Crie sua própria arte, jogos e até uma festa de dança.
+          description_student: Os alunos desenvolvem sua compreensão de loops, condicionais e eventos. Além da codificação, os alunos aprendem sobre cidadania digital.
+          description_teacher: Os alunos desenvolvem sua compreensão de loops, condicionais e eventos. Além da codificação, os alunos aprendem sobre cidadania digital.
+        coursea-2017:
+          title: Curso A
+          description_short: Uma introdução à ciência da computação para pré-leitores.
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+          description_teacher: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        coursee-2017:
+          title: Curso E
+          description_short: Rapidamente cobrem conceitos de curso C e D e vai mais longe com funções.
+          description_student: Comece a codificar com algoritmos, loops, condicionais e eventos e, em seguida, você passará às funções. Na segunda parte deste curso, projete e crie um projeto principal que você possa compartilhar com seus amigos e familiares.
+          description_teacher: Comece a codificar com algoritmos, loops, condicionais e eventos e, em seguida, você passará às funções. Na segunda parte deste curso, projete e crie um projeto principal que você possa compartilhar com seus amigos e familiares.
+        coursef-2022:
+          description_short: Aprenda todos os conceitos Fundamentais da Ciência da Computação e crie sua própria arte, história ou jogo.
+        courseb-2017:
+          title: Curso B
+          description_short: Uma introdução à ciência da computação para pré-leitores. (Similar ao Curso A, mas com mais variedade para os alunos mais velhos.)
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+          description_teacher: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        coursec-2017:
+          title: Curso C
+          description_short: Aprenda o básico da ciência da computação e crie sua própria arte, histórias e jogos.
+          description_student: Crie programas com sequenciamento, loops e eventos. Traduza suas iniciais em binário, investigue diferentes técnicas de solução de problemas e aprenda a responder ao cyberbullying. No final do curso, crie seu próprio jogo ou história que você pode compartilhar!
+          description_teacher: Crie programas com sequenciamento, loops e eventos. Traduza suas iniciais em binário, investigue diferentes técnicas de solução de problemas e aprenda a responder ao cyberbullying. No final do curso, crie seu próprio jogo ou história que você pode compartilhar!
+        coursed-2017:
+          title: Curso D
+          description_short: Abrange rapidamente conceitos do Curso C e, em seguida, vá mais longe com algoritmos, laços aninhados, condicionais e muito mais.
+          description_student: Aprenda novos conceitos de codificação, incluindo algoritmos, laços aninhados, laços enquanto, condicionais e eventos. Obtenha uma introdução à cidadania digital antes de criar seu próprio jogo ou história que você pode compartilhar.
+          description_teacher: Aprenda novos conceitos de codificação, incluindo algoritmos, laços aninhados, laços enquanto, condicionais e eventos. Obtenha uma introdução à cidadania digital antes de criar seu próprio jogo ou história que você pode compartilhar.
+        courseb-2022:
+          description_short: Uma introdução à ciência da computação na alfabetização Semelhante ao curso A, mas com conceitos mais aprofundados.
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        courseb-2020:
+          title: Curso B (2019)
+          description_short: Uma introdução à ciência da computação na alfabetização Semelhante ao curso A, mas com conceitos mais aprofundados.
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+          description_teacher: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        coursec-2020:
+          title: Curso C (2019)
+          description_short: Aprenda o básico da ciência da computação e crie sua própria arte, histórias e jogos.
+          description_student: Crie programas com sequenciamento, loops e eventos. Traduza suas iniciais em binário, investigue diferentes técnicas de solução de problemas e aprenda a responder ao cyberbullying. No final do curso, crie seu próprio jogo ou história que você pode compartilhar!
+          description_teacher: Crie programas com sequenciamento, loops e eventos. Traduza suas iniciais em binário, investigue diferentes técnicas de solução de problemas e aprenda a responder ao cyberbullying. No final do curso, crie seu próprio jogo ou história que você pode compartilhar!
+        coursec-2022:
+          description_short: Aprenda o básico da ciência da computação e crie sua própria arte, histórias e jogos.
+          description_student: Crie programas com sequenciamento, loops e eventos. Traduza suas iniciais em binário, investigue diferentes técnicas de solução de problemas e aprenda a responder ao cyberbullying. No final do curso, crie seu próprio jogo ou história que você pode compartilhar!
+        coursea-2020:
+          title: Curso A (2019)
+          description_short: Uma introdução à ciência da computação para pré-leitores.
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+          description_teacher: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        course-e-2018:
+          title: Curso E 2018 (Desatualizado!)
+        course-f-2018:
+          title: Curso F 2018 (desatualizado)
+        coursef-2022-pilot:
+          description_short: Aprenda todos os conceitos Fundamentais da Ciência da Computação e crie sua própria arte, história ou jogo.
+        music-intro-elementary-2024:
+          title: Laboratório de Música - Fundamental
+          description_short: Uma introdução ao Laboratório de Música para alunos do fundamental.
+          description_teacher: Em andamento.
+        music-onboard:
+          title: Introdução ao Laboratório de Música
+        pre-express-2017:
+          title: Expresso de Pré-Leitor
+          description_short: 'Uma introdução à ciência da computação para pré-leitores: combina o melhor do nosso jardim de infância e cursos de primeira série.'
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+          description_teacher: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        pre-express-2018:
+          title: Pré-leitor Express (2018)
+          description_short: 'Uma introdução à ciência da computação para pré-leitores: combina o melhor do nosso jardim de infância e cursos de primeira série.'
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+          description_teacher: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        pre-express-2020:
+          title: Pré-leitor Express (2019)
+          description_short: 'Uma introdução à ciência da computação para pré-leitores: combina o melhor do nosso jardim de infância e cursos de primeira série.'
+        express-2017:
+          title: Curso Expresso
+          description_short: 'Uma introdução à ciência da computação: combina o melhor do nosso currículo do ensino fundamental para alunos mais velhos.'
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+          description_teacher: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        express-2018:
+          title: Curso Expresso
+          description_short: 'Uma introdução à ciência da computação: combina o melhor do nosso currículo do ensino fundamental para alunos mais velhos.'
+          description_student: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+          description_teacher: Aprenda o básixo de Ciências da Computação e segurança na internet. No final deste curso, você irá irá seu próprio jogo ou história, que poderá ser compartilhada.
+        pre-express-2022:
+          description_short: 'Uma introdução à ciência da computação para pré-leitores: combina o melhor do nosso jardim de infância e cursos de primeira série.'
+        pre-express-2019:
+          title: Pré-leitor Express (2019)
+          description_short: 'Uma introdução à ciência da computação para pré-leitores: combina o melhor do nosso jardim de infância e cursos de primeira série.'
+        express-2020:
+          title: Curso Expresso (2019)
+          description_short: 'Uma introdução à ciência da computação: combina o melhor do nosso currículo do ensino fundamental para alunos mais velhos.'
+        self-paced-pl-csd-unit2-2025:
+          title: Ensinar Programação Web
+        coursea-2025:
+          title: Curso A
+        courseb-2025:
+          title: Curso B
+        coursec-2025:
+          title: Curso C
+        coursed-2025:
+          title: Curso D
+        coursee-2025:
+          title: Curso E
+        coursef-2025:
+          title: Curso F
+        express-2025:
+          title: Expresso
+        teaching-csd-unit2-2025:
+          title: Ensinar Programação Web
+        teaching-csd-unit3-2025:
+          title: Preparação para ensinar Animações interativas e jogos
+          description_student: |-
+            Este módulo de aprendizagem profissional foi concebido para o(a) ajudar a preparar as suas aulas da unidade de Animação e jogos interativos da Code.org.
+
+            **Neste módulo de aprendizagem profissional, irá:**
+
+            -   Ter uma apresentação sobre Animações e jogos interativos.
+            -   Praticar conceitos-chave incluidos na unidade.
+            -   Envolver-se no Lab de Jogos.
+            -   Explorar os projetos de fim de capítulo.
+
+            **Duração sugerida:** 120 minutos
+          description_teacher: |-
+            Este módulo de aprendizagem profissional foi concebido para o(a) ajudar a preparar as suas aulas da unidade de Animação e jogos interativos da Code.org.
+
+            **Neste módulo de aprendizagem profissional, irá:**
+
+            -   Ter uma apresentação sobre Animações e jogos interativos.
+            -   Praticar conceitos-chave incluidos na unidade.
+            -   Envolver-se no Lab de Jogos.
+            -   Explorar os projetos de fim de capítulo.
+
+            **Duração sugerida:** 120 minutos
+        cybersecurity-and-global-impacts-2025:
+          title: Cibersegurança e Impactos Globais
+        interactive-games-animations-2025:
+          description_student: " Na Unidade 3, você aproveitará sua experiência de codificação ao programar animações, arte interativa e jogos no Laboratório de Jogos. A unidade começa com formas simples e cria jogos sofisticados baseados em sprites, usando os mesmos conceitos de programação e o processo de design que os cientistas da computação usam diariamente. No projeto final, você desenvolverá um programa interativo personalizado."
+        design-process-2025:
+          description_teacher: A unidade 4 apresenta os impactos sociais mais amplos da computação. Através de uma série de desafios de design, você aprenderá a entender melhor as necessidades de outras pessoas enquanto desenvolve uma solução para um problema. A segunda metade da unidade consiste em um projeto de equipe iterativo, durante o qual as equipes têm a oportunidade de identificar uma necessidade com a qual se preocupam, protótipos de soluções tanto no papel quanto no App Lab e testam soluções com usuários reais para obter feedback e avançar iteração.
+        data-society-2025:
+          description_short: Aprenda como as pessoas usam computadores para resolver problemas de dados.
+          description_student: A unidade 5 trata da importância dos dados na solução de problemas e destaca como os computadores podem ajudar nesse processo. O primeiro capítulo explora os diferentes sistemas usados ​​para representar informações em um computador e os desafios e as vantagens e desvantagens do uso deles. No segundo capítulo, você aprenderá como as coleções de dados são usadas para resolver problemas e como os computadores ajudam a automatizar as etapas desse processo. O capítulo conclui considerando como o processo de solução de problemas de dados pode ser aplicado a uma área de sua escolha.
+        csp3-research-mxghyt:
+          title: CSP Unidade 3 - Programação
+          description_short: Programação
+          description_student: Esta unidade introduz os conceitos fundamentais de programação de computadores, que ajudam na habilidade de criar ricos aplicativos interativos. Esse curso usa JavaScript como linguagem de programação, e o Laboratório de Aplicativo App Lab é o ambiente de programação para construir aplicativos, mas os conceitos aprendidos nessas lições envolvem todas as ferramentas e linguagens de programação.
+          description_teacher: Esta unidade introduz os conceitos fundamentais de programação de computadores, que ajudam na habilidade de criar ricos aplicativos interativos. Esse curso usa JavaScript como linguagem de programação, e o Laboratório de Aplicativo App Lab é o ambiente de programação para construir aplicativos, mas os conceitos aprendidos nessas lições envolvem todas as ferramentas e linguagens de programação.
+    resources:
+      curriculum/csd/2017:
+        name: Currículo
+      teacher_forum_6/csd/2017:
+        name: Fórum do professor
+      curriculum/csd/2018:
+        name: Currículo
+      teacher_forum_6/csd/2018:
+        name: Fórum do professor
+      curriculum/csd/2019:
+        name: Currículo
+      teacher_forum/csd/2019:
+        name: Fórum do professor
+      curriculum/csd/2020:
+        name: Currículo
+      teacher_forum/csd/2020:
+        name: Fórum do professor

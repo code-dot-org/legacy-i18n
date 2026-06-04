@@ -1,0 +1,82 @@
+{
+  "id-ID": {
+    "data": {
+      "panels": {
+        "music-jam-panels-ai": {
+          "music_ai_panels_aibeatblock-2590f59d-fc81-460c-8499-036f2a1f5b60": "Mulailah dengan menambahkan empat ketukan buatan Anda. ",
+          "music_ai_panels_aibeatblock-6678c7d9-3f09-4960-9113-548c9cfb156e": "Cobalah membuat ketukan Anda sendiri dengan AI. ",
+          "music_ai_panels_aibeatblock-dbb9516c-1147-4f1e-951a-4ef7e00c129f": "AI akan membuat lebih banyak ketukan berdasarkan ketukan yang Anda mulai. ",
+          "music_ai_panels_aibeatblock_1-c7b18f33-4cd4-40e8-8904-42ec59b8c427": "Bagaimana cara kerjanya?\n\nAI telah dilatih untuk mempelajari banyak pola drum yang berbeda, dan ini membantunya memprediksi pola yang muncul selanjutnya. ",
+          "music_ai_panels_function-973d8506-2906-4bdf-96c6-e08d64b1e677": "Anda dapat menggunakan AI (Kecerdasan Buatan) untuk membuat ketukan baru!"
+        },
+        "music-jam-panels-ai-temperature": {
+          "music_ai_panels_aibeatblock-d2ba442b-68e2-47f1-abd5-15c49f5d243c": "Dengan temperatur tinggi, AI akan membuat suara yang lebih mengejutkan.",
+          "music_ai_panels_aibeatblock_temperature_1-10253ec1-46f6-4286-a421-f54b336a2489": "Coba temperatur yang berbeda dan lihat apa yang dihasilkan!",
+          "music_ai_panels_aibeatblock_temperature_1-217131e9-522c-4f14-8fd4-0873ac2c1c75": "Anda kini dapat mengubah temperatur AI agar prediksinya lebih kreatif. ",
+          "music_ai_panels_aibeatblock_temperature_3-4a5ea7cb-f73e-4ee8-9cf0-7c6681166f71": "Dengan temperatur rendah, AI akan membuat suara yang mirip dengan suara yang Anda mulai. "
+        },
+        "music-jam-panels-functions": {
+          "music_ai_panels_function_2-4c0067c6-4389-4f22-9bb1-9e80df2d3cf6": "Untuk menggunakan fungsi, picu fitur ini dari blok `saat dimainkan`.",
+          "music_ai_panels_function_2-c8877cb4-6e4a-4df6-8f35-d07d428a37ed": "Selanjutnya, Anda akan melihat **fungsi**. Ini adalah bagian dari code yang memiliki tujuan tertentu. \n\nPerhatikan perbedaannya dengan `saat dimainkan`. "
+        },
+        "music-jam-panels-outro": {
+          "music_ai_panels_function-973d8506-2906-4bdf-96c6-e08d64b1e677": "Wow! Anda baru saja menggunakan fungsi dalam code Anda. \nAnda sudah seperti pakar coding!",
+          "music_ai_panels_function-f164a0ad-f4a0-4fb7-a4a4-a0269980b587": "Di perguruan tinggi, saya belajar ilmu komputer dan mengikuti kompetisi coding.",
+          "music_ai_panels_function_orlando_1-3f60bf55-4eee-4e42-ac18-3250154cb9ad": "Fungsi meningkatkan kualitas proses kreatif saya!",
+          "music_ai_panels_function_orlando_1-6aa299b0-1069-49c8-817f-b450316e3ce7": "Jika Anda terus membuat coding, suatu saat Anda juga bisa menciptakan karya yang dinikmati jutaan orang!",
+          "music_ai_panels_function_orlando_1-f035b103-9b30-4dfa-a757-f2a2c37c61bc": "Hari ini, code saya menghadirkan musik ke jutaan pendengar di seluruh dunia.",
+          "music_ai_panels_function_orlando_3-2ab47291-490a-409a-87e7-22b140c0a9f3": "Saat remaja, saya suka mendengarkan musik.",
+          "music_ai_panels_function_orlando_3-37c593a7-2cf3-44e3-9b22-f8a2de64646f": "Dengan fungsi, saya bisa membuat proyek besar dengan sejumlah blok code kecil.",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "Sebagai insinyur perangkat lunak, saya juga selalu menggunakan fungsi."
+        },
+        "music-jam-panels-playtogether": {
+          "music_ai_panels_playtogether_1-91e352ba-fc4d-4157-96c8-ed0141f3387d": "Sekarang, saya mempelajari pendengar musik untuk belajar tentang hal yang mereka sukai dan tidak sukai.",
+          "music_ai_panels_playtogether_1-c6032955-4743-4312-b604-df28a462dd77": "Saya menggunakan pengetahuan ini, dan imajinasi saya, untuk menghasilkan solusi kreatif.",
+          "music_ai_panels_playtogether_3-3f141e1d-8f98-458f-ab5e-d64387c3b87e": "Di perguruan tinggi, saya belajar sejarah untuk memahami manusia.",
+          "music_ai_panels_playtogether_3-b01a9362-2f56-4898-b3d6-983fe3eb598b": "Saya bekerja sama dengan pakar coding untuk membuat produk yang keren. Saya seorang manajer produk.",
+          "music_ai_panels_playtogether_3-fa7e7e9c-4ae6-45a7-8248-bef386648cff": "Bagus! Anda baru saja menulis baris code pertama Anda.",
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "Selanjutnya, Anda akan berkreasi melalui eksperimen kombinasi suara. "
+        },
+        "music_lab_intro_panels_start2": {
+          "musiclab_intro_panels_start_v2-415ec56a-f841-421b-adff-b680e8d4ca35": "#### ✨ Selamat datang di Music Lab ✨\n\nBersiaplah membuat musik dengan kode! ",
+          "musiclab_intro_panels_start_v2-623c36d1-b475-414b-8e2f-da7d27012391": "### Mengubah suara\n\nKlik blok suara untuk membuka koleksi suara. \n\nPilih suara yang kamu inginkan!",
+          "musiclab_intro_panels_start_v2-d2e2064a-8f39-452f-81f5-aab175d5a165": "#### Menggunakan Tutorial\n\n<p style=\"color: black;\"><span style=\"color: #009EB0;\">→</span> 1. Baca petunjuknya.</p>\n\n<p style=\"color: black;\"><span style=\"color: #ED6060;\">→</span> 2. Tarik blok ke dalam area kerja.</p>\n\n<p style=\"color: black;\"><span style=\"color: #FFA400;\">→</span> 3. Tekan ▶ Jalankan untuk memulai lagu.</p>\n\n<p style=\"color: black;\"><span style=\"color: #9660BF;\">→</span>  4. Tekan Lanjutkan untuk level berikutnya.</p>"
+        },
+        "musiclab_intro_panels_end_2": {
+          "musiclab_intro_panels_end-70b08fdd-abbf-42bb-bdc9-d406bb513faf": "#### Sekarang giliran Anda!\n\nAnda akan melihat lebih banyak hal baru di toolbox, termasuk:\n\n-   Blok pembuat ketukan\n-   Efek suara seperti reverb dan filter\n-   Blok synthesizer\n-   Blok untuk mengacak apa yang akan diputar\n\nAyo mulai!"
+        },
+        "musiclab_intro_panels_function": {
+          "musiclab_intro_panels_function-e62e1783-6e0c-4dfb-9300-5dd081a80614": "Kamu dapat mengeksekusi atau \"memanggil\" fungsi barumu dengan menggunakan blok dengan nama yang sama, seperti ini."
+        },
+        "musiclab_intro_panels_function_2": {
+          "musiclab_intro_panels_function-b2da9c67-9c99-42b2-9c72-c2e576663899": "Music Lab memiliki fitur keren di mana kamu dapat mengambil sekumpulan blok dan meletakkannya ke dalam blok kamu sendiri. Dalam coding, ini disebut membuat  _fungsi_.",
+          "musiclab_intro_panels_function-e62e1783-6e0c-4dfb-9300-5dd081a80614": "Kamu dapat mengeksekusi atau \"memanggil\" fungsi barumu dengan menggunakan blok dengan nama yang sama, seperti ini."
+        },
+        "musiclab_intro_panels_start_2": {
+          "musiclab_intro_panels_start-421d64b2-c4db-42cb-ac1f-de66a4d22fa7": "#### Selamat datang di Music Lab!\n\nMusic Lab memungkinkan kamu melakukan mix, remix, bahkan bermain musik dengan kode. Jangan khawatir jika kamu belum tahu banyak tentang kode atau musik! Yang kamu butuhkan hanyalah sedikit waktu dan rasa ingin tahu untuk mulai membuat kreasimu sendiri."
+        },
+        "musiclab_tutorial_panels_function": {
+          "musiclab_intro_panels_function_pdx-952b5575-5487-40c6-8a7e-4e37339d81d3": "### Gunakan fungsi barumu!\n\nSekarang, kamu dapat menggunakan fungsi barumu setiap saat dengan memilih blok dengan nama fungsimu. \n\nBlok baru ini akan **memanggil** fungsimu saat kamu menekan Tombol Jalankan. ",
+          "musiclab_intro_panels_function_pdx-f1f658c0-64a9-471c-9f2a-399ba1ea8538": "### Fungsi\n\nBuat sebuah **fungsi** untuk menjalankan kode tertentu setiap kali ia dipanggil. \n\n**Pertama**, buat fungsi kamu menggunakan suara yang kamu sukai."
+        },
+        "musiclab_tutorial_panels_notes": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### Gubah melodimu sendiri!\n\nGunakan blok **mainkan nada** untuk menggubah melodimu sendiri.",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "### Gubah iramamu sendiri!\n\nGunakan blok **mainkan drum** untuk menggubah iramamu sendiri.\n\nBersenang-senanglah!"
+        },
+        "musiclab_tutorial_panels_playtogether": {
+          "musiclab_intro_panels_playtogether_pdx-a5066092-2920-4c8d-89ea-00b7a8531ad0": "### Mainkan Bersama\n\nMainkan suara secara bersamaan! Tarik dua suara atau lebih ke dalam blok **mainkan bersama**."
+        },
+        "musiclab_tutorial_panels_repeat": {
+          "musiclab_intro_panels_playtogether_pdx-a0d88b4a-e9a8-4641-8ec9-3ce98e7a1cc4": "### Mengulang suara\n\nPilih suara dan tentukan berapa kali dimainkan dengan menggunakan blok pengulangan."
+        },
+        "musiclab_tutorial_panels_trigger": {
+          "musiclab_intro_panels_trigger_pdx-5586b57a-0a71-4d94-bdd7-125e9d4af278": "### Mainkan Live Music!\n\nKamu dapat menggunakan pemicu untuk bermain live music. \n\nPertama, buat kode blok **pemicu** dengan suara yang kamu ingin ia mainkan.",
+          "musiclab_intro_panels_trigger_pdx-7930c016-c450-4b4a-9c73-641b2ea86a37": "Lalu, **picu** suara baru kamu saat lagu kamu sedang dimainkan."
+        },
+        "usiclab_tutorial_panels_end": {
+          "musiclab_intro_panels_end_pdx-88ca8817-6cb7-4c5b-a08a-69fc2267eb0b": "#### 🎶 Siap bermain musik? 🎶\n\nKamu telah mempelajari dasar-dasarnya, dan sekarang kamu sudah siap untuk membuat lagumu sendiri! \n\nPeriksa semua suara baru dan kustomisasi di toolbox. \n\nKlik Lanjutkan untuk memulai."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "areYouSure": "Är du säker?",
+  "delete": "Ta bort",
+  "deleteFile": "Ta bort",
+  "deleteFolder": "Ta bort",
+  "downloadFile": "Ladda ned",
+  "error": "Fel",
+  "filesHeader": "Filer",
+  "fontSizeSmall": "Liten",
+  "fontSizeMedium": "Mellan",
+  "fontSizeLarge": "Stor",
+  "forTeachersOnlyHeader": "Endast för lärare",
+  "instructionsHeader": "Instruktioner",
+  "moveFile": "Flytta",
+  "moveFolder": "Flytta",
+  "newFile": "Ny fil",
+  "renameFile": "Ändra namn",
+  "renameFolder": "Ändra namn",
+  "replace": "Ersätt",
+  "run": "Kör",
+  "stop": "Stopp",
+  "uploadFile": "Ladda upp"
+}

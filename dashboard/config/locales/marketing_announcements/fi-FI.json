@@ -1,0 +1,13 @@
+{
+  "fi-FI": {
+    "data": {
+      "marketing_announcements": {
+        "banners": {
+          "superhero": {
+            "buttonText": "Lisätietoja"
+          }
+        }
+      }
+    }
+  }
+}

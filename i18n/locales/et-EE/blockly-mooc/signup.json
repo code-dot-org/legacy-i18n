@@ -1,0 +1,9 @@
+{
+  "email_address": "E-posti aadress",
+  "password": "Salasõna",
+  "parent": "Lapsevanem",
+  "other": "Muu",
+  "educator": "Koolitaja",
+  "admin": "Administraator",
+  "female": "Naine"
+}
